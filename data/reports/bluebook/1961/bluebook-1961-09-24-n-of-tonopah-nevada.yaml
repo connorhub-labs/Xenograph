@@ -2,9 +2,13 @@ id: bluebook-1961-09-24-n-of-tonopah-nevada
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 52, September 1961 list, entry 19
+  document: doc-bb-1961-09-24-n-of-tonopah-file-7650
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 52, September 1961 list, entry 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 259
     item: file 7650
@@ -13,46 +17,152 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-44
     item: file 7650
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll (file number as read in NARA's margin); read through the archive.org copy.
+  note: Case file read on the page images (record card, the observer's report, analysis sheet and 1963 correspondence).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for September 1961)
-    value: '1961-09-24'
-    precision: day
+    as_written: Sunday night, September 24, 1961 at 11:40 P.M.; record card Local 2340, GMT 250740Z
+    value: 1961-09-24T23:40-08:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 52, September 1961 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 1, p. 4, p. 7
+    verification: verified
+    note: Pacific standard time, from the card's GMT 250740Z. Second object about 2:45 A.M. on 25 September.
+  duration:
+    as_written: eight minutes
+    value: 8 min
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 4
+    verification: verified
+    note: First object; the second was in view about two or three minutes.
 location:
-  as_written: N of Tonopah, Nevada
+  as_written: 1.39 miles south of the Pine Creek Ranch on State Highway 82, Monitor Valley, Nye County, Nevada, looking toward
+    the Toquima Range
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 52, September 1961 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+  note: The record card and listing say "N of Tonopah". Read on p. 4.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 4
+    verification: verified
+    note: A single named-but-blacked-out observer, a geologist with the Bureau of Land Management; the card gives 1 source.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 September 1961 at N of Tonopah, Nevada, Blue Book
-  file 7650. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - other
+summary: 'On the night of 24-25 September 1961 a geologist driving in Monitor Valley, Nye County, Nevada, reported two sightings:
+  a large bright white light hovering over the Toquima Range for about eight minutes, which then turned downward into a vertical
+  beam and went out (watched through binoculars), and, about three hours later, a large orange-yellow glowing object moving
+  fast and low to the south, then east. The Air Force evaluated the first as probably Jupiter and carried the second as unidentified;
+  the case listing shows it as unidentified.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer was named by the copy but his name is blacked out; he stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 52, September 1961 list, entry 19
-  verification: verified_ocr
+- text: The observer drove to a ranch about 26.5 miles away, tried a collect call to the Central Intelligence Agency (refused),
+    and from a tavern near Austin tried Nellis AFB (refused); he told the Lander County sheriff about 2:25 A.M.
+  origin: source_text
+  ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+  pages: p. 4
+  verification: verified
+- text: 'Weather in his report: wind calm, sky absolutely clear, moon full. The first object was watched through 7x35 binoculars,
+    according to a one-line addendum of the same date.'
+  origin: source_text
+  ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+  pages: p. 5, p. 6
+  verification: verified
+- text: On 27 September he walked the area where the first object might have come down (about three miles from his position)
+    and found no landing marks, imprints or waste matter and no tracks.
+  origin: source_text
+  ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+  pages: p. 5
+  verification: verified
+- text: 'Air Force analysis sheet: first object "#1 - Prob Jupiter" (Jupiter in the position reported, possibly a little lower,
+    and just above the horizon would seem higher); second object "#2 - Unidentified", with the characteristics of a very high-altitude
+    meteor except for the excessive duration and the manoeuvre. Source reliability "Prob reliable". On the record card the
+    Probably Astronomical box is ticked with "Jupiter" written beside it and the Unknown box is also marked; the comment ends
+    "Obj remains Unidentified".'
+  origin: source_text
+  ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+  pages: p. 1, p. 7
+  verification: verified
+- text: 'A 1963 Foreign Technology Division memo and the Air Force Public Information Division reply (20 September 1963) to
+    the witness''s letter of 12 August 1963 repeat the evaluation: the first object was Jupiter; the duration and manoeuvrability
+    of the second "suggest a possible aircraft; however, this conclusion cannot be confirmed" and it "is carried as unidentified".
+    No field investigation was made.'
+  origin: source_text
+  ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+  pages: p. 10, p. 11
+  verification: verified
+features:
+  object_count:
+    value: 2
+    status: known
+    note: 'Two objects seen at different times and places: a light about 11:40 P.M. and a glowing object about 2:45 A.M.'
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 1, p. 4
+    verification: verified
+  shape:
+  - term: not_stated
+    as_written: intensely, large, bright, light
+    detail: The first object is described only as a light; "smoke or fumes" appeared cloud-like just above it.
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 4
+    verification: verified
+  light:
+  - color: white
+    as_written: The light was white
+    detail: First object.
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 5
+    verification: verified
+  - color: orange_yellow
+    as_written: glowed with an orange-yellowish color
+    detail: Second object.
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 4
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovering over a high mountain ridge
+    detail: First object, about eight minutes; at 11:48 P.M. the light "focused down in a vertical position and then went
+      out" (beam estimated 100 ft or more across).
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 4
+    verification: verified
+  - term: fast_steady
+    as_written: traveling at very high velocity in a southerly direction
+    detail: Second object, fairly low over the Monitor Range; after two or three minutes it turned east and travelled away.
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: There was no sound of engines
+    origin: source_text
+    ref: doc-bb-1961-09-24-n-of-tonopah-file-7650
+    pages: p. 5
+    verification: verified

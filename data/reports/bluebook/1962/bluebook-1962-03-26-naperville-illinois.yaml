@@ -2,9 +2,13 @@ id: bluebook-1962-03-26-naperville-illinois
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 59, March 1962 list, entry 19
+  document: doc-bb-1962-03-26-naperville-file-7841
+  pages: p. 1-60
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 59, March 1962 list, entry 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 266
     item: file 7841
@@ -13,50 +17,159 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-45
     item: file 7841
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number as read in NARA's margin); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7841 Naperville, Illinois
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, investigator's conclusions, police complaint forms and interview accounts);
+    the chart pages were not read.
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for March 1962)
-    value: '1962-03-26'
-    precision: day
+    as_written: 26 March 1962, GMT 27/0540Z (card); about 11:40 PM (police follow-up); about 10:40 p.m. (interview account)
+    value: '1962-03-27T05:40:00Z'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 59, March 1962 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-03-26-naperville-file-7841
+    pages: p. 1, p. 5, p. 45
+    verification: verified
+    note: The card's GMT 27/0540Z is 11:40 P.M. Central standard time on 26 March, matching the police follow-up; the interview
+      of 19 April gives about 10:40 p.m. and the questionnaire reads 22:40. The police form header reads 11:03 but its AM/PM
+      is unclear; the time of the sighting is not settled between these.
+  duration:
+    as_written: 15 minutes
+    value: 15 min
+    precision: exact
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-03-26-naperville-file-7841
+    pages: p. 1
+    verification: verified
 location:
-  as_written: Naperville, Illinois
+  as_written: Naperville, Illinois (residential area near the Highland School athletic field; Wright, Prairie, Porter, Loomis
+    and Highland streets)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 59, March 1962 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1962-03-26-naperville-file-7841
+  note: Street names as typed in the police follow-up. Read on p. 4, p. 5, p. 45.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: '2'
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-03-26-naperville-file-7841
+    pages: p. 1
+    verification: verified
+    note: Two women in one car.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 March 1962 at Naperville, Illinois, Blue Book file
-  7841. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: Late on 26 March 1962 two women driving home from a card party in Naperville, Illinois, reported several red blinking
+  lights low in the sky, without outline or glow and with no engine noise, which seemed to approach and turn and appeared
+  to move only while the car moved. They phoned the police; the police, the FAA and a later field investigation (interviews
+  of 19 April, a site survey and adiabatic charts from the Air Force Climatic Center) are in the file. Blue Book's card says
+  no conclusion was reached and carries the case as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The two women are private persons named on the copy but blacked out; they stay unnamed. A boy mentioned second-hand
+    is not named.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 59, March 1962 list, entry 19
-  verification: verified_ocr
+- text: 'Naperville Police Department complaint No. 11379 (26 March 1962), taken by telephone: one woman reported two "red
+    balls of light" that swooped toward the ground over the fieldhouse grounds while a friend followed them in her car; an
+    officer sent to the scene reported nothing around at 11:16 PM; the desk called O''Hare AFB and the FAA.'
+  origin: source_text
+  ref: doc-bb-1962-03-26-naperville-file-7841
+  pages: p. 4
+  verification: verified
+- text: 'Police follow-up (3-26-62): the women thought at first it was an airplane (six lights in a horizontal plane), but
+    heard no engine noise; from Highland they saw two lights separate and continue east. The follow-up says the FAA had no
+    reports of plane trouble or of a light arrangement like that used on planes, and that the Highland School spotlights or
+    a church-steeple light seen through branches could be taken for flying objects "if the viewer were in the right frame
+    of mind".'
+  origin: source_text
+  ref: doc-bb-1962-03-26-naperville-file-7841
+  pages: p. 5
+  verification: verified
+- text: 'Field investigator''s conclusions: the observers'' positions lay in a shallow V-shaped cut; trees 13-25 ft tall stood
+    about 30 ft from the car; no lights in the area to which the phenomenon could easily be attributed; tail lights of a car
+    in the opposite direction would not reflect in the windshield; the car is not soundproof; some Naperville mail is delivered
+    by helicopter; one witness had an impression of a car starting down the hill, which the other did not recall.'
+  origin: source_text
+  ref: doc-bb-1962-03-26-naperville-file-7841
+  pages: p. 2
+  verification: verified
+- text: Interviews on 19 April 1962 were done separately at the site; a covering note says the accounts agree on place, colour
+    and general line of motion but differ widely on size, shape and specific behavior.
+  origin: source_text
+  ref: doc-bb-1962-03-26-naperville-file-7841
+  pages: p. 23
+  verification: verified
+- text: 'One account: the lights hung "quite low" (10-15 degrees), the object appeared to turn slowly and approach; at its
+    nearest the lights were arranged in two groups about 40 ft apart at a distance of about 40 ft; she thought it would land
+    about 50 ft behind the car and drove on to the top of the slope and stepped out.'
+  origin: source_text
+  ref: doc-bb-1962-03-26-naperville-file-7841
+  pages: p. 45, p. 56
+  verification: verified
+- text: The investigator also notes a similar object reported the same night by a couple at Lisle, and a group from Wheaton
+    (two high school boys and a teacher) who made measurements.
+  origin: source_text
+  ref: doc-bb-1962-03-26-naperville-file-7841
+  pages: p. 3
+  verification: verified
+- text: 'Record card, Air Force evaluation as stated: "Field investigation made and no conclusion reached. Case carried as
+    Unidentified." "UNIDENTIFIED" is typed in the Other box and the Unknown box is marked.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1962-03-26-naperville-file-7841
+  pages: p. 1
+  verification: verified
+features:
+  shape:
+  - term: row_of_lights
+    as_written: No outline of object, light only
+    detail: Red lights in two groups of three or four, a foot or so apart, with about 60 degrees between the groups, per one
+      witness.
+    origin: source_text
+    ref: doc-bb-1962-03-26-naperville-file-7841
+    pages: p. 1
+    verification: verified
+  light:
+  - color: red
+    as_written: Red flashing lights
+    detail: '"Similar in color and brightness to the tail lights of a car"; the card adds "No glow".'
+    origin: source_text
+    ref: doc-bb-1962-03-26-naperville-file-7841
+    pages: p. 1, p. 45
+    verification: verified
+  motion:
+  - term: rotating_reported
+    as_written: Appeared to be rotating
+    detail: The card says the objects appeared to move only when the car was moving and stopped when the observers stopped;
+      first seen low in the west and gone at 40 degrees elevation in the southeast.
+    origin: source_text
+    ref: doc-bb-1962-03-26-naperville-file-7841
+    pages: p. 1
+    verification: verified
+  - term: approaching_reported
+    as_written: '"swooped right at them"'
+    detail: One witness said at the intersection it seemed to turn "like a bus would turn" and moved toward them.
+    origin: source_text
+    ref: doc-bb-1962-03-26-naperville-file-7841
+    pages: p. 5, p. 55
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no motor noise
+    origin: source_text
+    ref: doc-bb-1962-03-26-naperville-file-7841
+    pages: p. 5, p. 55
+    verification: verified

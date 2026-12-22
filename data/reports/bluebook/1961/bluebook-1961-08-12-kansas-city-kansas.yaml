@@ -2,9 +2,13 @@ id: bluebook-1961-08-12-kansas-city-kansas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 50, August 1961 list, entry 3
+  document: doc-bb-1961-08-12-kansas-city-file-7579
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 50, August 1961 list, entry 3
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 257
     item: file 7579
@@ -13,50 +17,167 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-43
     item: file 7579
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number as read in NARA's margin); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7579 Kansas City, Missouri
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card and the Richards-Gebaur AFB report message).
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for August 1961)
-    value: '1961-08-12'
-    precision: day
+    as_written: 12 Aug 61, Local 2100; GMT 130400Z
+    value: 1961-08-12T21:00-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 50, August 1961 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+    note: Central time assumed. The card gives GMT 130400Z and the message gives 0400Z 13 August; 2100 local daylight time
+      would be 0200Z, so the two do not agree and neither was adjusted.
+  duration:
+    as_written: 3-5 min
+    value: 3-5 min
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+    note: The message says "approximately three minutes" stationary and 3 to 5 minutes in another item.
 location:
-  as_written: Kansas City, Kansas
+  as_written: Kansas City, Kansas (Farway district, 50th Street near the old Mission school; 39 01 N, 94 37 W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 50, August 1961 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1961-08-12-kansas-city-file-7579
+  note: 'The case listing and the Gross list give the place differently: the cross-check list says Kansas City, Missouri.
+    The message, sent from a Missouri base, gives Kansas. Read on p. 4.'
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: '2'
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 4
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 12 August 1961 at Kansas City, Kansas, Blue Book file
-  7579. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 2100 local time on 12 August 1961 two college students in a car in the Farway district of Kansas City, Kansas,
+  reported one circular object with whitish-yellow lights around its edge, about 50 ft above the road, stationary for 3-5
+  minutes over their stopped car, silent, then rising straight up and away east in about five seconds. A 328th Fighter Wing
+  message sent four days later reports it; Blue Book's record card carries it as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The message names two private observers (one name is typed unredacted); both are left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer, a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 50, August 1961 list, entry 3
-  verification: verified_ocr
+- text: Two 21-year-old college seniors in a convertible thought at first it was a low-flying plane in danger of crashing,
+    first saw it about three city blocks away, drove directly beneath it and looked up.
+  origin: source_text
+  ref: doc-bb-1961-08-12-kansas-city-file-7579
+  pages: p. 3, p. 4
+  verification: verified
+- text: Beneath it, they said it seemed solid and metallic; they could not see through it but saw the clear night sky and
+    stars around it. They became frightened and drove off, and it then went straight up and away east.
+  origin: source_text
+  ref: doc-bb-1961-08-12-kansas-city-file-7579
+  pages: p. 3
+  verification: verified
+- text: 'Weather in the message: no wind, no clouds, clear and dry, 15 miles visibility, four tenths high cirrus, no temperature
+    inversion.'
+  origin: source_text
+  ref: doc-bb-1961-08-12-kansas-city-file-7579
+  pages: p. 1, p. 4
+  verification: verified
+- text: The preparing intelligence officer wrote that both men were senior college students who apparently gave true accounts
+    to the best of their ability, that neither was a technical observer, and that the sighting could not be related to any
+    known airborne activity or meteorological phenomena in the vicinity. No physical evidence.
+  origin: source_text
+  ref: doc-bb-1961-08-12-kansas-city-file-7579
+  pages: p. 4
+  verification: verified
+- text: 'Record card, Air Force evaluation as stated: "Classed Unknown. Description of objt would indicate possible balloon
+    except for altitude of 50'' off ground and sudden rising." The card adds that the completeness of description by 2 observers
+    gives little to classify the object into known categories. "UNIDENTIFIED" is written in the Other box and the Unknown
+    box is marked.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1961-08-12-kansas-city-file-7579
+  pages: p. 1
+  verification: verified
+- text: 'Handwritten on the message copy: "E (UFO)" and a circled 3 (routing marks, not an evaluation).'
+  origin: source_text
+  ref: doc-bb-1961-08-12-kansas-city-file-7579
+  pages: p. 2
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: round
+    as_written: Circular in shape
+    detail: Lights around the edge; "high tail" vertical at the edge running toward the centre; likened to a big oval sled
+      with running boards.
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: yellow
+    as_written: Lights whitish yellow
+    detail: Lighting around the outer edge and in the "running board" areas; the observers were too nervous to notice the
+      colour of the object itself.
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: Stationary 3-5 min
+    detail: About 50 ft off the ground, directly above their stopped car.
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+  - term: rapid_departure
+    as_written: moved straight up and to E, rising and disappearing in 5 sec
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound whatsoever
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+  size:
+    as_written: a bit smaller than half the size of a football field
+    value: smaller than half a football field
+    status: known
+    note: An estimate by the witnesses, not a measurement.
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified
+  altitude:
+    as_written: approximately 50 feet off the ground
+    value: about 50 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1961-08-12-kansas-city-file-7579
+    pages: p. 1, p. 3
+    verification: verified

@@ -2,9 +2,13 @@ id: bluebook-1962-03-01-salem-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 59, March 1962 list, entry 2
+  document: doc-bb-1962-03-01-salem-file-7823
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 59, March 1962 list, entry 2
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 266
     item: file 7823
@@ -13,50 +17,147 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-45
     item: file 7823
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file number as read in NARA's margin); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7823 Salem, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, radar squadron message and cover slip).
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for March 1962)
-    value: '1962-03-01'
-    precision: day
+    as_written: 1 Mar 62, GMT 02/0335Z (card); 0355Z, 2 MAR 62 (message)
+    status: conflicting
+    origin: source_text
+    precision: minute
+    candidates:
+    - value: '1962-03-02T03:35:00Z'
+      as_written: GMT 02/0335Z
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1962-03-01-salem-file-7823
+      pages: p. 1
+      verification: verified
+      note: Record card.
+    - value: '1962-03-02T03:55:00Z'
+      as_written: 0355Z, 2 MAR 62
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1962-03-01-salem-file-7823
+      pages: p. 3
+      verification: verified
+      note: The radar squadron's message (item D).
+    note: Both are the evening of 1 March in New York (10:35 or 10:55 P.M. Eastern); the listing's date is 1 March.
+  duration:
+    as_written: 3-4 min
+    value: 3-4 min
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 59, March 1962 list, entry 2
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1962-03-01-salem-file-7823
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Salem, New York
+  as_written: 2 miles west of Hebron, NY or 13 miles north of Salem, NY; Washington Co.
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 59, March 1962 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1962-03-01-salem-file-7823
+  note: Read on p. 3.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: '1'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-03-01-salem-file-7823
+    pages: p. 1, p. 3
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 March 1962 at Salem, New York, Blue Book file 7823.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: Near the night of 1-2 March 1962 a 66-year-old woman in Washington County, New York (about 13 miles north of Salem,
+  near Hebron), reported one silent rectangular object, yellow-gold with no shine and square corners, about 12-14 by 3-4 inches
+  in apparent size, that crossed the sky level and steady from south to north at about 45 degrees elevation for 3-4 minutes.
+  The radar squadron sent a message; Blue Book's card suggests a light from a passing plane window as possible but, lacking
+  confirmation, lists the case as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person named on the copy but blacked out; she stays unnamed. No address is given.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 59, March 1962 list, entry 2
-  verification: verified_ocr
+- text: The witness was a 66-year-old housewife, the only observer; the message calls her reliability good and says she had
+    no technical knowledge but seemed very alert and gave a clear description.
+  origin: source_text
+  ref: doc-bb-1962-03-01-salem-file-7823
+  pages: p. 1, p. 3, p. 4
+  verification: verified
+- text: 'Weather: very clear and cold; Albany winds at 02/0001Z 340 deg 10 kt at the surface to 270 deg 102-108 kt aloft;
+    visibility 15 miles plus; no noticeable inversion; isothermal layer 5,000-11,000 ft.'
+  origin: source_text
+  ref: doc-bb-1962-03-01-salem-file-7823
+  pages: p. 3
+  verification: verified
+- text: 'Record card, Air Force evaluation as stated: "Elev too high for mirage." "Possible that she observed light fm window
+    of passing a/c. (Duration indicates possible a/c sighting.) However no confirmation and case is listed as unidentified."
+    The Unknown box is marked. The radar squadron''s operations superintendent wrote that a preliminary analysis revealed
+    "no known cause".'
+  origin: source_text
+  ref: doc-bb-1962-03-01-salem-file-7823
+  pages: p. 1, p. 4
+  verification: verified
+- text: A cover slip in the file reads "Case of the Gold Box".
+  origin: source_text
+  ref: doc-bb-1962-03-01-salem-file-7823
+  pages: p. 5
+  verification: verified
+- text: 'Handwritten on the message: "Send one copy to Maj. Friend."'
+  origin: source_text
+  ref: doc-bb-1962-03-01-salem-file-7823
+  pages: p. 2
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1962-03-01-salem-file-7823
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: box
+    as_written: Rectangular gold box floated across sky
+    detail: Square corners; the message says rectangular with approximately square corners.
+    origin: source_text
+    ref: doc-bb-1962-03-01-salem-file-7823
+    pages: p. 1, p. 2
+    verification: verified
+  light:
+  - color: golden
+    as_written: Color yellow gold (no shine)
+    detail: The colour remained constant.
+    origin: source_text
+    ref: doc-bb-1962-03-01-salem-file-7823
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: Flight level across horizon, steady
+    detail: Appeared at 45 degrees elevation in the south (azimuth 180) and disappeared at 45 degrees in the north (card)
+      or at azimuth 090 (message), behind the tree and terrain line.
+    origin: source_text
+    ref: doc-bb-1962-03-01-salem-file-7823
+    pages: p. 1, p. 3
+    verification: verified
+  size:
+    as_written: Box 12-14" by 3x4"
+    value: apparent size 12-14 in by 3-4 in
+    status: known
+    note: An apparent size as judged by the witness, not a measured one.
+    origin: source_text
+    ref: doc-bb-1962-03-01-salem-file-7823
+    pages: p. 1, p. 2
+    verification: verified
