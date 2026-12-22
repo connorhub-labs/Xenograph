@@ -2,9 +2,13 @@ id: bluebook-1952-06-20-korea
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 30
+  document: doc-bb-1952-06-20-korea-file-1313
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 44, June 1952 list, entry 30
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 54
     item: file 1313
@@ -13,50 +17,172 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1313
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The report pages are on this roll (frames 1050-1056), read through NARA's catalog images; the record card was not
+      found.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1313 Korea
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Report pages read on the page images (Air Intelligence Information Report in two parts and the pilots' reports); the
+    record card was not found.
+category: aerial
 observed:
   start:
-    as_written: 20 (under the heading for June 1952)
-    value: '1952-06-20'
-    precision: day
+    as_written: first observed at 1503/I, out of sight at 1504/I on 20 June 1952
+    value: 1952-06-20T15:03+09:00
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 30
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-20-korea-file-1313
+    pages: p. 2, p. 4
+    verification: verified
+    note: The "I" zone letter is read as Korean standard time (+9); the report does not spell it out.
+  duration:
+    as_written: 1503/I to 1504/I
+    value: about 1 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-20-korea-file-1313
+    pages: p. 2
+    verification: verified
 location:
-  as_written: Korea
+  as_written: over the target area at grid CT 091129, west-central Korea (CT grid area)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 44, June 1952 list, entry 30).
+  origin: source_text
+  ref: doc-bb-1952-06-20-korea-file-1313
+  note: Case file p. 2, p. 3.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    candidates:
+    - value: 4
+      as_written: Four (4) pilots in a flight of five (5) observed the object
+      origin: source_text
+      ref: doc-bb-1952-06-20-korea-file-1313
+      pages: p. 2
+      verification: verified
+      note: The Part II text names four captains, U.S. Marine Corps Reserve, who each wrote a report.
+    - value: 5
+      as_written: Fifth plane of the flight
+      origin: source_text
+      ref: doc-bb-1952-06-20-korea-file-1313
+      pages: p. 4
+      verification: verified
+      note: The flight leader's report says that four of the five of them saw it; the fifth pilot's account is not in the
+        pages.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 20 June 1952 at Korea, Blue Book file 1313. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-20-korea-file-1313
+    pages: p. 2
+    verification: verified
+  shape:
+  - term: oval
+    as_written: oval in shape; round or oval shape (one pilot); appeared to be round (another)
+    origin: source_text
+    ref: doc-bb-1952-06-20-korea-file-1313
+    pages: p. 2, p. 5, p. 6
+    verification: verified
+  light:
+  - color: white
+    as_written: either white or silver; white or silver colored
+    origin: source_text
+    ref: doc-bb-1952-06-20-korea-file-1313
+    pages: p. 2, p. 4, p. 5, p. 6
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: a complete left-hand orbit of the target area; made a 630 degree turn; made approximately a 4 mile circle
+    detail: The object came from the south, orbited, and headed east toward the friendly lines; the flight leader says one
+      pilot dived on it at 250 knots indicated at 4,000 ft but it outdistanced him, and estimates its speed at about 1,000
+      mph, four times his own. The reports differ on the turn, the leader and the report text give 630 degrees; one pilot
+      says 360 degrees to the left.
+    origin: source_text
+    ref: doc-bb-1952-06-20-korea-file-1313
+    pages: p. 2, p. 4, p. 6
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no vapor trails or gas trails of any type were noticed
+    detail: The reports mention no trail and say nothing about sound.
+    origin: source_text
+    ref: doc-bb-1952-06-20-korea-file-1313
+    pages: p. 2
+    verification: verified
+  size:
+    status: conflicting
+    candidates:
+    - as_written: from ten (10) to twenty (20) feet in diameter
+      value: 10-20 ft
+      origin: source_text
+      ref: doc-bb-1952-06-20-korea-file-1313
+      pages: p. 2, p. 4
+      verification: verified
+      note: The report text and the flight leader, who compared it with bomb craters 40-50 ft across.
+    - as_written: at least six (6) feet but not over twelve (12) feet in diameter
+      value: 6-12 ft
+      origin: source_text
+      ref: doc-bb-1952-06-20-korea-file-1313
+      pages: p. 5
+      verification: verified
+      note: The second pilot's report.
+    - as_written: about 3 - 5 feet in diameter
+      value: 3-5 ft
+      origin: source_text
+      ref: doc-bb-1952-06-20-korea-file-1313
+      pages: p. 6
+      verification: verified
+      note: The third pilot's report.
+  altitude:
+    as_written: about 4000 feet below the reporting aircraft (at about 5500 ft); altitude of object estimated at 1000 feet
+    value: about 1,000 ft above ground
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-20-korea-file-1313
+    pages: p. 2
+    verification: verified
+    note: The pilots' estimates from F4U-4B aircraft in a left orbit at about 5,500 ft; distance about two miles.
+details:
+- text: 'The observers were Marine fighter pilots of a flight of five F4U-4B aircraft on a prebriefed close air support flight
+    with the First Marine Division who flew from the K-6 airstrip; the report text rates their reliability A-1 and says they
+    averaged 44 combat missions each. The flight leader called the others''s attention by radio. One pilot first took it
+    for a shell, another for a bird. One pilot dived on it but could not make a firing run because of friendly troops. No
+    sketches or photographs.'
+  origin: source_text
+  ref: doc-bb-1952-06-20-korea-file-1313
+  pages: p. 2, p. 4, p. 5, p. 6
+  verification: verified
+- text: 'Weather in the report: 4/10 scattered cloud, bases 6,000 ft, visibility 15-20 miles, temperature 85, dew point 53,
+    wind aloft at 10,000 ft from 290 degrees at 25 knots, surface wind south-westerly at about 4 knots.'
+  origin: source_text
+  ref: doc-bb-1952-06-20-korea-file-1313
+  pages: p. 2
+  verification: verified
+- text: 'The Part I summary is dated 16 July 1952 and carries the Far East Air Forces evaluation B-2 (source and information
+    ratings) with the handwritten word "Unk". The comment of the FEAF air technical intelligence liaison officer says many
+    reports of unidentified flying objects have come from this area, that most from the neighbouring DT grid area have been
+    traced to enemy balloons, that several from the CT grid area were still unexplained, and that the flight leader, who
+    saw the object longest, was declared killed in action on 21 June 1952. The Marine air group intelligence officer''s own
+    comment on page 3 is partly illegible on the film.'
+  origin: source_text
+  ref: doc-bb-1952-06-20-korea-file-1313
+  pages: p. 1, p. 3
+  verification: verified
+summary: 'At 1503 on 20 June 1952 four of five Marine F4U-4B pilots on a close air support flight over the CT grid area of
+  west-central Korea saw one white or silver oval or round object, estimated between 3 and 20 ft across (their estimates
+  differ), about 4,000 ft below them, make a left-hand orbit of 630 degrees (one report says 360) and leave eastward faster
+  than a diving pilot could follow. Report IR-30-52 of 16 July 1952; the flight leader was killed in action the next day.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The four pilots are named on the report; they are private persons and stay unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 30
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

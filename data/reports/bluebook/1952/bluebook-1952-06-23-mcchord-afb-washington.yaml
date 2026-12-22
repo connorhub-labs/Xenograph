@@ -2,61 +2,159 @@ id: bluebook-1952-06-23-mcchord-afb-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 7
+  document: doc-bb-1952-06-23-mcchord-file-1332
+  pages: p. 1-3
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 7
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 55
+    pages: PDF p. 54
     item: file 1332
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
       margin and confirmed by counting case entries between two numbered cases in the Gross list.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1332
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (frames 1130-1132), read through NARA's catalog images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1332 McChord AFB, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype and an ATIC follow-up message).
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for June 1952)
-    value: '1952-06-23'
-    precision: day
+    as_written: approx 2100 PST, 23 JUN 52
+    value: 1952-06-23T21:00-08:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 7
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-23-mcchord-file-1332
+    pages: p. 2
+    verification: verified
+    note: The date and time lines of the record card cannot be read on the film.
+  duration:
+    as_written: observer for 10 minutes
+    value: 10 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-mcchord-file-1332
+    pages: p. 1, p. 2
+    verification: verified
 location:
-  as_written: McChord AFB, Washington
+  as_written: from a point about 4 miles west of McChord AFB, Washington
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 7).
+  origin: source_text
+  ref: doc-bb-1952-06-23-mcchord-file-1332
+  note: Case file p. 1, p. 2.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    candidates:
+    - value: 1
+      as_written: OBSR BY SECOND LT ... considered a reliable observer
+      origin: source_text
+      ref: doc-bb-1952-06-23-mcchord-file-1332
+      pages: p. 2
+      verification: verified
+      note: The teletype names one observer for this sighting.
+    - value: several
+      as_written: Several 325th Fighter Wing; many of the observers are reliable USAF personnel
+      origin: source_text
+      ref: doc-bb-1952-06-23-mcchord-file-1332
+      pages: p. 1
+      verification: verified
+      note: The record card gives the source as several people of the 325th Fighter Wing, without a number; the teletype adds
+        that many observers have reported similar sightings on 15, 17, 19 and 23 June.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 23 June 1952 at McChord AFB, Washington, Blue Book file
-  1332. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-mcchord-file-1332
+    pages: p. 1, p. 2
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: shapeless, appeared as 1 yellowish white light
+    origin: source_text
+    ref: doc-bb-1952-06-23-mcchord-file-1332
+    pages: p. 2
+    verification: verified
+  light:
+  - color: white
+    as_written: yellowish white light, estimated at many times the size and brilliance of an aircraft landing light
+    origin: source_text
+    ref: doc-bb-1952-06-23-mcchord-file-1332
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: traveling in straight line roughly south to north
+    detail: The teletype gives the speed as the observer's estimate of about that of a C-47, with an altitude of 10,000 ft
+      or lower; the card gives course 360 degrees.
+    origin: source_text
+    ref: doc-bb-1952-06-23-mcchord-file-1332
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no trail, exhaust, ... or sound noted (the teletype also lists a drive system among the things not noted)
+    origin: source_text
+    ref: doc-bb-1952-06-23-mcchord-file-1332
+    pages: p. 2
+    verification: verified
+  altitude:
+    as_written: 10000 FT OR LOWER
+    value: up to 10,000 ft
+    precision: upper_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-mcchord-file-1332
+    pages: p. 2
+    verification: verified
+    note: Altitude as given by the observer, with the object's distance unknown.
+details:
+- text: The observer was a second lieutenant of the 318th Fighter-Interceptor Squadron at McChord, seeing the object from the
+    ground with no optical equipment, object north-east of him at an unknown distance. The teletype says he reported having
+    seen a similar object travelling at the same speed and altitude along the same track in the opposite direction (north
+    to south) at 2110 PST on 15 June 1952.
+  origin: source_text
+  ref: doc-bb-1952-06-23-mcchord-file-1332
+  pages: p. 2
+  verification: verified
+- text: 'Weather in the teletype: 6,000 ft scattered clouds, visibility 15 miles, surface wind west-north-west at 2 knots,
+    winds aloft listed up to 30,000 ft. It records no activity or condition known that might account for the sighting, no
+    physical evidence and no intercept or identification action. The wing invited attention to its earlier messages and said
+    that many observers had reported very similar sightings on 15, 17, 19 and 23 June in this area, that the Navy had been
+    contacted, and that recent observers included reliable Air Force personnel; it asked higher headquarters for information
+    on any military activity that might account for them.'
+  origin: source_text
+  ref: doc-bb-1952-06-23-mcchord-file-1332
+  pages: p. 2
+  verification: verified
+- text: On 9 July 1952 ATIC asked the 4704th Defense Wing to check with the Army, Navy, Coast Guard and a Seattle aircraft
+    maker whether any aircraft or object was tested on the nights of 6 July and 23, 19 and 17 June 1952, to complete questionnaires
+    left on 27 June, to ask the Sea-Tac tower whether it saw the object, and suggested estimating size by comparison with an
+    oncoming car's headlight.
+  origin: source_text
+  ref: doc-bb-1952-06-23-mcchord-file-1332
+  pages: p. 3
+  verification: verified
+summary: 'At about 2100 PST on 23 June 1952 an Air Force second lieutenant standing about 4 miles west of McChord AFB, Washington,
+  saw for about 10 minutes one shapeless yellowish-white light, estimated at many times the size and brilliance of a landing
+  light, travel in a straight line roughly south to north with no trail or sound at about the speed of a C-47 and at 10,000
+  ft or lower. The wing''s teletype says similar sightings had been reported there on 15, 17 and 19 June.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer is named on the teletype; he is a private person and stays unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 7
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
