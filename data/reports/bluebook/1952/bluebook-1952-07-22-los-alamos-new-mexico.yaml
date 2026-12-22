@@ -2,9 +2,13 @@ id: bluebook-1952-07-22-los-alamos-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 35
+  document: doc-bb-1952-07-22-los-alamos-file-1538
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 53, July 1952 list, entry 35
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 62
     item: file 1538
@@ -13,50 +17,169 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1538
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1538 Los Alamos, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, an Office of Special Investigations report, the 34th Air Division's
+    report form, a sworn pilot's statement and a teletype).
+category: aerial
 observed:
   start:
-    as_written: 22 (under the heading for July 1952)
-    value: '1952-07-22'
-    precision: day
+    as_written: 22 July 1952 1130 MST (AF Form 112 and teletype); 1050 to 1115 hours (OSI report); approximately 1105 MST
+      (report form, summary)
+    value: 1952-07-22T11:05-07:00
+    precision: approx_quarter_hour
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 1, p. 3-8
+    verification: verified
+    candidates:
+    - as_written: 1050 to 1115 hours
+      value: 1952-07-22T10:50-07:00
+      origin: source_text
+      ref: doc-bb-1952-07-22-los-alamos-file-1538
+      pages: p. 3
+      verification: verified
+    - as_written: between 1105 MST and 1130 MST (the pilot's statement); about 1105 (report form); 1130 MST (form part II and teletype)
+      value: 1952-07-22T11:05-07:00
+      origin: source_text
+      ref: doc-bb-1952-07-22-los-alamos-file-1538
+      pages: p. 4-8
+      verification: verified
+    note: The record card gives Zulu 1750 on 22 July, which is 1050 MST and agrees with the OSI report's start; its local-time
+      line is not readable. Nothing is picked.
+  duration:
+    as_written: approximately 25 minutes, although not continuously
+    value: ~25 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 53, July 1952 list, entry 35
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 1, p. 3
+    verification: verified
+    note: The pilot who gave a sworn statement says he watched his own object for about 3 or 4 seconds.
 location:
-  as_written: Los Alamos, New Mexico
+  as_written: Los Alamos, New Mexico (seen from the Los Alamos airport control tower, about 35 deg 50 min N, 106 deg 22 min
+    W); objects to the south and south-west
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 53, July 1952 list, entry 35).
+  origin: source_text
+  ref: doc-bb-1952-07-22-los-alamos-file-1538
+  note: Place and coordinates are on p. 3 and p. 7 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 3, p. 5
+    verification: verified
+    note: 'The OSI report names the tower operator, two pilots of a local air service and a fire department man. The report
+      form speaks of the pilot and "several other people" at the airport, so more may have watched.'
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 22 July 1952 at Los Alamos, New Mexico, Blue Book file
-  1538. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+features:
+  object_count:
+    value: 8
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 1, p. 3
+    verification: verified
+    note: 'Approximately eight (OSI report and record card); "8 to 10" in the report form and the pilot''s statement.'
+  shape:
+  - term: round
+    as_written: round or elliptical; like a ball or saucer in shape
+    detail: The tower operator's account gives round or elliptical; the pilot's statement says ball or saucer, and the
+      teletype says elliptical. The pilot's report form says the object had no wings or tail surface.
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 3, p. 5, p. 6, p. 7
+    verification: verified
+  light:
+  - color: silver
+    as_written: aluminum or bright metallic with a very bright luminosity
+    detail: The report form and teletype say silver; the pilot saw a flash in the sky and says the object seemed to oscillate
+      so as to catch the sun's reflection several times a second.
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 3, p. 5, p. 6, p. 7
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: darted one way and another, even to reversing themselves
+    detail: Tower operator's account; some flew straight and level and changed direction instantly, some passed out of range,
+      others vanished with a darting movement; at first they seemed to hover overhead. They were mostly visible only with binoculars.
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 1, p. 3
+    verification: verified
+  - term: course_change_reported
+    as_written: either levelled out or made a 90 degree turn to the right
+    detail: The pilot's account of the one object he watched, at high speed, down or south-west, into or behind a cumulus cloud
+      over the Jemez Mountains 10-15 miles south-west; he says the turn was tighter than he had seen any jet fighter make.
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 4, p. 6
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: Negative
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 5
+    verification: verified
+  size:
+    as_written: rather large
+    value: not measured
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-07-22-los-alamos-file-1538
+    pages: p. 3, p. 5
+    verification: verified
+    note: The tower operator said size could not be determined without distance or altitude but that they must have been rather
+      large compared with planes; the report form says "Negative".
+details:
+- text: The objects were watched through one pair of Army or Navy issue binoculars passed among the observers. At the same
+    time two F-86 jet fighters flew over the airport, which is what first drew the pilot outside.
+  origin: source_text
+  ref: doc-bb-1952-07-22-los-alamos-file-1538
+  pages: p. 4, p. 6
+  verification: verified
+- text: The OSI report quotes the tower operator as saying that, because of their speed, it is very doubtful that they could
+    have been balloons; his estimate of distance was 5 to 50 miles and altitude could not be judged. Weather per the report
+    form and teletype was clear with winds 5-10 mph from the south-east and heavy cumulus over the mountains to the west.
+  origin: source_text
+  ref: doc-bb-1952-07-22-los-alamos-file-1538
+  pages: p. 3, p. 5, p. 7
+  verification: verified
+- text: The 34th Air Division report form calls the observer's reliability excellent and leaves its evaluation box blank.
+    The OSI report is marked closed. A handwritten date and place appear on its first page. The teletype to Air Force headquarters
+    and ATIC is stamped received at ATIC on 23 July.
+  origin: source_text
+  ref: doc-bb-1952-07-22-los-alamos-file-1538
+  pages: p. 2, p. 4, p. 7
+  verification: verified
+- text: The record card's conclusions boxes are marked but too faint to read.
+  origin: source_text
+  ref: doc-bb-1952-07-22-los-alamos-file-1538
+  pages: p. 1
+  verification: verified
+summary: 'On 22 July 1952, between about 1050 and 1130 MST, a Los Alamos airport tower operator watching with binoculars,
+  with two pilots of a local air service and a fire department man, saw a flight of about eight round or elliptical silver
+  or aluminum-coloured objects to the south and south-west. By his account some flew straight and level and changed direction
+  at once, others darted about and reversed, and some vanished; he put the sighting at about 25 minutes, not continuous. One
+  pilot swore that the object he watched oscillated and flashed in the sun, turned about 90 degrees and went into a cumulus
+  cloud over the Jemez Mountains. The file holds an OSI report, a 34th Air Division report form and a teletype.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The OSI report and sworn statement name the tower operator, the pilots and others; as private persons they are left
+    unnamed here. Officials who signed the file are not named either.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 53, July 1952 list, entry 35
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
