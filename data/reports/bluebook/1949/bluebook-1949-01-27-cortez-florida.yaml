@@ -2,9 +2,13 @@ id: bluebook-1949-01-27-cortez-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 10, January 1949 list, entry 13
+  document: doc-bb-1949-01-27-cortez-incident-252
+  pages: p. 1-21
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 10, January 1949 list, entry 13
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 020
     item: file 284
@@ -13,50 +17,186 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-04
     item: file 284
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (Sign Incident 252); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 284 Cortex, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, two sets of check-list answers, the Eglin Air Proving Ground letter
+    of February 1949, the sketches and the two endorsements). The listing places the case at Cortez; the file places it over
+    the Gulf of Mexico between Cortez and Bradenton.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for January 1949)
-    value: '1949-01-27'
-    precision: day
+    status: conflicting
+    note: 'Blue Book''s own papers give two clock times: 2220 EST in the Eglin letter, which says both observations were timed
+      at exactly 2220 and about 2227 and that the object was lost at 2230, and 2320 EST on the record card and in both check-lists.
+      The narrative page itself notes that the first report listed 2220 and the second 2320.'
+    candidates:
+    - as_written: exactly 2220 hrs EST
+      value: 1949-01-27T22:20-05:00
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1949-01-27-cortez-incident-252
+      pages: p. 16, p. 17
+      verification: verified
+    - as_written: 2320 EST
+      value: 1949-01-27T23:20-05:00
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1949-01-27-cortez-incident-252
+      pages: p. 1, p. 3, p. 4, p. 19
+      verification: verified
+  duration:
+    as_written: 25 to 30 min.
+    value: 25-30 min
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 10, January 1949 list, entry 13
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+    note: Time in sight as given on the record card and both check-lists; the Eglin letter gives two short observations (the
+      second ended at 2230).
 location:
-  as_written: Cortez, Florida
+  as_written: over the Gulf of Mexico between Cortez and Bradenton, Florida
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 10, January 1949 list, entry 13).
+  origin: source_text
+  ref: doc-bb-1949-01-27-cortez-incident-252
+  note: Check-list p. 3 and record card p. 1. The Eglin letter (p. 16) says the observers were driving west on the Cortez
+    road about a mile and a half west of the Highway 41 intersection. The card spells the second town 'Braderton'.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 16
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 January 1949 at Cortez, Florida, Blue Book file 284.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 1, p. 5, p. 19
+    verification: verified
+  shape:
+  - term: row_of_lights
+    as_written: horizontal row of lighted windows
+    detail: The captain thought it had the shape of a cucumber (the record card says 'Cucumber'); the second observer wrote
+      of a double row of lights, like a ball of fire with sparks flying from it. No outline was made out against the dark
+      sky.
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 1, p. 3, p. 4, p. 5, p. 19
+    verification: verified
+  light:
+  - color: white
+    as_written: unusual brilliant light
+    detail: Color of the object itself indistinguishable; the lights in the windows were brighter than the sparks or flames.
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 3, p. 4, p. 19
+    verification: verified
+  - color: red
+    as_written: pale red becoming exceptionally bright at split-second intervals
+    detail: '''Sparks and flames'' brighter than V-1 exhaust, pulsating at about a quarter-second intervals; the second observer
+      compared them with sparks from a burning log in a rhythmic pattern.'
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 3, p. 4, p. 6, p. 17
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: Climbed erratically in bounces of approximately 2,000 ft with occasional rapid losses of altitude of approx
+      4,000 ft
+    detail: 'First observation: a gradual descent from about 8,000 ft until screened by tree tops, heading north. Second:
+      turned from south to west and climbed erratically to about 40,000 ft, lost to view. Speed about 400 mph with vertical
+      ascent and descent at irregular intervals.'
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 3, p. 4, p. 17
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Nil sound heard
+    detail: No exhaust trail was observed.
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 1, p. 17
+    verification: verified
+  size:
+    as_written: length of two pullman cars
+    value: apparent length of two railway passenger cars
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 3, p. 19
+    verification: verified
+    note: An apparent size as judged from the ground; the record card gives 100 ft long, and the second observer wrote only
+      that it was longer than any plane she had seen.
+  altitude:
+    as_written: tree top to 40,000 feet - 8,000 ft when first observed
+    value: tree-top level to about 40,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-01-27-cortez-incident-252
+    pages: p. 3
+    verification: verified
+details:
+- text: The record card is marked 'Unidentified' by hand, lists binoculars and ground observation, and carries the remark
+    'Could see windows'.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1949-01-27-cortez-incident-252
+  pages: p. 1
+  verification: verified
+- text: The two observers, an Air Force captain assigned to a test squadron at Eglin Air Force Base and his wife, were driving
+    west and each made one observation. After the first, the captain stopped the car and talked it over with his wife; the
+    object reappeared on a new course after about two miles of driving. The second was made on foot with 7 x 50 binoculars.
+  origin: source_text
+  ref: doc-bb-1949-01-27-cortez-incident-252
+  pages: p. 4, p. 6, p. 17
+  verification: verified
+- text: The Eglin letter says the captain had been an Air Force officer since 1943 with assignments in aircraft engineering,
+    test flight and technical intelligence, including a post in Air Materiel Command's Air Documents Division from December
+    1945 to September 1948. The interviewer called him mature and serious and apparently careful to review every aspect before
+    reporting.
+  origin: source_text
+  ref: doc-bb-1949-01-27-cortez-incident-252
+  pages: p. 4, p. 16, p. 17
+  verification: verified
+- text: The captain wrote that the sighting was 'a bit unusual' compared with anything he had observed before. The next morning
+    at a service station in Bradenton he overheard a customer talking about 'flying discs' but could not say whether it was
+    his sighting that was meant. No photographs; sketches enclosed.
+  origin: source_text
+  ref: doc-bb-1949-01-27-cortez-incident-252
+  pages: p. 17, p. 20
+  verification: verified
+- text: The file has no Grudge summary, Air Materiel Command opinion or astronomer's note. Air Materiel Command asked Eglin
+    on 18 February 1949 for the investigation; Eglin's cover letter went back on 4 March 1949 with the two statements and
+    a sketch.
+  origin: source_text
+  ref: doc-bb-1949-01-27-cortez-incident-252
+  pages: p. 12, p. 15
+  verification: verified
+summary: On the night of 27 January 1949 an Air Force captain and his wife, driving on the road between Cortez and Bradenton,
+  Florida, each watched one object over the Gulf of Mexico about 8-10 miles away. It looked like a horizontal row of lighted
+  windows about the length of two railway passenger cars, with pale red 'sparks and flames' pulsating at quarter-second intervals;
+  it descended to tree-top level, then climbed erratically in 2,000-ft bounces to about 40,000 ft at roughly 400 mph. No sound
+  or trail. The file times the sighting at 2220 in one place and 2320 in another. Sign Incident 252.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The check-lists and letter name the captain and his wife; both are private persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 10, January 1949 list, entry 13
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'

@@ -2,9 +2,13 @@ id: bluebook-1949-05-09-tuscon-arizona
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 15, May 1949 list, entry 17
+  document: doc-bb-1949-05-09-tucson-incident-337
+  pages: p. 1-12
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 15, May 1949 list, entry 17
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 025
     item: file 384
@@ -13,50 +17,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-05
     item: file 384
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (Sign Incident 337); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 384 Tucson, Arizona
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (project record, check-list, the observer's narrative and signed statement, the
+    19 May 1949 Office of Special Investigations report with its detail pages, the 25 May covering letter and the flight-path
+    sketch). The 8 May 1949 Tucson case (Incident 358, Blue Book file 383) is a different file and was not used here.
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for May 1949)
-    value: '1949-05-09'
-    precision: day
+    as_written: 9 May 1949, approximately 1430 hours
+    value: 1949-05-09T14:30-07:00
+    precision: approx_quarter_hour
+    origin: source_text
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 15, May 1949 list, entry 17
-    verification: verified_ocr
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 1, p. 2, p. 3, p. 7
+    verification: verified
+    note: The project record's date-time group 09/2130Z equals 1430 Mountain standard time in Arizona.
+  duration:
+    as_written: between six and ten seconds
+    value: 6-10 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 1, p. 2, p. 7
+    verification: verified
 location:
-  as_written: Tuscon, Arizona
+  as_written: Tucson, Arizona (observer on the front lawn of his home in the north-east residential section, about 3 miles
+    from the centre of town)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 15, May 1949 list, entry 17).
+  origin: source_text
+  ref: doc-bb-1949-05-09-tucson-incident-337
+  note: Pages p. 2, p. 3, p. 7. The observer put the Catalina Mountains about six miles north-east of his home.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 3, p. 6
+    verification: verified
+    note: The observer called to his wife, but she did not see the objects; the investigation found no other witnesses.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 9 May 1949 at Tuscon, Arizona, Blue Book file 384. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 1, p. 2, p. 7
+    verification: verified
+  shape:
+  - term: disc
+    as_written: round and flat
+    detail: About 25 feet across and one foot thick, perfectly round when overhead, with both sides seen as they banked; opaque,
+      smooth and symmetrical, and not thinning toward the outer edge. Compared in size to a wash tub.
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 2, p. 3, p. 7
+    verification: verified
+  light:
+  - color: silver
+    as_written: silvery and very shiny when reflecting the sun
+    detail: A very clear sunshine day.
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 3, p. 7
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: Level flight banked once to north with abrupt left bank, traveled 1 mile in that direction, then abruptly
+      banked to NE
+    detail: Two objects about 50 feet apart, in formation, coming from the south-west and passing directly overhead at about
+      10,000 ft, estimated at 750 to 1,000 mph; no oscillation or fluttering; faded from view towards the Catalina Mountains.
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 1, p. 2, p. 3, p. 7
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound
+    detail: No vapor trail or exhaust.
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 2, p. 3
+    verification: verified
+  size:
+    as_written: approximately 25 feet in diameter with a thickness of approximately one foot
+    value: about 25 ft across, 1 ft thick
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 2, p. 3, p. 7
+    verification: verified
+    note: An estimate from the ground at about 10,000 ft.
+  altitude:
+    as_written: approximately 10,000 feet
+    value: about 10,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1949-05-09-tucson-incident-337
+    pages: p. 2, p. 3, p. 7
+    verification: verified
+details:
+- text: The observer was an Air Force master sergeant and flight engineer assigned to an air refueling squadron of the 43rd
+    Bomb Wing at Davis-Monthan Air Force Base, with about eight years of duties connected with aircraft. He wrote that he
+    had seen all conventional types of plane and jets and that the objects seemed considerably faster than any he had seen.
+    The interrogator found him of normal intelligence and good character.
+  origin: source_text
+  ref: doc-bb-1949-05-09-tucson-incident-337
+  pages: p. 3, p. 6
+  verification: verified
+- text: The Office of Special Investigations (17th District, Kirtland Air Force Base) took his statement on 18 May 1949 and
+    reported on 19 May; the report is marked pending and says investigation in and around Tucson found no other witnesses
+    and no possible explanation. The district commander forwarded it to Air Materiel Command on 25 May 1949.
+  origin: source_text
+  ref: doc-bb-1949-05-09-tucson-incident-337
+  pages: p. 5, p. 6
+  verification: verified
+- text: The detail pages list the aircraft movements at about that time (an Air Force C-47 and B-25 departures at 1503 and
+    1443, an airliner airborne at 1420, no private plane in the air) and weather balloon releases at 0200, 0800, 1400 and
+    1800 hours from the Weather Bureau office and from the Davis-Monthan base weather station; no other test devices were
+    found. The objects did not come near any plane and did not touch the ground; no physical evidence.
+  origin: source_text
+  ref: doc-bb-1949-05-09-tucson-incident-337
+  pages: p. 10
+  verification: verified
+- text: The project record is marked UNIDENTIFIED in its Conclusion box and carries a handwritten remark that the observer
+    could have been influenced by recent sightings in the area; the check-list is also marked 'Unidentified' by hand. The
+    file has no Grudge summary, Air Materiel Command opinion or astronomer's note.
+  as_written: Observer could have been influenced by recent sightings in the area
+  origin: source_text
+  ref: doc-bb-1949-05-09-tucson-incident-337
+  pages: p. 1, p. 2
+  verification: verified
+summary: At about 1430 on 9 May 1949 an Air Force master sergeant and flight engineer, resting on his front lawn in north-east
+  Tucson, Arizona, saw two round, flat, silvery objects about 25 ft across and 50 ft apart pass overhead from the south-west
+  at an estimated 10,000 ft and 750-1,000 mph. They made one abrupt left bank, flew about a mile and banked right towards
+  the Catalina Mountains, fading from view within 6 to 10 seconds, without sound or trail. His wife did not see them; the
+  investigators found no other witnesses. Sign Incident 337.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observer's name is blacked out on the copy and he is a private person; he stays unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 15, May 1949 list, entry 17
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
