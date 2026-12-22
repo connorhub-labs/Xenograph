@@ -2,57 +2,159 @@ id: bluebook-1956-09-04-dallas-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-nara-1976-t1206-roll-1-index
-  pages: PDF p. 154, September 1956 list, entry 19
+  document: doc-bb-1956-09-04-dallas-texas-case-file
+  pages: p. 1-p. 4
   also:
+  - ref: doc-nara-1976-t1206-roll-1-index
+    pages: PDF p. 154, September 1956 list, entry 19
+    note: Blue Book's case listing for this case (index entry; evaluation kept as a separate analysis).
+    verification: verified_ocr
   - ref: doc-nara-t1206-roll-26
     item: file 4379
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file is on this microfilm roll, by file number; it was read for this record (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4379 Dallas, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages
-    for 20 July to 12 September 1956). The case file itself was not opened. File number as read in NARA's margin by a model;
-    not cross-checked, may be off by one entry.
-category: not_stated
+  note: Case file read on page images (record card and three faint teletype pages).
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for September 1956)
-    value: '1956-09-04'
-    precision: day
+    as_written: 4 September 1956; GMT 05/0300Z; "night"
+    value: '1956-09-05T03:00:00+00:00'
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-08
-    ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 154, September 1956 list, entry 19
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1, p. 3
+    verification: verified
+    note: 0300Z on the 5th falls in the evening of the 4th on a US Central clock. The teletype's own date line (p. 3) is partly
+      unreadable.
+  duration:
+    as_written: 23 minutes (card); approx 23 min (teletype)
+    value: 23 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1, p. 3
+    verification: verified
 location:
   as_written: Dallas, Texas
   status: known
-  origin: extracted
-  ref: doc-nara-1976-t1206-roll-1-index
-  note: Read from the page image by claude-sonnet-5-5@2026-12-08 (PDF p. 154, September 1956 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1956-09-04-dallas-texas-case-file
+  note: The card says the object was seen at Grand Prairie and at Dallas; the teletype names the Hensley tower (Hensley Air
+    Force Base, Grand Prairie) and Dallas. (Pages p. 1.)
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1, p. 4
+    verification: verified
+    note: The card gives source Military & Civilian; no number can be read on the faint teletype pages.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 4 September 1956 at Dallas, Texas, Blue Book file 4379.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On the night of 4 September 1956 (date-time group 05/0300Z) military and civilian observers at Hensley Air Force
+  Base (Grand Prairie) and Dallas, Texas, reported one star-shaped object, about the size of a dime, white changing to red,
+  stationary at about 20,000 ft for around 20 minutes and then moving west at about 200 knots; the observation lasted about
+  23 minutes. The record card marks it Unidentified, with a comment that it moved against the prevailing wind and stood still
+  for 20 minutes, which the card says suggests a possible astronomical body.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Observer names are blacked out on the copy or belong to private persons and are left out; officials are referred to
+    by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-nara-1976-t1206-roll-1-index
-  pages: PDF p. 154, September 1956 list, entry 19
-  verification: verified_ocr
-  as_written: Military
+- text: Observed from the Hensley tower at azimuths read as about 08? and 33? degrees (digits partly unreadable); the card
+    comment gives 080 and 330 degrees azimuth.
+  origin: source_text
+  ref: doc-bb-1956-09-04-dallas-texas-case-file
+  pages: p. 1, p. 3
+  verification: verified
+- text: 'Teletype page three, items 7 onward: clear, good visibility, ceiling unlimited, visibility 15 miles, light to moderate
+    (air traffic or winds; label unreadable).'
+  origin: source_text
+  ref: doc-bb-1956-09-04-dallas-texas-case-file
+  pages: p. 4
+  verification: verified
+- text: 'Observer note on the teletype: an airman second class, 13 years as an aircraft mechanic and 2 years as a tower operator
+    (name read but not recorded here); an item says he was to move to Houston International Airport on or about 6 September
+    1956.'
+  origin: source_text
+  ref: doc-bb-1956-09-04-dallas-texas-case-file
+  pages: p. 4
+  verification: verified
+- text: 'The record card''s comment: object moving west against prevailing winds, ruling out balloon; stationary for 20 minutes
+    indicates possible astro body; large lateral movement. It then ends "Unidentified"; the Unknown box is marked and "UNIDENTIFIED"
+    is typed under Other.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1956-09-04-dallas-texas-case-file
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: star shaped, size of dime
+    detail: The card says star shaped and the size of a dime; the teletype copy is too faint to confirm the item.
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
+  light:
+  - color: white
+    behavior: color_change
+    as_written: Color white changing to red
+    detail: Changed from white to red.
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: stationary at 20,000 ft for 20 minutes
+    detail: Then began moving west at about 200 knots, per the card; the speed digits on the teletype are unreadable.
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
+  - term: slow_steady
+    as_written: began moving west at about 200 knots
+    detail: Course west; disappearance at 330 degrees azimuth, first observation at 080 degrees azimuth (record card comment).
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
+  size:
+    as_written: size of dime
+    value: apparent size of a dime
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
+  altitude:
+    as_written: stationary at 20,000 ft
+    value: 20,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-09-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
+    note: The teletype altitude digits are partly unreadable.

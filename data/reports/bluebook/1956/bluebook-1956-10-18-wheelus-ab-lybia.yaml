@@ -2,9 +2,13 @@ id: bluebook-1956-10-18-wheelus-ab-lybia
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 143, October 1956 list, entry 6
+  document: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+  pages: p. 1-p. 7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 143, October 1956 list, entry 6
+    note: Blue Book's case listing for this case (index entry; evaluation kept as a separate analysis).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 157
     item: file 4468
@@ -13,54 +17,141 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-26
     item: file 4468
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: Case file is on this microfilm roll, by file number; it was read for this record (see the case-file document).
+  note: Case file read on page images (record card, five report cards, 1965 memorandum).
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for October 1956)
-    value: '1956-10-18'
-    precision: day
+    as_written: 17/2217Z to 0048Z; "17/18 October 1956"
+    value: '1956-10-17T22:17:00+00:00'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 143, October 1956 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: First ground radar contact at 2217Z on 17 October; the last contact by aircraft at 0048Z (card) or 0047Z (report).
+      The record card is dated 18 October.
+  duration:
+    as_written: within a three hour period, commencing at 17/2217Z
+    value: about 3 h of tracking (2217Z-0048Z)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+    pages: p. 2, p. 1
+    verification: verified
+    note: The two radar tracks ran at different times inside this window; no visual observation.
 location:
-  as_written: Wheelus AB, Lybia
+  as_written: Wheelus AB, Libya
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 143, October 1956 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+  note: Tracks were carried by the 633d Aircraft Control and Warning Squadron at Wheelus; the intercepts took place 28-35
+    nautical miles from the ground radar on bearings 029-050 degrees (p. 4-p. 5). (Pages p. 1, p. 2.)
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+    pages: p. 1, p. 2
+    verification: verified
+    note: Radar and aircraft-radar contacts by 633d squadron operators and two F-86D crews; no number of people is given.
+      No one saw the objects.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 18 October 1956 at Wheelus AB, Lybia, Blue Book file
-  4468. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'On the evening of 17 October 1956 and into 18 October, radar at Wheelus Air Base, Libya, carried two tracks of slow
+  objects: the first from 2217Z at about 9,000 ft, the second from 2317Z at about 5,400 ft descending to 3,800 ft. Two F-86D
+  fighters made airborne radar contact and several intercepts with the E-4 system on each track, with no visual sighting of
+  the objects, and were released for low fuel. The intelligence report says no definite explanation could be made and discusses
+  migratory birds and a temperature inversion; a 1965 Foreign Technology Division memo suggests a sudden change in atmospheric
+  characteristics. The record card''s conclusions box reads weather returns, and the intelligence report is rated B-2.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Observer names are blacked out on the copy or belong to private persons and are left out; officials are referred to
+    by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 143, October 1956 list, entry 6
-  verification: verified_ocr
-  as_written: Military (RADAR)
+- text: No visual sighting of the objects at any time; both gave a bright return on ground and airborne radar, and the F-86D
+    crews report repeated intercepts with the E-4 fire-control system "through to Splash" without a visual contact. The fighters
+    flew just above, below or between clouds before each splash.
+  origin: source_text
+  ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+  pages: p. 2, p. 4, p. 5
+  verification: verified
+- text: 'Weather as given by the pilots: no ceiling, visibility ten nautical miles, ten-knot wind from the north; the report
+    adds that migratory birds fly south across the Mediterranean in this season.'
+  origin: source_text
+  ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+  pages: p. 3
+  verification: verified
+- text: No other air traffic in the area; no change of course by either object in reaction to the fighters at any time, according
+    to the report.
+  origin: source_text
+  ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+  pages: p. 5
+  verification: verified
+- text: 'Preparing officers'' comments (IR-1-56): no definite explanation can be made; migratory birds are mentioned and called
+    unlikely given the 9,000 ft altitude and the fighters'' repeated passes; the E-4 lock maintaining through to splash on
+    such a target is considered improbable; a temperature inversion is not considered a probable cause because of the speed
+    of movement and the weather. Report evaluation B-2; "No satisfactory explanation ... could be determined."'
+  origin: source_text
+  ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+  pages: p. 2, p. 5, p. 6
+  verification: verified
+- text: 'Foreign Technology Division memorandum of 11 February 1965 (an electronics engineer, to a sergeant in the same division):
+    visibility of 10 miles and no visual sighting at under a mile suggest no material target; a sudden change in atmospheric
+    characteristics, not necessarily a temperature inversion as such, may have caused the return; birds can return radar echoes
+    but are unlikely to hold a course or stay near aircraft that long.'
+  origin: source_text
+  ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+  pages: p. 7
+  verification: verified
+- text: The project record card's conclusions area carries the typed words "WEATHER RETURNS" under Other, while its summary
+    says the returns indicate a solid object rather than interference due to weather or anomalous propagation; the Unknown
+    box is overstruck. The Air Force listing's evaluation for the case is kept as a separate analysis.
+  as_written: WEATHER RETURNS
+  origin: source_text
+  ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+  pages: p. 1
+  verification: verified
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: Ground radar of the 633d Aircraft Control and Warning Squadron and airborne intercept radar (E-4 system) of two
+    F-86D fighters; the objects were never seen.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 143, October 1956 list, entry 6
-    verification: verified_ocr
+  - ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+features:
+  object_count:
+    as_written: two (2) different tracks
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: unidentified slow flying objects
+    detail: 'First track: about 9,000 ft, heading 210 degrees until 2303Z, then 170 degrees. Second track: picked up 2317Z
+      at 5,400 ft, last at about 3,800 ft.'
+    origin: source_text
+    ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+    pages: p. 2
+    verification: verified
+  altitude:
+    as_written: 9,000 feet (first object); 5,400 ft falling to 3,800 ft (second)
+    value: 9,000 ft first object; 5,400 to 3,800 ft second
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-10-18-wheelus-ab-libya-case-file
+    pages: p. 1, p. 3
+    verification: verified

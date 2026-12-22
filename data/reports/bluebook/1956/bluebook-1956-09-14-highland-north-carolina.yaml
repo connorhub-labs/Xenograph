@@ -2,9 +2,13 @@ id: bluebook-1956-09-14-highland-north-carolina
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 141, September 1956 list, entry 4
+  document: doc-bb-1956-09-14-highland-north-carolina-case-file
+  pages: p. 1-p. 4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 141, September 1956 list, entry 4
+    note: Blue Book's case listing for this case (index entry; evaluation kept as a separate analysis).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 155
     item: file 4399
@@ -13,50 +17,148 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-26
     item: file 4399
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file is on this microfilm roll, by file number; it was read for this record (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 4399 Highland, North Carolina
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on page images (record card, transmittal letter, AF Form 112 and continuation).
+category: aerial
 observed:
   start:
-    as_written: 14 (under the heading for September 1956)
-    value: '1956-09-14'
-    precision: day
+    as_written: 14 September 1956; GMT 14/0600Z; night
+    value: '1956-09-14T06:00:00+00:00'
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 141, September 1956 list, entry 4
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
+    note: 0600Z falls in the small hours of 14 September on a US clock; the report calls it night.
+  duration:
+    as_written: 1 1/2 hrs
+    value: 90 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
 location:
   as_written: Highland, North Carolina
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 141, September 1956 list, entry 4).
+  origin: source_text
+  ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+  note: Observer's location; the report reached Blue Book through the 663d Aircraft Control and Warning Squadron at Lake City,
+    Tennessee, from a Knoxville, Tennessee, Ground Observer Corps source. (Pages p. 1, p. 3.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: '1 witness (handwritten on the transmittal); card: report from a single source'
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 1, p. 2
+    verification: verified
+    note: The card also says the report indicates there were additional witnesses, though its information came from one source.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 14 September 1956 at Highland, North Carolina, Blue
-  Book file 4399. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - law_enforcement
+summary: On the night of 14 September 1956 (date-time group 14/0600Z) a policeman at Highland, North Carolina, reported to
+  the Ground Observer Corps fourteen round objects, each about the size of a grapefruit and yellow to deep red, that seemed
+  to fly in formation with a tremendous exhaust, moving from south-west to east to north-east and back, swooping up and down,
+  for about an hour and a half. The record card marks the case Unidentified and notes very little data and a single source.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Observer names are blacked out on the copy or belong to private persons and are left out; officials are referred to
+    by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 141, September 1956 list, entry 4
-  verification: verified_ocr
+- text: 'Item 1g: "tremendous exhaust", size unable to be estimated.'
+  as_written: Tremendous exhaust - unable to estimate size.
+  origin: source_text
+  ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+  pages: p. 3
+  verification: verified
+- text: The observer is described as a policeman at Highland; the name is blacked out. Item 2a (other people) reads "other
+    people" as written; the card says there were additional witnesses.
+  origin: source_text
+  ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+  pages: p. 3
+  verification: verified
+- text: 'Weather and winds, other unusual activity, interception and air traffic items: negative, unknown or none; the intelligence
+    officer''s comment is that there was no comment and the possible cause of the sighting was unknown.'
+  as_written: possible cause of sighting unknown
+  origin: source_text
+  ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+  pages: p. 4
+  verification: verified
+- text: 'Handling: limited investigation assigned to Flight 2-B, 4602d Air Intelligence Service Squadron, on 26 September
+    1956; report received there the same day.'
+  origin: source_text
+  ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+  pages: p. 3
+  verification: verified
+- text: 'The record card marks Unknown and types "UNIDENTIFIED"; its comment: multiple objects in the area for 1 1/2 hours,
+    very little data presented, the report indicates additional witnesses yet its information came from a single source.'
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+  pages: p. 1
+  verification: verified
+features:
+  object_count:
+    as_written: a total of fourteen
+    value: 14
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  shape:
+  - term: round
+    as_written: Round, size of a grapefruit
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: yellow
+    as_written: Yellow to deep red
+    detail: Colour range runs from yellow to deep red; tremendous exhaust, size not estimated.
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  - color: red
+    as_written: Yellow to deep red
+    detail: Deep red end of the range.
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
+  motion:
+  - term: formation
+    as_written: Seem to fly in formation, but type of formation not known
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 3
+    verification: verified
+  - term: erratic
+    as_written: SW to E to NE and returned, swooping up and down
+    detail: 'Card: moved from SW to E to NE and returned, swooping down and up.'
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: Size of a grapefruit
+    value: apparent size of a grapefruit
+    status: known
+    origin: source_text
+    ref: doc-bb-1956-09-14-highland-north-carolina-case-file
+    pages: p. 1, p. 3
+    verification: verified
