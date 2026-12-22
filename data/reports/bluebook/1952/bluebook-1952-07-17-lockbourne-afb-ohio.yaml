@@ -2,61 +2,180 @@ id: bluebook-1952-07-17-lockbourne-afb-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 31
+  document: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+  pages: frames 1211-1213
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 59
     item: file 1476
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+      margin by a model; the case file's position on roll 11 fits it.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1476
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll (frames 1211-1213), read on the page images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1476 Lockbourne AFB, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Air Intelligence Information Report IR-93-52, cover and text page).
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for July 1952)
-    value: '1952-07-17'
-    precision: day
+    as_written: 0100 to 0400 hours on Thursday 17 July, Sunday 20, Tuesday 22 and Wednesday 23 July (information dated 17
+      July thru 23 July 1952)
+    value: 1952-07-17T01:00-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 51, July 1952 list, entry 31
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1211, frame 1212, frame 1213
+    verification: verified
+    note: The first sighting, about 0100 on Thursday 17 July, is the date the card and the listing use. The report says the
+      same object was seen again on 20, 22 and 23 July; a handwritten margin note on the report reads "0600 - 0900Z" with
+      "EST?". The card gives 17/0100 EST and 17/0600 Z, which implies standard time though Ohio was on daylight time; the
+      zone is as the papers write it.
+  duration:
+    as_written: 3 hours (card); a total of one half hour from 0100 to 0130 on 17 July (report)
+    value: 30 min on 17 July; up to 2 h on 23 July
+    precision: approx
+    status: conflicting
+    candidates:
+    - value: 3 hours
+      origin: source_text
+      ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+      pages: frame 1211
+      verification: verified
+      note: Record card length-of-observation line.
+    - value: 30 min on 17 July (0100-0130); 2 hours on 23 July
+      origin: source_text
+      ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+      pages: frame 1213
+      verification: verified
+      note: Report text, item 2.
+    origin: source_text
 location:
-  as_written: Lockbourne AFB, Ohio
+  as_written: about ten miles due north of Lockbourne AFB, Ohio (observers); the report cover says Columbus, Ohio
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 51, July 1952 list, entry 31).
+  origin: source_text
+  ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+  note: The card and the listing give Lockbourne AFB; the report text places the two observers ten miles due north of the
+    base, with the object three miles from them. (Read on page images, frame 1212, frame 1213.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1212, frame 1213
+    verification: verified
+    note: Two men, both former Air Force members working as civilians for an Ohio Air National Guard squadron at the base;
+      a neighbour joined the main observer on at least one night (the report says a neighbour, a woman, looked through field
+      glasses on 21 July).
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 17 July 1952 at Lockbourne AFB, Ohio, Blue Book file
-  1476. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: From about 0100 on 17 July 1952, and again on 20, 22 and 23 July, two Ohio Air National Guard men about ten miles
+  north of Lockbourne AFB saw a round, star-like light with an orange and green rim, about 3 miles away and 5,000 ft up. It
+  moved from side to side, hung stationary for long periods, and was said to vanish when planes took off or landed at the
+  nearby airport. The card gives 3 hours; the report gives half an hour on the 17th. The Air Force evaluation is kept as a
+  separate analysis.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The report names two reservists; the names are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 31
-  verification: verified_ocr
-  as_written: Military
+- text: The report says the observers could give no explanation but were positive it was not a star. There was no physical
+    evidence and no interception or identification action. Cloud cover on Thursday and Sunday mornings was seven tenths to
+    complete with a low ceiling; on Wednesday it was clear.
+  origin: source_text
+  ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+  pages: frame 1213
+  verification: verified
+- text: The report adds that on Monday 21 July 1952 at 2150 hours the main observer and a neighbour saw an object south of
+    Columbus that they named as a vessel from space in their own words, the neighbour looking through field glasses.
+  origin: source_text
+  ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+  pages: frame 1213
+  verification: verified
+- text: 'Source: the 91st Strategic Reconnaissance Wing report names the primary source as discharged from the Air Force on
+    20 June 1952 and employed as a civilian with the 8166th Air Base Squadron, Ohio Air National Guard, at Lockbourne; a second
+    source is the squadron caretaker (the card and report text call the second man its commanding officer). Both are active
+    reservists. The report evaluation is printed "F-6". The conclusion boxes on the card cannot be read.'
+  origin: source_text
+  ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+  pages: frame 1211, frame 1212, frame 1213
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1211
+    verification: verified
+  shape:
+  - term: round
+    as_written: circular shaped object giving the appearance of a star
+    detail: Somewhat smaller than an average airplane on the immediate horizon; "flourescent" (as written).
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1213
+    verification: verified
+  light:
+  - color: orange
+    as_written: the outer rim gave off an orange and green glow
+    detail: On the latest appearance it left a trail of reddish cast and was out of sight in about eight seconds.
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1213
+    verification: verified
+  - color: green
+    as_written: orange and green glow
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1213
+    verification: verified
+  - behavior: glow
+    as_written: appeared to glow
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1213
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: often remained stationary for long periods of time
+    detail: It "moved from side to side" while moving. The report puts it moving north and south ten degrees from due east,
+      at about 3 miles distance and 5,000 ft above the ground.
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1213
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: would move, disappear when a/c landed or took off from Lockbourne (card)
+    detail: 'Report item 10: when an airplane took off from or landed at Port Columbus the object would disappear beyond human
+      sight; on 23 July it did not disappear as planes passed over it and seemed as large as a plane.'
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1211, frame 1213
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: no sound is mentioned
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1213
+    verification: verified
+  altitude:
+    as_written: approximately five thousand (5,000) feet above the ground
+    value: 5000
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-17-lockbourne-afb-ohio-file-1476
+    pages: frame 1213
+    verification: verified
