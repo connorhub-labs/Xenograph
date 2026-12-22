@@ -2,9 +2,13 @@ id: bluebook-1952-07-23-trenton-new-jersey
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 21
+  document: doc-bb-1952-07-23-trenton-file-1572
+  pages: scans n0-n4, n7, n8 (card, teletype, report pages 7, 2, 5 and 6 of 7)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 55, July 1952 list, entry 21
+    note: Blue Book's case listing, which dates the case 23 July 1952.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 64
     item: file 1572
@@ -13,50 +17,181 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-12
     item: file 1572
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The archive.org copy of the Trenton
+      file was read; its match to file 1572 is by date (see the case-file document).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1572 Trenton, New Jersey
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (faint record card, McGuire AFB teletype, and the investigator's report with six
+    witness statements). The sighting itself was on the night of 22 July 1952; the listing's date of 23 is the date of the
+    teletype.
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for July 1952)
-    value: '1952-07-23'
-    precision: day
+    status: conflicting
+    note: The sighting was on the evening of 22 July 1952, in three bursts. The sources give slightly different first times.
+    candidates:
+    - value: '1952-07-22T21:50-04:00'
+      as_written: 2150 hrs (teletype); 22/2150 EST (record card)
+      origin: source_text
+      ref: doc-bb-1952-07-23-trenton-file-1572
+      pages: scans n0, n1
+      verification: verified
+    - value: '1952-07-22T21:45-04:00'
+      as_written: approximately 2145 hours (investigator's summary)
+      origin: source_text
+      ref: doc-bb-1952-07-23-trenton-file-1572
+      pages: scan n8 (report p. 6)
+      verification: verified
+    - value: '1952-07-22T21:45-04:00'
+      as_written: about 9:45 (witness statements)
+      origin: source_text
+      ref: doc-bb-1952-07-23-trenton-file-1572
+      pages: scan n4 (report p. 2)
+      verification: verified
+  duration:
+    as_written: 2-3 min each time
+    value: 2-3 min per object
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 55, July 1952 list, entry 21
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-23-trenton-file-1572
+    pages: scan n1
+    verification: verified
 location:
-  as_written: Trenton, New Jersey
+  as_written: Trenton, N.J. (record card, teletype); Bordentown, New Jersey (investigator's report)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 55, July 1952 list, entry 21).
+  origin: source_text
+  ref: doc-bb-1952-07-23-trenton-file-1572
+  note: Read on scans n0, n1 and n4. Observers at 40 degrees N, 74 degrees W (teletype). The investigator's report is headed Bordentown and its summary
+    gives a distance of about 17 miles from McGuire AFB; the first words of that page are on a page read as text only.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-23-trenton-file-1572
+    pages: scan n8 (report p. 6)
+    verification: verified
+    note: 'The investigator''s summary says six witnesses: two married couples and a woman, plus one more woman. The record
+      card says two women and a man.'
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 July 1952 at Trenton, New Jersey, Blue Book file
-  1572. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    status: conflicting
+    candidates:
+    - value: 7
+      as_written: seven obj were seen
+      origin: source_text
+      ref: doc-bb-1952-07-23-trenton-file-1572
+      pages: scan n1
+      verification: verified
+    - value: 4
+      as_written: four lighted objects (one witness statement); five of six observers claimed four objects (summary)
+      origin: source_text
+      ref: doc-bb-1952-07-23-trenton-file-1572
+      pages: scans n4, n8
+      verification: verified
+    - value: 5
+      as_written: five lighted objects (one witness statement; the summary says one observer saw five)
+      origin: source_text
+      ref: doc-bb-1952-07-23-trenton-file-1572
+      pages: scans n4, n8
+      verification: verified
+    - value: 1
+      as_written: one object (record card)
+      origin: source_text
+      ref: doc-bb-1952-07-23-trenton-file-1572
+      pages: scan n0
+      verification: verified
+  shape:
+  - term: round
+    as_written: round like balloon
+    detail: The record card says oval, star-like. Witnesses said the lights were the size of a baseball and looked like stars.
+    origin: source_text
+    ref: doc-bb-1952-07-23-trenton-file-1572
+    pages: scans n0, n1, n4, n7
+    verification: verified
+  light:
+  - color: orange
+    as_written: orange
+    detail: One witness said the objects looked like orange-coloured light, slightly larger than a star.
+    origin: source_text
+    ref: doc-bb-1952-07-23-trenton-file-1572
+    pages: scans n1, n4, n8
+    verification: verified
+  motion:
+  - term: transit
+    as_written: appeared from the north and travelled south, southeast, southwest
+    detail: Objects crossed one after another at about 20-minute intervals in a straight line; two came together and then
+      separated. Speed said to be 200-250 mph by one witness, "about the same speed as a large commercial airliner" in the
+      summary.
+    origin: source_text
+    ref: doc-bb-1952-07-23-trenton-file-1572
+    pages: scans n1, n2, n4, n8
+    verification: verified
+  - term: formation
+    as_written: in almost perfect formation
+    detail: One witness said the second and third came together from the north and then parted.
+    origin: source_text
+    ref: doc-bb-1952-07-23-trenton-file-1572
+    pages: scan n4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: completely soundless
+    detail: A woman witness allowed that highway traffic nearby could have masked sound but did not think it had.
+    origin: source_text
+    ref: doc-bb-1952-07-23-trenton-file-1572
+    pages: scans n7, n8
+    verification: verified
+  altitude:
+    as_written: unknown, but extremely high
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-07-23-trenton-file-1572
+    pages: scan n1, n2, n7
+    verification: verified
+    note: A witness said the objects seemed about as high as the stars and much higher than any plane he had seen.
+details:
+- text: The teletype gives three sighting times, 2150, 2225 and 2305 hours, with no trail or exhaust, and says the weather
+    was clear with a light breeze and no meteorological or other activity that might account for it. No interception was
+    attempted.
+  origin: source_text
+  ref: doc-bb-1952-07-23-trenton-file-1572
+  pages: scans n1, n2
+  verification: verified
+- text: The investigator (a staff sergeant) was told on 25 July 1952 to look into the report and interviewed the witnesses
+    that evening; a major co-signed the report. The investigator rated the witnesses fairly reliable but without experience
+    that would qualify them as reliable observers, and the report "C-3", possibly true.
+  origin: source_text
+  ref: doc-bb-1952-07-23-trenton-file-1572
+  pages: scans n3, n4
+  verification: verified
+- text: The investigator's summary notes that one woman's statement differs from the others (different directions, five objects
+    where the other five observers said four).
+  origin: source_text
+  ref: doc-bb-1952-07-23-trenton-file-1572
+  pages: scan n8
+  verification: verified
+- text: The record card is marked as a record of two civilian women and a civilian man. Its evaluation boxes cannot be read
+    on the scan; no Air Force evaluation could be read in the file. Blue Book's case listing evaluates the case as Unidentified.
+  origin: source_text
+  ref: doc-bb-1952-07-23-trenton-file-1572
+  pages: scan n0
+  verification: verified
+summary: On the evening of 22 July 1952, six civilians near Trenton and Bordentown, New Jersey, reported several orange
+  lights, each about the size of a baseball or slightly larger than a star, crossing the sky from north to south, southeast
+  and southwest at roughly 20-minute intervals from about 9:45 p.m. They made no sound and left no trail; the sky was clear.
+  The McGuire AFB teletype counts seven objects, five witnesses' statements four and one's five. The Air Force investigator
+  rated the report possibly true and the witnesses fairly reliable.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are private persons; names and street addresses on the copy are left out (most are blacked out).
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 55, July 1952 list, entry 21
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
