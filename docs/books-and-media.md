@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 118 | 338 |
+| [Books](#books) | 1 | 2 | 103 | 72 | 42 | 119 | 339 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 125 | 52 | 196 | **526** |
+| **All** | 2 | 6 | 145 | 125 | 52 | 197 | **527** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -201,6 +201,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Crash at Corona* (`doc-friedman-berliner-1992-crash-at-corona`) | Stanton T. Friedman and Don Berliner | 1992 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [KC-97G crash south of Walker AFB, New Mexico, 26 June 1956](events/walker-afb-kc97-crash-1956.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`); A second crash with bodies on the Plains of San Agustin (`clm-roswell-plains-san-agustin`) |  |
 | *La vague OVNI belge ou le triomphe de la desinformation* (`doc-hallet-1992-triomphe-desinformation`) | Marc Hallet | 1992 | Not located | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
 | *UFO Chronicles of the Soviet Union: A Cosmic Samizdat* (`doc-vallee-1992-ufo-chronicles-soviet-union`) | Jacques Vallee | 1992 | Not located | [Crescent reports in the southwestern USSR, 18 October 1967](events/ussr-crescents-1967-10-18.md) |  |
+| *Loren Gross, The Fifth Horseman of the Apocalypse: UFOs, 1956 January-April (1993), p. 41* (`doc-gross-1993-fifth-horseman-1956-jan-apr`) | Loren E. Gross | 1993 | Not located | Goose Bay, Labrador, green and red light circling an F-89D, radar contacts, 12 February 1956 (`evt-goose-bay-labrador-1956-02-12`) |  |
 | *Unexplained! 347 Strange Sightings (Jerome Clark), Kelly entry* (`doc-clark-1993-unexplained-kelly`)<br>Section of Unexplained! 347 Strange Sightings (Clark, 1993) | Jerome Clark | 1993 | Pointer only | [Kelly-Hopkinsville encounter, Christian County, Kentucky, 21-22 August 1955](events/kelly-hopkinsville-1955.md) |  |
 | *George Knapp, "What the Russians Know About UFOs" (MUFON 1994 Symposium Proceedings)* (`doc-knapp-1994-mufon-proceedings-what-the-russians-know`) | George Knapp | 1994 | Not located | [Pereslavl-Zalessky region air-defence reports, 21 March 1990](events/pereslavl-zalessky-1990-03-21.md) |  |
 | *Loren E. Gross, UFOs: A History, 1956 November-December ('The Fifth Horseman of the Apocalypse'), 1994, pp. 52-58* (`doc-gross-1994-fifth-horseman-1956-nov-dec`) | Loren E. Gross | 1994 | Known second-hand | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md); [F-86D radar and visual contact near Ube, Japan, 17 December 1956](events/japan-1956.md) |  |
@@ -319,7 +320,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *The Believer: Alien Encounters, Hard Science, and the Passion of John Mack* (`doc-blumenthal-2021-the-believer`) | Ralph Blumenthal | 2021 | Not located | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Trinity: The Best-Kept Secret* (`doc-vallee-harris-2021-trinity`) | Jacques Vallee and Paola Harris | 2021 | Not located | Reported crash and recovery near San Antonio, New Mexico (`evt-san-antonio-new-mexico-1945`); [Crash retrievals](topics/crash-retrievals.md); An object was recovered near San Antonio, New Mexico, in August 1945 (`clm-san-antonio-1945-recovery`) |  |
 | *UFOs Before Roswell: European Foo Fighters 1940-1945* (`doc-rendall-2021-ufos-before-roswell`) | Graeme Rendall | 2021 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
-| *Chris Rutkowski, Canada's UFOs: Declassified (2022), p. 262* (`doc-rutkowski-2022-canadas-ufos-declassified`) | Chris Rutkowski | 2022 | Not located | [Goose AFB, Labrador, 1-2 May 1953: F-94 crew report a white light for about 30 minutes](events/goose-afb-labrador-1953-05-01.md) |  |
+| *Chris Rutkowski, Canada's UFOs: Declassified (2022), p. 262* (`doc-rutkowski-2022-canadas-ufos-declassified`) | Chris Rutkowski | 2022 | Not located | [Goose AFB, Labrador, 1-2 May 1953: F-94 crew report a white light for about 30 minutes](events/goose-afb-labrador-1953-05-01.md); Goose Bay, Labrador, green and red light circling an F-89D, radar contacts, 12 February 1956 (`evt-goose-bay-labrador-1956-02-12`) |  |
 | *Loose Threads (compilation, 241 pages)* (`doc-anomalyarchives-loose-threads`) | not stated | 2022 | Pointer only | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md) |  |
 | *Beyond Reasonable Doubt: The Pascagoula Alien Abduction* (`doc-mantle-scott-2023-beyond-reasonable-doubt`) | Philip Mantle and Irena Scott | 2023 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *Calibrating the Instrument: How Reliable Is Eyewitness Testimony?* (`doc-bullard-2023-witness-reliability`)<br>Chapter of The Reliability of UFO Witness Testimony (UPIAR, 2023) | Thomas E. Bullard | 2023 | Pages or parts checked | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md) |  |
