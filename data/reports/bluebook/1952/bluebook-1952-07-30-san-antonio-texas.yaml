@@ -2,58 +2,121 @@ id: bluebook-1952-07-30-san-antonio-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 61, July 1952 list, entry 6
+  document: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  pages: frames 0798-0811
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 61, July 1952 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified; the entry carries the note CARDS MISSING.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 71
     item: file 1759
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
+      margin by a model; not cross-checked, may be off by one entry. The Gross list below gives 1758 for this entry; the
+      case file pages carry no file number of their own, so the discrepancy is not settled.
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1759
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read at frames 0798-0811. File
+      number as read in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1758 San Antonio, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (message, Air Intelligence Information Report, covering letter, a typed sheet of
+    30-31 July sightings, the Air Technical Intelligence Center's letter and the observer's questionnaire). The file has no
+    project record card. The listing has a second San Antonio entry, dated 31 July 1952; nothing here was tied to it.
+category: aerial
 observed:
   start:
-    as_written: 30 (under the heading for July 1952)
-    value: '1952-07-30'
-    precision: day
+    as_written: approximately 1000 hours, CST, 30 July 1952
+    value: '1952-07-30T10:00-06:00'
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 61, July 1952 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frames 0807, 0811
+    verification: verified
+  duration:
+    as_written: observed for approximately thirty minutes
+    value: about 30 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frames 0807, 0811
+    verification: verified
 location:
-  as_written: San Antonio, Texas
+  as_written: San Antonio, just two blocks south of Fort Sam Houston, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 61, July 1952 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  note: Frame 0811. Seen from the observers' residence, in the yard according to the questionnaire (frame 0800). The street address is
+    on the page and is left out here.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frames 0807, 0811
+    verification: verified
+    note: Two brothers; the questionnaire records a second person with the writer who also saw it.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 July 1952 at San Antonio, Texas, Blue Book file 1759.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frame 0811
+    verification: verified
+  shape:
+  - term: round
+    as_written: One object, round but size undetermined; round, disc shaped object (message)
+    detail: The observers said it was larger than conventional planes; the questionnaire has the basketball size circled.
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frames 0807, 0811, 0803
+    verification: verified
+  light:
+  - color: white
+    as_written: a luminous color, somewhat like a glittering diamond that was so brilliant that it hurt eyes
+    detail: Only brief views. The colour entered on the questionnaire is faint and may read white; it also says the object
+      faded off and on.
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frames 0811, 0804
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovered directly overhead at approximately 5,000 feet
+    detail: On the approach of a C-97 plane it rose rapidly to about 10,000 feet (the message adds it then let down to
+      about 5,000 feet again), changed direction very rapidly and disappeared moving off laterally at what the observers
+      called a tremendous speed, many times faster than conventional planes.
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frames 0807, 0811
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No trail, exhaust, or sound was noticed by observers
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frame 0811
+    verification: verified
+  altitude:
+    as_written: hovered directly overhead at approximately 5,000 feet
+    value: about 5,000 ft, rising to about 10,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+    pages: frames 0807, 0811
+    verification: verified
+    note: The questionnaire also gives 5,000 feet for the height of the object (frame 0803).
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
@@ -66,3 +129,61 @@ details:
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 61, July 1952 list, entry 6
   verification: verified_ocr
+- text: 'The two observers were a civilian employee at Kelly AFB and his brother, a retired Civil Service employee; both
+    were known to the investigation section of the Kelly Air Police office, which considered them completely reliable. The
+    questionnaire gives the first as a 44-year-old man, a Civil Service employee.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  pages: frames 0811, 0805
+  verification: verified
+- text: 'Part II of the Form 112 says fair weather, no activity or condition known that might account for the sighting, no
+    physical evidence, no interception or identification action, and that a C-97 plane was flying in the general area
+    at the time with nothing reported.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  pages: frame 0811
+  verification: verified
+- text: 'Form 112 Part I, prepared by the San Antonio Air Materiel Area''s assistant air provost marshal and dated 1 August
+    1952, has "Unknown" in its evaluation box; its summary calls the object one round, unidentified object of undetermined
+    size that emitted a luminous color, seen hovering and flying above San Antonio.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  pages: frame 0809
+  verification: verified
+- text: The priority message (31 July 1952, from the San Antonio Air Materiel Area to Air Force headquarters, the Air Materiel
+    Command, ATIC and Air Defense Command) states that the observers were considered completely reliable and that the
+    object could change direction very rapidly.
+  origin: source_text
+  ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  pages: frame 0807
+  verification: verified
+- text: 'In the questionnaire (sent out by ATIC on 4 September 1952) the observer wrote that he noticed the object while
+    watching a plane in the sky and turning his head the other way, that he was seated in his yard, that it was the
+    only object, that it gave off a light, that it faded off and on, made no sound, changed direction, speed and brightness,
+    left suddenly, and that he had no idea what it was. The sketch and several other answers are too faint to read.'
+  origin: source_text
+  ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  pages: frames 0799-0806
+  verification: verified
+- text: A typed Blue Book sheet of 30-31 July 1952 sightings in the same file lists San Antonio, Texas (30 July, marked CARD
+    MISSING) in the same row as the evaluation Unidentified, and a second San Antonio line (31 July) as Planes; the
+    rows were matched to the evaluations by position on the page.
+  origin: source_text
+  ref: doc-bb-1952-07-30-san-antonio-texas-file-1759
+  pages: frame 0798
+  verification: verified
+summary: 'On 30 July 1952 at about 10:00 CST two brothers at their home two blocks south of Fort Sam Houston in San Antonio,
+  Texas, one a Kelly AFB civilian employee, watched for about half an hour a round, brilliantly luminous object that
+  hovered overhead at an estimated 5,000 feet, rose to about 10,000 feet as a C-97 approached, changed direction rapidly
+  and left sideways at great speed; no trail or sound was noticed. The San Antonio Air Materiel Area forwarded it with an
+  evaluation entry of "Unknown"; Blue Book''s case listing evaluates the case as unidentified.'
+privacy:
+  names_removed: true
+  note: The file names the observers and gives their address; both are private persons and stay unnamed here.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
