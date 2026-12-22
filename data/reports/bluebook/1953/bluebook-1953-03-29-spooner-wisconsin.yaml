@@ -2,9 +2,13 @@ id: bluebook-1953-03-29-spooner-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 87, March 1953 list, entry 18
+  document: doc-bb-1953-03-29-spooner-file-2526
+  pages: p. 1-16
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 87, March 1953 list, entry 18
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 96
     item: file 2526
@@ -13,50 +17,145 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-18
     item: file 2526
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number); read through the archive.org copy, see the case-file document.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2526 Spooner, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, questionnaire pages, teletype, Air Force Form 112, astronomer's letter).
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for March 1953)
-    value: '1953-03-29'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 87, March 1953 list, entry 18
-    verification: verified_ocr
+    as_written: 29 March 1953, 2145Z on the card; the questionnaire gives 4 PM
+    status: conflicting
+    origin: source_text
+    candidates:
+    - as_written: 29/2145Z (about 1545 Central Standard Time)
+      value: 1953-03-29T15:45-06:00
+      origin: source_text
+      ref: doc-bb-1953-03-29-spooner-file-2526
+      pages: p. 1, p. 9
+      verification: verified
+      note: Record card and teletype.
+    - as_written: Sunday 29 March 1953, 4 PM, Central standard time
+      value: 1953-03-29T16:00-06:00
+      origin: source_text
+      ref: doc-bb-1953-03-29-spooner-file-2526
+      pages: p. 13
+      verification: verified
+      note: Technical Information Sheet, bright daylight, sun behind the observer.
+    note: The two Air Force sources differ by about a quarter of an hour. Nothing is picked.
+  duration:
+    as_written: 15 seconds (card and teletype); '2' on the questionnaire sheet
+    status: conflicting
+    origin: source_text
+    candidates:
+    - as_written: 15 seconds
+      value: 15 s
+      origin: source_text
+      ref: doc-bb-1953-03-29-spooner-file-2526
+      pages: p. 1, p. 9
+      verification: verified
+    - as_written: 2 (unit not legible)
+      origin: source_text
+      ref: doc-bb-1953-03-29-spooner-file-2526
+      pages: p. 13
+      verification: verified
+      note: Faint figure on the sheet; whether minutes or seconds cannot be read.
+    note: The consulting astronomer wrote that it was hard to believe the object could have done all that in 15 seconds.
 location:
-  as_written: Spooner, Wisconsin
+  as_written: about 6.5 miles east of Spooner, Wisconsin
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 87, March 1953 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1953-03-29-spooner-file-2526
+  note: Teletype; the questionnaire says the object flew over the witness's place of business. (Case file p. 10.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-03-29-spooner-file-2526
+    pages: p. 9
+    verification: verified
+    note: Four persons per the teletype; a handwritten note on the cover page says '2 witnesses'.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 March 1953 at Spooner, Wisconsin, Blue Book file
-  2526. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: On Sunday 29 March 1953, at about 1545-1600 Central time, four people installing a television antenna about 6.5 miles
+  east of Spooner, Wisconsin, saw one circular aluminum-coloured disc, about half the apparent size of the moon, at very high
+  altitude. It moved at high speed south to north, reversed twice and was last seen heading north, all in about 15 seconds
+  (the duration is given differently on one sheet). The observer, a hatchery manager aged 46, had no aircraft-recognition
+  experience; he said he and another person had seen a similar silver disk beside a stream on the property in September 1938.
+  Blue Book file 2526; the card is marked Unidentified, with the remark that no known aircraft could manoeuvre in that way
+  in 15 seconds.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: Names on the case-file pages are blacked out; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 87, March 1953 list, entry 18
-  verification: verified_ocr
+- text: Teletype p. 2 gives weather as clear to thin light cirrus with blue sky showing, winds aloft at 18,000 ft 340 degrees
+    50 knots, 30,000 ft 320/80, 40,000 ft 320/70; a handwritten note 'Balloon?' on the page is of unidentified hand.
+  origin: source_text
+  ref: doc-bb-1953-03-29-spooner-file-2526
+  pages: p. 10
+  verification: verified
+- text: AF Form 112 of 7 April 1953 from the 31st Air Division carries evaluation F-2.
+  origin: source_text
+  ref: doc-bb-1953-03-29-spooner-file-2526
+  pages: p. 12
+  verification: verified
+- text: 'Letter of 19 May 1953 from the consulting astronomer to the Air Technical Intelligence Center: ''duration times needs
+    checking''; he calls it an interesting case, found it hard to believe the object could have done all that in 15 seconds,
+    and asks that a questionnaire be sent to the witness.'
+  origin: source_text
+  ref: doc-bb-1953-03-29-spooner-file-2526
+  pages: p. 8
+  verification: verified
+- text: The questionnaire sheet was completed on 8 June 1953; its answers to the night and moon items conflict with its daylight
+    entry and could not be reconciled.
+  origin: source_text
+  ref: doc-bb-1953-03-29-spooner-file-2526
+  pages: p. 6, p. 13-14
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-03-29-spooner-file-2526
+    pages: p. 1, p. 9
+    verification: verified
+  shape:
+  - term: disc
+    as_written: circular aluminum coloured disc
+    detail: About one half the size of the moon; the questionnaire says a plain aluminum disk, size of a quarter at arm's
+      length.
+    origin: source_text
+    ref: doc-bb-1953-03-29-spooner-file-2526
+    pages: p. 1, p. 2, p. 9
+    verification: verified
+  light:
+  - color: silver
+    as_written: aluminum coloured, silver
+    origin: source_text
+    ref: doc-bb-1953-03-29-spooner-file-2526
+    pages: p. 1, p. 15
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: reversing direction 2 times
+    detail: 'High speed, high altitude: south to north, back to the south, reversed and last seen heading north.'
+    origin: source_text
+    ref: doc-bb-1953-03-29-spooner-file-2526
+    pages: p. 1, p. 9
+    verification: verified
+  sound:
+  - term: none_reported
+    origin: source_text
+    ref: doc-bb-1953-03-29-spooner-file-2526
+    pages: p. 15
+    verification: verified

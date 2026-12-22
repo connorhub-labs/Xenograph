@@ -2,9 +2,13 @@ id: bluebook-1953-04-08-fukuoka-japan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 88, April 1953 list, entry 5
+  document: doc-bb-1953-04-08-fukuoka-file-2535
+  pages: p. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 88, April 1953 list, entry 5
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 97
     item: file 2535
@@ -13,50 +17,122 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-18
     item: file 2535
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number); read through the archive.org copy, see the case-file document.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2535 Fukuoka, Japan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, AF Form 112, FEAF comment, pilot's statement, sketch).
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for April 1953)
-    value: '1953-04-08'
-    precision: day
+    as_written: '8 April 1953, 1955 I (card: 08/1055Z)'
+    value: 1953-04-08T19:55+09:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 88, April 1953 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-04-08-fukuoka-file-2535
+    pages: p. 1-2
+    verification: verified
+    note: '''I'' is Japan time (plus nine hours); the card''s Zulu group matches.'
+  duration:
+    as_written: about 20 seconds (flame); 45 seconds for the whole sighting
+    value: 20-45 s
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-04-08-fukuoka-file-2535
+    pages: p. 1-2
+    verification: verified
+    note: The card gives 20 seconds; the AF Form 112 gives about 45 seconds for the sighting and about 20 seconds for the
+      flame.
 location:
-  as_written: Fukuoka, Japan
+  as_written: near Fukuoka, Kyushu, Japan (F-94B returning to Itazuke at 30,000 ft)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 88, April 1953 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1953-04-08-fukuoka-file-2535
+  note: The pilot was returning from K-9 (Korea) and landed at Itazuke about 2100 I. (Case file p. 2, p. 5.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-04-08-fukuoka-file-2535
+    pages: p. 2
+    verification: verified
+    note: One witness; the radar observer in the other seat did not see it.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 8 April 1953 at Fukuoka, Japan, Blue Book file 2535.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: At about 1955 Japan time on 8 April 1953 the pilot of an F-94B at 30,000 ft near Fukuoka, Kyushu, saw what he first
+  took for a dark object, which lit into a bright blue flame about 4,000-5,000 ft above and 20 degrees to the right. It crossed
+  in front of the nose, turned back, paralleled the aircraft's course 1,000-2,000 ft above for about 20 seconds and went out
+  when he climbed. His radar observer saw nothing and radar showed no contact; a ground controller reported no other traffic
+  above 16,000 ft. Blue Book file 2535; the card is marked Unidentified; the AF Form 112 evaluation is B-3.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names on the case-file pages are blacked out; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military Air.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 88, April 1953 list, entry 5
-  verification: verified_ocr
-  as_written: Military Air
+- text: AF Form 112 IR-1-53 (68th Fighter-Interceptor Squadron, 9 April 1953) gives the pilot as a first lieutenant, eight
+    months in the squadron, described as steady and reliable; weather haze below 500 ft, otherwise clear, no moon, calm.
+  origin: source_text
+  ref: doc-bb-1953-04-08-fukuoka-file-2535
+  pages: p. 2-3
+  verification: verified
+- text: 'Far East Air Forces comment: rawinsonde balloons are released from Itazuke at about 1600 I daily but carry no lights;
+    no other information accounting for the sighting.'
+  origin: source_text
+  ref: doc-bb-1953-04-08-fukuoka-file-2535
+  pages: p. 4
+  verification: verified
+- text: The pilot's statement says he first presumed an F-94 afterburner; another pilot climbed toward his position and made
+    no further message; the pilot descended because of a tip-tank feed problem.
+  origin: source_text
+  ref: doc-bb-1953-04-08-fukuoka-file-2535
+  pages: p. 5
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-04-08-fukuoka-file-2535
+    pages: p. 1-2
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: single bright bluish light, 'blob of blue light'
+    origin: source_text
+    ref: doc-bb-1953-04-08-fukuoka-file-2535
+    pages: p. 2-3
+    verification: verified
+  light:
+  - color: blue
+    as_written: bright blue colored flame
+    detail: First a dark object seen in peripheral vision, then it lit up; the pilot thought of afterburner glow but said
+      it lacked the orange colour.
+    origin: source_text
+    ref: doc-bb-1953-04-08-fukuoka-file-2535
+    pages: p. 1, p. 5
+    verification: verified
+  motion:
+  - term: pacing_reported
+    as_written: crossed in front of nose, then paralleled the course
+    detail: About 4,000-5,000 ft above and 20 degrees right, crossed to about 10 degrees left diving and gaining speed, turned
+      back and paralleled the aircraft's course 1,000-2,000 ft above; the light went out when the pilot climbed.
+    origin: source_text
+    ref: doc-bb-1953-04-08-fukuoka-file-2535
+    pages: p. 1, p. 3
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1953-04-08-fukuoka-file-2535
+    pages: p. 1-5
+    verification: verified

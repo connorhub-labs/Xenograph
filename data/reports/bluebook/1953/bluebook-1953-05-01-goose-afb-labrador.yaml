@@ -2,9 +2,13 @@ id: bluebook-1953-05-01-goose-afb-labrador
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 89, May 1953 list, entry 1
+  document: doc-bb-1953-05-01-goose-afb-file-2555
+  pages: p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 89, May 1953 list, entry 1
+    note: Blue Book's case listing entry (evaluation Unidentified).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 98
     item: file 2555
@@ -13,50 +17,136 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-18
     item: file 2555
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number); read through the archive.org copy, see the case-file document.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2555 Goose AFB, Labrador
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, teletype, AF Form 112, comment sheet).
+category: aerial
 observed:
   start:
-    as_written: 1 (under the heading for May 1953)
-    value: '1953-05-01'
-    precision: day
+    as_written: 1 May 1953, 02/0320Z on the card (about 2320 local on 1 May); first seen 020305Z
+    value: 1953-05-02T03:05Z
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 89, May 1953 list, entry 1
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1953-05-01-goose-afb-file-2555
+    pages: p. 1, p. 3
+    verification: verified
+    note: The card heads the case 1 May; the Zulu group falls on 2 May. The comment sheet gives 11:05 pm local.
+  duration:
+    as_written: 30 minutes
+    value: 30 min
+    precision: approx_quarter_hour
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-05-01-goose-afb-file-2555
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Goose AFB, Labrador
+  as_written: Goose AFB, Labrador (object about 15 miles southwest of the base; aircraft 10 miles due south)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 89, May 1953 list, entry 1).
+  origin: source_text
+  ref: doc-bb-1953-05-01-goose-afb-file-2555
+  note: (Case file p. 3-4.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-05-01-goose-afb-file-2555
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+    note: Pilot and radar observer of the F-94; tower personnel also reported seeing a light.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 May 1953 at Goose AFB, Labrador, Blue Book file 2555.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+summary: At about 0305Z on 2 May 1953 (late evening of 1 May local time) the pilot and radar observer of an F-94 at 24,000
+  ft about 15 miles southwest of Goose AFB, Labrador, saw one round white light about 10,000 ft below, moving at high speed
+  in a port orbit and keeping 10-15 miles from them for about 30 minutes. They could not close, radar gave no contact and
+  the ground radar did not show it. Tower personnel reported seeing a light, some of them describing it as purple. Speed is
+  given as 600 mph on the card and 6000 knots on the teletype. Blue Book file 2555; the card is marked Unidentified, with
+  a comment from the preparing officer.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names on the case-file pages are blacked out; the witnesses are private persons and stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Cd & Air Visual.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 89, May 1953 list, entry 1
-  verification: verified_ocr
-  as_written: Cd & Air Visual
+- text: 'Record card comment: checks for aircraft found none in the area; the preparing officer states his belief that the
+    objects were caused by meteorological phenomena; after considerable study a definite conclusion cannot be reached.'
+  origin: source_text
+  ref: doc-bb-1953-05-01-goose-afb-file-2555
+  pages: p. 1
+  verification: verified
+- text: The teletype's headquarters comment evaluates the F-94 sighting as an unidentified object, citing flight-plan correlation,
+    the excessive speed and darkness precluding identification by configuration.
+  origin: source_text
+  ref: doc-bb-1953-05-01-goose-afb-file-2555
+  pages: p. 4
+  verification: verified
+- text: 'Preparing officer''s comments on the AF Form 112 (faint): a flight-plan check showed one other aircraft airborne;
+    the excessive speed excludes a piston-engine aircraft; since the pilot saw only a dull red colour and tower personnel
+    say purple, the incident appears to represent an aerial object caused by meteorological phenomena; the lack of radar contact
+    tends to support this belief.'
+  origin: source_text
+  ref: doc-bb-1953-05-01-goose-afb-file-2555
+  pages: p. 7
+  verification: verified
+- text: 'A comment sheet asks: why no radar contact, similarity with another sighting, moon in the eastern sky, and says a
+    fuller report is needed and asks why it was not received sooner.'
+  origin: source_text
+  ref: doc-bb-1953-05-01-goose-afb-file-2555
+  pages: p. 8
+  verification: verified
+- text: 'Intelligence summary note: the second observation, about 0825Z on 2 May, was by an airline pilot and co-pilot who
+    reported two luminous objects about 500 ft off their wing 130 miles from Goose Bay; a separate card (insufficient data
+    for evaluation) records it as reported in association with this case.'
+  origin: source_text
+  ref: doc-bb-1953-05-01-goose-afb-file-2555
+  pages: p. 2, p. 4
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-05-01-goose-afb-file-2555
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: round
+    as_written: round white light
+    origin: source_text
+    ref: doc-bb-1953-05-01-goose-afb-file-2555
+    pages: p. 1
+    verification: verified
+  light:
+  - color: white
+    as_written: white light; tower personnel said purple
+    detail: The pilot noted no change of colour; the preparing officer's comments say he saw only a dull red colour while
+      tower personnel said purple.
+    origin: source_text
+    ref: doc-bb-1953-05-01-goose-afb-file-2555
+    pages: p. 1, p. 3, p. 7
+    verification: verified
+  motion:
+  - term: pacing_reported
+    as_written: orbiting manoeuvre at a high rate of speed
+    detail: F-94 at 24,000 ft heading south; object about 10,000 ft below heading north in a port orbit, keeping 10-15 miles
+      from the aircraft; the pilot could not close.
+    origin: source_text
+    ref: doc-bb-1953-05-01-goose-afb-file-2555
+    pages: p. 1, p. 3-4
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1953-05-01-goose-afb-file-2555
+    pages: p. 1-8
+    verification: verified
