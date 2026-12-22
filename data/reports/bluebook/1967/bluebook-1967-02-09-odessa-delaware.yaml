@@ -2,9 +2,13 @@ id: bluebook-1967-02-09-odessa-delaware
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 47, February 1967 list, entry 29
+  document: doc-bb-1967-02-09-odessa-case-file
+  pages: p. 1-9
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 47, February 1967 list, entry 29
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 406
     item: file 11350
@@ -13,50 +17,195 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-68
     item: file 11350
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 11350 Odessa, Delaware
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images. The description of the event comes from a NICAP sighting summary copied into the Blue
+    Book file; the file holds no Air Force interview or witness questionnaire.
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for February 1967)
-    value: '1967-02-09'
-    precision: day
+    as_written: 9 Feb 67, 10/0145Z (card); approximately 8:45 p.m. on February 9 (NICAP summary)
+    value: 1967-02-09T20:45-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 47, February 1967 list, entry 29
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 1, p. 7
+    verification: verified
+    note: 0145Z on 10 February is 8:45 p.m. Eastern Standard Time on 9 February.
+  duration:
+    as_written: 2 Minutes (card); watched the object for about two minutes (NICAP summary)
+    value: 2 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 1, p. 7
+    verification: verified
+    note: The couple watched the stationary object for about two minutes before the beams swung up and it moved off; the whole
+      episode, with the searches that followed, was longer.
 location:
-  as_written: Odessa, Delaware
+  as_written: US 13, three miles east of Middletown, toward Odessa, Delaware (just south of a canal bridge)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 47, February 1967 list, entry 29).
+  origin: source_text
+  ref: doc-bb-1967-02-09-odessa-case-file
+  note: (Pages p. 7, p. 9.) The object was over trees across the road, east of the car; the NICAP map on p. 9 shows the canal area.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 1, p. 7
+    verification: verified
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 9 February 1967 at Odessa, Delaware, Blue Book file
-  11350. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 1, p. 7
+    verification: verified
+  shape:
+  - term: disc
+    as_written: large and Saturn-shaped; about 50 ft across, 20 ft at the thickest point
+    detail: Dark ("gray" to the woman, "charcoal" to the man), smooth surface, with a boxy structure like a gondola below, a
+      row of windows with soft light and three red lights on the bottom near the centre.
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 7
+    verification: verified
+  light:
+  - color: green
+    as_written: light on the left was green, the one on the right red (first seen)
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 7
+    verification: verified
+  - color: red
+    as_written: three red lights on the bottom; one flickering red light later
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 7, p. 8
+    verification: verified
+  - color: white
+    as_written: two bright white lights; later two parallel searchlight-like beams shining straight down into the trees
+    detail: The beams swung up through about 135 degrees to a 45-degree angle, in unison, with no noise and no change of colour.
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 7, p. 8
+    verification: verified
+  - behavior: beam
+    as_written: two parallel beams
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 7, p. 8
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: sitting motionless in the air over the trees across the road, 70 to 80 feet up
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 1, p. 7
+    verification: verified
+  - term: slow_steady
+    as_written: very slow, equal to a person moving at a brisk walk; near the treetops, heading north
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 8
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: suddenly disappeared - literally, instantly
+    detail: After about 200-300 ft of travel; a flickering red light was seen again later and moved off into the distance.
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: still and silent while hovering
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 7
+    verification: verified
+  - term: hum
+    as_written: wild hum or buzz comparable to an electric motor, as it began to move
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 8
+    verification: verified
+  size:
+    as_written: 50 feet in diameter, 20 feet at the thickest point
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 7
+    verification: verified
+    note: The driver's estimate, judged against nearby telephone poles; about 200 ft from the car.
+  altitude:
+    as_written: 70 to 80 feet, or two telephone poles
+    value: 70-80 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1967-02-09-odessa-case-file
+    pages: p. 7
+    verification: verified
+details:
+- text: The record card is marked UNIDENTIFIED with "see case file" as its summary; it lists two witnesses, one object, two minutes,
+    ground-visual, course "E (motionless)".
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1967-02-09-odessa-case-file
+  pages: p. 1
+  verification: verified
+- text: 'An astronomer-consultant''s comment (typed on p. 2, hand copy on p. 3): "Unidentified: but based entirely on a NICAP
+    report. On the basis of the information given, no identification seems possible. Too bad that a competent AF investigation
+    was not made."'
+  origin: source_text
+  ref: doc-bb-1967-02-09-odessa-case-file
+  pages: p. 2, p. 3
+  verification: verified
+- text: A memo page dated 4 June (year faint) to the Blue Book chief says the Dover Air Force Base delayed some five months in investigating,
+    so all the consultant had was the NICAP report, and that the sighting is obviously unidentified on that report; his evaluation
+    awaited a copy of the Air Force investigation.
+  origin: source_text
+  ref: doc-bb-1967-02-09-odessa-case-file
+  pages: p. 4
+  verification: verified
+- text: 'The Dover AFB intelligence letter of 5 June 1967 says that, owing to a breakdown in communications and no clear line
+    of authority for investigating UFO sightings, an investigator was not dispatched until 1 June 1967, and so the NICAP summary
+    was forwarded without further questioning of the witnesses. A one-line statement says the report was never formally investigated
+    by Dover AFB and that, with the meagre information available, the case is considered unidentified.'
+  origin: source_text
+  ref: doc-bb-1967-02-09-odessa-case-file
+  pages: p. 5, p. 6
+  verification: verified
+- text: The couple stopped on the shoulder with radio and motor off, then made several U-turns to search the field and wood; they
+    found no trace by flashlight. The NICAP summary says they telephoned NICAP at 9:58 p.m. (no answer), the FAA, an Army office
+    and a Wilmington newspaper, and then Dover AFB, where an airman first class took the report; the page's last lines are
+    unreadable. Weather was cold and clear with a gray overcast and snow on the ground.
+  origin: source_text
+  ref: doc-bb-1967-02-09-odessa-case-file
+  pages: p. 7, p. 8
+  verification: verified
+summary: 'At about 8:45 p.m. on 9 February 1967 a couple driving south on US 13 east of Middletown, Delaware, saw a green and
+  a red light, then two white lights, and pulled over to find a large dark Saturn-shaped object, about 50 ft across, hanging
+  motionless 70-80 ft over trees about 200 ft away, with two downward beams, a row of lit windows and three red lights beneath.
+  After about two minutes the beams swung upward, the object moved slowly north with a hum, and it disappeared instantly.
+  The file holds the NICAP summary, no Air Force questioning of the witnesses (Dover AFB did not send an investigator until
+  June), and a record card marked Unidentified.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The NICAP summary names the couple and a relative's friend; they are private persons and the names are left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Civilian.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 47, February 1967 list, entry 29
-  verification: verified_ocr
-  as_written: Civilian
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

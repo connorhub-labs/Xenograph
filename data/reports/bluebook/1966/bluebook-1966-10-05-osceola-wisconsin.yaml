@@ -2,9 +2,13 @@ id: bluebook-1966-10-05-osceola-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 34, October 1966 list, entry 17
+  document: doc-bb-1966-10-05-osceola-file-10996
+  pages: p. 1-16
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 34, October 1966 list, entry 17
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 393
     item: file 10996
@@ -13,58 +17,177 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-66
     item: file 10996
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10996 Osceola, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Form 164 with narrative, air-division message, two letters).
+category: aerial
 observed:
   start:
-    as_written: 5 (under the heading for October 1966)
-    value: '1966-10-05'
-    precision: day
+    as_written: 5 Oct 66, 11:35 P.M., Central, Daylight Saving (witness form); 6/0435Z (record card)
+    value: 1966-10-05T23:35-05:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 34, October 1966 list, entry 17
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 1, p. 2, p. 10
+    verification: verified
+    note: The card's time group 6/0435Z and the message's 06/0435 Oct 66 agree with 11:35 p.m. Central Daylight Time on 5 October.
+  duration:
+    as_written: 20 minutes (witness form); ten minutes (message)
+    value: 10-20 min
+    precision: range
+    status: conflicting
+    origin: source_text
+    candidates:
+    - value: 20 min
+      origin: source_text
+      ref: doc-bb-1966-10-05-osceola-file-10996
+      pages: p. 1, p. 2
+      verification: verified
+    - value: 10 min
+      origin: source_text
+      ref: doc-bb-1966-10-05-osceola-file-10996
+      pages: p. 10
+      verification: verified
+    note: The record card and the witness give 20 minutes; the air-division message gives ten minutes. In the witness's narrative
+      the object was stationary for about ten minutes before it departed.
 location:
-  as_written: Osceola, Wisconsin
+  as_written: 1.5 miles south of Osceola, Wisconsin (message); Osceola, Wis. (form)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 34, October 1966 list, entry 17).
+  origin: source_text
+  ref: doc-bb-1966-10-05-osceola-file-10996
+  note: Pages p. 2, p. 10, p. 11. The message gives a position near 45 deg 18 min N, 92 deg 42 min W. The witnesses were driving home and watched from the
+    car, then from the house.
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
+    value: 3
     precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 34, October 1966 list, entry 17
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 8, p. 11
+    verification: verified
+    note: The card gives one object and stamps the case multiple. The form (a woman, 25) lists others with her; the message lists
+      three civilians, ages 24, 65 and 60, the older two being parents who saw it only after the younger witnesses reached home.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 October 1966 at Osceola, Wisconsin, Blue Book file
-  10996. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 1, p. 9
+    verification: verified
+  shape:
+  - term: round
+    as_written: round with the naked eye; flatter on the bottom through field glasses; "dome" in the message
+    detail: Message description of the object is a dome, size of a basketball at arm's length. The form's sketch shows a circle
+      with the naked eye and a dome-like outline through field glasses.
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 4, p. 7, p. 9
+    verification: verified
+  light:
+  - color: orange
+    as_written: orange; "very small bright orange moon" when stationary
+    detail: Orange and white, changing, per the message; white as it passed through the northern sky, then orange again.
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 3, p. 7, p. 9
+    verification: verified
+  - behavior: color_change
+    as_written: looked white on the right side, then seemed to go back to the original orange
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 7
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: stationary about 10 minutes
+    detail: First seen in the north-east, stationary; message adds it stopped and hovered several times.
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 7, p. 10
+    verification: verified
+  - term: rapid_departure
+    as_written: suddenly took off very fast and moved to the WNW
+    detail: The record card says it sped up and moved toward the western sky; it appeared to travel away from the observers,
+      getting smaller.
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 1, p. 7
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 4
+    verification: verified
+  size:
+    as_written: about 1/2 of the match head; basketball at arm's length (message)
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-10-05-osceola-file-10996
+    pages: p. 4, p. 9
+    verification: verified
+    note: The two size statements are on different scales and are not reconciled in the file.
+details:
+- text: The witness put the object at about 10 or 15 miles away.
+  as_written: ABOUT 10 OR 15 miles
+  origin: source_text
+  ref: doc-bb-1966-10-05-osceola-file-10996
+  pages: p. 6
+  verification: verified
+- text: The record card is marked Unidentified, with a hand note that the observer said the object passed between her and trees,
+    and the card text says the moon could have been responsible for the initial observation (moon at azimuth about 70 degrees,
+    elevation about 23 degrees, as noted on the form) but could not account for the final observation.
+  as_written: Unidentified
+  origin: source_text
+  ref: doc-bb-1966-10-05-osceola-file-10996
+  pages: p. 1, p. 2
+  verification: verified
+- text: The witness watched first from a car, then reached home, ran for field glasses, and looked at the object through them;
+    her parents saw it only after she and a friend arrived home and drew their attention to it. A reader's margin note asks
+    whether anyone saw it move while they were standing still.
+  origin: source_text
+  ref: doc-bb-1966-10-05-osceola-file-10996
+  pages: p. 7
+  verification: verified
+- text: The air-division message says some military personnel of the Osceola Air Force Station claimed to have seen a bright
+    object that night; the preparing intelligence officer reports no data on power lines near the sighting.
+  origin: source_text
+  ref: doc-bb-1966-10-05-osceola-file-10996
+  pages: p. 12
+  verification: verified
+- text: Weather as given in the message - clear, moon and stars visible, with a nine-degree inversion from the surface to 2,500
+    feet; sky-cover figure given as nine (read, not certain).
+  origin: source_text
+  ref: doc-bb-1966-10-05-osceola-file-10996
+  pages: p. 11, p. 12
+  verification: verified
+- text: Foreign Technology Division letters of 7 October 1966 (Major H. Quintanilla Jr.) ask the household to complete Form 164;
+    a hand reply says the parents did not see the object until she returned home, so their answers would be the same as hers.
+  origin: source_text
+  ref: doc-bb-1966-10-05-osceola-file-10996
+  pages: p. 13, p. 15, p. 16
+  verification: verified
+summary: 'About 11:35 p.m. Central Daylight Time on 5 October 1966, a young woman driving near Osceola, Wisconsin, reported
+  one orange object, low in the north-east, stationary for about ten minutes, which then moved fast toward the west-north-west.
+  It looked like a small bright orange moon, turned white in the north, then orange again; through field glasses it looked
+  round on top and flatter on the bottom. No sound. Her parents saw it later from the house. The record card is marked Unidentified
+  and notes that the moon could account for the first part of the sighting only.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The form, message and letters name a private witness, her parents and a friend; all names are left out (blacked out on
+    the copy). One name on the handwritten narrative is not repeated.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 34, October 1966 list, entry 17
-  verification: verified_ocr
-  as_written: Multiple
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
