@@ -2,9 +2,13 @@ id: bluebook-1961-07-07-copemish-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 46, July 1961 list, entry 15
+  document: doc-bb-1961-07-07-copemish-file-7491
+  pages: p. 1-10
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 46, July 1961 list, entry 15
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 253
     item: file 7491
@@ -13,50 +17,186 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-42
     item: file 7491
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file 7491); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7491 Copemish, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, analysis sheet, a message of 8 July 1961 with the first report, a
+    message of 12 July 1961 with additional information from four young people near Beulah, and a memo on radiosonde charts).
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for July 1961)
-    value: '1961-07-07'
-    precision: day
+    as_written: 7 Jul 61, local 2300 (GMT 080400Z)
+    value: 1961-07-07T23:00-05:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 46, July 1961 list, entry 15
-    verification: verified_ocr
+    pages: p. 1, p. 3, p. 5
+    note: The card and analysis sheet give 2300 local and 0400 GMT on 8 July, which agree with a zone five hours behind GMT.
+      The 12 July message puts the Beulah group's first sighting at about 0400Z and their later observations at 0415Z, 0445Z,
+      0520Z, 0600Z and 0700Z.
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
+  duration:
+    status: conflicting
+    as_written: 1 hr (card) / two hours (analysis sheet)
+    candidates:
+    - value: 1 hr
+      origin: source_text
+      ref: doc-bb-1961-07-07-copemish-file-7491
+      pages: p. 1
+      verification: verified
+      note: Card, length of observation.
+    - value: 2 hr, intermittent
+      origin: source_text
+      ref: doc-bb-1961-07-07-copemish-file-7491
+      pages: p. 3
+      verification: verified
+      note: Analysis sheet, lights observed intermittently over a period of two hours.
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
 location:
-  as_written: Copemish, Michigan
+  as_written: 5 mi NW of Copemish, Michigan (waitress's sighting); about 5 mi east of Beulah, Michigan, and Zimmerman Road
+    about 3 mi north-west of it (second group)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 46, July 1961 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1961-07-07-copemish-file-7491
+  note: Card p. 1 and message p. 5 for the first report; message p. 7-8 for the second.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 5
+    precision: lower_bound
+    status: known
+    pages: p. 5, p. 7-9
+    note: The 8 July message gives one observer, a waitress of Copemish (reliability unknown). The 12 July message adds four
+      young people near Beulah (a projectionist aged 17 and a companion, a fruit farmer aged 17 and a plumber aged 20), and
+      says two parents also went to Zimmerman Road and the beacon was present. The file does not say how the two reports are
+      connected; the card and analysis sheet treat them as one case. Names are not recorded here.
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 7 July 1961 at Copemish, Michigan, Blue Book file 7491.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 2300 local on 7 July 1961 a waitress at Copemish, Michigan, saw a round object like a basketball, bluish
+  to red, that after about 45 minutes split into four baseball-sized objects; they stayed in close formation, moved very slowly
+  and dropped out of sight behind the tree tops over a period the card gives as an hour and the analysis sheet as two hours.
+  A second message adds four young people near Beulah, Michigan, who describe a bluish white light, a glow like a full moon
+  with a rotating beacon, and red and white objects that approached their car. No sound. The analysis sheet carries the case
+  as unidentified and says a private helicopter is possible.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The messages name the observers, including young people aged 17 and 20, and a non-commissioned officer; the names
+    are not recorded here, and no minor is named.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 46, July 1961 list, entry 15
-  verification: verified_ocr
+- text: The 12 July message (from the commander of the radar squadron at Empire Air Force Station) says the four young people
+    returned to the first place about 15 minutes after the sighting. The glow was behind a nearby house, like a full moon,
+    brightening and fading, and they saw a faint rotating "beacon" inside it. At Zimmerman Road a red object the size of a
+    grapefruit came from the woods about 2 ft off the ground, moving smoothly at about bicycle speed; a white object appeared
+    about 3 ft from it, they merged and split, and the red one vanished. Four objects, two red and two white, then appeared
+    behind the car, one of each colour on each side of the road, coming toward the back of it at about the level of their
+    seats. They became very frightened and left. The beacon was seen again on the way, and with two parents on a later return
+    to Zimmerman Road the beacon was present but the red and white objects were not. The three boys went back at about 0700Z
+    and saw nothing.
+  pages: p. 8, p. 9
+  origin: source_text
+  ref: doc-bb-1961-07-07-copemish-file-7491
+  verification: verified
+- text: The 8 July message records no on-the-spot investigation by the squadron's operations non-commissioned officer; attempts
+    to contact the witness failed, Strategic Air Command had no flights in the vicinity, and no local military or commercial
+    flights were noted. Sky clear, high thin scattered cloud, visibility 15 miles plus. The 12 July message adds that the
+    Coast Guard at Traverse City had no air-sea rescue mission in the area, that the witnesses appeared sincere, and that
+    no tentative identification could be made.
+  pages: p. 6, p. 9
+  origin: source_text
+  ref: doc-bb-1961-07-07-copemish-file-7491
+  verification: verified
+- text: The analysis sheet (source reliability "unknown") says no known aircraft operated in the area, the lights were seen
+    intermittently over two hours, and that it is possible they were on a private helicopter, but that the report will be
+    carried as "Unidentified" until further information allows a valid conclusion. The card repeats this wording; its Other
+    box is not fully legible.
+  as_written: Unidentified
+  pages: p. 1, p. 3
+  origin: source_text
+  ref: doc-bb-1961-07-07-copemish-file-7491
+  verification: verified
+- text: Two copies of an August 1961 memo (p. 2, p. 10; faint) from a weather data office to the Foreign Technology Division
+    enclose radiosonde charts for 1-5 August 1961 for Flint, Michigan, and Pittsburgh. The file does not say why.
+  pages: p. 2, p. 10
+  origin: source_text
+  ref: doc-bb-1961-07-07-copemish-file-7491
+  verification: verified
+features:
+  object_count:
+    value: 4
+    status: known
+    pages: p. 1, p. 4
+    note: One object that split into four (card, waitress's report); the Beulah group describes a red and a white object,
+      then four objects, two red and two white.
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
+  shape:
+  - term: round
+    as_written: ROUND
+    detail: First appeared as a basketball in shape and size; about 45 minutes later it split into four objects about the
+      size of baseballs. The Beulah group describes a glow like a full moon and objects the size of a grapefruit.
+    pages: p. 1, p. 4, p. 8
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
+  light:
+  - color: blue
+    as_written: BLUISH TO RED
+    detail: Card and message A3. The Beulah group describes a bluish white light overhead, a glow like a full moon, a faint
+      rotating beacon inside the glow, and red and white objects.
+    pages: p. 1, p. 4, p. 7, p. 8
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
+  - color: red
+    as_written: BLUISH TO RED
+    pages: p. 1, p. 4
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: MOVING VERY SLOWLY
+    detail: The waitress's report has the objects staying in close formation, moving very slowly, appearing very high and
+      then coming down low behind tree-top level and fading out; first seen about 45 degrees up at azimuth 330 and last at
+      about 10 degrees at 270. The card says it disappeared gradually to the west.
+    pages: p. 1, p. 4, p. 5
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
+  - term: descending
+    as_written: COME DOWN LOW BEHIND TREE TOP LEVEL
+    detail: The Beulah group describes a light that moved south-east to north-west at about jet speed, stopped, came down
+      to tree-top level, rose to about 20 degrees, and came down again, followed by a bright glow behind the trees.
+    pages: p. 5, p. 7
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NO SOUND OF ANY TYPE AT ANY TIME
+    pages: p. 9
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified
+  size:
+    as_written: basketball, then baseballs; grapefruit (red object)
+    value: apparent sizes as the observers compared them
+    status: known
+    pages: p. 4, p. 8
+    origin: source_text
+    ref: doc-bb-1961-07-07-copemish-file-7491
+    verification: verified

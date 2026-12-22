@@ -2,9 +2,13 @@ id: bluebook-1961-05-22-tyndall-afb-florida
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 43, May 1961 list, entry 15
+  document: doc-bb-1961-05-22-tyndall-afb-file-7417
+  pages: p. 80-84
   also:
+  - ref: doc-usaf-bb-case-listing-1959-1965
+    pages: PDF p. 43, May 1961 list, entry 15
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 250
     item: file 7417
@@ -13,50 +17,130 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-42
     item: file 7417
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file 7417); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 7417 Tyndall AFB, Florida
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, covering letter, the two-page base report and a sketch map). The case
+    sits at the end of an 85-page film item that otherwise holds the 20 May 1961 Tyndall case.
+category: aerial
 observed:
   start:
-    as_written: 22 (under the heading for May 1961)
-    value: '1961-05-22'
-    precision: day
+    as_written: 22 May 61, 1630 local; around 4:30 PM
+    value: 1961-05-22T16:30
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 43, May 1961 list, entry 15
-    verification: verified_ocr
+    pages: p. 80, p. 82, p. 83
+    note: Local time as given; no time zone is stated. The card's GMT figure is too faint to read with confidence.
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
+  duration:
+    as_written: 15 min
+    value: 15 min
+    precision: approx_minute
+    status: known
+    pages: p. 80, p. 82, p. 83
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
 location:
-  as_written: Tyndall AFB, Florida
+  as_written: Tyndall AFB, Florida (seen from base housing near the Capehart area)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 43, May 1961 list, entry 15).
+  origin: source_text
+  ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+  note: Card p. 80; the sketch map (p. 84) places the observers in base housing at the western end of the base and gives the
+    direction of the object as 120 degrees. The street address is blacked out.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    pages: p. 82, p. 83
+    note: Two neighbours, both housewives, sitting on a back patio in base housing. Names are blacked out and not recorded.
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 22 May 1961 at Tyndall AFB, Florida, Blue Book file
-  7417. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 1630 local on 22 May 1961 two neighbours on a back patio in base housing at Tyndall AFB, Florida, watched
+  one silver, disc-shaped object about the size of a volleyball for about 15 minutes. It seemed to sit still in the sky to
+  the south-east, at about 35 degrees elevation, while revolving in place, made no sound, and disappeared all at once. The
+  card says the description could fit a helicopter or a mirage but that, without substantiating evidence, the case is classed
+  as "Unidentified".
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observers' names and address are blacked out on the copy (one surname is also on the sketch); both are private
+    persons and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer & a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 43, May 1961 list, entry 15
-  verification: verified_ocr
+- text: The report (prepared by the base's assistant UFO officer, a master sergeant) gives no tail, trail or exhaust, daylight,
+    ceiling 10,000 ft, visibility 10 miles, wind from the south or south-west, and ground-visual observation. The covering
+    letter of 26 May 1961 sends two reports and sketches to the Air Technical Intelligence Center.
+  pages: p. 81-83
+  origin: source_text
+  ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+  verification: verified
+- text: The record card comments that, from the witnesses' description, the object could possibly be either a helicopter or
+    a mirage; however, because there is no substantiating evidence, the case is classed as "Unidentified". "UNIDENTIFIED"
+    is handwritten in the Other box.
+  as_written: Unidentified
+  pages: p. 80
+  origin: source_text
+  ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+  verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    pages: p. 80, p. 82
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
+  shape:
+  - term: disc
+    as_written: Disc
+    detail: Size of a volley ball; one observer said it seemed to sit still in one spot while the object itself was revolving.
+    pages: p. 80, p. 82
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver
+    detail: The account says it was a bright object on which the sun reflected.
+    pages: p. 80, p. 82
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: Stationary and revolving in place
+    detail: In sight about 15 minutes at about 35 degrees elevation toward the south-east (the report page gives the first
+      angle as "3.5", apparently 35), then disappeared all at once. The observer said it did not seem far off, nor very large,
+      and lay toward the base from them.
+    pages: p. 80, p. 82, p. 83
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Sound - None
+    pages: p. 82
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
+  size:
+    as_written: volley ball
+    value: apparent size, a volleyball
+    status: known
+    pages: p. 80, p. 82
+    note: An apparent size as judged by the observers.
+    origin: source_text
+    ref: doc-bb-1961-05-22-tyndall-afb-file-7417
+    verification: verified
