@@ -2,9 +2,13 @@ id: bluebook-1966-09-09-franklin-springs-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 31, September 1966 list, entry 32
+  document: doc-bb-1966-09-09-franklin-springs-file-10942
+  pages: scans n000-n014
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 31, September 1966 list, entry 32
+    note: Blue Book case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 390
     item: file 10942
@@ -13,50 +17,183 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-65
     item: file 10942
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10942 Franklin Springs, New York
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, the witness's narrative, FAA reply, Goodyear note); some pages read in part.
+category: aerial
 observed:
   start:
-    as_written: 9 (under the heading for September 1966)
-    value: '1966-09-09'
-    precision: day
+    as_written: "between 9 and 10 P.M. of Friday evening (card: 9 Sept 66, 10/0100Z)"
+    value: 1966-09-09T21:30-04:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 31, September 1966 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000, n013
+    verification: verified
+    note: The narrative says between 9 and 10 p.m. The card's 0100Z on 10 September is 9:00 p.m. Eastern Daylight Time. The midpoint is used with a wide precision.
+  duration:
+    as_written: 30 Minutes (card); covering letter says over 15 minutes
+    value: 30 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000, n002
+    verification: verified
+    note: The witness's covering letter says it moved around the sky for over 15 minutes before it dropped toward a wooded
+      area; the card gives 30 minutes.
 location:
-  as_written: Franklin Springs, New York
+  as_written: Franklin Springs, New York (Oneida County), seen from a road with the witness driving south
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 31, September 1966 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1966-09-09-franklin-springs-file-10942
+  note: The form names a hill location near Franklin Springs (words hard to read). The witness lived at North Brookfield,
+    New York. Exact road not recorded here.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000, n013
+    verification: verified
+    note: The witness had his dog with him; he says he has told no one locally except by letter to Washington.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 9 September 1966 at Franklin Springs, New York, Blue
-  Book file 10942. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000
+    verification: verified
+  shape:
+  - term: oval
+    as_written: like a large army tank (card); drawing shows a rounded body with a dome
+    detail: 'The witness''s sketch shows a long rounded body with a smaller dome on top, marked with coloured lights
+      along the bottom edge: yellow at the top, blue-green lights, red lights, green lights, black bottom. He said it looked
+      solid, he could not see through it, and he compared it with a very large army tank.'
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000, n002, n010, n011
+    verification: verified
+  light:
+  - color: red
+    as_written: red lights
+    detail: Lights all around the object in several colours (yellow, blue, green, red, purple-glowing); the sketch is labelled
+      "glowing purple flashing lite" at the top.
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000, n002, n010
+    verification: verified
+  - color: green
+    as_written: green lites
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n002, n010
+    verification: verified
+  - color: blue_green
+    as_written: blue-green lights
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n002
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: moved around in the sky for over 15 minutes
+    detail: First seen to the west, flashing; it came closer at about the speed of a plane, then slowed almost to motionless
+      for a few moments (said to be about 400 to 500 ft up, at one time directly overhead), then turned south, south-west
+      and south again and dropped out of sight behind trees.
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n002, n013, n014
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: disappeared into a wooded area behind trees and did not appear again
+    detail: The witness waited a while and then drove home; he did not see it again.
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000, n014
+    verification: verified
+  sound:
+  - term: hum
+    as_written: a very low humming sound
+    detail: No other sound; no after-sound as from a plane once it passed.
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000, n013
+    verification: verified
+  size:
+    as_written: larger than one of our army tanks
+    value: described as larger than an army tank
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n000, n011
+    verification: verified
+    note: A comparison, not a measurement.
+  altitude:
+    as_written: about 4 or 500 feet in the air
+    value: 400-500 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-09-09-franklin-springs-file-10942
+    pages: n014
+    verification: verified
+    note: The witness's estimate for when it was nearly overhead.
+details:
+- text: The witness was driving south with his dog, stopped by the road for the dog, and saw flashing lights to the west out
+    of the corner of his right eye; at first he took it for a plane, but there were too many lights and colours. He said he
+    had not told anyone locally.
+  origin: source_text
+  ref: doc-bb-1966-09-09-franklin-springs-file-10942
+  pages: n013, n014
+  verification: verified
+- text: 'The record card says the initial evaluation of a possible plane with some advertising gimmick seemed reasonable
+    but the local airport knew of no such plane in the area, and that without more data the case is carried as unidentified.
+    Photos No; physical evidence No.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1966-09-09-franklin-springs-file-10942
+  pages: n000
+  verification: verified
+- text: 'Follow-up on advertising plane: Blue Book wrote to the Federal Aviation Agency at Oneida County Airport (Utica)
+    on 15 October 1966; the Griffiss/Utica tower replied on 19 October that it had no record of any UFO report on 9 September
+    1966 or of any plane with a special advertising gimmick operating from the Utica area.'
+  origin: source_text
+  ref: doc-bb-1966-09-09-franklin-springs-file-10942
+  pages: n005, n006
+  verification: verified
+- text: 'A note dated early October 1966 (day hard to read) says the Goodyear company, Akron, said its blimp was in the Louisville, Kentucky, area
+    on 9 September 1966 and so could not account for the sighting; the blimp''s lighted sign is 100 ft by 14 ft and is made
+    up of four lights.'
+  origin: source_text
+  ref: doc-bb-1966-09-09-franklin-springs-file-10942
+  pages: n004
+  verification: verified
+- text: The first Air Force reply to the witness (21 September 1966) thanks him and sends the standard questionnaire. The
+    witness's letter says he mailed a description and drawing to Washington earlier.
+  origin: source_text
+  ref: doc-bb-1966-09-09-franklin-springs-file-10942
+  pages: n001, n002
+  verification: verified
+summary: Between 9 and 10 p.m. on 9 September 1966 a man driving south near Franklin Springs, New York, stopped for his dog
+  and saw flashing coloured lights to the west that came nearer at the pace of a plane, hung almost motionless at a few hundred
+  feet and then dropped behind trees to the south. He described a solid object larger than an army tank, ringed with yellow,
+  blue-green, red and green lights, with a very low hum, seen for 15-30 minutes. Blue Book looked at an advertising-plane
+  idea (FAA tower and Goodyear blimp enquiries) and carried it as Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person; his name, address and age are blacked out or left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 31, September 1966 list, entry 32
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22

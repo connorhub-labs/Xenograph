@@ -2,9 +2,13 @@ id: bluebook-1966-08-19-donnybrook-north-dakota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 29, August 1966 list, entry 29
+  document: doc-bb-1966-08-19-donnybrook-file-10872
+  pages: scans n000-n035 (36-page copy)
   also:
+  - ref: doc-usaf-bb-case-listing-1966-1969
+    pages: PDF p. 29, August 1966 list, entry 29
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 388
     item: file 10872
@@ -13,50 +17,165 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-65
     item: file 10872
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copies.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 10872 Donnybrook, North Dakota
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, Minot AFB report with weather and the base operations officer's comments,
+    witness drawing, a 31 August note, handwritten notes in part). The photograph pages were looked at, not described one
+    by one.
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for August 1966)
-    value: '1966-08-19'
-    precision: day
+    as_written: 19/2250Z Aug 1966 (annotated "5 PM local")
+    value: 1966-08-19T17:00-05:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 29, August 1966 list, entry 29
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000, n032
+    verification: verified
+    note: 2250Z is 1650 CST; the forecaster's weather request gives 1650 CST. A handwritten "5 PM local" sits beside the Zulu time. Central Daylight Time (UTC-5) is assumed for the offset.
+  duration:
+    as_written: Five (5) Minutes
+    value: 5 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000, n032
+    verification: verified
 location:
-  as_written: Donnybrook, North Dakota
+  as_written: One (1) mile north of Donnybrook, NDak, on U.S. Highway 52
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 29, August 1966 list, entry 29).
+  origin: source_text
+  ref: doc-bb-1966-08-19-donnybrook-file-10872
+  note: Report para. e (n032). The record card gives Donnybrook, North Dakota (1 witness).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000, n031
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 19 August 1966 at Donnybrook, North Dakota, Blue Book
-  file 10872. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000, n031
+    verification: verified
+  shape:
+  - term: dome_on_flat_base
+    as_written: Round disc (with dome top)
+    detail: Drawn by the witness as a flat disc with a dome, about 30 ft across and 15 ft high; seen tilted, with a large
+      dark centre spot (smoked-glass look) and three smaller spots around it in a triangle, 1 to 1.5 ft each.
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000, n002, n031
+    verification: verified
+  light:
+  - color: silver
+    as_written: White, silvery, aluminum color
+    detail: Bright flashes in the clouds were seen first.
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000, n031
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: hovered over a reservoir, flattened out
+    detail: Crossed the valley from the south-east and hovered over a reservoir. The handwritten notes (partly legible) give
+      20-30 ft above the water and a falling-leaf motion on the way down.
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000, n003
+    verification: verified
+  - term: landing_reported
+    as_written: appeared to land in a small field
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000
+    verification: verified
+  - term: rapid_departure
+    as_written: disappeared into the clouds very rapidly
+    detail: Left at about 45 degrees into the clouds.
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n000, n031, n032
+    verification: verified
+  sound:
+  - term: other
+    as_written: rushing air sound
+    detail: Heard when the object departed.
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n031
+    verification: verified
+  size:
+    as_written: Approximately 30 ft in diameter and 15 ft high
+    value: about 30 ft across, 15 ft high
+    status: known
+    origin: source_text
+    ref: doc-bb-1966-08-19-donnybrook-file-10872
+    pages: n031
+    verification: verified
+    note: The witness's estimate, with his drawing (n002).
+details:
+- text: The report says static blocked out the witness's radio contact with his office as the object came close, and cleared
+    as it departed. Handwritten notes say the radio was blanked out completely.
+  origin: source_text
+  ref: doc-bb-1966-08-19-donnybrook-file-10872
+  pages: n004, n031
+  verification: verified
+- text: The witness worked for the U.S. Border Patrol and was in a car; he had taken two prisoners to Canada that day (handwritten
+    notes). Name and address are blacked out on the copy and are not recorded here.
+  origin: source_text
+  ref: doc-bb-1966-08-19-donnybrook-file-10872
+  pages: n003, n032
+  verification: verified
+- text: 'The record card says no radar returns and no information to place a known object in the area. A note of 31 August
+    1966 says a conversation with the base operations officer confirmed no radar returns and called the witness very stable.'
+  origin: source_text
+  ref: doc-bb-1966-08-19-donnybrook-file-10872
+  pages: n000, n003
+  verification: verified
+- text: 'On 23 August the base operations officer interviewed the witness and looked at the site. He found two sets of three
+    depressions in a triangle (spacing about 9.5 to 12.5 ft) and about ten displaced rocks in a swath down the hillside; he
+    wrote that grouse, coyotes and badgers make similar marks and that the evidence was probably due to wildlife, while the
+    witness''s observations "cannot be discounted". About twenty-four photographs are in the file.'
+  origin: source_text
+  ref: doc-bb-1966-08-19-donnybrook-file-10872
+  pages: n033
+  verification: verified
+- text: Weather as given on the report - cloudy and windy with small patches of blue sky, 10/10 cloud, visibility over 15
+    miles, no air traffic or balloon releases noted, no interception.
+  origin: source_text
+  ref: doc-bb-1966-08-19-donnybrook-file-10872
+  pages: n032, n033
+  verification: verified
+- text: The record card is marked "UNIDENTIFIED" with handwritten initials.
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1966-08-19-donnybrook-file-10872
+  pages: n000
+  verification: verified
+summary: At about 5 p.m. local (2250Z) on 19 August 1966 a Border Patrol employee driving about a mile north of Donnybrook,
+  North Dakota, saw bright flashes in cloud and then one white-silvery disc with a dome, about 30 ft across, cross a valley
+  from the south-east, hover over a reservoir, appear to settle in a small field and leave steeply into cloud with a rushing
+  air sound after about 5 minutes. His radio was blocked by static while it was close. No radar returns. Minot AFB examined
+  the site on 23 August (depressions, displaced rocks). Blue Book record card conclusion Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person; the copy blacks out most names, and his name is left out here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-22'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1966-1969
-  pages: PDF p. 29, August 1966 list, entry 29
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
