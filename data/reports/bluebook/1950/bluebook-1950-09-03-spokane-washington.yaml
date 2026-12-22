@@ -2,9 +2,13 @@ id: bluebook-1950-09-03-spokane-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 28, September 1950 list, entry 5
+  document: doc-bb-1950-09-03-spokane-case-file
+  pages: p. 1-10
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 28, September 1950 list, entry 5
+    note: Blue Book's case listing; the evaluation there is Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 38
     item: file 797
@@ -13,50 +17,170 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 797
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copy (1950-09-9616291-Spokane-Washington).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 797 Spokane, Washington
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; see the case-file document for what each page holds.
+category: aerial
 observed:
   start:
-    as_written: 3 (under the heading for September 1950)
-    value: '1950-09-03'
-    precision: day
+    as_written: Monday 3 Sep 1400 hrs; card 03/2200Z
+    value: 1950-09-03T14:00-08:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 28, September 1950 list, entry 5
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 1, p. 4
+    verification: verified
+    note: The afternoon sighting by a major at his home. The card's 2200Z fits 1400 Pacific Standard Time. The report calls
+      3 September a Monday; it was a Sunday on the calendar, so the weekday or date on the typed page may be off (the page
+      is as read).
+  duration:
+    as_written: About 5 Minutes
+    value: about 5 min
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 1, p. 4
+    verification: verified
+    note: The report says the objects orbited about five minutes before leaving.
 location:
-  as_written: Spokane, Washington
+  as_written: extreme corner of Spokane, Washington (back yard of the major's home), moving toward Fairchild AFB
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-09 (PDF p. 28, September 1950 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1950-09-03-spokane-case-file
+  note: p. 1, p. 4 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 2, p. 4
+    verification: verified
+    note: The major, his wife (who saw one object leaving) and a neighbour (who saw the third object climb away); the evening
+      sightings in the same report involve two other observers.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 3 September 1950 at Spokane, Washington, Blue Book file
-  797. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+features:
+  object_count:
+    as_written: Three
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  shape:
+  - term: disc
+    as_written: rather flat, pancake-shaped
+    detail: Estimated 20 to 30 ft across and 2 to 6 ft deep, seen with a 6x23 monocular.
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 2
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: highly erratically ... one moving up while another down and third sideways
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  - term: hovering
+    as_written: could hang motionless except for quiver
+    detail: Constantly quivering and oscillating, with abrupt changes of direction and speed.
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 2
+    verification: verified
+  - term: tumbling
+    as_written: extra-large pieces of cardboard or wrapping paper tumbling in an oversize dust devil
+    detail: The major's first impression; continued watching suggested to him they were held aloft by something other than
+      air currents.
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 1, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sounds
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 2
+    verification: verified
+  size:
+    as_written: 20 to 30 ft across, 2 to 6 ft deep
+    value: about 20-30 ft across (estimate)
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 2
+    verification: verified
+    note: Apparent size as estimated by the observer.
+  altitude:
+    as_written: about 2000 feet above terrain
+    value: about 2,000 ft above the ground
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1950-09-03-spokane-case-file
+    pages: p. 4
+    verification: verified
+details:
+- text: The card gives the source as military, type Ground-Visual, course NW, photographs no, physical evidence no, and the
+    conclusion UNIDENTIFIED. It says the observation was through a monocular (6x23) and that the three objects acted independently.
+  origin: source_text
+  ref: doc-bb-1950-09-03-spokane-case-file
+  pages: p. 1, p. 9
+  verification: verified
+- text: The report says the objects appeared from the north-west 'as though following the course of the Spokane River', orbited
+    at the north-west corner of the city about five minutes and then went south-west almost directly toward Fairchild AFB;
+    they were khaki tan to the eye and metallic bronze through the monocular; no dust, debris, trail, smoke or flame; sky
+    clear and visibility unlimited.
+  origin: source_text
+  ref: doc-bb-1950-09-03-spokane-case-file
+  pages: p. 2, p. 5
+  verification: verified
+- text: 'The same report page also records two night sightings at about 2220 hrs: a captain''s wife driving to Fairchild AFB
+    saw a bluish-white light the size of an auto headlight approach from the north-east, pass low overhead, throw off multicoloured
+    sparks and go out; a first lieutenant (a pilot) walking in the officers'' housing area saw a similar light approach from
+    the north, enlarge, throw off sparks and go out. The report gives no sound and no planes near. The date typed for the
+    lieutenant''s sighting reads ''8 Sep'' (as read).'
+  origin: source_text
+  ref: doc-bb-1950-09-03-spokane-case-file
+  pages: p. 4, p. 10
+  verification: verified
+- text: The 57th Air Division's letter says the three individuals were considered competent and reliable (two being rated
+    officers), that no satisfactory explanation was apparent, and that planes, aircraft landing lights, jet trails, meteorites
+    and other natural phenomena were 'ruled out as explanations by this Headquarters'. It asks for instructions on reporting
+    procedure.
+  origin: source_text
+  ref: doc-bb-1950-09-03-spokane-case-file
+  pages: p. 8
+  verification: verified
+- text: Fifteenth Air Force (11 October 1951) told the division to report such sightings under AFR 200-15 in future; Strategic
+    Air Command forwarded the file for information on 18 October 1951; a Headquarters USAF disposition form passed it to the
+    Air Technical Intelligence Center for information and retention.
+  origin: source_text
+  ref: doc-bb-1950-09-03-spokane-case-file
+  pages: p. 3, p. 6, p. 7
+  verification: verified
+summary: At about 2 p.m. on 3 September 1950 a major relaxing at his home on the edge of Spokane, Washington, saw three flat,
+  pancake-shaped objects, about 20 to 30 ft across, come in from the north-west, about 2,000 ft up. They moved independently
+  and erratically, quivered, could hang motionless, orbited about five minutes and left toward Fairchild AFB, making no sound;
+  his wife and a neighbour saw one or more of them leave. The same Fairchild report records two night sightings of a bluish-white
+  light with sparks. The 57th Air Division wrote that it had ruled out planes, landing lights, jet trails and meteorites.
+  The project card says UNIDENTIFIED.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The observers are named on the copy, partly blacked out; they are private persons here and stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 28, September 1950 list, entry 5
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
