@@ -2,61 +2,170 @@ id: bluebook-1948-07-31-indianapolis-indiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 7, July 1948 list, entry 27
+  document: doc-bb-1948-07-31-indianapolis-incident-152
+  pages: p. 1-11 (all)
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 17
-    item: file 190
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-03
-    item: file 190
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 190 Indianapolis, Indiana
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 7, July 1948 list, entry 27
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 17
+      item: file 190
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-03
+      item: file 190
+      note: The case file is on this roll (Sign Incident 152); read through the archive.org copy.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 190 Indianapolis, Indiana
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-uapdiscovery-1948-07-31-indianapolis
+      note: Forum summary; gives 8:25; pointer only.
+      verification: secondary_only
+  note: Case file read page by page from the page images; faded and stamped pages are flagged in the document record.
+category: aerial
 observed:
   start:
-    as_written: 31 (under the heading for July 1948)
-    value: '1948-07-31'
-    precision: day
+    as_written: about 0825 (31 July 1948)
+    value: 1948-07-31T08:25
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 7, July 1948 list, entry 27
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 1
+    verification: verified
+    note: Time zone not given in the file.
+  duration:
+    as_written: about 10 seconds
+    value: PT10S
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 1
+    verification: verified
+    note: The 1,800 mph estimate comes from about 5 miles in 10 seconds.
 location:
-  as_written: Indianapolis, Indiana
+  as_written: South-central part of Indianapolis, Indiana
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-sonnet-5-5@2026-12-08 (PDF p. 7, July 1948 list, entry 27).
+  origin: source_text
+  ref: doc-bb-1948-07-31-indianapolis-incident-152
+  note: The observers were at home. The home address is in the file and is left out here.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 1
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 31 July 1948 at Indianapolis, Indiana, Blue Book file
-  190. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 1
+    verification: verified
+  shape:
+    - term: disc
+      as_written: cymbal-shaped
+      detail: Flat disc seen from the side, a low dome in the sketch on p. 2 with a "noted shadow"; the check-list gives about
+        20 ft across and 6-8 ft high at the centre (about 3 to 1).
+      origin: source_text
+      ref: doc-bb-1948-07-31-indianapolis-incident-152
+      pages: p. 1-2
+      verification: verified
+  light:
+    - color: white
+      as_written: flat white, lustreless, no shine
+      origin: source_text
+      ref: doc-bb-1948-07-31-indianapolis-incident-152
+      pages: p. 1
+      verification: verified
+  motion:
+    - term: fast_steady
+      as_written: level flight, heading 90 degrees; estimated 1,800 mph
+      origin: source_text
+      ref: doc-bb-1948-07-31-indianapolis-incident-152
+      pages: p. 1
+      verification: verified
+    - term: rotating_reported
+      as_written: shimmered in the sun as if spinning
+      origin: source_text
+      ref: doc-bb-1948-07-31-indianapolis-incident-152
+      pages: p. 1
+      verification: verified
+  sound:
+    - term: none_reported
+      as_written: no sound, no exhaust trail
+      origin: source_text
+      ref: doc-bb-1948-07-31-indianapolis-incident-152
+      pages: p. 1
+      verification: verified
+  size:
+    as_written: about 20 feet across, 6 to 8 feet high at the centre
+    value: 20 ft by 6-8 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 1
+    verification: verified
+    note: One observer said it was large enough for one person.
+  altitude:
+    as_written: 2,000 feet (estimated)
+    value: 2000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 1
+    verification: verified
+details:
+  - text: Seen for about 10 seconds in a clear sky. The man saw it from a west-facing bathroom window and called his wife
+      to a south-facing kitchen window. Distance, manoeuvres and how it left sight are not stated.
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 1, p. 9
+    verification: verified
+  - text: An intelligence officer (a first lieutenant) investigated after the observer called in; visibility was good and
+      no other reports were received.
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 9
+    verification: verified
+  - text: The unit at Stout Field forwarded the report on 3 August 1948 to Air Materiel Command with a diagram.
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 10-11
+    verification: verified
+  - text: The record card gives the source as a civilian and is marked unidentified by hand. No photographs, follow-up letters
+      or General Electric inquiry are in the file.
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 1
+    verification: verified
+  - text: The astronomer's sheets put this case under "evidence offered suggests no explanation" and say no astronomical explanation
+      fits; they refer to Incident 151.
+    origin: source_text
+    ref: doc-bb-1948-07-31-indianapolis-incident-152
+    pages: p. 3-4
+    verification: verified
+summary: About 8:25 a.m. on 31 July 1948 a man and his wife at home in south-central Indianapolis saw for about 10 seconds
+  a flat white, cymbal-shaped object about 20 ft across and 6-8 ft high, estimated at 2,000 ft and about 1,800 mph, level
+  and heading east, shimmering as if spinning, without sound or trail. Sign Incident 152, which the Air Force astronomer read
+  together with Incident 151.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The check-list names both observers and gives a home address, and the covering letter shows a surname; all are left
+    out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 7, July 1948 list, entry 27
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; rewritten from the case file page images on 2026-12-21

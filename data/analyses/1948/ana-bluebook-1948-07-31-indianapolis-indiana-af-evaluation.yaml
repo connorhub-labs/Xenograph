@@ -3,39 +3,51 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 31 July 1948 at Indianapolis, Indiana'
 about:
-- bluebook-1948-07-31-indianapolis-indiana
+  - bluebook-1948-07-31-indianapolis-indiana
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The listing is undated. A smudged July date on p. 6 and "31 Jul 48" on the Grudge page of the case file were not read
+    with confidence.
+method: Blue Book's case evaluation as entered in its typed case listing and hand-marked on the case file's record card.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-bb-1948-07-31-indianapolis-incident-152
+  - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 7, July 1948 list, entry 27
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 7, July 1948 list, entry 27
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '190'
+  - claim: The record card of the case file is hand-marked unidentified.
+    as_written: unidentified
+    evidence:
+      - ref: doc-bb-1948-07-31-indianapolis-incident-152
+        pages: p. 1
+        verification: verified
+    bearing: supports
+    verification: verified
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '190'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
-verification: verified_ocr
+limitations: The listing gives the evaluation without reasons; the case file gives the Grudge-era reasoning, which is recorded
+  in the separate Air Materiel Command and astronomer analyses.
+verification: verified
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-21'
+family: file_no_explanation
