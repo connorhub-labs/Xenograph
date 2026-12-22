@@ -2,9 +2,13 @@ id: bluebook-1952-06-28-lake-kishkonoug-wisconsin
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 39
+  document: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+  pages: roll 10 frames 1324-1325 (report), 1326-1327 (teletypes)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 39
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 55
     item: file 1361
@@ -13,50 +17,146 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1361
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll; read through the NARA catalog frame images (frames 1324-1327).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1361 Lake Kishkonoug, Wisconsin
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (the report with its summary form and two teletypes). There is no witness statement
+    or record card in the frames read.
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for June 1952)
-    value: '1952-06-28'
-    precision: day
+    as_written: 1800 CDST 28 Jun 52 (0100Z 29 Jun 52)
+    value: 1952-06-28T18:00-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 39
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frames 1325, 1327
+    verification: verified
+  duration:
+    as_written: about ten (10) seconds
+    value: 10 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frames 1325, 1327
+    verification: verified
 location:
-  as_written: Lake Kishkonoug, Wisconsin
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 39).
+  as_written: Lake Kishkonoug, Wisconsin, five miles south-west of Fort Atkinson and 32 miles south-east of Madison (42 58 N, 88 55 W)
+  status: conflicting
+  origin: source_text
+  ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+  note: Roll 10 frames 1325 and 1327. The report places the observer on the north shore of the lake; the first teletype says the east bank.
+  candidates:
+  - as_written: observer was on north shore of Lake KISHKONOUG
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frame 1325
+    verification: verified
+  - as_written: east bank Lake Kishkonoug, five miles SW Ft Atkinson
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frame 1327
+    verification: verified
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frame 1325
+    verification: verified
+    note: One observer, a resident of Chicago, who telephoned the report.
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 28 June 1952 at Lake Kishkonoug, Wisconsin, Blue Book
-  file 1361. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frames 1324, 1325
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: one silver white sphere, becoming an ellipse during the turn, then spherical again
+    detail: About one half the wingspan of a single jet fighter.
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frames 1324, 1325, 1327
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver white
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frames 1324, 1325
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: turned 180 degrees after apparently sighting the jet
+    detail: It was on the same south-west heading as a jet fighter but much higher (about five times its height); it turned
+      180 degrees, took up a north-easterly heading and appeared to climb slightly as it disappeared, at about five times
+      the speed of the jet.
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frames 1325, 1327
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound other than that from the jet fighter; negative trail or exhaust
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frame 1325
+    verification: verified
+  altitude:
+    as_written: jet fighter at estimated 6000 feet, the sphere about five times higher
+    value: jet ~6,000 ft; object higher (an estimate)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+    pages: roll 10 frames 1324, 1325
+    verification: verified
+    note: The altitude is the jet's; the object's own height is only given as "much higher" or five times as high.
+details:
+- text: The observer, who insisted the jet was an F-80 or F-80 type, delayed telephoning until after a Chicago newspaper story
+    on "Flying Saucers in Chicago Area". The report says no further information on his reliability or experience was available.
+  origin: source_text
+  ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+  pages: roll 10 frame 1325
+  verification: verified
+- text: 'Weather: perfectly clear with bright sun (CAVU); the Truax AFB weather station reported clear, visibility 15 miles, temperature
+    inversion very unlikely; cumulonimbus north of Madison at 1900 CDST. The report lists no known activity that could account
+    for the object''s change of appearance or high speed, no physical evidence and no interception; F-86F planes were flying
+    from Truax AFB at the time. A teletype received 18 July 1952 says a check with Truax and a Madison paper found nothing
+    on balloon releases near the lake on 28 June and that 5,000 small balloons were released in the Chicago area on 29 June.'
+  origin: source_text
+  ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+  pages: roll 10 frames 1325, 1326
+  verification: verified
+- text: The summary form is dated 15 July 1952, prepared by the wing's intelligence officer from a telephone call, and its
+    evaluation box reads F-3 (a source-and-information code; its meaning is not given on the page). The case listing gives
+    the Air Force evaluation as Unidentified.
+  as_written: F-3
+  origin: source_text
+  ref: doc-bb-1952-06-28-lake-kishkonoug-wisconsin-file-1361
+  pages: roll 10 frame 1324
+  verification: verified
+summary: 'At 1800 CDST on 28 June 1952 a Chicago resident at Lake Kishkonoug, Wisconsin, five miles south-west of Fort Atkinson,
+  telephoned that a silver-white sphere, about half a jet fighter''s wingspan, flew about five times as high as a jet and
+  on the same south-west heading, turned 180 degrees (becoming an ellipse during the turn), climbed slightly on a north-east
+  heading and vanished in about 10 seconds, at about five times the jet''s speed. No sound beyond the jet, no trail; weather
+  clear. Air Intelligence Information Report 4706 DW-3-52 of 15 July 1952, evaluation box F-3; the case listing gives the
+  Air Force evaluation as Unidentified. Blue Book file 1361.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observer's name and Chicago address are blacked out on the copy and left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Civilian.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 39
-  verification: verified_ocr
-  as_written: Civilian
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

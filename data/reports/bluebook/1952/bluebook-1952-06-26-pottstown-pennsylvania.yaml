@@ -2,9 +2,13 @@ id: bluebook-1952-06-26-pottstown-pennsylvania
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 28
+  document: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+  pages: roll 10 frames 1246-1247 (report), 1248-1250 (teletype)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 28
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 55
     item: file 1351
@@ -13,50 +17,146 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1351
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll; read through the NARA catalog frame images (frames 1246-1250).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1351 Pottstown, Pennsylvania
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (the intelligence report and the teletype that preceded it). No record card or
+    evaluation page is among them.
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for June 1952)
-    value: '1952-06-26'
-    precision: day
+    as_written: 2200 EST 26 June 1952
+    value: 1952-06-26T22:00-05:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 28
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frames 1246, 1247
+    verification: verified
+    note: The report writes EST. Daylight saving time was probably in use locally; this is not stated.
+  duration:
+    as_written: within a period of 30 minutes (2200 to 2230 EST)
+    value: 30 min
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frames 1246, 1247
+    verification: verified
 location:
-  as_written: Pottstown, Pennsylvania
+  as_written: vicinity of the airport at Pottstown, Pennsylvania, 17 nautical miles south-east of Reading (40 16 N, 75 30 W)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 28).
+  origin: source_text
+  ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+  note: Roll 10 frame 1247. The report's title line says "near Harrisburg"; that is where the report was telephoned (the Harrisburg state airport
+    tower), not where it was seen.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 50
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frames 1247, 1249
+    verification: verified
+    note: The reporting airport assistant manager said about 50 people saw the objects; the names were not available. The
+      report says he was not contacted by the intelligence officer's organization.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 June 1952 at Pottstown, Pennsylvania, Blue Book file
-  1351. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 5
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frames 1246, 1247
+    verification: verified
+    note: One pair, a second pair about 15 minutes later, and a single object 15 minutes after that.
+  shape:
+  - term: point_light
+    as_written: lights were the only portion of the objects visible
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frame 1247
+    verification: verified
+  light:
+  - behavior: steady
+    as_written: steady glowing lights (leading objects of the pairs)
+    detail: The lights were of a non-directional type. The preparing officer notes the report seems to indicate more than
+      one light on at least part of the objects.
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frames 1246, 1247
+    verification: verified
+  - behavior: flashing
+    as_written: irregular flashing lights (trailing objects of the pairs and the single object)
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frames 1246, 1247
+    verification: verified
+  motion:
+  - term: formation
+    as_written: flying tandem, about two miles apart (first pair), about one mile apart (second pair)
+    detail: Course about 120 degrees (the preparing officer says it is not defined whether magnetic or true), steady line
+      of flight, estimated 150 to 250 mph.
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frames 1246, 1247
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound at all was heard, and no trail or exhaust was reported
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frame 1247
+    verification: verified
+  altitude:
+    as_written: 2,000 feet above the ground
+    value: ~2,000 ft above ground
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+    pages: roll 10 frames 1246, 1247
+    verification: verified
+details:
+- text: 'Weather by the observer: clear (CAVU). Weather Bureau reports at 1930 EST: Allentown scattered clouds at 18,000 ft,
+    visibility 15 miles; Philadelphia clear, visibility 8 miles. Winds aloft: 270 degrees at 25 knots at 2,000 ft and 320
+    degrees at 22 knots at 4,000 ft. The preparing officer notes the reported course is roughly equivalent to the winds aloft
+    direction.'
+  origin: source_text
+  ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+  pages: roll 10 frame 1247
+  verification: verified
+- text: 'Reporting chain: the observer reported to the CAA tower at the Harrisburg state airport at 2340 EST; it relayed to a
+    flight service center at 2350 EST, which sent the teletype (received at ATIC among others, 27 June 1952). The report
+    lists no meteorological activity that might account for the sighting, no physical evidence, no interception and no air
+    traffic in the vicinity at the time.'
+  origin: source_text
+  ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+  pages: roll 10 frames 1247, 1248
+  verification: verified
+- text: The first page's evaluation field reads F-3 and "Unk" is written by hand beside the margin number; the code's meaning
+    is not given on the page. The preparing officer judges the observer personally unknown but, by position, familiar with
+    night flight.
+  as_written: F-3
+  origin: source_text
+  ref: doc-bb-1952-06-26-pottstown-pennsylvania-file-1351
+  pages: roll 10 frames 1246, 1247
+  verification: verified
+summary: 'About 2200 EST on 26 June 1952 the assistant manager of the Pottstown, Pennsylvania, airport reported five lights
+  seen over about 30 minutes, in a tandem pair, a second pair 15 minutes later and a single light 15 minutes after that,
+  on a course of about 120 degrees at an estimated 2,000 ft and 150-250 mph; the leading light of each pair was steady and
+  the trailing lights flashed irregularly. No sound or trail; he said about 50 people saw them. Military Air Transport Service
+  report IR-376-52 (27 June 1952), evaluation field F-3; the case listing gives the Air Force evaluation as Unidentified.
+  Blue Book file 1351.'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The reporting airport manager's name is blacked out on the report; it is left out here. Other observers are unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 28
-  verification: verified_ocr
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

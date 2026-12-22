@@ -2,9 +2,13 @@ id: bluebook-1952-06-27-topeka-kansas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 32
+  document: doc-bb-1952-06-27-topeka-kansas-file-1355
+  pages: roll 10 frames 1284-1288 (report), 1285 (investigation), 1291 (transmittal)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 32
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 55
     item: file 1355
@@ -13,50 +17,146 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1355
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll; read through the NARA catalog frame images (frames 1284-1292).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1355 Topeka, Kansas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (Air Force report with check-list pages, an investigation report, a transmittal).
+    The record card was not among the frames.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for June 1952)
-    value: '1952-06-27'
-    precision: day
+    as_written: 1850 CST, 27 June 1952 (1850 hours in the investigation report)
+    value: 1952-06-27T18:50-06:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frames 1284, 1285, 1287
+    verification: verified
+    note: The report writes CST; daylight saving time was probably in use. Late afternoon daylight, per the report.
+  duration:
+    as_written: 5 minutes, timed by the observer's watch
+    value: 5 min
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frames 1284, 1285, 1287
+    verification: verified
 location:
-  as_written: Topeka, Kansas
+  as_written: south outskirts of Topeka, Kansas (corner of 21st Street and High Avenue), object about 10 miles south
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+  note: Roll 10 frames 1284 and 1287. The report's area field reads "ten miles South of Topeka"; the observers stood in the city's south outskirts.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frames 1284, 1287
+    verification: verified
+    note: An Air Force pilot, 22 years old (second lieutenant, B-29 pilot, about 580 flying hours) and his wife.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 June 1952 at Topeka, Kansas, Blue Book file 1355.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frame 1287
+    verification: verified
+  shape:
+  - term: round
+    as_written: circular to oval, longest dimension vertical, shape variations coincided with pulsations
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frames 1284, 1287
+    verification: verified
+  light:
+  - color: red
+    as_written: brilliant red pulsating light
+    detail: Per the investigation report about 30 pulses a minute.
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frames 1284, 1285, 1287
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: did not move ... disappeared instantly without moving from position
+    detail: The pilot compared it with turning off an electric light. Observed between a smoke stack and a television antenna;
+      it never moved.
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frames 1284, 1285, 1287
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: made no sound, and left no trail
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frames 1284, 1287
+    verification: verified
+  size:
+    status: conflicting
+    note: The two Air Force documents differ on size.
+    candidates:
+    - as_written: Observer could not estimate size (report form); Size - unknown (check-list)
+      origin: source_text
+      ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+      pages: roll 10 frames 1284, 1287
+      verification: verified
+    - as_written: about two hundred (200) ft in diameter (investigation report, partly noisy copy)
+      value: ~200 ft (estimate)
+      origin: source_text
+      ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+      pages: roll 10 frame 1285
+      verification: verified
+  altitude:
+    as_written: If distance and angle were correct, object would have been at approximately 3,696 feet
+    value: ~3,700 ft (computed by the report)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+    pages: roll 10 frame 1287
+    verification: verified
+    note: Derived by the report from an estimated 10 miles and 15 degrees elevation; not measured.
+details:
+- text: 'The observer was looking south from the corner of 21st Street and High Avenue; the object stood 15 degrees above
+    the horizon, about 10 miles away by his estimate. The check-list gives the weather as clear, visibility 15 miles, at
+    1818 and 1919 CST (temperature 95 and 93, wind south-west 14 knots then south 9 knots; winds at 4,000 and 6,000 ft from
+    180 and 190 degrees at 25 knots). It lists no activity or condition that might account for the sighting, no physical
+    evidence and no interception. The direction line on the check-list page cannot be read.'
+  origin: source_text
+  ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+  pages: roll 10 frames 1285, 1287, 1288
+  verification: verified
+- text: 'The report form''s evaluation box reads B-2 (a source-and-information code; its meaning is not spelled out on the
+    page). The check-list rates the observer''s veracity good and skill and technical background good. The report is dated
+    1 July 1952, signed by the wing''s director of intelligence; the pilot told an Air Force investigator the same day, and
+    the investigation report was forwarded to ATIC on 1 August 1952.'
+  as_written: B-2
+  origin: source_text
+  ref: doc-bb-1952-06-27-topeka-kansas-file-1355
+  pages: roll 10 frames 1284, 1287, 1291
+  verification: verified
+summary: 'At 1850 on 27 June 1952, in late afternoon daylight, an Air Force pilot and his wife standing on the south side
+  of Topeka, Kansas, saw a brilliant red pulsating light directly south, 15 degrees above the horizon and judged about 10
+  miles away, change from circular to oval for 5 minutes without moving, then vanish instantly. No sound or trail; weather
+  clear. The two Air Force documents differ on its size (not estimated; about 200 ft). Air Intelligence Information Report
+  of 1 July 1952, evaluation box B-2; the case listing gives the Air Force evaluation as Unidentified. Blue Book file 1355.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The pilot is a private person in this context and, like his wife, is left unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 32
-  verification: verified_ocr
-  as_written: Military
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

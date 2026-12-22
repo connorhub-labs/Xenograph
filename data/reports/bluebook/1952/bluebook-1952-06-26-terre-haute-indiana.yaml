@@ -2,9 +2,13 @@ id: bluebook-1952-06-26-terre-haute-indiana
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 25
+  document: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+  pages: roll 10 frames 1237-1239
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 25
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 55
     item: file 1348
@@ -13,50 +17,106 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1348
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll; read through the NARA catalog frame images (frames 1237-1239).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1348 Terre Haute, Indiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images; it holds three messages only. There is no report form, witness statement or record
+    card in the frames.
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for June 1952)
-    value: '1952-06-26'
-    precision: day
+    as_written: 0845Z 26 June 1952
+    value: 1952-06-26T08:45Z
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 25
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+    pages: roll 10 frame 1238
+    verification: verified
+    note: Given in Greenwich time. The local time is not stated and depends on whether daylight saving time was in use.
+  duration:
+    status: not_stated
+    note: The message gives no length of observation.
 location:
-  as_written: Terre Haute, Indiana
+  as_written: over Terre Haute, Indiana, to a point about 7 miles south-west of the city
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 25).
+  origin: source_text
+  ref: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+  note: Teletype, roll 10 frame 1238.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+    pages: roll 10 frames 1237, 1238
+    verification: verified
+    note: One person telephoned the report; the message does not say whether others saw the object. He was an Air Force
+      officer on leave at a relative's home.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 26 June 1952 at Terre Haute, Indiana, Blue Book file
-  1348. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+    pages: roll 10 frame 1238
+    verification: verified
+  shape:
+  - term: not_stated
+    detail: The message gives no shape, colour or sound.
+    origin: source_text
+    ref: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+    pages: roll 10 frame 1238
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: passing over Terre Haute ... due west ... assumed a stationary position
+    detail: Travelling due west at an estimated 600 mph to a point about 7 miles south-west of the city, where it stopped with
+      no apparent change of altitude.
+    origin: source_text
+    ref: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+    pages: roll 10 frame 1238
+    verification: verified
+  altitude:
+    as_written: estimated altitude of 12,000 feet
+    value: ~12,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+    pages: roll 10 frame 1238
+    verification: verified
 details:
-- text: 'Observer column: Military.'
+- text: 'The teletype was sent by the commanding officer of an AC&W squadron at Rockville, Indiana,
+    to Air Force intelligence in Washington, ATIC, Colorado Springs and an air division (received 26 June 1952). The witness
+    telephoned the report to the squadron; his name is blacked out. A later teletype (5 July 1952) says he was a second lieutenant
+    of a bomb squadron stationed in France and about to rejoin his unit; ATIC''s message of 21 July 1952 asks the squadron
+    for his full name and address.'
+  origin: source_text
+  ref: doc-bb-1952-06-26-terre-haute-indiana-file-1348
+  pages: roll 10 frames 1237, 1238, 1239
+  verification: verified
+- text: The file has no evaluation page. The case listing gives the Air Force evaluation as Unidentified; nothing in the three
+    messages states a conclusion.
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 46, June 1952 list, entry 25
   verification: verified_ocr
-  as_written: Military
+summary: 'At 0845Z on 26 June 1952 an Air Force officer on leave in Terre Haute, Indiana, telephoned an Air Force squadron that
+  an object had passed over the city at an estimated 12,000 ft and 600 mph, travelling due west, to a point about 7 miles
+  south-west, where it stopped with no apparent change of altitude. The file holds the teletype and two follow-up messages
+  seeking his name and address; no shape, colour or sound is recorded. The case listing gives the Air Force evaluation as
+  Unidentified. Blue Book file 1348.'
+privacy:
+  names_removed: true
+  note: The witness's name and the relative's address are blacked out on the copy and left out here.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
