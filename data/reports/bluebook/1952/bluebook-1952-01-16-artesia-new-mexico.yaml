@@ -2,9 +2,13 @@ id: bluebook-1952-01-16-artesia-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 35, January 1952 list, entry 6
+  document: doc-bb-1952-01-16-artesia-new-mexico
+  pages: pp. 1-6, 8-15
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 35, January 1952 list, entry 6
+    note: Blue Book's case listing, evaluation Unidentified, observer column "General Mills Rsch", marked "CARDS MISSING".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 45
     item: file 1037
@@ -13,56 +17,219 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1037
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll (file number from the 1976 index); read through the archive.org copy. The papers in
+      it match the listing's date, place and General Mills observers.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1037 Artesia, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (15 pages, one of them a stray page from another case). The file's later papers
+    say the sighting took place on 16 January 1951, a year earlier than the listing's date; the 1951 listing has its own
+    Artesia entry for 16 January 1951 (bluebook-1951-01-16-artesia-new-mexico), which may be the same observation. The
+    archive does not decide this.
+category: aerial
 observed:
   start:
-    as_written: 16 (under the heading for January 1952)
-    value: '1952-01-16'
+    as_written: 16 January 1952 (listing and first reports); 16 January 1951 (OSI re-interview)
+    status: conflicting
+    origin: source_text
     precision: day
+    candidates:
+    - value: '1952-01-16'
+      as_written: 16 January 1952
+      precision: day
+      origin: source_text
+      ref: doc-bb-1952-01-16-artesia-new-mexico
+      pages: pp. 1, 8, 10, 11
+      verification: verified
+      note: The status-report appendix, the first OSI reports and the case listing.
+    - value: '1951-01-16'
+      as_written: 16 January 1951
+      precision: day
+      origin: source_text
+      ref: doc-bb-1952-01-16-artesia-new-mexico
+      pages: pp. 2, 6, 14, 15
+      verification: verified
+      note: One General Mills observer checked his flight log and put the sighting exactly a year earlier; the airport manager
+        and a tire-company manager confirmed 1951 on 8 May 1952 (OSI report of 23 May 1952).
+    note: Time of day is about 1100 Mountain Standard Time for the airport sighting and about 0930 for an earlier one (pp. 6,
+      11). Nothing in the file says the investigators found why the 1952 date was first given.
+  duration:
+    as_written: about forty seconds (airport sighting); about three seconds (a General Mills observer's later account)
+    value: 3-40 s
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 35, January 1952 list, entry 6
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 1, p. 3, p. 6
+    verification: verified
 location:
-  as_written: Artesia, New Mexico
+  as_written: Artesia, New Mexico, and the Artesia Municipal Airport about three or four miles west of the town
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 35, January 1952 list, entry 6).
+  origin: source_text
+  ref: doc-bb-1952-01-16-artesia-new-mexico
+  note: Pages 1 and 11 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: two General Mills observers and four civilian pilots (the appendix)
+    value: 6
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 1
+    verification: verified
+    note: OSI interviewed the General Mills observer, the airport manager and two other Artesia businessmen; the 24th District
+      letter also lists three or four civilian pilots and two newspaper reporters at the airport (p. 11). A third businessman
+      was named as an observer but was not available (p. 15).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 16 January 1952 at Artesia, New Mexico, Blue Book file
-  1037. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - pilot
+features:
+  object_count:
+    as_written: two objects (a first, single object was also reported by the two General Mills observers)
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 1, p. 3, p. 10
+    verification: verified
+  shape:
+  - term: disc
+    as_written: round discs; the observers assumed they were disc-shaped and had turned on edge to bank
+    detail: Other witnesses said the objects looked oblong or convex and much longer than broad; one said he had the impression
+      of a flat disc that might be convex.
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 1, p. 9, p. 12, p. 13
+    verification: verified
+  light:
+  - color: white
+    as_written: dull white; dull gray; opaque and off-white
+    detail: One witness added a rose tinge as a haze; two said they did not reflect the bright sunlight.
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 1, p. 3, p. 9, p. 12
+    verification: verified
+  motion:
+  - term: formation
+    as_written: flying formation, one to the side and slightly behind, about six or eight disc diameters apart
+    detail: Several witnesses said the two kept an equal distance apart.
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 10, p. 12, p. 13
+    verification: verified
+  - term: approaching_reported
+    as_written: noticed coming toward the balloon from the northwest, circled it, apparently, and flew off to the northeast
+    detail: The appendix says the objects, at apparently extreme height, came toward the balloon, went around and above it
+      and left; the airport witnesses' own accounts differ on direction and path.
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 1, p. 13
+    verification: verified
+  - term: rapid_departure
+    as_written: moved at an extremely fast rate of speed and disappeared
+    detail: 'Reported as an abrupt turn (one witness: 90 degrees) with a very sharp acceleration, then out of sight; arc estimates
+      range from 30 to 50 degrees in about 2-3 seconds.'
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 3, p. 9, p. 10, p. 12
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: suddenly no longer visible; they did not seem to move out of sight
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 6
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 1
+    verification: verified
+    detail: No sound is mentioned in the file; one account notes no trail or vapour.
+  size:
+    as_written: about the same size as the balloon, or two to three times its size (110 ft across at about 112,000 ft)
+    value: apparent size comparable to or larger than the balloon; witnesses differ
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 3, p. 9, p. 10, p. 12
+    verification: verified
+    note: The first object was said to look 2.5 in across against the balloon's 1.5 in (ratio 3:5) at arm's length (p. 1).
+      Size estimates depend on the unknown distance.
+  altitude:
+    as_written: apparently extremely high; as high or higher than the balloon at 110,000-112,000 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-01-16-artesia-new-mexico
+    pages: p. 1, p. 9, p. 12
+    verification: verified
+    note: The witnesses' impression only; one said there was no way to judge the altitude.
+details:
+- text: The objects were seen while a General Mills research balloon, released over Artesia, was tracked. The balloon was
+    said to be at 110,000 to 112,000 ft, about 110 ft across and drifting east at 4 to 6 mph. The observers were two General
+    Mills men (one a photographer, one a project pilot with an aeronautical engineering degree and about three years as an
+    Air Force pilot) and civilians at the Artesia airport.
+  origin: source_text
+  ref: doc-bb-1952-01-16-artesia-new-mexico
+  pages: p. 1, p. 5, p. 11
+  verification: verified
+- text: 'The accounts differ in detail. The status-report appendix has the two General Mills men first seeing one round object
+    apparently still and higher than the balloon, then, from the airport with four civilian pilots, two objects crossing about
+    40 seconds. The OSI reports of 30 April and 27 May 1952 give two objects first about 5 degrees above the balloon that
+    moved through about 30 degrees of azimuth in about 3 seconds. The airport manager (21 March 1952) described two objects
+    that scattered and regrouped near the balloon and left in single file; a businessman described two objects at constant
+    speed from north to south. All three businessmen were said to be certain the objects were not a reflection or a conventional
+    plane, and their statements record a belief that the objects were under control, based on the constant spacing during
+    acceleration and slowing.'
+  origin: source_text
+  ref: doc-bb-1952-01-16-artesia-new-mexico
+  pages: p. 1, p. 3, p. 4, p. 9, p. 10, p. 12
+  verification: verified
+- text: 'The airport sighting was reported to Air Force investigators only in 1952 (the appendix says the report was made on
+    5 April and reached the Air Technical Intelligence Center on 16 April). The appendix says that, because of this delay,
+    no further investigation was planned, and gives conclusions as "None".'
+  as_written: None
+  origin: source_text
+  ref: doc-bb-1952-01-16-artesia-new-mexico
+  pages: p. 1
+  verification: verified
+- text: The OSI report notes that a search of the Artesia newspaper's files on 21 March 1952 found no article about the objects;
+    the businessmen believed a reporter had written one. The three men were described as pilots and reputable businessmen,
+    sincere and hesitant to talk for fear of ridicule, and observing with the naked eye only.
+  origin: source_text
+  ref: doc-bb-1952-01-16-artesia-new-mexico
+  pages: p. 12
+  verification: verified
+- text: One General Mills observer also said that earlier on the same day he watched a single object near the balloon, which
+    he took for a weather balloon until he learned later that none had been released that morning (OSI report, p. 5 of
+    this file).
+  origin: source_text
+  ref: doc-bb-1952-01-16-artesia-new-mexico
+  pages: p. 5
+  verification: verified
+- text: The listing marks the entry "CARDS MISSING"; no Project 10073 record card is in the file. The case listing evaluates
+    the entry as Unidentified (see the separate analysis record).
+  as_written: CARDS MISSING
+  origin: source_text
+  ref: doc-bb-1952-01-16-artesia-new-mexico
+  pages: file as a whole
+  verification: verified
+summary: 'Reported to Air Force investigators in 1952 and first dated 16 January 1952: while tracking a General Mills research
+  balloon at about 110,000 ft near Artesia, New Mexico, two General Mills observers and civilians at the airport (about 1100,
+  clear sky) saw two dull white or grey round or oblong objects in formation near and above the balloon; by one account
+  they circled it for about 40 seconds and left, by others they moved about 30 to 50 degrees in a few seconds and vanished
+  after an abrupt turn. A later OSI re-interview put the date a year earlier, 16 January 1951; the file does not resolve
+  the two dates. A listing entry for 16 January 1951 at Artesia also exists.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The file names (in typescript, on pages not blacked out) private businessmen and General Mills staff; their names,
+    employers' addresses and a street address are left out. The OSI special agents and signing officers act in their role and
+    are not named.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: General Mills Rsch.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 35, January 1952 list, entry 6
-  verification: verified_ocr
-  as_written: General Mills Rsch
-- text: The listing marks this entry 'CARDS MISSING'.
-  as_written: CARDS MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 35, January 1952 list, entry 6
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
