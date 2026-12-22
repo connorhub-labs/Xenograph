@@ -2,9 +2,13 @@ id: bluebook-1956-02-12-goose-bay-labrador
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 133, February 1956 list, entry 20
+  document: doc-bb-1956-02-12-goose-bay-file-3969
+  pages: p. 1-10
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 133, February 1956 list, entry 20
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 141
     item: file 3969
@@ -13,58 +17,156 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-24
     item: file 3969
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (by file number); read through the archive.org copy, which the case file document
+      records.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3969 Goose Bay, Labrador
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (card, teletype report and weather page, reply message, memo from the Foreign Technology
+    Division). Pages 3, 11 and 12 of the scan belong to other incidents.
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for February 1956)
-    value: '1956-02-12'
-    precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 133, February 1956 list, entry 20
-    verification: verified_ocr
+    as_written: 12 February 1956, GMT 13/02555Z; approx 13/0255Z
+    value: '1956-02-13T02:55:00Z'
+    precision: approx_minute
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 1, p. 5
+    verification: verified
+    note: Card gives local time blank; time as written is GMT of the next calendar day. No zone conversion made here.
+  duration:
+    status: known
+    as_written: one minute
+    value: 60 s
+    precision: approx
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 1, p. 5
+    verification: verified
+    note: Visual contact about one minute; the same object was picked up on radar again about 15 minutes later.
 location:
   as_written: Goose Bay, Labrador
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 133, February 1956 list, entry 20).
+  origin: source_text
+  ref: doc-bb-1956-02-12-goose-bay-file-3969
+  note: About 40 miles south-east of Goose Bay, Labrador (the first contact); a later radar contact 38 miles south-west of
+    Goose Bay.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: known
+    value: 1
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 5
+    verification: verified
+    note: One visual witness (the pilot of an F-89D). Radar contact by both fighters and, later, by two aircraft controllers.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 12 February 1956 at Goose Bay, Labrador, Blue Book file
-  3969. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: On 12 February 1956 (card time 13/0255Z) the pilot of one of two F-89D fighters on routine training about 40 miles
+  south-east of Goose Bay, Labrador, had visual and radar contact with a light, mainly green with red and apparently flashing,
+  that rapidly circled his plane at about 3/4 mile for about a minute. About fifteen minutes later aircraft controllers had
+  a radar contact 38 miles south-west with no movement; fighters vectored to it lost the contact at about 8 miles. The card
+  is marked Unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Names on the copy are blacked out or left out here; private observers stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military (RADAR & Air Visual).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 133, February 1956 list, entry 20
-  verification: verified_ocr
-  as_written: Military (RADAR & Air Visual)
+- text: 'Two F-89 planes on routine training; ground weather at the base: visibility 20 miles with haze, clouds below 3,000
+    ft, heavy blowing snow in the base observation, wind north-east 41 knots gusting 67; the report gives the weather at the
+    time of sighting as clear, visibility 20 miles, with ice crystals.'
+  origin: source_text
+  ref: doc-bb-1956-02-12-goose-bay-file-3969
+  pages: p. 5, p. 2
+  verification: verified
+- text: The reporting intelligence officer wrote that no action was taken and no cause was known.
+  origin: source_text
+  ref: doc-bb-1956-02-12-goose-bay-file-3969
+  pages: p. 2
+  verification: verified
+- text: A reply from Pepperrell AFB dated 15 February 1956 says there was no further report or information and that the sighting
+    could not be correlated with any known activity of the kind abbreviated "FRD" on the copy (the expansion is not given);
+    a handwritten note adds "insufficient data".
+  origin: source_text
+  ref: doc-bb-1956-02-12-goose-bay-file-3969
+  pages: p. 7
+  verification: verified
+- text: A memo from the Foreign Technology Division dated 11 February 1965 (three copies) is recorded as a separate analysis.
+  origin: source_text
+  ref: doc-bb-1956-02-12-goose-bay-file-3969
+  pages: p. 8, p. 9, p. 10
+  verification: verified
+- text: 'Not part of this case: p. 3 is a teletype page giving a KC-97 sighting of an object that turned off its lights, dated
+    "1 Feb 1956" as typed (same weather and aircraft as the 18-19 February case; the date is not reconciled here); p. 11-12
+    are the card and teletype for a Goose Bay KC-97 sighting of 18 February 1956 evaluated on its card as a plane sighting,
+    not a UFO.'
+  origin: source_text
+  ref: doc-bb-1956-02-12-goose-bay-file-3969
+  pages: p. 3, p. 11, p. 12
+  verification: verified
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: Radar contact in both F-89D planes during the encircling, and by two aircraft controllers 15 minutes later.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 133, February 1956 list, entry 20
-    verification: verified_ocr
+  - ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 1, p. 5
+    verification: verified
+features:
+  object_count:
+    status: known
+    as_written: one
+    value: 1
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 1, p. 5
+    verification: verified
+  light:
+  - color: green
+    as_written: predominantly green with red
+    behavior: flashing
+    detail: Lights about 3/4 mile from the plane; seemed to be flashing. No body is described.
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 1, p. 5
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: rapidly encircled F-89D
+    detail: The F-89D was indicating 260 knots at 20,000 ft.
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 1, p. 5
+    verification: verified
+  - term: stationary
+    as_written: no movement
+    detail: About 15 minutes later radar showed a contact with no movement, 38 miles south-west of Goose Bay.
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 1, p. 5
+    verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: faded out
+    detail: The fighters were vectored on it; the radar contact faded when they were within 8 miles.
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 1, p. 5
+    verification: verified
+  altitude:
+    status: known
+    as_written: 20,000 feet (the F-89D); object not given
+    value: fighter at 20,000 ft; object height not stated
+    origin: source_text
+    ref: doc-bb-1956-02-12-goose-bay-file-3969
+    pages: p. 5
+    verification: verified
+    note: Only the fighter's altitude is stated.
