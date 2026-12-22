@@ -2,9 +2,13 @@ id: bluebook-1952-06-07-albuquerque-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 20
+  document: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+  pages: frames 00585-00587 (case file pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 20
+    note: 'Blue Book''s case listing: date, place and evaluation (Unidentified).'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1260
@@ -13,50 +17,126 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1260
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll; opened and read on the page images (see the case-file document). File number as
+      read in NARA's margin by a model; not cross-checked, may be off by one entry.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1260 Albuquerque, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images (frames 00585-00587 of roll 10): record card and Air Intelligence Information Report.'
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for June 1952)
-    value: '1952-06-07'
-    precision: day
+    as_written: 1118 hours (MST), 7 June 1952
+    value: 1952-06-07T11:18-07:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 20
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+    pages: frames 00586, 00587
+    verification: verified
+  duration:
+    as_written: uncertain length of time
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+    pages: frame 00586
+    verification: verified
 location:
-  as_written: Albuquerque, New Mexico
+  as_written: 25 miles east of Albuquerque, New Mexico (seen from a plane at 11,500 ft)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 20).
+  origin: source_text
+  ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+  note: (Read on frames 00586, 00587.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: pilot and co-pilot
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+    pages: frames 00586, 00587
+    verification: verified
+    note: Two Air Force officers in a B-25 (AF 8840) on a flight from Williams AFB; the report names them; they are officials
+      acting in role.
   kind:
+  - pilot
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 7 June 1952 at Albuquerque, New Mexico, Blue Book file
-  1260. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At 1118 MST on 7 June 1952 the pilot and co-pilot of a B-25 at 11,500 feet, about 25 miles east of Albuquerque, saw
+  one object cross the plane's path from about the 2 o'clock to the 4 o'clock position, 250 to 300 feet away and at about
+  11,000 feet. They described it as flat or diving slightly, rectangular, about 6 by 4 feet, of what looked like metal. The
+  wing intelligence officer at Williams AFB forwarded the report on 16 June.
 privacy:
   names_removed: false
+  note: The two crew members are Air Force officers acting in their role; they are not named here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 20
-  verification: verified_ocr
-  as_written: Military
+- text: The object was seen from the plane with no optical or electronic aid, at an estimated 250 to 300 feet from the B-25.
+    Sky clear, visibility 40 miles, temperature 73, wind south-west 10. No physical evidence or photographs; no interception.
+  origin: source_text
+  ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+  pages: frames 00586, 00587
+  verification: verified
+- text: Kirtland Airways told the pilot that neither the air force base nor the civil aviation authority had released a weather
+    balloon since about 0800 that morning; the pilot said a written report would be filed at Williams AFB.
+  origin: source_text
+  ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+  pages: frame 00587
+  verification: verified
+- text: 'The report form (dated 16 June 1952, information 7 June) gives the entries evaluation F-6 and reliability of sources
+    A-2 (as read; these are the form''s reliability ratings, not a finding on the object). Text: ''Unidentified object cannot
+    be determined as to its size, shape, color, etc.'''
+  as_written: Unidentified object cannot be determined as to its size, shape, color, etc.
+  origin: source_text
+  ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+  pages: frame 00586
+  verification: verified
+features:
+  object_count:
+    as_written: one object
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+    pages: frames 00585, 00587
+    verification: verified
+  shape:
+  - term: box
+    as_written: rectangular in shape with dimensions estimated to be 6 ft x 4 ft
+    detail: The record card says 'Rectangular. Level trajectory'; the report adds 'of metal construction, possibly aluminum'.
+    origin: source_text
+    ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+    pages: frames 00585, 00587
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: crossed the flight path of the B-25 from about 2 o'clock to about 4 o'clock
+    detail: Seen flat or diving slightly; at one point it was hidden by the right wing. Its speed is not given.
+    origin: source_text
+    ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+    pages: frame 00587
+    verification: verified
+  size:
+    as_written: 6 ft x 4 ft
+    value: about 6 ft by 4 ft (apparent)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+    pages: frame 00587
+    verification: verified
+    note: Estimated by the pilots at a distance of 250 to 300 ft from the plane.
+  altitude:
+    as_written: 11,000 feet or slightly above
+    value: about 11,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-07-albuquerque-new-mexico-file-1260
+    pages: frames 00586, 00587
+    verification: verified
+    note: The B-25 was at 11,500 ft.

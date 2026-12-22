@@ -2,9 +2,13 @@ id: bluebook-1952-06-08-albuquerque-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 24
+  document: doc-bb-1952-06-08-albuquerque-new-mexico-file
+  pages: frames 00626-00627 (case file pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 24
+    note: 'Blue Book''s case listing: date, place and evaluation (Unidentified).'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file number not read
@@ -14,44 +18,120 @@ source_ref:
     item: 1263 Albuquerque, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images (frames 00626-00627 of roll 10): Air Intelligence Information Report and teletype;
+    the record card frame is absent from the roll.'
+category: aerial
 observed:
   start:
-    as_written: 8 (under the heading for June 1952)
-    value: '1952-06-08'
-    precision: day
+    as_written: approximately 1050 MST 8 June 1952
+    value: 1952-06-08T10:50-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 24
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frames 00626, 00627
+    verification: verified
+  duration:
+    as_written: not stated
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frames 00626, 00627
+    verification: verified
 location:
-  as_written: Albuquerque, New Mexico
+  as_written: Albuquerque, New Mexico (seen from the area of a church near the centre of the city)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 24).
+  origin: source_text
+  ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+  note: (Read on frames 00626, 00627.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Mr and Mrs [blacked out]
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frame 00626
+    verification: verified
+    note: A husband and wife, private persons; names blacked out on the copy.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 June 1952 at Albuquerque, New Mexico. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: At about 1050 MST on 8 June 1952 a husband and wife in Albuquerque saw four round, brilliant whitish-silver objects
+  in a diamond formation, first about 60 degrees up in the north, travel south-west at an estimated 300 mph and 15,000 feet,
+  with no sound or trail. Kirtland AFB intelligence took the report on 17 June and sent it on 19 June 1952.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witnesses are private persons; their names are blacked out on the copies.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 24
-  verification: verified_ocr
+- text: Size of the objects was indeterminable. A few cumulus clouds in all quadrants, visibility 60 miles, winds from the
+    west at 10 mph.
+  origin: source_text
+  ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+  pages: frames 00626, 00627
+  verification: verified
+- text: Report dated 19 June 1952, information dated 17 June 1952 (the observers were interviewed nine days after the sighting);
+    the form shows the evaluation entry C-3 (as read). The teletype was sent on 19 June.
+  origin: source_text
+  ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+  pages: frames 00626, 00627
+  verification: verified
+features:
+  object_count:
+    as_written: four objects in diamond-shaped formation
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frames 00626, 00627
+    verification: verified
+  shape:
+  - term: round
+    as_written: flat-round shape
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frame 00626
+    verification: verified
+  light:
+  - color: silver
+    as_written: very brilliant, whitish silver color
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frame 00626
+    verification: verified
+  motion:
+  - term: formation
+    as_written: four objects in diamond shaped formation
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frames 00626, 00627
+    verification: verified
+  - term: fast_steady
+    as_written: traveling at approximately 300 mph
+    detail: First seen about 60 degrees above the horizon to the north; direction of travel south-west, about 240 degrees.
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frame 00626
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound was audible nor did they leave any sort of trail
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frame 00626
+    verification: verified
+  altitude:
+    as_written: approximately 15,000 feet
+    value: about 15,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-08-albuquerque-new-mexico-file
+    pages: frames 00626, 00627
+    verification: verified
+    note: The observers' estimate.

@@ -2,9 +2,13 @@ id: bluebook-1952-06-12-fort-smith-arkansas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 31
+  document: doc-bb-1952-06-12-fort-smith-arkansas
+  pages: frames 00652-00658 (case file pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 31
+    note: 'Blue Book''s case listing: date, place and evaluation (Unidentified).'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1269
@@ -13,50 +17,166 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1269
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
+    note: Case file on this microfilm roll; opened and read on the page images (see the case-file document). File number counted
       from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1269 Forth Smith, Arkansas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images (frames 00652-00658 of roll 10): Army letters, teletype and the two officers''
+    statements.'
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for June 1952)
-    value: '1952-06-12'
-    precision: day
+    as_written: about 1930 hours / 1930 or 1940 hours, 12 June 1952
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-06-12-fort-smith-arkansas
+    pages: frames 00655, 00658
+    verification: verified
+    candidates:
+    - as_written: at about 1930 hours
+      value: 1952-06-12T19:30-05:00
+      origin: source_text
+      ref: doc-bb-1952-06-12-fort-smith-arkansas
+      pages: frame 00655 (first officer)
+      verification: verified
+    - as_written: approximately 1930 or 1940 hours
+      value: 1952-06-12T19:35-05:00
+      origin: source_text
+      ref: doc-bb-1952-06-12-fort-smith-arkansas
+      pages: frame 00658 (second officer)
+      verification: verified
+    note: Central time assumed; the second officer's range is 1930 to 1940. The teletype says 'just prior to sundown'.
+  duration:
+    as_written: 10 to 15 minutes
+    value: 10-15 min
+    precision: range
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 31
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-12-fort-smith-arkansas
+    pages: frames 00655, 00658
+    verification: verified
+    note: Both statements give 10 to 15 minutes with binoculars (the first officer adds about a minute with the naked eye).
 location:
-  as_written: Fort Smith, Arkansas
+  as_written: Fort Smith, Arkansas (seen in the northern and then western sky from two homes close to each other)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 31).
+  origin: source_text
+  ref: doc-bb-1952-06-12-fort-smith-arkansas
+  note: (Read on frames 00653, 00655, 00658.)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: two officers (the statements add that their wives and neighbourhood children were present)
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-12-fort-smith-arkansas
+    pages: frames 00654, 00657
+    verification: verified
+    note: A lieutenant colonel and a major of the Fifth Armored Division; they are officials acting in their role outside
+      duty. The first officer says the wives paid little attention and the children could not give a clear description; those
+      others gave no statements in the file.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 12 June 1952 at Fort Smith, Arkansas, Blue Book file
-  1269. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - official
+summary: At about 1930 hours on 12 June 1952, near sunset, two Army officers (a lieutenant colonel and a major) at their homes
+  in Fort Smith, Arkansas, watched for 10 to 15 minutes an object they described as a slender body with a pale-orange glowing
+  head and a longer, lighter tail, travelling westward 30 to 40 degrees up in a clear sky until it dropped below the horizon.
+  One put it at 15 to 25 miles at first, the other at about a quarter of a mile long and 20 to 30 miles away. Fifth Armored
+  Division and Fourth Army forwarded written statements to the Air Materiel Command on 16 and 23 June.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Both witnesses are officers writing in their official channel; names are blacked out on the copies and home addresses
+    in the statements are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 31
-  verification: verified_ocr
-  as_written: Military
+- text: Weather clear, unlimited visibility, no clouds, still broad daylight though the sun was setting; no planes or other
+    disturbing influences in the sky. Viewed with 6x30 and 7x50 binoculars; the second officer says the colour looked deeper
+    through the glasses and the object looked about half the thickness of a pencil.
+  origin: source_text
+  ref: doc-bb-1952-06-12-fort-smith-arkansas
+  pages: frames 00655, 00656, 00657, 00658
+  verification: verified
+- text: The first officer thought it unlikely to be a meteorite because of the time it stayed in the air and its deliberate
+    course, and said it was not like high-altitude vapour trails he had seen; he recalled that some experimental planes used
+    a thermite lighting apparatus that might resemble it.
+  origin: source_text
+  ref: doc-bb-1952-06-12-fort-smith-arkansas
+  pages: frames 00656, 00657
+  verification: verified
+- text: The division's assistant chief of staff G2 wrote on 16 June that both officers 'had extreme difficulty in describing
+    in words what they actually saw' and were of the opinion the object was not a celestial body and was caused by 'man-made'
+    forces; he compared the thermite lighting devices used by the 9th Air Force on Operation Long Horn and found no resemblance,
+    while noting that other similar experiments might exist that were unknown to his office.
+  origin: source_text
+  ref: doc-bb-1952-06-12-fort-smith-arkansas
+  pages: frame 00654
+  verification: verified
+  note: This is the division officer's opinion, attributed; it is not an Air Force finding.
+- text: Page 4 of a 4 June 1968 memorandum in the run (frame 00651), paragraph 6, says it agrees with an 'unidentified' evaluation,
+    notes the sighting was near sundown when a high-flying jet and its contrail might be lit by the sun, and finds it odd
+    that two officers with binoculars for 10 to 15 minutes would not have identified one; it asks for better follow-up. The
+    classification letters in that paragraph cannot be read reliably.
+  origin: source_text
+  ref: doc-bb-1952-06-12-fort-smith-arkansas
+  pages: frame 00651
+  verification: verified
+  note: A later review attributed to the memorandum's author; not part of the Army reports.
+- text: Fourth Army forwarded the reports to the Air Materiel Command on 23 June 1952 (letter, four enclosures); the cover
+    bears the handwritten margin note 'Unk'.
+  origin: source_text
+  ref: doc-bb-1952-06-12-fort-smith-arkansas
+  pages: frame 00652
+  verification: verified
+features:
+  object_count:
+    as_written: one object (a head and a tail)
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-12-fort-smith-arkansas
+    pages: frames 00655, 00658
+    verification: verified
+  shape:
+  - term: teardrop
+    as_written: a slender formation with a head and a long tail that appeared to rise slightly from the head
+    detail: The first officer says it resembled a meteor in having a glowing or fiery head and a long, well-defined tail of
+      smoke or vapour; the teletype calls it a glowing ball with a long glowing tail.
+    origin: source_text
+    ref: doc-bb-1952-06-12-fort-smith-arkansas
+    pages: frames 00653, 00655, 00658
+    verification: verified
+  light:
+  - color: orange
+    behavior: steady
+    as_written: The head was a light orange color which seemed to glow, and the tail was lighter
+    detail: The first officer recalls the head as pale orange and the tail rosy or orange, paler toward the rear; the second
+      says the tail was about the colour of candle light. Neither saw a glare.
+    origin: source_text
+    ref: doc-bb-1952-06-12-fort-smith-arkansas
+    pages: frames 00656, 00658
+    verification: verified
+  motion:
+  - term: slow_steady
+    as_written: The object either moved at a slow speed or was at a considerable distance
+    detail: Travelling generally westward at about 30 to 40 degrees above the horizon, holding a constant altitude, until
+      it disappeared below the western horizon; the first officer could see motion only against a fixed object through binoculars;
+      the second officer says it moved 'very rapidly'.
+    origin: source_text
+    ref: doc-bb-1952-06-12-fort-smith-arkansas
+    pages: frames 00655, 00656, 00658
+    verification: verified
+  size:
+    as_written: about one-quarter of a mile long at about 20 to 30 miles
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-12-fort-smith-arkansas
+    pages: frame 00658
+    verification: verified
+    note: The second officer's estimate; the first officer guessed 15 to 25 miles at first sight and 100 to 200 miles later
+      and gave no length. The tail seemed to shorten as the object receded.

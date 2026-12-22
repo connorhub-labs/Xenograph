@@ -2,9 +2,13 @@ id: bluebook-1952-06-12-marrakech-morrocco
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 32
+  document: doc-bb-1952-06-12-marrakech-morocco
+  pages: frames 00659-00661 (case file pages)
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 43, June 1952 list, entry 32
+    note: 'Blue Book''s case listing: date, place and evaluation (Unidentified).'
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 53
     item: file 1270
@@ -13,58 +17,108 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-10
     item: file 1270
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
+    note: Case file on this microfilm roll; opened and read on the page images (see the case-file document). File number counted
       from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1270 Marrakech, Morrocco
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images (frames 00659-00661 of roll 10): record card (illegible) and Air Intelligence Information
+    Report 5-310-6.'
+category: aerial
 observed:
   start:
-    as_written: 12 (under the heading for June 1952)
-    value: '1952-06-12'
-    precision: day
+    as_written: 1126 hours, 12 June 1952
+    value: 1952-06-12T11:26
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-06-12-marrakech-morocco
+    pages: frame 00661
+    verification: verified
+    note: Local time zone not stated; the radar was in operation between 1000 and 1400 hours that day.
+  duration:
+    as_written: not stated
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1952-06-12-marrakech-morocco
+    pages: frames 00660, 00661
+    verification: verified
 location:
-  as_written: Marrakech, Morrocco
+  as_written: Marrakech radar site (RBS), French Morocco
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 43, June 1952 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1952-06-12-marrakech-morocco
+  note: Site coordinates are printed on the report (read as about 31 deg 36 N, 8 deg 1 W). (Read on frames 00660, 00661.)
 witnesses:
   count:
+    as_written: radar control-room staff; one radar mechanic interviewed
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    origin: source_text
+    ref: doc-bb-1952-06-12-marrakech-morocco
+    pages: frame 00660
+    verification: verified
+    note: The report says a technical sergeant, a radar mechanic with four years' experience, was in the control room with
+      a controller, plotters and an operator; only he gave the account. The report was written on 4 August 1952, after a first
+      report of 26 July.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 12 June 1952 at Marrakech, Morrocco, Blue Book file
-  1270. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'At 1126 on 12 June 1952 an object was seen on the radar screen of the Marrakech radar site in French Morocco: above
+  60,000 feet, with an air speed calibrated at 652 knots, on a compass heading of 180 degrees that changed to about 169 degrees.
+  Nothing was seen by eye, visual flight conditions held, and the only other air activity was a Navy plane flying toward the
+  site. The 5th Air Division intelligence directorate reported it on 4 August 1952 from a radar mechanic''s account.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The radar mechanic and control-room staff are named only by blacked-out entries; they are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
 details:
-- text: 'Observer column: Military (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 43, June 1952 list, entry 32
-  verification: verified_ocr
-  as_written: Military (RADAR)
+- text: The report was not sent by electrical means 'due to the timeliness of the report reaching this headquarters'; an earlier
+    intelligence report on the same incident was dated 26 July 1952. The form shows the evaluation entry A-1 (as read).
+  origin: source_text
+  ref: doc-bb-1952-06-12-marrakech-morocco
+  pages: frame 00660
+  verification: verified
+- text: No weather or other explanation is offered in the report; no other sightings were reported.
+  origin: source_text
+  ref: doc-bb-1952-06-12-marrakech-morocco
+  pages: frame 00661
+  verification: verified
 sensors:
 - kind: radar
   status: known
-  detail: The observer column marks radar.
+  detail: Seen on the radar screen of a modified SCR-584 set (as read); no visual sighting; the only other air activity was
+    a Navy plane flying toward the site at 346 knots; visual flight conditions.
   refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 43, June 1952 list, entry 32
-    verification: verified_ocr
+  - ref: doc-bb-1952-06-12-marrakech-morocco
+    pages: frames 00660, 00661
+    verification: verified
+features:
+  object_count:
+    as_written: an unidentified flying object
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-12-marrakech-morocco
+    pages: frames 00660, 00661
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: air speed was calibrated at 652 knots; compass reading 180 degrees then changed to approximately 169 degrees
+    origin: source_text
+    ref: doc-bb-1952-06-12-marrakech-morocco
+    pages: frame 00661
+    verification: verified
+  altitude:
+    as_written: above 60,000 feet
+    value: over 60,000 ft
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-12-marrakech-morocco
+    pages: frame 00661
+    verification: verified
