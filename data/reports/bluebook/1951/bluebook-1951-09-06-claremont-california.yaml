@@ -2,9 +2,13 @@ id: bluebook-1951-09-06-claremont-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 32, September 1951 list, entry 21
+  document: doc-bb-1951-09-06-claremont-file-964
+  pages: scan p. 1, p. 4-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 32, September 1951 list, entry 21
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 42
     item: file 964
@@ -13,50 +17,163 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-08
     item: file 964
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 964 Claremont, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, wing letter, diagram and status-report extract).
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for September 1951)
-    value: '1951-09-06'
-    precision: day
+    status: conflicting
+    candidates:
+    - as_written: GMT 06/1920Z (record card); time 061920Z (wing letter)
+      value: '1951-09-06T19:20Z'
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1951-09-06-claremont-file-964
+      pages: scan p. 1, p. 4
+      verification: verified
+      note: 1920 GMT is 1220 Pacific Daylight Time. The letter also says the sky was darkening.
+    - as_written: 'TIME: 1920 HOURS, DATE: 6 Sept 51 (observers'' diagram)'
+      value: '1951-09-06T19:20-07:00'
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1951-09-06-claremont-file-964
+      pages: scan p. 6
+      verification: verified
+      note: Zone not stated on the diagram; Pacific Daylight Time assumed, which matches the darkening sky.
+    - as_written: 'TIME (Local): 1120 (status report extract)'
+      value: '1951-09-06T11:20-07:00'
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1951-09-06-claremont-file-964
+      pages: scan p. 7
+      verification: verified
+      note: Digits slightly blurred; read as 1120. Neither time is picked; the date is the same on all three.
+  duration:
+    as_written: approximately 3 to 4 minutes
+    value: about 3-4 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 32, September 1951 list, entry 21
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-09-06-claremont-file-964
+    pages: scan p. 1, p. 4
+    verification: verified
 location:
-  as_written: Claremont, California
+  as_written: US Highway 66, approximately one-half mile east of Claremont, California (117 deg 50' W, 34 deg 8' N)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 32, September 1951 list, entry 21).
+  origin: source_text
+  ref: doc-bb-1951-09-06-claremont-file-964
+  note: Wing letter (scan p. 4); the diagram says approximately half a mile west and shows the car heading toward Los Angeles.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-09-06-claremont-file-964
+    pages: scan p. 4, p. 7
+    verification: verified
+    note: A technical sergeant and a staff sergeant of the 1st Fighter-Interceptor Wing headquarters squadron (the status extract says two airmen). Names are blacked out.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 6 September 1951 at Claremont, California, Blue Book
-  file 964. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    status: conflicting
+    candidates:
+    - value: 6
+      as_written: six (6) in the first sighting
+      origin: source_text
+      ref: doc-bb-1951-09-06-claremont-file-964
+      pages: scan p. 4
+      verification: verified
+      note: First group; a second sighting was one more object, seven in all.
+    - value: 1
+      as_written: one (1) in the second sighting
+      origin: source_text
+      ref: doc-bb-1951-09-06-claremont-file-964
+      pages: scan p. 4
+      verification: verified
+      note: Single object following the same course; the record card says 6 and 1.
+  shape:
+  - term: not_stated
+    as_written: no discernible shape or size due to altitude and distance
+    origin: source_text
+    ref: doc-bb-1951-09-06-claremont-file-964
+    pages: scan p. 4
+    verification: verified
+  light:
+  - color: orange
+    as_written: bright orange light
+    detail: The diagram says far brighter than the sun's reflection at that hour.
+    origin: source_text
+    ref: doc-bb-1951-09-06-claremont-file-964
+    pages: scan p. 1, p. 4, p. 6
+    verification: verified
+  motion:
+  - term: formation
+    as_written: irregular incomplete circle with last two objects situated well intoward the center of the formation
+    origin: source_text
+    ref: doc-bb-1951-09-06-claremont-file-964
+    pages: scan p. 4, p. 6
+    verification: verified
+  - term: transit
+    as_written: straight and level flight, no apparent change in course or altitude; course approximately 280 degrees
+    detail: The single object followed the same course and altitude about 2 miles from the observers. All faded in the distance over the top of a coastal fog bank.
+    origin: source_text
+    ref: doc-bb-1951-09-06-claremont-file-964
+    pages: scan p. 4, p. 7
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: Sound none
+    detail: The letter gives passing road traffic as the reason no sound was heard.
+    origin: source_text
+    ref: doc-bb-1951-09-06-claremont-file-964
+    pages: scan p. 4
+    verification: verified
+  altitude:
+    as_written: estimated 10-12,000 feet
+    value: about 10,000-12,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-09-06-claremont-file-964
+    pages: scan p. 1, p. 4
+    verification: verified
+details:
+- text: The letter gives the speed as unknown because of the altitude and distance.
+  as_written: speed unknown due to altitude and distance
+  origin: source_text
+  ref: doc-bb-1951-09-06-claremont-file-964
+  pages: scan p. 4
+  verification: verified
+- text: 'First group estimated 10-12 miles west of the observers on a course of about 280 degrees. The observers stopped their
+    car and stood beside it. Weather near them was clear except for a distant coastal fog bank to the west; the objects appeared
+    much higher than the fog bank; no wind; the sky was darkening. No aerodynamic features, trail or exhaust were seen.'
+  origin: source_text
+  ref: doc-bb-1951-09-06-claremont-file-964
+  pages: scan p. 4, p. 5
+  verification: verified
+- text: 'Air Force wording in the file (attributed, not findings here): the wing letter calls both men "very reliable" and experienced
+    in recognising planes; the record card comment reads "Case is UNIDENTIFIED" and its conclusions box has the typed word
+    UNIDENTIFIED beside Other and a mark at Unknown. The status-report extract says "No investigation".'
+  as_written: Case is UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-09-06-claremont-file-964
+  pages: scan p. 1, p. 5, p. 7
+  verification: verified
+summary: 'Two Air Force sergeants driving west on US 66 near Claremont, California, on 6 September 1951 stopped and watched
+  six bright orange lights in an irregular, incomplete circle, then a single one on the same course, at an estimated 10,000-12,000
+  ft and some 10-12 miles away, for 3-4 minutes; they faded over a coastal fog bank. Sources give the time as 1920 GMT, 1920
+  hours and 1120 local. Blue Book carried it as "UNIDENTIFIED".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The observers' names are blacked out on the copy; they stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 32, September 1951 list, entry 21
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

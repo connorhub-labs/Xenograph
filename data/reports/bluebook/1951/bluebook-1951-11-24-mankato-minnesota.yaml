@@ -2,9 +2,13 @@ id: bluebook-1951-11-24-mankato-minnesota
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 34, November 1951 list, entry 11
+  document: doc-bb-1951-11-24-mankato-file-1013
+  pages: scan p. 1-8
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 34, November 1951 list, entry 11
+    note: Blue Book's case listing, evaluation Unidentified; observer column Military.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 44
     item: file 1013
@@ -13,46 +17,149 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1013
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll; read through the archive.org copy (eight pages).
+  note: Case file read on the page images (record card, forwarding letter, two-part intelligence report, message traffic, status extracts).
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for November 1951)
-    value: '1951-11-24'
-    precision: day
+    as_written: 24/2153Z November (intelligence report); GMT 24/2153Z (record card, local box blank); time (local) 1553 (status extracts)
+    value: '1951-11-24T15:53-06:00'
+    precision: approx_minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 34, November 1951 list, entry 11
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 3, p. 4, p. 7, p. 8
+    verification: verified
+    note: 2153 GMT and 1553 local (Central Standard Time) agree; the card's own local-time box is blank.
+  duration:
+    as_written: approximately five (5) seconds
+    value: about 5 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 4
+    verification: verified
+    note: The status extracts give length observed as "Unknown".
 location:
-  as_written: Mankato, Minnesota
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 34, November 1951 list, entry 11).
+  status: conflicting
+  candidates:
+  - as_written: Mankato, Minnesota
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1
+    verification: verified
+    note: Record card location box.
+  - as_written: 40 SW of Minneapolis; flying CAP south of MPLS
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 3
+    verification: verified
+    note: Area reported on, Air Intelligence Information Report. The observer's position is given only as geo-reference grid FJMQ 1720 (scan p. 3, p. 4).
+  - as_written: Minneapolis, Minn.
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 7, p. 8
+    verification: verified
+    note: Status-report extracts (the first letters are faint).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: known
+    value: 1
+    as_written: Wingman did not see object
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 3, p. 4
+    verification: verified
+    note: Seen by the leader of a flight of two F-51s; the wingman, on the leader's left wing, did not see it. Neither pilot is named here (both are named in the file).
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 24 November 1951 at Mankato, Minnesota, Blue Book file
-  1013. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 4
+    verification: verified
+  shape:
+  - term: wing_shaped
+    as_written: shape same as Northrop Flying Wing, color milky white, approximately 8' wing span
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 3, p. 4
+    verification: verified
+  motion:
+  - term: hovering
+    as_written: "appeared to be hanging in the air; Speed: Hovering (status extracts)"
+    detail: The report also gives heading east in level flight, speed undetermined, and that it disappeared in the distance; it passed about 100 ft above and 100 ft to the left of the flight leader.
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 3, p. 4, p. 7, p. 8
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No trail or exhaust, no sound, no maneuvers
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 4
+    verification: verified
+  size:
+    as_written: approximately eight (8) feet across
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 4
+    verification: verified
+    note: An estimate from a pilot in a plane passing the object at stated distances of about 100 ft.
+  altitude:
+    as_written: 25,000 ft (observer's plane, F-51 at 210 IAS)
+    value: 25,000 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 3, p. 4, p. 7
+    verification: verified
+sensors:
+- kind: radar
+  status: known
+  detail: The ground-control-intercept controller had nothing on the scope other than the two F-51s; no pick-up of the object.
+  refs:
+  - ref: doc-bb-1951-11-24-mankato-file-1013
+    pages: scan p. 1, p. 3
+    verification: verified
+details:
+- text: The report gives the speed as undetermined; the status extracts say hovering.
+  as_written: Speed undetermined
+  origin: source_text
+  ref: doc-bb-1951-11-24-mankato-file-1013
+  pages: scan p. 1, p. 4, p. 7, p. 8
+  verification: verified
+- text: 'Conditions and checks reported: weather clear and visibility unlimited, about 50 miles at 25,000 ft; the Minneapolis weather teletype sequence is copied on the report (not decoded here). The report says no activity or condition, meteorological or otherwise, was present which might account for the sighting. The flight leader turned 180 degrees afterwards and could not see the object again. The Minneapolis air-traffic control centre gave the last balloon release as from the University airport at 1446Z, landing at 1901Z about 250 miles ESE of Minneapolis-St Paul; a check with the Lowry flight service centre for classified flight plans in the last 24 hours was negative. The number and type of other local planes airborne was unknown. No physical evidence.'
+  origin: source_text
+  ref: doc-bb-1951-11-24-mankato-file-1013
+  pages: scan p. 3, p. 4
+  verification: verified
+- text: 'Handling in the file: the 31st Air Division forwarded the report (1 December 1951) to the Air Materiel Command on 4 December 1951; a message from the Air Technical Intelligence Center, dated in December 1951 (date-time group partly illegible), cites Project Grudge and asks for the pilots'' names and home station; the division answered by teletype naming two captains (the message is cut off after the second name in the scan). The status extracts give action "Pending" (extract 2) and "No conclusions" (extract 3). The report''s own evaluation box is blank. The reporting officer rated the observer "fairly reliable" (wording of the report).'
+  origin: source_text
+  ref: doc-bb-1951-11-24-mankato-file-1013
+  pages: scan p. 2, p. 3, p. 4, p. 5, p. 6, p. 7, p. 8
+  verification: verified
+- text: 'Air Force wording on the record card (attributed, not a finding here): the conclusions box has UNIDENTIFIED beside Other and the comments box repeats it; type of observation is air-visual; photos no. The forwarding letter''s subject line begins "Sighting of Unconventional".'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-11-24-mankato-file-1013
+  pages: scan p. 1, p. 2
+  verification: verified
+summary: 'At 2153 GMT (1553 local) on 24 November 1951 the leader of a flight of two F-51s on patrol at 25,000 ft under ground-control direction, heading west, saw a small milky-white object shaped like a Northrop flying wing, about 8 ft across, that appeared to hang in the air, passing about 100 ft above and 100 ft to the left in about five seconds. His wingman did not see it, the controller had no radar return, and a 180-degree turn found nothing. The card gives the place as Mankato, the report as 40 miles southwest of Minneapolis. Blue Book carried it as "UNIDENTIFIED".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The two pilots, and the officers who signed the forwarding paperwork, are named in the file and are not named here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 34, November 1951 list, entry 11
-  verification: verified_ocr
-  as_written: Military
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

@@ -2,9 +2,13 @@ id: bluebook-1951-11-18-andrews-afb-washington
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 34, November 1951 list, entry 9
+  document: doc-bb-1951-11-18-andrews-afb-file-1011
+  pages: scan p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 34, November 1951 list, entry 9
+    note: Blue Book's case listing, evaluation Unidentified; observer column Civilian (Pilot).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 44
     item: file 1011
@@ -13,47 +17,128 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-08
     item: file 1011
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll; read through the archive.org copy (four pages).
+  note: Case file read on the page images (record card, forwarding letter, controller's statement, disposition form).
+category: aerial
 observed:
   start:
-    as_written: 18 (under the heading for November 1951)
-    value: '1951-11-18'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 34, November 1951 list, entry 9
-    verification: verified_ocr
+    status: conflicting
+    candidates:
+    - as_written: 0320 EST (statement, 18 November 195[1]); Local 0320EST (record card)
+      value: '1951-11-18T03:20-05:00'
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1951-11-18-andrews-afb-file-1011
+      pages: scan p. 1, p. 3
+      verification: verified
+      note: The time at which the tower telephoned the base controller; the sighting itself was a little after the pilot's report.
+    - as_written: GMT 18/0320Z (record card)
+      value: '1951-11-18T03:20Z'
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1951-11-18-andrews-afb-file-1011
+      pages: scan p. 1
+      verification: verified
+      note: The card gives 0320 both as local (EST) and as GMT, which differ by five hours. The statement says EST. Neither is picked.
+  duration:
+    as_written: Not Reported
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1951-11-18-andrews-afb-file-1011
+    pages: scan p. 1
+    verification: verified
 location:
-  as_written: Andrews AFB, Washington
+  as_written: Andrews AFB, Washington (card); object about east of Andrews (statement); followed an airliner for about 20 miles at 8,000 ft
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 34, November 1951 list, entry 9).
+  origin: source_text
+  ref: doc-bb-1951-11-18-andrews-afb-file-1011
+  note: Record card and statement, scan p. 1 and p. 3. The base letter is headed Washington 25, D.C.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    status: conflicting
+    candidates:
+    - value: 1
+      as_written: a Capital pilot, flight 610 had reported a strange object following his DC-4
+      origin: source_text
+      ref: doc-bb-1951-11-18-andrews-afb-file-1011
+      pages: scan p. 3
+      verification: verified
+      note: The airline pilot's report reached the base only by telephone from the Washington tower (second-hand in the file).
+    - value: 2
+      as_written: I saw it (senior controller, Andrews control tower)
+      origin: source_text
+      ref: doc-bb-1951-11-18-andrews-afb-file-1011
+      pages: scan p. 3
+      verification: verified
+      note: The tower controller who wrote the statement also saw it, on two occasions. The pilot and controller are the only observers named; neither name is recorded here, and other tower or crew staff are not mentioned.
   kind:
   - pilot
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 18 November 1951 at Andrews AFB, Washington, Blue Book
-  file 1011. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-11-18-andrews-afb-file-1011
+    pages: scan p. 1
+    verification: verified
+  motion:
+  - term: pacing_reported
+    as_written: following his DC-4 for about 20 miles at 8000 feet ... then turned and went back
+    origin: source_text
+    ref: doc-bb-1951-11-18-andrews-afb-file-1011
+    pages: scan p. 3
+    verification: verified
+  - term: slow_steady
+    as_written: moving very slowly, if at all
+    detail: The controller saw it twice; later it "disappeared to the south", and he says what he saw "passed under Venus, headed south".
+    origin: source_text
+    ref: doc-bb-1951-11-18-andrews-afb-file-1011
+    pages: scan p. 3
+    verification: verified
+  altitude:
+    as_written: 8000 feet (the airliner's altitude while followed)
+    value: 8,000 ft (airliner)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1951-11-18-andrews-afb-file-1011
+    pages: scan p. 3
+    verification: verified
+    note: The height of the object itself is not stated.
+sensors:
+- kind: radar
+  status: known
+  detail: Washington radar advised it was unable to pick the object up (negative result, second-hand through the tower).
+  refs:
+  - ref: doc-bb-1951-11-18-andrews-afb-file-1011
+    pages: scan p. 1, p. 3
+    verification: verified
+details:
+- text: 'Lights: the airline pilot reported a brilliant light on the object and several other lights on it; the statement says the object was reported not to be a star, while the record card summary says it was reported to be a star.'
+  as_written: the brilliant light that it carried
+  origin: source_text
+  ref: doc-bb-1951-11-18-andrews-afb-file-1011
+  pages: scan p. 1, p. 3
+  verification: verified
+- text: 'The tower asked the base controller whether he had seen any strange planes around Andrews; he had not until told of the airline pilot''s report; he then saw the object east of the base, looked away, and when he looked again it was gone and only a bright star remained, which he said was the same star he had seen near the object. He saw the object a second time and it disappeared to the south. The tower asked for a plane to check; an F-94 in the area flew south and saw nothing.'
+  origin: source_text
+  ref: doc-bb-1951-11-18-andrews-afb-file-1011
+  pages: scan p. 3
+  verification: verified
+- text: 'Wording in the file (attributed, not findings here): the controller wrote that base operations later told him the object could have been Venus, and that the weather office said Venus stands out on a cold clear night and at times creates strange illusions; his answer was "Could be, but what I saw passed under Venus, headed south." The record card has the typed word UNIDENTIFIED beside Other and in the comments box. The card says the object was "reported to be a star", where the statement says it was reported not to be a star; the two are not reconciled in the file. A disposition form notes that the forwarded reports reached Headquarters USAF only on 11 April 1952.'
+  as_written: UNIDENTIFIED
+  origin: source_text
+  ref: doc-bb-1951-11-18-andrews-afb-file-1011
+  pages: scan p. 1, p. 3, p. 4
+  verification: verified
+summary: 'At about 0320 EST on 18 November 1951 a Capital Airlines pilot (DC-4, flight 610) told the Washington tower that a strange object with a brilliant light and several other lights had followed him for about 20 miles at 8,000 ft and then turned back. The tower controller at Andrews Air Force Base, telephoned by the Washington tower, saw it east of the base, moving very slowly if at all, and again later heading south below Venus; an F-94 sent to look saw nothing and Washington radar had no return. Base staff suggested Venus. Blue Book carried it as "UNIDENTIFIED".'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: The controller and the airline pilot are private individuals; the controller's name is blacked out on the statement and neither is named here.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Civilian (Pilot).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 34, November 1951 list, entry 9
-  verification: verified_ocr
-  as_written: Civilian (Pilot)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
