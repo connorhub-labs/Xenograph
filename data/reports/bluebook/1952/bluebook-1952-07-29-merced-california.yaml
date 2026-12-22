@@ -2,9 +2,13 @@ id: bluebook-1952-07-29-merced-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 60, July 1952 list, entry 8
+  document: doc-bb-1952-07-29-merced-california
+  pages: pp. 1-6
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 60, July 1952 list, entry 8
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 70
     item: file 1738
@@ -13,56 +17,181 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-13
     item: file 1738
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll (file number from the 1976 index); read on the NARA catalog page images (frames 0574-0579).
+      No project record card was found next to these pages.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1738 Merced, Calffornia
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: 'Case file read on the page images: the report cover page (twice), the interview, a weather page and two sketches.
+    No record card was found for this case.'
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for July 1952)
-    value: '1952-07-29'
-    precision: day
+    as_written: 1635 PDT (Part I of the report); approximately 1544 PDT (interview)
+    status: conflicting
+    origin: source_text
+    precision: approx_minute
+    candidates:
+    - value: 1952-07-29T16:35-07:00
+      as_written: first sighted at 1635 PDT
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1952-07-29-merced-california
+      pages: p. 1
+      verification: verified
+      note: Form 112 Part I summary.
+    - value: 1952-07-29T15:44-07:00
+      as_written: At approximately 1544 PDT
+      precision: approx_minute
+      origin: source_text
+      ref: doc-bb-1952-07-29-merced-california
+      pages: p. 3
+      verification: verified
+      note: Form 112 Part II narrative of the interview.
+    note: The two parts of the same report differ by 51 minutes; the file does not say which is right.
+  duration:
+    as_written: approximately two (2) minutes
+    value: 2 min
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 60, July 1952 list, entry 8
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-29-merced-california
+    pages: p. 1, p. 3
+    verification: verified
 location:
-  as_written: Merced, California
+  as_written: Merced, California (in front of a private house)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 60, July 1952 list, entry 8).
+  origin: source_text
+  ref: doc-bb-1952-07-29-merced-california
+  note: Case file p. 1, p. 3.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-29-merced-california
+    pages: p. 3
+    verification: verified
+    note: A man (about 37, self-employed, a former Air Force navigation student and ground-radar airman) and his employee,
+      a young man; the narrative says others, including a woman, were present and saw it at the same time.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 July 1952 at Merced, California, Blue Book file 1738.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-29-merced-california
+    pages: p. 3
+    verification: verified
+    note: A translucent silvery light was also seen behind it, apparently not connected.
+  shape:
+  - term: disc
+    as_written: perfectly round; "like a discus from the side"
+    detail: 'Size by thumb at arm''s length: slightly larger than an end-on lead pencil; the witness put its actual size at
+      slightly larger than a B-29.'
+    origin: source_text
+    ref: doc-bb-1952-07-29-merced-california
+    pages: p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: translucent silvery light behind the object a distance equal to two of its diameters
+    detail: The body itself looked black at first, then dark blue "similar to the color Navy planes are painted".
+    origin: source_text
+    ref: doc-bb-1952-07-29-merced-california
+    pages: p. 3
+    verification: verified
+  motion:
+  - term: descending
+    as_written: tipped on edge into a steep dive, two or three thousand feet
+    detail: Did not pull out like a plane but righted itself smoothly and stopped, then circled slowly to the left twice and
+      left at high speed to the north-north-east through a hole in the clouds; the witness estimated about 10 miles in 10
+      seconds, much faster than two B-29s in the area.
+    origin: source_text
+    ref: doc-bb-1952-07-29-merced-california
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: roar
+    as_written: a noise which sounded like a jet fighter passing over
+    detail: Heard first, which drew attention; no other sound.
+    origin: source_text
+    ref: doc-bb-1952-07-29-merced-california
+    pages: p. 3
+    verification: verified
+  altitude:
+    as_written: just below the clouds, estimated 12,000 ft; weather office said clouds at 20,000 ft
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-07-29-merced-california
+    pages: p. 1, p. 3
+    verification: verified
+    note: These are two figures for the cloud base the object was seen against, not for the object.
+    candidates:
+    - value: 12,000 ft
+      as_written: about 12,000 feet
+      origin: source_text
+      ref: doc-bb-1952-07-29-merced-california
+      pages: p. 1, p. 3
+      verification: verified
+      note: The witness's estimate of the cloud base.
+    - value: 20,000 ft
+      as_written: they were at 20,000 feet
+      origin: source_text
+      ref: doc-bb-1952-07-29-merced-california
+      pages: p. 1
+      verification: verified
+      note: Castle AFB weather office, by telephone.
+details:
+- text: Form 112 IR-100-52 of the 93rd Bomb Wing intelligence office, Castle AFB, is dated 1 August 1952 (date of information
+    29 July) and gives the evaluation "Unknown"; a hand-written "Unk" and the number 40 are on it. The report was prepared
+    by the wing's assistant intelligence officer, a captain, after interviewing the witness the day after; the witness had
+    phoned the Castle AFB weather officer and the officer of the day.
+  origin: source_text
+  ref: doc-bb-1952-07-29-merced-california
+  pages: p. 1
+  verification: verified
+  as_written: Unknown
+- text: The interviewing officer wrote that the witness impressed him as very sincere and "not readily excited", reluctant
+    to tell anyone for fear of the reaction, and positive that it was no ordinary object. All its movements and its acceleration
+    were described as extremely smooth.
+  origin: source_text
+  ref: doc-bb-1952-07-29-merced-california
+  pages: p. 3
+  verification: verified
+  as_written: not readily excited
+- text: The last text page (printed mirror-reversed on the film, partly legible) says the witness was interviewed again at
+    1915 on 30 July and gives Castle AFB weather for 29 July (broken cloud at 20,000 ft at 1330 PST; broken at 18,000 and
+    overcast at 25,000 ft at 1630 PST, as read).
+  origin: source_text
+  ref: doc-bb-1952-07-29-merced-california
+  pages: p. 4
+  verification: verified
+- text: 'Two sketches follow: figure 1, the side view of an elongated disc-like form with arrows, and figure 2, the circling
+    and departure path.'
+  origin: source_text
+  ref: doc-bb-1952-07-29-merced-california
+  pages: p. 5, p. 6
+  verification: verified
+- text: The Air Force case listing evaluates this entry as Unidentified.
+  origin: source_text
+  ref: doc-bb-1952-07-29-merced-california
+  pages: p. 1
+  verification: verified
+  as_written: Unidentified
+summary: At about 1635 PDT (the interview narrative says about 1544) on 29 July 1952 a man in Merced, California, and his
+  employee saw one perfectly round dark object (black, then dark blue) beneath the clouds, after hearing a noise like a jet;
+  it dived steeply, stopped, circled slowly twice to the left with a faint silvery light behind it, and left at high speed
+  to the north-north-east through a hole in the cloud in about two minutes. The 93rd Bomb Wing intelligence report of 1 August
+  evaluates it "Unknown"; Blue Book's listing evaluates it as Unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness, his employee and the others present are private persons; the file blacks out their names and addresses.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 60, July 1952 list, entry 8
-  verification: verified_ocr
-- text: The listing marks this entry 'CARDS MISSING'.
-  as_written: CARDS MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 60, July 1952 list, entry 8
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
