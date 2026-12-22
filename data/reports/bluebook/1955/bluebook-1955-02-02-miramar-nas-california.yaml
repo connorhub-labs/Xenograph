@@ -2,57 +2,146 @@ id: bluebook-1955-02-02-miramar-nas-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 114, February 1955 list, entry 3
+  document: doc-bb-1955-02-02-miramar-file-3416
+  pages: p. 1-7
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 114, February 1955 list, entry 3
+    note: Blue Book's case listing (entry for this case), evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 122
     item: file 3416
     note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
       margin and confirmed by counting case entries between two numbered cases in the Gross list.
     verification: verified_ocr
-  - ref: doc-nara-t1206-roll-22
-    item: file 3416
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 3416 Miramar NAS, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  - ref: doc-nara-t1206-roll-22
+    item: file 3416
+    note: The case file is on this roll (by the file number in the 1976 roll index); read through the archive.org copy.
+  note: 'Case file read on the page images: record card, the witness''s own memorandum, OSI and ATIC correspondence.'
+category: aerial
 observed:
   start:
-    as_written: 2 (under the heading for February 1955)
-    value: '1955-02-02'
-    precision: day
+    as_written: 1150 hours, 2 February 1955 (GMT 02/1950Z)
+    value: '1955-02-02T11:50:00-08:00'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 114, February 1955 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1, p. 2
+    verification: verified
+    note: Record card and memorandum.
+  duration:
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1
+    note: The record card leaves length of observation blank; the memorandum says the object stood still for 5 to 10 seconds
+      after descending.
+    verification: verified
 location:
-  as_written: Miramar NAS, California
+  as_written: immediately off the east end of the main runway, NAS Miramar, on highway 395, heading south
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 114, February 1955 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1955-02-02-miramar-file-3416
+  note: The observer was driving off the station; he put the object 3 to 5 miles away at the 5 o'clock position. Read on p.
+    2 of the case file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1 Witness
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1, p. 6
+    verification: verified
+    note: One Navy officer (a lieutenant commander with about 26 years in naval aviation, by his own account); a handwritten
+      '1 Witness' appears on the Navy district letter.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 2 February 1955 at Miramar NAS, California, Blue Book
-  file 3416. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+features:
+  object_count:
+    as_written: one
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1
+    verification: verified
+  shape:
+  - term: sphere
+    as_written: spherical or near sphereical shape
+    detail: His belief; the distance prevented judging rotation, openings or protrusions.
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 3
+    verification: verified
+  light:
+  - color: white
+    as_written: White in color highly polished surface
+    detail: Off white, reflecting sunlight.
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1, p. 2
+    verification: verified
+  - behavior: color_change
+    as_written: Change from white to a reddish-brown color
+    detail: The change came at the moment of acceleration.
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: descending
+    as_written: object descended at a steady rate
+    detail: About 300-500 feet per minute (as typed '3 to 500'); motion seemed erratic at first.
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1, p. 2
+    verification: verified
+  - term: stationary
+    as_written: complete stand still for a period of 5 to 10 seconds
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 2
+    verification: verified
+  - term: rapid_departure
+    as_written: suddenly accelerated to a tremendous speed
+    detail: Estimated at not less than 1000 to 1500 miles an hour; course about 170 degrees.
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 1-3
+    verification: verified
+  size:
+    as_written: not less than 25 to 35 feet in diameter and could conceivably have been 100 feet
+    value: 25-100 ft diameter
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 3
+    verification: verified
+    note: The witness's guess, which he said he could not make reliable.
+  altitude:
+    as_written: between 10 and 20 thousand feet, probably closer to 20 thousand
+    value: 10,000-20,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-02-02-miramar-file-3416
+    pages: p. 2
+    verification: verified
+    note: First observed; it then descended 3 to 5 thousand feet.
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +149,61 @@ details:
   pages: PDF p. 114, February 1955 list, entry 3
   verification: verified_ocr
   as_written: Military
+- text: He was driving past the end of the runway when he saw two F7U3 jets wing to wing and an FJ3 crossing them on the downwind
+    leg; a second FJ3 seemed to have only one wheel down. Watching for an emergency, he saw an object just behind and below
+    the FJ3, first taking it for a canopy falling from the plane.
+  origin: source_text
+  ref: doc-bb-1955-02-02-miramar-file-3416
+  pages: p. 2
+  verification: verified
+- text: He allowed for spots before the eyes, a dirty windshield and eye strain, raised his glasses, rubbed his eyes and looked
+    away for an instant before looking again.
+  origin: source_text
+  ref: doc-bb-1955-02-02-miramar-file-3416
+  pages: p. 2
+  verification: verified
+- text: A short brown vapor trail or exhaust remained where the object had been and dissipated quickly in a fairly high wind.
+  origin: source_text
+  ref: doc-bb-1955-02-02-miramar-file-3416
+  pages: p. 2, p. 3
+  verification: verified
+- text: He wrote that it was not a plane in the normal sense, that it was a solid object with a definite mass and not a reflection
+    or optical illusion.
+  as_written: a solid object, a definite mass
+  origin: source_text
+  ref: doc-bb-1955-02-02-miramar-file-3416
+  pages: p. 3
+  verification: verified
+- text: The 18th District OSI, Maywood, California, forwarded the memorandum to ATIC on 2 March 1955 and wrote that no investigation
+    was contemplated; the 5th District OSI forwarded it on 14 March.
+  origin: source_text
+  ref: doc-bb-1955-02-02-miramar-file-3416
+  pages: p. 4, p. 5
+  verification: verified
+- text: ATIC asked him (21 March, through Naval Intelligence; the Eleventh Naval District repeated the request on 22 April)
+    to complete the Air Force technical information sheet, calling the memorandum comprehensive and well prepared. A handwritten
+    note on the ATIC routing sheet says the questionnaire was never returned.
+  as_written: questionnaire never returned
+  origin: source_text
+  ref: doc-bb-1955-02-02-miramar-file-3416
+  pages: p. 6, p. 7
+  verification: verified
+- text: 'Conclusion boxes on the record card: Unknown marked; ''UNIDENTIFIED'' typed after ''Other'' and again under Comments.'
+  origin: source_text
+  ref: doc-bb-1955-02-02-miramar-file-3416
+  pages: p. 1
+  verification: verified
+summary: At 1150 on 2 February 1955 a Navy officer driving south on highway 395 just off the east end of the main runway at
+  NAS Miramar, California, saw one off-white, highly polished object, in his judgement spherical, fall steadily from a height
+  of 10,000-20,000 ft, stand still for 5-10 seconds, turn reddish-brown and accelerate instantly to an estimated 1,000-1,500
+  mph, leaving a short brown trail. His memorandum is the main source; the file shows no Air Force investigation and a questionnaire
+  he was asked to complete was never returned.
+privacy:
+  names_removed: true
+  note: The officer is a private individual in this record; his name is left out.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

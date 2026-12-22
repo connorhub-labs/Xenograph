@@ -2,9 +2,13 @@ id: bluebook-1955-05-23-cheyenne-wyoming
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 119, May 1955 list, entry 21
+  document: doc-bb-1955-05-23-cheyenne-file-3565
+  pages: p. 1-11
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 119, May 1955 list, entry 21
+    note: Blue Book's case listing (entry for this case), evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 127
     item: file 3565
@@ -19,40 +23,178 @@ source_ref:
     item: 3565 Cheyenne, Wyoming
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  - ref: doc-nara-t1206-roll-22
+    item: file
+    note: The case file is on this roll (by the file number in the 1976 roll index); read through the archive.org copy.
+  note: 'Case file read on the page images: record card, index card, transmittal letters, an OSI memorandum and two airmen''s
+    statements with sketches.'
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for May 1955)
-    value: '1955-05-23'
-    precision: day
+    as_written: 'approximately 2400 hours, 22 May 1955 (card: 23 May)'
+    status: conflicting
+    candidates:
+    - as_written: 2400 PST, GMT 24/0700Z, 23 May 1955
+      value: '1955-05-23T00:00:00-07:00'
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1955-05-23-cheyenne-file-3565
+      pages: p. 1, p. 5
+      verification: verified
+      note: Record card (the 'PST' is typed; 0700Z matches Mountain Standard time) and OSI memorandum paragraph 1 ('approximately
+        2400 hours, 22 May').
+    - as_written: approximately 2345 hours, 22 May 1955 to 0030 hours, 23 May 1955
+      value: '1955-05-22T23:45:00-07:00'
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1955-05-23-cheyenne-file-3565
+      pages: p. 6
+      verification: verified
+      note: OSI memorandum item c(1); the second airman writes between 2345 and 0030.
+    - as_written: between 2400 hours and 0100 hours
+      value: '1955-05-23T00:00:00-07:00'
+      precision: range
+      origin: source_text
+      ref: doc-bb-1955-05-23-cheyenne-file-3565
+      pages: p. 9
+      verification: verified
+      note: The first airman's statement.
+    origin: source_text
+    note: The Blue Book listing and the record card file it under 23 May; the memorandum puts the start on the night of 22
+      May. The UFOB index card has a hand-corrected time group (24/0645Z, replacing 23/0700Z).
+  duration:
+    as_written: approx 5 mins 16 secs
+    value: 316 s
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 119, May 1955 list, entry 21
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 1, p. 6
+    verification: verified
+    note: Record card; the memorandum says object 3 was in sight about five minutes, in intervals.
 location:
-  as_written: Cheyenne, Wyoming
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 119, May 1955 list, entry 21).
+  as_written: south of Cheyenne, Wyoming, on US Highway 85
+  status: conflicting
+  candidates:
+  - as_written: 'approximately five miles south of Cheyenne, Wyoming, while their car was parked on US Highway #85'
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 5
+    verification: verified
+    note: OSI memorandum paragraph 1; item d places the observers between the junctions of US 85 and 87 at the southerly city
+      limits.
+  - as_written: about 10 miles from Cheyenne, on a hill, on the Denver highway, coming back from Greeley on route 85
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 9, p. 10
+    verification: verified
+    note: Both airmen's statements.
+  origin: source_text
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 5, p. 9
+    verification: verified
+    note: Two airmen of the 3457th Student Squadron stayed with the car; four airmen had been in it, two went for gas. A handwritten
+      'Multi' note appears on the transmittal.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 23 May 1955 at Cheyenne, Wyoming, Blue Book file 3565.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+features:
+  object_count:
+    as_written: four
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 1, p. 5
+    verification: verified
+  shape:
+  - term: rectangular
+    as_written: slender, rectangular, in vertical position
+    detail: Objects 1 and 2 (white); the first airman likened them to a pencil with a white light all around.
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 1, p. 5, p. 6
+    verification: verified
+  - term: oval
+    as_written: oval with protruding top
+    detail: Objects 3 and 4; the airmen's sketches show a rounded body with a raised top and a flange-like rim.
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 1, p. 5
+    verification: verified
+  - term: cone
+    as_written: cone shaped objects
+    detail: The first airman's statement for the pair that appeared after the first two.
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 9
+    verification: verified
+  light:
+  - color: white
+    as_written: white
+    detail: Objects 1 and 2, illuminated with a white light; objects 3 and 4 showed white side lights.
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 1, p. 5, p. 6
+    verification: verified
+  - color: violet
+    as_written: intermittent bluish purple illumination
+    detail: Objects 3 and 4 were dark between periods of illumination; their size and shape were judged during the bluish-purple
+      light.
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 1, p. 5, p. 6
+    verification: verified
+  motion:
+  - term: disappearing_reappearing_reported
+    as_written: disappeared ... it was there again
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 6, p. 9
+    verification: verified
+  - term: ascending
+    as_written: began a southward ascending movement
+    detail: Objects 3 and 4 went out of sight in about ten seconds; the second airman writes that the pair rose almost straight
+      up and toward the south.
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 6, p. 10
+    verification: verified
+  - term: formation
+    as_written: Side by side
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 6
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound, no trail
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 1, p. 5
+    verification: verified
+  size:
+    as_written: slightly larger than baseball
+    value: apparent size slightly larger than a baseball
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 5
+    verification: verified
+    note: Apparent size; the reference distance is not stated.
+  altitude:
+    as_written: ten (10) feet above the horizon
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-05-23-cheyenne-file-3565
+    pages: p. 6
+    verification: verified
+    note: Objects 1 and 2 on first sight as written (an angular height is probably meant); objects 3 and 4 at an undetermined
+      height.
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +202,63 @@ details:
   pages: PDF p. 119, May 1955 list, entry 21
   verification: verified_ocr
   as_written: Military
+- text: 'Sequence in the memorandum: object 1 in sight five to six seconds, then gone; objects 1 and 2 again for about ten
+    seconds; object 3 was observed for about five minutes and object 4 moved into sight alongside it, moving west.'
+  origin: source_text
+  ref: doc-bb-1955-05-23-cheyenne-file-3565
+  pages: p. 6
+  verification: verified
+- text: The memorandum records the airmen's report to a sergeant at 0730 on 23 May and their interview on 26 May; no interception,
+    no equipment used and no physical evidence.
+  origin: source_text
+  ref: doc-bb-1955-05-23-cheyenne-file-3565
+  pages: p. 5, p. 9
+  verification: verified
+- text: 'Weather per the memorandum: observers said clear with unlimited visibility; the Weather Bureau gave a ceiling at
+    1,000 ft from about 2000 to 2400, broken to scattered cloud at 1,000 ft clearing about 2328, visibility 15 miles, surface
+    wind 340 degrees at 8 knots; a Weather Bureau meteorologist advised no unusual meteorological or astronomical conditions.'
+  origin: source_text
+  ref: doc-bb-1955-05-23-cheyenne-file-3565
+  pages: p. 7
+  verification: verified
+- text: 'Air traffic: the tower operator said the only traffic that could have been in the area was an airliner (a DC-3) that
+    left Cheyenne for Denver at 2343 on 22 May.'
+  origin: source_text
+  ref: doc-bb-1955-05-23-cheyenne-file-3565
+  pages: p. 7
+  verification: verified
+- text: 'ATIC''s typed comment on the record card: the report was received in AE-5 on 13 June 1955 from the 4602d; ''although
+    the evaluation of unknown was given, there is strong possibility that objects were res balloons released from California
+    or Minnesota''. See ana-atic-1955-05-23-cheyenne-card-note.'
+  as_written: strong possibility
+  origin: source_text
+  ref: doc-bb-1955-05-23-cheyenne-file-3565
+  pages: p. 1
+  verification: verified
+- text: The 4602d Air Intelligence Service Squadron forwarded the report to ATIC as 'unresolved' because of the time elapsed
+    before notification and because the OSI investigation produced no significant conclusions.
+  origin: source_text
+  ref: doc-bb-1955-05-23-cheyenne-file-3565
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'Record card boxes: Unknown marked; ''UNIDENTIFIED'' typed after ''Other''. The UFOB index card marks no conclusion
+    box.'
+  origin: source_text
+  ref: doc-bb-1955-05-23-cheyenne-file-3565
+  pages: p. 1
+  verification: verified
+summary: 'Around midnight on 22-23 May 1955 two airmen at a stalled car on US 85 south of Cheyenne, Wyoming (four had been
+  in the car), saw four objects side by side: two white, slender, vertical and rectangular and two dark, oval with a protruding
+  top, which lit up intermittently in bluish-purple. They appeared and disappeared, the second pair rose toward the south,
+  and the pair seen longest stayed in view about five minutes. No sound or trail. OSI interviewed them four days later; the
+  squadron forwarded the file as unresolved, and ATIC''s note on the card raises a possible research-balloon explanation.'
+privacy:
+  names_removed: true
+  note: The airmen's names are blacked out on most pages and are not recorded; one airman is named in the other's statement,
+    left out here.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

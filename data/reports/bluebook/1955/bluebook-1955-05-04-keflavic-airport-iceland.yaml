@@ -2,9 +2,13 @@ id: bluebook-1955-05-04-keflavic-airport-iceland
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 118, May 1955 list, entry 3
+  document: doc-bb-1955-05-04-keflavik-file-3523
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 118, May 1955 list, entry 3
+    note: Blue Book's case listing (entry for this case), evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 126
     item: file 3523
@@ -19,40 +23,139 @@ source_ref:
     item: 3523 Keflavik Airport, Iceland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  - ref: doc-nara-t1206-roll-22
+    item: file
+    note: The case file is on this roll (by the file number in the 1976 roll index); read through the archive.org copy.
+  note: 'Case file read on the page images: record card, an Air Intelligence Information Report and a two-page statement in
+    AFR 200-2 format.'
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for May 1955)
-    value: '1955-05-04'
-    precision: day
+    as_written: 1338Z, 4 May 1955 (afternoon, Keflavik)
+    value: '1955-05-04T13:38:00Z'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 118, May 1955 list, entry 3
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+    note: Both observers checked the time; Iceland local time is taken to equal Z, as the report says afternoon.
+  duration:
+    as_written: 5-8 seconds / 4 or 5 seconds
+    status: conflicting
+    candidates:
+    - as_written: 5-8 seconds
+      value: 5-8 s
+      precision: range
+      origin: source_text
+      ref: doc-bb-1955-05-04-keflavik-file-3523
+      pages: p. 1, p. 4
+      verification: verified
+      note: Record card and the adjutant's AFR 200-2 item 2f.
+    - as_written: about 4 or 5 seconds
+      value: 4-5 s
+      precision: range
+      origin: source_text
+      ref: doc-bb-1955-05-04-keflavik-file-3523
+      pages: p. 3
+      verification: verified
+      note: In the narrative of the same statement.
+    origin: source_text
 location:
-  as_written: Keflavic Airport, Iceland
+  as_written: on the ramp at the terminal, Keflavik Airport, Iceland, walking toward the new SAC hangar
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 118, May 1955 list, entry 3).
+  origin: source_text
+  ref: doc-bb-1955-05-04-keflavik-file-3523
+  note: Coordinates given in the report as 22 deg 35' 50" W, 63 deg 58' 45" N (as written). Read on p. 2, p. 4 of the case
+    file.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: the squadron commander and his adjutant
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 2, p. 3, p. 4
+    verification: verified
+    note: A lieutenant colonel (squadron commander) and a first lieutenant (adjutant), both 57th Fighter Interceptor Squadron;
+      each gave a statement.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 4 May 1955 at Keflavic Airport, Iceland, Blue Book file
-  3523. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+features:
+  object_count:
+    as_written: approximately 10
+    value: 10
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 1, p. 2
+    verification: verified
+    note: Neither observer counted; both estimated about ten.
+  shape:
+  - term: round
+    as_written: Round
+    detail: The adjutant also says oval in shape; the commander says all round, no wing or tail.
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 1, p. 3
+    verification: verified
+  - term: oval
+    as_written: oval in shape
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: Round, oxidized silver in color
+    detail: The commander likened them to milk of magnesia heavily diluted with water; the adjutant says almost translucent
+      with a white cast, not reflecting light.
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: very rapid and jerky
+    detail: A few moved rapidly around within the group while others held steady; the commander contrasts this with jet planes.
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 2
+    verification: verified
+  - term: transit
+    as_written: Group moved in straight line out of sight
+    detail: Flying east at an estimated 25,000-30,000 ft, from about 80 degrees elevation to about 30 degrees, into cloud.
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 3, p. 4
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 3
+    verification: verified
+  size:
+    as_written: About the size of a penny; very rough estimate of 60 to 70 feet
+    value: apparent size of a penny; est. 60-70 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 3
+    verification: verified
+    note: Adjutant; the commander gives no size.
+  altitude:
+    as_written: approximately 25 to 30,000 feet
+    value: 25,000-30,000 ft
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1955-05-04-keflavik-file-3523
+    pages: p. 3
+    verification: verified
+    note: The adjutant's estimate; the commander says only considerable altitude.
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +163,46 @@ details:
   pages: PDF p. 118, May 1955 list, entry 3
   verification: verified_ocr
   as_written: Military
+- text: One object near the centre of the group left a smoke-like trail about half way through its arc; the trail vanished
+    almost at once (about two seconds per the adjutant, who adds that it stopped before the object went behind clouds).
+  origin: source_text
+  ref: doc-bb-1955-05-04-keflavik-file-3523
+  pages: p. 2
+  verification: verified
+- text: The adjutant put the speed at well over 1,000 knots and said the objects did not compare with any jet shape or speed;
+    no contrails.
+  origin: source_text
+  ref: doc-bb-1955-05-04-keflavik-file-3523
+  pages: p. 3
+  verification: verified
+- text: 'Weather: temperature 47, dew point 32, relative humidity 52 percent; winds aloft 6,000 ft 060/7, 10,000 ft 340/5,
+    16,000 ft 230/4, 20,000 ft 220/10, 30,000 ft 200/20. The report adds that no further sightings were reported.'
+  origin: source_text
+  ref: doc-bb-1955-05-04-keflavik-file-3523
+  pages: p. 4
+  verification: verified
+- text: Report prepared 9 May 1955 by the squadron's intelligence officer; five copies to the Director of Intelligence USAF.
+  origin: source_text
+  ref: doc-bb-1955-05-04-keflavik-file-3523
+  pages: p. 2
+  verification: verified
+- text: 'Conclusion boxes on the record card: Unknown marked; ''UNIDENTIFIED'' typed after ''Other'' and under Comments. The
+    evaluation block of the Air Intelligence Information Report is blank.'
+  origin: source_text
+  ref: doc-bb-1955-05-04-keflavik-file-3523
+  pages: p. 1
+  verification: verified
+summary: At about 1338Z on 4 May 1955 a squadron commander and his adjutant walking on the ramp at Keflavik Airport, Iceland,
+  saw about ten round, oxidized-silver, almost translucent objects about 80 degrees up. They moved in a loose group, a few
+  jerking quickly about while others held steady, flew east out of sight behind cloud in 5-8 seconds (the adjutant's narrative
+  says 4 or 5), and one left a short smoke-like trail. No sound or contrails. Two statements in the squadron's report; no
+  further sightings.
+privacy:
+  names_removed: true
+  note: The two officers are named in the report as observers; they are referred to here by role only.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
