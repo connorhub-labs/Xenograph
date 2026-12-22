@@ -9,11 +9,12 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The record card carries no evaluation date.
+method: Blue Book's evaluation as written in its typed case listing and on the project record card in the case file (conclusion
+  block and the reasons typed under it).
 evidence_docs:
 - doc-usaf-bb-case-listing-1947-1958
+- doc-bb-1953-10-19-bolling-afb-file-2754
 evaluation_as_written: UNIDENTIFIED
 points:
 - claim: Blue Book's case listing evaluates this entry as unidentified.
@@ -24,10 +25,43 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
-verification: verified_ocr
+- claim: The card enters the conclusion "UNIDENTIFIED" and ends "Case UNIDENTIFIED".
+  as_written: UNIDENTIFIED
+  evidence:
+  - ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1265
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The card says the investigation regarded the sighting as a meteor and that a plane with afterburner was more likely
+    (the line is partly faint), while carrying the case as unidentified.
+  evidence:
+  - ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1265
+    verification: verified
+  bearing: complicates
+  verification: verified
+- claim: The card enters the conclusion "UNIDENTIFIED" and ends "Case UNIDENTIFIED".
+  as_written: UNIDENTIFIED
+  evidence:
+  - ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1265
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The card says the investigation regarded the sighting as a meteor and that a plane with afterburner was more likely
+    (the line is partly faint), while carrying the case as unidentified.
+  evidence:
+  - ref: doc-bb-1953-10-19-bolling-afb-file-2754
+    pages: frame 1265
+    verification: verified
+  bearing: complicates
+  verification: verified
+limitations: The card is partly faint; the words of the investigation line cannot all be read with certainty.
+verification: verified
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'

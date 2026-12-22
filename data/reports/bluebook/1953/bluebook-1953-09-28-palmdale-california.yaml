@@ -2,9 +2,17 @@ id: bluebook-1953-09-28-palmdale-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 94, September 1953 list, entry 25
+  document: doc-bb-1953-09-28-palmdale-file-2724
+  pages: frames 1001-1004 of roll 19
   also:
+  - ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frames 1001-1004 of roll 19
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 94, September 1953 list, entry 25
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 103
     item: file 2724
@@ -13,54 +21,171 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-19
     item: file 2724
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    note: The case file is on this roll, frames 1001-1004 of roll 19. Found by place, date and content, because the page images
+      do not show the file number; read through NARA page images.
+  note: Case file read on the page images of NARA microfilm T1206 roll 19 (record card and the Oxnard AFB teletype, pages
+    1 and 2).
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for September 1953)
-    value: '1953-09-28'
-    precision: day
+    as_written: 28 September 53 (card 29/0310Z); visual sighting 1900 PST, radar 1910 PST
+    value: 1953-09-28T19:00-08:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 94, September 1953 list, entry 25
-    verification: verified_ocr
+    note: 'The earlier of two observations: the visual one at 1900 Pacific Standard Time. The radar detection was at 1910
+      PST (29/0310Z on the card).'
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1001, frame 1002
+    verification: verified
+  duration:
+    as_written: 6 seconds at 1900 hrs, 15 seconds at 1910 hrs
+    value: 6 s visual; 15 s radar
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1001
+    verification: verified
 location:
   as_written: Palmdale, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 94, September 1953 list, entry 25).
+  origin: source_text
+  ref: doc-bb-1953-09-28-palmdale-file-2724
+  note: The radar contact was made by a plane on a 230 degree course over Palmdale; the second sighting was near Newhall,
+    California (frame 1004).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    precision: lower_bound
+    status: known
+    note: The crew of one F-94C with radar contact and a radar observer in a second F-94C; the teletype adds nothing on further
+      crew.
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1002, frame 1004
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 28 September 1953 at Palmdale, California, Blue Book
-  file 2724. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1001
+    verification: verified
+  shape:
+  - term: round
+    as_written: round and orange in color
+    detail: The visual sighting; on the radar scope the object was compared in size with a C-47.
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1001, frame 1004
+    verification: verified
+  light:
+  - color: orange
+    as_written: ORANGE COLORED
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1001, frame 1004
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: SPEED CONSTANT WITH UNWAVERING FLIGHT PATH
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1001, frame 1004
+    verification: verified
+  - term: stationary
+    as_written: OBJECT PAUSED
+    detail: On the radar the object paused while the operator changed from automatic search to hand control, then disappeared
+      from the maximum range limits.
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1002
+    verification: verified
+  - term: descending
+    as_written: DIMINISHING ALTITUDE
+    detail: It disappeared without noticeable acceleration but with diminishing altitude (visual sighting).
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1004
+    verification: verified
+  sound:
+  - term: not_stated
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1004
+    verification: verified
+  size:
+    as_written: SIZE OF TENNIS BALL
+    value: apparent size of a tennis ball
+    status: known
+    note: The visual sighting; an apparent size as judged from the plane.
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1004
+    verification: verified
+  altitude:
+    as_written: 21,000 feet (the plane)
+    value: observers' planes at 21,000 ft
+    status: known
+    note: The teletype gives the altitude of the planes, not of the object.
+    origin: source_text
+    ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1002, frame 1004
+    verification: verified
+sensors:
+- kind: radar
+  status: known
+  detail: Detected on the radar set of an F-94C for 15 seconds beginning 1910 PST; the second sighting was by a radar observer
+    in another F-94C whose radar was inoperative.
+  refs:
+  - ref: doc-bb-1953-09-28-palmdale-file-2724
+    pages: frame 1001, frame 1002, frame 1004
+    verification: verified
+details:
+- text: 'Radar contact: object 60 degrees to port at four nautical miles when first seen; it paused while the operator changed
+    from automatic search to hand control, then vanished from maximum range while being pursued on a 060 azimuth. The teletype
+    gives the speed as about 2,000 knots (the card says 2,000 mph); the speed precluded an intercept attempt. On the scope
+    the object was about the size of a C-47 through fuzzy returns. The plane flew a 230 degree course at 300 knots, 21,000
+    ft.'
+  origin: source_text
+  ref: doc-bb-1953-09-28-palmdale-file-2724
+  pages: frame 1001, frame 1002, frame 1004
+  verification: verified
+- text: Visual sighting by a radar observer in a second F-94C at 1900 PST, 6 seconds, near Newhall, on a 230 degree course
+    at 21,000 ft and 220 knots; the object was 90 degrees to port with an estimated speed of 500-600 knots, left no trail
+    or exhaust, and the means of its motion was unknown. The teletype says "same or another object".
+  origin: source_text
+  ref: doc-bb-1953-09-28-palmdale-file-2724
+  pages: frame 1004
+  verification: verified
+- text: The night was clear with slight haze at low levels; other planes in the vicinity saw nothing, and radar sites reported
+    negative.
+  origin: source_text
+  ref: doc-bb-1953-09-28-palmdale-file-2724
+  pages: frame 1004
+  verification: verified
+- text: The teletype is dated 30 September (received 13:12) with a handwritten "Palmdale Calif" and "1910 EST" in the margin;
+    the text itself says Pacific Standard Time.
+  origin: source_text
+  ref: doc-bb-1953-09-28-palmdale-file-2724
+  pages: frame 1002
+  verification: verified
+summary: On 28 September 1953 at 19:10 Pacific Standard Time the crew of an F-94C interceptor flying a 230 degree course at
+  21,000 ft over Palmdale, California, picked up one object on radar for 15 seconds, 4 nautical miles away; it paused while
+  the operator changed to hand control and then vanished from maximum range, the teletype giving an estimated speed of about
+  2,000 knots. Ten minutes earlier, at 19:00, a radar observer in a second F-94C near Newhall saw for 6 seconds a round orange
+  object the size of a tennis ball, 90 degrees to port, with no trail. Other planes and radar sites reported nothing. Blue
+  Book evaluated the case as unidentified.
 privacy:
-  names_removed: false
+  names_removed: true
+  note: No private person is named; the crews are military and unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: Air Visual & Air RADAR.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 94, September 1953 list, entry 25
-  verification: verified_ocr
-  as_written: Air Visual & Air RADAR
-sensors:
-- kind: radar
-  status: known
-  detail: The observer column marks radar.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 94, September 1953 list, entry 25
-    verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
