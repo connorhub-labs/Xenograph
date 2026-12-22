@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 73 | 42 | 118 | 339 |
+| [Books](#books) | 1 | 2 | 103 | 73 | 43 | 118 | 340 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 126 | 52 | 196 | **527** |
+| **All** | 2 | 6 | 145 | 126 | 53 | 196 | **528** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -335,6 +335,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Arquivo UFO (Alerta Brasil)* (`doc-sifete-arquivo-ufo-alerta-brasil`) | not stated | n.d. | Pages or parts checked | [Campinas "silver rain", Brazil](events/campinas-1954.md) |  |
 | *Blue Book Unknown Files (B. Sparks), case 345, p. 84, and the Blue Book file for Farmington* (`doc-sparks-bluebook-unknown-files-case-345-farmington`) | Brad Sparks | n.d. | Not located | [Farmington, New Mexico, 17 March 1950](events/farmington-new-mexico-1950-03-17.md) |  |
 | *Blue Book Unknowns (B. Sparks), case 349, and the Stuttgart, Arkansas file (lead)* (`doc-sparks-bluebook-unknowns-case-349-stuttgart`) | Brad Sparks | n.d. | Not located | [Stuttgart, Arkansas, 20 March 1950](events/stuttgart-arkansas-1950.md) |  |
+| *Blue Book Unknowns Catalogue, case 1160 (Lake City, Tennessee), p. 232* (`doc-sparks-bb-unknowns-catalogue-1160`) | Brad Sparks | n.d. | Known second-hand | [Lake City and Oak Ridge, Tennessee, 20 November 1955: two silent objects seen at dusk by radar-squadron personnel](events/lake-city-oak-ridge-tennessee-1955-11-20.md) |  |
 | *Brad Sparks, Blue Book Unknowns, case 1447, p. 284* (`doc-sparks-2013-blue-book-unknowns-red-bluff`) | Brad Sparks | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
 | *Brad Sparks, The Blue Book Unknowns, Case 23 (Emmett, Idaho)* (`doc-sparks-blue-book-unknowns-case-23`) | Brad Sparks | n.d. | Not located | [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md) |  |
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
