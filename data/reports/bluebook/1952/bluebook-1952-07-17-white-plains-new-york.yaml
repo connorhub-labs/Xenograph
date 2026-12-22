@@ -2,9 +2,13 @@ id: bluebook-1952-07-17-white-plains-new-york
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 32
+  document: doc-bb-1952-07-17-white-plains-file-1477
+  pages: images n0-n19
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 51, July 1952 list, entry 32
+    note: Blue Book's case listing; it names a private observer, left out here.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 59
     item: file 1477
@@ -13,50 +17,166 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-11
     item: file 1477
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll, by file number; read through the archive.org copy (the scan itself shows no file number).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1502 White Plains, New York
-    note: Listed among the cases Blue Book left unexplained (cross-check).
+    note: Listed among the cases Blue Book left unexplained (cross-check). The list's number (1502) differs from the one read in NARA's margin (1477).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (card, questionnaire, teletype, Air Intelligence Information Report, letters).
+category: aerial
 observed:
   start:
-    as_written: 17 (under the heading for July 1952)
-    value: '1952-07-17'
-    precision: day
+    as_written: 3:10 P.M., Eastern daylight saving time (questionnaire); 1910Z (teletype and report)
+    value: 1952-07-17T15:10-04:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 51, July 1952 list, entry 32
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-17-white-plains-file-1477
+    pages: n18 (questionnaire 1.2), n8, n9, n0 (Z time)
+    verification: verified
+    note: The record card gives the Z time as 17/1910 and an EST local time whose digits are faint. 1910Z is 3:10 p.m. daylight
+      time. The witness marked herself certain of the time.
+  duration:
+    status: conflicting
+    note: The Air Force report gives the time the objects crossed the sky; the witness's own questionnaire gives a longer estimate.
+    candidates:
+    - as_written: 5-6 sec
+      value: 5-6 s
+      origin: source_text
+      ref: doc-bb-1952-07-17-white-plains-file-1477
+      pages: n0, n8, n9
+      verification: verified
+      note: Record card, teletype and report (the report says the objects crossed the sky in five to six seconds).
+    - as_written: 60 seconds
+      value: 60 s
+      origin: source_text
+      ref: doc-bb-1952-07-17-white-plains-file-1477
+      pages: n2 (question 12)
+      verification: verified
+      note: Witness's questionnaire; she marked herself fairly sure.
 location:
-  as_written: White Plains, New York (FOLDER)
+  as_written: White Plains, New York (outdoors in the witness's back yard, a residential area)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 51, July 1952 list, entry 32).
+  origin: source_text
+  ref: doc-bb-1952-07-17-white-plains-file-1477
+  note: Questionnaire n18-n19 and report n9. The street address is blacked out and not given here. The report puts the sighting in grid "BM 1402".
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-17-white-plains-file-1477
+    pages: n0, n5, n9
+    verification: verified
+    note: One civilian woman (age 54 on the questionnaire); the Air Force report records no other witness.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 July 1952 at White Plains, New York (FOLDER), Blue
-  Book file 1477. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-17-white-plains-file-1477
+    pages: n2 (question 17), n8, n9
+    verification: verified
+    note: The card's number-of-objects box says 1 while its own summary line says two; the teletype, report and questionnaire say two.
+  shape:
+  - term: round
+    as_written: two circles
+    detail: In the witness's drawing and words, two equal circular objects with a gap about half a diameter between them, rims
+      that looked like cut crystal, and centres that seemed to whirl; she described them as seen edge-on and later as spheres.
+      She also saw part of a dull pale gray bar or framework behind them.
+    origin: source_text
+    ref: doc-bb-1952-07-17-white-plains-file-1477
+    pages: n2, n5, n11
+    verification: verified
+  light:
+  - color: white
+    as_written: Blue white but rim was dazzling, without rays
+    detail: The rims sparkled like crystal or diamonds but did not seem to revolve.
+    origin: source_text
+    ref: doc-bb-1952-07-17-white-plains-file-1477
+    pages: n2 (question 16.2), n5
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: right angle turn
+    detail: Per the questionnaire the objects came toward the witness from north to south, made a right-angle turn to the east
+      and vanished one circle at a time. The teletype and report give a north-west to south-east course, crossing the sky
+      "shooting up and out of sight".
+    origin: source_text
+    ref: doc-bb-1952-07-17-white-plains-file-1477
+    pages: n2, n8, n9, n11
+    verification: verified
+  sound:
+  - term: hum
+    as_written: steady soft whirling sound
+    detail: The report says "whirling sound"; the witness wrote of a noise like bombers flying in formation but steadier, softer
+      and smoother than a motor, which stopped abruptly when the circles vanished.
+    origin: source_text
+    ref: doc-bb-1952-07-17-white-plains-file-1477
+    pages: n2, n5, n9
+    verification: verified
+  size:
+    as_written: approx size of Ferris wheel at that alt
+    value: apparent size of a Ferris wheel
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-17-white-plains-file-1477
+    pages: n8, n9
+    verification: verified
+    note: A comparison given by the observer and passed on in the Air Force teletype; the witness's questionnaire says the objects
+      grew larger as they came toward her.
+details:
+- text: 'The witness was lying on a cot in her back yard facing north; she heard what she took for a woodpecker, then a motor
+    noise, and looked to see if it was a bomber. She had been lying there fifteen or twenty minutes watching for birds. The
+    Air Force report gives clear weather, visibility 15 miles and a south wind at 3 mph.'
+  origin: source_text
+  ref: doc-bb-1952-07-17-white-plains-file-1477
+  pages: n19, n9
+  verification: verified
+- text: She called the White Plains filter center on 18 July 1952 and wrote to the Air Technical Intelligence Center on 29 July;
+    her completed questionnaire and a first sketch went in on 9 August (as her 15 August letter says), and she sent a second
+    sketch with explanations on 15 August and a further letter on 17 September 1952.
+  origin: source_text
+  ref: doc-bb-1952-07-17-white-plains-file-1477
+  pages: n19, n11
+  verification: verified
+  note: The first page of the 15 August letter was read; the later letter pages (n13-n17) were seen only at reduced size and are not used here.
+- text: 'In reply to question 27 (what the object might have been) the witness wrote that it was no mirage, hallucination or
+    phenomenon, that it was too large and too beautiful to have been created on this earth, and that she had never seen anything
+    so beautiful. This is her opinion in her own words.'
+  origin: source_text
+  ref: doc-bb-1952-07-17-white-plains-file-1477
+  pages: n5
+  verification: verified
+- text: 'Air Force card: "Two large ''flying saucers'' which made a whirling sound and were ''flying on edge'' observed by woman
+    in White Plains, N. Y." The conclusion boxes show marks on the lines for insufficient data and unknown; which was the final
+    entry cannot be read on the faint card.'
+  as_written: Insufficient Data for Evaluation / Unknown
+  origin: source_text
+  ref: doc-bb-1952-07-17-white-plains-file-1477
+  pages: n0
+  verification: verified
+- text: 'Air Intelligence Information Report from the headquarters of the 26th Air Division (Defense), Roslyn, New York, dated
+    19 July 1952; information dated 17 July; report evaluation as printed "F-6"; reliability of the source marked unknown on
+    the teletype. It records the observer''s description as "exceptionally crystalline" and "exceptionally large" objects that
+    an airplane at that altitude would not have been distinguishable from.'
+  origin: source_text
+  ref: doc-bb-1952-07-17-white-plains-file-1477
+  pages: n8, n9
+  verification: verified
+summary: 'At about 3:10 p.m. on 17 July 1952 a woman in her back yard in White Plains, New York, saw two equal round objects
+  with dazzling blue-white rims and whirling centres come toward her from the north, make a right-angle turn east and vanish
+  one at a time, with a steady whirling sound that stopped as they went. The Air Force record gives 5-6 seconds and a north-west
+  to south-east course; her questionnaire gives about 60 seconds. She wrote to the Air Technical Intelligence Center
+  with sketches. The card''s conclusion boxes are only partly legible. Blue Book file 1477 (read from the margin; another list gives 1502).'
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person; her name and street are blacked out in the file copy and left out here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 51, July 1952 list, entry 32
-  verification: verified_ocr
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; enriched from the case file page images on 2026-12-21
+  updated: '2026-12-21'
