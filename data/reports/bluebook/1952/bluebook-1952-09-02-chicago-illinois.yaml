@@ -2,9 +2,13 @@ id: bluebook-1952-09-02-chicago-illinois
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 72, September 1952 list, entry 5
+  document: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+  pages: frames 1246-1257
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 72, September 1952 list, entry 5
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 81
     item: file 2025
@@ -13,50 +17,159 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2025
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read on the roll-15 page images
+      (frames 1246-1257, catalogued as "Chicago, Illinois, [ILLEGIBLE]").
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2025 Chicago, lllinois
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read in full on the page images (record card, AF Form 112 part I, worksheet, balloon data, weather sheet,
+    tower report with transmittal, teletype, press clipping, Blue Book message).
+category: aerial
 observed:
   start:
-    as_written: 2 (under the heading for September 1952)
-    value: '1952-09-02'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 72, September 1952 list, entry 5
-    verification: verified_ocr
+    as_written: shortly after midnight; first radar targets between 0001 and 0200 CDST, not distinct until 0300 (teletype); 0250 CST (Air Force report)
+    status: conflicting
+    precision: range
+    origin: source_text
+    candidates:
+    - value: 1952-09-02T00:01:00-05:00
+      as_written: between 0001-0200 CDST but not distinct until 0300
+      origin: source_text
+      ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+      pages: frame 1254
+      verification: verified
+    - value: 1952-09-02T02:50:00-06:00
+      as_written: 0250 CST, the supervisor reported approximately forty objects on their radar
+      origin: source_text
+      ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+      pages: frame 1247
+      verification: verified
+    note: The teletype and the tower's report put the first targets soon after midnight; the Air Force intelligence report
+      dates the telephone report to 0250. The sources mix "CST" and "CDST" for what is the same Central clock hour in
+      September; the readings are given as written.
+  duration:
+    as_written: hours (record card, digit not legible); tower report covers midnight to 0700, last targets gone by 0700 (teletype says 0705)
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+    pages: frame 1246, frame 1252, frame 1255
+    verification: verified
 location:
-  as_written: Chicago, Illinois
+  as_written: Chicago, Illinois (radar of the Midway Airport tower; Air Force report area "Northwest Illinois")
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 72, September 1952 list, entry 5).
+  origin: source_text
+  ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: controllers on duty (several listed in the tower report); two F-86 pilots
+    status: unknown
+    origin: source_text
+    ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+    pages: frame 1247, frame 1253
+    verification: verified
+    note: The tower report lists the controllers on duty; the Air Force report gives only the supervisor as source. The pilots
+      saw nothing.
   kind:
+  - official
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 2 September 1952 at Chicago, Illinois, Blue Book file
-  2025. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+features:
+  object_count:
+    as_written: as many as 30 (tower report); approximately forty (Air Force report and teletype); 30 (record card)
+    status: conflicting
+    origin: source_text
+    candidates:
+    - value: 30
+      as_written: At times there were as many as 30 of these targets visible
+      origin: source_text
+      ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+      pages: frame 1252
+    - value: 40
+      as_written: approximately forty objects
+      origin: source_text
+      ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+      pages: frame 1247, frame 1254
+  motion:
+  - term: erratic
+    as_written: direction of travel varied and in some cases was erratic; many were tracked as much as 15 miles on a straight course
+    detail: Average speed estimated at about 175 mph (tower) or 120-150 mph (Air Force report); altitude about 2,000 ft MSL
+      on the precision radar (tower, teletype) or 3,000-6,000 ft (Air Force report).
+    origin: source_text
+    ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+    pages: frame 1247, frame 1252, frame 1254
+    verification: verified
+  - term: formation
+    as_written: two targets were observed to fly wing on a DC-6 flight inbound; as though they were flying in loose formation or trailing local traffic
+    detail: At about a mile out on final one broke right and the other left. Several targets came within half a mile of known planes.
+    origin: source_text
+    ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+    pages: frame 1252, frame 1254
+    verification: verified
+  sound:
+  - term: not_stated
+    as_written: none of these targets was visible to the eye from the tower cab
+    origin: source_text
+    ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+    pages: frame 1252
+    verification: verified
+sensors:
+- kind: radar
+  status: known
+  detail: 'Targets on the ASR scope the size of a light-plane target, quality rising from "number 2" to "number 3", best on
+    the 6- and 10-mile ranges, also seen on the PAR scope with good azimuth and fair elevation, visible as close in as the
+    field boundary. Two F-86s from O''Hare, vectored by Midway tower from about 0555 to 0619, made passes from 800 to 4,000 ft
+    and above the overcast and flew through the bracketed targets at 800 ft, with no visual sighting. The 755th AC&W
+    Squadron (at Williams Bay, Wisconsin) had no radar contact.'
+  refs:
+  - ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+    pages: frame 1247, frame 1252, frame 1254, frame 1255
+    verification: verified
+summary: 'On the morning of 2 September 1952 controllers at Chicago Midway Airport tower saw, from shortly after midnight to about
+  0700, numerous unidentified targets on the airport surveillance radar, as many as 30 at a time by the tower''s count and
+  about forty in the Air Force reports, light-plane sized, moving on varied and sometimes erratic courses at about 175 mph
+  and about 2,000 ft on the precision radar, some tracked on straight courses for up to 15 miles. Two flew in loose formation
+  with an inbound DC-6 before breaking away. Air Defense was notified; two F-86 jets were sent from O''Hare, were vectored
+  to targets and flew through them without seeing anything, and the squadron at Williams Bay had no contact. Most targets vanished
+  within half an hour of the jets leaving. The record card is marked Unknown; its comment says no inversion layer was present
+  but moisture lapse rate was erratic and could possibly cause such radar returns, and that the change in target quality
+  would tend to support that. A similar but less intense condition recurred early on 3 September.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Controllers, the duty controller and the tower supervisor are named in the file as officials acting in their role; they
+    are not needed here and are left unnamed. A telephone number in the Air Force report is blacked out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 72, September 1952 list, entry 5
-  verification: verified_ocr
-  as_written: Military
+- text: 'Record card: Ground-Radar (GCA), no photos, 30 objects marked "Multiple"; "Erratic maneuvers." Comment: no inversion
+    layer present, but moisture lapse rate is erratic and could possibly cause such radar returns; change in target quality
+    would tend to substantiate this. Conclusion box: Unknown. The card comment is the Air Force''s, kept as written.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+  pages: frame 1246
+  verification: verified
+- text: 'The Air Force intelligence report (4 September 1952, evaluation C-3) says planes flying near Midway reported nothing
+    unusual, and gives the weather at 0250 CST as 10,000 ft broken, visibility 12 miles, wind west-northwest 8 knots.'
+  as_written: C-3
+  origin: source_text
+  ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+  pages: frame 1247
+  verification: verified
+- text: 'The ATIC worksheet ticks one radar set and that planes were scrambled with no contact; its balloon data name two
+    stations (the names are faint), source evaluation Excellent, details Good, final evaluation Unknown, with the handwritten
+    comment that a radiosonde sounding (Raob) would be useful. A Blue Book message of September 1952 asks the Air Defense wing
+    for full radar detail, equipment, target speeds and altitudes, cloud conditions, temperature versus height and moisture
+    lapse rates.'
+  origin: source_text
+  ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+  pages: frame 1248, frame 1249, frame 1257
+  verification: verified
+- text: 'The teletype of 11 September adds that the objects disappeared to the south by 0705, that similar conditions of lesser
+    intensity occurred early on 3 September, and, in the weather part (partly faint), that no inversion was indicated at the surface.'
+  origin: source_text
+  ref: doc-bb-1952-09-02-chicago-illinois-midway-radar-file
+  pages: frame 1255
+  verification: verified

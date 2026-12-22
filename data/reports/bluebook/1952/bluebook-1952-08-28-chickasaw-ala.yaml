@@ -2,63 +2,193 @@ id: bluebook-1952-08-28-chickasaw-ala
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 71, August 1952 list, entry 12
+  document: doc-bb-1952-08-28-chickasaw-ala-file-2006
+  pages: n0-n42
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 71, August 1952 list, entry 12
+    note: Blue Book's case listing, evaluation Unidentified.
+    verification: verified_ocr
   - ref: doc-nara-t1206-roll-15
     item: file 2006
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index); read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 2006 Chickasaw, Alabama
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read in full on the page images (43 pages; record card, teletypes, base report with witness statements,
+    AF Forms 112, questionnaire, weather data, charts).
+category: aerial
 observed:
   start:
-    as_written: 28 (under the heading for August 1952)
-    value: '1952-08-28'
-    precision: day
+    as_written: 2130 CST (record card); between the hours of 2130 and 2245 central (teletype)
+    value: 1952-08-28T21:30-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 71, August 1952 list, entry 12
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n0, n3, n4
+    verification: verified
+    note: The card gives GMT 0330, which fits Central Standard Time (UTC-6) as written.
+  duration:
+    as_written: 1 hr, 15 min.
+    value: 75 min
+    precision: approx_quarter_hour
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n0
+    verification: verified
 location:
-  as_written: Chickasaw, Ala.
+  as_written: Chickasaw, Ala. (observers there and at Brookley Air Force Base, Mobile)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 71, August 1952 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+  note: Chickasaw observers at 30 45' 30" N, 88 04' 30" W; Brookley AFB observers at 30 38' N, 88 04' 30" W (teletype).
 witnesses:
   count:
-    as_written: Multiple
-    value: 2
+    as_written: three civilian residents of Chickasaw; two seen by an OSI agent; one by the officer of the day, three control tower operators and one GCA operator
+    value: 9
     precision: lower_bound
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 71, August 1952 list, entry 12
-    verification: verified_ocr
-    note: The listing says more than one observer; 2 is a lower bound, not a count.
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n5
+    verification: verified
+    note: Sum of the groups the teletype lists (3 residents, 1 OSI agent, 1 officer of the day, 3 tower operators, 1 GCA operator).
+      The file also holds statements from other civilians and a base employee, so the figure is a lower bound.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 28 August 1952 at Chickasaw, Ala., Blue Book file 2006.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+  - military
+  - official
+features:
+  object_count:
+    as_written: six unidentified objects; two large and four small
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n0, n3, n33
+    verification: verified
+  shape:
+  - term: point_light
+    as_written: shape and size impossible to determine due to distance and night
+    detail: Size judged by brilliance; small objects slightly larger than bright stars or planets. One civilian saw two blurred
+      lights, one above the other.
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n3, n9
+    verification: verified
+  light:
+  - color: red
+    as_written: firey red to blue similar to a diamond color; two distinct lights, red and green, on one object
+    detail: Lights described as blinking, changing from red to blue to blue-green; the upper light of one pair blinked green and
+      the lower red, as if from a neon sign.
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n3, n4, n6, n9
+    verification: verified
+  - color: blue_green
+    as_written: varying from red, blue, and blue-green
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n6
+    verification: verified
+  - behavior: lights_out_together
+    as_written: sudden extinguishing of the emitted light
+    detail: Two large and three small objects went out when their lights were extinguished "as with a switch".
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n4, n33
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: stationary for a period of fifteen minutes; remained stationary for periods up to 20 minutes
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n4, n6
+    verification: verified
+  - term: descending
+    as_written: descended vertically to hover again to treetop level then to ascend directly away from the observer
+    detail: One of the smaller objects, seen by several people, moved in a thirty degree arc toward them, descended, hovered
+      at treetop level and then ascended away. One larger object showed an "apparent hopping motion".
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n4, n33
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: No sound was heard
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n4, n6
+    verification: verified
+  altitude:
+    as_written: elevation of up to 45 degrees at 7 to 10 miles (Chickasaw); up to 20 degrees at 4 miles (Brookley)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n5
+    verification: verified
+    note: Angles of elevation and ranges as estimated by observers; no heights are given.
+sensors:
+- kind: radar
+  status: known
+  detail: 'One return on the Brookley GCA scope ("a white object return in edge of ground return"), about 4 miles on a bearing
+    of about 280 degrees, in the area of the object the tower was watching; a second radar set later showed nothing above ground
+    clutter. An Air Force captain noted on 19 September 1952 that the radar sighting was considered insignificant because only
+    one weak stationary target was seen.'
+  refs:
+  - ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+    pages: n4, n9, n15, n25
+    verification: verified
+summary: 'Between about 2130 and 2245 Central time on 28 August 1952 six lights (two large, four small) were seen in the south
+  and south-west from Chickasaw, Alabama, and from Brookley Air Force Base, Mobile, by civilians, an Office of Special Investigations
+  agent, the base officer of the day, tower operators and a GCA operator. The lights ranged from fiery red to blue, some
+  stayed still for 15-20 minutes, one was said to hop, and one smaller light descended to treetop height, hovered and rose
+  away. No sound was heard; the lights then went out together. A GCA scope showed one return at about 4 miles on a bearing of 280 degrees. The record card
+  is marked Unknown and notes weather-balloon releases from three stations about 30 minutes earlier; the Air Force intelligence report
+  states that the sightings were not considered the result of meteorological conditions.'
 privacy:
-  names_removed: false
+  names_removed: true
+  note: Civilian witnesses are blacked out on the copy and stay unnamed. Officials are not named here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
 details:
-- text: 'Observer column: Multiple.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 71, August 1952 list, entry 12
-  verification: verified_ocr
-  as_written: Multiple
+- text: 'Record card: Ground-Visual and Ground-Radar ticked, no photos, source "multiple"; comments say green and red lights on one
+    object, balloons released from three stations about 30 minutes before, observers include an OSI agent, a radar return noted
+    by the GCA unit, and that a Mobile weather balloon would travel 6 miles downwind in 30 minutes. Conclusion box: Unknown.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+  pages: n0
+  verification: verified
+- text: 'The ATIC questionnaire notes that three balloon launch stations (Mobile and the Pensacola area) released weather balloons about
+    30 minutes before the sighting; its final evaluation box is Unknown.'
+  origin: source_text
+  ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+  pages: n26, n27
+  verification: verified
+- text: 'Brookley''s reply of 8 September to Blue Book''s questions says the mobile radio log showed no plane on the south-west
+    leg and no unusual radio traffic, that the objects were seen below cloud cover except that one cloud formation passed between
+    them and the observers, and that base weather said weather balloons could drift over the area from the Eglin or Pensacola area.'
+  origin: source_text
+  ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+  pages: n1, n2
+  verification: verified
+- text: 'Form IR-554-52 (3 September 1952) carries the evaluation B-2 and says the only plane reported in the vicinity was a
+    B-29 leaving Brookley at 2245C for Maxwell AFB, whose pilot made no report as the objects disappeared about take-off time.'
+  as_written: B-2
+  origin: source_text
+  ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+  pages: n6
+  verification: verified
+- text: The two-page weather sheet and soundings (Mobile and Pensacola, 2100 EST, 28 August) and handwritten notes beside them
+    were not read in detail; only their headings and the note on the sounding were read.
+  origin: source_text
+  ref: doc-bb-1952-08-28-chickasaw-ala-file-2006
+  pages: n28, n29, n30, n31, n32, n34, n35
+  verification: verified
