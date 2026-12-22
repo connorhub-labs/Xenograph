@@ -1,0 +1,50 @@
+id: ctx-astro-1955-11-20-lake-city
+record_type: context
+layer: astronomy
+about:
+  - evt-lake-city-oak-ridge-tennessee-1955-11-20
+site:
+  name: Lake City (now Rocky Top), Anderson County, Tennessee, and the Oak Ridge area
+  lat: 36.2
+  lon: -84.15
+  uncertainty_mi: 10
+  note: Hand-set point between Lake City and Oak Ridge; observers were spread over about 20 miles.
+time_window:
+  start: 1955-11-20T16:20-06:00
+  end: 1955-11-20T17:00-06:00
+  timezone: CST (UTC-6); 22:20Z to 23:00Z
+fact: 'On the evening of 20 November 1955 the Sun was at the horizon (azimuth about 245 deg, altitude +0.3 deg) at 22:20Z
+  and 5.9 deg below it at 22:53Z. The Moon, about 33% lit, stood about 39 deg up in the south (azimuth 181) at 22:20Z. Venus
+  was the bright planet in the south-west: about 12 deg up at azimuth 228 at 22:20Z (magnitude about -3.9), and about 7 deg
+  up at azimuth 234 at 22:53Z. Mars was at the horizon (azimuth 249, altitude -0.4) at 22:20Z. Jupiter and Saturn were below
+  the horizon.'
+rows:
+  - time_utc: 20 Nov 22:20
+    sun_alt: 0.3
+    sun_az: 245.0
+    moon_alt: 39.0
+    moon_az: 181.0
+    venus_alt: 12.0
+    venus_az: 228.0
+    mars_alt: -0.4
+    mars_az: 249.0
+  - time_utc: 20 Nov 22:53
+    sun_alt: -5.9
+    venus_alt: 7.0
+    venus_az: 234.0
+method: Values from JPL Horizons for 36.2N 84.15W, read from an earlier extraction and rounded; not independently re-run in
+  this pass. Positions only.
+inputs:
+  - 'Site (hand-set): 36.2N 84.15W'
+  - Times 22:20Z and 22:53Z on 20 November 1955
+data_source:
+  - name: JPL Horizons ephemeris service
+    license: public domain (NASA/JPL)
+limitations: Not re-computed here; treat the figures as approximate until re-run.
+generated_by:
+  script: null
+  script_status: manual
+  note: Values copied from a JPL Horizons extraction; no script in the repository.
+record_meta:
+  created: '2026-12-22'
+  created_by: xenograph (claude)
