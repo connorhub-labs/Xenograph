@@ -2,9 +2,13 @@ id: bluebook-1952-04-27-roseville-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 43
+  document: doc-bb-1952-04-27-roseville-file-1160
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 40, April 1952 list, entry 43
+    note: Blue Book's case listing; observer column gives one private observer (name left out here).
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 49
     item: file 1160
@@ -13,50 +17,143 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1160
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1160 Roseville, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, two-part intelligence information report, extract from a status
+    report). All pages legible.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for April 1952)
-    value: '1952-04-27'
-    precision: day
+    as_written: 1615 CST, 27 April 1952 (observed 1615 to 1700)
+    value: 1952-04-27T16:15-06:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 43
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-27-roseville-file-1160
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: The card gives 1615 CST (GMT 2215). The intelligence report gives the observation as 1615 to 1700 hours; the witness
+      first said he was in the yard at 1600.
+  duration:
+    as_written: 45 minutes
+    value: 45 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-27-roseville-file-1160
+    pages: p. 1, p. 3, p. 4
+    verification: verified
 location:
-  as_written: Roseville, Michigan
+  as_written: Roseville, Michigan (a suburb of Detroit); objects seen in the north-east sky
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 40, April 1952 list, entry 43).
+  origin: source_text
+  ref: doc-bb-1952-04-27-roseville-file-1160
+  note: The men were in a back yard at one witness's home.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-27-roseville-file-1160
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: Four men, all stated to have had previous military service, found by the report's wording; one telephoned the
+      report to the base the next morning.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 April 1952 at Roseville, Michigan, Blue Book file
-  1160. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    value: 4
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-27-roseville-file-1160
+    pages: p. 1, p. 2, p. 3
+    verification: verified
+    note: 'One round object, two larger cigar-shaped objects that appeared in the same area, and a fourth cigar-shaped object
+      seen crossing at speed.'
+  shape:
+  - term: oval
+    as_written: round object ... assumed an oval or egg shape; cigar-shaped objects
+    detail: The round object was seen through binoculars to turn completely over and show a dark underside; the witness
+      did not know whether that was a door or a painted side. The other three were silver and cigar-shaped, the first two
+      larger than the round one.
+    origin: source_text
+    ref: doc-bb-1952-04-27-roseville-file-1160
+    pages: p. 1, p. 3
+    verification: verified
+  light:
+  - color: silver
+    as_written: silver in color
+    origin: source_text
+    ref: doc-bb-1952-04-27-roseville-file-1160
+    pages: p. 1, p. 3, p. 4
+    verification: verified
+  motion:
+  - term: stationary
+    as_written: appeared to remain motionless
+    detail: The round object seemed to drop straight down and stop; the cigar-shaped pair seemed suspended. At about 1700
+      all disappeared, the round one straight up, one cigar-shaped object upward toward the east and the other upward toward
+      the west, at a speed the witness called amazing. A further cigar-shaped object crossed north-east to north-west at
+      great altitude and speed.
+    origin: source_text
+    ref: doc-bb-1952-04-27-roseville-file-1160
+    pages: p. 3
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no noise was heard
+    origin: source_text
+    ref: doc-bb-1952-04-27-roseville-file-1160
+    pages: p. 3, p. 4
+    verification: verified
 details:
-- text: 'Observer column: a named private observer.'
+- text: 'Observer column of the case listing: one private observer, name left out.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 40, April 1952 list, entry 43
   verification: verified_ocr
+- text: The sky was cloudless; no formation, trail or exhaust was noticed. The objects were all above jet planes seen in
+    the area. No estimate of altitude, distance or speed could be given and no photographs were taken.
+  origin: source_text
+  ref: doc-bb-1952-04-27-roseville-file-1160
+  pages: p. 3
+  verification: verified
+- text: The witnesses said, as the report records it, that there were no unusual weather phenomena and, from the movement
+    and height, that the objects were not weather balloons or planes. The status-report extract adds "Too fast for balloon.
+    No aircraft in the area."
+  origin: source_text
+  ref: doc-bb-1952-04-27-roseville-file-1160
+  pages: p. 3, p. 4
+  verification: verified
+- text: 'The intelligence officer rated the information F-0 on the Air Force source scale because he did not know the reliability
+    of the source and had no way to judge its probability. This is a rating of the source information, not of what was seen.
+    The status-report extract says "No conclusions."'
+  as_written: F-0
+  origin: source_text
+  ref: doc-bb-1952-04-27-roseville-file-1160
+  pages: p. 2, p. 3, p. 4
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card has "Unknown" ticked in the conclusions box; the case listing gives
+    the evaluation as Unidentified.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-27-roseville-file-1160
+  pages: p. 1
+  verification: verified
+summary: 'From about 1615 to 1700 on 27 April 1952 four men in a back yard in Roseville, Michigan, saw through the naked
+  eye and high-powered binoculars a silver round object high in the north-east sky that appeared motionless, turned over
+  to an oval or egg shape with a dark underside and dropped and stopped; two larger silver cigar-shaped objects appeared
+  nearby, and at about 1700 all rose out of sight in different directions. A fourth cigar-shaped object crossed at speed.
+  No sound was heard. The record card has "Unknown" ticked.'
+privacy:
+  names_removed: true
+  note: The witnesses' names and a telephone number are blacked out on the copy; all four stay unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

@@ -2,9 +2,13 @@ id: bluebook-1952-04-24-clovis-new-mexico
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 34
+  document: doc-bb-1952-04-24-clovis-file-1151
+  pages: p. 1-4
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 40, April 1952 list, entry 34
+    note: Blue Book's case listing; observer column Military.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 49
     item: file 1151
@@ -13,50 +17,138 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1151
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1151 Clovis, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, two teletypes, extract from a status report). The first teletype
+    body is too faint to read.
+category: aerial
 observed:
   start:
-    as_written: 24 (under the heading for April 1952)
-    value: '1952-04-24'
-    precision: day
+    as_written: Local 2010 MST, 24 Apr 52 (GMT 25/0310Z)
+    value: 1952-04-24T20:10-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 34
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-24-clovis-file-1151
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+    note: Mountain Standard Time as written on the record card; the Greenwich time on the card agrees.
+  duration:
+    as_written: 5 minutes
+    value: 5 min
+    precision: approx_minute
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-clovis-file-1151
+    pages: p. 1, p. 2, p. 4
+    verification: verified
 location:
-  as_written: Clovis, New Mexico
+  as_written: between Clovis AFB and Clovis, N. Mex., seen to the south-east of the city toward Lubbock, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 40, April 1952 list, entry 34).
+  origin: source_text
+  ref: doc-bb-1952-04-24-clovis-file-1151
+  note: The teletype also gives map coordinates, but some digits are too faint to read. The record card says Clovis, New
+    Mexico.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-clovis-file-1151
+    pages: p. 2
+    verification: verified
+    note: The base flight surgeon, whose observation his wife, riding in the car, confirmed.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 24 April 1952 at Clovis, New Mexico, Blue Book file
-  1151. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    as_written: many
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-24-clovis-file-1151
+    pages: p. 1, p. 2
+    verification: verified
+    note: The card says "many"; the teletype says the source was not sure whether there were many or just one.
+  shape:
+  - term: point_light
+    as_written: '"Lights" shape'
+    detail: A group of orange-amber lights that were first separate, then in a "blob"; they sometimes fused and sometimes
+      split up.
+    origin: source_text
+    ref: doc-bb-1952-04-24-clovis-file-1151
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+  light:
+  - color: orange
+    as_written: Orange-amber color
+    detail: The lights appeared to go on and off as if controlled; they disappeared as if extinguished.
+    origin: source_text
+    ref: doc-bb-1952-04-24-clovis-file-1151
+    pages: p. 1, p. 2
+    verification: verified
+  motion:
+  - term: erratic
+    as_written: Moved all directions in erratic manner
+    detail: The teletype says the lights stayed motionless for periods of seconds (the number is faint) and then moved
+      at "terrific speed" in different directions; no formation.
+    origin: source_text
+    ref: doc-bb-1952-04-24-clovis-file-1151
+    pages: p. 1, p. 2
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: None
+    origin: source_text
+    ref: doc-bb-1952-04-24-clovis-file-1151
+    pages: p. 4
+    verification: verified
 details:
-- text: 'Observer column: Military.'
+- text: 'Observer column of the case listing: Military.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 40, April 1952 list, entry 34
   verification: verified_ocr
   as_written: Military
+- text: Seen from the ground with no optical aids; no photographs. No trail or exhaust was observed.
+  origin: source_text
+  ref: doc-bb-1952-04-24-clovis-file-1151
+  pages: p. 1, p. 2
+  verification: verified
+- text: Weather as stated in the teletype - clear, moonlight night, visibility 7 miles; the card gives a 2,000 ft ceiling
+    (the teletype figure is faint).
+  origin: source_text
+  ref: doc-bb-1952-04-24-clovis-file-1151
+  pages: p. 1, p. 2
+  verification: verified
+- text: The status-report extract gives a heading of 135 degrees, speed "High", altitude "Unknown", and "No conclusions" under
+    action or comments.
+  as_written: No conclusions
+  origin: source_text
+  ref: doc-bb-1952-04-24-clovis-file-1151
+  pages: p. 4
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card has "Unknown" ticked in the conclusions box; the case listing gives
+    the evaluation as Unidentified. The estimates of altitude, distance and speed in the teletype have unreadable digits
+    and are not recorded here.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-24-clovis-file-1151
+  pages: p. 1
+  verification: verified
+summary: 'At about 2010 on 24 April 1952 the Clovis air base flight surgeon, with his wife confirming, saw from the ground
+  a group of orange-amber lights between the base and Clovis, New Mexico, to the south-east toward Lubbock. They were first
+  separate and then a blob, fused and split, went on and off as if controlled, stayed still for seconds, then moved fast in
+  different directions and went out, over about 5 minutes on a clear moonlit night. The record card has "Unknown" ticked.'
+privacy:
+  names_removed: true
+  note: The names of the flight surgeon and his wife are blacked out on the copy; they stay unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21

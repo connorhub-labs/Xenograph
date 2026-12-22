@@ -2,9 +2,13 @@ id: bluebook-1952-04-27-yuma-arizona
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 40, April 1952 list, entry 46
+  document: doc-bb-1952-04-27-yuma-file-1163
+  pages: p. 1-5
   also:
+  - ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 40, April 1952 list, entry 46
+    note: Blue Book's case listing; observer column Military.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 49
     item: file 1163
@@ -13,50 +17,147 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-09
     item: file 1163
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    note: The case file is on this roll; read through the archive.org copy.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1163 Yuma, Arizona
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case file read on the page images (record card, base letter, the observer's statement, extract from a status report).
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for April 1952)
-    value: '1952-04-27'
-    precision: day
+    as_written: between the hours of 2030 and 2230 on 27 April 1952
+    value: 1952-04-27T20:30-07:00
+    precision: approx_quarter_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 40, April 1952 list, entry 46
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 1, p. 2, p. 4, p. 5
+    verification: verified
+    note: Mountain Standard Time as written on the card (GMT 28 April 0330). This is the start of a two-hour period.
+  duration:
+    as_written: Periodically for 2 Hrs.
+    value: 2 h, intermittent
+    precision: range
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 5
+    verification: verified
+    note: The record card leaves the length of observation blank.
 location:
-  as_written: Yuma, Arizona
+  as_written: an open-air (drive-in) theatre at Yuma, Arizona, lat 32 deg 43 min N, long 114 deg 38 min W
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 40, April 1952 list, entry 46).
+  origin: source_text
+  ref: doc-bb-1952-04-27-yuma-file-1163
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 1, p. 4
+    verification: verified
+    note: An Air Force staff sergeant, chief of an airways and air communications service operating location at the airport,
+      and his wife. The statement is the sergeant's own; the wife's account is not in the file.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 April 1952 at Yuma, Arizona, Blue Book file 1163.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    as_written: Either one seen 8 times or 8 separate
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+    note: The letter says eight objects were sighted but could be the same object reappearing; they appeared singly except
+      once, when two were seen together. The observer's statement says approximately 7 or 8.
+  shape:
+  - term: disc
+    as_written: bright red or flame colored discs, slightly larger than a fighter plane
+    detail: The observer said the objects were round and that one, after an abrupt change of attitude, seemed to be whirling
+      like a disc.
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+  light:
+  - color: red
+    as_written: fiery red glow
+    detail: At first they looked like falling stars.
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 1, p. 2, p. 4
+    verification: verified
+  motion:
+  - term: course_change_reported
+    as_written: abrupt change of attitude
+    detail: 'The objects flew horizontally with the ground (travelling north-east to south-west) and then made an abrupt
+      change, disappearing into the clouds. Minutes later two flew parallel; after a few seconds one went straight ahead
+      and the other veered sharply north over the town and into the clouds. The letter says one of the pair pulled up abruptly
+      into the overcast; most others disappeared out of sight in the distance. The status report gives the heading as varied.'
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 1, p. 2, p. 4, p. 5
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: no sound audible
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 2, p. 5
+    verification: verified
+  altitude:
+    as_written: Below 11,000'; below a 6000' cloud deck
+    value: below 11,000 ft
+    precision: upper_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-04-27-yuma-file-1163
+    pages: p. 2, p. 5
+    verification: verified
+    note: The letter says the observations were below a 6000 ft cloud deck; the status report says scattered overcast at 6,000
+      ft and solid at 11,000 ft.
 details:
-- text: 'Observer column: Military.'
+- text: 'Observer column of the case listing: Military.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 40, April 1952 list, entry 46
   verification: verified_ocr
   as_written: Military
+- text: The sergeant, who had two years in airport control and four earlier as a civilian airport mechanic, wrote that he
+    was very sure it could not have been a plane or any other object he had seen before, that he had read other flying-saucer
+    reports, and that the abrupt change of attitude was not normal. Weather as stated in the letter - ceiling 6,000 and
+    11,000, visibility 15-plus, temperature 62/50, wind south-south-east 11, altimeter 29.79.
+  origin: source_text
+  ref: doc-bb-1952-04-27-yuma-file-1163
+  pages: p. 2, p. 4
+  verification: verified
+- text: The letter was submitted in place of the usual intelligence information report form because the station lacked the
+    form. Items g to j of the letter read Unknown, None, None, None; the labels of those items are not on the copied page.
+  origin: source_text
+  ref: doc-bb-1952-04-27-yuma-file-1163
+  pages: p. 3
+  verification: verified
+- text: 'Air Force evaluation as stated: the record card has "Unknown" ticked in the conclusions box; the case listing gives
+    the evaluation as Unidentified. The status-report extract says "No conclusions".'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-04-27-yuma-file-1163
+  pages: p. 1, p. 5
+  verification: verified
+summary: 'Between 2030 and 2230 on 27 April 1952 an Air Force staff sergeant (an airport control tower operator) and his
+  wife, in a car at a drive-in theatre at Yuma, Arizona, saw seven or eight bright red round objects, first taken for falling
+  stars, that flew level from the north-east to the south-west and then changed course abruptly and went into the clouds.
+  Two were once seen together, one pulling up into the overcast and one veering north over the town. No sound was heard.
+  The record card has "Unknown" ticked.'
+privacy:
+  names_removed: true
+  note: The sergeant's and his wife's names are blacked out on the copy; both stay unnamed.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  updated: '2026-12-21'
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
