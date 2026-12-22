@@ -2,8 +2,8 @@ id: bluebook-1952-08-19-red-bluff-california
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 67, August 1952 list, entry 27
+  document: doc-bb-1952-08-19-red-bluff-file-1929
+  pages: T1206 roll 14, frames 0745-0758
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 76
@@ -13,50 +13,144 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-14
     item: file 1929
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
+    note: Case file on this microfilm roll (frames 0745-0758), read on the NARA page images, matched by date, place and teletype
+      content.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1928 Red Bluff, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case pages read on the NARA page images (record card, ATIC letter, questionnaire pages, teletype, analyst sheet).
+    Many questionnaire answers are too faint to read.
+category: aerial
 observed:
   start:
-    as_written: 19 (under the heading for August 1952)
-    value: '1952-08-19'
-    precision: day
+    as_written: 1447 PDT, 19 AUG 1952
+    value: 1952-08-19T14:47-07:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 67, August 1952 list, entry 27
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frames 0745, 0755
+    verification: verified
+    note: The card date and time are faint; the teletype is clear.
+  duration:
+    as_written: OBSERVED FOR 10 SECONDS
+    value: 10 s
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frames 0745, 0755
+    verification: verified
 location:
-  as_written: Red Bluff, California
+  as_written: about 2 miles north of Red Bluff, California (location NL-4513)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 67, August 1952 list, entry 27).
+  origin: source_text
+  ref: doc-bb-1952-08-19-red-bluff-file-1929
+  note: The questionnaire sketch shows the witness at a Ground Observer Corps post building. Read on frame 0755.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: Civilian Man
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frames 0745, 0753
+    verification: verified
+    note: A man aged 77, retired, who says no one else was with him (questionnaire read at reduced size; name blacked).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 19 August 1952 at Red Bluff, California, Blue Book file
-  1929. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: true
-  note: The listing names a private observer; the name is left out.
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - civilian
+features:
+  object_count:
+    as_written: TWO ROUND CIRCULAR OBJECTS
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frames 0745, 0755
+    verification: verified
+  shape:
+  - term: round
+    as_written: two round circular objects
+    detail: The questionnaire marks the size as that of a small airplane.
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frames 0751, 0755
+    verification: verified
+  light:
+  - color: white
+    as_written: appeared to be a white fuzzy light
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frame 0755
+    verification: verified
+  motion:
+  - term: fast_steady
+    as_written: very fast speed
+    detail: Heading south at an estimated 5,000 ft; the questionnaire disappearance box is "gradually" and the speed answer
+      is faint (read as about 500 mph).
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frames 0751, 0755
+    verification: verified
+  sound:
+  - term: none_reported
+    as_written: NO SOUND
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frame 0755
+    verification: verified
+  altitude:
+    as_written: estimated altitude of 5000 feet
+    value: 5000
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-19-red-bluff-file-1929
+    pages: frame 0755
+    verification: verified
 details:
+- text: The record card marks Unknown (the mark is faint) and carries the comment "Report sketchy / Possibility of meteors
+    during the day".
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-19-red-bluff-file-1929
+  pages: frame 0745
+  verification: verified
+- text: The teletype (28th OID 9337, received 21/1658Z from the 28th Air Division) gives weather clear and answers the items
+    on activity, evidence and interception as none; the card gives the course as south.
+  origin: source_text
+  ref: doc-bb-1952-08-19-red-bluff-file-1929
+  pages: frames 0755, 0756
+  verification: verified
+- text: In his own words in the questionnaire the witness gave as his opinion a "mechanical operated air craft" (pencil, faint).
+    The ATIC letter of 28 August 1952 thanks him for reporting and encloses the questionnaire.
+  origin: source_text
+  ref: doc-bb-1952-08-19-red-bluff-file-1929
+  pages: frames 0746, 0753
+  verification: verified
+- text: 'ATIC analyst sheet (Test Form 334): balloons released in the area (pibal at Red Bluff, 1 hour 47 minutes earlier,
+    and Medford, Oregon), source rated fair, details of report poor, final evaluation Unknown, no comment written.'
+  as_written: Unknown
+  origin: source_text
+  ref: doc-bb-1952-08-19-red-bluff-file-1929
+  pages: frames 0757, 0758
+  verification: verified
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 67, August 1952 list, entry 27
   verification: verified_ocr
+summary: 'At 1447 PDT on 19 August 1952 a retired man at a Ground Observer Corps post about two miles north of Red Bluff,
+  California, saw two round objects for about ten seconds, looking like white fuzzy lights, travelling south at very high
+  speed at an estimated 5,000 ft, without sound. The card (comment: report sketchy, possibility of meteors during the day)
+  and the ATIC analyst sheet are marked Unknown.'
+privacy:
+  names_removed: true
+  note: The witness is unnamed (blacked on the copy).
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'

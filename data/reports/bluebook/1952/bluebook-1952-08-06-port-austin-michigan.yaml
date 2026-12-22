@@ -2,8 +2,8 @@ id: bluebook-1952-08-06-port-austin-michigan
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 64, August 1952 list, entry 23
+  document: doc-bb-1952-08-06-port-austin-file-1845
+  pages: scans n0-n10
   also:
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 73
@@ -13,50 +13,202 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-14
     item: file 1845
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy
+      (matched by date, place and radar details).
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1845 Fort Austin, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  note: Case pages read on the page images (record card, covering letter, Form 112, track plot, log, statements, weather extract).
+    The listing marks the entry CASE MISSING; the file is in the scan.
+category: aerial
 observed:
   start:
-    as_written: 6 (under the heading for August 1952)
-    value: '1952-08-06'
-    precision: day
+    as_written: card 06/1119 CST (GMT 06/1719Z); report 0719Z; one statement approximately 0220 EST
+    status: conflicting
+    precision: approx_quarter_hour
+    origin: source_text
+    candidates:
+    - value: 1952-08-06T11:19-06:00
+      as_written: 06/1119 CST, GMT 06/1719Z
+      origin: source_text
+      ref: doc-bb-1952-08-06-port-austin-file-1845
+      pages: scan n0
+      verification: verified
+      note: Record card. The card's local and GMT times agree with each other but not with the report.
+    - value: '1952-08-06T07:19:00+00:00'
+      as_written: first object was observed at 0719Z, 6 August 1952
+      origin: source_text
+      ref: doc-bb-1952-08-06-port-austin-file-1845
+      pages: scan n3
+      verification: verified
+      note: AF Form 112 part II, paragraph 1b; radar tracks timed 0719Z to 0752.5Z.
+    - value: 1952-08-06T02:20-05:00
+      as_written: approximately 0220 EST
+      origin: source_text
+      ref: doc-bb-1952-08-06-port-austin-file-1845
+      pages: scan n9
+      verification: verified
+      note: One radar technician's statement (second digit of the time faint); 0220 EST would be 0720Z.
+    note: The report and the maintenance chief's statement agree with each other (0719Z equals 0219 EST); the card's 1119
+      does not.
+  duration:
+    as_written: first object 0719Z, last observation 0752 1/2 Z; five flights
+    value: about 33 min of tracking
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 64, August 1952 list, entry 23
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-08-06-port-austin-file-1845
+    pages: scan n3
+    verification: verified
+    note: The five flights were seen at intervals within that period; the file gives no duration for each.
 location:
-  as_written: Port Austin, Michigan
+  as_written: Port Austin, Michigan (radar station); objects in the vicinity of Gore Bay, Canada
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 64, August 1952 list, entry 23).
+  origin: source_text
+  ref: doc-bb-1952-08-06-port-austin-file-1845
+  note: The station is a 754th AC&W Squadron site at about 44 deg 02 min 30 sec N, 83 deg W. Tracks began about 140 nautical
+    miles at bearing 024 deg from the station. Read on scans n0, n3, n7.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: 1st Lt senior controller, control technician, radar maintenance
+    value: 3
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-06-port-austin-file-1845
+    pages: scan n3
+    verification: verified
+    note: Three of the squadron's personnel are listed as observers (names blacked) with about two years' experience; one
+      maintenance sergeant gave a separate statement.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 August 1952 at Port Austin, Michigan, Blue Book file
-  1845. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
-privacy:
-  names_removed: false
-record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  - military
+features:
+  object_count:
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-08-06-port-austin-file-1845
+    candidates:
+    - value: 1
+      as_written: The radar images appeared to be one aircraft
+      origin: source_text
+      ref: doc-bb-1952-08-06-port-austin-file-1845
+      pages: scan n3
+      verification: verified
+    - value: 5
+      as_written: five flights were seen during the period
+      origin: source_text
+      ref: doc-bb-1952-08-06-port-austin-file-1845
+      pages: scan n3
+      verification: verified
+      note: Four tracks are described with times and bearings.
+    note: Both statements are in paragraph 1 of the same report.
+    verification: verified
+    pages: scan n3
+  size:
+    as_written: three miles long and one half mile wide
+    value: radar image about 3 mi x 0.5 mi
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-06-port-austin-file-1845
+    pages: scan n3
+    verification: verified
+    note: Size of the images on the scope, not a measured object size.
+  motion:
+  - term: fast_steady
+    as_written: speeds in excess of 1200 knots
+    detail: Four tracks, two on a 200-degree heading and two on a 050-degree heading; one statement says the target faded
+      at 70 miles and reappeared at 90 miles and gives speeds of 800 to 1200 knots.
+    origin: source_text
+    ref: doc-bb-1952-08-06-port-austin-file-1845
+    pages: scans n0, n3, n7
+    verification: verified
+  altitude:
+    as_written: believed to have been at an altitude of over 30,000 feet
+    value: 30000
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-06-port-austin-file-1845
+    pages: scan n3
+    verification: verified
+    note: Taken from calibration charts; the station had no height finder.
+sensors:
+- kind: radar
+  status: known
+  detail: Ground radar AN/FPS-3 at 1295 megacycles, Port Austin; no height finder; no intercept action.
+  refs:
+  - ref: doc-bb-1952-08-06-port-austin-file-1845
+    pages: scans n0, n3
+    verification: verified
 details:
+- text: The record card (ground radar) gives course 200 degrees, source radar operator, and says several very large objects
+    flew at speeds in excess of 1200 knots in the vicinity of Gore Bay, Canada. Its comment is "Occasional rain showers in
+    area". The Unknown box is marked.
+  as_written: UNKNOWN
+  origin: source_text
+  ref: doc-bb-1952-08-06-port-austin-file-1845
+  pages: scan n0
+  verification: verified
+- text: AF Form 112 (date of report 9 August 1952, forwarded by the 754th AC&W Squadron under cover letter of 9 August to
+    the 30th Air Division) is rated B-3 on its evaluation line; its report time is 0719Z and the cover letter says the report
+    concerns objects "observed by electronic means".
+  origin: source_text
+  ref: doc-bb-1952-08-06-port-austin-file-1845
+  pages: scans n1, n2
+  verification: verified
+- text: 'Track timing as plotted: track 1 detected 0719Z at 024 degrees, 140 nautical miles; track 2 0723Z at 025 degrees,
+    160 miles; track 3 0747Z at 046 degrees, 137 miles, heading 050, tracked to the 200-mile limit of coverage; track 4 0748Z
+    at 050 degrees, 118 miles, heading 050, tracked to 200 miles.'
+  origin: source_text
+  ref: doc-bb-1952-08-06-port-austin-file-1845
+  pages: scan n3
+  verification: verified
+- text: The only local air traffic given is a Trans-Canada Airlines DC-4 (flight 9) plotted at 0754Z heading north-west for
+    Sault Ste. Marie. The report says the personnel are conscientious and reliable.
+  origin: source_text
+  ref: doc-bb-1952-08-06-port-austin-file-1845
+  pages: scan n3
+  verification: verified
+- text: 'Statements by the radar personnel: the first says the 0719Z target was on a 200-degree track, looked like a multi-engine
+    plane in size but not in speed, and that maintenance staff did not think it was interference from other stations; the
+    maintenance shift chief says the returns were painted at a slight angle to the sweep, that they would be classed as interference
+    if another station within two megacycles were involved, but that returns moving in two directions at least 30 degrees
+    apart made him say they were caused by something other than interference. The statements are the personnel''s own opinions.'
+  origin: source_text
+  ref: doc-bb-1952-08-06-port-austin-file-1845
+  pages: scans n7-n9
+  verification: verified
+- text: A weather extract signed by the squadron intelligence officer gives winds aloft (30,000 ft 280 degrees at 40 knots
+    as read) for the early morning of 6 August.
+  origin: source_text
+  ref: doc-bb-1952-08-06-port-austin-file-1845
+  pages: scan n10
+  verification: verified
+- text: The scan also holds Far East Air Forces radar reports for Tokyo Bay and Haneda of 5-6 August 1952 and a Lima, Peru,
+    attache report; they were not used here.
+  origin: source_text
+  ref: doc-bb-1952-08-06-port-austin-file-1845
+  pages: scans n11-n39
+  verification: verified
 - text: The listing marks this entry 'CASE MISSING'.
   as_written: CASE MISSING
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 64, August 1952 list, entry 23
   verification: verified_ocr
+summary: 'Ground radar at Port Austin, Michigan (754th AC&W Squadron, AN/FPS-3) showed a series of targets on 6 August 1952:
+  four tracks timed from 0719Z to about 0752Z at bearings of 024-050 degrees, 118-160 nautical miles out, on 200- and 050-degree
+  headings, at estimated speeds above 1200 knots and an estimated height above 30,000 ft by calibration charts. Three of the
+  station''s personnel observed them; the report says the images looked like one aircraft (three miles by half a mile). No
+  intercept was made. The record card is marked Unknown. The Air Force listing marks the entry CASE MISSING although the file
+  is in the scan.'
+privacy:
+  names_removed: true
+  note: The pages name the observers; names are blacked on the copy and are left out.
+record_meta:
+  created: '2026-12-08'
+  created_by: xenograph (claude), bb-pilot
+  extractor: claude-haiku-5-5@2026-12-08
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
+  updated: '2026-12-22'
