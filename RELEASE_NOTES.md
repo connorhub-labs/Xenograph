@@ -1,13 +1,9 @@
-# v0.163.0
+# v0.164.0
 
-5 build branches merged. New write-ups: 1.
+1 build branch merged. New write-ups: 1.
 
-- **`e-indianapolis194807`.** New write-up: Indianapolis, Indiana, 29 and 31 July 1948 (Sign Incidents 151 and 152) (`evt-indianapolis-indiana-1948-07`): 2 reports, 13 documents, 1 person, 7 analyses, 4 conflicts (4 open), 5 open questions. Record files: 8 added, 7 changed. Commits: Add Indianapolis, Indiana, 29 and 31 July 1948 event (Sign Incidents 151 and 152): records; Add Indianapolis 29 and 31 July 1948 write-ups.
-- **`bbcase-1948`.** Record files: 5 added, 4 changed. Commits: Blue Book 1948: read case files for Marion, Va. (file 191) and Fairfield-Suisun AFB (Incident 215).
-- **`bbcase-1949`.** Record files: 10 added, 16 changed. Commits: Blue Book case-file pass, 1949: 8 index-only unidentified cases enriched from the case files.
-- **`bbcase-1950`.** Record files: 8 added, 16 changed. Commits: Blue Book 1950: enrich 8 unidentified case listings from case-file page images.
-- **`bbcase-1951`.** Record files: 8 added, 8 changed. Commits: Blue Book 1951: enrich 8 unidentified case reports from case-file scans.
+- **`e-holloman19480405`.** New write-up: Holloman Air Force Base, New Mexico, 5 April 1948 (`evt-holloman-new-mexico-1948-04-05`): 1 report, 12 documents, 3 people, 4 analyses, 5 conflicts (5 open), 4 open questions, 7 timeline entries. It is a new encounter, not a promoted stub. The case file (`doc-bb-1948-04-05-holloman-incident-122`) was read in part; the later retellings (Ruppelt, Project 1947, a forum post, Gross, Sparks) were read only through summaries or are pointers, and are marked as such in the records. No contemporary press account and no skeptic account has been found. Added to the Project Blue Book collection members.
 
-Fold-in citation check (taken from the merged changes): `bbcase-1948`: all 2 added or changed document records are cited by at least one other record under `data/`. `bbcase-1949`: all 8 added or changed document records are cited by at least one other record under `data/`. `bbcase-1950`: all 8 added or changed document records are cited by at least one other record under `data/`. `bbcase-1951`: all 8 added or changed document records are cited by at least one other record under `data/`.
+No fold-in branches in this release.
 
-These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
+These notes were assembled from the merged changes; the sources behind them were not re-read for the release.
