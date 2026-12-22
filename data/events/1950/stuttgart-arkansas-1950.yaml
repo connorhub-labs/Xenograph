@@ -11,9 +11,9 @@ description: 'The crew of a Chicago and Southern Airlines flight from Memphis to
   1950 an object that crossed in front of them from south to north in 25 to 35 seconds: a disc-like body about 100 ft across
   with a flashing light on top and 9 to 12 soft purple ports underneath, at least 1,000 mph, no exhaust flame. Air Force Reserve
   officers questioned the co-pilot, and the Blue Book card is stamped UNIDENTIFIED. A New Zealand wire story and 1950s retellings
-  (Keyhoe, Fuller, Ruppelt) vary the date, time, speed and place; an unnamed Memphis official is said to have called it a
-  meteor. Sources are thin: one three-page file and a listing, one overseas wire not read in full, and books and a magazine
-  read second-hand.'
+  (Keyhoe, Fuller, Ruppelt) vary the date, time, speed and place; Ruppelt quotes a pilot who says a man who met the captain
+  in Memphis called it a meteor. Sources are thin: one three-page file and a listing, one overseas wire not read in full, two books read directly
+  and a magazine article read in a web transcription.'
 region: Arkansas, along U.S. Highway 70
 write_up: docs/events/stuttgart-arkansas-1950.md
 case_types:
@@ -68,17 +68,16 @@ members:
 timeline:
   - when: '1950'
     start: '1950'
-    what: Keyhoe's book retells the sighting with a blue-white blinking light and lit ports.
+    what: Keyhoe's book (ch. 1) retells the sighting near Stuttgart with a blue-white blinking light and lit ports, and quotes a United Press interview with the two pilots.
     sources:
       - ref: doc-keyhoe-1950-flying-saucers-are-real
-        strength: secondary_only
+        strength: verified_primary
   - when: 18 March 1950
     start: '1950-03-18'
-    what: 'Context: Keyhoe places the sighting about three days after an Air Force statement on saucers of this date (summarised
-      second-hand).'
+    what: 'Context: Keyhoe places the sighting three days after an Air Force statement of this date that denied saucers were Air Force secret missiles.'
     sources:
       - ref: doc-keyhoe-1950-flying-saucers-are-real
-        strength: secondary_only
+        strength: verified_primary
   - when: 20 March 1950, 20:55 CST
     start: 1950-03-20T20:55-06:00
     what: The Chicago and Southern flight leaves Memphis for Little Rock, flying VFR at 2,000 ft in clear weather.
@@ -136,12 +135,12 @@ timeline:
         strength: located
   - when: '1956'
     start: '1956'
-    what: Ruppelt dates it 31 March and relays an unnamed Memphis official's meteor remark (summarised second-hand).
+    what: Ruppelt dates it 31 March, 9:29 by the cockpit clock, gives eight or ten glowing portholes and a blinking white top light, and quotes a pilot who says the captain was told in Memphis he had seen a meteor.
     records:
       - ana-memphis-official-1950-stuttgart-meteor
     sources:
       - ref: doc-ruppelt-1956-report-on-ufos
-        strength: secondary_only
+        strength: verified_primary
   - when: '1983'
     start: '1983'
     what: Gross's history, volume 5, covers the case (lead; not read).
@@ -153,7 +152,7 @@ conflicts:
     record: bluebook-1950-03-20-stuttgart-arkansas
     field: observed.start
     description: The case file and a UFO-research page give 20 March 1950; a wire story dated 21 March says Monday night (20
-      March 1950 was a Monday); Fuller (1950) and Ruppelt (1956, summarised second-hand) give 31 March. Whether 31 March is
+      March 1950 was a Monday); Fuller (1950) and Ruppelt (1956, ch. 6, read directly) give 31 March. Whether 31 March is
       the same incident or a second one is not settled.
     status: open
     candidates:
@@ -179,9 +178,10 @@ conflicts:
         refs:
           - doc-bb-1950-03-20-stuttgart-case-file
           - doc-noufors-airline-pilots-observe-disc-arkansas
-      - value: 9:29 p.m.
+      - value: 9:29 p.m. (Fuller; Ruppelt, "nine twenty-nine by the cockpit clock")
         refs:
           - doc-fuller-1950-07-flying-saucers-fact-or-fiction
+          - doc-ruppelt-1956-report-on-ufos
     next_step: Same.
   - id: cf-stuttgart-speed
     record: bluebook-1950-03-20-stuttgart-arkansas
@@ -205,9 +205,10 @@ conflicts:
       - value: 9 to 12 oval ports, soft purple
         refs:
           - doc-bb-1950-03-20-stuttgart-case-file
-      - value: 8 to 10 ports, soft fluorescent
+      - value: 8 to 10 ports, soft fluorescent (Fuller); eight or ten portholes with a bluish-white light (Ruppelt)
         refs:
           - doc-fuller-1950-07-flying-saucers-fact-or-fiction
+          - doc-ruppelt-1956-report-on-ufos
     next_step: Nothing to pick.
   - id: cf-stuttgart-location
     record: bluebook-1950-03-20-stuttgart-arkansas
@@ -219,9 +220,11 @@ conflicts:
         refs:
           - doc-bb-1950-03-20-stuttgart-case-file
           - doc-noufors-airline-pilots-observe-disc-arkansas
-      - value: about 40 miles from Little Rock, no town named
+      - value: about 40 miles from Little Rock, no town named (Fuller); Memphis to Little Rock, no place named (Ruppelt); near Stuttgart (Keyhoe)
         refs:
           - doc-fuller-1950-07-flying-saucers-fact-or-fiction
+          - doc-ruppelt-1956-report-on-ufos
+          - doc-keyhoe-1950-flying-saucers-are-real
       - value: Hazen (forum, unchecked)
         refs:
           - doc-uapdiscovery-hazen-dc3-disc
@@ -235,10 +238,11 @@ conflicts:
       - value: white, blinking about 3 times a second
         refs:
           - doc-bb-1950-03-20-stuttgart-case-file
-      - value: white or blue-white, flashing
+      - value: white or blue-white, flashing (Fuller); blue-white, blinking (Keyhoe); blinking white (Ruppelt)
         refs:
           - doc-fuller-1950-07-flying-saucers-fact-or-fiction
           - doc-keyhoe-1950-flying-saucers-are-real
+          - doc-ruppelt-1956-report-on-ufos
     next_step: Nothing to pick.
   - id: cf-stuttgart-witnesses
     record: bluebook-1950-03-20-stuttgart-arkansas
@@ -271,8 +275,7 @@ open_questions:
     records:
       - bluebook-1950-03-20-stuttgart-arkansas
   - id: oq-stuttgart-meteor
-    question: Who in Memphis suggested a meteor, when, and on what grounds? Only Ruppelt's passage, summarised second-hand,
-      mentions it.
+    question: Who in Memphis suggested a meteor, when, and on what grounds? Only Ruppelt's passage mentions it, as a pilot's remark to him; no name or office is given.
     records:
       - ana-memphis-official-1950-stuttgart-meteor
   - id: oq-stuttgart-assess
@@ -293,19 +296,19 @@ claims_ledger:
     refs:
       - doc-bb-1950-03-20-stuttgart-case-file
       - doc-usaf-bb-case-listing-1947-1958
-  - claim: An unnamed Memphis official called it a meteor.
-    status_as_written: Ruppelt (1956), summarised second-hand; no name or date
+  - claim: A man who met the captain in Memphis told him he had seen a meteor.
+    status_as_written: Ruppelt (1956, ch. 6), as relayed by a pilot; no name, office or date
     refs:
       - doc-ruppelt-1956-report-on-ufos
   - claim: The sighting took place on 31 March.
-    status_as_written: Fuller (July 1950) and Ruppelt (1956, second-hand); differs from the file
+    status_as_written: Fuller (July 1950) and Ruppelt (1956); differs from the file
     refs:
       - doc-fuller-1950-07-flying-saucers-fact-or-fiction
       - doc-ruppelt-1956-report-on-ufos
 narrative_drift:
   - topic: Date and time
     earliest: 21:26 on 20 March 1950 (file); Monday night (wire dated 21 March)
-    later: 9:29 p.m. on 31 March (Fuller, July 1950); 31 March (Ruppelt, 1956)
+    later: 9:29 p.m. on 31 March (Fuller, July 1950); 31 March, 9:29 by the cockpit clock (Ruppelt, 1956)
     refs:
       - doc-bb-1950-03-20-stuttgart-case-file
       - doc-odt-1950-03-23-flying-saucer-reappears
@@ -319,20 +322,20 @@ narrative_drift:
       - doc-fuller-1950-07-flying-saucers-fact-or-fiction
   - topic: Number of ports
     earliest: 9 to 12 purple ports (letter, 22 March 1950)
-    later: 8 to 10 soft fluorescent ports (Fuller, July 1950)
+    later: 8 to 10 soft fluorescent ports (Fuller, July 1950); eight or ten bluish-white portholes (Ruppelt, 1956)
     refs:
       - doc-bb-1950-03-20-stuttgart-case-file
       - doc-fuller-1950-07-flying-saucers-fact-or-fiction
   - topic: Place
     earliest: 15 miles north of Stuttgart on U.S. 70 (file)
-    later: about 40 miles from Little Rock (Fuller, July 1950); Hazen (forum thread)
+    later: about 40 miles from Little Rock (Fuller, July 1950); near Stuttgart (Keyhoe, 1950); Memphis to Little Rock (Ruppelt, 1956); Hazen (forum thread)
     refs:
       - doc-bb-1950-03-20-stuttgart-case-file
       - doc-fuller-1950-07-flying-saucers-fact-or-fiction
       - doc-uapdiscovery-hazen-dc3-disc
   - topic: Meteor suggestion
     earliest: A pilot says experimental plane, not a meteor (wire, 23 March 1950)
-    later: An unnamed Memphis official calls it a meteor and the other pilots reject it (Ruppelt, 1956)
+    later: A man who met the captain in Memphis says it was a meteor; the pilot quoting him rejects that (Ruppelt, 1956)
     refs:
       - doc-odt-1950-03-23-flying-saucer-reappears
       - doc-ruppelt-1956-report-on-ufos
