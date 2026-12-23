@@ -3,39 +3,53 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 13 December 1957 at Col Anahuac, Mexico'
 about:
-- bluebook-1957-12-13-col-anahuac-mexico
+  - bluebook-1957-12-13-col-anahuac-mexico
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's case evaluation as entered in its typed case listing and on the record card of the case file (card typed
+  UNIDENTIFIED, Unknown box ticked). The card gives no reasons; a handwritten file note and a sketch-sheet query are recorded
+  as separate analyses.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-bb-1957-12-13-col-anahuac-file-5545
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 177, December 1957 list, entry 19
+  - claim: The record card is typed UNIDENTIFIED under Other and the Unknown box is ticked.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-bb-1957-12-13-col-anahuac-file-5545
+        pages: p. 1
+        verification: verified
+    bearing: supports
+    verification: verified
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 177, December 1957 list, entry 19
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '5545'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '5545'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
-verification: verified_ocr
+limitations: The card and the listing give the evaluation without reasons. The case file was read for the record, and an unsigned
+  note in it reaches a different reading (see the file-note analysis); the card's evaluation date was not read. The listing
+  was read by a model from page images.
+verification: verified
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-22'
+family: unidentified_in_file
