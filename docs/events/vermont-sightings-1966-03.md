@@ -8,7 +8,7 @@ On 5 April 1966 Rep. Robert Stafford of Vermont told the House Armed Services Co
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 7 | 4 located, 1 verified, 1 secondary_only, 1 verified_ocr |
+| Documents | 7 | 3 located, 2 verified, 1 secondary_only, 1 verified_ocr |
 | People | 4 | 3 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
