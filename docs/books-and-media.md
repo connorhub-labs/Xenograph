@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 103 | 73 | 43 | 121 | 343 |
+| [Books](#books) | 1 | 2 | 103 | 74 | 43 | 121 | 344 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 145 | 126 | 53 | 199 | **531** |
+| **All** | 2 | 6 | 145 | 127 | 53 | 199 | **532** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -178,6 +178,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Loren E. Gross, UFOs: A History, 1947, pp. 14-15* (`doc-gross-1988-ufos-a-history-1947`) | Loren E. Gross | 1988 | Not located | [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md) |  |
 | *Loren E. Gross, UFOs: A History, 1953 January-March, p. 66* (`doc-gross-ufos-a-history-1953-jan-mar`) | Loren E. Gross | 1988 | Not located | [Albany, Georgia (Turner AFB), 28 January 1953: a jet pilot, a tower and radar reports](events/albany-georgia-1953.md) |  |
 | *UFO Abductions: A Dangerous Game* (`doc-klass-1988-ufo-abductions-a-dangerous-game`) | Philip J. Klass | 1988 | Pages or parts checked | [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
+| *UFOs: A History, 1953 January-February (Loren E. Gross), index entries for Craig, Montana* (`doc-gross-1953-ufos-history-jan-feb`) | Loren E. Gross | 1988 | Pointer only | Craig, Montana, 1 January 1953 (three people on Highway 91 report a silver saucer-shaped object) (`evt-craig-montana-1953-01-01`) |  |
 | *UFOs: A History, Volume III: 1947* (`doc-gross-1988-ufos-history-1947`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | 1988 | Pages or parts checked | [Kenneth Arnold's sighting near Mount Rainier, Washington, 24 June 1947](events/arnold-mount-rainier-1947.md) |  |
 | *Uninvited Guests (Richard Hall, 1988)* (`doc-hall-1988-uninvited-guests`) | Richard Hall | 1988 | Known second-hand | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md) |  |
 | *Above Top Secret: The Worldwide UFO Cover-Up* (`doc-good-1989-above-top-secret`) | Timothy Good | 1989 | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md) |  |
