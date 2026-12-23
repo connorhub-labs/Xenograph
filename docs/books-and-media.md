@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 104 | 74 | 43 | 121 | 345 |
+| [Books](#books) | 1 | 2 | 104 | 74 | 43 | 122 | 346 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 146 | 127 | 53 | 199 | **533** |
+| **All** | 2 | 6 | 146 | 127 | 53 | 200 | **534** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -187,6 +187,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Controversy of the Circles* (`doc-bufora-1989-controversy-of-the-circles`) | BUFORA | 1989 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *MUFON 1989 International UFO Symposium Proceedings, pp. 13-30 (Coyne case)* (`doc-mufon-1989-symposium-coyne`)<br>Section of MUFON 1989 International UFO Symposium Proceedings | Mutual UFO Network | 1989 | Not located | [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md) |  |
 | *The Circles Effect and its Mysteries* (`doc-meaden-1989-circles-effect`) | G. T. Meaden | 1989 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
+| *The UFO Casebook (pp. 135-138, Crittenden, Virginia entry)* (`doc-randle-1989-ufo-casebook`) | Kevin D. Randle | 1989 | Not located | Crittenden, Virginia: hum and amber lights over houses, 17 January 1969 (`evt-crittenden-virginia-1969-01-17`) |  |
 | *Confrontations: A Scientist's Search for Alien Contact* (`doc-vallee-1990-confrontations`) | Jacques Vallee | 1990 | Not located | [Colares reports, Para, Brazil, 1977-1978](events/colares-1977.md); [Ubatuba bolide and net find, 1933 or 1934 (Kaufmann and Sturrock account)](events/ubatuba-bolide-1933-34.md) |  |
 | *Enquete sur les OVNI* (`doc-petit-1990-enquete-sur-les-ovnis`) | Jean-Pierre Petit | 1990 | Pointer only | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
 | *The UFO Cover-Up: What the Government Won't Say* (`doc-fawcett-greenwood-1990-ufo-cover-up`) | Lawrence Fawcett and Barry J. Greenwood | 1990 | Known second-hand | [Morocco, night of 18-19 September 1976 (reports to the Royal Gendarmerie)](events/morocco-1976-09-19.md) |  |
