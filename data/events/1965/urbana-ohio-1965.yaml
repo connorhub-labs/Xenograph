@@ -1,0 +1,221 @@
+id: evt-urbana-ohio-1965
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Urbana, Ohio, 30 August 1965
+category: uap
+period:
+  start: '1965-08-30'
+  end: '1965-08-30'
+  note: Date as on the Blue Book card. The hour is conflicting in the sources (31/0315Z on the card; 2215-2230 hrs in the typed summary; 10:15 or 10:30 PM in the statement), and the file does not reconcile Zulu with local time; see cf-urbana1965-start-time.
+description: 'About 2215-2230 local time on 30 August 1965, three boys in a car on a road near the fairgrounds at Urbana, Ohio, saw a white ball of light come down ahead of them, appear to hit the road and rise again, then travel south along State Route 54. The driver, 16, told the Champaign County sheriff''s office it lasted 3-4 seconds; another witness said about 30 seconds. A survey-meter check of the road was negative. Project Blue Book carried it as unidentified; its typed comments note meteor characteristics in the first part. NICAP web pages repeat the case from the file. No press report was found. Sources are thin: the Blue Book file is the main record.'
+members:
+  reports:
+  - bluebook-1965-08-30-urbana-ohio
+  documents:
+  - doc-bb-1965-08-30-urbana-ohio-case-file
+  - doc-nicap-casebook-1965-urbana-entry
+  - doc-nicap-650830-urbana-case-page
+  - doc-usaf-bb-case-listing-1959-1965
+  - doc-nara-1976-t1206-roll-1-index
+  - doc-nara-t1206-roll-57
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  analyses:
+  - ana-bluebook-1965-08-30-urbana-ohio-af-evaluation
+  - ana-bluebook-1965-08-30-urbana-ohio-typed-comments
+  - ana-nicap-1965-urbana-ohio-ridge-ball-lightning-or-close-encounter
+record_meta:
+  created: '2026-12-22'
+  created_by: xenograph (claude)
+region: Urbana, Champaign County, Ohio
+write_up: docs/events/urbana-ohio-1965.md
+case_types:
+  - lights
+  - close_encounter
+duration:
+  as_written: 3-4 seconds (driver); about 30 seconds or maybe a minute (second witness)
+  source: bluebook-1965-08-30-urbana-ohio
+witnesses_summary:
+  - role: civilian
+    note: Three boys in a car, one aged 16 (the driver); not named.
+    source: bluebook-1965-08-30-urbana-ohio
+objects_summary:
+  text: A white ball or disc, about 5-8 ft, said to come down ahead of the car, hit the road, rise and go south along Route 54 with a short streak of light; no sound.
+  source: bluebook-1965-08-30-urbana-ohio
+explanation_families:
+  - id: meteor_like
+    label: Meteor-like first part (Blue Book typed comments)
+  - id: ball_lightning_like
+    label: Ball lightning or a close encounter (NICAP web comment)
+  - id: unexplained_in_file
+    label: Carried as unidentified, no concrete explanation (Blue Book)
+timeline:
+  - when: 30 Aug 1965, about 2215-2230 local
+    start: '1965-08-30'
+    what: Three boys in a car see a white ball come down ahead of them on a road near the fairgrounds at Urbana.
+    records:
+    - bluebook-1965-08-30-urbana-ohio
+    sources:
+    - ref: doc-bb-1965-08-30-urbana-ohio-case-file
+      strength: verified_primary
+  - when: Undated (after the sighting)
+    start: '1965-08-30'
+    what: The Champaign County sheriff's office takes a question-and-answer statement; the chief deputy checks the road with a survey meter (negative) and adds a summing-up. The date is not read.
+    sources:
+    - ref: doc-bb-1965-08-30-urbana-ohio-case-file
+      strength: verified_primary
+  - when: 13 Sep 1965
+    start: '1965-09-13'
+    what: The Foreign Technology Division writes to the witnesses that the sighting is not identified and has gone to the consultant astronomer, who would review it after returning from Europe in October.
+    sources:
+    - ref: doc-bb-1965-08-30-urbana-ohio-case-file
+      strength: verified_primary
+  - when: Oct 1965
+    start: '1965-10'
+    what: The consultant astronomer's review was expected; no result is in the file.
+    sources:
+    - ref: doc-bb-1965-08-30-urbana-ohio-case-file
+      strength: verified_primary
+  - when: Undated (1965 or later)
+    start: '1965-12-31'
+    what: Blue Book lists the case as Unidentified (file 9864).
+    sources:
+    - ref: doc-usaf-bb-case-listing-1959-1965
+      strength: verified_ocr_or_transcription
+  - when: Undated (1965 or later)
+    start: '1965-12-31'
+    what: NICAP casebook and chronology entries and a case page repeat the case from the file.
+    sources:
+    - ref: doc-nicap-casebook-1965-urbana-entry
+      strength: located
+conflicts:
+  - id: cf-urbana1965-start-time
+    record: bluebook-1965-08-30-urbana-ohio
+    field: observed.start
+    description: Start time. The card gives a Zulu group, the typed summary and the statement give local times; the file does not reconcile them.
+    status: open
+    candidates:
+    - value: 31/0315Z (record card)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+    - value: 2215-2230 hrs (typed summary)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+    - value: 10:15 or 10:30 PM (witness statement)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+    - value: 10:30 p.m. (NICAP entries, second-hand)
+      refs:
+      - doc-nicap-casebook-1965-urbana-entry
+  - id: cf-urbana1965-duration
+    record: bluebook-1965-08-30-urbana-ohio
+    field: observed.duration
+    description: How long it was in view.
+    status: open
+    candidates:
+    - value: 3-4 seconds (driver; card; NICAP)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+      - doc-nicap-casebook-1965-urbana-entry
+    - value: about 30 seconds or maybe a minute (second witness)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+  - id: cf-urbana1965-shape-size
+    record: bluebook-1965-08-30-urbana-ohio
+    field: features.shape
+    description: Shape and size of the object.
+    status: open
+    candidates:
+    - value: round solid ball about 5 ft (driver; typed summary)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+    - value: more like a disc, about 8 ft (second witness)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+    - value: 5-8 ft (record card; NICAP)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+      - doc-nicap-casebook-1965-urbana-entry
+  - id: cf-urbana1965-road-contact
+    record: bluebook-1965-08-30-urbana-ohio
+    field: features.motion
+    description: Whether the object was seen to touch the road.
+    status: open
+    candidates:
+    - value: came straight down, hit the road and bounced (driver)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+    - value: did not see it touch the road; saw it going up (second witness)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+  - id: cf-urbana1965-trailing-light
+    record: bluebook-1965-08-30-urbana-ohio
+    field: features.light
+    description: Length of the trailing streak of light.
+    status: open
+    candidates:
+    - value: 1.5-2 ft (witness statement)
+      refs:
+      - doc-bb-1965-08-30-urbana-ohio-case-file
+    - value: 2-3 ft (NICAP, second-hand)
+      refs:
+      - doc-nicap-casebook-1965-urbana-entry
+open_questions:
+  - id: oq-urbana1965-press
+    question: Did any local or regional paper (Urbana Daily Citizen, Springfield or Dayton papers, 31 Aug-2 Sep 1965) report the sighting? None was found in free archives.
+  - id: oq-urbana1965-astronomer
+    question: What did the consultant astronomer conclude after the October 1965 review? The file holds no result.
+  - id: oq-urbana1965-time
+    question: Which local time and which Zulu date match the sighting? The card's 31/0315Z and the local 2215-2230 are not reconciled in the file.
+  - id: oq-urbana1965-fireball
+    question: Was a fireball or bolide recorded over Ohio on 30-31 August 1965? A shallow search found none.
+  - id: oq-urbana1965-nicap-reports
+    question: What do the Berliner file and the Dan Wilson report cited by NICAP contain, and did APRO cover the case?
+  - id: oq-urbana1965-thirteen-aug
+    question: How does this case relate to the separate Urbana case of 13-17 August 1965, which sits in the same archive item?
+  - id: oq-urbana1965-statement-date
+    question: On what date was the sheriff's statement taken, and by whom?
+claims_ledger:
+  - claim: A white ball of light came down ahead of a car, hit the road, rose and went south along Route 54.
+    status_as_written: Driver's statement to the sheriff's office; the second witness did not see it touch the road
+    refs:
+    - doc-bb-1965-08-30-urbana-ohio-case-file
+  - claim: A survey-meter check of the road for gamma and beta radiation was negative.
+    status_as_written: Chief deputy's summing-up
+    refs:
+    - doc-bb-1965-08-30-urbana-ohio-case-file
+  - claim: The first part has meteor characteristics, but no concrete explanation is available.
+    status_as_written: Blue Book typed comments, "carried as unidentified"
+    refs:
+    - doc-bb-1965-08-30-urbana-ohio-case-file
+    - ana-bluebook-1965-08-30-urbana-ohio-typed-comments
+  - claim: The object may have been ball lightning or a close encounter.
+    status_as_written: NICAP web comment (Francis Ridge), read second-hand
+    refs:
+    - doc-nicap-650830-urbana-case-page
+    - ana-nicap-1965-urbana-ohio-ridge-ball-lightning-or-close-encounter
+narrative_drift:
+  - topic: Time
+    earliest: 'Blue Book file: 31/0315Z on the card; 2215-2230 hrs in the typed summary; 10:15 or 10:30 PM in the statement'
+    later: 'NICAP entries (undated): 10:30 p.m.'
+    refs:
+    - doc-bb-1965-08-30-urbana-ohio-case-file
+    - doc-nicap-casebook-1965-urbana-entry
+  - topic: Trailing light
+    earliest: 'Blue Book statement: a streak 1.5-2 ft long'
+    later: 'NICAP entries (undated): a 2-3 ft trailing light'
+    refs:
+    - doc-bb-1965-08-30-urbana-ohio-case-file
+    - doc-nicap-casebook-1965-urbana-entry
+  - topic: Where it hit the road
+    earliest: 'Blue Book statement: down ahead of the car; about 100 ft stated for the later southbound leg'
+    later: 'NICAP entries (undated): hit the road about 100 ft ahead'
+    refs:
+    - doc-bb-1965-08-30-urbana-ohio-case-file
+    - doc-nicap-casebook-1965-urbana-entry
+  - topic: Duration
+    earliest: 'Blue Book: 3-4 seconds (card, driver) and about 30 seconds (second witness)'
+    later: 'NICAP entries (undated): 3-4 seconds only'
+    refs:
+    - doc-bb-1965-08-30-urbana-ohio-case-file
+    - doc-nicap-casebook-1965-urbana-entry
