@@ -1,0 +1,193 @@
+id: evt-westfield-massachusetts-1962-05-26
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Westfield, Massachusetts, 26 May 1962
+category: uap
+period:
+  start: '1962-05-26'
+  end: '1962-05-26'
+  note: Local date; the file gives 0345Z on 27 May.
+description: "Late on 26 May 1962 four young people in a car on Massachusetts Route 23 west of Westfield (three more passengers were not interviewed) reported one bright red, slightly oval object that descended slowly behind trees on hills to the south, in view for 3-10 minutes. An Air Force sergeant from the 99th Bomb Wing interviewed them and drove the route; Blue Book's card suggests a hot-air balloon but lists the case as unidentified. The record rests on the Blue Book file; no press, UFO-group or skeptic source was found."
+members:
+  reports:
+    - bluebook-1962-05-26-westfield-massachusetts
+  documents:
+    - doc-bb-1962-05-26-westfield-file-7930
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-45
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-johnson-on-this-day-may26-westfield
+  people:
+    - anon:westfield-1962-05-interrogating-sergeant
+    - anon:westfield-1962-10-deputy-science-components
+  analyses:
+    - ana-bluebook-1962-05-26-westfield-massachusetts-af-evaluation
+    - ana-bluebook-1962-05-26-westfield-card-balloon-suggestion
+    - ana-westfield-1962-05-interrogator-remarks
+record_meta:
+  created: '2026-12-22'
+  created_by: xenograph (claude)
+region: Westfield, Massachusetts
+write_up: docs/events/westfield-massachusetts-1962.md
+case_types:
+  - lights
+witnesses_summary:
+  - role: civilian
+    note: Seven young people in a car, four interviewed (ages 19, 18, 15, 16); unnamed.
+    source: bluebook-1962-05-26-westfield-massachusetts
+objects_summary:
+  text: One bright red, slightly oval object with a lighter centre, descending slowly behind trees; sparks in one account.
+  source: bluebook-1962-05-26-westfield-massachusetts
+explanation_families:
+  - id: balloon_suggestion
+    label: Hot-air balloon suggested (record card)
+  - id: no_explanation_offered
+    label: No logical explanation offered (interrogator)
+  - id: listed_unidentified
+    label: Listed as unidentified (Blue Book listing)
+timeline:
+  - when: "27 May 1962 (teletype date not read)"
+    start: "1962-05"
+    what: "The 99th Bomb Wing interrogator sends the 12-part message AF IN 52905 through the 57th Air Division: accounts consistent, route checked, no logical explanation offered."
+    records:
+      - ana-westfield-1962-05-interrogator-remarks
+    sources:
+      - ref: doc-bb-1962-05-26-westfield-file-7930
+        strength: verified_ocr_or_transcription
+  - when: "May 1962 list (undated)"
+    start: "1962-05"
+    what: "Blue Book case listing, May 1962, entry 15: evaluation UNIDENTIFIED. The record card, undated here, suggests a hot-air balloon but says there was not enough information."
+    records:
+      - ana-bluebook-1962-05-26-westfield-massachusetts-af-evaluation
+      - ana-bluebook-1962-05-26-westfield-card-balloon-suggestion
+    sources:
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+      - ref: doc-bb-1962-05-26-westfield-file-7930
+        strength: verified_ocr_or_transcription
+  - when: "26 May 1962, about 23:45 EDT"
+    start: "1962-05-26T23:45-04:00"
+    what: "Four young people (three more in the car were not interviewed) see a bright red, slightly oval object descend slowly toward trees on hills south of Route 23 west of Westfield; in view for 3-10 minutes in all. Time computed from 0345Z 27 May."
+    records:
+      - bluebook-1962-05-26-westfield-massachusetts
+    sources:
+      - ref: doc-bb-1962-05-26-westfield-file-7930
+        strength: computed
+  - when: "22 Oct 1962"
+    start: "1962-10-22"
+    what: "The Deputy for Science and Components writes to a witness that the files hold insufficient information and encloses four AF Form 164 questionnaires; completed forms dated October 1962 are in the file."
+    records:
+      - bluebook-1962-05-26-westfield-massachusetts
+    sources:
+      - ref: doc-bb-1962-05-26-westfield-file-7930
+        strength: verified_ocr_or_transcription
+  - when: "2015"
+    start: "2015-01-01"
+    what: "A list of Blue Book unknowns compiled by Patrick Gross includes file 7930 (Westfield, Massachusetts)."
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+conflicts:
+  - id: cf-westfield-shape
+    record: bluebook-1962-05-26-westfield-massachusetts
+    field: features.shape
+    description: "The object's shape and the number of people in the car, file versus a one-line list entry."
+    status: open
+    candidates:
+      - value: "Round, slightly oval; four interviewed, seven in the car"
+        refs:
+          - doc-bb-1962-05-26-westfield-file-7930
+      - value: "\"Red diamond-shaped object\" seen by seven teenagers (search snippet of a day-by-day list; text not read)"
+        refs:
+          - doc-johnson-on-this-day-may26-westfield
+  - id: cf-westfield-local-time
+    record: bluebook-1962-05-26-westfield-massachusetts
+    field: observed.start
+    description: "Local clock time of the sighting."
+    status: open
+    candidates:
+      - value: "0345Z 27 May 1962, which is 11:45 p.m. EDT on 26 May (computed)"
+        refs:
+          - doc-bb-1962-05-26-westfield-file-7930
+      - value: "About 11:45 p.m. (day-by-day list snippet, unverified)"
+        refs:
+          - doc-johnson-on-this-day-may26-westfield
+  - id: cf-westfield-motion
+    record: bluebook-1962-05-26-westfield-massachusetts
+    field: features.motion
+    description: "Whether the object went out of sight or came back."
+    status: open
+    candidates:
+      - value: "Descended slowly and went behind trees on hills to the south (teletype)"
+        refs:
+          - doc-bb-1962-05-26-westfield-file-7930
+      - value: "Fell as if toward the earth, then reappeared in the sky near where it began after a few minutes (one student's questionnaire)"
+        refs:
+          - doc-bb-1962-05-26-westfield-file-7930
+  - id: cf-westfield-explanation
+    record: ana-bluebook-1962-05-26-westfield-card-balloon-suggestion
+    field: points
+    description: "Whether an explanation was available to the Air Force."
+    status: open
+    candidates:
+      - value: "Record card suggests a hot-air balloon from the slow descent and sparks"
+        refs:
+          - doc-bb-1962-05-26-westfield-file-7930
+      - value: "Interrogator: no logical explanation offered"
+        refs:
+          - doc-bb-1962-05-26-westfield-file-7930
+open_questions:
+  - id: oq-westfield-teletype-date
+    question: "When was the teletype sent and the interview held? Neither date was read on the page images."
+  - id: oq-westfield-tv-documentary
+    question: "Which UFO documentary was shown on local television that week, and did the witnesses see it?"
+  - id: oq-westfield-questionnaires
+    question: "What do the four AF Form 164 questionnaires say in full (ages, speed, sounds)? They are only partly legible on the scan."
+  - id: oq-westfield-press
+    question: "Did a Westfield, Springfield, Holyoke or Hartford newspaper, or a UFO group publication (NICAP, APRO), report the sighting in 1962? None was found; only web search was used."
+  - id: oq-westfield-sky
+    question: "Where were the Moon and planets at 0345Z on 27 May 1962 toward the south-south-west at 10-45 degrees elevation? Not computed."
+  - id: oq-westfield-day-list
+    question: "What does the day-by-day list entry for 26 May say, what does it cite, and why does it say diamond-shaped? The text was not read."
+claims_ledger:
+  - claim: "Seven young people in a car saw a bright red round or oval object descend slowly behind trees."
+    status_as_written: "Blue Book file 7930 (teletype; four of seven interviewed)"
+    refs:
+      - doc-bb-1962-05-26-westfield-file-7930
+  - claim: "A hot-air balloon is a possible explanation."
+    status_as_written: "Record card suggestion, with the note that there was not enough information"
+    refs:
+      - doc-bb-1962-05-26-westfield-file-7930
+  - claim: "No logical explanation is offered; the accounts are consistent."
+    status_as_written: "Interrogating sergeant, teletype"
+    refs:
+      - doc-bb-1962-05-26-westfield-file-7930
+  - claim: "The accounts may be exaggerated after a local television UFO documentary."
+    status_as_written: "Interrogator, as a possibility; not established that they saw it"
+    refs:
+      - doc-bb-1962-05-26-westfield-file-7930
+  - claim: "Blue Book evaluates the case unidentified."
+    status_as_written: "Case listing entry 15 and the record card"
+    refs:
+      - doc-usaf-bb-case-listing-1959-1965
+      - doc-bb-1962-05-26-westfield-file-7930
+narrative_drift:
+  - topic: "Number of witnesses and shape"
+    earliest: "File, 1962: four interviewed, seven in the car; round, slightly oval, bright red"
+    later: "Day-by-day list (date and text not read): seven teenagers, red diamond-shaped object, sparks"
+    refs:
+      - doc-johnson-on-this-day-may26-westfield
+      - doc-bb-1962-05-26-westfield-file-7930
+  - topic: "What happened to the object"
+    earliest: "Teletype, 1962: descended slowly behind trees"
+    later: "Student questionnaire, Oct 1962: fell, then reappeared in the sky near where it began"
+    refs:
+      - doc-bb-1962-05-26-westfield-file-7930
+  - topic: "Explanation"
+    earliest: "Record card, 1962: hot-air balloon suggested, listed unidentified"
+    later: "Teletype, 1962: no logical explanation offered; 2015 unknowns list repeats the unidentified listing"
+    refs:
+      - doc-bb-1962-05-26-westfield-file-7930
+      - doc-patrickgross-2015-bluebook-unknowns-list
