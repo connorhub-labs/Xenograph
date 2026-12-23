@@ -6,7 +6,7 @@ An encounter (`evt-albany-georgia-1953`): on the evening of 28 January 1953 a je
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 12 | 4 known_unlocated, 3 verified, 2 verified_ocr, 2 secondary_only, 1 located |
+| Documents | 12 | 3 verified, 3 verified_ocr, 3 known_unlocated, 2 secondary_only, 1 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
