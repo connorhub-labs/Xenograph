@@ -28,7 +28,7 @@ The Air Force readings differ in detail and are kept side by side as `cf-lincoln
 
 ## 3. Later listings
 
-Blue Book's case listing for 1959-1965 (`doc-usaf-bb-case-listing-1959-1965`) gives the case as Unidentified, and the NARA T1206 roll indexes (`doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-37`) hold the file. Patrick Gross's 2015 list of unexplained cases includes file 6543 (`doc-patrickgross-2015-bluebook-unknowns-list`, second-hand).
+Blue Book's case listing for 1959-1965 (`doc-usaf-bb-case-listing-1959-1965`) gives the case as Unidentified, and the NARA T1206 roll 1 index (`doc-nara-1976-t1206-roll-1-index`) lists it; the roll 37 record (`doc-nara-t1206-roll-37`) is located, not read. Patrick Gross's 2015 list of unexplained cases includes file 6543 (`doc-patrickgross-2015-bluebook-unknowns-list`, second-hand).
 
 A forum post of 5 October 2025 on the UAP Discovery forum (`doc-uapdiscovery-2025-10-05-lincoln-1959-post`, known second-hand) catalogues the case with the tag "[Eberhart]". It gives about 8:15 p.m., south-east Lincoln, about two minutes and "several abrupt turns at high speed", names the lieutenant colonel (not repeated here), and cites Thomas M. Olsen's *The Reference for Outstanding UFO Reports* (UFO Information Retrieval Center, November 1966, sec. 3, pp. 68-69) and Brad Sparks's *Blue Books Unknowns Catalogue* (case 1424, p. 281). Neither book has been seen (`doc-olsen-1966-reference-outstanding-ufo-reports`, `doc-sparks-catalogue-1959-case-1424`).
 

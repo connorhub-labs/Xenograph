@@ -41,7 +41,7 @@ The three witnesses have pseudonymous IDs because their names are blacked out in
 ## 4. Documents and how they were read
 
 - **Read on the page image** (`verified`): the case file `doc-bb-1959-10-06-lincoln-file-6543` (nine scans: pp. 1-7 and 9 read; p. 8 seen on a contact sheet only).
-- **Read in transcription or text layer:** Blue Book's case listing `doc-usaf-bb-case-listing-1959-1965` and the T1206 roll indexes (`doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-37`).
+- **Read in transcription or text layer** (`verified_ocr`): Blue Book's case listing `doc-usaf-bb-case-listing-1959-1965` and the T1206 roll 1 index `doc-nara-1976-t1206-roll-1-index`. The roll 37 microfilm record `doc-nara-t1206-roll-37` is located, not read.
 - **Known second-hand** (`secondary_only`): the 2015 list of unexplained cases `doc-patrickgross-2015-bluebook-unknowns-list` and the 2025 forum post `doc-uapdiscovery-2025-10-05-lincoln-1959-post`.
 - **Not obtained** (`known_unlocated`): Olsen's *The Reference for Outstanding UFO Reports* (1966) `doc-olsen-1966-reference-outstanding-ufo-reports`, and Sparks's *Blue Books Unknowns Catalogue* `doc-sparks-catalogue-1959-case-1424`. Both are known only through the 2025 post.
 
