@@ -1,0 +1,159 @@
+id: evt-marysville-california-1953-12-28
+record_type: event
+event_kind: encounter
+record_status: complete
+title: "Marysville, California, 28 December 1953: a bluish light hovering over an airport, one civilian observer, left unidentified"
+category: uap
+region: Marysville, California
+description: "On 28 December 1953 (record card time group 1155Z, which is 0355 Pacific time) one civilian at Marysville, California, reported a saucer-shaped object about the size of a baseball with a brilliant bluish light. It came down from 300 ft to 100-150 ft, hovered momentarily over an airport for about 1.5 minutes, then moved north and faded into the night. Blue Book's record card reads Unidentified and rules out a jet with afterburner. The file otherwise holds 1968 weather data and one comment page. No press, witness-own-account or skeptic source was found."
+period:
+  start: '1953-12-28'
+  end: '1953-12-28'
+write_up: docs/events/marysville-california-1953-12-28.md
+case_types:
+  - lights
+duration:
+  as_written: 1 1/2 minutes
+  source: bluebook-1953-12-28-marysville-california
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: One civilian observer; the count is not stated on the card, and a 1968 comment page says single witness. A later compilation describes the observer by role as an airport manager.
+    source: bluebook-1953-12-28-marysville-california
+objects_summary:
+  text: One saucer-shaped object with a brilliant bluish light, about the size of a baseball; it dropped to 100-150 ft, hovered over an airport and moved north.
+  source: bluebook-1953-12-28-marysville-california
+explanation_families:
+  - id: bluebook_unidentified
+    label: Left unidentified by Blue Book
+members:
+  reports:
+    - bluebook-1953-12-28-marysville-california
+  documents:
+    - doc-bb-1953-12-28-marysville-california-file-2844
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-20
+    - doc-bbunknowns-textfile-bbun6
+  people:
+    - person:j-allen-hynek
+    - person:maj-quintanilla
+  analyses:
+    - ana-bluebook-1953-12-28-marysville-california-af-evaluation
+    - ana-bluebook-1953-12-28-marysville-california-case-card-remark
+    - ana-unknown-1968-06-04-quintanilla-comment-marysville-1953
+timeline:
+  - when: Undated
+    start: '1953'
+    what: Blue Book completes the record card, evaluation Unidentified, marked by hand Copy for Hynek; the date of either is not shown.
+    records:
+      - ana-bluebook-1953-12-28-marysville-california-af-evaluation
+      - ana-bluebook-1953-12-28-marysville-california-case-card-remark
+    sources:
+      - ref: doc-bb-1953-12-28-marysville-california-file-2844
+        strength: verified_primary
+  - when: 28 December 1953, 1155Z (0355 PST, computed)
+    start: 1953-12-28T03:55-08:00
+    what: One civilian reports a saucer-shaped bluish light that dropped to 100-150 ft, hovered over an airport for about 1.5 minutes and moved north. The local clock time is in conflict between sources.
+    records:
+      - bluebook-1953-12-28-marysville-california
+    sources:
+      - ref: doc-bb-1953-12-28-marysville-california-file-2844
+        strength: verified_primary
+  - when: 4 June 1968
+    start: '1968-06-04'
+    what: Page 6 of a letter to Lt Col Quintanilla comments that a follow-up for other witnesses should have been made and that a case at a small airport must be carried as unidentified, single witness (tie to this case inferred).
+    records:
+      - ana-unknown-1968-06-04-quintanilla-comment-marysville-1953
+    sources:
+      - ref: doc-bb-1953-12-28-marysville-california-file-2844
+        strength: verified_primary
+  - when: 9 July 1968
+    start: '1968-07-09'
+    what: A request for climatological data for 28 December 1953 is made, as referred to in the Asheville letter.
+    records: []
+    sources:
+      - ref: doc-bb-1953-12-28-marysville-california-file-2844
+        strength: verified_primary
+  - when: 27 August 1968
+    start: '1968-08-27'
+    what: The Air Force data-processing division at Asheville, North Carolina, sends climatological data for Chico, Marysville, Sacramento/Mather AFB, Blue Canyon and Oakland.
+    records: []
+    sources:
+      - ref: doc-bb-1953-12-28-marysville-california-file-2844
+        strength: verified_primary
+conflicts:
+  - id: cf-marysville-1953-time
+    record: bluebook-1953-12-28-marysville-california
+    field: observed.start
+    status: open
+    description: The record card gives 1155Z (0355 Pacific); a later text-file compilation gives 11:55 a.m.; the 1968 comment page says the case occurred at night and, as the report notes, at midnight on 28 December. Nothing is picked.
+    candidates:
+      - value: "1155Z, 28 December 1953 (0355 PST by computation)"
+        refs:
+          - doc-bb-1953-12-28-marysville-california-file-2844
+      - value: "11:55 a.m."
+        refs:
+          - doc-bbunknowns-textfile-bbun6
+      - value: "at night / at midnight on 28 December (comment page, tie to case inferred)"
+        refs:
+          - doc-bb-1953-12-28-marysville-california-file-2844
+    next_step: Find a contemporary press item or the observer's own account.
+  - id: cf-marysville-1953-witness-count
+    record: bluebook-1953-12-28-marysville-california
+    field: witnesses.count
+    status: open
+    description: The record card does not give the number of witnesses; the 1968 comment page says single witness, and ties to this case only by date, airport and duration.
+    candidates:
+      - value: "Not stated"
+        refs:
+          - doc-bb-1953-12-28-marysville-california-file-2844
+      - value: "Single witness (page 23; tie inferred)"
+        refs:
+          - doc-bb-1953-12-28-marysville-california-file-2844
+open_questions:
+  - id: oq-marysville-1953-time
+    question: Which clock time is right, 0355 PST (from 1155Z), 11:55 a.m. as the compilation has it, or about midnight as page 23 has it? The compilation may have read the Z group as local time.
+    records:
+      - bluebook-1953-12-28-marysville-california
+  - id: oq-marysville-1953-p23
+    question: Is page 23 of the file really about this case? Its heading and author are not in the scan and the letter covers several cases.
+    records:
+      - bluebook-1953-12-28-marysville-california
+  - id: oq-marysville-1953-press
+    question: Did the Marysville or Sacramento papers report the sighting in December 1953? None was found; the Marysville Appeal-Democrat, the Sacramento Bee and wire services were not searched.
+    records:
+      - bluebook-1953-12-28-marysville-california
+  - id: oq-marysville-1953-1952
+    question: Is the report for Marysville, California, 28 December 1952 a separate case or a mis-year of this one? It was not compared here.
+    records:
+      - bluebook-1953-12-28-marysville-california
+  - id: oq-marysville-1953-sky
+    question: What were the Moon, planets and weather at the site? The weather figures in the file were not transcribed and no astronomical context was checked.
+    records:
+      - bluebook-1953-12-28-marysville-california
+claims_ledger:
+  - claim: A jet with afterburner is ruled out because the observer was too close not to hear sound and have the illusion of hovering.
+    status_as_written: Blue Book's record card remark; no other identification is offered.
+    refs:
+      - doc-bb-1953-12-28-marysville-california-file-2844
+  - claim: The case must be carried as unidentified, single witness, and a follow-up for other witnesses should have been made.
+    status_as_written: A 1968 letter page, author not stated; tie to this case inferred.
+    refs:
+      - doc-bb-1953-12-28-marysville-california-file-2844
+narrative_drift:
+  - topic: Time
+    earliest: 'Record card, 1953: 1155Z on 28 December (0355 PST)'
+    later: 'Text-file compilation (undated): 11:55 a.m.'
+    refs:
+      - doc-bb-1953-12-28-marysville-california-file-2844
+      - doc-bbunknowns-textfile-bbun6
+  - topic: Observer
+    earliest: 'Record card, 1953: a civilian, no role given'
+    later: 'Text-file compilation: described by role as an airport manager (name not repeated)'
+    refs:
+      - doc-bb-1953-12-28-marysville-california-file-2844
+      - doc-bbunknowns-textfile-bbun6
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
