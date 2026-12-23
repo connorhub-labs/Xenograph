@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 104 | 74 | 43 | 121 | 345 |
+| [Books](#books) | 1 | 2 | 104 | 74 | 43 | 122 | 346 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 146 | 127 | 53 | 199 | **533** |
+| **All** | 2 | 6 | 146 | 127 | 53 | 200 | **534** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -356,6 +356,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Loren Gross, UFOs: A History, 1952 July 21-31 (chapter PDF)* (`doc-gross-ufos-a-history-1952-07-21-31`) | Loren E. Gross | n.d. | Not located | [Patrick AFB, Florida, 18 July 1952 (amber lights over the airfield, a balloon release in the same hour)](events/patrick-afb-florida-1952-07-18.md) |  |
 | *Marler, Triangular UFOs, pp. 129-130* (`doc-marler-triangular-ufos`) | Marler | n.d. | Not located | [Albany, Georgia (Turner AFB), 28 January 1953: a jet pilot, a tower and radar reports](events/albany-georgia-1953.md) |  |
 | *Meteorites Found in Pennsylvania (Bulletin G 2)* (`doc-stone-pa-geological-survey-bulletin-g2-meteorites`) | Ralph W. Stone | n.d. | Pointer only | [Chicora fireball and meteorite fall, Butler County, Pennsylvania, 24 June 1938](events/butler-county-pennsylvania-meteorite-1938.md) |  |
+| *NASA SP-4007, Astronautics and Aeronautics, 1966: Chronology on Science, Technology, and Policy* (`doc-nasa-sp4007-1966-chronology`) | NASA History Office | n.d. | Not located | Weston, Massachusetts, 14 and 17 January 1966 (an MIT laboratory scientist and his family report a wandering white light, then a red-orange cloud) (`evt-weston-massachusetts-1966-01`) |  |
 | *Nova Scotia regional UFO books and catalogues (for example by Don Ledger and Chris Styles; titles to be confirmed)* (`doc-ledger-nova-scotia-ufo-regional-catalogues`) | Nova Scotia UFO researchers | n.d. | Not located | [Armdale Rotary, Halifax, late September 1967](events/armdale-rotary-halifax-1967.md) |  |
 | *Patrick Gross, "UFOs: A History", 1954 September (Loren E. Gross), pp. 38-41, Santa Maria Azores* (`doc-gross-ufos-history-1954-sep`) | Loren E. Gross | n.d. | Pointer only | [Santa Maria Airport, Azores, 21 September 1954](events/santa-maria-azores-1954-09-21.md) |  |
 | *Richard H. Hall, The UFO Evidence: A Thirty Year Report (JAL 1628 entry)* (`doc-hall-ufo-evidence-vol2-jal1628`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md) |  |

@@ -3,31 +3,43 @@ record_type: analysis
 kind: identification_hypothesis
 title: 'Project Blue Book evaluation in its case listing: 14 January 1966 at Weston, Massachusetts'
 about:
-- bluebook-1966-01-14-weston-massachusetts
+  - bluebook-1966-01-14-weston-massachusetts
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's evaluation as entered on the record card (p. 1 of the case file) and in its typed case listing. The card
+  gives no reasoning; the investigator's report and correspondence in the file are separate analyses.
 evidence_docs:
-- doc-usaf-bb-case-listing-1966-1969
+  - doc-usaf-bb-case-listing-1966-1969
+  - doc-bb-casefile-1966-weston
 evaluation_as_written: 1. Unidentified | 2. Other (CLOUD)
 points:
-- claim: Blue Book's case listing evaluates this entry as two or more evaluations, numbered in the listing.
-  as_written: 1. Unidentified | 2. Other (CLOUD)
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 2, January 1966 list, entry 26
+  - claim: Blue Book's case listing evaluates this entry as two or more evaluations, numbered in the listing.
+    as_written: 1. Unidentified | 2. Other (CLOUD)
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1966-1969
+        pages: PDF p. 2, January 1966 list, entry 26
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+  - claim: The record card reads 1. UNIDENTIFIED for the first sighting and 2. Other (CLOUD) for the second; its summary line
+      reads "SEE CASE FILE".
+    as_written: 1. UNIDENTIFIED 2. Other (CLOUD)
+    evidence:
+      - ref: doc-bb-casefile-1966-weston
+        pages: p. 1
+        verification: verified
+    bearing: supports
+    verification: verified
+limitations: The listing and card give the evaluation without reasons. The card's date is not read.
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-23'
+family: bluebook_unidentified
