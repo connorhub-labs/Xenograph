@@ -1,0 +1,165 @@
+id: evt-ocean-springs-mississippi-1962
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Ocean Springs, Mississippi, 29/30 July 1962
+category: uap
+period:
+  start: '1962-07-29'
+  end: '1962-07-30'
+  note: Local date 29 July on the Blue Book card; 0520Z on 30 July in the report; 30 July in the Blue Book listing.
+description: "Late on 29 July or in the early hours of 30 July 1962, a man, his wife, a girl, 9, and a girl, 15, reported watching from a bedroom window one bright cherry-red object near Ocean Springs, Mississippi, about four nautical miles north-east of Keesler AFB. For about ten minutes it moved slowly at treetop level, stopped, and made fast half loops and square-wave movements without sound, until an airliner and a jet passed overhead. A Keesler officer investigated for Project Blue Book and found no cause; Blue Book marked the case Unidentified. The archive holds the case file, the listings and one secondary list; no press, UFO-research or skeptic account was found."
+members:
+  reports:
+    - bluebook-1962-07-30-ocean-springs-mississippi
+  documents:
+    - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-46
+    - doc-patrickgross-2015-bluebook-unknowns-list
+  people:
+    - witness:oceansprings-1962-observer
+    - witness:oceansprings-1962-wife
+  analyses:
+    - ana-bluebook-1962-07-30-ocean-springs-mississippi-af-evaluation
+    - ana-keesler-1962-07-30-ocean-springs-mississippi-officer-report
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
+region: Ocean Springs, Mississippi
+write_up: docs/events/ocean-springs-1962.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: about ten minutes
+  source: bluebook-1962-07-30-ocean-springs-mississippi
+witnesses_summary:
+  - role: civilian
+    note: A man (a salesman and truck driver), his wife, a girl, 9, and a girl, 15, at home; the girls are minors and not named.
+    source: bluebook-1962-07-30-ocean-springs-mississippi
+objects_summary:
+  text: One bright cherry-red object, seen as diamond-shaped, round or rectangular, silent, moving at treetop level with fast half loops and square-wave movements.
+  source: bluebook-1962-07-30-ocean-springs-mississippi
+timeline:
+  - when: c. 1950
+    start: "1950"
+    what: The observer later told the officer that about twelve years earlier he, his wife and another person saw an orange object pass at great speed north to south (second-hand, as written down by the officer).
+    sources:
+      - {ref: doc-bb-1962-07-30-ocean-springs-mississippi-file-8034, strength: verified_primary}
+  - when: c. Feb 1962
+    start: "1962-02"
+    what: The observer told the officer he saw two objects like two moons side by side for about 30 seconds, about 130 miles north of Biloxi (second-hand).
+    sources:
+      - {ref: doc-bb-1962-07-30-ocean-springs-mississippi-file-8034, strength: verified_primary}
+  - when: 29 Jul 1962 evening (local, per the card) / 30 Jul 0520Z
+    start: '1962-07-30T05:20:00Z'
+    what: The niece sees a red object from her bed and calls the others; the family watch it from a window for about ten minutes, first at about 10 degrees elevation (azimuth 115), last at about 8 degrees (azimuth 65).
+    records:
+      - bluebook-1962-07-30-ocean-springs-mississippi
+    sources:
+      - {ref: doc-bb-1962-07-30-ocean-springs-mississippi-file-8034, strength: verified_primary}
+  - when: 30 Jul 1962, about 0530Z
+    start: '1962-07-30T05:30:00Z'
+    what: An airliner is heard approaching from the west and passes overhead, then a jet passes east to west; the object does not reappear.
+    records:
+      - bluebook-1962-07-30-ocean-springs-mississippi
+    sources:
+      - {ref: doc-bb-1962-07-30-ocean-springs-mississippi-file-8034, strength: verified_primary}
+  - when: 29 Aug 1962
+    start: '1962-08-29'
+    what: An Air Weather Service climatic centre memo forwards Burwood, Louisiana soundings; about thirty adiabatic charts for 29-31 July follow in the file.
+    sources:
+      - {ref: doc-bb-1962-07-30-ocean-springs-mississippi-file-8034, strength: verified_primary}
+  - when: 30 Jan 1963
+    start: '1963-01-30'
+    what: A Wright-Patterson letter (writer not shown) asks an acquaintance of the observer for an account of the sighting and says there is no point carrying it as unidentified if it is not. No reply is in the file.
+    sources:
+      - {ref: doc-bb-1962-07-30-ocean-springs-mississippi-file-8034, strength: verified_primary}
+conflicts:
+  - id: cf-ocean-springs-date
+    record: bluebook-1962-07-30-ocean-springs-mississippi
+    field: observed.start
+    description: The date of the sighting.
+    status: open
+    candidates:
+      - value: 29 July 1962 local (record card, p. 1)
+        refs:
+          - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+      - value: 30 July 1962, 0520Z (report, p. 1 and p. 32; the listing gives 30 July)
+        refs:
+          - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+          - doc-usaf-bb-case-listing-1959-1965
+      - value: '"20 July 1962" (as written in the letter of 30 January 1963, p. 35)'
+        refs:
+          - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+    next_step: Check whether the letter's 20 July is a slip; the other two dates are one event on different clocks.
+  - id: cf-ocean-springs-clock-time
+    record: bluebook-1962-07-30-ocean-springs-mississippi
+    field: observed.start
+    description: Local clock time and time zone.
+    status: open
+    candidates:
+      - value: 0520Z on 30 July (case file); 0520Z would be 11:20 p.m. only at UTC-6, while Mississippi kept central daylight time (UTC-5) in July, which gives 0420Z
+        refs:
+          - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+      - value: 11:20 p.m. local on 29 July (Gross's list, secondary)
+        refs:
+          - doc-patrickgross-2015-bluebook-unknowns-list
+    next_step: Read whether the case file gives a local clock time; find a contemporary press report.
+  - id: cf-ocean-springs-distance
+    record: bluebook-1962-07-30-ocean-springs-mississippi
+    field: features.altitude
+    description: Whether 2,000 ft is an altitude or a distance.
+    status: open
+    candidates:
+      - value: altitude 2,000 ft (record card, p. 1)
+        refs:
+          - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+      - value: estimated distance 2,000 ft (report, p. 23)
+        refs:
+          - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+open_questions:
+  - id: oq-ocean-springs-clock
+    question: What was the local clock time, and which time zone does 0520Z reflect?
+  - id: oq-ocean-springs-report-date
+    question: When was the Keesler report written, and by whom? The date and the officer's name were not recorded here.
+  - id: oq-ocean-springs-20-july
+    question: Is the letter's "20 July 1962" a slip for 29 or 30 July?
+  - id: oq-ocean-springs-acquaintance
+    question: Who was the observer's acquaintance who had reached a conclusion about the cause, and did any answer reach Blue Book?
+  - id: oq-ocean-springs-press
+    question: Did the Biloxi-Gulfport press or wire services report the sighting? None was found.
+  - id: oq-ocean-springs-unidentified
+    question: Why did the case stay unidentified after the letter of January 1963?
+  - id: oq-ocean-springs-gross
+    question: What did the Gross list, which cites Berliner's compilation, draw on for its time and its two named witnesses?
+claims_ledger:
+  - claim: One bright cherry-red object moved at treetop level, stopped, and made fast half loops, silent, for about ten minutes.
+    status_as_written: The family's account as written down by the Keesler officer (p. 23, 31)
+    refs:
+      - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+  - claim: No air traffic, balloons, search lights, fireworks, planes or inversions explain it.
+    status_as_written: The preparing officer's checks (p. 33)
+    refs:
+      - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+  - claim: The case is Unidentified.
+    status_as_written: Record card and Blue Book listing
+    refs:
+      - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+      - doc-usaf-bb-case-listing-1959-1965
+narrative_drift:
+  - topic: Date
+    earliest: 'Record card: 29 July local, 30/0520Z (1962 file)'
+    later: 'Listing gives 30 July; the letter of 30 January 1963 writes 20 July; Gross''s list (2015) gives 29 July with a clock time of 11:20 p.m.'
+    refs:
+      - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+      - doc-usaf-bb-case-listing-1959-1965
+      - doc-patrickgross-2015-bluebook-unknowns-list
+  - topic: Witnesses
+    earliest: 'File: four people, two of them girls aged 9 and 15'
+    later: Gross's list names two adults only (list brevity, not a conflict)
+    refs:
+      - doc-bb-1962-07-30-ocean-springs-mississippi-file-8034
+      - doc-patrickgross-2015-bluebook-unknowns-list
