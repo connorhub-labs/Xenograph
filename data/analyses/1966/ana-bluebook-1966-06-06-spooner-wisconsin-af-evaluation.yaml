@@ -3,39 +3,52 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 6 June 1966 at Spooner, Wisconsin'
 about:
-- bluebook-1966-06-06-spooner-wisconsin
+  - bluebook-1966-06-06-spooner-wisconsin
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
+method: Blue Book's case evaluation as entered on the record card (marked UNIDENTIFIED with a handwritten initial, p. 1 of
+  the case file) and in its typed case listing. The card and file give no reasons for the evaluation; the file's pages were
   read.
 evidence_docs:
-- doc-usaf-bb-case-listing-1966-1969
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-usaf-bb-case-listing-1966-1969
+  - doc-bb-1966-06-06-spooner-file-10626
+  - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 20, June 1966 list, entry 23
+  - claim: The record card of the case file is marked UNIDENTIFIED; the file holds no written reasoning for that evaluation.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-bb-1966-06-06-spooner-file-10626
+        pages: p. 1
+        verification: verified
+    bearing: supports
+    verification: verified
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1966-1969
+        pages: PDF p. 20, June 1966 list, entry 23
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '10626'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '10626'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+limitations: The evaluation is given without reasons. The file shows the radar inquiries came back negative (FAA Duluth letter,
+  Osceola note) and the witness ruled out balloons, reflections, clouds and gas herself, but none of this is tied to the evaluation
+  in the file.
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-23'
