@@ -34,8 +34,8 @@ claims and collections that hold or cite it.
 | [Books](#books) | 1 | 2 | 104 | 74 | 43 | 121 | 345 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 146 | 127 | 53 | 199 | **533** |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
+| **All** | 2 | 6 | 146 | 128 | 53 | 199 | **534** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -545,6 +545,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *The Hudson Valley UFO Mystery (Skeptoid #598)* (`doc-skeptoid-2017-11-21-hudson-valley-ufo-mystery`)<br>Episode of Skeptoid | Brian Dunning | 2017 | Podcast | Episode transcript read in full (not the whole series) | [Hudson Valley sightings ('Westchester boomerang'), New York and Connecticut, 1982-1986](events/hudson-valley-1983.md) |  |
 | *The Cash-Landrum UFO Incident (Skeptoid episode 652)* (`doc-skeptoid-2018-12-04-cash-landrum`)<br>Episode of Skeptoid | Brian Dunning | 2018 | Podcast | Pages or parts checked | [Cash-Landrum, Huffman-New Caney road, Texas, 29 December 1980](events/cash-landrum-1980.md) |  |
 | *Enigmas e Mistérios: the Maria Cintra case (video)* (`doc-enigmasmisterios-2019-03-07-maria-cintra`) | Edison Boaventura Jr. | 2019 | Online video | Not located | [Lins, São Paulo: reports to the Air Force's SIOANI, August 1968 to March 1969](events/lins-sioani-1968-1969.md) |  |
+| *The Caribou UFO of 1955 (Strange New England podcast)* (`doc-strangenewengland-2019-07-21-caribou-ufo-1955`) | Tom Burby | 2019 | Podcast | Pointer only | [Caribou, Maine, 21 December 1955: a gold domed disc seen from a kitchen window by one woman](events/caribou-maine-1955-12-21.md) |  |
 | *The Fighter Pilot Podcast: David Fravor on the Tic Tac (2 Jan 2019)* (`doc-fighterpilotpodcast-2019-01-02-fravor`)<br>Episode of The Fighter Pilot Podcast | Vincent Aiello | 2019 | Podcast | Pointer only | [Nimitz carrier group 'Tic Tac' encounter, 14 November 2004](events/nimitz-tic-tac-2004.md) |  |
 | *UFOs at LAC: The Falcon Lake incident, part 1 (episode 53, transcript)* (`doc-lac-2019-05-15-podcast-falcon-lake-part-1`)<br>Episode of Discover Library and Archives Canada (podcast) | Library and Archives Canada (host Josée Arnold) | 2019 | Podcast | Pages or parts checked | [Falcon Lake (Stefan Michalak), Manitoba, 20 May 1967](events/falcon-lake-1967.md) |  |
 | *UFOs at LAC: The Falcon Lake incident, part 2 (episode 54, transcript)* (`doc-lac-2019-05-29-podcast-falcon-lake-part-2`)<br>Episode of Discover Library and Archives Canada (podcast) | Library and Archives Canada (host Josée Arnold) | 2019 | Podcast | Pages or parts checked | [Falcon Lake (Stefan Michalak), Manitoba, 20 May 1967](events/falcon-lake-1967.md) |  |
