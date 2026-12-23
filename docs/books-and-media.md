@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 106 | 76 | 43 | 123 | 351 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 148 | 130 | 53 | 201 | **540** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -75,6 +75,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | ↳ *Edward Ruppelt, chapter 6 of The Report on Unidentified Flying Objects (1956): a White Sands afternoon sighting* (`doc-ruppelt-1956-ch6-white-sands-afternoon`)<br>Chapter of The Report on Unidentified Flying Objects | Edward J. Ruppelt | 1956 | Pointer only | [Holloman Air Force Base, New Mexico, 5 April 1948: one or two objects seen by three balloon observers](events/holloman-new-mexico-1948-04-05.md) |  |
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much`) | Gray Barker | 1956 | Pages or parts checked | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much-about-flying-saucers`) | Gray Barker | 1956 | Not located | [Maury Island, Washington, 21 June 1947](events/maury-island-1947-06-21.md) |  |
+| *Contact with Space: Oranur Second Report 1951-1956* (`doc-reich-1957-contact-with-space`) | Wilhelm Reich | 1957 | Pages or parts checked | [Rangeley, Maine: two lights moving into a valley, seen from a research station, 28 January 1954](events/rangeley-maine-1954-01-28.md) |  |
 | *UFOs: A History, 1957: November 6th-8th (Gross chronology)* (`doc-gross-1957-ufos-history-nov-6-8`) | Loren E. Gross | 1957 | Not located | [Lights reported by guards at the Pantex plant, 7 November 1957](events/pantex-lights-1957-11.md) |  |
 | *Aimé Michel, Mystérieux objets célestes (English: Flying Saucers and the Straight-Line Mystery)* (`doc-michel-1958-mysterieux-objets-celestes`) | Aimé Michel | 1958 | Known second-hand | [French wave of reports](events/france-wave-1954-autumn.md) |  |
 | *Donald E. Keyhoe, Flying Saucers: Top Secret (Putnam, 1960), pp. 104-106* (`doc-keyhoe-1960-flying-saucers-top-secret`) | Donald E. Keyhoe | 1960 | Known second-hand | [F-86D radar and visual contact near Ube, Japan, 17 December 1956](events/japan-1956.md); [White Sands Proving Ground military police patrols, 3 November 1957](events/white-sands-1957.md) |  |
@@ -337,6 +338,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Imminent: Inside the Pentagon's Hunt for UFOs* (`doc-elizondo-2024-imminent`) | Luis Elizondo | 2024 | Pages or parts checked | [Cash-Landrum, Huffman-New Caney road, Texas, 29 December 1980](events/cash-landrum-1980.md); [Colares reports, Para, Brazil, 1977-1978](events/colares-1977.md); [Council Bluffs, Iowa, molten metal fall, 17 December 1977](events/council-bluffs-1977-12-17.md); Davis, California, road encounter (`evt-davis-california-2007-08`); ['Go Fast' infrared video, Theodore Roosevelt strike group exercise](events/gofast-roosevelt-2015.md); [Nimitz carrier group 'Tic Tac' encounter, 14 November 2004](events/nimitz-tic-tac-2004.md); [Alien technology and reverse engineering](topics/alien-technology.md); [Crash retrievals](topics/crash-retrievals.md) |  |
 | *UFOs: A Scientist Explains What We Know (And Don't Know) (Damon passage)* (`doc-powell-2024-ufos-scientist-damon`)<br>Section of UFOs: A Scientist Explains What We Know (And Don't Know) (Powell, 2024) | Robert Powell | 2024 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
 | *UFOs: A Scientist Explains What We Know (And Don't Know) (RB-47 passage)* (`doc-powell-2024-ufos-scientist-explains-rb47`)<br>Section of UFOs: A Scientist Explains What We Know (And Don't Know) (Powell, 2024) | Robert Powell | 2024 | Pages or parts checked | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |
+| *Wilhelm Reich versus the Flying Saucers: An American Tragedy* (`doc-reich-2024-reich-versus-flying-saucers`) | James Reich | 2024 | Pointer only | [Rangeley, Maine: two lights moving into a valley, seen from a research station, 28 January 1954](events/rangeley-maine-1954-01-28.md) |  |
 | *Arquivo UFO (Alerta Brasil)* (`doc-sifete-arquivo-ufo-alerta-brasil`) | not stated | n.d. | Pages or parts checked | [Campinas "silver rain", Brazil](events/campinas-1954.md) |  |
 | *Blue Book Unknown Files (B. Sparks), case 345, p. 84, and the Blue Book file for Farmington* (`doc-sparks-bluebook-unknown-files-case-345-farmington`) | Brad Sparks | n.d. | Not located | [Farmington, New Mexico, 17 March 1950](events/farmington-new-mexico-1950-03-17.md) |  |
 | *Blue Book Unknowns (B. Sparks), case 349, and the Stuttgart, Arkansas file (lead)* (`doc-sparks-bluebook-unknowns-case-349-stuttgart`) | Brad Sparks | n.d. | Not located | [Stuttgart, Arkansas, 20 March 1950](events/stuttgart-arkansas-1950.md) |  |
