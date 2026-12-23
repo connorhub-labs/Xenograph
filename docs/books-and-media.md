@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 104 | 74 | 43 | 121 | 345 |
+| [Books](#books) | 1 | 2 | 104 | 74 | 44 | 121 | 346 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 146 | 127 | 53 | 199 | **533** |
+| **All** | 2 | 6 | 146 | 127 | 54 | 199 | **534** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -345,6 +345,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Brad Sparks, The Blue Book Unknowns, Case 23 (Emmett, Idaho)* (`doc-sparks-blue-book-unknowns-case-23`) | Brad Sparks | n.d. | Not located | [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md) |  |
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
 | *Coral and Jim Lorenzen, Flying Saucers: The Startling Evidence, pp. 180-182 (Red Bluff)* (`doc-lorenzen-flying-saucers-red-bluff`) | Coral and Jim Lorenzen | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
+| *Flying Saucers From Beyond the Earth: A UFO Researcher's Odyssey* (`doc-lore-flying-saucers-from-beyond-the-earth`) | Gordon Lore | n.d. | Known second-hand | [South Hill, Virginia, 21 April 1967](events/south-hill-virginia-1967.md) |  |
 | *G. K. Kolchin, NLO: fakty i dokumenty (Russian text, section on March 1990)* (`doc-kolchin-nlo-fakty-i-dokumenty`) | G. K. Kolchin | n.d. | Not located | [Pereslavl-Zalessky region air-defence reports, 21 March 1990](events/pereslavl-zalessky-1990-03-21.md) |  |
 | *Golden Daze* (`doc-doherty-golden-daze`) | Sean Doherty | n.d. | Not located | [Surfers Paradise, Queensland, 1969: a close-range sighting on a night street (told in 2020)](events/surfers-paradise-1969-close-range.md) |  |
 | *Hall and Connors, p. 44 (title to be confirmed; cited by a forum thread for this case)* (`doc-hall-connors-p44-south-brooksville`) | Richard Hall and Wendy Connors | n.d. | Not located | [Harborside (South Brooksville), Maine, 3 July 1947](events/harborside-maine-1947-07-03.md) |  |
