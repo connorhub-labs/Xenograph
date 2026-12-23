@@ -12,7 +12,7 @@ On the evening of 11 April 1964 a family of four on a hill about ten miles north
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 13 | 4 sought, 3 verified_ocr, 3 secondary_only, 2 located, 1 verified |
+| Documents | 13 | 4 secondary_only, 3 verified_ocr, 3 sought, 2 located, 1 verified |
 | People | 2 | 1 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
