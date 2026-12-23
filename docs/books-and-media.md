@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 104 | 74 | 43 | 121 | 345 |
+| [Books](#books) | 1 | 2 | 104 | 74 | 43 | 122 | 346 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 15 | 4 | 3 | 58 |
-| **All** | 2 | 6 | 146 | 127 | 53 | 199 | **533** |
+| **All** | 2 | 6 | 146 | 127 | 53 | 200 | **534** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -369,6 +369,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *The Sun and Solar System Debris* (`doc-corliss-sun-and-solar-system-debris`) | William R. Corliss | n.d. | Not located | [Fireball with a reported loop over the northeastern United States, 18 February 1990](events/northeast-fireball-1990-02-18.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Damon, Texas, in 'Do Experienced Observers Still Report UFOs?')* (`doc-hall-ufo-evidence-vol2-damon`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Pascagoula entry)* (`doc-hall-ufo-evidence-vol2-pascagoula`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
+| *Thomas M. Olsen, The Reference for Outstanding UFO Reports (UFO Information Retrieval Center, November 1966), section 3, pp. 68-69* (`doc-olsen-1966-reference-outstanding-ufo-reports`) | Thomas M. Olsen | n.d. | Not located | Lincoln, Nebraska, 6 October 1959: a light that turned abruptly twice (`evt-lincoln-nebraska-1959-10-06`) |  |
 | *Touching Space: the Story of Project Manhigh* (`doc-kennedy-touching-space`) | Gregory P. Kennedy | n.d. | Not located | [Manned balloon training mishap north-west of Roswell, New Mexico, 21 May 1959](events/holloman-balloon-mishap-1959.md) |  |
 | *UFOs and Government (Michael Swords et al.), entry 'July 17, over Louisiana and Texas'* (`doc-swords-ufos-and-government-rb47`)<br>Section of UFOs and Government (Swords et al.) | Michael Swords et al. | n.d. | Pages or parts checked | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |
 | *UFOs Over Africa* (`doc-hind-1996-ufos-over-africa`) | Cynthia Hind | n.d. | Not located | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
