@@ -1,21 +1,202 @@
 id: evt-hammond-indiana-police-1957-11
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Hammond, Indiana, police pursuit of a reported object, November 1957
 category: uap
 period:
-  start:
-    as_written: Nov 1957
-    value: 1957-11
-    precision: month
-    status: known
-    origin: secondary
-    ref: doc-menzel-boyd-1963-world-of-flying-saucers
-description: Menzel and Boyd (1963) list police in squad cars pursuing UFOs at Hammond, Indiana, in the November 1957 flap.
-  Not compiled; nothing beyond that mention has been checked.
+  start: '1957-11-10'
+  end: '1957-11-10'
+  note: Sunday evening, from shortly after 7 p.m. to about 7:40 p.m. as summarised from the 1957 press.
+description: On the evening of Sunday 10 Nov 1957 Hammond, Indiana, police answered calls about flying objects. A sergeant
+  and an officer saw red and white lights hovering 500 to 1,000 ft over South Hammond, heard beeping, and followed them at
+  about 80 mph on 169th Street before losing them; beeps disturbed the police radio and residents reported radio and TV effects.
+  A traffic investigator saw a green light, and two Whiting officers reported a saucer-shaped object with red, yellow and
+  blue lights about 7:40 p.m. The archive has a local-history web summary of a Hammond Times article (not read in the original),
+  NICAP's 1964 list entries and a mention in Menzel and Boyd (1963). No Air Force record, original press text or skeptic analysis
+  of the case was found.
 referenced_by:
   - doc-menzel-boyd-1963-world-of-flying-saucers
 record_meta:
   created: '2026-12-16'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+members:
+  reports:
+    - rpt-1957-11-10-hammond-mauder-betustak-pursuit
+    - rpt-1957-11-10-hammond-moore-green-light
+    - rpt-1957-11-10-whiting-puhek-surdy-saucer
+    - rpt-1957-11-10-hammond-radio-tv-effects
+  documents:
+    - doc-hammond-times-1957-cops-chase-sky-object
+    - doc-wrhs-cops-chase
+    - doc-nicap-1964-the-ufo-evidence
+    - doc-menzel-boyd-1963-world-of-flying-saucers
+  people:
+    - person:charles-mauder-hammond-1957
+    - person:steve-betustak-hammond-1957
+    - person:charles-moore-hammond-police-1957
+    - person:michael-metrick-hammond-1957
+    - person:rudolph-puhek-whiting-1957
+    - person:eugene-surdy-whiting-1957
+    - witness:hammond-1957-11-10-housewife
+  analyses:
+    - ana-hammond-1957-11-caa-star-remark
+    - ana-nicap-1964-hammond-em-effects-listing
+write_up: docs/events/hammond-indiana-police-1957-11.md
+case_types:
+  - lights
+witnesses_summary:
+  - role: police
+    count: 5
+    note: Hammond sergeant, officer and traffic investigator; Whiting sergeant and patrolman (named in role; count is the
+      officers named).
+    source: rpt-1957-11-10-hammond-mauder-betustak-pursuit
+  - role: civilian
+    note: An unnamed housewife and residents who telephoned about radio and TV effects (no count given).
+    source: rpt-1957-11-10-hammond-radio-tv-effects
+objects_summary:
+  text: Lights reported as red and white (rear green), a single green light, or red, yellow and blue on a saucer-shaped body;
+    beeping and thumping, then no sound at Whiting; radio and TV effects.
+  source: rpt-1957-11-10-hammond-mauder-betustak-pursuit
+explanation_families:
+  - id: astronomical
+    label: Astronomical (a star, as relayed for an earlier light)
+  - id: electromagnetic_effects_listing
+    label: Listed as an electromagnetic-effects case (NICAP)
+timeline:
+  - when: 10 Nov 1957, evening
+    start: '1957-11-10'
+    what: The officers follow the lights on 169th Street toward Hessville at about 80 mph and lose them; beeps disturb the
+      police radio for about five blocks on Columbia Avenue; residents report radio and TV effects. A traffic investigator
+      at 175th Street and Indianapolis Boulevard sees a green light.
+    records:
+      - rpt-1957-11-10-hammond-mauder-betustak-pursuit
+      - rpt-1957-11-10-hammond-moore-green-light
+      - rpt-1957-11-10-hammond-radio-tv-effects
+    sources:
+      - ref: doc-wrhs-cops-chase
+        strength: secondary_only
+  - when: 10 Nov 1957, about 19:00
+    start: 1957-11-10T19:00-06:00
+    what: Calls reach the Hammond police switchboard; a sergeant and an officer go to Jackson Avenue and Cherry Street and
+      see hovering red and white lights.
+    records:
+      - rpt-1957-11-10-hammond-mauder-betustak-pursuit
+    sources:
+      - ref: doc-wrhs-cops-chase
+        strength: secondary_only
+  - when: 10 Nov 1957, about 19:40
+    start: 1957-11-10T19:40-06:00
+    what: Two Whiting officers report a saucer-shaped object going southwest; State and Gary police are told as the object
+      is said to head toward Gary.
+    records:
+      - rpt-1957-11-10-whiting-puhek-surdy-saucer
+    sources:
+      - ref: doc-wrhs-cops-chase
+        strength: secondary_only
+  - when: 11-13 Nov 1957 (issue dates unconfirmed)
+    start: '1957-11-13'
+    what: The Hammond Times covers the chase under "Cops Chase Sky Object"; NICAP later cites Hammond Times issues of 7 and
+      13 Nov 1957.
+    sources:
+      - ref: doc-hammond-times-1957-cops-chase-sky-object
+        strength: secondary_only
+  - when: '1963'
+    start: '1963'
+    what: Menzel and Boyd list police in squad cars pursuing UFOs at Hammond among November 1957 events.
+    sources:
+      - ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        strength: secondary_only
+  - when: '1964'
+    start: '1964'
+    what: NICAP lists the case under radio and electromagnetic effects and in its 1957 chronology.
+    sources:
+      - ref: doc-nicap-1964-the-ufo-evidence
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-hammond-light-colours
+    record: rpt-1957-11-10-hammond-mauder-betustak-pursuit
+    field: light colour
+    description: Hammond officers reported red and white lights (rear lights turning green), the traffic investigator only
+      a green light, and the Whiting officers red, yellow and blue.
+    status: open
+    candidates:
+      - refs:
+          - doc-wrhs-cops-chase
+        value: red and white, rear green (Hammond officers)
+      - refs:
+          - doc-wrhs-cops-chase
+        value: green only (traffic investigator)
+      - refs:
+          - doc-wrhs-cops-chase
+        value: red, yellow and blue (Whiting officers)
+    next_step: 'Lean: the observers were at different places and times, so the colours may not conflict. Next: find the Hammond
+      Times text and the Gary and Whiting papers.'
+  - id: cf-hammond-shape
+    record: rpt-1957-11-10-hammond-moore-green-light
+    field: shape
+    description: The traffic investigator called it an "elongated basket", the Whiting officers saucer-shaped, and NICAP "elongated".
+    status: open
+    candidates:
+      - refs:
+          - doc-wrhs-cops-chase
+        value: elongated basket
+      - refs:
+          - doc-wrhs-cops-chase
+        value: saucer-shaped
+      - refs:
+          - doc-nicap-1964-the-ufo-evidence
+        value: elongated
+    next_step: 'Lean: shape terms come from separate observers. Next: original press text.'
+open_questions:
+  - id: oq-hammond-times
+    question: What does the original Hammond Times article say, and on which date (NICAP cites 7 and 13 Nov 1957)?
+    records:
+      - doc-hammond-times-1957-cops-chase-sky-object
+  - id: oq-hammond-other-press
+    question: Did the Gary Post-Tribune, the Chicago papers or Whiting papers of 11 Nov 1957 cover the chase?
+  - id: oq-hammond-bluebook
+    question: Was the case reported to the Air Force? No Project Blue Book record for Hammond in Nov 1957 was found.
+  - id: oq-hammond-context
+    question: What were the Moon, planets, weather and plane traffic between 19:00 and 20:00 CST on 10 Nov 1957? Not checked.
+  - id: oq-hammond-star
+    question: Did the CAA star remark concern the evening of 10 Nov or only the previous week?
+    records:
+      - ana-hammond-1957-11-caa-star-remark
+  - id: oq-hammond-menzel
+    question: On which page do Menzel and Boyd list Hammond, and do they comment on it?
+    records:
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - id: oq-hammond-uike
+    question: What is the station printed "UIKE" that the radio operator is said to have notified?
+  - id: oq-hammond-nicap-fn
+    question: Which NICAP footnote covers the Hammond items (E-67 and E-73 both cite the Hammond Times)?
+    records:
+      - doc-nicap-1964-the-ufo-evidence
+claims_ledger:
+  - claim: Hammond police chased lights at about 80 mph on the evening of 10 Nov 1957 and lost them.
+    status_as_written: One press article, known second-hand; NICAP 1964 and Menzel-Boyd 1963 list it.
+    independent_sources: One underlying article; the later listings may depend on it.
+    refs:
+      - doc-wrhs-cops-chase
+      - doc-hammond-times-1957-cops-chase-sky-object
+      - doc-nicap-1964-the-ufo-evidence
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+  - claim: Beeps interfered with the police radio and with car radios and TVs.
+    status_as_written: As summarised from the Hammond Times; NICAP lists it as radio and TV interference.
+    independent_sources: One underlying article.
+    refs:
+      - doc-wrhs-cops-chase
+      - doc-nicap-1964-the-ufo-evidence
+narrative_drift:
+  - topic: What was chased
+    earliest: 'Hammond Times, Nov 1957 (via web summary): red and white lights hovering over South Hammond, beeping, lost
+      at about 80 mph'
+    later: 'Menzel-Boyd 1963: police in squad cars pursuing UFOs; NICAP 1964: "elongated" UFO with electromagnetic interference;
+      web retelling, undated: restates the 1957 detail'
+    refs:
+      - doc-hammond-times-1957-cops-chase-sky-object
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-nicap-1964-the-ufo-evidence
+      - doc-wrhs-cops-chase
