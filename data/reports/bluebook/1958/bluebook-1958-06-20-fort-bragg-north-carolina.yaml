@@ -36,6 +36,11 @@ observed:
     pages: p. 1, p. 3
     verification: verified
     note: The report works out the local time as GMT minus 5 hours; the record card index date is 20 June.
+    attestations:
+    - ref: doc-nicap-1958-ufo-chronology
+      origin: secondary
+      note: The NICAP chronology gives 11:05 p.m. on the same date (a digest, credited to Berliner).
+      verification: secondary_only
   duration:
     as_written: 10 minutes
     value: 10 min
@@ -62,6 +67,18 @@ witnesses:
     note: The reply message's handwritten annotation reads "1 Witness"; the report says no one else reported the object.
   kind:
   - military
+  people:
+  - ref: witness:fort-bragg-1958-sfc
+    role: witness
+    origin: source_text
+    source: doc-bb-1958-06-20-fort-bragg-file-5857
+    verification: verified
+  - ref: anon:fort-bragg-1958-wing-intelligence-officer
+    role: investigator
+    origin: source_text
+    source: doc-bb-1958-06-20-fort-bragg-file-5857
+    verification: verified
+    note: Prepared the wing report; role only.
 features:
   object_count:
     value: 1

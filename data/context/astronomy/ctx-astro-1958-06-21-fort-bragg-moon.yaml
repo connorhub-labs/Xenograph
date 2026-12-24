@@ -1,0 +1,36 @@
+id: "ctx-astro-1958-06-21-fort-bragg-moon"
+record_type: "context"
+layer: "astronomy"
+about:
+  - "bluebook-1958-06-20-fort-bragg-north-carolina"
+site:
+  name: "Fort Bragg, North Carolina (about 1 mile north of the Army hospital; coordinates from the report)"
+  lat: 35.14
+  lon: -78.98
+  uncertainty_mi: 2
+time_window:
+  start: "1958-06-20T22:00-05:00"
+  end: "1958-06-20T23:30-05:00"
+  timezone: "UTC-5 as the report works it out (0405Z-0415Z = 2305)"
+fact: "At Fort Bragg at 04:05-04:15 UT on 21 June 1958 (2305-2315 on the report's UTC-5 reading) the Moon was a waxing crescent about 16 per cent lit, about 48 degrees east of the Sun, and below the horizon: roughly 12 to 14 degrees below, to the west-north-west (azimuth about 293 to 294). It set at about 03:00 UT (2200 on the same clock), azimuth about 283. At no time that evening was it computed to be in the north or at 35 degrees elevation. The case-file remark on p. 3, as read, places the Moon near the northern horizon."
+values:
+  moon_alt_0405z_deg: -11.7
+  moon_az_0405z_deg: 292.6
+  moon_alt_0415z_deg: -13.5
+  moon_az_0415z_deg: 294.2
+  moon_set_ut: "03:00"
+  moon_elongation_deg: 48
+  moon_illuminated_fraction: 0.16
+method: "Low-precision lunar series (leading Meeus terms, about 0.3 degree) in pure Python with the apparent Sun longitude from the NOAA series; geometric altitude, no refraction."
+inputs:
+  - "Observer 35.14 N, 78.98 W"
+  - "21 June 1958 03:00-05:00 UT"
+  - "Report: sighting 0405Z-0415Z"
+generated_by:
+  script: "context/sky_fortbragg1958.py"
+  script_status: "in_repo"
+  run_on: "2026-12-24"
+limitations: "Low-precision series, not checked against an almanac; the set time could be off by several minutes. The report states UTC, so the clock zone does not change the result. No witness identified the object as the Moon; this fact only places the Moon."
+record_meta:
+  created: "2026-12-24"
+  created_by: "xenograph (claude)"

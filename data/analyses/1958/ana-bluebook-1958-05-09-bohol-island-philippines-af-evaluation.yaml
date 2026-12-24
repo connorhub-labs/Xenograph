@@ -3,6 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 9 May 1958 at Bohol Island, Philippines'
 about:
+- evt-bohol-island-philippines-1958-05-09
 - bluebook-1958-05-09-bohol-island-philippines
 author:
   type: organization
@@ -10,13 +11,21 @@ author:
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's case evaluation as entered on the project record card (Unknown box ticked, "UNIDENTIFIED" typed under Other and in the comment) and in its typed case listing. The staff's hand-written reasoning is treated in a separate analysis.
 evidence_docs:
+- doc-bb-1958-05-09-bohol-island-file-5800
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
+- claim: The project record card ticks the Unknown box and types UNIDENTIFIED.
+  evidence:
+  - ref: doc-bb-1958-05-09-bohol-island-file-5800
+    pages: p. 1
+    verification: verified
+  bearing: supports
+  verification: verified
+  as_written: UNIDENTIFIED
 - claim: Blue Book's case listing evaluates this entry as unidentified.
   as_written: UNIDENTIFIED
   evidence:
@@ -32,10 +41,12 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
-verification: verified_ocr
+limitations: The card gives the category, not the reasoning; its evaluation date was not read. The listing was read by a model from page images, and the ticked boxes were read on the page images only.
+verification: verified
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-24'
+family: unidentified
