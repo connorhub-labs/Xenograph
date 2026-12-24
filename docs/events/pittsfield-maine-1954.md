@@ -10,7 +10,7 @@ Reports say what was reported. The base officer's "cause unknown" and the card's
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 2 Project Blue Book, 0 from other documents |
-| Documents | 10 | 5 located, 2 verified, 2 verified_ocr, 1 secondary_only |
+| Documents | 10 | 4 located, 3 verified_ocr, 2 verified, 1 secondary_only |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 4 | 2 different authors |
 | Links | 0 |  |

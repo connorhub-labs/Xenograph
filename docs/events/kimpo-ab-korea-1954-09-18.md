@@ -10,7 +10,7 @@ Reports say what was reported. The Far East Air Forces (FEAF) comment (Sirius or
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 8 | 3 located, 2 verified_ocr, 1 verified, 1 secondary_only, 1 known_unlocated |
+| Documents | 8 | 3 verified_ocr, 2 located, 1 verified, 1 secondary_only, 1 known_unlocated |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
