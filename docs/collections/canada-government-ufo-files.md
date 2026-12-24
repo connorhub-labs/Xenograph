@@ -8,7 +8,8 @@ This is a collection (`col-canada-government-ufo-files`): the Canadian federal g
 | Releases | 3 | 30 files in the publisher's counts |
 | Documents | 55 | 33 located, 16 verified, 5 verified_ocr, 1 known_unlocated |
 | Events | 5 | 1 stubs, 4 compiled |
-| Analyses | 0 | 0 different authors |
+| Analyses | 8 | 8 different authors |
+| Reports | 56 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 3 |  |
 | Timeline entries | 12 |  |
@@ -27,7 +28,7 @@ The 29 "Canada - FOIA" parts run to 8,759 running pages; the page number in each
 | Part 05 | 1201-1500 | vol. 306 to p. 1294, then vol. 307 | 1970-1972 | NRC files (includes RCMP and Forces papers on Bear Point, 25 Nov 1970, about pp. 1260-1268) | about 75% |
 | Parts 06-07 | 1501-2100 | vol. 307 | 1972-1974 | NRC files | about 75% |
 | Part 08 | 2101-2400 | vol. 307 to p. 2165, then vol. 308 | 1974-1975 | NRC files | about 80% |
-| Parts 09-11 | 2401-3300 | vol. 308 | 1975-1977 | NRC files N75-N77: CFAO 71-1 teletypes, RCMP and provincial police reports, NRC telephone notes, letters | about 75% (trial: 6 of 8 cases) |
+| Parts 09-11 | 2401-3300 | vol. 308 | 1975-1977 | NRC files N75-N77: CFAO 71-1 teletypes, RCMP and provincial police reports, NRC telephone notes, letters | about 75% (trial: 10 sightings in 25 pages) |
 | Part 12 | 3301-3600 | vol. 308 to p. 3419, then vol. 309 | 1977-1978 | NRC files | about 65% |
 | Parts 13-15 | 3601-4500 | vol. 309 | 1978-1980 | NRC files (Part 13's name says 3601-3901 but it ends at 3900) | about 70% |
 | Part 16 | 4501-4800 | vol. 309 to p. 4657, then vol. 310 | 1980; 1967 | NRC 1980 files, then National Defence's 1967 files (DND/UAR), including Duhamel papers about pp. 4755-4772 | about 60% |
