@@ -5,6 +5,14 @@ source_ref:
   document: doc-bb-1964-07-16-houghton-lake-file-8924
   pages: images 1-6
   also:
+  - ref: doc-nicap-1964-chronology-houghton-lake-entry
+    pages: 16 July 1964 entry
+    note: NICAP chronology line giving 11:15 p.m., four lights joined by two, about 5 minutes.
+    verification: verified
+  - ref: doc-narcap-tr4-pilot-sightings-catalog
+    pages: row 64.07.16
+    note: NARCAP pilot-sightings catalog; 23:15, four lights joined by two, plane described as an airliner.
+    verification: verified
   - ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 106, July 1964 list, entry 33
     note: Blue Book's case listing; evaluation Unidentified.
@@ -56,6 +64,13 @@ observed:
       verification: verified
       note: The consultant's letter of 14 May 1965, with "12 Jul 64" also written at the top. The note of the call a day
         earlier gives 17 Jul 64 (image 5).
+    - value: '1964-07-16T23:15'
+      as_written: 11:15 p.m., 16 July 1964
+      precision: approx_quarter_hour
+      origin: secondary
+      ref: doc-nicap-1964-chronology-houghton-lake-entry
+      verification: verified
+      note: NICAP chronology; the NARCAP catalog row also gives 23:15. One hour before the message's 0415Z, which is 12:15 a.m. EDT.
   duration:
     as_written: 5 Minutes
     value: 5 min
@@ -199,5 +214,5 @@ privacy:
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-22'
+  updated: '2026-12-24'
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
