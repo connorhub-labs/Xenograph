@@ -1,0 +1,33 @@
+id: ctx-launches-1960-04-15-discoverer-xi
+record_type: context
+layer: launches
+about:
+  - bluebook-1960-04-17-richards-gebaur-ab-missouri
+site:
+  name: Vandenberg Air Force Base, California (launch site)
+  note: Launch site only; no pass geometry for Missouri was computed.
+time_window:
+  start: '1960-04-15'
+  end: '1960-04-18'
+  timezone: date only
+fact: Secondary web pages give Discoverer XI as launched on 15 April 1960 into an orbit of about 170 by 589 km at 80.1 degrees, with its capsule reported lost on 16 April on reentry over the Pacific. Neither page places a reentry on 17 or 18 April. The two pages disagree about what became of the capsule and the bus.
+method: Read two web pages (Wikipedia and a hobbyist launch list); no element sets or decay data were consulted.
+inputs:
+  - "Wikipedia, Discoverer 11"
+  - "Claude Lafleur, Spacecrafts 1960"
+data_source:
+  - name: Wikipedia
+    url: https://en.wikipedia.org/wiki/Discoverer_11
+    retrieved: '2026-12-24'
+    ref: doc-wikipedia-2026-discoverer-11
+  - name: Claude Lafleur
+    url: https://claudelafleur.qc.ca/Spacecrafts-1960.html
+    retrieved: '2026-12-24'
+    ref: doc-lafleur-1960-spacecraft-list
+generated_by:
+  script: null
+  script_status: manual
+limitations: Secondary pages only; says nothing about whether any object reentered over Missouri, or about what the observers saw.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
