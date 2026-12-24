@@ -1,0 +1,220 @@
+id: evt-cleveland-ohio-1957-07-29
+record_type: event
+event_kind: encounter
+title: Cleveland, Ohio, large round yellowish-white object seen from a Capital Airlines plane, 29-30 July 1957
+category: uap
+write_up: docs/events/cleveland-ohio-1957-07-29.md
+region: Near Cleveland, Ohio (object said to hover over the city, then leave north-west beyond Akron)
+period:
+  start: '1957-07-29'
+  end: '1957-07-30'
+  note: The file gives 29 July as the date and 0431Z on 30 July as the time; the local clock time is not stated in the file.
+description: 'On 29-30 July 1957 (0431Z, 30 July) two pilots of Capital Airlines Flight 841 near Cleveland, Ohio, reported
+  one large round yellowish-white object that looked brilliant, then dim, then brilliant again and made no sound. They said
+  it came from the north, passed in front of the plane at about 40-50 miles, hovered over Cleveland for about eight minutes,
+  and sped ahead when the plane chased it, going out of sight north-west beyond Akron. Both said it was not a star or a jet.
+  An Air Force radar squadron intelligence officer sent the account by teletype and Project Blue Book evaluated it Unidentified.
+  The sources are thin: one Air Force file, index entries and two NICAP pages that derive from it. No contemporary press account,
+  skeptic treatment or academic study has been found, and no source offers a conventional explanation.'
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: 8 minutes
+  approx_minutes: 8
+  source: bluebook-1957-07-29-cleveland-ohio
+  note: The card is faint; the length reads 8.
+witnesses_summary:
+  - role: pilot
+    count: 2
+    source: bluebook-1957-07-29-cleveland-ohio
+    note: The pilots of Capital Airlines Flight 841; names blacked out in the file.
+objects_summary:
+  text: One large round yellowish-white object, brilliant-dim-brilliant, silent, hovering over Cleveland for about eight minutes,
+    then moving ahead of the chasing plane and leaving north-west.
+  source: bluebook-1957-07-29-cleveland-ohio
+  note: No size estimate; altitude typed as 20 angels with an uncertain digit.
+members:
+  reports:
+    - bluebook-1957-07-29-cleveland-ohio
+  documents:
+    - doc-bb-1957-07-29-cleveland-file-4847
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-28
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1957-chronology-bbu4847
+    - doc-nicap-casebook-1957-clevelandohio19570729
+    - doc-nicap-bluebook-unknowns-list-clevelandohio19570729
+    - doc-rr0-1957-07-chronology
+  analyses:
+    - ana-bluebook-1957-07-29-cleveland-ohio-af-evaluation
+explanation_families:
+  - id: blue_book_unidentified
+    label: Left Unidentified (Blue Book card and listing)
+timeline:
+  - when: undated
+    start: '1957'
+    what: The account goes by teletype INT 7-054 from the intelligence officer of a radar squadron at Brookfield AFS, Ohio,
+      to Air Defense Command, ATIC and the Director of Intelligence, USAF (pp. 2, 4); the teletype date was not read.
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    sources:
+      - ref: doc-bb-1957-07-29-cleveland-file-4847
+        strength: verified_primary
+  - when: undated
+    start: '1957'
+    what: The project card evaluates the case Unidentified (Unknown ticked); the case listing gives the same (July 1957, entry
+      26).
+    records:
+      - ana-bluebook-1957-07-29-cleveland-ohio-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: same night or soon after
+    start: '1957-07-30'
+    what: The object is said to have come from the north, passed in front of the plane at about 40-50 miles, and, when the
+      plane chased it, sped ahead and vanished north-west beyond Akron; both pilots say it was not a star or a jet (p. 3).
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    sources:
+      - ref: doc-bb-1957-07-29-cleveland-file-4847
+        strength: verified_primary
+  - when: 30 July 1957, 0431Z
+    start: '1957-07-30T04:31:00Z'
+    what: Two pilots of Capital Airlines Flight 841 near Cleveland see one large round yellowish-white object, brilliant then
+      dim then brilliant, silent; it hovers over the city about eight minutes (card pp. 1, 4).
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    sources:
+      - ref: doc-bb-1957-07-29-cleveland-file-4847
+        strength: verified_primary
+  - when: '1976'
+    start: '1976'
+    what: NARA's T1206 index lists the file as number 4847 (roll 28).
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: undated
+    start: '2015'
+    what: A list of Blue Book unknowns includes the case (second-hand).
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+conflicts:
+  - id: cf-cleveland57-time
+    record: bluebook-1957-07-29-cleveland-ohio
+    field: observed.start
+    description: Time of the sighting.
+    status: open
+    candidates:
+      - value: 0431Z, 30 July 1957 (card pp. 1, 4)
+        refs:
+          - doc-bb-1957-07-29-cleveland-file-4847
+      - value: 11:31 p.m. EST (0431Z) (NICAP chronology)
+        refs:
+          - doc-nicap-1957-chronology-bbu4847
+      - value: 10:31 p.m. (NICAP casebook)
+        refs:
+          - doc-nicap-casebook-1957-clevelandohio19570729
+    next_step: 'Lean: the file gives only Zulu time; the chronology agrees with it at UTC-5 and the casebook is an hour earlier.
+      Next: find the pilots'' local time in a press account or Capital Airlines records, and check whether daylight time applied.'
+open_questions:
+  - id: oq-cleveland57-local
+    question: What was the local clock time, and did daylight time apply at Cleveland? 0431Z is 11:31 p.m. at UTC-5 or 12:31
+      a.m. at UTC-4.
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    next_sources:
+      - doc-bb-1957-07-29-cleveland-file-4847
+      - doc-nicap-1957-chronology-bbu4847
+      - doc-nicap-casebook-1957-clevelandohio19570729
+  - id: oq-cleveland57-flight
+    question: What was Flight 841's route and plane, and where was it when the object was seen? Capital Airlines and CAB records
+      were not searched.
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+  - id: oq-cleveland57-radar
+    question: Was there any radar contact? The teletype reports the pilots' visual account; the file was not re-read for radar
+      before this record was written.
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    next_sources:
+      - doc-bb-1957-07-29-cleveland-file-4847
+  - id: oq-cleveland57-basis
+    question: On what basis was the case evaluated Unidentified? The card comment is the single word UNIDENTIFIED.
+    records:
+      - ana-bluebook-1957-07-29-cleveland-ohio-af-evaluation
+    next_sources:
+      - doc-bb-1957-07-29-cleveland-file-4847
+  - id: oq-cleveland57-altitude
+    question: Is the altitude 20 angels (about 20,000 ft)? The digit after the 2 is a slashed zero and uncertain.
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    next_sources:
+      - doc-bb-1957-07-29-cleveland-file-4847
+  - id: oq-cleveland57-press
+    question: Was the sighting reported in the press (Cleveland papers, 30-31 July 1957)? No account has been found; newspaper
+      archives were not searched.
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+  - id: oq-cleveland57-unread
+    question: Do the unread NICAP unknowns list and the RR0 July 1957 chronology (a search snippet reportedly says 22 July)
+      add or change anything?
+    records:
+      - bluebook-1957-07-29-cleveland-ohio
+    next_sources:
+      - doc-nicap-bluebook-unknowns-list-clevelandohio19570729
+      - doc-rr0-1957-07-chronology
+claims_ledger:
+  - claim: Two airline pilots saw one large round yellowish-white object that hovered over Cleveland for about eight minutes
+    status_as_written: Teletype INT 7-054 and project card; the pilots names are blacked out.
+    refs:
+      - doc-bb-1957-07-29-cleveland-file-4847
+  - claim: The object moved ahead of the chasing plane and left north-west beyond Akron
+    status_as_written: Teletype (p. 3).
+    refs:
+      - doc-bb-1957-07-29-cleveland-file-4847
+  - claim: Both pilots said it was not a star or a jet
+    status_as_written: Teletype (p. 3), reported by the intelligence officer.
+    refs:
+      - doc-bb-1957-07-29-cleveland-file-4847
+  - claim: The case is Unidentified
+    status_as_written: Project card and Blue Book case listing; included in a later list of unknowns (secondary only).
+    refs:
+      - doc-bb-1957-07-29-cleveland-file-4847
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-patrickgross-2015-bluebook-unknowns-list
+narrative_drift:
+  - topic: Time
+    earliest: 0431Z on 30 July 1957, title date 29 July (file).
+    later: 11:31 p.m. EST (NICAP chronology); 10:31 p.m. (NICAP casebook).
+    refs:
+      - doc-bb-1957-07-29-cleveland-file-4847
+      - doc-nicap-1957-chronology-bbu4847
+      - doc-nicap-casebook-1957-clevelandohio19570729
+  - topic: Altitude
+    earliest: '"20 angels" with an uncertain digit (file).'
+    later: About 20,000 ft stated flat (NICAP chronology).
+    refs:
+      - doc-bb-1957-07-29-cleveland-file-4847
+      - doc-nicap-1957-chronology-bbu4847
+  - topic: Witness names
+    earliest: Blacked out in the file.
+    later: Printed in the NICAP casebook (not repeated here).
+    refs:
+      - doc-bb-1957-07-29-cleveland-file-4847
+      - doc-nicap-casebook-1957-clevelandohio19570729
+  - topic: Date
+    earliest: 29 July 1957 (file title date).
+    later: A search snippet of an RR0 chronology reportedly gives 22 July (unread, possibly a date error).
+    refs:
+      - doc-bb-1957-07-29-cleveland-file-4847
+      - doc-rr0-1957-07-chronology
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
