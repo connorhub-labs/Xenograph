@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope and time
 
-The record covers the ground-radar track and the F-94 intercept on the night of 29 July 1952 over Saginaw Bay and the area west of Port Huron. The time is given as 9:40 p.m. in every source that gives one, with the zone conflicting (`cf-porthuron52-time`); NICAP also heads the case "July 28-29" (`cf-porthuron52-date`). The separate Port Huron entry of 15 June 1952 (`bluebook-1952-06-15-port-huron-michigan`) is a different Blue Book line; no source links the two. The 27 July lights near Selfridge (`evt-detroit-selfridge-michigan-1952-07-27`, a stub) are context only.
+The record covers the ground-radar track and the F-94 intercept on the night of 29 July 1952 over Saginaw Bay and the area west of Port Huron. The time is given as 9:40 p.m. in every source that gives one, with the zone conflicting (`cf-porthuron52-time`); NICAP also heads the case "July 28-29" (`cf-porthuron52-date`). The separate Port Huron entry of 15 June 1952 (`bluebook-1952-06-15-port-huron-michigan`) is a different Blue Book line; no source links the two. The 27 July lights near Selfridge (`evt-detroit-selfridge-michigan-1952-07-27`) are context only.
 
 ## 2. Reports
 
