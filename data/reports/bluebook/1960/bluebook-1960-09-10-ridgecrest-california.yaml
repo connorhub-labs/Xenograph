@@ -66,13 +66,16 @@ witnesses:
   - civilian
 features:
   object_count:
-    value: 1
-    status: known
-    origin: source_text
-    ref: doc-bb-1960-09-10-ridgecrest-file-6962
-    pages: p. 1, p. 11
-    verification: verified
-    note: One object each time, seen at least four times.
+    status: conflicting
+    candidates:
+    - value: 1
+      origin: source_text
+      ref: doc-bb-1960-09-10-ridgecrest-file-6962
+      note: One object each time, seen at least four times (p. 1, p. 11).
+    - value: 2
+      origin: secondary
+      ref: doc-nicap-chronology-1960-ridgecrest-entry
+      note: NICAP chronology line lists two objects with a query whether this was two sightings.
   shape:
   - term: disc
     as_written: Saucer shaped; a disc with a pod at the front
@@ -176,5 +179,5 @@ privacy:
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-22'
+  updated: '2026-12-23'
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
