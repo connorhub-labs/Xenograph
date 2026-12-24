@@ -1,0 +1,144 @@
+id: evt-columbus-ohio-1951-10-02
+record_type: event
+event_kind: encounter
+title: Columbus, Ohio, 2 October 1951
+category: uap
+period:
+  start: 1951-10-02T18:00-05:00
+  end: '1951-10-02'
+  note: Time from the Blue Book record card (1800 local, 2300 GMT).
+description: "At about 1800 local time on 2 October 1951 a civilian at Columbus, Ohio, saw for about a minute a single glowing object, silent, about the size of a little less than a DC-3 fuselage. By the record card there was a flash first, which the observer took at first for a balloon; the object looked orange as it receded and faded and shrank going west. Project Blue Book carried it as Unidentified; its file is the card alone. A NICAP casebook line gives the same date and hour with a physicist from the Battelle Memorial Institute as witness and a bright oval with a clipped tail, and cites no source. No contemporary press account has been found; the sources are thin."
+members:
+  reports:
+    - bluebook-1951-10-02-columbus-ohio
+    - nicap-1951-10-02-columbus-ohio
+  analyses:
+    - ana-bluebook-1951-10-02-columbus-ohio-af-evaluation
+    - ana-nicap-1951-10-02-columbus-casebook-listing
+  documents:
+    - doc-bb-1951-10-02-columbus-file-980
+    - doc-nicap-casebook-1951
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-08
+    - doc-patrickgross-2015-bluebook-unknowns-list
+  people:
+    - witness:columbus-1951-10-02-card-observer
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+region: Columbus, Ohio; United States
+write_up: docs/events/columbus-ohio-1951-10-02.md
+case_types:
+  - other
+duration:
+  as_written: 1 Minute
+  source: bluebook-1951-10-02-columbus-ohio
+witnesses_summary:
+  - role: civilian
+    note: One civilian observer on the Blue Book card; the NICAP line describes a physicist, possibly the same or a different observer.
+    source: bluebook-1951-10-02-columbus-ohio
+objects_summary:
+  text: One glowing object, orange as it receded, silent, slightly smaller than a DC-3 fuselage, fading toward the west (card); a bright oval with a clipped tail, straight and level (NICAP).
+  source: bluebook-1951-10-02-columbus-ohio
+explanation_families:
+  - id: not_identified
+    label: Not identified (Air Force evaluation and later lists)
+timeline:
+  - when: "1951-10-02, 6 p.m. (undated page)"
+    start: "1951-10-02"
+    what: "NICAP's casebook line gives the same date and time with a physicist as witness and a bright oval with a clipped tail, straight and level."
+    records: ["nicap-1951-10-02-columbus-ohio"]
+    sources:
+      - ref: doc-nicap-casebook-1951
+        strength: secondary_only
+  - when: "Blue Book evaluation (date not read)"
+    start: "1951-10-02"
+    what: "Blue Book lists the case as UNIDENTIFIED; the card carries the same word."
+    records: ["bluebook-1951-10-02-columbus-ohio"]
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+      - ref: doc-bb-1951-10-02-columbus-file-980
+        strength: verified_primary
+  - when: "1951-10-02, about 1800 local"
+    start: "1951-10-02T18:00-05:00"
+    what: "A civilian at Columbus, Ohio, sees one glowing object for about a minute: flash first, orange as it recedes, silent, shrinking and fading toward the west (record card)."
+    records: ["bluebook-1951-10-02-columbus-ohio"]
+    sources:
+      - ref: doc-bb-1951-10-02-columbus-file-980
+        strength: verified_primary
+  - when: "1976"
+    start: "1976"
+    what: "NARA's T1206 index lists the case as file 980, on roll 8."
+    records: []
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+      - ref: doc-nara-t1206-roll-08
+        strength: located
+  - when: "2015"
+    start: "2015"
+    what: "A list of Blue Book unknowns includes file 980, Columbus, Ohio."
+    records: []
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+conflicts:
+  - id: cf-description
+    record: bluebook-1951-10-02-columbus-ohio
+    field: features.shape
+    description: The card and the NICAP line describe the object in different words; they may be one observer or two.
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-1951-10-02-columbus-file-980
+        value: glowing object, flash first, orange as it receded, slightly smaller than a DC-3 fuselage, faded going west
+      - refs:
+          - doc-nicap-casebook-1951
+        value: bright oval with a clipped tail, straight and level, faded into the distance
+    related_analyses:
+      - ana-bluebook-1951-10-02-columbus-ohio-af-evaluation
+      - ana-nicap-1951-10-02-columbus-casebook-listing
+    next_step: "Lean: do not treat them as one observer. Next: find the source NICAP used (Blue Book letter, press, other file) and any 1951 press."
+open_questions:
+  - id: oq-same-observer
+    question: Do the card and the NICAP line describe the same observer? NICAP cites no source.
+    next_sources:
+      - doc-bb-1951-10-02-columbus-file-980
+      - doc-nicap-casebook-1951
+  - id: oq-press
+    question: Did Columbus or Ohio papers, or the wire services, report a sighting on 2-3 October 1951? None found; the free archives were not searched in depth.
+    next_sources: []
+  - id: oq-reasoning
+    question: Why did Blue Book carry the case as Unidentified? The card gives no reasons and the file holds only the card.
+    next_sources:
+      - doc-bb-1951-10-02-columbus-file-980
+claims_ledger:
+  - claim: A civilian at Columbus, Ohio, saw one glowing object for about a minute at about 1800 on 2 October 1951.
+    refs:
+      - doc-bb-1951-10-02-columbus-file-980
+    status_as_written: Stated on the Blue Book record card (page image read).
+  - claim: The Air Force evaluated the case Unidentified.
+    refs:
+      - doc-bb-1951-10-02-columbus-file-980
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: The card and the case listing both say UNIDENTIFIED.
+  - claim: The witness was a graduate physicist from Battelle, and the object was a bright oval with a clipped tail.
+    refs:
+      - doc-nicap-casebook-1951
+    status_as_written: Only on NICAP's casebook page, with no source cited; read as page text.
+narrative_drift:
+  - topic: What the object looked like
+    earliest: Glowing object, flash first, orange as it receded, slightly smaller than a DC-3 fuselage (record card, 1951).
+    later: Bright oval with a clipped tail, straight and level (NICAP casebook, undated page).
+    refs:
+      - doc-bb-1951-10-02-columbus-file-980
+      - doc-nicap-casebook-1951
+  - topic: The witness
+    earliest: A civilian, not described further (record card).
+    later: A graduate physicist from Battelle (NICAP casebook); the 2015 unknowns list gives only the place.
+    refs:
+      - doc-bb-1951-10-02-columbus-file-980
+      - doc-nicap-casebook-1951
+      - doc-patrickgross-2015-bluebook-unknowns-list
