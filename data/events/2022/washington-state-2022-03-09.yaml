@@ -1,22 +1,178 @@
 id: evt-washington-state-2022-03-09
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Northeast of Klickitat, Washington, 9 March 2022 (bright lights approaching a plane)
 category: uap
 period:
-  start: '2022-03-09'
-region: About 51 nautical miles northeast of the Klickitat VOR/DME, Washington State
-description: 'An FAA SkyWatch Incident Report records an aircrew at 20,000 ft who saw bright lights approach from their 10
-  o''clock and asked to climb away; once cleared, they saw the lights descend into cloud and disappear. No other traffic was
-  nearby. The catalog places it in Washington; the file name says Pacific Ocean. Not compiled: known only from the PURSUE
-  catalog description; the file has not been read here, and no press, UFO-research or skeptic account has been looked for.'
+  start: '2022-03-08'
+  end: '2022-03-09'
+region: About 51 nautical miles northeast of the Klickitat VOR/DME, Washington State (the PURSUE file name says Pacific Ocean;
+  a NUFORC entry says Trout Lake, WA)
+description: 'An FAA SkyWatch Incident Report, released under PURSUE in December 2026, records that a plane''s crew at FL200,
+  51 nautical miles northeast of the Klickitat VOR/DME, reported bright lights coming toward them from their 10 o''clock.
+  They asked to climb to avoid the lights; once cleared, the lights went into cloud and the pilot saw them no more. No other
+  traffic was in the vicinity, and the facility reported it to a UFO hotline. The form''s date field reads 03:17 on 9 March
+  2022 but its occurrence ID carries 8 March, and no time zone is printed. A NUFORC entry and a regional newspaper list describe
+  an 8 March case at Trout Lake of a white glowing orb on a collision course with Navy pilots'' plane, which dropped into
+  cloud; no source says it is the same occurrence. Sources are thin: one official form, one press list line and one NUFORC
+  entry not read directly. No explanation has been published for it.'
 referenced_by:
-- col-pursue
-- doc-pursue-faa-uap-d006
-members:
-  documents:
+  - col-pursue
   - doc-pursue-faa-uap-d006
+members:
+  reports:
+    - faa-skywatch-2022-03-09-klickitat
+  documents:
+    - doc-pursue-faa-uap-d006
+    - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+    - doc-nuforc-s167206-trout-lake-2022-03-08
+    - doc-uapbrowser-faa-uap-d006-washington-2022
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - aircrew
+  - lights
+  - government_release
+witnesses_summary:
+  - role: aircrew
+    note: The crew of one plane, number and roles not stated.
+    source: faa-skywatch-2022-03-09-klickitat
+objects_summary:
+  text: Bright lights approaching a plane from its 10 o'clock at 20,000 feet; after a climb request and clearance they went
+    into cloud.
+  source: faa-skywatch-2022-03-09-klickitat
+  note: A NUFORC entry and a newspaper list describe a white glowing orb (see oq-wa22-same).
+timeline:
+  - when: 8 or 9 March 2022, form date field 03:17 (time zone not printed)
+    start: '2022-03-08'
+    what: 'The crew reports bright lights at their 10 o''clock at FL200, 51 NM NE of LTJ; they ask to climb; after clearance
+      the lights go into cloud; the facility ZSE reports it to a UFO hotline and starts a mandatory occurrence report (ID
+      ZSE-M-2022/03/08-0002). Status on the form: closed.'
+    records:
+      - faa-skywatch-2022-03-09-klickitat
+    sources:
+      - ref: doc-pursue-faa-uap-d006
+        strength: located
+  - when: 8 March 2022 (per entry title)
+    start: '2022-03-08'
+    what: A NUFORC database entry for Trout Lake, WA, 20,000 feet, is dated 8 March; known only from a search summary and
+      not read directly.
+    sources:
+      - ref: doc-nuforc-s167206-trout-lake-2022-03-08
+        strength: located
+  - when: 26 July 2022
+    start: '2022-07-26'
+    what: The Spokesman-Review prints a list of NUFORC Washington cases, one line of which describes an 8 March Trout Lake
+      case with Navy pilots.
+    sources:
+      - ref: doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+        strength: verified_primary
+  - when: 11 December 2026
+    start: '2026-12-11'
+    what: The FAA form is released in PURSUE Release 09 (file FAA-UAP-D006).
+    sources:
+      - ref: doc-pursue-faa-uap-d006
+        strength: located
+conflicts:
+  - id: cf-wa22-date
+    record: faa-skywatch-2022-03-09-klickitat
+    field: observed.start
+    description: The form's date field gives 03:17 on 9 March 2022, while its occurrence ID, the NUFORC entry and the newspaper
+      list give 8 March.
+    status: open
+    candidates:
+      - value: 2022-03-09T03:17 (form date field; catalog "3/9/22")
+        refs:
+          - doc-pursue-faa-uap-d006
+      - value: 8 March 2022 (form MOR ID; newspaper list; NUFORC title)
+        refs:
+          - doc-pursue-faa-uap-d006
+          - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+          - doc-nuforc-s167206-trout-lake-2022-03-08
+    next_step: '"Lean: a UTC date field against a local-date ID would fit both, but no source says the zone. Next: an FAA
+      statement on the form''s time convention, or the full MOR."'
+  - id: cf-wa22-place
+    record: evt-washington-state-2022-03-09
+    field: region
+    description: The place is given as Washington (catalog), Pacific Ocean (file name) and Trout Lake, WA (NUFORC entry and
+      newspaper list, if the same occurrence). The form text gives only an offset from LTJ.
+    status: open
+    candidates:
+      - value: Washington State (catalog)
+        refs:
+          - doc-pursue-faa-uap-d006
+      - value: Pacific Ocean (file name only)
+        refs:
+          - doc-pursue-faa-uap-d006
+      - value: Trout Lake, WA
+        refs:
+          - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+          - doc-nuforc-s167206-trout-lake-2022-03-08
+    next_step: '"Lean: the offset text is the only direct position. Next: ask the FAA what the file name refers to."'
+open_questions:
+  - id: oq-wa22-tz
+    question: Is 03:17 on the form UTC? No time zone is printed.
+    records:
+      - doc-pursue-faa-uap-d006
+  - id: oq-wa22-same
+    question: Are the NUFORC entry and the newspaper line one occurrence with the FAA form? Matching altitude, date and a
+      drop into cloud suggest so, but no source links them; the descriptions differ (bright lights against a single orb).
+    records:
+      - doc-pursue-faa-uap-d006
+      - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+      - doc-nuforc-s167206-trout-lake-2022-03-08
+  - id: oq-wa22-terms
+    question: What do "JH" and "UFO hotline" on the form mean? The form does not expand them.
+    records:
+      - doc-pursue-faa-uap-d006
+  - id: oq-wa22-plane
+    question: What plane and operator was it? Callsign, tail number and operator are blank; a NUFORC summary says a Navy EA-18G,
+      unconfirmed.
+    records:
+      - doc-pursue-faa-uap-d006
+      - doc-nuforc-s167206-trout-lake-2022-03-08
+  - id: oq-wa22-filename
+    question: Why does the file name say Pacific Ocean when the catalog says Washington?
+    records:
+      - doc-pursue-faa-uap-d006
+  - id: oq-wa22-nuforc
+    question: What does the NUFORC entry itself say? It could not be read directly.
+    records:
+      - doc-nuforc-s167206-trout-lake-2022-03-08
+  - id: oq-wa22-analysis
+    question: Has anyone published an explanation, a MUFON file or a skeptic discussion? None was found.
+    records:
+      - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+claims_ledger:
+  - claim: The crew saw bright lights approach at FL200, asked to climb, and the lights went into cloud once clearance was
+      given.
+    status_as_written: FAA form remarks, summarising the crew's report to air traffic control; one page read.
+    refs:
+      - doc-pursue-faa-uap-d006
+  - claim: Navy pilots saw a white glowing orb on a collision course at Trout Lake on 8 March 2022.
+    status_as_written: A newspaper list line repeating NUFORC; the NUFORC entry itself was not read.
+    refs:
+      - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+      - doc-nuforc-s167206-trout-lake-2022-03-08
+narrative_drift:
+  - topic: What was seen
+    earliest: 'FAA form: bright lights (plural) at the crew''s 10 o''clock, no other traffic.'
+    later: 'Spokesman-Review, 26 July 2022, via NUFORC: a white glowing orb on a collision course. Possibly a separate account.'
+    refs:
+      - doc-pursue-faa-uap-d006
+      - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+  - topic: The avoiding manoeuvre
+    earliest: 'FAA form: the crew asked to climb; the lights went into cloud after clearance was issued.'
+    later: 'Spokesman-Review: the pilots took "evasive action" and the orb dropped into cloud.'
+    refs:
+      - doc-pursue-faa-uap-d006
+      - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
+  - topic: Date and place
+    earliest: 'FAA form: 03:17 on 9 March; 51 NM NE of LTJ.'
+    later: 'Spokesman-Review: 8 March, Trout Lake.'
+    refs:
+      - doc-pursue-faa-uap-d006
+      - doc-spokesman-2022-07-26-washington-no-1-ufo-sightings
