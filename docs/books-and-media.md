@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 136 | 364 |
+| [Books](#books) | 1 | 2 | 106 | 75 | 45 | 136 | 365 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 148 | 129 | 54 | 214 | **553** |
+| **All** | 2 | 6 | 148 | 129 | 55 | 214 | **554** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -354,6 +354,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
 | *Coral and Jim Lorenzen, Flying Saucers: The Startling Evidence, pp. 180-182 (Red Bluff)* (`doc-lorenzen-flying-saucers-red-bluff`) | Coral and Jim Lorenzen | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
 | *Don Berliner, "Project Bluebook UFO Unknowns" (list of unexplained Blue Book cases)* (`doc-berliner-bluebook-ufo-unknowns`) | Don Berliner | n.d. | Not located | [Bright round object seen by five airmen at Kimpo Air Base, Korea, 18-19 September 1954](events/kimpo-ab-korea-1954-09-18.md) |  |
+| *Don Berliner, The Blue Book Unknowns (Fund for UFO Research), web copy; Nicosia case no. 793* (`doc-berliner-blue-book-unknowns`) | Don Berliner | n.d. | Known second-hand | Nicosia airfield, Cyprus, 20 August 1950 (`evt-nicosia-cyprus-1950`) |  |
 | *Don Berliner, UFOs: The Blue Book Unknowns (compilation of Blue Book unexplained cases)* (`doc-berliner-ufos-the-blue-book-unknowns`) | Don Berliner | n.d. | Not located | [Gaylesville, Alabama, 26 August 1966: four orange-yellow lights over a car on Highway 35](events/gaylesville-alabama-1966.md) |  |
 | *Flying Saucers From Beyond the Earth: A UFO Researcher's Odyssey* (`doc-lore-flying-saucers-from-beyond-the-earth`) | Gordon Lore | n.d. | Known second-hand | [South Hill, Virginia, 21 April 1967](events/south-hill-virginia-1967.md) |  |
 | *G. K. Kolchin, NLO: fakty i dokumenty (Russian text, section on March 1990)* (`doc-kolchin-nlo-fakty-i-dokumenty`) | G. K. Kolchin | n.d. | Not located | [Pereslavl-Zalessky region air-defence reports, 21 March 1990](events/pereslavl-zalessky-1990-03-21.md) |  |
