@@ -5,38 +5,55 @@ source_ref:
   document: doc-bb-1959-10-19-plainville-file-6563
   pages: p. 1-8
   also:
-  - ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 12, October 1959 list, entry 6
-    note: Blue Book's case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 219
-    item: file 6563
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-37
-    item: file 6563
-    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 6563 Plainville, Kansas
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1959-1965
+      pages: PDF p. 12, October 1959 list, entry 6
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 219
+      item: file 6563
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in
+        NARA's margin by a model; not cross-checked, may be off by one entry.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-37
+      item: file 6563
+      note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 6563 Plainville, Kansas
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
   note: Case file read on the page images (record card, Lowry AFB message, Air Technical Intelligence Center query, Lowry
     reply with corrections, analysis sheet).
 category: aerial
 observed:
   start:
     as_written: 19 Oct 59, GMT 20/0325Z; the analysis sheet says 1925 hours
-    value: '1959-10-20T03:25:00Z'
-    precision: approx_minute
-    status: known
+    status: conflicting
     origin: source_text
     ref: doc-bb-1959-10-19-plainville-file-6563
     pages: p. 1, p. 3, p. 8
-    verification: verified
-    note: The GMT group is on the record card and in the message. The "1925 hours" on the analysis sheet is not reconciled
-      with it by any local-time statement in the file.
+    note: The GMT group 0325Z on 20 October (9:25 p.m. in the central zone on the 19th) is on the card and message; the handwritten
+      sheet says 1925 hours; NICAP, Gross and UFO Casebook print 9:25 p.m., NICAP adding a query for 10:25 EST. Nothing is
+      picked.
+    candidates:
+      - value: '1959-10-20T03:25:00Z'
+        as_written: GMT 20/0325Z
+        origin: source_text
+        ref: doc-bb-1959-10-19-plainville-file-6563
+        pages: p. 1, p. 3
+        verification: verified
+      - value: 1925 hours (zone not stated)
+        as_written: 1925 hours
+        origin: source_text
+        ref: doc-bb-1959-10-19-plainville-file-6563
+        pages: p. 8
+        verification: verified
+      - value: 9:25 p.m. (zone not stated)
+        as_written: 9:25 [10:25? EST] p.m.
+        origin: secondary
+        ref: doc-nicap-1959-chronology-plainville-entry
+        pages: entry for 19 Oct 1959
+        verification: verified_ocr
   duration:
     as_written: 20 secs first sighting, 30 secs second sighting
     value: 20 s and 30 s
@@ -65,8 +82,8 @@ witnesses:
     note: Two pilots in a two-seat T-33 (front and rear cockpit). The message names one USAF Academy instructor, a captain;
       the name is blacked out on the copy and stays unnamed here.
   kind:
-  - military
-  - pilot
+    - military
+    - pilot
 features:
   object_count:
     value: 1
@@ -77,43 +94,43 @@ features:
     verification: verified
     note: The message says one; the reply considers whether the second sighting was the same light and finds no way to check.
   shape:
-  - term: point_light
-    as_written: bright light like a star size of Venus; size of a pea, star gained in size as approached
-    detail: Flight only, no other feature discernible.
-    origin: source_text
-    ref: doc-bb-1959-10-19-plainville-file-6563
-    pages: p. 2
-    verification: verified
+    - term: point_light
+      as_written: bright light like a star size of Venus; size of a pea, star gained in size as approached
+      detail: Flight only, no other feature discernible.
+      origin: source_text
+      ref: doc-bb-1959-10-19-plainville-file-6563
+      pages: p. 2
+      verification: verified
   light:
-  - color: yellow
-    as_written: yellowish white
-    origin: source_text
-    ref: doc-bb-1959-10-19-plainville-file-6563
-    pages: p. 1, p. 2
-    verification: verified
+    - color: yellow
+      as_written: yellowish white
+      origin: source_text
+      ref: doc-bb-1959-10-19-plainville-file-6563
+      pages: p. 1, p. 2
+      verification: verified
   motion:
-  - term: approaching_reported
-    as_written: approaching head on
-    detail: The aircraft turned to avoid what the reply calls a rapidly approaching object.
-    origin: source_text
-    ref: doc-bb-1959-10-19-plainville-file-6563
-    pages: p. 2, p. 7
-    verification: verified
-  - term: disappearing_reappearing_reported
-    as_written: faded when evasive action was taken, reappeared and disappeared over the horizon
-    detail: First sighting on a heading of about 085 degrees, faded out abruptly; second sighting about 5 degrees below the
-      aircraft horizon, then moved quite rapidly on an apparent 180-degree heading and faded out. The reply says the light was
-      seen again in under a minute on an apparent southerly heading.
-    origin: source_text
-    ref: doc-bb-1959-10-19-plainville-file-6563
-    pages: p. 3, p. 6, p. 7
-    verification: verified
+    - term: approaching_reported
+      as_written: approaching head on
+      detail: The aircraft turned to avoid what the reply calls a rapidly approaching object.
+      origin: source_text
+      ref: doc-bb-1959-10-19-plainville-file-6563
+      pages: p. 2, p. 7
+      verification: verified
+    - term: disappearing_reappearing_reported
+      as_written: faded when evasive action was taken, reappeared and disappeared over the horizon
+      detail: First sighting on a heading of about 085 degrees, faded out abruptly; second sighting about 5 degrees below
+        the aircraft horizon, then moved quite rapidly on an apparent 180-degree heading and faded out. The reply says the
+        light was seen again in under a minute on an apparent southerly heading.
+      origin: source_text
+      ref: doc-bb-1959-10-19-plainville-file-6563
+      pages: p. 3, p. 6, p. 7
+      verification: verified
   sound:
-  - term: not_stated
-    origin: source_text
-    ref: doc-bb-1959-10-19-plainville-file-6563
-    pages: p. 2
-    verification: verified
+    - term: not_stated
+      origin: source_text
+      ref: doc-bb-1959-10-19-plainville-file-6563
+      pages: p. 2
+      verification: verified
   altitude:
     as_written: 5 degrees below the aircraft horizon (elevation); the witnesses' own aircraft at 40,000 feet
     value: witness aircraft at 40,000 ft; light 5 degrees below the aircraft horizon
@@ -125,56 +142,56 @@ features:
     note: No height or range is given for the light itself. The true horizon was not visible; elevation was judged against
       a horizon line estimated on the windshield (p. 6).
 sensors:
-- kind: other
-  status: known
-  detail: Airborne visual by two pilots; no radar, no photographs.
-  refs:
-  - ref: doc-bb-1959-10-19-plainville-file-6563
-    pages: p. 1, p. 3
-    verification: verified
+  - kind: other
+    status: known
+    detail: Airborne visual by two pilots; no radar, no photographs.
+    refs:
+      - ref: doc-bb-1959-10-19-plainville-file-6563
+        pages: p. 1, p. 3
+        verification: verified
 details:
-- text: The Lowry AFB message gives the weather as clear, ceiling and visibility unlimited, 15 miles, winds from 270 degrees
-    at 40 knots at flight level, night, the Moon behind the aircraft. The aircraft was a T-33 (serial 53-5535) at 220 degrees,
-    390 knots true airspeed, ground speed 350.
-  origin: source_text
-  ref: doc-bb-1959-10-19-plainville-file-6563
-  pages: p. 3, p. 4
-  verification: verified
-- text: 'The pilots'' action, as stated in the reply: a moderately rapid right turn on instruments begun by the pilot in
-    the rear cockpit; as the turn began the pilot in front said the light had abruptly faded out; the plane was levelled and
-    the original course resumed. Several heading and bearing figures in this reply are too faint to read.'
-  origin: source_text
-  ref: doc-bb-1959-10-19-plainville-file-6563
-  pages: p. 6, p. 7
-  verification: verified
-- text: Air Technical Intelligence Center asked on 22 October whether the second light was the same as the first, on what
-    heading the first disappeared, the elevation and azimuth each time, and whether the observers' eyes stayed on the light
-    during the turn.
-  origin: source_text
-  ref: doc-bb-1959-10-19-plainville-file-6563
-  pages: p. 5
-  verification: verified
-- text: 'Record card (as written): conclusion box "Insufficient Data for Evaluation" marked and the word UNIDENTIFIED stamped
-    after "Other". Comments: the information is not sufficient for a definite conclusion; the sighting remains unidentified;
-    the cause could have been two meteors, lights from another aircraft, or a reflection of ground lights.'
-  as_written: UNIDENTIFIED
-  origin: source_text
-  ref: doc-bb-1959-10-19-plainville-file-6563
-  pages: p. 1
-  verification: verified
-- text: 'UFO analysis sheet (handwritten, p. 8): description "lights moving at high speed", direction eastward then south;
-    astronomical entry says it could have been a meteor; aircraft entry says possibly another aircraft; source reliability
-    "probably good". Conclusion as far as it can be read: the information is not sufficient to allow a conclusion as to
-    the specific nature of the object; it could have been a meteor, an aircraft, or a light on the ground that, combined
-    with aircraft movement, gave the sensation of an object. The last lines are cut off at the foot of the frame.'
-  origin: source_text
-  ref: doc-bb-1959-10-19-plainville-file-6563
-  pages: p. 8
-  verification: verified
-summary: 'On the evening of 19 October 1959 (0325Z on the 20th) two pilots in a T-33 at 40,000 ft over Plainville, Kansas,
+  - text: The Lowry AFB message gives the weather as clear, ceiling and visibility unlimited, 15 miles, winds from 270 degrees
+      at 40 knots at flight level, night, the Moon behind the aircraft. The aircraft was a T-33 (serial 53-5535) at 220 degrees,
+      390 knots true airspeed, ground speed 350.
+    origin: source_text
+    ref: doc-bb-1959-10-19-plainville-file-6563
+    pages: p. 3, p. 4
+    verification: verified
+  - text: 'The pilots'' action, as stated in the reply: a moderately rapid right turn on instruments begun by the pilot in
+      the rear cockpit; as the turn began the pilot in front said the light had abruptly faded out; the plane was levelled
+      and the original course resumed. Several heading and bearing figures in this reply are too faint to read.'
+    origin: source_text
+    ref: doc-bb-1959-10-19-plainville-file-6563
+    pages: p. 6, p. 7
+    verification: verified
+  - text: Air Technical Intelligence Center asked on 22 October whether the second light was the same as the first, on what
+      heading the first disappeared, the elevation and azimuth each time, and whether the observers' eyes stayed on the light
+      during the turn.
+    origin: source_text
+    ref: doc-bb-1959-10-19-plainville-file-6563
+    pages: p. 5
+    verification: verified
+  - text: 'Record card (as written): conclusion box "Insufficient Data for Evaluation" marked and the word UNIDENTIFIED stamped
+      after "Other". Comments: the information is not sufficient for a definite conclusion; the sighting remains unidentified;
+      the cause could have been two meteors, lights from another aircraft, or a reflection of ground lights.'
+    as_written: UNIDENTIFIED
+    origin: source_text
+    ref: doc-bb-1959-10-19-plainville-file-6563
+    pages: p. 1
+    verification: verified
+  - text: 'UFO analysis sheet (handwritten, p. 8): description "lights moving at high speed", direction eastward then south;
+      astronomical entry says it could have been a meteor; aircraft entry says possibly another aircraft; source reliability
+      "probably good". Conclusion as far as it can be read: the information is not sufficient to allow a conclusion as to
+      the specific nature of the object; it could have been a meteor, an aircraft, or a light on the ground that, combined
+      with aircraft movement, gave the sensation of an object. The last lines are cut off at the foot of the frame.'
+    origin: source_text
+    ref: doc-bb-1959-10-19-plainville-file-6563
+    pages: p. 8
+    verification: verified
+summary: On the evening of 19 October 1959 (0325Z on the 20th) two pilots in a T-33 at 40,000 ft over Plainville, Kansas,
   saw one yellowish-white light, star-like and about the brightness of Venus, approaching head on. It grew in size, the pilots
   turned right on instruments, and it faded out; it reappeared within a minute and went out of sight heading south. The sightings
-  lasted about 20 and 30 seconds. The Air Force card marks the case Unidentified, with insufficient data for evaluation.'
+  lasted about 20 and 30 seconds. The Air Force card marks the case Unidentified, with insufficient data for evaluation.
 privacy:
   names_removed: true
   note: The observer's name is blacked out on the copy; both pilots are unnamed here.
