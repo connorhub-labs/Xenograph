@@ -1,23 +1,334 @@
 id: evt-solar-eclipse-sas-film-1954-06-30
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: White objects on solar-eclipse film taken from a Scandinavian Airlines plane, 30 June 1954
 category: uap
-period:
-  start:
-    as_written: last Wednesday (from 7 July 1954)
-    value: '1954-06-30'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
-description: 'A United Press item of 7 July 1954 says a photographer found shiny white objects on film and stills of the 30 June
-  solar eclipse, taken from a Scandinavian Airlines plane at 13,500 feet. Not compiled yet: these details come only from the
-  record that mentions it.'
+region: Over Norway (near Lifjell, Telemark, per Svahn); the sources read give no other position
 referenced_by:
   - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
-members: {}
+  - doc-montrealstar-1954-07-07-eclipse-saucers
+  - evt-eastern-quebec-1954-06-29
+description: A photographer and a camera holder on a Scandinavian Airlines plane filmed the total solar eclipse of 30 June
+  1954 in colour and took stills; when screened, the film showed shiny white objects. Oslo press of 6 July described two
+  shining disks with trails; the United Press wire of 7 July gave the photographer's view that it was a reflex effect and
+  a London expert's suggestion of wing reflection. Norwegian scientists reproduced the patterns in 1954 and later writers
+  propose window reflections. The sources are thin and mostly second-hand; no official evaluation was found.
+period:
+  start: '1954-06-30'
+  end: '1954-07-07'
+write_up: docs/events/solar-eclipse-sas-film-1954-06-30.md
+case_types:
+  - photo_film
+duration:
+  as_written: about 2 seconds (64 frames) per Svahn; about 10 seconds per NICAP 1964
+  source: doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A photographer and (per one source) a camera holder on an airline plane; neither is said to have seen the objects
+      by eye.
+    source: rpt-1954-06-30-sas-eclipse-flight-film
+objects_summary:
+  text: Shiny white objects, in one account two disks with trails and in another a round white spot with a faint tail, found
+    on colour film and stills of the eclipse.
+  source: rpt-1954-06-30-sas-eclipse-flight-film
+explanation_families:
+  - id: camera_effect
+    label: A lens or camera effect
+  - id: plane_reflection
+    label: A reflection from the plane's wing or window
+members:
+  reports:
+    - rpt-1954-06-30-sas-eclipse-flight-film
+  documents:
+    - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+    - doc-montrealstar-1954-07-07-eclipse-saucers
+    - doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+    - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+    - doc-miamidailynews-1954-07-07-camera-mystery-flying-saucers
+    - doc-nicap-1964-the-ufo-evidence
+    - doc-fsr-1956-02-01-graham-eclipse-film-witness
+    - doc-project1954-photo-catalogue-1954
+    - doc-aftenposten-1954-07-06-eclipse-film-disks
+    - doc-expressen-1954-07-07-eclipse-film
+    - doc-adresseavisen-1954-07-08-eclipse-film-frames
+    - doc-varden-1954-07-09-eclipse-film-stills
+    - doc-helsingin-sanomat-1954-07-11-eclipse-object-photos
+    - doc-helsingin-sanomat-1954-07-12-eclipse-object-photos
+    - doc-verdensgang-1954-10-01-eclipse-film-fixed-objects
+    - doc-aftenposten-1954-10-14-conradi-account-reconstruction
+  people:
+    - person:johnny-bjornulf
+    - person:raun-conradi
+    - person:j-v-garwick
+    - person:rolf-brahde
+    - person:gunnar-svensson
+    - person:eberhart-jensen
+    - person:j-j-a-hennessey
+    - person:clas-svahn
+    - person:james-howard
+  analyses:
+    - ana-bjornulf-1954-eclipse-film-reflex-effect
+    - ana-london-expert-1954-eclipse-film-wing-reflection
+    - ana-garwick-brahde-1954-eclipse-film-reconstruction
+    - ana-svensson-1954-eclipse-film-fixed-objects
+    - ana-jensen-1970-eclipse-film-closed-window
+    - ana-svahn-2006-eclipse-film-window-reflections
+timeline:
+  - when: 30 June 1954
+    start: '1954-06-30'
+    what: Total solar eclipse over Scandinavia. A Scandinavian Airlines plane (an SAS "Torolf Viking" near Lifjell, Telemark,
+      per Svahn) flies with a camera filming the eclipse; the objects are not said to have been seen by eye.
+    records:
+      - rpt-1954-06-30-sas-eclipse-flight-film
+    sources:
+      - ref: doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+        strength: verified_primary
+      - ref: doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+        strength: secondary_only
+  - when: 6 July 1954
+    start: '1954-07-06'
+    what: Aftenposten (Oslo, PM edition) prints that colour film by the photographer shows two shining disks with trails,
+      taken at 4,500 m.
+    sources:
+      - ref: doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+        strength: verified_ocr_or_transcription
+      - ref: doc-aftenposten-1954-07-06-eclipse-film-disks
+        strength: located
+  - when: 7 July 1954
+    start: '1954-07-07'
+    what: 'United Press, Oslo: shiny white objects found on colour film and stills; the photographer thinks a reflex effect;
+      a London expert suggests wing reflection. The Montreal Star prints it on page 25 beside the BOAC captain''s sketches;
+      Expressen prints an item the same day.'
+    records:
+      - ana-bjornulf-1954-eclipse-film-reflex-effect
+      - ana-london-expert-1954-eclipse-film-wing-reflection
+    sources:
+      - ref: doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+        strength: verified_primary
+      - ref: doc-montrealstar-1954-07-07-eclipse-saucers
+        strength: verified_primary
+      - ref: doc-miamidailynews-1954-07-07-camera-mystery-flying-saucers
+        strength: secondary_only
+      - ref: doc-expressen-1954-07-07-eclipse-film
+        strength: located
+  - when: 8-9 July 1954
+    start: '1954-07-08'
+    what: Adresseavisen prints frames from the film (8 July) and Varden prints 35 mm stills (9 July), per Svahn.
+    sources:
+      - ref: doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+        strength: secondary_only
+      - ref: doc-adresseavisen-1954-07-08-eclipse-film-frames
+        strength: located
+      - ref: doc-varden-1954-07-09-eclipse-film-stills
+        strength: located
+  - when: 11-12 July 1954
+    start: '1954-07-11'
+    what: Helsingin Sanomat items on photographs of an object during the eclipse are listed on page 1 of the CIA digest;
+      not checked whether they concern this film.
+    sources:
+      - ref: doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+        strength: verified_ocr_or_transcription
+      - ref: doc-helsingin-sanomat-1954-07-11-eclipse-object-photos
+        strength: located
+  - when: 22 September 1954
+    start: '1954-09-22'
+    what: The CIA Foreign Documents Division distributes its digest of foreign-press UFO items, including the Aftenposten
+      item, as unevaluated information.
+    sources:
+      - ref: doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+        strength: verified_ocr_or_transcription
+  - when: 1 October 1954
+    start: '1954-10-01'
+    what: Verdens Gang prints Svensson's comment that the objects stayed fixed in the frame while the plane moved against
+      clouds (per Svahn).
+    records:
+      - ana-svensson-1954-eclipse-film-fixed-objects
+    sources:
+      - ref: doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+        strength: secondary_only
+      - ref: doc-verdensgang-1954-10-01-eclipse-film-fixed-objects
+        strength: located
+  - when: 14 October 1954
+    start: '1954-10-14'
+    what: Aftenposten prints the camera holder's account and a report that two Norwegian scientists reproduced the light
+      patterns by turning a plane relative to the sun (per Svahn).
+    records:
+      - ana-garwick-brahde-1954-eclipse-film-reconstruction
+    sources:
+      - ref: doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+        strength: secondary_only
+      - ref: doc-aftenposten-1954-10-14-conradi-account-reconstruction
+        strength: located
+  - when: Early 1956
+    start: '1956-02-01'
+    what: Flying Saucer Review vol. 2 no. 1 prints a note by a Swedish Travel Bureau witness (known only through Svahn,
+      who calls it unreliable).
+    sources:
+      - ref: doc-fsr-1956-02-01-graham-eclipse-film-witness
+        strength: located
+  - when: '1964'
+    start: '1964'
+    what: NICAP's The UFO Evidence lists the case with about 10 seconds of film (page not recorded; read second-hand).
+    sources:
+      - ref: doc-nicap-1964-the-ufo-evidence
+        strength: secondary_only
+  - when: 31 March and 13 April 1970
+    start: '1970-03-31'
+    what: Letters to NICAP's J. J. A. Hennessey from Prof. Eberhart Jensen (closed-window reflections) and Rolf Brahde (per
+      Svahn).
+    records:
+      - ana-jensen-1970-eclipse-film-closed-window
+    sources:
+      - ref: doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+        strength: secondary_only
+  - when: 6 October 2006
+    start: '2006-10-06'
+    what: Svahn's blog post reviews the case and concludes window reflections.
+    records:
+      - ana-svahn-2006-eclipse-film-window-reflections
+    sources:
+      - ref: doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+        strength: secondary_only
+conflicts:
+  - id: cf-eclipse-1954-altitude
+    record: rpt-1954-06-30-sas-eclipse-flight-film
+    field: features.altitude
+    description: The plane height is 13,500 ft in the wire item, 4,500 m in the Aftenposten digest (the same height in other
+      units) and about 15,000 ft in Svahn.
+    status: open
+    candidates:
+      - value: 13,500 ft
+        refs:
+          - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+      - value: 4,500 m
+        refs:
+          - doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+      - value: about 15,000 ft
+        refs:
+          - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+    next_step: 'Lean: the first two agree. Next: read the Aftenposten page and the airline''s flight record.'
+  - id: cf-eclipse-1954-camera-operator
+    record: rpt-1954-06-30-sas-eclipse-flight-film
+    field: witnesses.people
+    description: United Press and the CIA digest name the photographer Bjornulf; Svahn says Conradi held the camera.
+    status: open
+    candidates:
+      - value: Bjornulf as photographer
+        refs:
+          - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+          - doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+      - value: Raun Conradi held the camera
+        refs:
+          - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+    next_step: 'Lean: possibly photographer versus camera holder. Next: read Aftenposten of 14 October 1954.'
+  - id: cf-eclipse-1954-film-length
+    record: rpt-1954-06-30-sas-eclipse-flight-film
+    field: details
+    description: Film length is about 10 seconds in NICAP's 1964 listing and about 2 seconds (64 frames) in Svahn.
+    status: open
+    candidates:
+      - value: about 10 seconds
+        refs:
+          - doc-nicap-1964-the-ufo-evidence
+      - value: about 2 seconds, 64 frames
+        refs:
+          - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+    next_step: 'Lean: unresolved. Next: find the NICAP page and the film.'
+  - id: cf-eclipse-1954-window
+    record: rpt-1954-06-30-sas-eclipse-flight-film
+    field: details
+    description: Jensen (1970) described a closed plane window; Svahn reports the photographer later said the window was
+      open.
+    status: open
+    candidates:
+      - value: closed window
+        refs:
+          - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+      - value: window open (photographer, later)
+        refs:
+          - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+    next_step: 'Lean: unresolved. Next: find the 1970 letters and the later statement.'
+  - id: cf-eclipse-1954-objects-description
+    record: rpt-1954-06-30-sas-eclipse-flight-film
+    field: features
+    description: United Press describes shiny white objects and a round spot with a faint tail; the Aftenposten digest describes
+      two shining disks with trails moving against the plane's direction.
+    status: open
+    candidates:
+      - value: white objects, a round spot with a faint tail
+        refs:
+          - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+          - doc-miamidailynews-1954-07-07-camera-mystery-flying-saucers
+      - value: two disks with trails, moving opposite to the plane
+        refs:
+          - doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+    next_step: 'Lean: may be different frames. Next: see the printed frames in Adresseavisen and Varden.'
+open_questions:
+  - id: oq-eclipse-1954-aftenposten
+    question: What does Aftenposten of 6 July 1954 say beyond the CIA digest (nb.no)?
+    records:
+      - rpt-1954-06-30-sas-eclipse-flight-film
+  - id: oq-eclipse-1954-hs
+    question: Do the Helsingin Sanomat items of 11-12 July 1954 concern this film?
+    records:
+      - rpt-1954-06-30-sas-eclipse-flight-film
+  - id: oq-eclipse-1954-analysis
+    question: Did any institution examine the film itself, and where is it now?
+    records:
+      - rpt-1954-06-30-sas-eclipse-flight-film
+  - id: oq-eclipse-1954-boac
+    question: Is there any link to the BOAC Labrador sighting beyond the wire item's timing remark?
+    records:
+      - rpt-1954-06-30-sas-eclipse-flight-film
+  - id: oq-eclipse-1954-details
+    question: What were the exact position, altitude, camera holder, film length and window state?
+    records:
+      - rpt-1954-06-30-sas-eclipse-flight-film
+claims_ledger:
+  - claim: The film shows white objects not seen at the time.
+    status_as_written: Reported by the photographer to United Press; the film was not examined by the archive.
+    refs:
+      - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+  - claim: The objects were reflections from the wing or window.
+    status_as_written: Proposed by a London expert in 1954, by two Norwegian scientists after a reconstruction, by a professor
+      in 1970 and by Svahn in 2006; a catalogue lists lens flare; the photographer thought a camera reflex effect.
+    refs:
+      - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+      - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+      - doc-project1954-photo-catalogue-1954
+  - claim: The objects were linked to the BOAC sighting off Labrador.
+    status_as_written: Only a timing remark in the wire item; no source read says they are the same thing.
+    refs:
+      - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+narrative_drift:
+  - topic: Altitude
+    earliest: '6 Jul 1954 (Aftenposten via CIA): 4,500 m'
+    later: '7 Jul 1954 (UP): 13,500 ft; 2006 (Svahn): about 15,000 ft'
+    refs:
+      - doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+      - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+      - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+  - topic: What the objects looked like
+    earliest: '6 Jul 1954 (Aftenposten via CIA): two shining disks with trails moving against the plane'
+    later: '7 Jul 1954 (UP): shiny white objects, a round spot with a faint tail; Oct 1954: fixed in the frame'
+    refs:
+      - doc-cia-1954-09-22-sightings-of-ufos-10-june-15-july-1954
+      - doc-montrealstar-1954-07-07-solar-eclipse-photos-show-saucers
+      - doc-miamidailynews-1954-07-07-camera-mystery-flying-saucers
+      - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+  - topic: Film length
+    earliest: '1964 (NICAP): about 10 seconds'
+    later: '2006 (Svahn): about 2 seconds, 64 frames'
+    refs:
+      - doc-nicap-1964-the-ufo-evidence
+      - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
+  - topic: Window
+    earliest: '1970 (Jensen): closed window'
+    later: 'later remark (Svahn): photographer said open'
+    refs:
+      - doc-svahn-2006-10-06-bjornulf-solar-eclipse-film
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
