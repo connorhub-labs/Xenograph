@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 136 | 364 |
+| [Books](#books) | 1 | 2 | 106 | 76 | 44 | 136 | 365 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 148 | 129 | 54 | 214 | **553** |
+| **All** | 2 | 6 | 148 | 130 | 54 | 214 | **554** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -372,6 +372,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Meteorites Found in Pennsylvania (Bulletin G 2)* (`doc-stone-pa-geological-survey-bulletin-g2-meteorites`) | Ralph W. Stone | n.d. | Pointer only | [Chicora fireball and meteorite fall, Butler County, Pennsylvania, 24 June 1938](events/butler-county-pennsylvania-meteorite-1938.md) |  |
 | *Nova Scotia regional UFO books and catalogues (for example by Don Ledger and Chris Styles; titles to be confirmed)* (`doc-ledger-nova-scotia-ufo-regional-catalogues`) | Nova Scotia UFO researchers | n.d. | Not located | [Armdale Rotary, Halifax, late September 1967](events/armdale-rotary-halifax-1967.md) |  |
 | *Patrick Gross, "UFOs: A History", 1954 September (Loren E. Gross), pp. 38-41, Santa Maria Azores* (`doc-gross-ufos-history-1954-sep`) | Loren E. Gross | n.d. | Pointer only | [Santa Maria Airport, Azores, 21 September 1954](events/santa-maria-azores-1954-09-21.md) |  |
+| *Patrick Gross, 'UFOs: A History, 1952 June-July' (PDF): McChord AFB passages* (`doc-gross-1952-ufos-history-jun-jul-pdf-mcchord`) | Patrick Gross | n.d. | Pointer only | [McChord AFB, Washington, 23 June 1952](events/mcchord-afb-washington-1952-06-23.md) |  |
 | *Richard H. Hall, The UFO Evidence: A Thirty Year Report (JAL 1628 entry)* (`doc-hall-ufo-evidence-vol2-jal1628`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md) |  |
 | *Richard Hall, UFOs: A Century of Sightings (p. 187 cited for Carson Sink)* (`doc-hall-2001-ufos-a-century-of-sightings`) | Richard Hall | n.d. | Not located | [Carson Sink, Nevada, 24 July 1952](events/carson-sink-nevada-1952-07-24.md) |  |
 | *Rossoni, Maillot and Deguillaume, Les OVNI du CNES, chapter 10 (Cussac)* (`doc-rossoni-2007-ovni-du-cnes-ch10-cussac`) | David Rossoni, Eric Maillot, Eric Deguillaume | n.d. | Pointer only | [Cussac, Cantal, France, 29 August 1967: two children and a sphere with four figures](events/cussac-france-1967-08.md) |  |
