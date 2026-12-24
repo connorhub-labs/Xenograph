@@ -18,8 +18,8 @@ source_ref:
   - ref: doc-nara-t1206-roll-10
     item: file 1340
     note: Case file on this microfilm roll. One page was read through the NARA catalog frame image (frame 1169), a wire from
-      Tokyo with a 25 June date group. It is assigned to this entry by origin and date, with no file number on the page;
-      treat the match as probable.
+      Tokyo with a 25 June date group. It is assigned to this entry by origin and date, with no file number on the page; treat
+      the match as probable.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 1340 Tokyo, Japan
     note: Listed among the cases Blue Book left unexplained (cross-check).
@@ -31,14 +31,27 @@ observed:
   start:
     as_written: 061123I June 1952 (first sighting); 230608I June 1952 (second sighting); wire 250315Z June 1952
     value: 1952-06-06T11:23+09:00
-    precision: minute
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1952-06-25-tokyo-japan-file-1340
-    pages: roll 10 frame 1169
-    verification: verified
-    note: Start of the first of two sightings (the "I" zone letter is read here as Korean local time, an assumption). The
-      second, by a pilot, is 23 June 1952 at 0608 local. The listing's 25 June is the date of the wire, not of either sighting.
+    precision: minute
+    note: First sighting (Kimpo, 6 June 1952). The wire gives 061123I; a later intelligence report on a Kimpo sighting of
+      the same date gives about 08:42. Whether they describe one event is not settled.
+    candidates:
+    - value: 1952-06-06T11:23+09:00
+      as_written: 061123I June 1952
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+      pages: roll 10 frame 1169
+      verification: verified
+    - value: 1952-06-06T08:42+09:00
+      as_written: about 08:42
+      precision: minute
+      origin: secondary
+      ref: doc-project1947-korea-1952
+      pages: Kimpo section of the web page
+      verification: verified_ocr
+      note: AIIR 52-139 as reproduced on a web page; the zone is not stated in the passage read.
 location:
   as_written: K-14 (air base, Korea) for the first sighting; over map grid CV4359 for the second; wire from Tokyo, Japan
   status: known
@@ -117,8 +130,8 @@ details:
 summary: 'A wire from Far East Air Forces headquarters in Tokyo (date group 25 June 1952) reports two sightings in Korea:
   at the K-14 base on 6 June 1952 a ground observer saw a coin-like, dull silver object with dark blue edges spin, approach
   from the north, pause and rise straight up, and a second person then saw it move south to north and back; on 23 June 1952
-  a fighter-bomber pilot saw a black object, 15-20 ft across by his estimate, descend from 12,000 to 6,000 ft and vanish
-  into cloud. The attached comments say no explanation could be definitely given. The case listing gives the Air Force evaluation
+  a fighter-bomber pilot saw a black object, 15-20 ft across by his estimate, descend from 12,000 to 6,000 ft and vanish into
+  cloud. The attached comments say no explanation could be definitely given. The case listing gives the Air Force evaluation
   as Unidentified. Blue Book file 1340 (match probable).'
 privacy:
   names_removed: true
@@ -126,5 +139,5 @@ privacy:
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-21'
+  updated: '2026-12-24'
   derived_from: tools/bluebook/generate.py from the case listing; enriched from one case file page image on 2026-12-21

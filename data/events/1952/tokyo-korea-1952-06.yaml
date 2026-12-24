@@ -1,0 +1,216 @@
+id: evt-tokyo-korea-1952-06
+record_type: event
+event_kind: encounter
+title: Korea sightings at K-14 and grid CV4359, 6 and 23 June 1952, reported from Tokyo (Blue Book file 1340)
+category: uap
+region: Korea (K-14 air base area and map grid CV4359); wire sent from Tokyo, Japan
+period:
+  start: '1952-06-06'
+  end: '1952-06-25'
+  note: Two sightings, 6 and 23 June 1952, and the wire of 25 June 1952 that reports them. The Blue Book listing dates the
+    entry by the wire (25 June, Tokyo).
+description: 'A Far East Air Forces wire from Tokyo (date group 25 June 1952) reports two sightings in Korea: a coin-like,
+  dull silver spinning object seen by a ground observer at the K-14 air base on 6 June, and a black object 15-20 ft across
+  by estimate seen by a fighter-bomber pilot on 23 June, descending from 12,000 to 6,000 ft into cloud. The wire''s comments
+  name refracted sun images and cloud reflections as possibilities and say no definite explanation could be given. Blue Book
+  lists the entry as unidentified with its cards missing. Only one case-file page, the wire, has been read; a possible second
+  source on the first sighting differs on time, size and duration.'
+write_up: docs/events/tokyo-korea-1952-06.md
+case_types:
+  - aircrew
+  - government_release
+duration:
+  as_written: about 12 seconds of spinning flight plus a 10-second rise (first); level for 6 to 7 seconds (second)
+  source: doc-bb-1952-06-25-tokyo-japan-file-1340
+  note: Another report gives about four minutes for the first sighting.
+witnesses_summary:
+  - role: military
+    note: A ground observer and a second person at the K-14 base (wire); a later report says two flight sergeants of an Australian
+      squadron.
+    source: doc-bb-1952-06-25-tokyo-japan-file-1340
+  - role: pilot
+    count: 1
+    note: A fighter-bomber pilot, 23 June.
+    source: doc-bb-1952-06-25-tokyo-japan-file-1340
+objects_summary:
+  text: A coin-like, dull silver, spinning object with dark blue edges (6 June) and a black object of similar form by the
+    pilot's estimate 15-20 ft across (23 June).
+  source: doc-bb-1952-06-25-tokyo-japan-file-1340
+explanation_families:
+  - id: not_identified
+    label: Not identified
+  - id: sun_cloud_optics
+    label: Atmospheric optics (haze refraction, cloud reflection)
+members:
+  reports:
+    - bluebook-1952-06-25-tokyo-japan
+  documents:
+    - doc-bb-1952-06-25-tokyo-japan-file-1340
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-10
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-chronology-1952-tokyojapan19520625
+    - doc-haines-aadkw-ch3
+    - doc-project1947-korea-1952
+    - doc-nicap-kimpo-bb-pdf
+    - doc-theblackvault-bluebook-unknowns-list
+    - doc-bb-1952-06-25-japan-korea-area-file-1347
+  analyses:
+    - ana-bluebook-1952-06-25-tokyo-japan-af-evaluation
+    - ana-feaf-1952-06-25-tokyo-comments
+timeline:
+  - when: Undated
+    start: '1952'
+    what: Blue Book evaluates the entry as unidentified; the listing marks the record cards missing.
+    records:
+      - ana-bluebook-1952-06-25-tokyo-japan-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: Undated (NICAP chronology)
+    start: '1952'
+    what: NICAP's 1952 chronology lists the entry as "Tokyo (BBU 1340)" and the 23 June sighting separately, citing a Battelle
+      "Unknown No. 7" for the Kimpo case.
+    sources:
+      - ref: doc-nicap-chronology-1952-tokyojapan19520625
+        strength: secondary_only
+  - when: 6 June 1952, about 08:42
+    start: 1952-06-06T08:42+09:00
+    what: 'An intelligence report dated 28 June describes a Kimpo sighting of the same date by an Australian flight sergeant:
+      silver, 50-60 ft, about four minutes. Whether this is the same sighting as the wire''s is open.'
+    sources:
+      - ref: doc-project1947-korea-1952
+        strength: secondary_only
+  - when: 6 June 1952, 11:23 (wire); about 08:42 (later report)
+    start: 1952-06-06T11:23+09:00
+    what: A ground observer at K-14 sees a coin-like object spin, approach from the north, pause and rise straight up; a second
+      person sees it move south to north and back across the sun.
+    records:
+      - bluebook-1952-06-25-tokyo-japan
+    sources:
+      - ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+        strength: verified_primary
+  - when: 23 June 1952, 06:08
+    start: 1952-06-23T06:08+09:00
+    what: A fighter-bomber pilot sees a black object at 12,000 ft that descends irregularly to 6,000 ft, levels for 6-7 seconds
+      within 1,500 ft of him, and enters cloud (map grid CV4359).
+    records:
+      - bluebook-1952-06-25-tokyo-japan
+    sources:
+      - ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+        strength: verified_primary
+  - when: 25 June 1952, 03:15 Z
+    start: 1952-06-25T03:15Z
+    what: Far East Air Forces headquarters in Tokyo sends the wire reporting both sightings, with comments from the intelligence
+      director's office.
+    records:
+      - bluebook-1952-06-25-tokyo-japan
+      - ana-feaf-1952-06-25-tokyo-comments
+    sources:
+      - ref: doc-bb-1952-06-25-tokyo-japan-file-1340
+        strength: verified_primary
+  - when: 28 June 1952
+    start: '1952-06-28'
+    what: Detachment 1 of the 6004th Air Intelligence Service Squadron dates Air Intelligence Information Report 52-139 on
+      the Kimpo sighting.
+    sources:
+      - ref: doc-project1947-korea-1952
+        strength: secondary_only
+conflicts:
+  - id: cf-tokyo-korea-kimpo-time
+    record: bluebook-1952-06-25-tokyo-japan
+    field: observed.start
+    description: Time of the 6 June Kimpo sighting.
+    status: open
+    candidates:
+      - value: 061123I, about 11:23 (wire)
+        refs:
+          - doc-bb-1952-06-25-tokyo-japan-file-1340
+      - value: About 08:42 (AIIR 52-139 as reproduced on a web page)
+        refs:
+          - doc-project1947-korea-1952
+    next_step: '"Lean: unresolved; they may be one case or two reports. Next: read the NICAP Kimpo scan and the Blue Book
+      card."'
+  - id: cf-tokyo-korea-kimpo-size
+    record: bluebook-1952-06-25-tokyo-japan
+    field: features.size
+    description: Size and duration of the 6 June object.
+    status: open
+    candidates:
+      - value: Coin, seven times as long as thick; about 12 seconds of spin plus a 10-second rise (wire)
+        refs:
+          - doc-bb-1952-06-25-tokyo-japan-file-1340
+      - value: 50-60 ft, about four minutes, about 300 knots (AIIR 52-139)
+        refs:
+          - doc-project1947-korea-1952
+    next_step: '"Lean: speed agrees, size and duration differ. Next: read the full intelligence report."'
+  - id: cf-tokyo-korea-kimpo-date
+    record: bluebook-1952-06-25-tokyo-japan
+    field: observed.start
+    description: 'Date of the Kimpo case: the NICAP scan''s file name says 5 June; other sources say 6 June.'
+    status: open
+    candidates:
+      - value: 6 June 1952 (wire, NICAP chronology, Haines)
+        refs:
+          - doc-bb-1952-06-25-tokyo-japan-file-1340
+          - doc-nicap-chronology-1952-tokyojapan19520625
+          - doc-haines-aadkw-ch3
+      - value: 5 June 1952 (file name only; scan unread)
+        refs:
+          - doc-nicap-kimpo-bb-pdf
+    next_step: '"Lean: possibly a file-name quirk. Next: read the scan."'
+open_questions:
+  - id: oq-tokyo-korea-scan
+    question: Does the NICAP Kimpo scan hold the wire, the intelligence report and the Battelle card, and is it the same case
+      as the first sighting?
+    records:
+      - doc-nicap-kimpo-bb-pdf
+  - id: oq-tokyo-korea-zone
+    question: What time zone does the "I" in 061123I stand for, and does it explain the gap to 08:42?
+    records:
+      - doc-bb-1952-06-25-tokyo-japan-file-1340
+  - id: oq-tokyo-korea-eval
+    question: Who evaluated each sighting, and when? The record cards are missing.
+    records:
+      - doc-usaf-bb-case-listing-1947-1958
+  - id: oq-tokyo-korea-press
+    question: Did contemporary press or Australian records (77 Squadron RAAF) mention either sighting?
+  - id: oq-tokyo-korea-second-file
+    question: Is there a separate Blue Book file for the 23 June sighting?
+    records:
+      - doc-theblackvault-bluebook-unknowns-list
+claims_ledger:
+  - claim: Two unidentified objects were seen in Korea on 6 and 23 June 1952
+    status_as_written: Wire of 25 June 1952; Blue Book listing evaluation Unidentified, cards missing.
+    refs:
+      - doc-bb-1952-06-25-tokyo-japan-file-1340
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The first sighting could be refracted sun images in haze; the second light reflection on clouds
+    status_as_written: Named as possibilities by the Far East Air Forces intelligence director's office; no definite explanation
+      given.
+    refs:
+      - doc-bb-1952-06-25-tokyo-japan-file-1340
+  - claim: The 23 June object moved at about 250 mph
+    status_as_written: In Haines; the wire gives no speed.
+    refs:
+      - doc-haines-aadkw-ch3
+narrative_drift:
+  - topic: Place and date label
+    earliest: Wire from Tokyo dated 25 June 1952 reporting events in Korea on 6 and 23 June (1952).
+    later: 'Listing: "Tokyo, 25 June"; NICAP: "Tokyo (BBU 1340)" and a separate 23 June entry; Haines: Kimpo 6 June and 23
+      June as separate cases.'
+    refs:
+      - doc-bb-1952-06-25-tokyo-japan-file-1340
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-chronology-1952-tokyojapan19520625
+      - doc-haines-aadkw-ch3
+  - topic: The 6 June object
+    earliest: 'Wire: coin-like, spinning, about 300 knots, 12-second flight and 10-second rise (1952).'
+    later: 'AIIR 52-139 (28 June 1952): 50-60 ft, about four minutes, 08:42.'
+    refs:
+      - doc-bb-1952-06-25-tokyo-japan-file-1340
+      - doc-project1947-korea-1952
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
