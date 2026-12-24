@@ -1,0 +1,54 @@
+id: ctx-astro-1952-09-27-inyokern
+record_type: context
+layer: astronomy
+about:
+  - evt-inyokern-california-1952-09-27
+  - bluebook-1952-09-27-inyokern-california
+site:
+  name: Inyokern, Kern County, California (town centre)
+  lat: 35.65
+  lon: -117.8
+  uncertainty_mi: 30
+  note: Hand-set. The car was travelling north-east on the road toward Bishop, so the exact spot is not known; 30 miles covers
+    the stretch.
+time_window:
+  start: 1952-09-27T22:00-08:00
+  end: 1952-09-27T22:30-08:00
+  timezone: PST (UTC-8), as the Blue Book card writes the time (27/2200 PST = 28/0600 GMT).
+fact: At 22:00 to 22:30 PST on 27 September 1952 the Sun was well below the horizon (it had set about four hours earlier).
+  The Moon, a waxing gibbous about 66 per cent lit, was in the south-west at 18 to 14 degrees above the horizon (azimuth about
+  222 to 227 degrees) and set at about 24:00 PST. The object was reported moving north-east, away from the Moon's part of
+  the sky. The sky was described as very clear (card and interview).
+rows:
+  - site: Inyokern
+    date: '1952-09-27'
+    time_local: 22:00 PST
+    moon_alt: 17.8
+    moon_az: 221.5
+    moon_illum_pct: 66
+  - site: Inyokern
+    date: '1952-09-27'
+    time_local: 22:15 PST
+    moon_alt: 15.8
+    moon_az: 224.3
+    moon_illum_pct: 66
+  - site: Inyokern
+    date: '1952-09-27'
+    time_local: 22:30 PST
+    moon_alt: 13.7
+    moon_az: 227.0
+    moon_illum_pct: 66
+method: Hand calculation with a low-precision lunar series (Meeus-type, about 0.5 degree accuracy) for the site centre; no
+  ephemeris package was available. Moonset was found by stepping the same series (about -0.3 degrees at 00:00 PST).
+inputs:
+  - Site Inyokern 35.65N 117.8W (hand-set)
+  - Clock times from the Blue Book card (2200 PST) and the interview (10:00 to 10:30 p.m.)
+generated_by:
+  script: moon.py (job working script)
+  script_status: not_in_repo
+  run_on: '2026-12-24'
+limitations: Says where the Moon was; it does not say what anyone saw. Values are approximate and rounded; origin is a hand
+  calculation, not a checked ephemeris. It records no launches, aircraft, meteors or weather; none was read for that night.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
