@@ -1,23 +1,117 @@
 id: evt-goshen-ohio-landed-object-1973-10-19
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Goshen, Ohio, landed-object report, October 1973
 category: uap
+region: Goshen, Clermont County, Ohio, USA
 period:
-  start:
-    as_written: 19 October 1973 (NICAP chronology)
-    value: '1973-10-19'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-nicap-1973-chronology-southwest-ohio-entries
-description: 'NICAP''s chronology lists a landed-object report at Goshen, Ohio, on 19 October 1973. Not compiled yet: the
-  entry''s own source (a 1973 case-report publication) was not read.'
+  start: '1973-10-19'
+  end: '1973-10-19'
+  note: Date and about 9 p.m. as given in NICAP's chronology (secondary; source note dated January 1975).
+description: "A man out on his farm with coon dogs reported a dimly lit, saucer-shaped object with a dome, on tripod legs in a field, with three figures of roughly ordinary size moving about it; after almost three minutes they climbed a ladder under its centre and it left vertically. The only account found is a single entry in NICAP's compiled 1973 chronology, which cites a personal communication relayed by Len Stringfield in January 1975 and David Webb's humanoid catalogue. A web page credits Webb with a second, different summary (two tall beings, a slow rise with a hum). The Ohio UFO Investigators League is said to have interviewed witnesses a few days later and found no physical trace evidence. No 1973 newspaper, official file or skeptic analysis was found. The sources are thin, and none was read at first hand beyond the NICAP page."
+write_up: docs/events/goshen-ohio-landed-object-1973-10-19.md
 referenced_by:
   - evt-southwest-ohio-reports-1973-10
   - doc-nicap-1973-chronology-southwest-ohio-entries
-members: {}
+case_types:
+  - close_encounter
+  - landing_trace
+duration:
+  as_written: 3-min.
+  approx_minutes: 3
+  source: rpt-1973-10-19-goshen-farm-landed-object
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A man on his farm; not named here.
+    source: rpt-1973-10-19-goshen-farm-landed-object
+objects_summary:
+  text: A saucer-shaped, domed object on tripod legs with two blue and two white lights, and humanoid figures climbing a ladder, as NICAP words it.
+  source: rpt-1973-10-19-goshen-farm-landed-object
+members:
+  reports:
+    - rpt-1973-10-19-goshen-farm-landed-object
+    - rpt-1973-10-19-goshen-farmer-dogs-two-beings
+  documents:
+    - doc-nicap-1973-chronology-southwest-ohio-entries
+    - doc-webb-1973-catalog-of-humanoid-reports-chr73-56
+    - doc-stringfield-1975-01-goshen-investigator-communication
+    - doc-thinkaboutitdocs-1973-october-ufo-alien-sighting
+    - doc-wikipedia-ufo-investigators-league
+  people:
+    - "witness:goshen-1973-farmer"
+timeline:
+  - when: A few days after 19 Oct 1973
+    start: '1973-10-19'
+    what: The director of the Ohio UFO Investigators League arrives, interviews witnesses and finds no physical trace evidence (Wikipedia's account of the group; no citation, date not stated).
+    sources:
+      - ref: doc-wikipedia-ufo-investigators-league
+        strength: secondary_only
+  - when: Fri 19 Oct 1973, ~21:00
+    start: 1973-10-19T21:00
+    what: A man on his farm with coon dogs comes on a dimly lit object on tripod legs in a field and sees three figures near it; after almost three minutes they climb a ladder and the object leaves vertically (NICAP's wording). A second web summary credits Webb with a version of two beings and a slow rise.
+    records:
+      - rpt-1973-10-19-goshen-farm-landed-object
+      - rpt-1973-10-19-goshen-farmer-dogs-two-beings
+    sources:
+      - ref: doc-nicap-1973-chronology-southwest-ohio-entries
+        strength: secondary_only
+      - ref: doc-thinkaboutitdocs-1973-october-ufo-alien-sighting
+        strength: secondary_only
+  - when: Jan 1975
+    start: '1975-01'
+    what: NICAP's chronology credits an investigator's personal communication, relayed by Len Stringfield this month, as the source of its Goshen entry (the communication was not read).
+    sources:
+      - ref: doc-stringfield-1975-01-goshen-investigator-communication
+        strength: located
+      - ref: doc-nicap-1973-chronology-southwest-ohio-entries
+        strength: secondary_only
+conflicts:
+  - id: cf-goshen1973-versions
+    record: rpt-1973-10-19-goshen-farmer-dogs-two-beings
+    field: size of the object, number of beings, and how it left
+    description: NICAP's wording has a 75 to 100 foot saucer with a dome on tripod legs, three figures and a vertical takeoff after almost three minutes. A web page that credits Webb's catalogue also gives a round object with a ladder, two beings about 6 feet tall, and a slow rise with a low hum before a fast departure. Both are dated 19 October 1973 at 9 p.m. at Goshen. They may be two tellings of one report or two encounters; nothing read settles it. Both are kept.
+    status: open
+    candidates:
+      - value: Saucer-shaped with dome, 75-100 ft, tripod legs, three figures, vertical takeoff
+        refs:
+          - doc-nicap-1973-chronology-southwest-ohio-entries
+          - doc-thinkaboutitdocs-1973-october-ufo-alien-sighting
+      - value: Round object with a ladder, two beings about 6 ft tall, slow rise with a low hum, then fast
+        refs:
+          - doc-thinkaboutitdocs-1973-october-ufo-alien-sighting
+open_questions:
+  - id: oq-goshen1973-investigator
+    question: "Who was the investigator behind the January 1975 communication, and what does Webb's entry CHR73,56 say? Next: Stringfield's status reports, Webb's catalogue."
+  - id: oq-goshen1973-press
+    question: "Did the Clermont Sun (Batavia), the Cincinnati Enquirer or the Cincinnati Post print anything on the farm report in October 1973? Next: newspaper archives for 20-23 October."
+  - id: oq-goshen1973-one-or-two
+    question: "Are the two Webb-credited summaries one encounter or two? Next: Webb's catalogue entry itself."
+  - id: oq-goshen1973-oufoil
+    question: "What did the Ohio UFO Investigators League write about its Goshen visit, and when did it go? Its own publications were not read."
+  - id: oq-goshen1973-skeptic
+    question: "Did anyone publish an analysis of the report? None was found."
+claims_ledger:
+  - claim: A man on a farm saw a landed, saucer-shaped object with humanoid figures at Goshen on 19 October 1973.
+    status_as_written: One compiled entry in NICAP's chronology, sourced to a personal communication; repeated by a web page
+    independent_sources: none
+    refs:
+      - doc-nicap-1973-chronology-southwest-ohio-entries
+      - doc-thinkaboutitdocs-1973-october-ufo-alien-sighting
+  - claim: The Ohio UFO Investigators League interviewed witnesses and found no physical trace evidence.
+    status_as_written: One uncited sentence in a Wikipedia article
+    independent_sources: none
+    refs:
+      - doc-wikipedia-ufo-investigators-league
+narrative_drift:
+  - topic: What the witness saw
+    earliest: "NICAP chronology (page read 2026): saucer with dome on tripod legs, 75-100 ft, three figures, ladder, vertical takeoff; the date of its first appearance is not known (source cited as January 1975)"
+    later: "Web page (read 2026): the same text plus a second summary of two tall beings, a low hum and a slow rise, credited to Webb"
+    refs:
+      - doc-nicap-1973-chronology-southwest-ohio-entries
+      - doc-thinkaboutitdocs-1973-october-ufo-alien-sighting
 record_meta:
   created: '2026-12-15'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
