@@ -12,7 +12,7 @@ Reports say what was reported. McDonald's remark that the outlines do not sugges
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 4 | 1 verified, 1 secondary_only, 1 located, 1 known_unlocated |
+| Documents | 4 | 2 verified, 1 secondary_only, 1 known_unlocated |
 | People | 4 | 2 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
