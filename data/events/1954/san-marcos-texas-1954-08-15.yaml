@@ -1,0 +1,188 @@
+id: evt-san-marcos-texas-1954-08-15
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: "San Marcos, Texas, 15 August 1954 (C-47 and a dark blue oblong object)"
+category: uap
+period:
+  start: '1954-08-15'
+  end: '1954-08-15'
+description: "Late on 15 August 1954 two Air Force officers flying a C-47 from Gary AFB, San Marcos, Texas, reported one dark blue oblong silhouette that flew with the plane for about five minutes, moved away at 45 degrees, turned back, crossed in front of the plane and disappeared. The Blue Book file (three pages) holds the record card marked Unknown / UNIDENTIFIED and the wing intelligence officer's message, which gives the possible cause as unknown. Later UFO-research lists (NICAP, NARCAP) repeat the case, add the officers' names and give the time one hour earlier than the card. No contemporary press, UFO-research investigation or skeptic discussion has been found. This is a thin record and says so."
+write_up: docs/events/san-marcos-texas-1954.md
+region: "San Marcos, Hays County, Texas, United States"
+members:
+  reports:
+  - bluebook-1954-08-15-san-marcos-texas
+  documents:
+  - doc-bb-1954-08-15-san-marcos-file-3166
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-nicap-1954-ufo-casebook-san-marcos
+  - doc-nicap-texas-sightings-list-san-marcos
+  - doc-nicap-chronology-1954-full-report-san-marcos
+  - doc-narcap-tr4-pilot-catalog
+  - doc-nara-t1206-roll-21
+  - doc-nara-1976-t1206-roll-1-index
+  people:
+  - group:sanmarcos-1954-08-15-observers
+  analyses:
+  - ana-bluebook-1954-08-15-san-marcos-texas-af-evaluation
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+  extractor: claude-sonnet-5-5@2026-12-24
+case_types:
+- aircrew
+- government_release
+duration:
+  as_written: 5 Minutes
+  approx_minutes: 5
+  source: doc-bb-1954-08-15-san-marcos-file-3166
+  note: Record card and message (pp. 1-2). NICAP calls it a five-minute sighting.
+witnesses_summary:
+- role: aircrew
+  count: 2
+  note: A major and a captain from the Gary AFB staff, flying in a C-47; each rated 'fairly reliable' on the message (p. 3). Unnamed here.
+  source: bluebook-1954-08-15-san-marcos-texas
+objects_summary:
+  text: One dark blue oblong silhouette, no discernible features, nickel-size apparent, flew with the plane, moved away at 45 degrees, returned and crossed in front.
+  source: bluebook-1954-08-15-san-marcos-texas
+explanation_families:
+- id: not_identified
+  label: Not identified (Air Force evaluation)
+timeline:
+  - when: Undated
+    start: "1954"
+    what: Blue Book evaluation Unidentified entered on the record card and in the case listing.
+    records:
+    - ana-bluebook-1954-08-15-san-marcos-texas-af-evaluation
+    sources:
+    - ref: doc-bb-1954-08-15-san-marcos-file-3166
+      strength: verified_primary
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      strength: verified_ocr_or_transcription
+  - when: Undated (NICAP website)
+    start: "1954"
+    what: NICAP's 1954 casebook, Texas list and chronology carry the case with the officers' names and the time 10:20 p.m.; date of each entry not stated.
+    records:
+    - bluebook-1954-08-15-san-marcos-texas
+    sources:
+    - ref: doc-nicap-1954-ufo-casebook-san-marcos
+      strength: secondary_only
+    - ref: doc-nicap-texas-sightings-list-san-marcos
+      strength: secondary_only
+  - when: Undated (NARCAP)
+    start: "1954"
+    what: NARCAP's pilot-report catalogue lists the case at 22:20.
+    sources:
+    - ref: doc-narcap-tr4-pilot-catalog
+      strength: secondary_only
+  - when: 15 Aug 1954, about 23:20 CDT (card GMT 16 Aug 04:20)
+    start: '1954-08-16T04:20:00Z'
+    what: Two Air Force officers in a C-47 from Gary AFB see one dark blue oblong silhouette for about five minutes (conflicting later time of 10:20 p.m., cf-sm54-start-time).
+    records:
+    - bluebook-1954-08-15-san-marcos-texas
+    sources:
+    - ref: doc-bb-1954-08-15-san-marcos-file-3166
+      strength: verified_primary
+  - when: 17 Aug 1954, 08:54
+    start: '1954-08-17T08:54:00'
+    what: The wing intelligence officer's message is stamped received with an ACTION stamp; addressees include Scott AFB, ATIC and the Director of Intelligence, USAF (header partly unreadable). No reply is in the file.
+    records:
+    - bluebook-1954-08-15-san-marcos-texas
+    sources:
+    - ref: doc-bb-1954-08-15-san-marcos-file-3166
+      strength: verified_primary
+  - when: '2015-12-05'
+    start: '2015-12-05'
+    what: The case file is put on the Internet Archive from the National Archives microfilm; the Gross list of Blue Book unknowns also lists it as item 3166.
+    sources:
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      strength: secondary_only
+
+conflicts:
+  - id: cf-sm54-start-time
+    record: bluebook-1954-08-15-san-marcos-texas
+    field: observed.start
+    status: open
+    description: "The Air Force card gives GMT 16/0420 (about 23:20 local daylight-saving time, 15 August); NICAP gives 10:20 p.m. and NARCAP 22:20. The lists are one hour earlier than the card's local equivalent; the lists' time zone is not stated and the message time is unreadable. Nothing is picked."
+    candidates:
+      - value: GMT 16/0420 (about 23:20 CDT), Air Force card
+        refs:
+          - doc-bb-1954-08-15-san-marcos-file-3166
+      - value: 10:20 p.m., NICAP casebook, Texas list and chronology
+        refs:
+          - doc-nicap-1954-ufo-casebook-san-marcos
+          - doc-nicap-texas-sightings-list-san-marcos
+          - doc-nicap-chronology-1954-full-report-san-marcos
+      - value: 22:20, NARCAP catalogue
+        refs:
+          - doc-narcap-tr4-pilot-catalog
+    related_analyses:
+      - ana-bluebook-1954-08-15-san-marcos-texas-af-evaluation
+    next_step: "Lean: the card is the earliest and a primary document, but its GMT-to-local conversion is mine to compute, not stated; a time slip in the lists is possible but not shown. Next: read the message time on a better copy of NARA T1206 roll 21, and find a San Marcos or Austin newspaper of 16-17 August 1954."
+
+open_questions:
+  - id: oq-sm54-time
+    question: Which time is right, about 23:20 CDT (card) or 10:20 p.m. / 22:20 (NICAP, NARCAP)? The message's own time cannot be read.
+    records:
+      - bluebook-1954-08-15-san-marcos-texas
+    next_sources:
+      - doc-nicap-1954-ufo-casebook-san-marcos
+  - id: oq-sm54-press
+    question: Did any newspaper report the sighting (San Marcos Record, Austin or San Antonio papers, AP or UP wires, 16-20 August 1954)? None found; absence is not confirmed.
+    records:
+      - bluebook-1954-08-15-san-marcos-texas
+  - id: oq-sm54-atic
+    question: What did ATIC or Blue Book do with the message? The file holds no reply, and the card gives no reasoning for Unknown.
+    records:
+      - ana-bluebook-1954-08-15-san-marcos-texas-af-evaluation
+    next_sources:
+      - doc-nara-t1206-roll-21
+  - id: oq-sm54-context
+    question: What were the C-47 flight's purpose, route and altitude, and was anything else flying or visible (other planes, balloons, lights)? The serial number, altitude and position are unreadable and no context records were compiled.
+    records:
+      - bluebook-1954-08-15-san-marcos-texas
+  - id: oq-sm54-nicap-source
+    question: Where did NICAP get the officers' names and the 10:20 p.m. time? The entries credit Berliner (the Fund for UFO Research index) but name no document.
+    records:
+      - bluebook-1954-08-15-san-marcos-texas
+
+claims_ledger:
+  - claim: Two Air Force officers in a C-47 saw one dark blue oblong object pace the plane for about five minutes, veer away at 45 degrees and cross in front of it
+    status_as_written: Stated on the Blue Book record card and in the wing intelligence officer's message; each observer 'fairly reliable' (as written on the message)
+    refs:
+      - doc-bb-1954-08-15-san-marcos-file-3166
+  - claim: Blue Book evaluated the case as Unidentified
+    status_as_written: UNIDENTIFIED on the card and in the case listing
+    refs:
+      - doc-bb-1954-08-15-san-marcos-file-3166
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The sighting was at 10:20 p.m. (22:20)
+    status_as_written: Given by NICAP and NARCAP lists, with no document cited; differs from the card
+    refs:
+      - doc-nicap-1954-ufo-casebook-san-marcos
+      - doc-narcap-tr4-pilot-catalog
+
+narrative_drift:
+  - topic: Time of the sighting
+    earliest: "Blue Book card: GMT 16/0420, about 23:20 local daylight-saving time; the message time is unreadable"
+    later: "NICAP lists (undated): 10:20 p.m.; NARCAP catalogue: 22:20; neither cites a source"
+    refs:
+      - doc-bb-1954-08-15-san-marcos-file-3166
+      - doc-nicap-1954-ufo-casebook-san-marcos
+      - doc-narcap-tr4-pilot-catalog
+  - topic: Observers
+    earliest: "Blue Book file: a major and a captain of the Gary AFB staff, rated 'fairly reliable'; names on the copy not copied here"
+    later: "NICAP lists add the two officers' names and ranks (not copied here); NARCAP gives 'pilot and co-pilot' of a USAF C-47"
+    refs:
+      - doc-bb-1954-08-15-san-marcos-file-3166
+      - doc-nicap-1954-ufo-casebook-san-marcos
+      - doc-narcap-tr4-pilot-catalog
+  - topic: Duration and behaviour
+    earliest: "Blue Book file: about five minutes; flew with the plane, 45-degree turn away, back, crossed in front, disappeared"
+    later: "NICAP: 'five minute sighting', paced, veered away, crossed in front; the 'dark blue' colour and 'oblong' shape are kept, the 'nickel size' and the heading are dropped"
+    refs:
+      - doc-bb-1954-08-15-san-marcos-file-3166
+      - doc-nicap-1954-ufo-casebook-san-marcos
+

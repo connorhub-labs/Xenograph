@@ -5,40 +5,73 @@ source_ref:
   document: doc-bb-1954-09-21-barstow-california
   pages: pp. 1-6
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 108, September 1954 list, entry 30
-    note: Blue Book's case listing; the evaluation is Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 116
-    item: file 3222
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
-      two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-21
-    item: file 3222
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was read through
-      the archive.org copy (see the case-file document). File number counted from two numbered cases in the Gross list (the
-      NARA margin was read differently or not at all; check the page).
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 3222 Barstow, California
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 108, September 1954 list, entry 30
+      note: Blue Book's case listing; the evaluation is Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 116
+      item: file 3222
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
+        two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-21
+      item: file 3222
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). The case file was read through
+        the archive.org copy (see the case-file document). File number counted from two numbered cases in the Gross list (the
+        NARA margin was read differently or not at all; check the page).
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 3222 Barstow, California
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-gross-1954-sept-supplement
+      pages: printed pp. 13-14
+      note: A San Bernardino newspaper item of 22 September 1954 as quoted by Gross; second-hand.
+      verification: verified_ocr
+    - ref: doc-gross-1954-sept-ufos-a-history
+      pages: printed pp. 34-35, 38, note 98
+      note: Gross's account, citing the Air Force teletype.
+      verification: verified_ocr
+    - ref: doc-nicap-berliner-bluebook-unknowns-list-barstow
+      note: Berliner's Unknowns list entry (1 a.m.; two local police, four Marine Corps police, one highway patrolman).
+      verification: verified
+    - ref: doc-nicap-540921barstow-dir
+      note: NICAP case directory page.
+      verification: verified
   note: Case file read on the page images (record card and the teletype or report pages of the archive.org copy of the NARA
     microfilm).
 category: aerial
 observed:
   start:
     as_written: 21 September 1954, 21/0900Z
-    value: 1954-09-21T09:00Z
-    precision: approx_hour
-    status: known
+    status: conflicting
     origin: source_text
     ref: doc-bb-1954-09-21-barstow-california
     pages: p. 1, p. 2
     verification: verified
-    note: Zulu time, described as night on the teletype; 0900Z is about 0200 Pacific daylight time. Not reconciled in the
-      sources.
+    note: Zulu time on the card and teletype, described as night. 0900Z is 1 a.m. Pacific standard time or 2 a.m. Pacific
+      daylight time; the sources do not say which. NICAP gives 1 a.m. (PST); the press item quoted by Gross says Tuesday morning.
+      See cf-barstow54-time.
+    candidates:
+      - as_written: 21/0900Z
+        origin: source_text
+        ref: doc-bb-1954-09-21-barstow-california
+        verification: verified
+      - as_written: 1 a.m. (PST)
+        origin: secondary
+        ref: doc-nicap-540921barstow-dir
+        pages: whole page
+        verification: verified
+      - as_written: evening of September 21st (0900Z)
+        origin: secondary
+        ref: doc-gross-1954-sept-ufos-a-history
+        pages: printed pp. 34-35
+        verification: verified_ocr
+      - as_written: Tuesday morning (entry filed under 20 September)
+        origin: press
+        ref: doc-gross-1954-sept-supplement
+        pages: printed pp. 13-14
+        verification: verified_ocr
   duration:
     as_written: 20 minutes
     value: 20 min
@@ -58,14 +91,34 @@ location:
 witnesses:
   count:
     as_written: two police officers and others (the teletype lists several observers; the count is not readable)
-    status: unknown
+    status: conflicting
     origin: source_text
     ref: doc-bb-1954-09-21-barstow-california
     verification: verified
     note: The number is not readable on the copy.
+    candidates:
+      - as_written: two police officers and others; count unreadable
+        origin: source_text
+        ref: doc-bb-1954-09-21-barstow-california
+        verification: verified
+      - as_written: two Barstow policemen and four Provost Marshal's Office members
+        origin: secondary
+        ref: doc-gross-1954-sept-ufos-a-history
+        pages: printed pp. 34-35
+        verification: verified_ocr
+      - as_written: two local policemen, four Marine Corps police, one highway patrolman
+        origin: secondary
+        ref: doc-nicap-540921barstow-dir
+        pages: whole page
+        verification: verified
+      - as_written: three Barstow police officers and four Marine military police
+        origin: press
+        ref: doc-gross-1954-sept-supplement
+        pages: printed pp. 13-14
+        verification: verified_ocr
   kind:
-  - civilian
-  - law_enforcement
+    - civilian
+    - law_enforcement
 summary: 'In the night of 21 September 1954 (card 21/0900Z) a group at Barstow, California, that included two police officers
   saw two objects for about 20 minutes: one large, reddish orange, round and about the size of a softball at arm''s length,
   with sparks coming off all sides, and a small light that moved with it. The large object descended on a zig-zag course,
@@ -81,24 +134,24 @@ record_meta:
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
   updated: '2026-12-22'
 details:
-- text: The teletype says the observers' attention was drawn by the very dark night and the contrast of the reddish-orange
-    object; naked eye; on the card, the object emitted sparks from all sides.
-  origin: source_text
-  ref: doc-bb-1954-09-21-barstow-california
-  pages: p. 1, p. 2, p. 5
-  verification: verified
-- text: The operations officer at the March Flight Service Center received the report from a radio station by teletype and
-    was unable to contact any of the observers; the message asks that the observers' names be kept with the provost marshal's
-    office at the Marine Corps depot and that the Barstow police department be asked to reply.
-  origin: source_text
-  ref: doc-bb-1954-09-21-barstow-california
-  pages: p. 3, p. 6
-  verification: verified
-- text: The card gives winds from the south and south-east; the teletype gives a winds-aloft table that is only partly readable.
-  origin: source_text
-  ref: doc-bb-1954-09-21-barstow-california
-  pages: p. 1, p. 3
-  verification: verified
+  - text: The teletype says the observers' attention was drawn by the very dark night and the contrast of the reddish-orange
+      object; naked eye; on the card, the object emitted sparks from all sides.
+    origin: source_text
+    ref: doc-bb-1954-09-21-barstow-california
+    pages: p. 1, p. 2, p. 5
+    verification: verified
+  - text: The operations officer at the March Flight Service Center received the report from a radio station by teletype and
+      was unable to contact any of the observers; the message asks that the observers' names be kept with the provost marshal's
+      office at the Marine Corps depot and that the Barstow police department be asked to reply.
+    origin: source_text
+    ref: doc-bb-1954-09-21-barstow-california
+    pages: p. 3, p. 6
+    verification: verified
+  - text: The card gives winds from the south and south-east; the teletype gives a winds-aloft table that is only partly readable.
+    origin: source_text
+    ref: doc-bb-1954-09-21-barstow-california
+    pages: p. 1, p. 3
+    verification: verified
 features:
   object_count:
     as_written: '2'
@@ -109,36 +162,36 @@ features:
     verification: verified
     value: 2
   shape:
-  - term: round
-    as_written: round
-    detail: The larger object round, the other a small light apparently not directly connected to it.
-    origin: source_text
-    ref: doc-bb-1954-09-21-barstow-california
-    pages: p. 2
-    verification: verified
+    - term: round
+      as_written: round
+      detail: The larger object round, the other a small light apparently not directly connected to it.
+      origin: source_text
+      ref: doc-bb-1954-09-21-barstow-california
+      pages: p. 2
+      verification: verified
   light:
-  - color: orange
-    as_written: reddish orange
-    detail: Small light with the large object; sparks emitted from all sides.
-    origin: source_text
-    ref: doc-bb-1954-09-21-barstow-california
-    pages: p. 2
-    verification: verified
+    - color: orange
+      as_written: reddish orange
+      detail: Small light with the large object; sparks emitted from all sides.
+      origin: source_text
+      ref: doc-bb-1954-09-21-barstow-california
+      pages: p. 2
+      verification: verified
   motion:
-  - term: descending
-    as_written: descending and steering a zig zag course
-    detail: Noted descending, steering a zig-zag course, then hovering for a few minutes before disappearing to the south-west;
-      the card says the object moved into the wind.
-    origin: source_text
-    ref: doc-bb-1954-09-21-barstow-california
-    pages: p. 1, p. 5
-    verification: verified
-  - term: erratic
-    as_written: zig zag
-    origin: source_text
-    ref: doc-bb-1954-09-21-barstow-california
-    pages: p. 1, p. 5
-    verification: verified
+    - term: descending
+      as_written: descending and steering a zig zag course
+      detail: Noted descending, steering a zig-zag course, then hovering for a few minutes before disappearing to the south-west;
+        the card says the object moved into the wind.
+      origin: source_text
+      ref: doc-bb-1954-09-21-barstow-california
+      pages: p. 1, p. 5
+      verification: verified
+    - term: erratic
+      as_written: zig zag
+      origin: source_text
+      ref: doc-bb-1954-09-21-barstow-california
+      pages: p. 1, p. 5
+      verification: verified
   size:
     as_written: size of a softball
     value: apparent size of a softball
