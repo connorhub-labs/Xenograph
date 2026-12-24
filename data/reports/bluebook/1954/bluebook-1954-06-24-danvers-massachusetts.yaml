@@ -5,36 +5,56 @@ source_ref:
   document: doc-bb-1954-06-24-danvers-case-file-3067
   pages: p. 1-6
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 104, June 1954 list, entry 44
-    note: 'Blue Book''s own case listing: evaluation Unidentified.'
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 112
-    item: file 3067
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-21
-    item: file 3067
-    note: The case file is on this roll (by file number in the 1976 index); read through the archive.org copy.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 3067 Danvers, Massachusetts
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 104, June 1954 list, entry 44
+      note: 'Blue Book''s own case listing: evaluation Unidentified.'
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 112
+      item: file 3067
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-21
+      item: file 3067
+      note: The case file is on this roll (by file number in the 1976 index); read through the archive.org copy.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 3067 Danvers, Massachusetts
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1954-chronology
+      item: 24 June 1954 entry
+      note: NICAP chronology entry (marked BBU) with the same description but time 2:45 p.m. EDT.
+      verification: secondary_only
+    - ref: doc-patrickgross-bluebook-unknowns-1954-page
+      item: Danvers entry
+      note: Gives 12:45 p.m.; same short description.
+      verification: secondary_only
+  note: Light record from Blue Book's own case listing, enriched from the six-page case file read on page images; a later
+    NICAP chronology entry and a list of unknowns are cross-checks.
 category: aerial
 observed:
   start:
+    status: conflicting
     as_written: About 12:45 P.M., June 24, 1954 (1645Z)
-    value: 1954-06-24T12:45-04:00
-    precision: approx_quarter_hour
-    status: known
-    origin: source_text
-    ref: doc-bb-1954-06-24-danvers-case-file-3067
-    pages: p. 1, p. 4, p. 5
-    verification: verified
-    note: Eastern daylight time from the GMT group 1645Z.
+    note: The case file gives 12:45 p.m. EDT (from 1645Z); NICAP's chronology gives 2:45 p.m. EDT. Nothing is picked.
+    candidates:
+      - value: 1954-06-24T12:45-04:00
+        as_written: About 12:45 P.M., June 24, 1954 (1645Z)
+        origin: source_text
+        ref: doc-bb-1954-06-24-danvers-case-file-3067
+        pages: p. 1, p. 4, p. 5
+        verification: verified
+      - value: 1954-06-24T12:45-04:00
+        as_written: 12:45 p.m.
+        origin: secondary
+        ref: doc-patrickgross-bluebook-unknowns-1954-page
+        verification: secondary_only
+      - value: 1954-06-24T14:45-04:00
+        as_written: 2:45 p.m. EDT
+        origin: secondary
+        ref: doc-nicap-1954-chronology
+        verification: secondary_only
   duration:
     as_written: 30 seconds
     value: 30 s
@@ -61,7 +81,7 @@ witnesses:
     pages: p. 3, p. 5
     verification: verified
   kind:
-  - civilian
+    - civilian
 summary: At about 12:45 P.M. on 24 June 1954 a civilian engineer on his rear porch at Danvers, Massachusetts, saw one small
   white elliptical object, about 1/8 inch across at arm's length, move in a straight line from south-west to north-east at
   about 50 degrees elevation for about 30 seconds in a clear sky, and vanish as his binoculars came up. No sound or trail.
@@ -73,36 +93,36 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
 details:
-- text: The observer was the director of commercial engineering at a local electronics firm; his name and age are blacked
-    out. He wrote to the Air Force at Bedford on 30 June 1954 and was interviewed by a captain of the 6520th Test Support
-    Wing, whose report is dated 6 July 1954.
-  origin: source_text
-  ref: doc-bb-1954-06-24-danvers-case-file-3067
-  pages: p. 3, p. 4, p. 5
-  verification: verified
-- text: On the next day at about the same hour he saw planes and birds in the same part of the sky and was certain what he
-    saw was none of these. A small cloud was nearby and he doubted the object went behind it.
-  origin: source_text
-  ref: doc-bb-1954-06-24-danvers-case-file-3067
-  pages: p. 4
-  verification: verified_ocr
-- text: The report gives surface and upper winds (Nantucket and Boston) as the only wind data, no weather balloons launched,
-    no air intercept, and says a check of unusual reports at the CAA control center in Boston showed nothing abnormal in the
-    area. The reporting officer left the possible cause "undetermined".
-  origin: source_text
-  ref: doc-bb-1954-06-24-danvers-case-file-3067
-  pages: p. 5, p. 6
-  verification: verified
-- text: 'The record card gives the date as "30 June 1954" with a handwritten correction over the day; the case listing, the
-    statement and the report say the sighting was on 24 June and 30 June is the date of the statement. The card ticks both
-    Other: UNIDENTIFIED and Unknown.'
-  as_written: UNIDENTIFIED
-  origin: source_text
-  ref: doc-bb-1954-06-24-danvers-case-file-3067
-  pages: p. 1, p. 2, p. 3, p. 4
-  verification: verified
+  - text: The observer was the director of commercial engineering at a local electronics firm; his name and age are blacked
+      out. He wrote to the Air Force at Bedford on 30 June 1954 and was interviewed by a captain of the 6520th Test Support
+      Wing, whose report is dated 6 July 1954.
+    origin: source_text
+    ref: doc-bb-1954-06-24-danvers-case-file-3067
+    pages: p. 3, p. 4, p. 5
+    verification: verified
+  - text: On the next day at about the same hour he saw planes and birds in the same part of the sky and was certain what
+      he saw was none of these. A small cloud was nearby and he doubted the object went behind it.
+    origin: source_text
+    ref: doc-bb-1954-06-24-danvers-case-file-3067
+    pages: p. 4
+    verification: verified_ocr
+  - text: The report gives surface and upper winds (Nantucket and Boston) as the only wind data, no weather balloons launched,
+      no air intercept, and says a check of unusual reports at the CAA control center in Boston showed nothing abnormal in
+      the area. The reporting officer left the possible cause "undetermined".
+    origin: source_text
+    ref: doc-bb-1954-06-24-danvers-case-file-3067
+    pages: p. 5, p. 6
+    verification: verified
+  - text: 'The record card gives the date as "30 June 1954" with a handwritten correction over the day; the case listing,
+      the statement and the report say the sighting was on 24 June and 30 June is the date of the statement. The card ticks
+      both Other: UNIDENTIFIED and Unknown.'
+    as_written: UNIDENTIFIED
+    origin: source_text
+    ref: doc-bb-1954-06-24-danvers-case-file-3067
+    pages: p. 1, p. 2, p. 3, p. 4
+    verification: verified
 features:
   object_count:
     as_written: One
@@ -113,37 +133,37 @@ features:
     pages: p. 3
     verification: verified
   shape:
-  - term: oval
-    as_written: elliptical in shape
-    origin: source_text
-    ref: doc-bb-1954-06-24-danvers-case-file-3067
-    pages: p. 3, p. 4
-    verification: verified
+    - term: oval
+      as_written: elliptical in shape
+      origin: source_text
+      ref: doc-bb-1954-06-24-danvers-case-file-3067
+      pages: p. 3, p. 4
+      verification: verified
   light:
-  - color: white
-    as_written: white in color at all times
-    detail: Did not glisten; sharp against a clear blue sky; became less distinct without his polaroid sunglasses.
-    origin: source_text
-    ref: doc-bb-1954-06-24-danvers-case-file-3067
-    pages: p. 3, p. 4
-    verification: verified_ocr
+    - color: white
+      as_written: white in color at all times
+      detail: Did not glisten; sharp against a clear blue sky; became less distinct without his polaroid sunglasses.
+      origin: source_text
+      ref: doc-bb-1954-06-24-danvers-case-file-3067
+      pages: p. 3, p. 4
+      verification: verified_ocr
   motion:
-  - term: transit
-    as_written: travelled from southwest to northeast in a straight line
-    detail: Arc of about 45 degrees at about 50 degrees from the horizon in about 30 seconds; it disappeared as binoculars
-      were being focused.
-    origin: source_text
-    ref: doc-bb-1954-06-24-danvers-case-file-3067
-    pages: p. 3, p. 4
-    verification: verified_ocr
+    - term: transit
+      as_written: travelled from southwest to northeast in a straight line
+      detail: Arc of about 45 degrees at about 50 degrees from the horizon in about 30 seconds; it disappeared as binoculars
+        were being focused.
+      origin: source_text
+      ref: doc-bb-1954-06-24-danvers-case-file-3067
+      pages: p. 3, p. 4
+      verification: verified_ocr
   sound:
-  - term: none_reported
-    as_written: no noise of an airplane in the sky at the time
-    detail: Wind was toward him from the object; no vapor trail.
-    origin: source_text
-    ref: doc-bb-1954-06-24-danvers-case-file-3067
-    pages: p. 4
-    verification: verified_ocr
+    - term: none_reported
+      as_written: no noise of an airplane in the sky at the time
+      detail: Wind was toward him from the object; no vapor trail.
+      origin: source_text
+      ref: doc-bb-1954-06-24-danvers-case-file-3067
+      pages: p. 4
+      verification: verified_ocr
   size:
     as_written: about 1/8 inch in diameter at arm's length (about one-third the Moon)
     value: apparent size about 1/8 in at arm's length
