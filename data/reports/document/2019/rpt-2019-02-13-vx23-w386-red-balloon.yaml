@@ -1,0 +1,112 @@
+id: rpt-2019-02-13-vx23-w386-red-balloon
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-vx23-2019-02-13-w386-hazard-report
+  pages: 1-4
+  also:
+    - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+    - ref: doc-pursue-dow-uap-d274
+    - ref: doc-twz-2020-05-12-hazard-reports
+category: aerial
+observed:
+  start:
+    as_written: 13 Feb 2019, 1635, time zone R, DAY
+    value: 2019-02-13T16:35-05:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+    pages: '1'
+    verification: verified_ocr
+    note: Local time and zone letter as printed (R = UTC-5 by the convention used in the other Safety Center reports); the
+      offset is our reading of the letter.
+location:
+  as_written: Atlantic Ocean (Western - WESTLANT) W-386 / NAS Patuxent River Test Track; lat 38 21 30 N, long 074 39 27 W
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+  note: Coordinates (page 1 of the report) as printed. The state field says Maryland; the report gives no distance from shore.
+witnesses:
+  count:
+    as_written: 'AIRCREW: 2'
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+    pages: '1'
+    verification: verified_ocr
+    note: Two aircrew in one EA-18G within a four-aircraft event; the report does not say who saw the balloon.
+  kind:
+    - pilot
+    - military
+  people:
+    - ref: group:atlantic-w386-2019-ea18g-aircrew
+      role: witness
+      origin: source_text
+      source: doc-navy-vx23-2019-02-13-w386-hazard-report
+      verification: verified_ocr
+features:
+  altitude:
+    as_written: 27,000 ft MSL
+    value: 27,000 ft MSL
+    status: known
+    origin: source_text
+    ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+    pages: '1'
+    verification: verified_ocr
+  shape:
+    - term: not_stated
+      as_written: red weather balloon
+      detail: The report names the object a weather balloon; it gives no shape or size.
+      origin: source_text
+      ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+      pages: '1'
+      verification: verified_ocr
+  light:
+    - color: red
+      as_written: red weather balloon
+      origin: source_text
+      ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+      pages: '1'
+      verification: verified_ocr
+sensors:
+  - kind: radar
+    status: known
+    value: multiple other radar contacts at similar altitudes and 0.1-0.2 IMN
+    detail: The report does not say whether the radar contacts included the red object or what they were; it notes several
+      surface vessels in the vicinity.
+    refs:
+      - ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+        pages: '1'
+        verification: verified_ocr
+details:
+  - text: The controllers named "Giant Killer" and "Echo control" knew of no weather balloon activity when asked, and no NOTAMs
+      on balloons were in effect for the area.
+    origin: source_text
+    ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+    pages: '1'
+    verification: verified_ocr
+  - text: 'Aircraft: EA-18G, BUNO 169125, flying from and to NAS Patuxent River; two aircrew, no injuries, no damage, cost
+      $0.00; horizon visible, no icing.'
+    origin: source_text
+    ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+    pages: 1-2
+    verification: verified_ocr
+  - text: 'Class: flight hazard - general; hazard severity HAZARD; risk assessment code 04, minor risk; commanding officer
+      comment: submitted for tracking.'
+    origin: source_text
+    ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+    pages: 1-3
+    verification: verified_ocr
+summary: During a daytime four-aircraft tactical-intercept test event in warning area W-386, an EA-18G crew saw a red object
+  at 27,000 ft that the report calls a weather balloon. Neither controlling agency knew of a balloon release and no notice
+  existed; other radar contacts at similar altitudes and slow speeds were noted, with other vessels nearby. The report does
+  not say how the identification was made.
+privacy:
+  names_removed: true
+  note: No names appear; points of contact are redacted.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
