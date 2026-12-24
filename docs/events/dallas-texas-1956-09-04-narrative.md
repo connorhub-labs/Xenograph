@@ -6,7 +6,7 @@
 
 ## 1. What the file contains
 
-The Blue Book file (`doc-bb-1956-09-04-dallas-texas-case-file`, four scans, read on the page images) holds a record card and a teletype report. Both are faint. The teletype is from the 745th Aircraft Control and Warning Squadron at Duncanville (the originator line was read on the images). The date line of the teletype and the date of the card entry could not be read. The microfilm roll is `doc-nara-t1206-roll-26`.
+The Blue Book file (`doc-bb-1956-09-04-dallas-texas-case-file`, four scans, read on the page images) holds a record card and a teletype report. Both are faint. The teletype is from the 745th AC&W Squadron (air control and warning) at Duncanville (the originator line was read on the images). The date line of the teletype and the date of the card entry could not be read. The microfilm roll is `doc-nara-t1206-roll-26`.
 
 The report record `bluebook-1956-09-04-dallas-texas` gives the content: one object, described as star shaped, about the size of a dime, white changing to red; it was stationary at about 20,000 ft for about 20 minutes and then moved west; the whole observation took 23 minutes. The card gives two azimuths, 080 and 330 degrees. The teletype names the Hensley tower at Grand Prairie and an airman second class as tower operator; his name is not repeated here. The card lists observers as military and civilian. Weather on the teletype: clear, ceiling unlimited, visibility 15 miles.
 
