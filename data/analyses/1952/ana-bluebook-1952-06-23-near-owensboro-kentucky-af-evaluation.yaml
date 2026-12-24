@@ -3,7 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 23 June 1952 at Near Owensboro, Kentucky'
 about:
-- bluebook-1952-06-23-near-owensboro-kentucky
+  - bluebook-1952-06-23-near-owensboro-kentucky
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -13,29 +13,40 @@ date:
 method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
   read.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-bb-1952-06-23-owensboro-file-1335
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 11
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 46, June 1952 list, entry 11
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '1335'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '1335'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+  - claim: The record card comment says the OSI report borders on being insufficient data (partly legible).
+    as_written: borders on being insufficient data
+    evidence:
+      - ref: doc-bb-1952-06-23-owensboro-file-1335
+        pages: p. 1
+        verification: verified
+    bearing: complicates
+    verification: verified
+limitations: The listing gives the evaluation without reasons. The case file (record card and OSI memorandum) holds no written
+  reasoning for it; the card is faint and its conclusion boxes could not be read.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-24'
