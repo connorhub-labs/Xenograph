@@ -1,0 +1,169 @@
+id: evt-goose-afb-labrador-1959-08-10
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Goose AFB, Labrador, 10 August 1959
+category: uap
+region: Goose AFB, Labrador
+period:
+  start: '1959-08-10'
+  end: '1959-08-10'
+  note: Date from the case file (10 Aug 59, 0458Z); the local date is not read, see cf-goose59-local-time.
+description: "At about 0458Z on 10 August 1959 an RCAF flight lieutenant, a rated pilot, watched one large bright white star-like light at Goose AFB, Labrador, for 25 minutes, from 240 degrees on the horizon to overhead, moving faster than a star. Blue Book marked the card UNIDENTIFIED; a handwritten analysis in the file classes the case insufficient evidence as a one-witness report; the senior controller offered 'possible star'. One official file and one listing carry the case; web lists copy a single earlier list. No press, skeptic or Canadian source was found."
+write_up: docs/events/goose-afb-labrador-1959-08-10.md
+members:
+  reports:
+    - bluebook-1959-08-10-goose-afb-labrador
+  documents:
+    - doc-bb-1959-08-10-goose-afb-file-6462
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-36
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1959-chronology-goose-afb-entry
+    - doc-ufocasebook-bluebook-unknowns-2
+    - doc-nicap-berliner-bluebook-unknowns-list
+    - doc-vike-goose-bay-1959-letter
+  people:
+    - anon:rcaf-flt-lt-goose-1959-08-10
+    - anon:goose-senior-controller-1959
+  analyses:
+    - ana-bluebook-1959-08-10-goose-afb-labrador-af-evaluation
+    - ana-bluebook-1959-08-10-goose-afb-labrador-file-analysis
+    - ana-bluebook-1959-08-10-goose-afb-labrador-controller-star
+    - ana-ufo-lists-1959-08-10-goose-afb-labrador-unknown
+case_types:
+  - lights
+witnesses_summary:
+  - role: military
+    note: One RCAF flight lieutenant, a rated pilot, on the ground; not named.
+    source: bluebook-1959-08-10-goose-afb-labrador
+objects_summary:
+  text: One large, bright white star-like light, watched with the eye and binoculars, moving faster than a star.
+  source: bluebook-1959-08-10-goose-afb-labrador
+duration:
+  as_written: 25 minutes
+  approx_minutes: 25
+  source: bluebook-1959-08-10-goose-afb-labrador
+explanation_families:
+  - id: astronomical
+    label: Star (senior controller's comment)
+  - id: insufficient_data
+    label: Unknown or insufficient evidence (Blue Book file analysis; web lists)
+  - id: not_identified
+    label: Blue Book listing evaluation UNIDENTIFIED
+timeline:
+  - when: Later 1959 (date not read)
+    start: "1959"
+    what: The record card is marked UNIDENTIFIED and a handwritten analysis classes the case insufficient evidence.
+    sources:
+      - {ref: doc-bb-1959-08-10-goose-afb-file-6462, strength: verified_primary}
+  - when: Undated
+    start: "1959"
+    what: Blue Book's case listing carries the case (August 1959, entry 7) as UNIDENTIFIED.
+    sources:
+      - {ref: doc-usaf-bb-case-listing-1959-1965, strength: verified_ocr_or_transcription}
+  - when: 10 Aug 1959
+    start: '1959-08-10'
+    what: A CONAD emergency message in two copies reports the sighting to ADC, ATIC and Air Force intelligence; the date-time group is not readable.
+    sources:
+      - {ref: doc-bb-1959-08-10-goose-afb-file-6462, strength: verified_primary}
+  - when: 10 Aug 1959, 0458Z
+    start: '1959-08-10T04:58:00Z'
+    what: One observer at Goose AFB sees a bright white star-like light from 240 degrees to overhead over about 25 minutes.
+    records:
+      - bluebook-1959-08-10-goose-afb-labrador
+    sources:
+      - {ref: doc-bb-1959-08-10-goose-afb-file-6462, strength: verified_primary}
+  - when: Undated (Berliner list compiled from a 1974 review of the files)
+    start: "1974"
+    what: Berliner's list of Blue Book unknowns is the source the NICAP chronology and UFO Casebook cite for this case; whether it holds more than they quote was not seen.
+    sources:
+      - {ref: doc-nicap-berliner-bluebook-unknowns-list, strength: secondary_only}
+  - when: '1976'
+    start: '1976'
+    what: NARA's microfilm roll index for T1206 lists file 6462.
+    sources:
+      - {ref: doc-nara-1976-t1206-roll-1-index, strength: verified_ocr_or_transcription}
+  - when: March 2011
+    start: '2011-03'
+    what: An anonymous letter reposted on a blog tells of a different Goose Bay sighting that August and notes the Blue Book entry is a different object.
+    sources:
+      - {ref: doc-vike-goose-bay-1959-letter, strength: secondary_only}
+  - when: '2015'
+    start: '2015'
+    what: The Gross list of Blue Book unknowns includes file 6462.
+    sources:
+      - {ref: doc-patrickgross-2015-bluebook-unknowns-list, strength: secondary_only}
+conflicts:
+  - id: cf-goose59-local-time
+    record: bluebook-1959-08-10-goose-afb-labrador
+    field: observed.start
+    description: "The case file gives 0458Z only (the local time on the card is cut off); two web lists give 1:28 a.m. 0458Z equals 0128 only at UTC-3:30; at UTC-4 it would be 0058. The report's earlier note said late evening of 9 August, which fits neither."
+    status: open
+    candidates:
+      - value: "0458Z 10 August 1959 (case file, pp. 3-4)"
+        refs: [doc-bb-1959-08-10-goose-afb-file-6462]
+      - value: "1:28 a.m. (NICAP chronology; UFO Casebook list, both citing Berliner)"
+        refs: [doc-nicap-1959-chronology-goose-afb-entry, doc-ufocasebook-bluebook-unknowns-2]
+    related_analyses: [ana-ufo-lists-1959-08-10-goose-afb-labrador-unknown]
+    next_step: "Lean: none; nothing is picked. Next: read the unreadable edge of the card or find the Berliner list text."
+  - id: cf-goose59-evaluation
+    record: bluebook-1959-08-10-goose-afb-labrador
+    field: evaluation
+    description: "The record card and Blue Book's listing say UNIDENTIFIED; the handwritten analysis in the same file says the cause is unknown but classes the case insufficient evidence under the one-witness policy; the senior controller offered 'possible star'."
+    status: open
+    candidates:
+      - value: UNIDENTIFIED (record card; case listing)
+        refs: [doc-bb-1959-08-10-goose-afb-file-6462, doc-usaf-bb-case-listing-1959-1965]
+      - value: "insufficient evidence (handwritten analysis, p. 10)"
+        refs: [doc-bb-1959-08-10-goose-afb-file-6462]
+      - value: "possible star (senior controller)"
+        refs: [doc-bb-1959-08-10-goose-afb-file-6462]
+    related_analyses: [ana-bluebook-1959-08-10-goose-afb-labrador-af-evaluation, ana-bluebook-1959-08-10-goose-afb-labrador-file-analysis, ana-bluebook-1959-08-10-goose-afb-labrador-controller-star]
+    next_step: "Lean: none. Next: find who wrote the handwritten analysis and when."
+open_questions:
+  - id: oq-goose59-local-time
+    question: What was the local time and zone, and so the local date? Next to check the card's cut-off edge and the Berliner list.
+    records: [bluebook-1959-08-10-goose-afb-labrador]
+  - id: oq-goose59-age-visibility
+    question: One message copy was read in text as giving the observer's age as 30 and visibility 20 miles, the other 33 and 23 miles; the images were not compared copy by copy. Which is right?
+    records: [doc-bb-1959-08-10-goose-afb-file-6462]
+  - id: oq-goose59-analysis-author
+    question: Who wrote the handwritten analysis, and when?
+    records: [ana-bluebook-1959-08-10-goose-afb-labrador-file-analysis]
+  - id: oq-goose59-berliner
+    question: Does Berliner's list say more than the NICAP and UFO Casebook entries quote?
+    records: [doc-nicap-1959-chronology-goose-afb-entry, doc-ufocasebook-bluebook-unknowns-2]
+  - id: oq-goose59-other-letter
+    question: Is the anonymous letter's 0300 sighting at Goose Bay in August 1959 related at all? The letter itself says it is a different object and day.
+    records: [doc-vike-goose-bay-1959-letter]
+  - id: oq-goose59-press
+    question: Did Newfoundland or Canadian papers or Canadian defence files note the sighting? None was found.
+    records: [bluebook-1959-08-10-goose-afb-labrador]
+claims_ledger:
+  - claim: One observer saw a bright white star-like light cross from 240 degrees to overhead in 25 minutes.
+    status_as_written: Case file messages, pp. 3-4 (one witness)
+    refs: [doc-bb-1959-08-10-goose-afb-file-6462]
+  - claim: Blue Book left the case unidentified.
+    status_as_written: UNIDENTIFIED (card, listing); insufficient evidence (handwritten analysis)
+    refs: [doc-bb-1959-08-10-goose-afb-file-6462, doc-usaf-bb-case-listing-1959-1965]
+  - claim: The light crossed 53 degrees of sky.
+    status_as_written: Web lists citing Berliner (second-hand)
+    refs: [doc-nicap-1959-chronology-goose-afb-entry, doc-ufocasebook-bluebook-unknowns-2]
+narrative_drift:
+  - topic: Time
+    earliest: "Blue Book 1959 message: 0458Z, local time cut off"
+    later: "NICAP chronology and UFO Casebook list (undated, citing Berliner): 1:28 a.m."
+    refs: [doc-bb-1959-08-10-goose-afb-file-6462, doc-nicap-1959-chronology-goose-afb-entry, doc-ufocasebook-bluebook-unknowns-2]
+  - topic: Path
+    earliest: "Blue Book 1959 message: from 240 degrees on the horizon to overhead, moving faster than a star"
+    later: "Web lists: crossed 53 degrees of sky in 25 minutes"
+    refs: [doc-bb-1959-08-10-goose-afb-file-6462, doc-nicap-1959-chronology-goose-afb-entry, doc-ufocasebook-bluebook-unknowns-2]
+  - topic: Evaluation
+    earliest: "Blue Book 1959 file: UNIDENTIFIED on the card; insufficient evidence in the handwritten note"
+    later: "Later lists: simply an unknown (no mention of the one-witness class)"
+    refs: [doc-bb-1959-08-10-goose-afb-file-6462, doc-nicap-1959-chronology-goose-afb-entry, doc-patrickgross-2015-bluebook-unknowns-list]
+record_meta:
+  created: "2026-12-23"
+  created_by: xenograph (claude)
