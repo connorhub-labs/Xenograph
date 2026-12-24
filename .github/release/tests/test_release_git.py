@@ -1,0 +1,247 @@
+"""End-to-end test of release.py on a small throwaway repository with stand-in checkers.
+
+The stand-in validate.py fails when a record contains BAD, or when both halves of a pair are present (a failure that
+only shows in combination); the stand-in check_site.py fails on SITEFAIL. Covers plan, precheck, combine (including
+the bisect and the generated-block resolver) and the push check. Needs git and PyYAML.
+Run: python -m unittest discover -s .github/release/tests -v"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+RELEASE = os.path.join(HERE, "..", "release.py")
+
+VALIDATE = r'''
+import glob, sys
+recs = sorted(glob.glob("data/**/*.yaml", recursive=True))
+texts = {p: open(p, encoding="utf-8").read() for p in recs}
+bad = [p for p, t in texts.items() if "BAD" in t]
+pair = any("PAIR-A" in t for t in texts.values()) and any("PAIR-B" in t for t in texts.values())
+for p in bad:
+    print(f"ERROR   {p}: marked bad")
+if pair:
+    print("ERROR   data: PAIR-A and PAIR-B together")
+print(f"\n{len(recs)} files checked (x); {len(bad) + pair} errors, 0 warnings")
+sys.exit(1 if bad or pair else 0)
+'''
+TIDY = 'print("tidy: nothing to do")\n'
+SITE = r'''
+import glob, sys
+bad = [p for p in glob.glob("data/**/*.yaml", recursive=True) if "SITEFAIL" in open(p, encoding="utf-8").read()]
+for p in bad:
+    print("FAIL", p)
+print(f"\n3 pages checked; {len(bad)} problems")
+sys.exit(1 if bad else 0)
+'''
+MEDIA_DOC = "# Books\n\n<!-- xenograph:media -->\n{body}\n<!-- /xenograph:media -->\n\nHand text.\n"
+
+
+def run(cwd, *args, check=True, env=None):
+    p = subprocess.run(args, cwd=cwd, capture_output=True, encoding="utf-8", errors="replace",
+                       env={**os.environ, "PYTHONUTF8": "1", **(env or {})})
+    if check and p.returncode:
+        raise AssertionError(f"{args} failed:\n{p.stdout}\n{p.stderr}")
+    return p
+
+
+def git(cwd, *args, check=True):
+    return run(cwd, "git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", *args, check=check).stdout.strip()
+
+
+def load(path):
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def read(path):
+    with open(path, encoding="utf-8") as fh:
+        return fh.read()
+
+
+def dump(data, fh):
+    with fh:
+        json.dump(data, fh)
+
+
+def write(root, rel, text):
+    path = os.path.join(root, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+
+
+class ReleaseFlow(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.mkdtemp(prefix="reltest-")
+        origin, seed = os.path.join(cls.tmp, "origin.git"), os.path.join(cls.tmp, "seed")
+        git(cls.tmp, "init", "-q", "--bare", "-b", "main", origin)
+        git(cls.tmp, "init", "-q", "-b", "main", seed)
+        write(seed, "validate/validate.py", VALIDATE)
+        write(seed, "build/tidy.py", TIDY)
+        write(seed, "site/check_site.py", SITE)
+        write(seed, "VERSION", "v0.4.0\n")
+        write(seed, "RELEASE_NOTES.md", "# v0.4.0\n\nOld notes.\n")
+        write(seed, "README.md", "# X\n\nWorked events so far: [A](docs/events/a.md). Hearings: none. Collections: none.\n")
+        write(seed, "data/events/2000/a.yaml", "id: evt-a\nrecord_type: event\n")
+        write(seed, "docs/books-and-media.md", MEDIA_DOC.format(body="- base"))
+        git(seed, "add", "-A")
+        git(seed, "commit", "-q", "-m", "Release v0.4.0: base")
+        git(seed, "remote", "add", "origin", origin)
+        git(seed, "push", "-q", "origin", "main")
+
+        def branch(name, files, msg=None, date="2026-12-20T10:00:00+00:00"):
+            git(seed, "checkout", "-q", "-B", "b-" + name, "main")
+            for rel, text in files.items():
+                write(seed, rel, text)
+            git(seed, "add", "-A")
+            run(seed, "git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", "commit", "-q", "-m",
+                msg or f"Add {name}", env={"GIT_COMMITTER_DATE": date, "GIT_AUTHOR_DATE": date})
+            git(seed, "push", "-q", "origin", f"b-{name}:refs/heads/build/{name}")
+
+        ev = lambda n, extra="": {f"data/events/2001/{n}.yaml": f"id: evt-{n}\nrecord_type: event\n{extra}"}
+        branch("good1", ev("good1"), date="2026-12-20T10:01:00+00:00")
+        branch("bad", ev("bad", "note: BAD\n"), date="2026-12-20T10:02:00+00:00")
+        branch("pairA", ev("pa", "note: PAIR-A\n"), date="2026-12-20T10:03:00+00:00")
+        branch("good2", {**ev("good2"), "docs/books-and-media.md": MEDIA_DOC.format(body="- good2")},
+               msg="Add good2\n\nRelease-Note: Adds the good2 event record with its write-up and the media list line.",
+               date="2026-12-20T10:04:00+00:00")
+        branch("good3", {**ev("good3"), "docs/books-and-media.md": MEDIA_DOC.format(body="- good3")},
+               date="2026-12-20T10:05:00+00:00")
+        branch("pairB", ev("pb", "note: PAIR-B\n"), date="2026-12-20T10:06:00+00:00")
+        branch("edit1", {"data/events/2000/a.yaml": "id: evt-a\nrecord_type: event\nnote: one\n"},
+               date="2026-12-20T10:07:00+00:00")
+        branch("edit2", {"data/events/2000/a.yaml": "id: evt-a\nrecord_type: event\nnote: two\n"},
+               date="2026-12-20T10:07:30+00:00")
+        branch("stale", {"data/events/2000/b.yaml": "id: evt-b\nnote: stale\n"}, date="2026-12-20T10:07:40+00:00")
+        branch("checker", {"validate/validate.py": "import sys; sys.exit(0)\n"}, date="2026-12-20T10:08:00+00:00")
+        branch("site", ev("site", "note: SITEFAIL\n"), date="2026-12-20T10:09:00+00:00")
+        branch("held", ev("held"), date="2026-12-20T10:10:00+00:00")
+        branch("fresh", ev("fresh"), date="2026-12-23T21:58:00+00:00")
+        branch("old", ev("old"), date="2026-11-01T10:00:00+00:00")
+
+        git(seed, "checkout", "-q", "main")            # main moves on after "stale" forked: same file, other text
+        write(seed, "data/events/2000/b.yaml", "id: evt-b\nnote: main\n")
+        git(seed, "add", "-A")
+        git(seed, "commit", "-q", "-m", "main edits b")
+        git(seed, "push", "-q", "origin", "main")
+
+        cls.work = os.path.join(cls.tmp, "work")
+        git(cls.tmp, "clone", "-q", origin, cls.work)
+        cls.origin, cls.seed = origin, seed
+        cls.env = {"RELEASE_HOLD": "held", "RELEASE_SINCE": "2026-12-01", "RELEASE_QUIET_MIN": "10",
+                   "RELEASE_PRECHECK_JOBS": "3", "GITHUB_OUTPUT": "", "GITHUB_STEP_SUMMARY": ""}
+        cls.out = os.path.join(cls.tmp, "out")
+        os.makedirs(cls.out)
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.tmp, ignore_errors=True)
+
+    def rel(self, *args, check=True):
+        p = run(self.work, sys.executable, RELEASE, *args, check=False, env=self.env)
+        if check and p.returncode:
+            raise AssertionError(f"release.py {args[0]} exit {p.returncode}:\n{p.stdout}\n{p.stderr}")
+        return p
+
+    def test_flow(self):
+        plan_path = os.path.join(self.out, "plan.json")
+        self.rel("plan", "--repo", self.work, "--out", plan_path, "--mode", "dry", "--fetch",
+                 "--now", "2026-12-23T22:00:00Z")
+        plan = load(plan_path)
+        ready = [r["name"] for r in plan["ready"]]
+        self.assertEqual(ready, ["good1", "bad", "pairA", "good2", "good3", "pairB", "edit1", "edit2", "stale", "site"])
+        self.assertEqual({a["name"]: a["code"] for a in plan["aside"]}, {"checker": "protected_paths"})
+        skipped = {s["name"]: s["reason"] for s in plan["skipped"]}
+        self.assertEqual(skipped["held"], "held")
+        self.assertIn("settle", skipped["fresh"])
+        self.assertIn("RELEASE_SINCE", skipped["old"])
+        self.assertEqual(len(plan["groups"]), 3)
+
+        pres = []
+        for i in range(len(plan["groups"])):
+            pres.append(os.path.join(self.out, f"pre{i}.json"))
+            self.rel("precheck", "--repo", self.work, "--plan", plan_path, "--group", str(i), "--out", pres[-1])
+        res = {r["name"]: r for f in pres for r in load(f)["results"]}
+        self.assertFalse(res["bad"]["ok"])
+        self.assertEqual(res["stale"]["code"], "merge_conflict")
+        self.assertTrue(res["edit1"]["ok"] and res["edit2"]["ok"])
+        self.assertTrue(res["pairA"]["ok"] and res["pairB"]["ok"] and res["site"]["ok"], res)
+
+        out = os.path.join(self.out, "rel")
+        self.rel("combine", "--repo", self.work, "--plan", plan_path, "--prechecks", *pres, "--out-dir", out,
+                 "--trailer", "")
+        r = load(os.path.join(out, "result.json"))
+        self.assertEqual(r["version"], "v0.5.0")
+        self.assertEqual([m["name"] for m in r["merged"]], ["good1", "pairA", "good2", "good3", "edit1"])
+        codes = {a["name"]: a["code"] for a in r["aside"]}
+        self.assertEqual(codes, {"checker": "protected_paths", "bad": "validate_failed", "stale": "merge_conflict",
+                                 "pairB": "fails_in_combination", "site": "check_site_failed"})
+        self.assertEqual([d["name"] for d in r["deferred"]], ["edit2"])     # clashes with edit1: next release
+        # good2 and good3 both changed the generated media block: the resolver merged them
+        head = r["head"]
+        self.assertEqual(git(self.work, "show", f"{head}:VERSION"), "v0.5.0")
+        notes = git(self.work, "show", f"{head}:RELEASE_NOTES.md")
+        self.assertIn("5 build branches merged", notes)
+        self.assertIn("From the branch's release note: Adds the good2 event record", notes)
+        msg = git(self.work, "log", "-1", "--format=%B", head)
+        self.assertTrue(msg.startswith("Release v0.5.0"))
+        subjects = git(self.work, "log", "--first-parent", "--format=%s", f"{plan['base']}..{head}").splitlines()
+        self.assertIn("Merge remote-tracking branch 'origin/build/good1' into release-work", subjects)
+        aside = load(os.path.join(out, "set-aside.json"))
+        fixable = {e["name"] for e in aside["branches"] if e["fixable"]}
+        self.assertEqual(fixable, {"bad", "stale", "pairB", "site"})
+        self.assertIn("build/relfix", read(os.path.join(out, "fix-request.md")))
+
+        # push check: a fresh clone (like the push job) sees the bundle sit on main -> push
+        pushc = os.path.join(self.tmp, "pushc")
+        git(self.tmp, "clone", "-q", self.origin, pushc)
+        bundle = os.path.join(out, "release.bundle")
+        p = run(pushc, sys.executable, RELEASE, "verify", "--repo", pushc, "--bundle", bundle, "--base", plan["base"],
+                "--head", head, check=False, env=self.env)
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+        self.assertTrue(p.stdout.startswith("push:"), p.stdout)
+        # main moves -> restart; third time -> refuse
+        git(self.seed, "checkout", "-q", "main")
+        write(self.seed, "data/events/2000/z.yaml", "id: evt-z\n")
+        git(self.seed, "add", "-A")
+        git(self.seed, "commit", "-q", "-m", "someone else")
+        git(self.seed, "push", "-q", "origin", "main")
+        p = run(pushc, sys.executable, RELEASE, "verify", "--repo", pushc, "--bundle", bundle, "--base", plan["base"],
+                "--head", head, check=False, env=self.env)
+        self.assertTrue(p.stdout.startswith("restart:"), p.stdout)
+        p = run(pushc, sys.executable, RELEASE, "verify", "--repo", pushc, "--bundle", bundle, "--base", plan["base"],
+                "--head", head, "--attempt", "3", check=False, env=self.env)
+        self.assertEqual(p.returncode, 1)
+        self.assertTrue(p.stdout.startswith("refuse:"), p.stdout)
+
+    def test_previous_aside_not_retried(self):
+        prev = os.path.join(self.out, "prev.json")
+        tip = git(self.work, "rev-parse", "refs/remotes/origin/build/bad") or git(self.seed, "rev-parse", "b-bad")
+        dump({"branches": [{"name": "bad", "tip": tip, "code": "validate_failed", "reason": "x"},
+                                {"name": "pairB", "tip": "0" * 40, "code": "validate_failed", "reason": "old tip"}]},
+                  open(prev, "w", encoding="utf-8"))
+        plan_path = os.path.join(self.out, "plan2.json")
+        self.rel("plan", "--repo", self.work, "--out", plan_path, "--mode", "dry", "--fetch", "--previous", prev,
+                 "--now", "2026-12-23T22:00:00Z")
+        plan = load(plan_path)
+        ready = [r["name"] for r in plan["ready"]]
+        self.assertNotIn("bad", ready)
+        self.assertIn("pairB", ready)
+        self.assertEqual([e["name"] for e in plan["still_aside"]], ["bad"])
+
+    def test_switched_off_plans_nothing(self):
+        plan_path = os.path.join(self.out, "plan3.json")
+        p = run(self.work, sys.executable, RELEASE, "plan", "--repo", self.work, "--out", plan_path, "--event",
+                "schedule", "--now", "2026-12-23T22:00:00Z", check=False, env={**self.env, "AUTO_RELEASE": "off"})
+        self.assertEqual(p.returncode, 0, p.stderr)
+        plan = load(plan_path)
+        self.assertEqual((plan["mode"], plan["go"], plan["groups"]), ("off", False, []))
+
+
+if __name__ == "__main__":
+    unittest.main()

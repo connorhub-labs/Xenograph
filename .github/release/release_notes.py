@@ -2,7 +2,7 @@
 """Release text for the auto-release (release.py): VERSION bump, RELEASE_NOTES.md, README worked events, citation check.
 No model. Usage: python -P release_notes.py <spec.json>
 spec: {"repo": path, "msg": commit message file, "report": report file, "branches": [{"name","pre","post","tip"}],
-       "jobs": optional folder of build job results (<nnnn>-xeno-<name>/result.md), "trailer": optional last line}
+       "jobs": optional folder of build results (<nnnn>-xeno-<name>/result.md), "trailer": optional last line}
 Everything claimed comes from the merged changes and the branch commits. A branch can carry its own one-paragraph
 summary in a commit message body, as a paragraph starting "Release-Note:"; without "jobs" that is the summary used."""
 import glob, json, os, re, subprocess, sys
@@ -66,7 +66,7 @@ def commit_note(b):
 
 
 def result_summary(name, b):
-    """The summary in the build job's result.md: a 'Summary' section, else the opening before the first section.
+    """The summary in the build's result.md: a 'Summary' section, else the opening before the first section.
     Lines about commits or checks are left out; nothing is taken from deeper in the file.
     Without a results folder, the branch's own Release-Note paragraph (commit_note)."""
     if not spec.get("jobs"):
