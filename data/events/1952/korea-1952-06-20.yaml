@@ -1,0 +1,292 @@
+id: evt-korea-1952-06-20
+record_type: event
+event_kind: encounter
+record_status: complete
+title: West-central Korea, 20 June 1952 (four of five Marine fighter pilots watch an oval object orbit their target
+  area)
+category: uap
+period:
+  start: '1952-06-20'
+  end: '1952-06-20'
+description: 'At 1503 on 20 June 1952 four of a flight of five Marine F4U-4B pilots on a close air support mission
+  over the CT grid area of west-central Korea saw one white or silver oval or round object about 4,000 ft below
+  them. It made a left-hand orbit (630 degrees in the report text, 360 in one pilot''s statement) and left eastward
+  toward friendly lines faster than a diving pilot could follow. The Far East Air Forces report is dated 16 July
+  1952 with the margin note "Unk", and Blue Book lists the case as unidentified. The flight leader was declared
+  killed in action the next day; later web pages link the two, while the one casualty source located says only that
+  he was lost on a bombing mission. The record is thin: it rests on one case file, with no contemporary press, skeptic
+  discussion or fifth-pilot account found.'
+members:
+  reports:
+    - bluebook-1952-06-20-korea
+  documents:
+    - doc-bb-1952-06-20-korea-file-1313
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-10
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-berliner-bluebook-unknowns-list
+    - doc-haines-1990-advanced-aerial-devices-ch3
+    - doc-thinkaboutitdocs-korea-marine-corsair-ufo-1952
+    - doc-nicap-1952-chronology-korea-entry
+    - doc-boss-bobbie-bluebook-case-1313
+    - doc-feschino-2007-shoot-them-down
+    - doc-dpaa-korea-accounting-vmf212-2021
+  analyses:
+    - ana-bluebook-1952-06-20-korea-af-evaluation
+    - ana-feaf-1952-07-16-korea-liaison-comment
+    - ana-hynek-daylight-disc-class-korea-1952-06-20
+    - ana-boss-feschino-korea-1952-06-20-leader-death-link
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+region: West-central Korea (CT grid area)
+write_up: docs/events/korea-1952-06-20.md
+case_types:
+  - aircrew
+duration:
+  as_written: 1503 to 1504
+  source: bluebook-1952-06-20-korea
+witnesses_summary:
+  - count: 4
+    role: pilot
+    note: Four of a flight of five Marine fighter pilots; the fifth pilot's account is not in the pages read.
+    source: bluebook-1952-06-20-korea
+objects_summary:
+  source: bluebook-1952-06-20-korea
+  text: One white or silver oval or round object, 3 to 20 ft across by the pilots' estimates, left-hand orbit over
+    the target area then away east.
+timeline:
+  - start: '1952'
+    when: 1952, date not stated
+    what: Blue Book's case listing evaluates the case as unidentified, file 1313; the evaluation date was not read.
+    records:
+      - ana-bluebook-1952-06-20-korea-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - start: '1952-06-20'
+    when: 20 June 1952
+    what: A web page by an artist says the flight leader wrote home that day; not found elsewhere.
+    sources:
+      - ref: doc-boss-bobbie-bluebook-case-1313
+        strength: secondary_only
+  - start: 1952-06-20T15:03+09:00
+    when: 20 June 1952, 1503 (zone letter I)
+    what: Four of five Marine F4U-4B pilots on a close air support flight from K-6 see one white or silver oval
+      object about 4,000 ft below; it orbits left over the target area and heads east; out of sight at 1504.
+    records:
+      - bluebook-1952-06-20-korea
+    sources:
+      - &id001
+        ref: doc-bb-1952-06-20-korea-file-1313
+        strength: verified_primary
+  - start: '1952-06-21'
+    when: 21 June 1952
+    what: The flight leader is declared killed in action, as the FEAF comment states; a casualty list known from
+      snippets gives a low-level dive on a bombing mission.
+    sources:
+      - *id001
+      - ref: doc-dpaa-korea-accounting-vmf212-2021
+        strength: located
+  - start: '1952-07-16'
+    when: 16 July 1952
+    what: Part I of Air Intelligence Information Report IR-30-52 is dated; evaluation B-2, handwritten "Unk"; the
+      FEAF liaison comment notes balloons traced in the neighbouring DT grid.
+    records:
+      - ana-feaf-1952-07-16-korea-liaison-comment
+    sources:
+      - *id001
+  - start: '1990'
+    when: 1990 (year as usually dated)
+    what: Haines prints the case in a chapter on Korean War pilot reports (pp. 48-50), giving a 360-degree orbit
+      and departure east.
+    sources:
+      - ref: doc-haines-1990-advanced-aerial-devices-ch3
+        strength: verified_ocr_or_transcription
+  - start: '2007'
+    when: '2007'
+    what: Feschino's book on the 1952 sightings, which the Boss page cites for this case, is published; not read.
+    sources:
+      - ref: doc-feschino-2007-shoot-them-down
+        strength: secondary_only
+  - start: '2015'
+    when: '2015'
+    what: A published list of Blue Book unknowns includes the case.
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+  - start: '2026-10-31'
+    when: 31 October 2026
+    what: A transcription site posts the report with the class "Daylight Disc" attributed to Hynek.
+    records:
+      - ana-hynek-daylight-disc-class-korea-1952-06-20
+    sources:
+      - ref: doc-thinkaboutitdocs-korea-marine-corsair-ufo-1952
+        strength: secondary_only
+conflicts:
+  - id: cf-orbit
+    record: bluebook-1952-06-20-korea
+    field: features.motion
+    description: The turn is given as 630 degrees by the report text and the flight leader, 360 by one pilot and
+      by Haines, and as two circles by a web page.
+    status: open
+    candidates:
+      - value: 630 degrees (report text, flight leader) (pp. 2, 4)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+      - value: 360 degrees to the left (one pilot) (p. 6)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+      - value: 360-degree orbit (Haines pp. 48-50)
+        refs:
+          - doc-haines-1990-advanced-aerial-devices-ch3
+      - value: circled twice (Boss page)
+        refs:
+          - doc-boss-bobbie-bluebook-case-1313
+  - id: cf-size
+    record: bluebook-1952-06-20-korea
+    field: features.size
+    description: The pilots' size estimates differ.
+    status: open
+    candidates:
+      - value: 10 to 20 ft (report text, flight leader) (pp. 2, 4)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+      - value: 6 to 12 ft (second pilot) (p. 5)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+      - value: 3 to 5 ft (third pilot) (p. 6)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+  - id: cf-grid
+    record: bluebook-1952-06-20-korea
+    field: location
+    description: The grid reference is printed differently.
+    status: open
+    candidates:
+      - value: CT 091129 (file pp. 2-3)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+      - value: CT 0909 (Haines)
+        refs:
+          - doc-haines-1990-advanced-aerial-devices-ch3
+      - value: CT 0911/29 (transcription header)
+        refs:
+          - doc-thinkaboutitdocs-korea-marine-corsair-ufo-1952
+  - id: cf-time
+    record: bluebook-1952-06-20-korea
+    field: observed.start
+    description: The time differs by a few minutes.
+    status: open
+    candidates:
+      - value: 1503 (file pp. 2, 4)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+      - value: 1505 Korean time (Haines)
+        refs:
+          - doc-haines-1990-advanced-aerial-devices-ch3
+      - value: 3:03 p.m. (NICAP chronology)
+        refs:
+          - doc-nicap-1952-chronology-korea-entry
+  - id: cf-flight-altitude
+    record: bluebook-1952-06-20-korea
+    field: features.altitude
+    description: The flight's own altitude differs.
+    status: open
+    candidates:
+      - value: about 5,500 ft (file p. 2)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+      - value: about 5,300 ft at about 180 knots (Haines)
+        refs:
+          - doc-haines-1990-advanced-aerial-devices-ch3
+  - id: cf-place
+    record: bluebook-1952-06-20-korea
+    field: location
+    description: The sources place the encounter differently.
+    status: open
+    candidates:
+      - value: CT grid area, west-central Korea (file)
+        refs:
+          - doc-bb-1952-06-20-korea-file-1313
+      - value: over North Korea (Boss page)
+        refs:
+          - doc-boss-bobbie-bluebook-case-1313
+open_questions:
+  - id: oq-korea52-fifth
+    question: What did the fifth pilot report? Page 7 of the file was seen only as a thumbnail.
+    records:
+      - bluebook-1952-06-20-korea
+    next_sources:
+      - doc-bb-1952-06-20-korea-file-1313
+  - id: oq-korea52-press
+    question: Did Stars and Stripes, Marine publications or US newspapers report the flight in June-July 1952? None
+      has been found.
+    records:
+      - bluebook-1952-06-20-korea
+  - id: oq-korea52-evaluator
+    question: Who at Blue Book evaluated the case as unidentified, and when? The record card was not found.
+    records:
+      - bluebook-1952-06-20-korea
+  - id: oq-korea52-death
+    question: Does any official source connect the flight leader's death on 21 June to the sighting? Only web pages
+      do; the casualty record located does not mention it.
+    records:
+      - bluebook-1952-06-20-korea
+  - id: oq-korea52-departure
+    question: Did the object leave east at about 1,000 mph as the file says? An earlier snippet of a NICAP chronology
+      said south-west at over 500 knots, but the entry as fetched does not say so.
+    records:
+      - bluebook-1952-06-20-korea
+claims_ledger:
+  - claim: Four of five Marine pilots saw one oval object orbit the target area.
+    refs:
+      - doc-bb-1952-06-20-korea-file-1313
+    status_as_written: Part II of the AIIR gives reliability A-1; FEAF evaluation B-2, "Unk".
+  - claim: The flight leader's death the next day is connected to the sighting.
+    refs:
+      - doc-boss-bobbie-bluebook-case-1313
+    status_as_written: Called "mysterious" on an artist's web page; no official source links them.
+  - claim: Blue Book evaluated the case as unidentified.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: Index entry in the case listing, without reasons.
+narrative_drift:
+  - topic: Orbit
+    earliest: '16 Jul 1952 file: 630-degree left-hand orbit (one pilot 360)'
+    later: 'Haines: 360-degree orbit; Boss page: circled the Corsairs twice'
+    refs:
+      - doc-bb-1952-06-20-korea-file-1313
+      - doc-haines-1990-advanced-aerial-devices-ch3
+      - doc-boss-bobbie-bluebook-case-1313
+  - topic: Place
+    earliest: '1952 file: CT grid area, west-central Korea'
+    later: 'Boss page: over North Korea'
+    refs:
+      - doc-bb-1952-06-20-korea-file-1313
+      - doc-boss-bobbie-bluebook-case-1313
+  - topic: Leader's death
+    earliest: '16 Jul 1952 FEAF comment: declared killed in action on 21 June, stated only as a fact'
+    later: 'Boss page: the next-day death called mysterious and set beside the start of the air wars'
+    refs:
+      - doc-bb-1952-06-20-korea-file-1313
+      - doc-boss-bobbie-bluebook-case-1313
+  - topic: Time
+    earliest: '1952 file: 1503'
+    later: NICAP chronology 3:03 p.m.; Haines 1505
+    refs:
+      - doc-bb-1952-06-20-korea-file-1313
+      - doc-nicap-1952-chronology-korea-entry
+      - doc-haines-1990-advanced-aerial-devices-ch3
+explanation_families:
+  - id: not_identified
+    label: Blue Book listing as unidentified
+  - id: balloon_context
+    label: FEAF comment on enemy balloons in a neighbouring grid
+  - id: classification
+    label: Morphological class (Daylight Disc)
+  - id: later_linkage
+    label: Later web linkage to the flight leader's death
