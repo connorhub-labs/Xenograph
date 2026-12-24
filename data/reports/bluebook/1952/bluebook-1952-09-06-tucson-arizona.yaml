@@ -37,15 +37,30 @@ observed:
     verification: verified
     note: The card gives 2355 Z, which agrees with 1655 Mountain Standard Time.
   duration:
-    as_written: about two and one half minutes
-    value: about 2.5 min
-    precision: approx
-    status: known
-    origin: source_text
-    ref: doc-bb-1952-09-06-tucson-arizona-file-2048
-    pages: scans n0, n11, n35-n36
-    verification: verified
-    note: The card says 1.5 minutes; the worksheet and the report say 2 1/2 minutes.
+    as_written: "1.5 min (record card); about 2 1/2 minutes (worksheet and report)"
+    status: "conflicting"
+    origin: "source_text"
+    ref: "doc-bb-1952-09-06-tucson-arizona-file-2048"
+    pages: "scans n0, n11, n35-n36"
+    verification: "verified"
+    note: "NICAP's chronology repeats the card's 1.5 minutes."
+    candidates:
+      - value: "1.5 min"
+        as_written: "1.5 min"
+        origin: "source_text"
+        ref: "doc-bb-1952-09-06-tucson-arizona-file-2048"
+        pages: "scan n0 (record card)"
+        verification: "verified"
+      - value: "about 2.5 min"
+        as_written: "about two and one half minutes"
+        origin: "source_text"
+        ref: "doc-bb-1952-09-06-tucson-arizona-file-2048"
+        pages: "scans n11, n35-n36"
+        verification: "verified"
+      - value: "1.5 min"
+        as_written: "1.5 minutes"
+        origin: "secondary"
+        ref: "doc-nicap-1952ad-casebook-aug-dec-tucson"
 location:
   as_written: Tucson, Arizona
   status: known
