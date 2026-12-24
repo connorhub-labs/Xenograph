@@ -35,7 +35,7 @@ One observation by one witness on 7 May 1966 (`bluebook-1966-05-07-goodfellow-af
 
 - `doc-bb-1966-05-07-goodfellow-file-10535` (verified): record card, Foreign Technology Division letter of 22 August 1966, base message of 8 May 1966 and the questionnaire. Pages 9-10 were seen only as thumbnails.
 - `doc-usaf-bb-case-listing-1966-1969` (pages checked), `doc-nara-1976-t1206-roll-1-index` and `doc-nara-t1206-roll-62`: list and microfilm locations.
-- `doc-nicap-bluebook-unsolved-list`, `doc-nicap-ufo-casebook-1966-goodfellow-entry`, `doc-nicap-1966-chronology-goodfellow-entry` (credits Don Berliner, `person:don-berliner`), `doc-patrickgross-bluebook-unexplained-1966` and `doc-patrickgross-2015-bluebook-unknowns-list`: UFO-research lists, read second-hand; page dates unknown.
+- `doc-nicap-bluebook-unsolved-list-goodfellow-entry`, `doc-nicap-ufo-casebook-1966-goodfellow-entry`, `doc-nicap-1966-chronology-goodfellow-entry` (credits Don Berliner, `person:don-berliner`), `doc-patrickgross-bluebook-unexplained-1966` and `doc-patrickgross-2015-bluebook-unknowns-list`: UFO-research lists, read second-hand; page dates unknown.
 - `doc-sast-1966-05-08-goodfellow-lead` and `doc-berliner-notes-bluebook-names`: leads not located.
 
 Other Goodfellow entries of 1966 (27 April, 15 June) exist in Blue Book lists. No source links them to this case and they are not members.

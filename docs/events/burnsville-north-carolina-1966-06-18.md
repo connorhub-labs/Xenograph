@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-One report, `bluebook-1966-06-18-burnsville-north-carolina`, from the Blue Book case file `doc-bb-1966-06-18-burnsville-file-10663` (15 page images, NARA T1206 roll 63, read; verification: verified). The same case appears in `doc-usaf-bb-case-listing-1966-1969`, `doc-nara-1976-t1206-roll-1-index` and `doc-patrickgross-2015-bluebook-unknowns-list`. Later summaries: `doc-nicap-1966-ufo-casebook-burnsville` and `doc-patrickgross-bluebook-unknowns-1966-page` (both read, summary lines only, no page numbers), `doc-nicap-1966-chronology-burnsville-entries` (read in part by an earlier pass, not rechecked, located) and `doc-thinkaboutitdocs-1966-06-june-ufo-alien-sightings` (repeats the chronology, located).
+One report, `bluebook-1966-06-18-burnsville-north-carolina`, from the Blue Book case file `doc-bb-1966-06-18-burnsville-file-10663` (15 page images, NARA T1206 roll 63, read; verification: verified). The same case appears in `doc-usaf-bb-case-listing-1966-1969`, `doc-nara-1976-t1206-roll-1-index` and `doc-patrickgross-2015-bluebook-unknowns-list`. Later summaries: `doc-nicap-1966-ufo-casebook-burnsville` and `doc-patrickgross-bluebook-unknowns-1966-burnsville-entry` (both read, summary lines only, no page numbers), `doc-nicap-1966-chronology-burnsville-entries` (read in part by an earlier pass, not rechecked, located) and `doc-thinkaboutitdocs-1966-06-june-ufo-alien-sightings` (repeats the chronology, located).
 
 ## 2. What was reported
 

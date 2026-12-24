@@ -10,7 +10,7 @@ Reports say what was reported. The Air Force officers' conclusions and Blue Book
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 13 | 4 verified_ocr, 4 located, 3 secondary_only, 2 verified |
+| Documents | 13 | 5 verified_ocr, 3 verified, 3 secondary_only, 2 located |
 | People | 4 | 1 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 4 | 2 different authors |
 | Links | 0 |  |
