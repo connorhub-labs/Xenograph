@@ -7,7 +7,7 @@ The Department of War's continuing publication of UAP files from several agencie
 |---|---|---|
 | Releases | 9 | 602 files in the publisher's counts |
 | Documents | 640 | 423 located, 131 verified, 86 verified_ocr |
-| Events | 180 | 18 stubs, 162 compiled |
+| Events | 180 | 15 stubs, 165 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 4 | 4 open |
