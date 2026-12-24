@@ -3,7 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 22 September 1953 at Hayward, California'
 about:
-- bluebook-1953-09-22-hayward-california
+  - bluebook-1953-09-22-hayward-california
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -13,90 +13,42 @@ date:
 method: Blue Book's evaluation as written in its typed case listing and on the project record card in the case file (conclusion
   block and the reasons typed under it).
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-bb-1953-09-22-hayward-file-2718
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-bb-1953-09-22-hayward-file-2718
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 94, September 1953 list, entry 19
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 94, September 1953 list, entry 19
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: The record card enters the conclusion "UNIDENTIFIED".
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1
+  - claim: The record card enters the conclusion "UNIDENTIFIED".
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-bb-1953-09-22-hayward-file-2718
+        pages: p. 1
+        verification: verified
+    bearing: supports
     verification: verified
-  bearing: supports
-  verification: verified
-- claim: The card's reasons (partly legible) say that no known military planes were in the area and no balloons were in the
-    area.
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1, p. 5
+  - claim: The card's reasons (partly legible) say that no known military planes were in the area and no balloons were in
+      the area.
+    evidence:
+      - ref: doc-bb-1953-09-22-hayward-file-2718
+        pages: p. 1, p. 5
+        verification: verified
+    bearing: supports
     verification: verified
-  bearing: supports
-  verification: verified
-- claim: The card's reasons (partly legible) say the object's manoeuvres were similar to those of a balloon, and mention a
-    possible Moby Dick balloon, the sentence being only partly readable.
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1
+  - claim: The card's reasons (partly legible) say the object's manoeuvres were similar to those of a balloon, and mention
+      a possible Moby Dick balloon, the sentence being only partly readable.
+    evidence:
+      - ref: doc-bb-1953-09-22-hayward-file-2718
+        pages: p. 1
+        verification: verified
+    bearing: complicates
     verification: verified
-  bearing: complicates
-  verification: verified
-- claim: The record card enters the conclusion "UNIDENTIFIED".
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1
-    verification: verified
-  bearing: supports
-  verification: verified
-- claim: The card's reasons (partly legible) say that no known military planes were in the area and no balloons were in the
-    area.
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1, p. 5
-    verification: verified
-  bearing: supports
-  verification: verified
-- claim: The card's reasons (partly legible) say the object's manoeuvres were similar to those of a balloon, and mention a
-    possible Moby Dick balloon, the sentence being only partly readable.
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1
-    verification: verified
-  bearing: complicates
-  verification: verified
-- claim: The record card enters the conclusion "UNIDENTIFIED".
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1
-    verification: verified
-  bearing: supports
-  verification: verified
-- claim: The card's reasons (partly legible) say that no known military planes were in the area and no balloons were in the
-    area.
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1, p. 5
-    verification: verified
-  bearing: supports
-  verification: verified
-- claim: The card's reasons (partly legible) say the object's manoeuvres were similar to those of a balloon, and mention a
-    possible Moby Dick balloon, the sentence being only partly readable.
-  evidence:
-  - ref: doc-bb-1953-09-22-hayward-file-2718
-    pages: p. 1
-    verification: verified
-  bearing: complicates
-  verification: verified
 limitations: 'The card is a faint copy: the reasons under the conclusion can be read only in part, and the words after "possible"
   cannot be read with certainty.'
 verification: verified
@@ -105,4 +57,5 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
-  updated: '2026-12-22'
+  updated: '2026-12-24'
+family: unidentified_after_review
