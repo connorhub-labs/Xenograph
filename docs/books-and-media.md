@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 124 | 350 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 147 | 129 | 53 | 202 | **539** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -111,6 +111,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *The UFO Experience: A Scientific Inquiry* (`doc-hynek-1972-ufo-experience`) | J. Allen Hynek | 1972 | Pages or parts checked | [Arrey, New Mexico, 24 April 1949: whitish ellipsoid tracked from a balloon site](events/arrey-new-mexico-1949-04-24.md); [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Dexter-Hillsdale, Michigan](events/dexter-hillsdale-1966.md); [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Minneapolis, Minnesota, 15 October 1953](events/minneapolis-minnesota-1953-10-15.md); [Redlands, California, 4 February 1968](events/redlands-california-1968-02-04.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *Aliens From Space* (`doc-keyhoe-1973-aliens-from-space`) | Donald E. Keyhoe | 1973 | Not located | [Odessa, Washington, 10 December 1952](events/odessa-washington-1952-12-10.md); [Crescent reports in southern Russia, 17 July 1967](events/south-russia-crescent-1967-07-17.md) |  |
 | *Beyond Earth: Man's Contact with UFOs* (`doc-blum-1974-beyond-earth`) | Ralph Blum, with Judy Blum | 1974 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
+| *Don Berliner's 1974 compilation of Blue Book unexplained cases (La Veta entry, as cited by NICAP and Patrick Gross)* (`doc-berliner-1974-ufo-reports-compilation-laveta-entry`) | Don Berliner | 1974 | Not located | La Veta, Colorado, 25 November 1955: a greenish-blue dirigible-shaped object seen for about five seconds by a state senator (`evt-laveta-colorado-1955-11-25`) |  |
 | *Philip J. Klass, UFOs Explained (Random House, 1974)* (`doc-klass-1974-ufos-explained`) | Philip Klass | 1974 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Great Falls, Montana film (Mariana)](events/montana-film-1950.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md); [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md); [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md); [Daytime formation report by airline crews and an FAA controller near St. Louis, and an Iowa fireball, 5 June 1969](events/st-louis-fireball-1969-06-05.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *Philip J. Klass, UFOs Explained (Random House, 1974), discussion of the Lakenheath-Bentwaters case, pp. 214-215* (`doc-klass-1974-ufos-explained-lakenheath-pages`) | Philip Klass | 1974 | Known second-hand | [Lakenheath and Bentwaters, England, radar and visual reports, 13-14 August 1956](events/lakenheath-bentwaters-1956.md) |  |
 | *UFOs, Past, Present and Future* (`doc-emenegger-1974-ufos-past-present-future`) | Robert Emenegger | 1974 | Known second-hand | [Skylab crew observations, 1973](events/skylab-1973.md) |  |
