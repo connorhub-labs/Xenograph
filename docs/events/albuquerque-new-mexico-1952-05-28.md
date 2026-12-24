@@ -10,7 +10,7 @@ On the afternoon of 28 May 1952, between about 1:45 and 2:40 p.m. MST, two Albuq
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 11 | 5 located, 2 verified_ocr, 2 known_unlocated, 1 verified, 1 secondary_only |
+| Documents | 11 | 4 located, 2 verified, 2 verified_ocr, 2 known_unlocated, 1 secondary_only |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

@@ -10,7 +10,7 @@ At about 2030 local time on 24 August 1954 a farmer near Egilsstadir in north-ea
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 7 | 2 verified_ocr, 2 located, 2 secondary_only, 1 verified |
+| Documents | 7 | 2 verified, 2 verified_ocr, 2 secondary_only, 1 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |

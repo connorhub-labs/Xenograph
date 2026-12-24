@@ -8,7 +8,7 @@ At about 8:30 p.m. on 17 April 1952 two private men at Longmeadow, Massachusetts
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 10 | 3 secondary_only, 2 verified_ocr, 2 located, 2 known_unlocated, 1 verified |
+| Documents | 10 | 3 secondary_only, 2 verified, 2 verified_ocr, 2 known_unlocated, 1 located |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
