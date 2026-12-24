@@ -1,25 +1,260 @@
 id: evt-white-sands-saucer-press-leak-1949-08
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: White Sands, New Mexico, press stories of flying saucers and the Air Force inquiry, August 1949
 category: uap
 period:
-  start:
-    as_written: August 1949
-    value: 1949-08
-    precision: month
-    status: known
-    origin: secondary
-    ref: doc-iur-1995-winter-v20n5-randle-moore
-description: 'Randle (International UFO Reporter 20(5), Winter 1995) describes a Los Angeles Times article of 30 August 1949
-  datelined White Sands, quoting an unnamed officer on saucer sightings, and an Air Force Office of Special Investigations
-  and FBI inquiry into who leaked it; Moore''s April sighting at Arrey was mentioned. Not compiled: the articles and the inquiry
-  file were not read.'
+  start: '1949-08-01'
+  end: '1949-08-31'
+description: "In late August 1949 the Los Angeles Times (Marvin Miles, 30 August) and other papers reported that service personnel at White Sands Proving Ground had seen unidentified objects, quoting unnamed officers: a theodolite figure for an egg-shaped object, about five reports in six months, and an object near a V-2 firing on 26 August. Air Force Office of Special Investigations agents (and, per Randle, the FBI) then questioned reporters and officers, mainly about disclosure; Cmdr. McLaughlin and Capt. Gorry denied the details reported. The Air Force and Brig. Gen. Blackmore are said to have denied the stories on 31 August. Randle (1995) thinks the stories came from officers' remarks and that a 26 August sighting is not documented. The sources are thin: one article read in full (Randle), web summaries, and leads; neither the Miles article nor the OSI report was read."
 referenced_by:
 - evt-arrey-new-mexico-1949-04-24
 - doc-iur-1995-winter-v20n5-randle-moore
-members: {}
+region: White Sands Proving Ground, New Mexico
+write_up: docs/events/white-sands-saucer-press-leak-1949-08.md
+members:
+  reports:
+  - rpt-1949-08-26-white-sands-v2-firing-objects
+  - rpt-1949-08-white-sands-theodolite-egg-shaped
+  - rpt-1949-06-14-white-sands-v2-tracking-technician
+  - rpt-1949-08-white-sands-two-objects-chase-rocket
+  analyses:
+  - ana-randle-1995-white-sands-leak-from-officers-remarks
+  - ana-afosi-1949-white-sands-leak-inquiry
+  - ana-usaf-1949-08-31-white-sands-denials
+  documents:
+  - doc-iur-1995-winter-v20n5-randle-moore
+  - doc-latimes-1949-08-30-miles-us-officers-see-flying-saucers
+  - doc-saturdaynightuforia-aztec-story-part-3
+  - doc-randle-blog-2009-01-lies-and-moore-lies
+  - doc-osi-17th-district-1949-alleged-sighting-white-sands
+  - doc-theufochronicles-2009-03-officer-stated-ufos-chased-test
+  - doc-farmington-daily-times-1949-08-31-blackmore-denial
+  - doc-twin-falls-times-news-1949-08-31-air-force-denial
+  - doc-el-paso-papers-1949-08-white-sands-saucers
+  - doc-kfwb-1949-08-clete-roberts-white-sands-broadcast
+  - doc-long-beach-press-telegram-1950-02-23-mclaughlin
+  - doc-moore-1949-arrey-report
+  - doc-keyhoe-1950-flying-saucers-are-real
+  people:
+  - person:mclaughlin-navy-white-sands
+  - person:charles-moore
+  - person:marvin-miles
+  - person:clete-roberts
+  - person:william-a-gorry
+  - person:john-f-frampton
+  - person:james-b-shiley
+  - person:phillip-g-blackmore
+  - person:kevin-randle
+  - group:white-sands-1949-08-officers-quoted-by-miles
+objects_summary:
+  text: Unnamed objects said to be seen at White Sands, in one account egg-shaped and 35 to 40 miles up by a theodolite figure, in another two small objects flanking a V-2; all second-hand.
+  source: doc-iur-1995-winter-v20n5-randle-moore
+explanation_families:
+- id: press_from_officer_remarks
+  label: Press stories built on officers' remarks
+- id: objects_at_missile_tests
+  label: Objects reported at missile tests
+timeline:
+  - start: "1949-04-24"
+    when: "24 Apr 1949"
+    what: "Moore and a Navy balloon crew see an object near Arrey (see the Arrey event); Randle suggests this report was the original stimulus for the August article and inquiry."
+    records:
+    - evt-arrey-new-mexico-1949-04-24
+    sources:
+    - ref: doc-iur-1995-winter-v20n5-randle-moore
+      strength: verified_ocr_or_transcription
+  - start: "1949-06-14T15:35"
+    when: "14 Jun 1949, 3:35 p.m."
+    what: "An enlisted technician at White Sands reports an object while tracking a V-2 (from a web summary of the Miles article). A separate incident from 26 August."
+    records:
+    - rpt-1949-06-14-white-sands-v2-tracking-technician
+    - group:white-sands-1949-08-officers-quoted-by-miles
+    sources:
+    - ref: doc-saturdaynightuforia-aztec-story-part-3
+      strength: secondary_only
+  - start: "1949-08-26"
+    when: "26 Aug 1949"
+    what: "A sighting is said to be reported by an officer, during or just before a V-2 firing watched by press; Randle finds no case for it in Blue Book."
+    records:
+    - rpt-1949-08-26-white-sands-v2-firing-objects
+    sources:
+    - ref: doc-iur-1995-winter-v20n5-randle-moore
+      strength: verified_ocr_or_transcription
+  - start: "1949-08-29"
+    when: "29 Aug 1949"
+    what: "Marvin Miles's article is datelined White Sands (date per a web summary; the headline there differs from Randle's)."
+    records:
+    - doc-latimes-1949-08-30-miles-us-officers-see-flying-saucers
+    - doc-saturdaynightuforia-aztec-story-part-3
+    sources:
+    - ref: doc-saturdaynightuforia-aztec-story-part-3
+      strength: secondary_only
+  - start: "1949-08-30"
+    when: "30 Aug 1949"
+    what: "Los Angeles Times prints Miles's article: service personnel at White Sands have seen \"mysterious flying objects\"; an officer's theodolite figure for an egg-shaped object; about five reports in six months."
+    records:
+    - doc-latimes-1949-08-30-miles-us-officers-see-flying-saucers
+    - rpt-1949-08-white-sands-theodolite-egg-shaped
+    - rpt-1949-08-white-sands-two-objects-chase-rocket
+    sources:
+    - ref: doc-iur-1995-winter-v20n5-randle-moore
+      strength: verified_ocr_or_transcription
+  - start: "1949-08-30"
+    when: "late Aug 1949"
+    what: "El Paso papers and a KFWB (Los Angeles) broadcast by Clete Roberts carry similar stories."
+    records:
+    - doc-el-paso-papers-1949-08-white-sands-saucers
+    - doc-kfwb-1949-08-clete-roberts-white-sands-broadcast
+    sources:
+    - ref: doc-iur-1995-winter-v20n5-randle-moore
+      strength: verified_ocr_or_transcription
+  - start: "1949-08-31"
+    when: "31 Aug 1949"
+    what: "Brig. Gen. Blackmore and the Air Force in Washington deny the stories (web summary citing two papers; not read)."
+    records:
+    - doc-farmington-daily-times-1949-08-31-blackmore-denial
+    - doc-twin-falls-times-news-1949-08-31-air-force-denial
+    - ana-usaf-1949-08-31-white-sands-denials
+    sources:
+    - ref: doc-saturdaynightuforia-aztec-story-part-3
+      strength: secondary_only
+  - start: "1949-09"
+    when: "Aug-Oct 1949"
+    what: "OSI agents of District 17 (Kirtland), with Districts 18 and 12, interview reporters and officers, focusing on possible disclosure; Miles names Cmdr. McLaughlin as likely the officer he overheard; McLaughlin and Capt. Gorry deny the details. An OSI 17th District report dated 26 October (year unverified) is a lead."
+    records:
+    - ana-afosi-1949-white-sands-leak-inquiry
+    - doc-osi-17th-district-1949-alleged-sighting-white-sands
+    - person:mclaughlin-navy-white-sands
+    - person:william-a-gorry
+    - person:john-f-frampton
+    - person:james-b-shiley
+    - person:clete-roberts
+    sources:
+    - ref: doc-iur-1995-winter-v20n5-randle-moore
+      strength: verified_ocr_or_transcription
+  - start: "1950-02-23"
+    when: "23 Feb 1950"
+    what: "Long Beach Press-Telegram (UP) is cited for McLaughlin's later command of a destroyer (web summary; not read)."
+    records:
+    - doc-long-beach-press-telegram-1950-02-23-mclaughlin
+    sources:
+    - ref: doc-saturdaynightuforia-aztec-story-part-3
+      strength: secondary_only
+  - start: "1950-10-09"
+    when: "2-9 Oct 1950"
+    what: "A reader comment on a 2009 blog says McLaughlin was interviewed in Denver on 2 October and a Spot Intelligence Report of 9 October 1950 records his denial (second-hand)."
+    records:
+    - doc-randle-blog-2009-01-lies-and-moore-lies
+    sources:
+    - ref: doc-randle-blog-2009-01-lies-and-moore-lies
+      strength: secondary_only
+  - start: "1995-12"
+    when: "Winter 1995"
+    what: "Randle's article in IUR 20(5) describes the Miles article and the OSI inquiry."
+    records:
+    - doc-iur-1995-winter-v20n5-randle-moore
+    - ana-randle-1995-white-sands-leak-from-officers-remarks
+    sources:
+    - ref: doc-iur-1995-winter-v20n5-randle-moore
+      strength: verified_ocr_or_transcription
+  - start: "2009-03"
+    when: "2009"
+    what: "The UFO Chronicles posts scans of the Miles article; a blog comment cites the 1950 report."
+    records:
+    - doc-theufochronicles-2009-03-officer-stated-ufos-chased-test
+    - doc-randle-blog-2009-01-lies-and-moore-lies
+    sources:
+    - ref: doc-theufochronicles-2009-03-officer-stated-ufos-chased-test
+      strength: located
+conflicts:
+- id: cf-leak-title
+  record: doc-latimes-1949-08-30-miles-us-officers-see-flying-saucers
+  field: title
+  description: Headline of the Miles article.
+  status: open
+  candidates:
+  - value: '"U.S. Officers See Flying Saucers"'
+    refs:
+    - doc-iur-1995-winter-v20n5-randle-moore
+  - value: '"U.S. Officers Report Seeing Flying Disks" (datelined 29 Aug)'
+    refs:
+    - doc-saturdaynightuforia-aztec-story-part-3
+  next_step: "Lean: none. Next: read the scans at the UFO Chronicles page."
+- id: cf-leak-mclaughlin-name
+  record: person:mclaughlin-navy-white-sands
+  field: display
+  description: The first name of the Navy commander at White Sands.
+  status: open
+  candidates:
+  - value: Douglas C. (OSI report as quoted by Randle)
+    refs:
+    - doc-iur-1995-winter-v20n5-randle-moore
+  - value: Robert D. (web article)
+    refs:
+    - doc-saturdaynightuforia-aztec-story-part-3
+  - value: R. B. (other writers, per the person record)
+    refs:
+    - doc-justcause-1995-12-n46
+  next_step: "Lean: none. Next: read the OSI report and the 1950 True byline."
+open_questions:
+- id: oq-leak-26aug
+  question: Was there a sighting on 26 August 1949? Randle finds none in Blue Book and allows there may have been none.
+  records:
+  - rpt-1949-08-26-white-sands-v2-firing-objects
+- id: oq-leak-osi-report
+  question: What does the OSI 17th District report (26 October, year unverified) say, and was there an FBI document?
+  records:
+  - doc-osi-17th-district-1949-alleged-sighting-white-sands
+- id: oq-leak-arrey-stimulus
+  question: Was the Arrey report of 24 April the stimulus for the article? Randle suggests so; nothing read shows it.
+  records:
+  - evt-arrey-new-mexico-1949-04-24
+- id: oq-leak-miles-text
+  question: What does the Miles article itself say? It was not read.
+  records:
+  - doc-latimes-1949-08-30-miles-us-officers-see-flying-saucers
+- id: oq-leak-denials
+  question: What exactly did Blackmore and the Air Force deny on 31 August?
+  records:
+  - doc-farmington-daily-times-1949-08-31-blackmore-denial
+  - doc-twin-falls-times-news-1949-08-31-air-force-denial
+claims_ledger:
+- claim: Service personnel at White Sands saw unidentified objects in 1949.
+  refs:
+  - doc-iur-1995-winter-v20n5-randle-moore
+  status_as_written: Reported by Miles quoting unnamed officers; McLaughlin and Gorry denied the details; Blue Book holds no White Sands case beyond Arrey.
+- claim: The objects were of extraterrestrial origin.
+  refs:
+  - doc-iur-1995-winter-v20n5-randle-moore
+  status_as_written: One officer is said to believe so (per Randle's description of Miles); no analysis here endorses it.
+- claim: Objects from other planets were checking on missile tests.
+  refs:
+  - doc-iur-1995-winter-v20n5-randle-moore
+  status_as_written: Randle gives it as one interpretation, as McLaughlin allegedly told Roberts; second-hand.
+- claim: Moore leaked the stories.
+  refs:
+  - doc-iur-1995-winter-v20n5-randle-moore
+  status_as_written: Investigators found no evidence Moore spoke to reporters.
+narrative_drift:
+- topic: Headline of the Miles article
+  earliest: 'Miles, 29/30 Aug 1949 (headline not read)'
+  later: 'Randle 1995: "U.S. Officers See Flying Saucers"; web article: "U.S. Officers Report Seeing Flying Disks"'
+  refs:
+  - doc-iur-1995-winter-v20n5-randle-moore
+  - doc-saturdaynightuforia-aztec-story-part-3
+- topic: Source of the leak
+  earliest: 'Miles 1949: unnamed officers (as described)'
+  later: 'OSI 1949 (via Randle): McLaughlin strongly suggested; Randle 1995: offhand remarks of senior officers; 2009 blog comment: OSI also asked about a press agent offering photographs'
+  refs:
+  - doc-iur-1995-winter-v20n5-randle-moore
+  - doc-randle-blog-2009-01-lies-and-moore-lies
+- topic: Moore's name
+  earliest: 'OSI report (via Randle): Moore mentioned under a wrong initial'
+  later: 'Randle 1995: the Arrey report as possible original stimulus'
+  refs:
+  - doc-iur-1995-winter-v20n5-randle-moore
 record_meta:
-  created: '2026-12-16'
+  created: '2026-12-24'
   created_by: xenograph (claude)
