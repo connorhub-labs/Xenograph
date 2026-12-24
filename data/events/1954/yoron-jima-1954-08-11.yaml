@@ -28,6 +28,7 @@ members:
 record_meta:
   created: '2026-12-24'
   created_by: xenograph (claude)
+write_up: docs/events/yoron-jima-1954.md
 region: Off Yoron-Jima, Ryukyu Islands (27 02 05 N; longitude conflicting, see cf-longitude)
 duration:
   as_written: Unknown (record card)
@@ -135,14 +136,14 @@ conflicts:
   - id: cf-date
     record: bluebook-1954-08-11-pacific-ocean
     field: observed.start
-    description: The file and the case listing date the sighting 11 August (local). A NICAP ships list is reported to give 12 August 1954, 05:55 GMT, and NICAP's case page title says 11th, not 12th. The two are the same instant on different clocks, so this is a date convention difference.
+    description: The file and the case listing date the sighting 11 August (local). A NICAP sea-reports list is reported to give 12 August 1954, 05:55 GMT, and NICAP's case page title says 11th, not 12th. The two are the same instant on different clocks, so this is a date convention difference.
     status: open
     candidates:
       - value: 11 August 1954, 2055 local (file, listing)
         refs:
           - doc-bb-1954-08-11-pacific-ocean-file-3162
           - doc-usaf-bb-case-listing-1947-1958
-      - value: 12 August 1954, 05:55 GMT (NICAP ships list, snippet only)
+      - value: 12 August 1954, 05:55 GMT (NICAP sea-reports list, snippet only)
         refs:
           - doc-nicap-bb-ufo-reports-at-sea
       - value: Aug. 11 (not 12th) (NICAP case page title)
@@ -176,7 +177,7 @@ open_questions:
     next_sources:
       - doc-bb-1954-08-11-pacific-ocean-file-3162
   - id: oq-yoron54-headcount
-    question: A NICAP ships list is reported (snippet only) to give about 40 men for this case, against two observers in the file. Does the PDF say so, and is it the same case?
+    question: A NICAP sea-reports list is reported (snippet only) to give about 40 men for this case, against two observers in the file. Does the PDF say so, and is it the same case?
     records:
       - bluebook-1954-08-11-pacific-ocean
     next_sources:
@@ -225,7 +226,7 @@ claims_ledger:
 narrative_drift:
   - topic: Date
     earliest: '1954 file: 11 August 2055 local (card 12/0550Z)'
-    later: 'NICAP ships list (snippet): 12 August 05:55 GMT; NICAP case page (2012): "11th, not 12th"'
+    later: 'NICAP sea-reports list (snippet): 12 August 05:55 GMT; NICAP case page (2012): "11th, not 12th"'
     refs:
       - doc-bb-1954-08-11-pacific-ocean-file-3162
       - doc-nicap-bb-ufo-reports-at-sea
@@ -238,7 +239,7 @@ narrative_drift:
       - doc-gross-ufologie-drangier54
   - topic: Number of observers
     earliest: '1954 file: two'
-    later: 'NICAP ships list (snippet, unconfirmed): about 40 men'
+    later: 'NICAP sea-reports list (snippet, unconfirmed): about 40 men'
     refs:
       - doc-bb-1954-08-11-pacific-ocean-file-3162
       - doc-nicap-bb-ufo-reports-at-sea
