@@ -1,23 +1,91 @@
 id: evt-cincinnati-bell-jar-humanoid-1973-10-12
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Cincinnati "bell jar" humanoid report, October 1973
 category: uap
+region: Cincinnati, Ohio, USA
 period:
-  start:
-    as_written: 12 October 1973 (NICAP chronology)
-    value: '1973-10-12'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-nicap-1973-chronology-southwest-ohio-entries
-description: 'NICAP''s chronology lists a humanoid report at Cincinnati on 12 October 1973 involving a bell-jar-shaped object,
-  citing section XII of a 1970s research book. Not compiled yet: the cited book was not read.'
+  start: '1973-10-12'
+  end: '1973-10-31'
+  note: NICAP dates the report 12 October 1973; INTCAT gives only October 1973. Start is the NICAP date; the end only bounds the month. See cf-bellajar-date.
+description: "A humanoid being was reported inside a transparent object like a \"bell jar\" at Cincinnati in October 1973. The archive holds only two second-hand pointers: a NICAP web chronology line dated 12 October 1973 that cites section XII of the book The UFO Evidence, Volume II (identification inferred), and an INTCAT catalogue entry dated only October 1973 that cites a 1978 book page. Neither book section nor any 1973 newspaper, official file or witness account was read. No official, skeptic or academic source was found. A later INTCAT entry for Covedale (21 October 1973) was seen only as a search snippet and is not used."
+write_up: docs/events/cincinnati-bell-jar-humanoid-1973-10-12.md
 referenced_by:
   - evt-southwest-ohio-reports-1973-10
   - doc-nicap-1973-chronology-southwest-ohio-entries
-members: {}
+case_types:
+  - close_encounter
+members:
+  reports:
+    - rpt-1973-10-cincinnati-bell-jar-humanoid
+  documents:
+    - doc-nicap-1973-chronology-southwest-ohio-entries
+    - doc-hall-ufoe-ii-thirty-year-report
+    - doc-intcat-1973-oct-dec
+    - doc-steiger-1978-cited-by-intcat-p94
+    - doc-stringfield-1978b-cited-by-intcat-p145
+  people:
+    - witness:cincinnati-1973-10-bell-jar
+timeline:
+  - when: Oct 1973 (no day)
+    start: '1973-10'
+    what: "INTCAT lists a woman frightened by a creature in a \"curved, glassy enclosure\" at Cincinnati, citing Steiger 1978, p. 94."
+    records:
+      - rpt-1973-10-cincinnati-bell-jar-humanoid
+    sources:
+      - ref: doc-intcat-1973-oct-dec
+        strength: secondary_only
+      - ref: doc-steiger-1978-cited-by-intcat-p94
+        strength: secondary_only
+  - when: Fri 12 Oct 1973 (NICAP chronology date)
+    start: '1973-10-12'
+    what: "NICAP chronology lists a humanoid seen in an object like a transparent \"bell jar\" at Cincinnati, citing section XII of UFOE II. No further detail in the line."
+    records:
+      - rpt-1973-10-cincinnati-bell-jar-humanoid
+    sources:
+      - ref: doc-nicap-1973-chronology-southwest-ohio-entries
+        strength: secondary_only
+conflicts:
+  - id: cf-bellajar-date
+    record: rpt-1973-10-cincinnati-bell-jar-humanoid
+    field: date of the Cincinnati bell-jar humanoid report
+    description: "NICAP's chronology gives 12 October 1973; INTCAT, citing a 1978 book, gives only October 1973. Whether they are one case is not known. A 21 October 1973 Covedale entry seen in a search snippet was not read and is not a candidate."
+    status: open
+    candidates:
+      - value: 12 October 1973
+        refs:
+          - doc-nicap-1973-chronology-southwest-ohio-entries
+      - value: October 1973, no day
+        refs:
+          - doc-intcat-1973-oct-dec
+    related_analyses: []
+    next_step: "Lean: none. Next: read UFOE II section XII, the whole INTCAT page, and Cincinnati papers of 13-23 October 1973."
+open_questions:
+  - id: oq-bellajar-one-case
+    question: "Are the NICAP 12 October entry, the INTCAT October entry and the unread Covedale 21 October entry one case, two or three? Next: read INTCAT in full and UFOE II section XII."
+  - id: oq-bellajar-hall
+    question: "What does UFOE II section XII say beyond the chronology line, and which edition is meant? Next: locate the book."
+  - id: oq-bellajar-press
+    question: "Did the Cincinnati Enquirer or Post print anything on 13-23 October 1973? Next: newspaper archives."
+claims_ledger:
+  - claim: A humanoid was seen in a transparent bell-jar-shaped object at Cincinnati on 12 October 1973.
+    status_as_written: One line in a NICAP web chronology citing a book section not read
+    independent_sources: none
+    refs:
+      - doc-nicap-1973-chronology-southwest-ohio-entries
+  - claim: A woman was frightened by a creature in a glassy enclosure at Cincinnati in October 1973.
+    status_as_written: An INTCAT catalogue entry citing a 1978 book page not read
+    independent_sources: none
+    refs:
+      - doc-intcat-1973-oct-dec
+narrative_drift:
+  - topic: Date and detail of the report
+    earliest: "Earliest dated source is the 1973 chronology in UFOE II (not read; book date unconfirmed): 12 October, bell-jar-like object"
+    later: "1978 (Steiger, via INTCAT): October, no day, woman frightened; 2012 INTCAT page; NICAP web page undated. Few versions exist; first print appearance unknown."
+    refs:
+      - doc-nicap-1973-chronology-southwest-ohio-entries
+      - doc-intcat-1973-oct-dec
 record_meta:
-  created: '2026-12-15'
-  created_by: xenograph (claude)
+  created: '2026-12-24'
+  created_by: xenograph (claude, Sonnet 5.5)
