@@ -35,7 +35,7 @@ One observation, from the witness's bedroom window and lawn, about a mile and a 
 ## 3. Documents
 
 - Read in full on page images: `doc-bb-casefile-1966-nederland` (9 pages), `doc-usaf-bb-case-listing-1966-1969`, `doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-59`.
-- Seen only as web summaries (secondary only): `doc-nicap-1966-chronology`, `doc-nicap-texas-sightings-list`, `doc-patrickgross-bluebook-unknowns-1966-page`, `doc-patrickgross-bb-nederland-page`, `doc-patrickgross-2015-bluebook-unknowns-list`.
+- Seen only as web summaries (secondary only): `doc-nicap-1966-chronology`, `doc-nicap-texas-sightings-list`, `doc-patrickgross-bluebook-unknowns-1966-nederland-entry`, `doc-patrickgross-bb-nederland-page`, `doc-patrickgross-2015-bluebook-unknowns-list`.
 - Pointers, not read: `doc-hynek-1972-ufo-experience`, `doc-hynek-1977-hynek-ufo-report`, `doc-theblackvault-bluebook-unknowns-list`, `doc-ufocasebook-bluebook-unknowns-2`.
 
 ## 4. People
