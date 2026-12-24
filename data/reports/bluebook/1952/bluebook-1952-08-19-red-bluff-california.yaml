@@ -19,29 +19,58 @@ source_ref:
     item: 1928 Red Bluff, California
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-gross-bluebook-unknowns-1952
+    item: entry for 19 Aug 1952
+    note: Listing that appears to describe the same case with a different time, duration and description.
+    verification: secondary_only
   note: Case pages read on the NARA page images (record card, ATIC letter, questionnaire pages, teletype, analyst sheet).
     Many questionnaire answers are too faint to read.
 category: aerial
 observed:
   start:
-    as_written: 1447 PDT, 19 AUG 1952
-    value: 1952-08-19T14:47-07:00
+    status: conflicting
+    as_written: 1447 PDT (case file); 2:38 p.m. (later listings)
     precision: minute
-    status: known
     origin: source_text
-    ref: doc-bb-1952-08-19-red-bluff-file-1929
-    pages: frames 0745, 0755
-    verification: verified
-    note: The card date and time are faint; the teletype is clear.
+    note: The case file (card and teletype) gives 1447 PDT. NICAP and Patrick Gross, citing Berliner, give 2:38 p.m. Nothing
+      is picked.
+    candidates:
+    - value: 1952-08-19T14:47-07:00
+      as_written: 1447 PDT, 19 AUG 1952
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1952-08-19-red-bluff-file-1929
+      pages: frames 0745, 0755
+      verification: verified
+    - value: 1952-08-19T14:38-07:00
+      as_written: 2:38 p.m.
+      precision: minute
+      origin: secondary
+      ref: doc-gross-bluebook-unknowns-1952
+      pages: entry for 19 Aug 1952
+      verification: secondary_only
+      note: Time zone not stated in the listing; Pacific daylight time assumed. Also in the NICAP casebook and chronology.
   duration:
-    as_written: OBSERVED FOR 10 SECONDS
-    value: 10 s
+    status: conflicting
+    as_written: 10 seconds (case file); 25 seconds (later listings)
     precision: approx
-    status: known
     origin: source_text
-    ref: doc-bb-1952-08-19-red-bluff-file-1929
-    pages: frames 0745, 0755
-    verification: verified
+    note: Nothing is picked.
+    candidates:
+    - value: 10 s
+      as_written: OBSERVED FOR 10 SECONDS
+      precision: approx
+      origin: source_text
+      ref: doc-bb-1952-08-19-red-bluff-file-1929
+      pages: frames 0745, 0755
+      verification: verified
+    - value: 25 s
+      as_written: 25 seconds
+      precision: approx
+      origin: secondary
+      ref: doc-gross-bluebook-unknowns-1952
+      pages: entry for 19 Aug 1952
+      verification: secondary_only
 location:
   as_written: about 2 miles north of Red Bluff, California (location NL-4513)
   status: known
@@ -141,6 +170,13 @@ details:
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 67, August 1952 list, entry 27
   verification: verified_ocr
+- text: Later listings (NICAP, Gross, after Berliner) describe two objects "shaped like fat bullets" flying straight and level
+    and very fast; the case file describes round objects looking like white fuzzy lights. Whether they are the same case is
+    an inference from date, place and witness role.
+  origin: secondary
+  ref: doc-gross-bluebook-unknowns-1952
+  pages: entry for 19 Aug 1952
+  verification: secondary_only
 summary: 'At 1447 PDT on 19 August 1952 a retired man at a Ground Observer Corps post about two miles north of Red Bluff,
   California, saw two round objects for about ten seconds, looking like white fuzzy lights, travelling south at very high
   speed at an estimated 5,000 ft, without sound. The card (comment: report sketchy, possibility of meteors during the day)
@@ -153,4 +189,4 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-23'
