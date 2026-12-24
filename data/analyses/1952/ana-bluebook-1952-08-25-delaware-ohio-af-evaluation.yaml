@@ -3,39 +3,54 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 25 August 1952 at Delaware, Ohio'
 about:
-- bluebook-1952-08-25-delaware-ohio
+  - bluebook-1952-08-25-delaware-ohio
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The case listing is undated; the record card carries no evaluation date that could be read.
+method: Blue Book's case evaluation as entered in its typed case listing and on the Project 10073 record card, whose conclusion
+  box marks Unknown (the box is faint). The case file holds no written reasoning for the evaluation beyond the enquiry replies
+  and the observer's questionnaire.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-bb-1952-08-25-delaware-ohio-file-1975
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 69, August 1952 list, entry 22
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 69, August 1952 list, entry 22
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '1915'
+  - claim: The record card gives the summary "Yellow to red in color. Attached to aircraft." and marks the conclusion Unknown
+      (faint box).
+    as_written: Unknown
+    evidence:
+      - ref: doc-bb-1952-08-25-delaware-ohio-file-1975
+        pages: p. 1
+        verification: verified
+    bearing: supports
+    verification: verified
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '1915'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+    note: Gross's list number (1915) is its own index and is not Blue Book's file number (1975).
+limitations: The listing gives the evaluation without reasons. The case file was read on the page images, and it states no
+  reasoning beyond the card box; the card's date and some conclusion boxes could not be read with certainty.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-23'
+family: bluebook_unidentified
