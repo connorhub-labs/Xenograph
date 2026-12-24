@@ -38,7 +38,7 @@ A neighbouring file, `bluebook-1952-06-02-hogiam-washington` (Blue Book file 124
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 8 | 3 verified, 2 verified_ocr, 2 located, 1 secondary_only |
+| Documents | 8 | 4 verified, 2 verified_ocr, 1 located, 1 secondary_only |
 | People | 3 | 0 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

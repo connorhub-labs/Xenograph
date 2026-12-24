@@ -12,7 +12,7 @@ At about 1900 CST on 29 May 1952 an Air Force officer and pilot assigned to Head
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 3 secondary_only, 2 verified_ocr, 2 located, 1 verified, 1 known_unlocated |
+| Documents | 9 | 3 secondary_only, 2 verified, 2 verified_ocr, 1 located, 1 known_unlocated |
 | People | 5 | 1 named (public role or publicly tied to the case), 0 groups, 4 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
