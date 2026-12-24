@@ -1,0 +1,204 @@
+id: evt-tinley-park-illinois-1965-08-04
+record_type: event
+event_kind: encounter
+title: 'Tinley Park, Illinois: a star-like light seen by two 14-year-olds, 4-5 August 1965'
+category: uap
+period:
+  start: 1965-08-05T00:35-05:00
+  end: 1965-08-05T00:35-05:00
+  note: 'Date and time conflict: 4 August (card, typed summary), 5 August 12:35 a.m. (O''Hare report) or 11:35 p.m. on 4 August
+    (NICAP, Gross); see cf-tinley-park-time.'
+description: Two 14-year-olds lying on the ground with a telescope at Tinley Park, Illinois, reported one star-like light
+  that appeared suddenly, moved southwest, turned faint red after about 10 seconds, changed course and vanished suddenly after
+  16-17 seconds, in silence. A flight-operations dispatcher at O'Hare took the report. Blue Book carried it as unidentified
+  after considering landing lights, a satellite and a meteor. The sources are one case file and two catalogue lines; no press
+  or independent write-up was found.
+members:
+  reports:
+    - bluebook-1965-08-04-tinley-park-illinois
+  documents:
+    - doc-bb-1965-08-04-tinley-park-case-file
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nicap-1965-chronology-tinley-park-entry
+    - doc-patrickgross-bluebook-unknowns-1965-page
+    - doc-berliner-fufor-index-blue-book-unknowns
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-56
+    - doc-patrickgross-2015-bluebook-unknowns-list
+  people:
+    - anon:tinley-park-1965-ohare-dispatcher
+    - person:j-allen-hynek
+  analyses:
+    - ana-bluebook-1965-08-04-tinley-park-illinois-af-evaluation
+    - ana-bluebook-1965-08-04-tinley-park-case-file-comments
+    - ana-tinley-park-1965-ohare-dispatcher-star-or-satellite
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
+region: Illinois
+write_up: docs/events/tinley-park-illinois-1965.md
+case_types:
+  - government_release
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: Two adolescent civilians, aged 14.
+    source: bluebook-1965-08-04-tinley-park-illinois
+objects_summary:
+  text: One star-like light, white and then faint red, moving southwest for 16-17 seconds and vanishing suddenly, with no
+    sound or trail.
+  source: bluebook-1965-08-04-tinley-park-illinois
+duration:
+  as_written: '16-17 seconds (the O''Hare report: 15 to 17)'
+  source: bluebook-1965-08-04-tinley-park-illinois
+explanation_families:
+  - id: planes
+    label: Landing lights of a plane
+  - id: astronomical
+    label: Star or satellite
+  - id: meteor
+    label: Meteor
+  - id: unexplained_in_file
+    label: Carried as unidentified in the file
+timeline:
+  - when: Date not stated
+    start: '1965'
+    what: Blue Book carries the case as unidentified (case listing and typed comments).
+    records:
+      - ana-bluebook-1965-08-04-tinley-park-illinois-af-evaluation
+      - ana-bluebook-1965-08-04-tinley-park-case-file-comments
+    sources:
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+  - when: Later, undated
+    start: '1965'
+    what: The NICAP chronology and the Gross 1965 page list the case as a catalogue line, citing Berliner.
+    records: []
+    sources:
+      - ref: doc-nicap-1965-chronology-tinley-park-entry
+        strength: secondary_only
+  - when: 5 Aug 1965
+    start: '1965-08-05'
+    what: The boys' report is taken at O'Hare by a flight-operations dispatcher; the O'Hare report adds Glenview weather data;
+      the consultant astronomer's telephone-call report on the boys is dated 5 August.
+    records:
+      - ana-tinley-park-1965-ohare-dispatcher-star-or-satellite
+    sources:
+      - ref: doc-bb-1965-08-04-tinley-park-case-file
+        strength: verified_primary
+  - when: 4-5 Aug 1965, about midnight
+    start: 1965-08-05T00:35-05:00
+    what: Sighting of one light for 16-17 seconds (date and time conflict).
+    records:
+      - bluebook-1965-08-04-tinley-park-illinois
+    sources:
+      - ref: doc-bb-1965-08-04-tinley-park-case-file
+        strength: verified_primary
+  - when: 2 Sep 1965
+    start: '1965-09-02'
+    what: Foreign Technology Division letter to the boys saying the report went to the consultant astronomer (page read at
+      reduced size).
+    records: []
+    sources:
+      - ref: doc-bb-1965-08-04-tinley-park-case-file
+        strength: verified_primary
+conflicts:
+  - id: cf-tinley-park-time
+    record: bluebook-1965-08-04-tinley-park-illinois
+    field: observed.start
+    description: Date and time. The O'Hare report and the telephone note give 5 August, 0535Z (12:35 a.m. CDT); the card and
+      typed summary give 4 August; NICAP and Gross give 4 August, 11:35 p.m., citing Berliner.
+    status: open
+    candidates:
+      - value: 5 Aug 1965, 0535Z (12:35 a.m. CDT)
+        refs:
+          - doc-bb-1965-08-04-tinley-park-case-file
+      - value: 4 Aug 1965 (card, typed summary), no clock time
+        refs:
+          - doc-bb-1965-08-04-tinley-park-case-file
+      - value: 4 Aug 1965, 11:35 p.m. (catalogue lines)
+        refs:
+          - doc-nicap-1965-chronology-tinley-park-entry
+          - doc-patrickgross-bluebook-unknowns-1965-page
+    next_step: '"Lean: none picked; 11:35 p.m. would equal 0535Z only if read as CST, which is a guess. Next: read Berliner
+      and the pencilled card time."'
+  - id: cf-tinley-park-course
+    record: bluebook-1965-08-04-tinley-park-illinois
+    field: features.motion
+    description: Direction, turn and speed. Text says southwest or south; one boy's drawing shows north; the turn is 45 degrees
+      in one estimate and 10 in another; angular speed 2 and 4 degrees per second.
+    status: open
+    candidates:
+      - value: Southwest or south in the text; turn of 45 degrees; 4 degrees per second (telephone memory test)
+        refs:
+          - doc-bb-1965-08-04-tinley-park-case-file
+      - value: North on one boy's drawing; turn of 10 degrees; 2 degrees per second
+        refs:
+          - doc-bb-1965-08-04-tinley-park-case-file
+    next_step: '"Lean: none picked. Next: no further source known beyond the case file."'
+  - id: cf-tinley-park-sky
+    record: bluebook-1965-08-04-tinley-park-illinois
+    field: details
+    description: Sky conditions. The boys described a clear sky with some clouds before and after; the Glenview weather data
+      on the O'Hare report give a broken ceiling at 8,000 feet and half a mile visibility in ground fog and haze.
+    status: open
+    candidates:
+      - value: Clear sky (witnesses)
+        refs:
+          - doc-bb-1965-08-04-tinley-park-case-file
+      - value: Broken ceiling, half a mile visibility, ground fog and haze (Glenview weather office)
+        refs:
+          - doc-bb-1965-08-04-tinley-park-case-file
+    next_step: '"Lean: none picked. Next: nearby weather records for the night."'
+open_questions:
+  - id: oq-tinley-park-time
+    question: Is Berliner's 11:35 p.m. the same moment as 0535Z read as CST, or a separate entry?
+    next_sources:
+      - doc-berliner-fufor-index-blue-book-unknowns
+      - doc-nicap-1965-chronology-tinley-park-entry
+  - id: oq-tinley-park-press
+    question: Did the Chicago Tribune, the Sun-Times or south-suburban weeklies print the report on 5-6 August 1965?
+    next_sources: []
+  - id: oq-tinley-park-hynek
+    question: What was the consultant astronomer's own opinion beyond the telephone-call report, and who wrote the typed comments,
+      and when?
+    next_sources:
+      - doc-bb-1965-08-04-tinley-park-case-file
+  - id: oq-tinley-park-berliner
+    question: What is the basis for Berliner's "no further data in files"?
+    next_sources:
+      - doc-berliner-fufor-index-blue-book-unknowns
+claims_ledger:
+  - claim: The light was a plane showing landing lights.
+    status_as_written: Considered in the typed comments; wrong direction for O'Hare and colour change unexplained.
+    refs:
+      - ana-bluebook-1965-08-04-tinley-park-case-file-comments
+  - claim: The light was a star or a satellite.
+    status_as_written: The dispatcher's remark; the typed comments rule out a satellite on direction.
+    refs:
+      - ana-tinley-park-1965-ohare-dispatcher-star-or-satellite
+      - ana-bluebook-1965-08-04-tinley-park-case-file-comments
+  - claim: The light was a meteor.
+    status_as_written: Possible only if the duration was overestimated; no trail reported.
+    refs:
+      - ana-bluebook-1965-08-04-tinley-park-case-file-comments
+  - claim: The case is unidentified.
+    status_as_written: 'Blue Book listing: UNIDENTIFIED (2 witnesses); carried as unidentified.'
+    refs:
+      - ana-bluebook-1965-08-04-tinley-park-illinois-af-evaluation
+      - ana-bluebook-1965-08-04-tinley-park-case-file-comments
+narrative_drift:
+  - topic: Date and time
+    earliest: 4 or 5 August 1965, shortly after midnight, 0535Z (case file)
+    later: 4 August, 11:35 p.m. (NICAP chronology and Gross page, undated)
+    refs:
+      - doc-bb-1965-08-04-tinley-park-case-file
+      - doc-nicap-1965-chronology-tinley-park-entry
+      - doc-patrickgross-bluebook-unknowns-1965-page
+  - topic: Detail of the account
+    earliest: Colour change from white to faint red, a course change, sudden vanishing, speed estimates (case file)
+    later: Only that a light moved around the sky, or moved 16-17 seconds (catalogue lines)
+    refs:
+      - doc-bb-1965-08-04-tinley-park-case-file
+      - doc-nicap-1965-chronology-tinley-park-entry
+      - doc-patrickgross-bluebook-unknowns-1965-page
