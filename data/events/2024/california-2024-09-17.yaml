@@ -1,22 +1,260 @@
 id: evt-california-2024-09-17
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Southeast of Avenal, California, 17 September 2024 (dark grey cylinder under a wing)
 category: uap
 period:
   start: '2024-09-17'
-region: About 20 nautical miles southeast of the Avenal navigation aid, California
-description: 'An FAA SkyWatch Incident Report records an aircrew at 20,000 ft who said a football-sized dark grey cylindrical
-  object passed about 10 ft beneath the right wing heading east; air traffic control did not see it on radar. Not compiled:
-  known only from the PURSUE catalog description; the file has not been read here, and no press, UFO-research or skeptic account
-  has been looked for.'
+  end: '2024-09-17'
+region: About 20 nautical miles southeast of the Avenal navigation aid, California (FAA); Reef Station area (NICAP)
+description: An FAA SkyWatch Incident Report logged at 22:00 on 17 September 2024 records a plane at 20,000 ft, about
+  20 nautical miles southeast of the Avenal navigation aid, whose crew reported a football-sized, dark grey, cylindrical object
+  passing about 10 ft beneath the right wing, heading east; air traffic control did not see it on radar. The file names no
+  crew, callsign or plane. A UFO-research paper (NICAP, December 2024) and a NUFORC report describe what appears to be the
+  same occurrence as reported by a Homeland Security plane with callsign TROY21 at about 14:26 PDT, adding an onboard radar
+  contact about 60 nautical miles away and an estimated 3,000 mph; the match between the two rests on date, altitude, distance
+  and wording, not on a shared identifier. The authors of the NICAP paper link the event to a magnetometer record and read
+  it as a larger object launching a probe. No press, official finding or skeptic analysis was found; sources are thin.
 referenced_by:
-- col-pursue
-- doc-pursue-faa-uap-d012
-members:
-  documents:
+  - col-pursue
   - doc-pursue-faa-uap-d012
+members:
+  reports:
+    - rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+    - rpt-2024-09-17-reef-station-troy21-nuforc-nicap
+  documents:
+    - doc-pursue-faa-uap-d012
+    - doc-nicap-2024-12-31-reef-station-scr-case
+    - doc-nuforc-2024-183084-reef-station
+    - doc-nuforc-troy21-writeup
+    - doc-pararational-eastern-california-troy21-tic-tac
+  people:
+    - witness:california-2024-09-17-troy21-crew
+    - witness:california-2024-09-17-controller
+  analyses:
+    - ana-ridge-flatley-2024-12-31-reef-station-magnetometer-radar
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+write_up: docs/events/california-2024-09-17.md
+case_types:
+  - aircrew
+  - radar_visual
+  - government_release
+duration:
+  as_written: about 2 minutes in all (NICAP, including radar tracking)
+  approx_minutes: 2
+  source: rpt-2024-09-17-reef-station-troy21-nuforc-nicap
+  note: The FAA file gives no duration. The figure is second-hand and covers the pass and the radar tracking.
+witnesses_summary:
+  - role: aircrew
+    note: Crew of the reporting plane; number and names not stated in any source read.
+    source: rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+  - role: official
+    count: 1
+    note: An air traffic controller is said to have relayed the pilot report to NUFORC (per NICAP).
+    source: rpt-2024-09-17-reef-station-troy21-nuforc-nicap
+objects_summary:
+  text: One football-sized, dark grey cylindrical object passing about 10 ft under the right wing at FL200, heading east;
+    not on ATC radar.
+  source: rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+  note: Later accounts add an onboard radar contact about 60 NM away and an estimated 3,000 mph.
+explanation_families:
+  - id: larger_object_probe
+    label: A larger object launching a probe (NICAP / MADAR authors)
+timeline:
+  - when: 17 September 2024, 21:21:33Z
+    start: '2024-09-17'
+    what: A magnetometer record at Santa Barbara site 57 shows a spike of 19.12 milligauss, which the NICAP authors tie to
+      the event.
+    records:
+      - ana-ridge-flatley-2024-12-31-reef-station-magnetometer-radar
+    sources:
+      - ref: doc-nicap-2024-12-31-reef-station-scr-case
+        strength: secondary_only
+  - when: 17 September 2024, about 14:25-14:26 PDT
+    start: '2024-09-17'
+    what: 'Occurrence time given by NUFORC and NICAP: the TROY21 crew reports an object passing about 10 ft under the right
+      wing, then an onboard radar contact about 60 NM away (second-hand).'
+    records:
+      - rpt-2024-09-17-reef-station-troy21-nuforc-nicap
+    sources:
+      - ref: doc-nicap-2024-12-31-reef-station-scr-case
+        strength: secondary_only
+      - ref: doc-nuforc-2024-183084-reef-station
+        strength: located
+  - when: 17 September 2024, 22:00
+    start: '2024-09-17'
+    what: FAA SkyWatch report time; a Mandatory Occurrence Report is initiated at the Los Angeles centre (ZLA-M-2024/09/17-0008);
+      status Closed. Time zone not printed (page 1).
+    records:
+      - rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+    sources:
+      - ref: doc-pursue-faa-uap-d012
+        strength: verified_ocr_or_transcription
+  - when: 19 September 2024
+    start: '2024-09-19'
+    what: NUFORC report 183084 is posted (summary only seen).
+    sources:
+      - ref: doc-nuforc-2024-183084-reef-station
+        strength: located
+  - when: 31 December 2024
+    start: '2024-12-31'
+    what: NICAP / MADAR paper last updated with the signed analysis (pages 4-5).
+    records:
+      - ana-ridge-flatley-2024-12-31-reef-station-magnetometer-radar
+    sources:
+      - ref: doc-nicap-2024-12-31-reef-station-scr-case
+        strength: verified_ocr_or_transcription
+  - when: February 2025
+    start: '2025-02-01'
+    what: Ben Hansen discusses the case on NewsNation (known only from the Pararational summary).
+    sources:
+      - ref: doc-pararational-eastern-california-troy21-tic-tac
+        strength: secondary_only
+  - when: 11 December 2026
+    start: '2026-12-11'
+    what: The FAA file is published in PURSUE Release 09.
+    sources:
+      - ref: doc-pursue-faa-uap-d012
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-cal0917-time
+    record: rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+    field: observed.start
+    status: open
+    description: Time of the occurrence.
+    candidates:
+      - value: 22:00 on 17 Sep 2024, zone not printed (FAA report)
+        refs:
+          - doc-pursue-faa-uap-d012
+      - value: 14:26 PDT = 21:26Z (NICAP)
+        refs:
+          - doc-nicap-2024-12-31-reef-station-scr-case
+      - value: 14:25 local (NUFORC summary)
+        refs:
+          - doc-nuforc-2024-183084-reef-station
+    next_step: 'Lean: if the FAA 22:00 is UTC it falls 34 minutes after NICAP''s time, so it may be a log time. Next: ask
+      what the SkyWatch time field records.'
+  - id: cf-cal0917-radar
+    record: rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+    field: sensors
+    status: open
+    description: Whether radar showed the object.
+    candidates:
+      - value: not observed on ATC facility radar (FAA)
+        refs:
+          - doc-pursue-faa-uap-d012
+      - value: onboard radar contact at bearing 094, about 60 NM (NICAP, NUFORC)
+        refs:
+          - doc-nicap-2024-12-31-reef-station-scr-case
+          - doc-nuforc-2024-183084-reef-station
+    next_step: 'Lean: different radars, so the two do not necessarily disagree. Next: see the raw radar data the NICAP authors
+      say they analysed.'
+  - id: cf-cal0917-colour
+    record: rpt-2024-09-17-reef-station-troy21-nuforc-nicap
+    field: features.light
+    status: open
+    description: Colour of the object.
+    candidates:
+      - value: dark grey (FAA)
+        refs:
+          - doc-pursue-faa-uap-d012
+      - value: '"black cylinder" and "gray cylindrical object" within one paper (NICAP)'
+        refs:
+          - doc-nicap-2024-12-31-reef-station-scr-case
+    next_step: 'Lean: wording difference only. Next: the crew''s own wording.'
+  - id: cf-cal0917-location
+    record: rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+    field: location
+    status: open
+    description: Where the object was.
+    candidates:
+      - value: 20 NM SE of AVE (FAA)
+        refs:
+          - doc-pursue-faa-uap-d012
+      - value: '"progressing the Avenal Navaid", over Reef Station (NICAP)'
+        refs:
+          - doc-nicap-2024-12-31-reef-station-scr-case
+    next_step: 'Next: a plotted track from the plane''s position data.'
+  - id: cf-cal0917-number
+    record: doc-nuforc-2024-183084-reef-station
+    field: report number
+    status: open
+    description: NUFORC report number.
+    candidates:
+      - value: 183084 (NUFORC page address)
+        refs:
+          - doc-nuforc-2024-183084-reef-station
+      - value: 183083 (NICAP text)
+        refs:
+          - doc-nicap-2024-12-31-reef-station-scr-case
+    next_step: 'Next: read both NUFORC pages.'
+open_questions:
+  - id: oq-cal0917-same
+    question: Is the FAA file the same occurrence as the TROY21 account? The FAA file has no callsign; the link rests on date,
+      FL200, 10 ft under the right wing and the football-sized grey cylinder.
+    records:
+      - rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+      - rpt-2024-09-17-reef-station-troy21-nuforc-nicap
+  - id: oq-cal0917-timebasis
+    question: What time does the FAA "22:00" record, and why is it 34 minutes later than NICAP if it is UTC?
+    records:
+      - rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+  - id: oq-cal0917-nuforc
+    question: Are NUFORC 183083 and 183084 one report or two? The NUFORC pages and the Pararational text were not read.
+    records:
+      - rpt-2024-09-17-reef-station-troy21-nuforc-nicap
+  - id: oq-cal0917-hansen
+    question: What came of Ben Hansen's records request, the NewsNation segment and Ridge's analysis of raw radar data? None
+      was located.
+    records:
+      - rpt-2024-09-17-reef-station-troy21-nuforc-nicap
+  - id: oq-cal0917-official
+    question: Has any official body assessed the case? The FAA file carries no finding and no press or skeptic account was
+      found.
+    records:
+      - rpt-2024-09-17-avenal-faa-skywatch-dark-grey-cylinder
+claims_ledger:
+  - claim: A football-sized, dark grey cylindrical object passed about 10 ft under the right wing of a plane at FL200
+      about 20 NM SE of the Avenal navigation aid, heading east, not seen on ATC radar.
+    status_as_written: Aircrew report logged in an FAA SkyWatch file, released 2026; no finding attached
+    refs:
+      - doc-pursue-faa-uap-d012
+  - claim: The object was found on onboard radar about 60 NM away within a minute and tracked east at about 3,000 mph.
+    status_as_written: Second-hand crew account in a UFO-research paper; radar data not published
+    refs:
+      - doc-nicap-2024-12-31-reef-station-scr-case
+      - doc-nuforc-2024-183084-reef-station
+  - claim: A magnetometer spike and radar targets show a larger object launching the object that passed the plane.
+    status_as_written: Interpretation by the NICAP / MADAR authors; timing inconsistent within the paper
+    refs:
+      - ana-ridge-flatley-2024-12-31-reef-station-magnetometer-radar
+      - doc-nicap-2024-12-31-reef-station-scr-case
+  - claim: The object reached Mach 4 or more and a crew member saw a Tic-Tac shape rise from the ocean and join three others.
+    status_as_written: Summary of an undated web page; text not read
+    refs:
+      - doc-pararational-eastern-california-troy21-tic-tac
+narrative_drift:
+  - topic: Time and detail
+    earliest: FAA report at 22:00, object at FL200 passing 10 ft under the right wing, not on ATC radar (logged 17 Sep 2024)
+    later: 'NUFORC (posted 19 Sep 2024): 14:25 local, onboard radar contact at 60 NM, bearing 094'
+    refs:
+      - doc-pursue-faa-uap-d012
+      - doc-nuforc-2024-183084-reef-station
+  - topic: Speed
+    earliest: No speed in the FAA file
+    later: About 3,000 mph (NICAP, 31 Dec 2024); Mach 4 or more (Pararational summary, undated)
+    refs:
+      - doc-pursue-faa-uap-d012
+      - doc-nicap-2024-12-31-reef-station-scr-case
+      - doc-pararational-eastern-california-troy21-tic-tac
+  - topic: Interpretation
+    earliest: Object passing the plane (FAA, NUFORC)
+    later: Larger object launching a probe, with a magnetometer spike (NICAP, 31 Dec 2024); a luminous shape emerging from
+      the ocean and joining three others (Pararational summary)
+    refs:
+      - doc-nicap-2024-12-31-reef-station-scr-case
+      - doc-pararational-eastern-california-troy21-tic-tac
