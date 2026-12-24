@@ -1,0 +1,81 @@
+id: rpt-1950-12-06-northeast-radar-alert
+record_type: report
+source: document
+source_ref:
+  document: doc-nicap-ridge-1950-national-alert
+  note: Radar report as quoted by NICAP and Maccabee from the Air Force memo; the memo and the Black Vault release were not
+    read on page images.
+category: aerial
+observed:
+  start:
+    as_written: 10:30 ET (about)
+    value: 1950-12-06T10:30-05:00
+    precision: approx_minute
+    status: known
+    origin: secondary
+    ref: doc-nicap-ridge-1950-national-alert
+    verification: secondary_only
+  end:
+    status: conflicting
+    as_written: tracks faded after about 35 minutes
+    precision: approx_quarter_hour
+    origin: secondary
+    ref: doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+    verification: secondary_only
+    candidates:
+      - value: 1950-12-06T11:04-05:00
+        origin: secondary
+        ref: doc-thinkaboutit-2026-limestone-maine-radar-alert
+        note: Contact ended about 11:04, per the compilation; about 35 minutes after 10:30.
+      - value: about 30 minutes after the first call
+        origin: secondary
+        ref: doc-thinkaboutit-2026-limestone-maine-radar-alert
+        note: '"about half an hour" on the same page.'
+location:
+  as_written: northeastern United States, radar near Limestone, Maine
+  status: known
+  origin: secondary
+  ref: doc-nicap-ridge-1950-national-alert
+  precision: region
+  note: Sources also put the alert off the northeast coast, over Alaska or on Canadian radar; see cf-alert-location.
+witnesses:
+  count:
+    status: unknown
+    note: Radar operators and controllers; no number given.
+  kind:
+    - military
+features:
+  altitude:
+    as_written: 32,000 ft
+    value: 32000
+    unit: ft
+    status: known
+    origin: secondary
+    ref: doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+    verification: secondary_only
+  object_count:
+    as_written: about 40
+    value: 40
+    precision: approx
+    status: known
+    origin: secondary
+    ref: doc-nicap-ridge-1950-national-alert
+    verification: secondary_only
+sensors:
+  - kind: radar
+    status: known
+    detail: About 40 radar tracks at 32,000 ft on a course near 200 degrees, first reported to the Air Force Command Post
+      by an Air Defense Command controller; no visual observation reported.
+    refs:
+      - ref: doc-nicap-ridge-1950-national-alert
+        verification: secondary_only
+summary: On the morning of 6 December 1950 radar showed about 40 tracks at 32,000 ft moving toward the northeastern United
+  States on a course near 200 degrees. The Command Post, the White House and other agencies were told; fighters were sent;
+  the tracks faded in about 35 minutes. A U.S. flight from Otis AFB and a flight of C-47s are named in the release as identified
+  or remaining. Nothing was seen; this is a radar report only.
+privacy:
+  names_removed: false
+  note: No private witnesses; radar operators unnamed in the sources.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
