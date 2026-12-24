@@ -28,15 +28,24 @@ category: aerial
 observed:
   start:
     as_written: 27 Feb 61, 2215 local (GMT 280315Z)
-    value: 1961-02-27T22:15-06:00
-    precision: approx_quarter_hour
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1961-02-27-bark-river-file-7284
-    pages: p. 1, p. 4
-    verification: verified
-    note: The card gives 2215 local and 0315 GMT on 28 February; Central Standard Time (GMT minus 6) is implied by the two
-      figures.
+    precision: approx_quarter_hour
+    note: The card gives 2215 local and 0315 GMT on 28 February. Central Standard Time is six hours behind GMT, so 2215 CST
+      would be 0415Z and 0315Z would be 2115 CST. The two figures differ by one hour; nothing in the file says which is meant.
+    candidates:
+    - value: 1961-02-27T22:15-06:00
+      as_written: 2215 local
+      origin: source_text
+      ref: doc-bb-1961-02-27-bark-river-file-7284
+      pages: p. 1, p. 4
+      verification: verified
+    - value: 1961-02-27T21:15-06:00
+      as_written: GMT 280315Z
+      origin: source_text
+      ref: doc-bb-1961-02-27-bark-river-file-7284
+      pages: p. 1, p. 4
+      verification: verified
   duration:
     as_written: 10 min / about ten minutes
     value: 10 min
@@ -61,8 +70,8 @@ witnesses:
     ref: doc-bb-1961-02-27-bark-river-file-7284
     pages: p. 3, p. 4
     verification: verified
-    note: A housewife and her daughter, a high-school student. The message gives the daughter's age as sixteen in the
-      narrative (p. 3) and as 15 in the witness list (p. 4); both are on the page.
+    note: A housewife and her daughter, a high-school student. The message gives the daughter's age as sixteen in the narrative
+      (p. 3) and as 15 in the witness list (p. 4); both are on the page.
   kind:
   - civilian
 features:
@@ -128,17 +137,17 @@ details:
   ref: doc-bb-1961-02-27-bark-river-file-7284
   pages: p. 3
   verification: verified
-- text: Sky blue with stars visible, visibility 15 miles plus, clear; no tail or exhaust; both observers listed as of
-    reliability unknown.
+- text: Sky blue with stars visible, visibility 15 miles plus, clear; no tail or exhaust; both observers listed as of reliability
+    unknown.
   origin: source_text
   ref: doc-bb-1961-02-27-bark-river-file-7284
   pages: p. 2, p. 4
   verification: verified
 - text: The squadron commander's message says local fighter squadrons and a radar bombing site at Ironwood, Michigan, were
-    asked about aircraft aloft; it appears none were in the area. The message adds that jet exhaust is visible only from
-    short distances and that noise would have been heard, and closes "Possible identity is unknown." The card comments
-    that the description is like a fireball except for the light rays and the duration, and that the report is evaluated
-    "Unidentified" until further information is received. No air intercept was attempted.
+    asked about aircraft aloft; it appears none were in the area. The message adds that jet exhaust is visible only from short
+    distances and that noise would have been heard, and closes "Possible identity is unknown." The card comments that the
+    description is like a fireball except for the light rays and the duration, and that the report is evaluated "Unidentified"
+    until further information is received. No air intercept was attempted.
   as_written: Possible identity is unknown.
   origin: source_text
   ref: doc-bb-1961-02-27-bark-river-file-7284
@@ -151,18 +160,18 @@ details:
   ref: doc-bb-1961-02-27-bark-river-file-7284
   pages: p. 1, p. 2
   verification: verified
-summary: At 2215 local on 27 February 1961 a housewife and her daughter, a high-school student, at Bark River, Michigan,
-  watched through a window for about ten minutes one round, fiery red object about the size of a grapefruit with light
-  rays projected ahead of it. First seen in the west at about 20 degrees elevation and apparently stationary, it then
-  moved very slowly north and went out of sight behind trees. No sound, tail or exhaust; the family dog barked and howled.
-  The card is marked "Unidentified" pending further information.
+summary: At 2215 local on 27 February 1961 a housewife and her daughter, a high-school student, at Bark River, Michigan, watched
+  through a window for about ten minutes one round, fiery red object about the size of a grapefruit with light rays projected
+  ahead of it. First seen in the west at about 20 degrees elevation and apparently stationary, it then moved very slowly north
+  and went out of sight behind trees. No sound, tail or exhaust; the family dog barked and howled. The card is marked "Unidentified"
+  pending further information.
 privacy:
   names_removed: true
-  note: The names of both observers are blacked out on the copy; both are private persons and stay unnamed. The daughter
-    is a minor.
+  note: The names of both observers are blacked out on the copy; both are private persons and stay unnamed. The daughter is
+    a minor.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-22'
+  updated: '2026-12-24'
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
