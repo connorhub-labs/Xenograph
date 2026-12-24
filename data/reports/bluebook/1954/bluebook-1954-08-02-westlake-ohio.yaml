@@ -24,20 +24,42 @@ source_ref:
     item: 3149 Westlake, Ohio
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-gross-ufos-history-1954-jun-aug
+    pages: p. 62
+    note: Quotes the Air Force special-investigations report of the interview, with the road intersection and the interviewing agent, which the case-file copy has blacked out or left out.
+    verification: verified_ocr
+  - ref: doc-nicap-1954-westlake-case-page
+    note: NICAP case page and Berliner summary (5:17 p.m., polished-metal ellipse); a summary of the file, not a separate account.
+    verification: verified
   note: Case file read on the page images (record card and the reports and messages in the file).
 category: aerial
 observed:
   start:
     as_written: 1717 local (card); GMT 02/2217Z
-    value: '1954-08-02T22:17:00Z'
-    precision: minute
-    status: known
-    origin: source_text
-    ref: doc-bb-1954-08-02-westlake-file-3149
-    pages: p. 1, p. 2
-    verification: verified
-    note: Local 1717 and GMT 2217Z on the card differ by five hours, which is not the usual offset for Ohio in August; the
-      letter also gives 1717 hours. Zone not stated.
+    status: conflicting
+    note: The card gives 1717 local and 2217Z, five hours apart, which is not Ohio's offset in August (EDT 1717 would be 2117Z). The letter gives 1717 hours; NICAP and Gross give 5:17 p.m. / 1717.
+    candidates:
+    - value: '1954-08-02T17:17:00'
+      as_written: 1717 local
+      origin: source_text
+      ref: doc-bb-1954-08-02-westlake-file-3149
+      pages: p. 1, p. 2
+      verification: verified
+      note: Card (local time box) and OSI letter; zone not stated.
+    - value: '1954-08-02T22:17:00Z'
+      as_written: GMT 02/2217Z
+      origin: source_text
+      ref: doc-bb-1954-08-02-westlake-file-3149
+      pages: p. 1
+      verification: verified
+      note: Card GMT box.
+    - value: '1954-08-02T17:17:00'
+      as_written: 5:17 p.m.
+      origin: secondary
+      ref: doc-nicap-1954-westlake-case-page
+      pages: case-directory page
+      verification: verified
+      note: NICAP / Berliner; consistent with the local time.
   duration:
     as_written: 20 Seconds (card)
     status: known

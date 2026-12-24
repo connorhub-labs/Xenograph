@@ -1,0 +1,197 @@
+id: "evt-estacado-texas-1954-06-10"
+record_type: "event"
+event_kind: "encounter"
+record_status: "complete"
+title: "Estacado, Texas, 10 June 1954 (aircrew report a white light that descended past their plane and made two turns)"
+category: "uap"
+period:
+  start: "1954-06-10"
+  end: "1954-06-10"
+description: "On the evening of 10 June 1954 the crew of a military plane from Reese Air Force Base, Texas, flying west to east near Estacado, reported one white light that came down from about 45 degrees above them, passed under the plane in about 30 seconds at an estimated 500 to 600 knots, slowed abruptly, circled to the left in two full turns, blinked and went out. The corrected teletype message gives no sound and no crew count; the Blue Book record card says Unidentified, with no reasoning. NICAP's Texas sightings list repeats the case with a pilot's name, a time of 9:09 pm and a query on the place name. The archive holds one official case file of four pages, index listings and a few secondary lists; contemporary press, the crew's own words and any skeptic discussion were not found."
+members:
+  reports:
+    - "bluebook-1954-06-10-estacado-texas"
+  documents:
+    - "doc-bb-1954-06-10-estacado-case-file-3042"
+    - "doc-usaf-bb-case-listing-1947-1958"
+    - "doc-nara-1976-t1206-roll-1-index"
+    - "doc-nara-t1206-roll-21"
+    - "doc-patrickgross-2015-bluebook-unknowns-list"
+    - "doc-nicap-texas-sightings-list"
+    - "doc-nicap-chronology-1954-full-report"
+  analyses:
+    - "ana-bluebook-1954-06-10-estacado-texas-af-evaluation"
+record_meta:
+  created: "2026-12-24"
+  created_by: "xenograph (claude)"
+region: "Estacado, Texas (the message gives the WAC chart name Estacado Plain); plane based at Reese AFB"
+write_up: "docs/events/estacado-texas-1954-06-10.md"
+case_types:
+  - "aircrew"
+  - "lights"
+  - "government_release"
+duration:
+  as_written: "30 Seconds"
+  source: "bluebook-1954-06-10-estacado-texas"
+  note: "The card and message give about 30 seconds from first sight to the light being under the plane; the two turns and the blink-out are not timed separately."
+witnesses_summary:
+  - role: "aircrew"
+    note: "The message says we and our; the number of crew is not given on the pages read. NICAP names one pilot (see cf-crew-size)."
+    source: "bluebook-1954-06-10-estacado-texas"
+objects_summary:
+  source: "bluebook-1954-06-10-estacado-texas"
+  text: "One white light that came down from about 45 degrees above, passed under the plane, slowed abruptly, circled to the left in two 360-degree turns, blinked and went out; no sound reported."
+timeline:
+  - start: "1954-06"
+    when: "June 1954 (card undated)"
+    what: "The Blue Book record card is marked Unidentified; a routing page carries a hand note that a form 112 is on file in the ATIC repository (number read as 184593)."
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+      - "ana-bluebook-1954-06-10-estacado-texas-af-evaluation"
+    sources:
+      - ref: "doc-bb-1954-06-10-estacado-case-file-3042"
+        strength: "verified_primary"
+  - start: "1954-06-10"
+    when: "June 1954 (corrected copy; date of the correction not read)"
+    what: "A corrected teletype message from the commander of a flying training wing at Reese AFB reports the observation. The message is marked as a corrected copy of one sent earlier."
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+    sources:
+      - ref: "doc-bb-1954-06-10-estacado-case-file-3042"
+        strength: "verified_primary"
+  - start: "1954-06-10T21:09-06:00"
+    when: "10 June 1954, 2109 CST (GMT group 11/0309Z)"
+    what: "The crew of a Reese AFB plane, flying west to east near Estacado, see one white light come down from about 45 degrees above, pass under the left wing in about 30 seconds, slow abruptly, circle left in two 360-degree turns, blink and go out. NICAP's list gives the time as 9:09 pm."
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+    sources:
+      - ref: "doc-bb-1954-06-10-estacado-case-file-3042"
+        strength: "verified_primary"
+      - ref: "doc-nicap-texas-sightings-list"
+        strength: "secondary_only"
+  - start: "1976"
+    when: "1976"
+    what: "The National Archives microfilm index for T1206 roll 1 lists the case; the case file is on roll 21 as file 3042."
+    sources:
+      - ref: "doc-nara-1976-t1206-roll-1-index"
+        strength: "verified_ocr_or_transcription"
+      - ref: "doc-nara-t1206-roll-21"
+        strength: "verified_ocr_or_transcription"
+  - start: "2015"
+    when: "2015"
+    what: "A list of cases Blue Book left unexplained includes the file as 3042 Estacado, Texas."
+    records:
+      - "ana-bluebook-1954-06-10-estacado-texas-af-evaluation"
+    sources:
+      - ref: "doc-patrickgross-2015-bluebook-unknowns-list"
+        strength: "secondary_only"
+conflicts:
+  - id: "cf-location"
+    record: "bluebook-1954-06-10-estacado-texas"
+    field: "location"
+    status: "open"
+    description: "The place name is given differently. The case file says Estacado; NICAP's list prints Estacado with a query for Llano. One secondary site was seen to spell it Estacada. Nothing is picked."
+    candidates:
+      - value: "Estacado, Texas (message; WAC chart Estacado Plain)"
+        refs:
+          - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - value: "Estacado [or Llano?], TX (NICAP's own query)"
+        refs:
+          - "doc-nicap-texas-sightings-list"
+    next_step: "Lean: the case file is the primary source and gives Estacado with a chart name. Next: find the Berliner compilation NICAP cites, and a map of the WAC chart."
+  - id: "cf-crew-size"
+    record: "bluebook-1954-06-10-estacado-texas"
+    field: "witnesses.count"
+    status: "open"
+    description: "The message says we and our without a count; NICAP names one pilot; a search snippet of NICAP's 1954 chronology reportedly says two pilots (not read). The count is recorded as not stated."
+    candidates:
+      - value: "not stated (we / our)"
+        refs:
+          - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - value: "one USAF pilot named (printed as Capt. and a name)"
+        refs:
+          - "doc-nicap-texas-sightings-list"
+    next_step: "Lean: the file shows no count. Next: read the NICAP 1954 chronology entry and the record card on the page image."
+open_questions:
+  - id: "oq-estacado-duration"
+    question: "Does the record card read 30 seconds or a different figure? The page image read 30; a garbled text version gave 99."
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+    next_sources:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+  - id: "oq-estacado-crew"
+    question: "What was the plane type, the rank and the number of crew, and is NICAP's pilot name on the record card?"
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+    next_sources:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - "doc-nicap-texas-sightings-list"
+  - id: "oq-estacado-reese-0611"
+    question: "Is the Blue Book entry for Reese AFB on 11 June 1954 (file 3044, case missing in the listing) a separate observation? Same base, next date; nothing seen links it to this one."
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+  - id: "oq-estacado-place"
+    question: "Where exactly is the observation point, and does NICAP's query about Llano rest on anything?"
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+    next_sources:
+      - "doc-nicap-texas-sightings-list"
+  - id: "oq-estacado-press"
+    question: "Did the Lubbock, Plainview or Amarillo press cover it on 11-12 June 1954? Not found; those archives are still to be searched."
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+  - id: "oq-estacado-reasoning"
+    question: "What reasoning lies behind Unidentified, and did anyone (APRO, NICAP, Hynek's files, a skeptic) discuss the case? None found; moon, planet and meteor context was not looked up."
+    records:
+      - "bluebook-1954-06-10-estacado-texas"
+claims_ledger:
+  - claim: "A plane crew saw one white light descend past them and make two left turns before going out."
+    refs:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+    status_as_written: "Corrected teletype message from the Reese AFB wing commander; observation given as air-visual."
+  - claim: "Blue Book evaluated the case as unidentified."
+    refs:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - "doc-usaf-bb-case-listing-1947-1958"
+      - "doc-nara-1976-t1206-roll-1-index"
+    status_as_written: "Record card and case listing; no reasoning given."
+  - claim: "The pilot was a USAF captain and the time 9:09 pm."
+    refs:
+      - "doc-nicap-texas-sightings-list"
+    status_as_written: "NICAP Texas list, citing Berliner; not found in the case-file pages read."
+narrative_drift:
+  - topic: "Time"
+    earliest: "1954 file: 2109 CST (card); GMT group 11/0309Z"
+    later: "NICAP list (undated): 9:09 pm"
+    refs:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - "doc-nicap-texas-sightings-list"
+  - topic: "Place"
+    earliest: "1954 file: Estacado, Texas (WAC chart Estacado Plain)"
+    later: "NICAP list: Estacado [or Llano?]; Gross 2015 list: Estacado, Texas"
+    refs:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - "doc-nicap-texas-sightings-list"
+      - "doc-patrickgross-2015-bluebook-unknowns-list"
+  - topic: "Witnesses"
+    earliest: "1954 file: we / our, no count"
+    later: "NICAP list: one USAF pilot named; a NICAP 1954 chronology snippet reportedly says two pilots (not read)"
+    refs:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - "doc-nicap-texas-sightings-list"
+      - "doc-nicap-chronology-1954-full-report"
+  - topic: "Description"
+    earliest: "1954 file: white light, 45 degrees above, two 360-degree turns, blinked out; 500-600 K; about 100 ft"
+    later: "NICAP list: great altitude, passed under his plane, two 360-degree turns, blinked out; Gross 2015 list repeats the 30-second, two-turn summary"
+    refs:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - "doc-nicap-texas-sightings-list"
+      - "doc-patrickgross-2015-bluebook-unknowns-list"
+  - topic: "Blue Book wording"
+    earliest: "1954 file: UNIDENTIFIED (card)"
+    later: "Case listing (undated): unidentified; NICAP: BBU 3042; 2015 Gross list: among the unknowns"
+    refs:
+      - "doc-bb-1954-06-10-estacado-case-file-3042"
+      - "doc-usaf-bb-case-listing-1947-1958"
+      - "doc-nicap-texas-sightings-list"
+      - "doc-patrickgross-2015-bluebook-unknowns-list"
