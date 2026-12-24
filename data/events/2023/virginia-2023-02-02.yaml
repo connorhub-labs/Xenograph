@@ -1,22 +1,119 @@
 id: evt-virginia-2023-02-02
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Virginia, 2 February 2023 (law-enforcement aircrew report)
 category: uap
 period:
   start: '2023-02-02'
-region: Virginia (place within the state not given in the catalog)
-description: 'An FAA SkyWatch Incident Report records a law-enforcement aircrew orbiting at 1,200 ft who saw something move
-  fast left to right about 200 ft below them, then rise vertically and disappear; the crew said their surveillance camera
-  failed during the incident. Not compiled: known only from the PURSUE catalog description; the file has not been read here,
-  and no press, UFO-research or skeptic account has been looked for.'
+  end: '2023-02-02'
+region: Virginia (HEF given as origin and destination; the orbit position is not stated)
+description: 'A one-page FAA SkyWatch Incident Report, timed 00:59 on 2 February 2023 (zone not stated), records a law-enforcement
+  aircrew of three orbiting at 1200 feet who could not identify a phenomenon that moved fast from left to right at about 1000
+  feet, then went vertical and was lost; their surveillance camera failed. It is the only account found: no press, UFO-research
+  or skeptic account specific to the incident was located.'
 referenced_by:
-- col-pursue
-- doc-pursue-faa-uap-d007
-members:
-  documents:
+  - col-pursue
   - doc-pursue-faa-uap-d007
+members:
+  reports:
+    - rpt-2023-02-02-virginia-law-enforcement-aircrew
+  documents:
+    - doc-pursue-faa-uap-d007
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - aircrew
+  - government_release
+witnesses_summary:
+  - role: police
+    note: A law-enforcement aircrew, 3 on board as written; no agency named.
+    source: rpt-2023-02-02-virginia-law-enforcement-aircrew
+objects_summary:
+  text: One unidentified aerial phenomenon, reported moving fast left to right, then going vertical and lost from sight.
+  source: rpt-2023-02-02-virginia-law-enforcement-aircrew
+timeline:
+  - when: 2 Feb 2023, 00:59 (zone not stated)
+    start: 2023-02-02T00:59
+    what: 'The SkyWatch entry is timed here: a law-enforcement aircrew orbiting at 1200 feet reports an unidentified phenomenon
+      off its left side, moving fast left to right at about 1000 feet, then vertical and lost; the surveillance camera failed;
+      MX and AWO notified. Marked paged and closed.'
+    records:
+      - rpt-2023-02-02-virginia-law-enforcement-aircrew
+    sources:
+      - ref: doc-pursue-faa-uap-d007
+        strength: verified_ocr_or_transcription
+  - when: 11 Dec 2026
+    start: '2026-12-11'
+    what: The one-page file is published in PURSUE release 09 on the war.gov site.
+    records: []
+    sources:
+      - ref: doc-pursue-faa-uap-d007
+        strength: located
+conflicts:
+  - id: cf-va23-height
+    record: rpt-2023-02-02-virginia-law-enforcement-aircrew
+    field: features.altitude
+    description: The catalog description puts the phenomenon about 200 feet below the plane; the file read gives the plane
+      at 1200 feet and the phenomenon at about 1000 feet and does not say "below".
+    status: open
+    candidates:
+      - value: approximately 200 feet below the plane (catalog)
+        refs:
+          - doc-pursue-faa-uap-d007
+      - value: approximately 1000 feet, plane orbiting at 1200 feet (file remarks)
+        refs:
+          - doc-pursue-faa-uap-d007
+    next_step: '"Lean: the catalog figure equals 1200 minus 1000, so it may be the cataloguer''s arithmetic; the file is the
+      primary wording. Next: view the page image and look for a follow-up file for DCA220008."'
+open_questions:
+  - id: oq-va23-place
+    question: Where was the plane orbiting (only HEF is given), and which agency flew it (the operator is blank)?
+    records:
+      - rpt-2023-02-02-virginia-law-enforcement-aircrew
+    next_sources:
+      - doc-pursue-faa-uap-d007
+  - id: oq-va23-time
+    question: Is 00:59 UTC or local time, and is it the time of the sighting or of the entry?
+    records:
+      - rpt-2023-02-02-virginia-law-enforcement-aircrew
+    next_sources:
+      - doc-pursue-faa-uap-d007
+  - id: oq-va23-sky
+    question: What were the sky conditions, including whether the Moon was up, and what other traffic or drones were near?
+      Not checked in any source read.
+    records:
+      - rpt-2023-02-02-virginia-law-enforcement-aircrew
+    next_sources: []
+  - id: oq-va23-camera
+    question: Was the camera failure related to the sighting? The file does not link them, and no recording is known.
+    records:
+      - rpt-2023-02-02-virginia-law-enforcement-aircrew
+    next_sources:
+      - doc-pursue-faa-uap-d007
+  - id: oq-va23-redaction
+    question: What is redacted? The catalog marks the file as redacted; the page image has not been viewed.
+    records: []
+    next_sources:
+      - doc-pursue-faa-uap-d007
+  - id: oq-va23-terms
+    question: What do MX, AWO and the reference DCA220008 mean, and does a follow-up file exist?
+    records:
+      - rpt-2023-02-02-virginia-law-enforcement-aircrew
+    next_sources: []
+claims_ledger:
+  - claim: The plane's onboard surveillance camera failed during the incident.
+    status_as_written: Stated in the SkyWatch remarks and repeated in the catalog description; no other source, and the file
+      does not link it to the sighting.
+    refs:
+      - doc-pursue-faa-uap-d007
+narrative_drift:
+  - topic: Height and manner of the phenomenon's departure
+    earliest: 'File remarks (entry timed 2 Feb 2023): fast left to right at approximately 1000 feet, plane at 1200 feet;
+      "went vertical and was lost".'
+    later: 'Catalog description (11 Dec 2026): moved "rapidly", approximately 200 feet below the plane, then ascending
+      vertically and disappearing.'
+    refs:
+      - doc-pursue-faa-uap-d007

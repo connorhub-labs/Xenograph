@@ -1,0 +1,129 @@
+id: rpt-2023-02-02-virginia-law-enforcement-aircrew
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-faa-uap-d007
+  pages: '1'
+  note: FAA SkyWatch Incident Report; the catalog description is a second wording of the same entry.
+category: aerial
+observed:
+  start:
+    origin: source_text
+    ref: doc-pursue-faa-uap-d007
+    pages: '1'
+    verification: verified_ocr
+    as_written: 00:59 02/02/2023
+    value: 2023-02-02T00:59
+    precision: minute
+    status: known
+    note: Time zone not stated. The footer gives 2023-02-02T00:59. This is the time of the SkyWatch entry; the file does not
+      say whether it is the time of the observation.
+location:
+  as_written: Virginia (origin and destination HEF)
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-pursue-faa-uap-d007
+  note: The file gives only HEF as origin and destination; where the plane was orbiting is not stated. The catalog gives
+    "Virginia".
+witnesses:
+  count:
+    origin: source_text
+    ref: doc-pursue-faa-uap-d007
+    pages: '1'
+    verification: verified_ocr
+    value: 3
+    as_written: 3 "SOB"
+    status: known
+    note: The abbreviation is not defined in the file; read here as people on board.
+  kind:
+  - law_enforcement
+features:
+  motion:
+  - origin: source_text
+    ref: doc-pursue-faa-uap-d007
+    pages: '1'
+    verification: verified_ocr
+    term: fast_steady
+    as_written: fast moving left to right
+    detail: at approximately 1000 feet, as written
+  - origin: source_text
+    ref: doc-pursue-faa-uap-d007
+    pages: '1'
+    verification: verified_ocr
+    term: ascending
+    as_written: went vertical
+    detail: The catalog wording is "ascending vertically and disappearing".
+  - origin: source_text
+    ref: doc-pursue-faa-uap-d007
+    pages: '1'
+    verification: verified_ocr
+    term: disappearing_reappearing_reported
+    as_written: was lost
+    detail: The file does not say how or why sight was lost.
+  altitude:
+    value: 1000
+    unit: ft
+    as_written: approximately 1000 feet
+    precision: approx
+    status: conflicting
+    candidates:
+    - origin: source_text
+      ref: doc-pursue-faa-uap-d007
+      pages: '1'
+      verification: verified_ocr
+      value: about 1000 ft, with the plane orbiting at 1200 ft
+      as_written: approximately 1000 feet
+      note: The file does not say whether this is above sea level or ground level.
+    - value: about 200 ft below the plane
+      as_written: '"approximately 200 feet below the aircraft"'
+      origin: secondary
+      ref: doc-pursue-faa-uap-d007
+      verification: unverified
+      note: PURSUE catalog description; the file read does not use "200 feet" or "below".
+    note: cf-va23-height
+  object_count:
+    origin: source_text
+    ref: doc-pursue-faa-uap-d007
+    pages: '1'
+    verification: verified_ocr
+    value: 1
+    as_written: an unidentified aerial phenomenon
+    status: known
+    note: Singular in the file; no count is given.
+sensors:
+- kind: video
+  status: known
+  value: The plane's onboard surveillance camera failed (as reported)
+  refs:
+  - ref: doc-pursue-faa-uap-d007
+    pages: '1'
+  note: The file records the failure; no image or video from the incident is known. The file does not link the failure to
+    the sighting.
+details:
+- origin: source_text
+  ref: doc-pursue-faa-uap-d007
+  pages: '1'
+  verification: verified_ocr
+  text: The aircrew could not identify what they saw; the phenomenon was seen off the plane's left side while the plane
+    was orbiting at 1200 feet.
+- origin: source_text
+  ref: doc-pursue-faa-uap-d007
+  pages: '1'
+  verification: verified_ocr
+  text: The record is a SkyWatch entry marked paged and closed, with NCRCC as point of origin and reporting facility. The
+    remarks end by saying MX and AWO were notified; these abbreviations are not expanded in the file.
+- origin: source_text
+  ref: doc-pursue-faa-uap-d007
+  pages: '1'
+  verification: verified_ocr
+  text: The remarks open with the reference "DCA220008"; no other file for that reference is known.
+summary: A law-enforcement aircrew of three, orbiting at 1200 feet from and to HEF, reported an unidentified aerial phenomenon
+  off the left side that moved fast from left to right at about 1000 feet, then went vertical and was lost; their surveillance
+  camera failed. Known only from a one-page FAA SkyWatch entry timed 00:59 on 2 February 2023 (zone not stated).
+privacy:
+  names_removed: false
+  note: No person or agency is named in the source; the operator type is law enforcement and the operator field is blank.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
