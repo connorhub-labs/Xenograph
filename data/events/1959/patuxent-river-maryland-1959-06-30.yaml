@@ -1,0 +1,173 @@
+id: evt-patuxent-river-1959
+record_type: event
+event_kind: encounter
+record_status: complete
+title: 'Patuxent River, Maryland, 30 June 1959: a gold oblate object seen by a Navy man and a girl'
+category: uap
+region: NAS Patuxent River, St. Mary's County, Maryland
+write_up: docs/events/patuxent-river-1959.md
+period:
+  start: '1959-06-30'
+  end: '1959-06-30'
+description: 'At about 8:23 p.m. EDST on 30 June 1959 a Navy man on active duty and a girl, 9, at Patuxent River Naval Air Station saw one oblate, brilliant gold, metallic-looking object with sharp edges, about nine times longer than deep, about a mile to the north. It flew straight and level at an estimated 4,000 ft for 20 to 30 seconds without trail or sound and vanished suddenly. Project Blue Book marked the case Unidentified. The sources are thin: one official file (four pages of the scan belong to the case) and list entries that repeat it; no contemporary press, UFO-group periodical or independent investigation was found, and one skeptic-side blog treats it as insufficient information.'
+case_types:
+  - other
+duration:
+  as_written: 20 to 30 seconds
+  source: bluebook-1959-06-30-patuxent-river-maryland
+  note: A web summary of the case file that was not used as a source gives 2 to 3 seconds; the file says 20 to 30.
+witnesses_summary:
+  - role: military
+    count: 1
+    note: A Navy man on active duty; the file also has '17 years' after his rank, which may be age or service.
+    source: bluebook-1959-06-30-patuxent-river-maryland
+  - role: civilian
+    count: 1
+    note: A girl, 9, whose relation to him is not stated.
+    source: bluebook-1959-06-30-patuxent-river-maryland
+objects_summary:
+  text: One oblate, uniformly brilliant gold, metallic-looking object with sharp edges, no trail, exhaust or sound, in straight level flight.
+  source: bluebook-1959-06-30-patuxent-river-maryland
+explanation_families:
+  - id: blue_book_unidentified
+    label: 'Blue Book: unidentified'
+  - id: insufficient_information_reflection
+    label: 'CENAP: insufficient information'
+members:
+  reports:
+    - bluebook-1959-06-30-patuxent-river-maryland
+  documents:
+    - doc-bb-1959-06-30-patuxent-river-file-6409
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-36
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-berliner-bluebook-unknowns-list
+    - doc-nicap-1959-chronology-patuxent-entry
+    - doc-project1947-navcat-usn-draft2-patuxent-entry
+    - doc-cenap-2020-11-10-blue-book-teil-58
+  people:
+    - witness:patuxent-1959-navy-observer
+    - witness:patuxent-1959-girl
+    - person:don-berliner
+  analyses:
+    - ana-bluebook-1959-06-30-patuxent-river-maryland-af-evaluation
+    - ana-bluebook-1959-06-30-patuxent-river-maryland-record-card
+    - ana-cenap-2020-patuxent-river-insufficient-information
+    - ana-berliner-patuxent-river-unknown-listing
+timeline:
+  - when: Date not read
+    start: '1959'
+    what: Blue Book marks the case Unidentified; the card's evaluation date was not read, and the case is entry 34 in the June 1959 listing.
+    sources:
+      - ref: doc-bb-1959-06-30-patuxent-river-file-6409
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+  - when: 30 June 1959, 2023 EDST
+    start: 1959-06-30T20:23-04:00
+    what: The two observers see the object near building 924; sunset was about 2034 EDT according to the CENAP blog, not checked here.
+    sources:
+      - ref: doc-bb-1959-06-30-patuxent-river-file-6409
+        strength: verified_primary
+  - when: 2 July 1959
+    start: '1959-07-02'
+    what: The air station sends a Navy message with the observation report to the Air Force.
+    sources:
+      - ref: doc-bb-1959-06-30-patuxent-river-file-6409
+        strength: verified_primary
+  - when: '2015'
+    start: '2015'
+    what: Gross's list of Blue Book unknowns carries file 6409.
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+  - when: 10 November 2020
+    start: '2020-11-10'
+    what: A CENAP blog post, citing SUNlite 3/2020, lists the case as insufficient information and suggests a reflecting plane.
+    sources:
+      - ref: doc-cenap-2020-11-10-blue-book-teil-58
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-patuxent-1959-witnesses
+    record: bluebook-1959-06-30-patuxent-river-maryland
+    field: witnesses.count
+    description: How many observers there were and who they were.
+    status: open
+    candidates:
+      - value: Two, a Navy man and a girl, 9
+        refs:
+          - doc-bb-1959-06-30-patuxent-river-file-6409
+      - value: One, a Navy commander (NICAP chronology; CENAP blog)
+        refs:
+          - doc-nicap-1959-chronology-patuxent-entry
+          - doc-cenap-2020-11-10-blue-book-teil-58
+    next_step: The later lists repeat the card and may have dropped the child; the Navy message is the only first-hand paper.
+  - id: cf-patuxent-1959-seventeen
+    record: bluebook-1959-06-30-patuxent-river-maryland
+    field: witnesses.count
+    description: Whether '17 years' after the observer's rank in the Navy message is his age or his years of service.
+    status: open
+    candidates:
+      - value: Age, 17
+        refs:
+          - doc-bb-1959-06-30-patuxent-river-file-6409
+      - value: Years of service
+        refs:
+          - doc-bb-1959-06-30-patuxent-river-file-6409
+    next_step: Not decidable from the text; a clearer copy of the message page is needed.
+open_questions:
+  - id: oq-patuxent-1959-observer
+    question: Who was the Navy observer and what was his relation to the girl? His name is blacked out in the file.
+    records:
+      - bluebook-1959-06-30-patuxent-river-maryland
+  - id: oq-patuxent-1959-seventeen
+    question: Does '17 years' mean his age or his service?
+    records:
+      - bluebook-1959-06-30-patuxent-river-maryland
+  - id: oq-patuxent-1959-gmt
+    question: What is the GMT group on the record card? Its middle digit is unreadable.
+    records:
+      - bluebook-1959-06-30-patuxent-river-maryland
+  - id: oq-patuxent-1959-date
+    question: When was the Blue Book evaluation made, and by whom? The card's date was not read.
+    records:
+      - bluebook-1959-06-30-patuxent-river-maryland
+  - id: oq-patuxent-1959-press
+    question: Did Washington or Maryland papers, or APRO, NICAP, Saucers or Flying Saucer Review, report it in 1959? None was found.
+    records:
+      - bluebook-1959-06-30-patuxent-river-maryland
+claims_ledger:
+  - claim: A Navy man and a girl saw a gold oblate object fly level for 20 to 30 seconds and vanish.
+    status_as_written: Two observers in the Navy message; no further investigation in the pages read.
+    refs:
+      - doc-bb-1959-06-30-patuxent-river-file-6409
+  - claim: Blue Book left the case unidentified.
+    status_as_written: UNIDENTIFIED on the record card and in the case listing.
+    refs:
+      - doc-bb-1959-06-30-patuxent-river-file-6409
+      - doc-usaf-bb-case-listing-1959-1965
+narrative_drift:
+  - topic: Observers
+    earliest: 'Navy message (1959): a Navy man and a girl, 9'
+    later: 'NICAP chronology (undated) and CENAP blog (2020): one Navy commander'
+    refs:
+      - doc-bb-1959-06-30-patuxent-river-file-6409
+      - doc-nicap-1959-chronology-patuxent-entry
+      - doc-cenap-2020-11-10-blue-book-teil-58
+  - topic: Shape and ratio
+    earliest: 'Card and message (1959): oblate, length to depth about 9 to 1, sharp edges'
+    later: 'Berliner list and NavCat draft (undated): metallic gold oblate, 9:1 ratio; edges and the observer''s ruled-out list are dropped'
+    refs:
+      - doc-bb-1959-06-30-patuxent-river-file-6409
+      - doc-nicap-berliner-bluebook-unknowns-list
+      - doc-project1947-navcat-usn-draft2-patuxent-entry
+  - topic: Distance, altitude and interpretation
+    earliest: 'File (1959): about 4,000 ft, about a mile north; mirage or reflection considered on the card'
+    later: 'CENAP blog (2020): same figures with sunset time; a reflecting plane suggested, one witness'
+    refs:
+      - doc-bb-1959-06-30-patuxent-river-file-6409
+      - doc-cenap-2020-11-10-blue-book-teil-58
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude, Sonnet 5.5)
