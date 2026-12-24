@@ -245,5 +245,188 @@ class ReleaseFlow(unittest.TestCase):
         self.assertEqual((plan["mode"], plan["go"], plan["groups"]), ("off", False, []))
 
 
+# A validator closer to the real one: it prints data paths relative to data/, honours --changed-since (so a pre-check
+# misses breakage in records the branch did not touch), and fails every record citing doc-shared once that document
+# is marked PARTLY read: the failure lines name doc-shared, not the branch's own file.
+VALIDATE2 = r'''
+import glob, subprocess, sys
+recs = sorted(glob.glob("data/**/*.yaml", recursive=True))
+texts = {p.replace("\\", "/"): open(p, encoding="utf-8").read() for p in recs}
+partly = any("id: doc-shared" in t and "PARTLY" in t for t in texts.values())
+errs = []
+for p, t in texts.items():
+    rel = p[len("data/"):]
+    if "BAD" in t:
+        errs.append((p, f"ERROR   {rel}: marked bad"))
+    if partly and "cites: doc-shared" in t:
+        errs.append((p, f"ERROR   {rel}: sources/0: doc-shared is pages_checked; cite pages from pages_read"))
+if "--changed-since" in sys.argv:
+    ref = sys.argv[sys.argv.index("--changed-since") + 1]
+    changed = set(subprocess.run(["git", "diff", "--name-only", ref], capture_output=True, text=True).stdout.split())
+    errs = [e for e in errs if e[0] in changed]
+for _p, e in errs:
+    print(e)
+print(f"\n{len(recs)} files checked (x); {len(errs)} errors, 0 warnings")
+sys.exit(1 if errs else 0)
+'''
+
+
+class StagedFlow(unittest.TestCase):
+    """The workflow's path: plan, pre-checks, combine --stage round0, the round's tests as separate runs (the matrix
+    jobs, each in its own clone), decide, finalize. A branch that marks a shared document as partly read passes its
+    pre-check but breaks records it never touched; blame names it from the document ID in the failure lines, so one
+    round settles the release. The local run (combine without --stage) gives the same release."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.mkdtemp(prefix="reltest2-")
+        origin, seed = os.path.join(cls.tmp, "origin.git"), os.path.join(cls.tmp, "seed")
+        git(cls.tmp, "init", "-q", "--bare", "-b", "main", origin)
+        git(cls.tmp, "init", "-q", "-b", "main", seed)
+        write(seed, "validate/validate.py", VALIDATE2)
+        write(seed, "build/tidy.py", TIDY)
+        write(seed, "site/check_site.py", SITE)
+        write(seed, "VERSION", "v0.4.0\n")
+        write(seed, "RELEASE_NOTES.md", "# v0.4.0\n\nOld notes.\n")
+        write(seed, "README.md", "# X\n\nWorked events so far: [A](docs/events/a.md). Hearings: none. Collections: none.\n")
+        write(seed, "data/documents/2000/shared.yaml", "id: doc-shared\nrecord_type: document\n")
+        for n in ("a", "b", "c"):
+            write(seed, f"data/events/2000/{n}.yaml", f"id: evt-{n}\nrecord_type: event\ncites: doc-shared\n")
+        git(seed, "add", "-A")
+        git(seed, "commit", "-q", "-m", "Release v0.4.0: base")
+        git(seed, "remote", "add", "origin", origin)
+        git(seed, "push", "-q", "origin", "main")
+        for i, (name, files) in enumerate([
+                ("g1", {"data/events/2001/g1.yaml": "id: evt-g1\n"}),
+                ("g2", {"data/events/2001/g2.yaml": "id: evt-g2\n"}),
+                ("shared", {"data/documents/2000/shared.yaml": "id: doc-shared\nrecord_type: document\nnote: PARTLY\n"}),
+                ("g3", {"data/events/2001/g3.yaml": "id: evt-g3\n"}),
+                ("g4", {"data/events/2001/g4.yaml": "id: evt-g4\n"}),
+                ("g5", {"data/events/2001/g5.yaml": "id: evt-g5\n"})]):
+            git(seed, "checkout", "-q", "-B", "b-" + name, "main")
+            for rel, text in files.items():
+                write(seed, rel, text)
+            git(seed, "add", "-A")
+            date = f"2026-12-20T10:0{i}:00+00:00"
+            run(seed, "git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", "commit", "-q", "-m",
+                f"Add {name}", env={"GIT_COMMITTER_DATE": date, "GIT_AUTHOR_DATE": date})
+            git(seed, "push", "-q", "origin", f"b-{name}:refs/heads/build/{name}")
+        cls.origin = origin
+        cls.env = {"RELEASE_SINCE": "2026-12-01", "RELEASE_PRECHECK_JOBS": "2", "RELEASE_BISECT_JOBS": "4",
+                   "GITHUB_OUTPUT": "", "GITHUB_STEP_SUMMARY": ""}
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.tmp, ignore_errors=True)
+
+    def clone(self, name):
+        path = os.path.join(self.tmp, name)
+        git(self.tmp, "clone", "-q", self.origin, path)
+        for k, v in (("user.name", "t"), ("user.email", "t@example.invalid")):   # runners have no git identity
+            git(path, "config", k, v)
+        return path
+
+    def rel(self, repo, *args):
+        p = run(repo, sys.executable, RELEASE, *args, "--repo", repo, check=False, env=self.env)
+        if p.returncode:
+            raise AssertionError(f"release.py {args[0]} exit {p.returncode}:\n{p.stdout}\n{p.stderr}")
+        return p.stdout
+
+    def test_staged_equals_local(self):
+        out = os.path.join(self.tmp, "out")
+        work = self.clone("work")
+        plan = os.path.join(out, "plan.json")
+        os.makedirs(out)
+        self.rel(work, "plan", "--out", plan, "--mode", "dry", "--fetch", "--now", "2026-12-23T22:00:00Z")
+        pres = []
+        for g in range(len(load(plan)["groups"])):
+            pres.append(os.path.join(out, f"pre{g}.json"))
+            self.rel(work, "precheck", "--plan", plan, "--group", str(g), "--out", pres[-1])
+        self.assertTrue(all(r["ok"] for f in pres for r in load(f)["results"]))   # the pre-check misses it
+
+        # combine job: round 0 only
+        c0 = os.path.join(out, "c0")
+        log0 = self.rel(work, "combine", "--plan", plan, "--prechecks", *pres, "--out-dir", c0, "--trailer", "",
+                        "--stage", "round0")
+        self.assertRegex(log0, r"\[\d\d:\d\d:\d\d\] test r0-0 \(6 branches\): FAIL \(validate\) in \d+ s")
+        self.assertIn("blame: 1 suspect(s) ['shared']", log0)
+        st0 = load(os.path.join(c0, "state.json"))
+        self.assertEqual(st0["suspects"], ["shared"])
+        self.assertEqual(len(st0["pending"]), 4)                     # the rest, plus three prefixes at the same time
+        self.assertEqual(st0["pending"][0]["names"], ["g1", "g2", "g3", "g4", "g5"])
+        states, results = os.path.join(out, "states"), os.path.join(out, "results")
+        os.makedirs(states)
+        shutil.copy(os.path.join(c0, "state.json"), os.path.join(states, "state-r0.json"))
+
+        # round 1: each test in its own fresh clone (a matrix job)
+        for t in st0["pending"]:
+            job = self.clone("job-" + t["id"])
+            log = self.rel(job, "test", "--state", os.path.join(states, "state-r0.json"), "--test-id", t["id"],
+                           "--out-dir", results, "--fetch")
+            self.assertRegex(log, rf"test {t['id']} \(\d+ branches\): (PASS|FAIL)")
+        self.rel(work, "decide", "--state", os.path.join(states, "state-r0.json"), "--results", results,
+                 "--out-dir", states, "--name", "state-r1.json")
+        st1 = load(os.path.join(states, "state-r1.json"))
+        self.assertEqual((st1["pending"], st1["final"]["release"]), ([], ["g1", "g2", "g3", "g4", "g5"]))
+
+        # finalize job: picks the passing candidate's own bundle
+        fin = os.path.join(out, "fin")
+        self.rel(work, "finalize", "--plan", plan, "--states", states, "--results", results, "--out-dir", fin)
+        r = load(os.path.join(fin, "result.json"))
+        self.assertEqual([m["name"] for m in r["merged"]], ["g1", "g2", "g3", "g4", "g5"])
+        self.assertEqual({a["name"]: a["code"] for a in r["aside"]}, {"shared": "fails_in_combination"})
+        self.assertEqual((r["deferred"], r["rounds"], r["chosen_test"]), ([], 1, "r1-0"))
+        self.assertIn("doc-shared is pages_checked", " ".join(r["aside"][0]["messages"]))
+        # the bundle is the checked tree, and the push check accepts it
+        pushc = self.clone("pushc")
+        p = run(pushc, sys.executable, RELEASE, "verify", "--repo", pushc, "--bundle", os.path.join(fin, "release.bundle"),
+                "--base", load(plan)["base"], "--head", r["head"], check=False, env=self.env)
+        self.assertTrue(p.stdout.startswith("push:"), p.stdout + p.stderr)
+        git(pushc, "fetch", "-q", os.path.join(fin, "release.bundle"), "refs/heads/release-work:refs/x")
+        self.assertEqual(git(pushc, "show", f"{r['head']}:VERSION"), "v0.5.0")
+        self.assertNotIn("PARTLY", git(pushc, "show", f"{r['head']}:data/documents/2000/shared.yaml"))
+
+        # the same plan run locally in one go gives the same release
+        loc = os.path.join(out, "local")
+        llog = self.rel(work, "combine", "--plan", plan, "--prechecks", *pres, "--out-dir", loc, "--trailer", "")
+        rl = load(os.path.join(loc, "result.json"))
+        self.assertEqual([m["name"] for m in rl["merged"]], [m["name"] for m in r["merged"]])
+        self.assertEqual([(a["name"], a["code"]) for a in rl["aside"]], [(a["name"], a["code"]) for a in r["aside"]])
+        self.assertIn("settled after 1 of 4 test(s)", llog)               # one after another: stops early
+        self.assertIn("round 1: 1 test(s), 1 pass, 0 fail", llog)
+        self.assertEqual(git(work, "rev-parse", "release-work"), rl["head"])
+
+
+class WorkflowShape(unittest.TestCase):
+    """auto-release.yml: the switch gates every job that touches branches; only the push job can write."""
+
+    def test_gates_and_permissions(self):
+        import yaml
+        wf = yaml.safe_load(read(os.path.join(HERE, "..", "..", "workflows", "auto-release.yml")))
+        jobs = wf["jobs"]
+        self.assertEqual(wf.get("permissions"), {})
+
+        def needs(j):
+            n = jobs[j].get("needs") or []
+            return {n} if isinstance(n, str) else set(n)
+
+        def upstream(j, seen=None):
+            seen = set() if seen is None else seen
+            for n in needs(j):
+                if n not in seen:
+                    seen.add(n)
+                    upstream(n, seen)
+            return seen
+        for name, job in jobs.items():
+            perms = job.get("permissions")
+            self.assertIsNotNone(perms, name)
+            if name != "push":
+                self.assertNotEqual(perms.get("contents"), "write", name)
+            if name not in ("plan", "switched-off"):
+                self.assertIn("plan", upstream(name), f"{name} does not wait for the plan (and its switch)")
+        self.assertIn("vars.AUTO_RELEASE == 'on'", jobs["plan"]["if"])
+        self.assertIn("needs.plan.outputs.mode == 'live'", jobs["push"]["if"])
+
+
 if __name__ == "__main__":
     unittest.main()

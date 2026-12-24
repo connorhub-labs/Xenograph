@@ -7,9 +7,14 @@ Commands (each writes JSON for the next step and Markdown for the job summary):
   precheck  for each branch of one group: main + that branch, generated-block conflicts through the resolver,
             tidy, incremental validate. Says which branches are clean on their own
   base      tidy --check and full validate on main (main must validate before a release)
-  combine   merge every clean branch onto main in order, tidy, write the release notes and VERSION, validate once
-            and check the site once; only if that fails, split the set to find the branches that break it.
-            Writes release.bundle (main..release), result.json, set-aside.json and fix-request.md
+  combine   round 0: merge every clean branch onto main in order, tidy, write the release notes and VERSION,
+            validate once and check the site once. If that fails, map the failures to the branches behind them
+            (blame), then at most two rounds of tests to find the largest set that passes. A local run does the
+            rounds itself; the workflow passes --stage round0 and runs them as matrix jobs:
+  test      (matrix job) build and check one candidate of a round
+  decide    record a round's results and queue the next round, or settle the final choice
+  finalize  write release.bundle (the chosen candidate's own, checked tree), result.json, set-aside.json and
+            fix-request.md
   verify    (push job) check a bundle before it is pushed: descends from the main it was built on, changes no
             protected path, main has not moved. Runs git only, never code from the branches
 
@@ -22,6 +27,7 @@ Local dry run on a clone: see .github/release/README.md.
 from __future__ import annotations
 
 import argparse
+import glob
 import json
 import os
 import re
@@ -236,7 +242,8 @@ def cmd_plan(a):
         "settings": {"min_branches": settings.min_branches, "max_wait_h": settings.max_wait_h,
                      "slots": list(settings.slots), "tz": settings.tz, "quiet_min": settings.quiet_min,
                      "max_branches": settings.max_branches, "since": settings.since,
-                     "precheck_jobs": settings.precheck_jobs, "hold_count": len(settings.hold)},
+                     "precheck_jobs": settings.precheck_jobs, "bisect_jobs": settings.bisect_jobs,
+                     "hold_count": len(settings.hold)},
     }
     write_json(a.out, plan)
     gh_output(mode=mode, go="true" if go else "false", base=base,
@@ -350,17 +357,34 @@ def cmd_base(a):
 
 
 # ---------------------------------------------------------------- combine
-class Builder:
-    """Builds main + a list of branches on WORK, checks it, caches results by branch list."""
+# Every test is a full release candidate: main + an ordered list of branches, tidy (its own commit), the release
+# notes and the release commit, then validate and (only if validate passes: cheap check first) the site check, on
+# exactly that committed tree. A candidate that passes is kept as a bundle, so the release is a tree that was checked
+# in full as it is; nothing is rebuilt afterwards.
+#
+# Round 0 tests every clean branch together. If that fails, the failure lines are mapped to the branches that changed
+# what they name (relcore.blame), and rounds 1 and 2 test up to RELEASE_BISECT_JOBS candidates each, at the same time
+# (matrix jobs in the workflow; one after the other in a local run). The tests of a round are chosen by
+# relcore.decide; after two rounds the largest set that passed is released, branches proven to break a passing set
+# are set aside, and the rest wait for the next run.
+STATE_SCHEMA = 2
+MAX_ROUNDS = 2
 
-    def __init__(self, repo, base, site_check):
-        self.repo, self.base, self.site_check = repo, base, site_check
-        self.cache = {}          # tuple(names) -> dict(ok, head, merges, conflicts, messages)
-        self.timings = []
+
+def stamp():
+    return datetime.now(timezone.utc).strftime("%H:%M:%S")
+
+
+class Builder:
+    """Builds and checks release candidates on WORK in one clone."""
+
+    def __init__(self, repo, base, site_check, out_dir, notes_jobs=None, trailer=None):
+        self.repo, self.base, self.site_check, self.out = repo, base, site_check, out_dir
+        self.notes_jobs, self.trailer = notes_jobs, trailer
 
     def build(self, names):
         """Merge names in order onto base. Branches that no longer merge on top of the earlier ones are dropped
-        (returned in 'conflicts'). Then tidy; tidy's changes become their own commit."""
+        (returned in 'conflicts')."""
         repo = self.repo
         clean_tree(repo)
         git(repo, "checkout", "-q", "-B", WORK, self.base)
@@ -385,42 +409,155 @@ class Builder:
         if not ok(self.repo, "diff", "--cached", "--quiet"):
             git(self.repo, "commit", "-q", "-m", f"Tidy after merging {n_merged} build branches")
 
-    def check(self, with_site):
-        """validate (and the site check) on the current tree. Returns (ok, messages)."""
+    def check(self):
+        """validate, then the site check, on the committed tree. Returns (ok, messages, stage, failures, timings):
+        failures = every ERROR / FAIL line (for relcore.blame), messages = the first ones plus the summary line."""
+        timings = []
         assert_checkers_from(self.repo, self.base)
         r, vl, t = py(self.repo, "validate/validate.py", "-q")
-        self.timings.append(("validate", round(t)))
+        timings.append(("validate", round(t)))
         last = [l for l in vl if "files checked" in l][-1:]
         if r or not last:
-            return False, errors_of(vl) + last, "validate"
-        msgs = last
-        if with_site and self.site_check:
+            fails = [l for l in vl if l.startswith("ERROR ")]
+            if any(l.startswith("Traceback") for l in vl) or not fails:
+                fails.append("validate.py: " + (errors_of(vl, 1) or ["no output"])[0])   # maps to no branch
+            return False, errors_of(vl) + last, "validate", fails, timings
+        msgs = list(last)
+        if self.site_check:
             r, sl, t = py(self.repo, "site/check_site.py")
-            self.timings.append(("check_site", round(t)))
+            timings.append(("check_site", round(t)))
             # "missing stubs/index.html" is a known Windows-only artefact (local dry runs); Linux never has it
             fails = [l for l in sl if re.match(r"^FAIL |^Traceback|Error:", l)
                      and not re.match(r"^FAIL missing stubs/index\.html", l)]
             sumline = [l for l in sl if "pages checked" in l][-1:]
             if fails or not sumline:
-                return False, fails[:15] + sumline, "check_site"
+                if not sumline and not fails:
+                    fails = ["check_site.py: no summary line"]
+                return False, fails[:15] + sumline, "check_site", fails, timings
             msgs += sumline
-        return True, msgs, ""
+        if not ok(self.repo, "diff", "--quiet", "HEAD"):
+            raise Fail("the checks changed tracked files; the checked tree would not be the released one")
+        return True, msgs, "", [], timings
 
-    def test(self, names, with_site):
-        key = (tuple(names), with_site)
-        if key in self.cache:
-            return self.cache[key]["ok"]
+    def candidate(self, test_id, names, rnd):
+        """Build and check one candidate. Returns its record; a passing one leaves <out>/<test_id>.bundle."""
+        t0 = time.time()
+        log(f"[{stamp()}] test {test_id}: {len(names)} branch(es), building")
         merges, conflicts = self.build(names)
         self.tidy_commit(len(merges))
-        good, msgs, stage = self.check(with_site)
-        self.cache[key] = {"ok": good and not conflicts, "head": git(self.repo, "rev-parse", "HEAD").strip(),
-                           "merges": merges, "conflicts": conflicts, "messages": msgs, "stage": stage}
-        log(f"   test of {len(names)} branch(es): {'pass' if good else 'FAIL (' + stage + ')'}"
-            + (f", {len(conflicts)} no longer merge" if conflicts else ""))
-        return self.cache[key]["ok"]
+        rec = {"id": test_id, "round": rnd, "names": list(names), "merged": [m["name"] for m in merges],
+               "conflicts": conflicts, "ok": None, "stage": "", "messages": [], "failures": [], "timings": [],
+               "head": None, "version": None, "notes_report": [], "message": "", "bundle": None,
+               "merges": [{"name": m["name"], "tip": m["tip"]} for m in merges]}
+        if conflicts and rnd > 0:
+            # a subset that no longer merges says nothing about the checks: the test counts as not run
+            rec.update(stage="merge", messages=[f"{c['name']} no longer merges ({', '.join(c['files'][:3])})"
+                                                for c in conflicts])
+        else:
+            notes = write_notes(self.repo, merges, os.path.join(self.out, f"{test_id}.msg"), self.notes_jobs,
+                                self.trailer) if merges else None
+            if notes:
+                git(self.repo, "add", "-u")
+                git(self.repo, "commit", "-q", "-F", notes["msg_file"])
+                rec.update(version=notes["version"], notes_report=notes["report"],
+                           message=open(notes["msg_file"], encoding="utf-8").read())
+            good, msgs, stage, fails, timings = self.check()
+            rec.update(ok=good, stage=stage, messages=msgs, failures=fails[:3000], timings=timings,
+                       head=git(self.repo, "rev-parse", "HEAD").strip())
+            if good and merges:
+                assert_checkers_from(self.repo, self.base)
+                rec["bundle"] = f"{test_id}.bundle"
+                git(self.repo, "bundle", "create", os.path.join(self.out, rec["bundle"]), f"{self.base}..{WORK}")
+        rec["seconds"] = round(time.time() - t0)
+        rec["finished"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        log(test_line(rec))
+        return rec
+
+
+def test_line(rec):
+    """One progress line per finished test (time, result, how long, the first failure)."""
+    res = {True: "PASS", False: "FAIL (" + rec["stage"] + ")", None: "NOT RUN (" + (rec["stage"] or "?") + ")"}[rec["ok"]]
+    times = ", ".join(f"{k} {v} s" for k, v in rec.get("timings", []))
+    first = f": {rec['messages'][0][:160]}" if rec["ok"] is not True and rec["messages"] else ""
+    return (f"[{stamp()}] test {rec['id']} ({len(rec['names'])} branches): {res} in {rec.get('seconds', '?')} s"
+            + (f" ({times})" if times else "") + first)
+
+
+def results_map(state):
+    """{tuple(names): True/False} of the tests that ran (merge-conflict tests count as not run)."""
+    return {tuple(t["names"]): t["ok"] for t in state["tests"] if t["ok"] is not None}
+
+
+def branch_keys_git(repo, base, order, tips):
+    """relcore.branch_keys for each branch: the files it changes and the IDs of the data records among them, at the
+    branch tip and on main (a deleted or renamed record is named by its old ID)."""
+    files = {n: [f for f in git(repo, "diff", "--name-only", "--no-renames", f"{base}...{tips[n]}").split("\n") if f]
+             for n in order}
+    specs = sorted({f"{rev}:{f}" for n in order for f in files[n] if f.startswith("data/") and f.endswith((".yaml", ".yml"))
+                    for rev in (tips[n], base)})
+    blobs = {}
+    if specs:
+        p = subprocess.run(["git", "-C", repo, "cat-file", "--batch"], input=("\n".join(specs) + "\n").encode("utf-8"),
+                           capture_output=True)
+        out, i = p.stdout, 0
+        for spec in specs:
+            nl = out.find(b"\n", i)
+            if nl < 0:
+                break
+            head = out[i:nl].split()
+            i = nl + 1
+            if len(head) == 3 and head[1] == b"blob":     # "<spec> missing" otherwise
+                size = int(head[2])
+                blobs[spec] = out[i:i + size].decode("utf-8", errors="replace")
+                i += size + 1
+    keys = {}
+    for n in order:
+        ids = set()
+        for f in files[n]:
+            for rev in (tips[n], base):
+                m = rc.ID_LINE.search(blobs.get(f"{rev}:{f}", ""))
+                if m:
+                    ids.add(m.group(1))
+        keys[n] = rc.branch_keys(files[n], ids)
+    return keys
+
+
+def summary_round(state, rnd, recs, nxt):
+    """One step-summary line per round, written as soon as the round is decided."""
+    passed = sum(1 for r in recs if r["ok"] is True)
+    failed = sum(1 for r in recs if r["ok"] is False)
+    slow = max((r.get("seconds") or 0 for r in recs), default=0)
+    what = (f"next: round {rnd + 1}, {len(nxt)} test(s) at once" if nxt else "next: final choice")
+    line = (f"- [{stamp()}] round {rnd}: {len(recs)} test(s), {passed} pass, {failed} fail"
+            + (f", {len(recs) - passed - failed} not run" if len(recs) - passed - failed else "")
+            + f", slowest {slow} s; {what}")
+    log(summary([line]))
+
+
+def decide_state(state, rnd, force_final=False):
+    """After round rnd: queue the next round's tests in state['pending'] or write state['final']."""
+    order = state["order"]
+    kind, v = rc.decide(order, results_map(state), MAX_ROUNDS if force_final else rnd, state["slots"],
+                        state.get("suspects") or [], max_rounds=MAX_ROUNDS)
+    state["round"] = rnd
+    if kind == "tests":
+        state["pending"] = [{"id": f"r{rnd + 1}-{i}", "names": list(t)} for i, t in enumerate(v)]
+        state["final"] = None
+    else:
+        state["pending"] = []
+        state["final"] = {"release": v["release"], "rejected": {n: list(k) for n, k in v["rejected"].items()},
+                          "deferred": v["deferred"]}
+    summary_round(state, rnd, [t for t in state["tests"] if t["round"] == rnd], state["pending"])
+    return state
+
+
+def matrix_of(state):
+    return {"test": [{"id": t["id"], "size": len(t["names"])} for t in state["pending"]]}
 
 
 def cmd_combine(a):
+    """Round 0 on the whole clean set. A local run (no --stage) goes on with the rounds and the final choice here;
+    the workflow runs the rounds as matrix jobs (test / decide) and the final choice as its own job (finalize)."""
     repo, out = a.repo, a.out_dir
     os.makedirs(out, exist_ok=True)
     plan = read_json(a.plan)
@@ -447,107 +584,209 @@ def cmd_combine(a):
     for n in pin_refs(repo, {n: tips[n] for n in clean}, fetch=a.fetch):
         clean.remove(n)
         deferred.append({"name": n, "reason": "planned tip not available; tried again on the next release"})
-    b = Builder(repo, base, site_check=not a.no_site)
-    result = {"base": base, "mode": plan["mode"], "head": None, "version": None, "merged": [], "timings": b.timings}
-
-    final_names = []
+    slots = a.bisect_jobs or (plan.get("settings") or {}).get("bisect_jobs") or 10
+    state = {"schema": STATE_SCHEMA, "base": base, "mode": plan["mode"], "created": plan["created"],
+             "started": t_start, "site_check": not a.no_site, "prechecks": bool(a.prechecks), "slots": int(slots),
+             "tips": tips, "aside": aside, "deferred": deferred, "order": [], "tests": [], "pending": [],
+             "suspects": [], "blame": None, "round": 0, "final": None,
+             "notes_jobs": a.notes_jobs, "trailer": a.trailer}
+    b = Builder(repo, base, not a.no_site, out, a.notes_jobs, a.trailer)
     if clean:
-        log(f"== combined test of {len(clean)} branches")
-        # first: everything together, release notes included, one validate and one site check
-        merges, conflicts = b.build(clean)
-        for c in conflicts:
+        log(f"== round 0: all {len(clean)} clean branches together")
+        rec = b.candidate("r0-0", clean, 0)
+        for c in rec["conflicts"]:
             deferred.append({"name": c["name"], "reason": "conflicts with another branch of this release in "
                              + ", ".join(c["files"][:5]) + "; tried again on the next release"})
-        names_in = [m["name"] for m in merges]
-        b.tidy_commit(len(merges))
-        notes = write_notes(repo, merges, out, a)
-        good, msgs, stage = b.check(with_site=True)
-        if good:
-            final_names, final_merges = names_in, merges
-        else:
-            log(f"   combined set fails ({stage}): {msgs[:3]}; finding the branches that break it")
-            # were the notes the problem? test the merges alone
-            if b.test(names_in, with_site=True):
-                raise Fail("the release notes do not validate: " + "; ".join(msgs[:5]))
-            for with_site in (False, True):
-                acc, rej, calls = rc.bisect(names_in, lambda lst: b.test(lst, with_site))
-                for n in rej:
-                    # the message of the smallest failing test that added n
-                    code = rc.ASIDE_SITE if with_site else (rc.ASIDE_COMBINED if a.prechecks else rc.ASIDE_VALIDATE)
-                    aside.append({"name": n, "tip": tips[n], "code": code,
-                                  "reason": ("the site check fails" if with_site else "validation fails")
-                                  + " with this branch added to the others", "messages": failing_messages(b, n)})
-                log(f"   bisect ({'site' if with_site else 'validate'}): {len(calls)} test(s), "
-                    f"{len(rej)} branch(es) set aside")
-                names_in = acc
-                if not names_in:
-                    break
-            final_names = names_in
-            if final_names:
-                merges, conflicts = b.build(final_names)
-                if conflicts:
-                    raise Fail("a branch that merged in the tests no longer merges: " + str(conflicts))
-                b.tidy_commit(len(merges))
-                notes = write_notes(repo, merges, out, a)
-                good, msgs, stage = b.check(with_site=True)
-                if not good:
-                    raise Fail(f"the final set fails ({stage}): " + "; ".join(msgs[:5]))
-                final_merges = merges
+        rec["names"] = rec["merged"]
+        state["order"] = list(rec["merged"])
+        state["tests"].append(rec)
+        if rec["ok"] is False and state["order"]:
+            keys = branch_keys_git(repo, base, state["order"], tips)
+            bl = rc.blame(rec["failures"], keys, state["order"])
+            state["blame"] = {k: bl[k][:20] if isinstance(bl[k], list) else bl[k] for k in bl}
+            state["suspects"] = bl["suspects"] if bl["clean"] else []
+            log(f"   blame: {len(bl['suspects'])} suspect(s) {bl['suspects'][:8]}, {len(bl['unmapped'])} line(s) "
+                f"naming no branch -> {'set the suspects aside and re-test the rest' if bl['clean'] else 'bisect'}")
+            summary([f"- blame: {', '.join(bl['suspects'][:8]) or 'none'}"
+                     + ("" if bl["clean"] else f" (not clean: {len(bl['unmapped'])} line(s) name no branch;"
+                                                " searching by prefixes)")])
+        decide_state(state, 0)
+    else:
+        state["final"] = {"release": [], "rejected": {}, "deferred": []}
+    write_json(os.path.join(out, "state.json"), state)
+    if a.stage == "round0":
+        gh_output(next="true" if state["pending"] else "false", matrix=matrix_of(state))
+        return 0
+    # local run: the rounds one test after another, in this clone
+    while state["pending"]:
+        rnd = state["round"] + 1
+        log(f"== round {rnd}: {len(state['pending'])} test(s)")
+        for i, t in enumerate(state["pending"]):
+            state["tests"].append(b.candidate(t["id"], t["names"], rnd))
+            # one after another, a round can stop early: once every branch is released or proven bad, the
+            # remaining tests of the round cannot change the outcome (the matrix jobs run them all at once)
+            kind, v = rc.decide(state["order"], results_map(state), rnd, state["slots"], state.get("suspects") or [],
+                                max_rounds=MAX_ROUNDS)
+            if kind == "final" and not v["deferred"] and i + 1 < len(state["pending"]):
+                log(f"   settled after {i + 1} of {len(state['pending'])} test(s); the rest of the round is skipped")
+                state["pending"] = state["pending"][:i + 1]
+                break
+        decide_state(state, rnd)
+        write_json(os.path.join(out, "state.json"), state)
+    return finalize(state, plan, out, repo)
 
-    if final_names:
-        git(repo, "add", "-u")
-        git(repo, "commit", "-q", "-F", notes["msg_file"])
-        head = git(repo, "rev-parse", "HEAD").strip()
-        assert_checkers_from(repo, base)
-        git(repo, "bundle", "create", os.path.join(out, "release.bundle"), f"{base}..{WORK}")
-        result.update(head=head, version=notes["version"], notes_report=notes["report"],
-                      merged=[{"name": m["name"], "tip": m["tip"]} for m in final_merges],
-                      message=open(notes["msg_file"], encoding="utf-8").read())
+
+def cmd_test(a):
+    """One test of a round (a matrix job): build and check the candidate, write <id>.json (and <id>.bundle)."""
+    state = read_json(a.state)
+    t = next((x for x in state["pending"] if x["id"] == a.test_id), None)
+    if t is None:
+        raise Fail(f"no pending test {a.test_id} in {a.state}")
+    os.makedirs(a.out_dir, exist_ok=True)
+    missing = pin_refs(a.repo, {n: state["tips"][n] for n in t["names"]}, fetch=a.fetch)
+    if missing:
+        raise Fail("planned tips not available: " + ", ".join(missing))
+    b = Builder(a.repo, state["base"], state["site_check"], a.out_dir, state.get("notes_jobs"), state.get("trailer"))
+    rnd = int(t["id"][1:].split("-")[0])
+    rec = b.candidate(t["id"], t["names"], rnd)
+    write_json(os.path.join(a.out_dir, f"{t['id']}.json"), rec)
+    clean_tree(a.repo)
+    return 0
+
+
+def merge_results(state, results_dir):
+    """Add the records of the pending tests found in results_dir; a test with no record (its job failed) is recorded
+    as not run, so it proves nothing."""
+    have = {t["id"] for t in state["tests"]}
+    rnd = state["round"] + 1
+    for t in state["pending"]:
+        if t["id"] in have:
+            continue
+        path = os.path.join(results_dir or "", f"{t['id']}.json")
+        if results_dir and os.path.exists(path):
+            rec = read_json(path)
+        else:
+            rec = {"id": t["id"], "round": rnd, "names": t["names"], "ok": None, "stage": "no result",
+                   "messages": ["the test job left no result"], "timings": [], "seconds": None}
+        log(test_line(rec))
+        state["tests"].append(rec)
+    return rnd
+
+
+def cmd_decide(a):
+    """After a round of matrix jobs: record their results, then queue the next round or settle the final choice."""
+    state = read_json(a.state)
+    if state["pending"] and not state["final"]:
+        rnd = merge_results(state, a.results)
+        decide_state(state, rnd)
+    os.makedirs(a.out_dir, exist_ok=True)
+    write_json(os.path.join(a.out_dir, a.name), state)
+    gh_output(next="true" if state["pending"] else "false", matrix=matrix_of(state))
+    return 0
+
+
+def cmd_finalize(a):
+    """The final choice (workflow job): the last state, the results of a last round if it ran, the chosen bundle."""
+    states = sorted(glob.glob(os.path.join(a.states, "state-r*.json")),
+                    key=lambda p: int(re.search(r"state-r(\d+)\.json$", p).group(1)))
+    if not states:
+        raise Fail(f"no state-r<N>.json in {a.states}")
+    state = read_json(states[-1])
+    if state["pending"] or not state["final"]:
+        rnd = merge_results(state, a.results) if state["pending"] else state["round"]
+        decide_state(state, rnd, force_final=True)       # the last round: nothing more can run
+    os.makedirs(a.out_dir, exist_ok=True)
+    return finalize(state, read_json(a.plan), a.out_dir, None, a.results)
+
+
+def finalize(state, plan, out, repo, bundles=None):
+    """Write result.json, set-aside.json, fix-request.md, commit-message.txt and release.bundle (the chosen
+    candidate's own bundle: the tree that passed the full checks)."""
+    fin = state["final"]
+    by_names = {tuple(t["names"]): t for t in state["tests"] if t["ok"] is True}
+    by_id = {t["id"]: t for t in state["tests"]}
+    tips = state["tips"]
+    aside = [dict(e) for e in state["aside"]]
+    deferred = [dict(e) for e in state["deferred"]]
+    for n, k in fin["rejected"].items():
+        ev = next((t for t in state["tests"] if tuple(t["names"]) == tuple(k) and t["ok"] is False), None)
+        site = ev is not None and ev["stage"] == "check_site"
+        code = rc.ASIDE_SITE if site else (rc.ASIDE_COMBINED if state["prechecks"] else rc.ASIDE_VALIDATE)
+        aside.append({"name": n, "tip": tips[n], "code": code,
+                      "reason": ("the site check fails" if site else "validation fails")
+                      + " with this branch added to the others", "messages": (ev or {}).get("messages", [])[:12]})
+    for n in fin["deferred"]:
+        deferred.append({"name": n, "reason": "not in the largest set that passed within the search rounds; "
+                                              "tried again on the next release"})
+    chosen = by_names.get(tuple(fin["release"])) if fin["release"] else None
+    result = {"base": state["base"], "mode": state["mode"], "head": None, "version": None, "merged": [],
+              "rounds": state["round"], "tests": [{k: t.get(k) for k in ("id", "round", "ok", "stage", "seconds",
+                                                                         "timings", "finished")}
+                                                  | {"size": len(t["names"])} for t in state["tests"]],
+              "blame": state.get("blame")}
+    if fin["release"] and chosen is None:
+        raise Fail("the chosen set has no passing test record")
+    if chosen:
+        src = os.path.join(bundles or out, chosen["bundle"])
+        if not os.path.exists(src):
+            raise Fail(f"the bundle of test {chosen['id']} is missing ({src})")
+        if os.path.abspath(src) != os.path.abspath(os.path.join(out, "release.bundle")):
+            shutil.copy(src, os.path.join(out, "release.bundle"))
+        with open(os.path.join(out, "commit-message.txt"), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(chosen["message"])
+        result.update(head=chosen["head"], version=chosen["version"], notes_report=chosen["notes_report"],
+                      merged=chosen["merges"], message=chosen["message"], chosen_test=chosen["id"])
+        if repo:                                       # local run: leave the release on WORK, as before
+            clean_tree(repo)
+            git(repo, "fetch", "-q", os.path.join(out, "release.bundle"), f"refs/heads/{WORK}:refs/release/candidate")
+            git(repo, "checkout", "-q", "-B", WORK, "refs/release/candidate")
+    elif state["tests"] and not any(t["ok"] for t in state["tests"]) and (state.get("blame") or {}).get("owned"):
+        raise Fail("no candidate passed and the release-owned files fail: the release notes do not validate: "
+                   + "; ".join(state["blame"]["owned"][:5]))
+    elif repo:
+        clean_tree(repo)
     result["aside"] = aside
     result["deferred"] = deferred
-    result["seconds"] = round(time.time() - t_start)
+    result["seconds"] = round(time.time() - state.get("started", time.time()))
     write_json(os.path.join(out, "result.json"), result)
     write_aside(out, plan, aside, result)
-    lines = [f"## Release {'built: ' + result['version'] if result['version'] else 'not built'} ({plan['mode']})", "",
-             f"- base `{base[:10]}`, head `{(result['head'] or '')[:10]}`, {result['seconds']} s",
-             f"- merged {len(result['merged'])}, set aside {len(aside)}, waiting {len(deferred)}",
-             "- check times: " + ", ".join(f"{k} {v} s" for k, v in b.timings)]
+    lines = [f"## Release {'built: ' + result['version'] if result['version'] else 'not built'} ({state['mode']})", "",
+             f"- base `{state['base'][:10]}`, head `{(result['head'] or '')[:10]}`, {result['seconds']} s since round 0"
+             f" began, {state['round']} search round(s) after it",
+             f"- merged {len(result['merged'])}, set aside {len(aside)}, waiting {len(deferred)}"]
+    lines += [""] + table([(t["id"], len(t["names"]), {True: "pass", False: "fail", None: "not run"}[t["ok"]],
+                            t["stage"], t.get("seconds"), ", ".join(f"{k} {v} s" for k, v in t.get("timings", [])))
+                           for t in state["tests"]], ["test", "branches", "result", "stage", "s", "check times"])
     lines += [""] + table([(m["name"], m["tip"][:8]) for m in result["merged"]], ["merged", "tip"])
     lines += [""] + table([(e["name"], e["code"], e["reason"]) for e in aside], ["set aside", "code", "reason"])
     lines += [""] + table([(e["name"], e["reason"]) for e in deferred], ["waits", "reason"])
     if result["version"]:
         lines += ["", "Release notes report:", ""] + [f"    {l}" for l in result["notes_report"]]
     log(summary(lines))
-    gh_output(built="true" if result["version"] else "false", head=result["head"] or "", version=result["version"] or "")
+    gh_output(built="true" if result["version"] else "false", head=result["head"] or "",
+              version=result["version"] or "", more="true" if deferred else "false")
     return 0
 
 
-def failing_messages(b, name):
-    best = None
-    for (names, _site), r in b.cache.items():
-        if not r["ok"] and name in names and (best is None or len(names) < len(best[0])):
-            best = (names, r)
-    return best[1]["messages"][:12] if best else []
-
-
-def write_notes(repo, merges, out, a):
-    """Run release_notes.py on the merged set. Leaves VERSION, README.md, RELEASE_NOTES.md changed, not committed."""
+def write_notes(repo, merges, msg_dest, notes_jobs=None, trailer=None):
+    """Run release_notes.py on the merged set. Leaves VERSION, README.md, RELEASE_NOTES.md changed, not committed;
+    the commit message goes to msg_dest."""
     tmp = tempfile.mkdtemp(prefix="relnotes-")
     try:
         spec = {"repo": repo, "msg": os.path.join(tmp, "msg.txt"), "report": os.path.join(tmp, "report.txt"),
                 "branches": merges}
-        if a.notes_jobs:
-            spec["jobs"] = a.notes_jobs
-        if a.trailer is not None:
-            spec["trailer"] = a.trailer
+        if notes_jobs:
+            spec["jobs"] = notes_jobs
+        if trailer is not None:
+            spec["trailer"] = trailer
         write_json(os.path.join(tmp, "spec.json"), spec)
         p = subprocess.run([sys.executable, "-P", os.path.join(HERE, "release_notes.py"), os.path.join(tmp, "spec.json")],
                            capture_output=True, encoding="utf-8", errors="replace", env={**os.environ, "PYTHONUTF8": "1"})
         if p.returncode:
             raise Fail("release notes failed: " + (p.stderr or p.stdout)[-800:])
         rep = open(spec["report"], encoding="utf-8").read().splitlines()
-        shutil.copy(spec["msg"], os.path.join(out, "commit-message.txt"))
-        return {"version": rep[0], "report": rep[1:], "msg_file": os.path.join(out, "commit-message.txt")}
+        shutil.copy(spec["msg"], msg_dest)
+        return {"version": rep[0], "report": rep[1:], "msg_file": msg_dest}
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
@@ -676,6 +915,29 @@ def main(argv=None):
     p.add_argument("--fetch", action="store_true", help="fetch planned tips that are not here yet")
     p.add_argument("--notes-jobs", help="folder of build job results for the notes (parity with the old script)")
     p.add_argument("--trailer", help="last line of the release commit message ('' for none)")
+    p.add_argument("--stage", choices=["round0"], help="workflow: stop after round 0 (the rounds run as matrix jobs)")
+    p.add_argument("--bisect-jobs", type=int, help="tests per search round (default: the plan's RELEASE_BISECT_JOBS)")
+
+    p = sub.add_parser("test", help="one test of a search round (matrix job)")
+    p.add_argument("--repo", default=".")
+    p.add_argument("--state", required=True)
+    p.add_argument("--test-id", required=True)
+    p.add_argument("--out-dir", required=True)
+    p.add_argument("--fetch", action="store_true", help="fetch planned tips that are not here yet")
+
+    p = sub.add_parser("decide", help="after a round: record the results, queue the next round or settle")
+    p.add_argument("--repo", default=".")
+    p.add_argument("--state", required=True)
+    p.add_argument("--results", help="folder with the round's <test-id>.json files")
+    p.add_argument("--out-dir", required=True)
+    p.add_argument("--name", default="state.json", help="file name of the new state in --out-dir")
+
+    p = sub.add_parser("finalize", help="the final choice: release.bundle, result.json, set-aside.json")
+    p.add_argument("--repo", default=".")
+    p.add_argument("--plan", required=True)
+    p.add_argument("--states", required=True, help="folder with state-r<N>.json files (the highest N is used)")
+    p.add_argument("--results", help="folder with every test's <test-id>.json and <test-id>.bundle")
+    p.add_argument("--out-dir", required=True)
 
     p = sub.add_parser("verify")
     p.add_argument("--repo", default=".")
@@ -688,7 +950,7 @@ def main(argv=None):
     a.repo = os.path.abspath(a.repo)
     try:
         return {"plan": cmd_plan, "precheck": cmd_precheck, "base": cmd_base, "combine": cmd_combine,
-                "verify": cmd_verify}[a.cmd](a)
+                "test": cmd_test, "decide": cmd_decide, "finalize": cmd_finalize, "verify": cmd_verify}[a.cmd](a)
     except Fail as e:
         log(summary(["## Release stopped", "", f"    {e}"]))
         return 2

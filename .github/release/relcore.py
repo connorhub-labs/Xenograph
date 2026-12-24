@@ -47,6 +47,7 @@ class Settings:
     since: datetime | None = None         # RELEASE_SINCE: ignore branches whose last commit is older (old leftovers)
     precheck_jobs: int = 10               # RELEASE_PRECHECK_JOBS: parallel pre-check jobs
     require_ready_trailer: bool = False   # RELEASE_REQUIRE_TRAILER: only tips whose message has "Release: ready"
+    bisect_jobs: int = 10                 # RELEASE_BISECT_JOBS: tests per search round (parallel matrix jobs)
 
 
 def _int(v, default):
@@ -121,6 +122,7 @@ def settings_from_env(env):
         since=since,
         precheck_jobs=min(20, max(1, _int(env.get("RELEASE_PRECHECK_JOBS"), 10))),
         require_ready_trailer=str(env.get("RELEASE_REQUIRE_TRAILER", "")).strip().lower() == "on",
+        bisect_jobs=min(20, max(1, _int(env.get("RELEASE_BISECT_JOBS"), 10))),
     )
 
 
@@ -298,3 +300,222 @@ def bisect(items, test, base=()):
 
     acc, rej = go(list(items), list(base))
     return acc, rej, calls
+
+
+# ---------------------------------------------------------------- blame: map failure messages to branches
+# When the combined set fails, every validator / site-check failure line names a file, a page or a record ID. A branch
+# is a suspect when it changed or added that file, or a record whose ID (or page slug) the line names: a branch that
+# edits a shared record breaks the records citing it without touching them, and the validator names the shared
+# record in each of those lines.
+ID_LINE = re.compile(r"^id:[ \t]*['\"]?([^'\"\s#]+)", re.M)
+_WORD = re.compile(r"[A-Za-z0-9_.:-]+")
+_PATH = re.compile(r"[A-Za-z0-9_.\-/]+\.(?:ya?ml|md|html|json|txt|xml)\b")
+_EXT = (".yaml", ".yml", ".json", ".html", ".md")
+SLUG_PREFIXES = ("evt-", "col-", "clm-", "top-")   # site/build_site.py: page slugs drop these
+MIN_KEY = 6                                        # shorter keys match too much by chance
+
+
+def record_keys(rid):
+    """The ways a record ID shows up in messages: the ID, its file-safe form (pages, API files), its page slug."""
+    keys = {rid, re.sub(r"[^A-Za-z0-9._-]", "-", rid)}
+    if rid[:4] in SLUG_PREFIXES:
+        keys.add(rid[4:])
+    return {k for k in keys if len(k) >= MIN_KEY}
+
+
+def branch_keys(files, ids):
+    """(paths, words) a failure line can name for a branch that changed `files` and records with `ids`.
+    Data paths also count relative to data/ (validate.py prints them that way); a docs/**/<stem>.md write-up
+    counts by its stem (its page path ends in that stem)."""
+    paths, words = set(), set()
+    for f in files:
+        paths.add(f)
+        if f.startswith("data/"):
+            paths.add(f[len("data/"):])
+        if f.startswith("docs/") and f.endswith(".md"):
+            stem = f.rsplit("/", 1)[-1][:-3]
+            if len(stem) >= MIN_KEY and stem.lower() not in ("readme", "index"):
+                words.add(stem)
+    for rid in ids:
+        words |= record_keys(rid)
+    return paths, words
+
+
+def message_terms(msg):
+    """(paths, words) named in one failure line. Windows separators are folded to '/'."""
+    msg = msg.replace("\\", "/")
+    paths = set(_PATH.findall(msg))
+    words = set()
+    for w in _WORD.findall(msg.replace("/", " ")):
+        w = w.strip(".:,;")
+        if not w:
+            continue
+        words.add(w)
+        for ext in _EXT:
+            if w.endswith(ext):
+                words.add(w[:-len(ext)])
+    return paths, words
+
+
+def blame(failures, keys, order, max_suspects=6):
+    """Which branches the failure lines point at.
+    failures: the ERROR / FAIL lines of a failing check; keys: {name: (paths, words)} from branch_keys; order: merge
+    order. Returns {'suspects': [names in merge order], 'unmapped': [lines naming no branch], 'owned': [lines on a
+    release-owned file], 'clean': bool}. Clean means every line names at least one branch and the suspects are a
+    proper subset of the release of at most max_suspects branches: only then is setting them aside worth a test."""
+    hit, unmapped, owned = set(), [], []
+    for line in failures:
+        paths, words = message_terms(line)
+        if paths & set(RELEASE_OWNED) or re.match(r"^\S+\s+VERSION:", line):
+            owned.append(line)
+        names = [n for n in order if (paths & keys[n][0]) or (words & keys[n][1])]
+        if names:
+            hit.update(names)
+        else:
+            unmapped.append(line)
+    suspects = [n for n in order if n in hit]
+    clean = bool(failures) and not unmapped and 0 < len(suspects) < len(order) and len(suspects) <= max_suspects
+    return {"suspects": suspects, "unmapped": unmapped, "owned": owned, "clean": clean}
+
+
+# ---------------------------------------------------------------- bounded, parallel search
+# Every test is a full release candidate (main + an ordered subset of the branches, tidy, notes) checked in full, so a
+# passing test's tree can be released as it is. Tests of one round run at the same time (matrix jobs); a round's tests
+# are chosen from what the earlier rounds showed. After `max_rounds` rounds the largest set that passed is released,
+# the branches proven to break a passing set are set aside, and the rest wait for the next run.
+def in_order(order, names):
+    s = set(names)
+    return tuple(n for n in order if n in s)
+
+
+def _known(results):
+    """results: {tuple(names): True/False} (unknown tests left out); main alone (the empty set) passes."""
+    res = {tuple(k): bool(v) for k, v in results.items() if v is not None}
+    res.setdefault((), True)
+    return res
+
+
+def proven_failures(results):
+    """{name: failing set} for every branch that failed when added to a set that passed (P passes, P + name fails).
+    That is the evidence for setting a branch aside; the smallest failing set is kept."""
+    res = _known(results)
+    passing = [frozenset(k) for k, v in res.items() if v]
+    out = {}
+    for k, v in sorted(res.items(), key=lambda kv: len(kv[0])):
+        if v:
+            continue
+        ks = frozenset(k)
+        for p in passing:
+            extra = ks - p
+            if len(extra) == 1 and p <= ks:
+                out.setdefault(next(iter(extra)), k)
+    return out
+
+
+def best_passing(order, results):
+    """The largest set that passed (ties: the one whose branches come earliest in merge order); () if none."""
+    pos = {n: i for i, n in enumerate(order)}
+    cands = [k for k, v in _known(results).items() if v and all(n in pos for n in k)]
+    return max(cands, key=lambda k: (len(k), [-pos[n] for n in k]))
+
+
+def prefix_lengths(n, k):
+    """k prefix lengths spread evenly over 1..n-1 (all of them when k >= n-1)."""
+    if k <= 0 or n < 2:
+        return []
+    if k >= n - 1:
+        return list(range(1, n))
+    return sorted({max(1, min(n - 1, round(n * i / (k + 1)))) for i in range(1, k + 1)})
+
+
+def _adder(order, results, tests):
+    known = set(_known(results))
+
+    def add(names):
+        t = in_order(order, names)
+        if t not in known and t not in tests:
+            tests.append(t)
+    return add
+
+
+def first_round(order, results, suspects, slots):
+    """Tests for round 1, after the full set failed.
+    With clean blame (suspects): the rest without the suspects; the rest with all suspects but one (each); the rest
+    with one suspect (each). Then, in the slots left (at least min(3, slots-1) when there are suspects), prefixes of
+    the merge order spread evenly, so a wrong blame costs no extra round."""
+    order = tuple(order)
+    tests = []
+    add = _adder(order, results, tests)
+    S = [n for n in order if n in set(suspects or ())]
+    if S:
+        budget = max(1, slots - min(3, slots - 1))
+        rest = [n for n in order if n not in S]
+        cands = [rest]
+        if len(S) > 1:
+            cands += [rest + [x for x in S if x != s] for s in S] + [rest + [s] for s in S]
+        for c in cands:
+            if len(tests) >= budget:
+                break
+            add(c)
+    for L in prefix_lengths(len(order), slots - len(tests)):
+        add(order[:L])
+    return tests[:slots]
+
+
+def later_round(order, results, slots):
+    """Tests for a later round: on top of the largest passing set B, the branches not yet settled (U).
+    When B is a prefix and a longer failing prefix is known, the first bad branch lies in the window between them.
+    Tests: B + all of U; B + U's prefixes inside the window (pins the first bad one); B + U without one window
+    branch (each: releases everything else when that is the only bad one); then, while slots remain, shorter tails
+    for each window branch (salvages more when there are two bad ones). Two bad branches in the window: B + U
+    without each pair of window branches, while slots remain."""
+    order = tuple(order)
+    res = _known(results)
+    B = list(best_passing(order, res))
+    proven = proven_failures(res)
+    U = [n for n in order if n not in B and n not in proven]
+    if not U:
+        return []
+    a, w = len(B), len(U)
+    if tuple(B) == order[:a]:
+        longer = [len(k) for k, v in res.items() if not v and len(k) > a and k == order[:len(k)]]
+        b = min(longer, default=len(order))
+        if tuple(U[:b - a]) == order[a:b]:
+            w = max(1, b - a)
+    tests = []
+    add = _adder(order, res, tests)
+    add(B + U)
+    inner = [B + U[:m] for m in range(1, w)]
+    abo = [B + U[:i] + U[i + 1:] for i in range(w)] if len(U) > 1 else []
+    for i in range(max(len(inner), len(abo))):
+        for lst in (abo, inner):
+            if i < len(lst):
+                add(lst[i])
+    # two bad branches: one in the window and one further on (shorter tails), or a pair in the window
+    pairs = [B + [n for k, n in enumerate(U) if k not in (i, j)] for i in range(w) for j in range(i + 1, w)]
+    tails = []
+    for i in range(w):
+        tail = U[:i] + U[i + 1:]
+        tails += [B + tail[:L] for L in prefix_lengths(len(tail), 2) if L > i]
+    for i in range(max(len(pairs), len(tails))):
+        for lst in (tails, pairs):
+            if i < len(lst) and len(tests) < slots:
+                add(lst[i])
+    return tests[:slots]
+
+
+def decide(order, results, rounds_done, slots, suspects=(), max_rounds=2):
+    """Next step after round `rounds_done` (0 = the full set alone was tested).
+    Returns ('tests', [sets]) or ('final', {'release', 'rejected', 'deferred'}):
+    release = the largest set that passed; rejected = {name: failing set} proven to break a passing set and not
+    released; deferred = everything else (tried again on the next run)."""
+    order = tuple(order)
+    res = _known(results)
+    if not res.get(order) and rounds_done < max_rounds:
+        tests = first_round(order, res, suspects, slots) if rounds_done == 0 else later_round(order, res, slots)
+        if tests:
+            return "tests", tests
+    release = best_passing(order, res)
+    rejected = {n: k for n, k in proven_failures(res).items() if n not in release and n in order}
+    deferred = [n for n in order if n not in release and n not in rejected]
+    return "final", {"release": list(release), "rejected": rejected, "deferred": deferred}
