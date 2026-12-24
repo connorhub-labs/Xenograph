@@ -10,7 +10,7 @@ Reports say what was reported. The record card's UNIDENTIFIED mark is an attribu
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 7 | 2 verified, 2 verified_ocr, 2 located, 1 secondary_only |
+| Documents | 7 | 2 verified, 2 verified_ocr, 2 secondary_only, 1 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

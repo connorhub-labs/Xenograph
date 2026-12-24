@@ -10,7 +10,7 @@ Reports say what was reported. McDonald's selection of the case (`ana-mcdonald-1
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
-| Documents | 14 | 4 verified, 3 secondary_only, 2 located, 2 verified_ocr, 2 known_unlocated, 1 sought |
+| Documents | 14 | 4 verified, 4 secondary_only, 2 verified_ocr, 2 known_unlocated, 1 located, 1 sought |
 | People | 3 | 3 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
