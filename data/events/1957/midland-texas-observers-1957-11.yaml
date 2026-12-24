@@ -1,21 +1,153 @@
 id: evt-midland-texas-observers-1957-11
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Ground Observer Corps at Midland, Texas, November 1957'
+record_status: in_progress
+title: Ground Observer Corps at Midland, Texas, November 1957
 category: uap
 period:
-  start:
-    as_written: 'November 1957 (clipping dated by hand 11-6-57)'
-    value: '1957-11'
-    precision: month
-    status: known
-    origin: press
-    ref: doc-beaumontenterprise-2026-09-15-texas-ufo-files
-description: 'The Ground Observer Corps at Midland reported a large red object and unintelligible conversation picked up on a sound detector. From a clipping in an FBI file, reproduced in a 2026 newspaper. Not compiled yet: these details come only from the records that mention it.'
+  start: 1957-11
+  end: 1957-11
+  note: Only the month is known. The clipping is hand-dated 11-6-57 (Beaumont page A5); a 2026 article dates its clipping
+    12 November 1957. The day of the observation is not stated.
+description: A Ground Observer Corps volunteer at Midland, Texas, is reported in a November 1957 press clipping to have seen
+  a large red object and to have picked up unintelligible conversation on a sound detector. The clipping sits in an FBI collection
+  and lists the Midland item with others from Savannah River, Kearney, White Sands, Long Beach, the Coast Guard cutter Sebago
+  and San Antonio. The record rests on two 2026 newspaper reproductions; the clipping itself, its paper and the date and place
+  of the observation have not been seen. No NICAP, Blue Book or local-press account was found.
 referenced_by:
   - doc-beaumontenterprise-2026-09-15-texas-ufo-files
-members: {}
+members:
+  reports:
+    - rpt-1957-11-midland-goc-observer
+  documents:
+    - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+    - doc-newsjournal-2026-08-17-texas-ufo-files-have-it-all
+    - doc-fox4-2026-texas-ufo-pentagon-files
+    - doc-fbi-62-83894-p9-coast-to-coast-rash-mirror
+    - doc-nicap-1957-chronology-s-midlandtexasobservers195711
+    - doc-midland-reporter-telegram-1957-11-03-to-07
+    - doc-washington-news-1957-11-12-ufo-clipping
+    - doc-wire-1957-11-06-coast-to-coast-rash-of-flying-saucer-reports
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+write_up: docs/events/midland-texas-observers-1957-11.md
+case_types:
+  - lights
+duration:
+  as_written: not stated
+  source: rpt-1957-11-midland-goc-observer
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: One Ground Observer Corps volunteer, unnamed in the sources.
+    source: rpt-1957-11-midland-goc-observer
+objects_summary:
+  text: A large red object and unintelligible conversation on a sound detector; no shape, motion or duration stated.
+  source: rpt-1957-11-midland-goc-observer
+timeline:
+  - when: Nov 1957 (day not stated)
+    start: 1957-11
+    what: A Ground Observer Corps volunteer at Midland reports a large red object and unintelligible conversation on a sound
+      detector.
+    records:
+      - rpt-1957-11-midland-goc-observer
+    sources:
+      - ref: doc-beaumontenterprise-2026-09-15-texas-ufo-files
+        strength: secondary_only
+      - ref: doc-newsjournal-2026-08-17-texas-ufo-files-have-it-all
+        strength: secondary_only
+  - when: 6 Nov 1957 (hand date)
+    start: '1957-11-06'
+    what: Hand date 11-6-57 on the clipping as reproduced on Beaumont page A5. A mirrored FBI file page 9 with a clipping
+      of the same family carries the metadata date 6 Nov 1957; that the two are one clipping is not confirmed.
+    records:
+      - doc-fbi-62-83894-p9-coast-to-coast-rash-mirror
+    sources:
+      - ref: doc-beaumontenterprise-2026-09-15-texas-ufo-files
+        strength: secondary_only
+      - ref: doc-fbi-62-83894-p9-coast-to-coast-rash-mirror
+        strength: located
+  - when: 12 Nov 1957 (per 2026 article)
+    start: '1957-11-12'
+    what: The news-journal.com article dates its clipping 12 November 1957 and names the Washington News.
+    records:
+      - doc-washington-news-1957-11-12-ufo-clipping
+    sources:
+      - ref: doc-newsjournal-2026-08-17-texas-ufo-files-have-it-all
+        strength: secondary_only
+conflicts:
+  - id: cf-midland-clipping-date
+    record: evt-midland-texas-observers-1957-11
+    field: period.start
+    status: open
+    description: 'The clipping date: 6 November 1957 (hand date on the Beaumont reproduction; mirror metadata of FBI file
+      page 9) against 12 November 1957 (news-journal.com 2026). They may be two clippings.'
+    candidates:
+      - refs:
+          - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+          - doc-fbi-62-83894-p9-coast-to-coast-rash-mirror
+        value: 6 November 1957 (hand date)
+      - refs:
+          - doc-newsjournal-2026-08-17-texas-ufo-files-have-it-all
+        value: 12 November 1957
+    next_step: 'Lean: two clippings or two dating habits, not a different observation date. Next: read the clipping in the
+      FBI Vault scan.'
+  - id: cf-midland-clipping-paper
+    record: evt-midland-texas-observers-1957-11
+    field: description
+    status: open
+    description: 'The paper of the clipping: Washington News (news-journal.com 2026) against no paper shown on the Beaumont
+      reproduction.'
+    candidates:
+      - refs:
+          - doc-newsjournal-2026-08-17-texas-ufo-files-have-it-all
+        value: Washington News
+      - refs:
+          - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+        value: paper not identified on page A5
+    next_step: 'Lean: Beaumont gives no paper, so the two do not contradict. Next: read the clipping header in the FBI file.'
+open_questions:
+  - id: oq-midland-clipping-text
+    question: What does the original clipping say, and from which paper and date? Is the 6 Nov clipping the same as the 12
+      Nov one?
+    next_sources:
+      - doc-fbi-62-83894-p9-coast-to-coast-rash-mirror
+      - doc-washington-news-1957-11-12-ufo-clipping
+      - doc-wire-1957-11-06-coast-to-coast-rash-of-flying-saucer-reports
+  - id: oq-midland-date
+    question: On what day, and at what hour, did the Midland observer report? Is it November 1957 at all, or only the clipping
+      date?
+    next_sources:
+      - doc-midland-reporter-telegram-1957-11-03-to-07
+  - id: oq-midland-local-press
+    question: Did the Midland Reporter-Telegram of 3-7 November 1957 print a local account? (Overlaps oq-odessa-local-press.)
+    next_sources:
+      - doc-midland-reporter-telegram-1957-11-03-to-07
+  - id: oq-midland-detector
+    question: What was the "sound detector" (a Ground Observer Corps instrument, a radio, a recorder), and where are any filter-centre
+      logs?
+    next_sources:
+      - doc-newsjournal-2026-08-17-texas-ufo-files-have-it-all
+      - doc-fox4-2026-texas-ufo-pentagon-files
+  - id: oq-midland-research
+    question: Did NICAP, APRO or Blue Book list the item? NICAP's 1957 chronology, as summarised, has no Midland entry.
+    next_sources:
+      - doc-nicap-1957-chronology-s-midlandtexasobservers195711
+claims_ledger:
+  - claim: A Midland ground observer saw a large red object and heard unintelligible conversation on a sound detector.
+    refs:
+      - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+      - doc-newsjournal-2026-08-17-texas-ufo-files-have-it-all
+    status_as_written: Printed as one item in a news roundup; no check or follow-up is reported. Seen only second-hand.
+narrative_drift:
+  - topic: The Midland item
+    earliest: 'A line in a November 1957 press clipping (hand-dated 11-6-57; a 2026 article says 12 Nov, Washington News):
+      Ground Observer Corps at Midland, a large red object, unintelligible conversation on a sound detector. Clipping text
+      not seen directly.'
+    later: 'The 2026 articles repeat it: "sound detector" in the news-journal.com piece, "sound recorder" in a Fox 4 summary.'
+    refs:
+      - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+      - doc-newsjournal-2026-08-17-texas-ufo-files-have-it-all
+      - doc-fox4-2026-texas-ufo-pentagon-files
