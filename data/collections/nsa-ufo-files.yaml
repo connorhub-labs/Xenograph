@@ -14,22 +14,29 @@ period:
     (the date of the Cryptome copy); its first posting date was not found.
 write_up: docs/collections/nsa-ufo-files.md
 summary: 'The documents the National Security Agency has published or released on UFOs: the web page of declassified UFO
-  documents (39 numbered entries, 48 PDFs in the 10 Dec 1997 index; 498 pages on Black Vault copies of those files), the
-  court affidavits from Citizens Against UFO Secrecy v. NSA, the 1996 releases to a requester, and later productions reported
-  by the Black Vault and the Disclosure Foundation. The NSA PDFs were refused to the fetch tool, so pages were counted on
-  the Black Vault copies of the same files.'
+  documents (39 numbered entries, 48 PDFs in the 10 Dec 1997 index; 498 PDF pages on Black Vault copies of those files,
+  450 once the 48 Black Vault cover sheets are set aside), the court affidavits from Citizens Against UFO Secrecy v. NSA,
+  the 1996 releases to a requester, and later productions reported by the Black Vault and the Disclosure Foundation. The
+  NSA PDFs were refused to the fetch tool, so pages were counted and read on the Black Vault copies of the same files. Every
+  PDF of the 39 entries and the three extra files has since been read page by page on page images; three further files
+  (the Disclosure Foundation PDF of 334 pages, and the Black Vault 1996 "Batch 1" and "Batch 2") were read in part only.'
 releases:
   - id: R1
     title: FOIA releases of the 1990s (Giordano request; Black Vault "Batch 1" and "Batch 2")
     date: 1996-03
     count: 240
     note: 'Just Cause no. 47 gives 240 pages (54 on the suit and publicity, 186 earlier: 104 NSA, 7 Army, 75 DIA). The Black
-      Vault lists two 1990s batches of 159 and 254 pages (the second as HTML). Their relation to the 240 pages is not known;
-      no equation is made.'
+      Vault lists two 1990s batches, "Batch 1" (159 pages on its site; the PDF has 158) and "Batch 2" (254 pages, as a chain
+      of web pages each showing one image). A page-image reading found both batches to be Black Vault postings of 1996
+      material from an NSA letter of 2 Oct 1996, not the 2026 production. Batch 1 holds the 39 index items in one file and
+      adds no paper beyond them; Batch 2 opens with the in camera affidavit and was not read beyond its first page. Their
+      relation to the 240 pages is not known; no equation is made.'
     refs:
       - doc-nsa-1996-giordano-ufo-release
       - doc-justcause-1996-03-n47-new-nsa-release
       - doc-blackvault-nsa-ufo-collection-page
+      - doc-blackvault-nsa-ufo-1996-batch-1-pdf
+      - doc-blackvault-nsa-ufo-1996-batch-2-gif-pages
     highlights:
       - text: Reported by CAUS to be a release that partly met its suit goals and left out some recent material, in its
           own words.
@@ -42,8 +49,9 @@ releases:
     date: '1997-12-10'
     count: 39
     note: 'Counted from the Cryptome copy of the NSA index (39 entries, 48 PDFs). Pages were counted on Black Vault copies:
-      498 pages for items 1-39 (527 with three extra files the Black Vault groups with them). Sizes in the 1997 index sum
-      to about 37.0 MB.'
+      498 PDF pages for items 1-39 (527 with three extra files the Black Vault groups with them); each file starts with a
+      Black Vault cover sheet, so the NSA-posted pages number 450 (476 with the extras). Sizes in the 1997 index sum to about
+      37.0 MB.'
     refs:
       - doc-nsa-ufo-item-04-huyghe-ufo-files-untold-story
       - doc-nsa-ufo-item-05-muldoon-national-enquirer-security-agency
@@ -81,6 +89,16 @@ releases:
       - doc-nsa-ufo-item-38-usaf-fact-sheet-95-03-ufos-and-project-blue-book
       - doc-nsa-ufo-item-39-usaf-1994-07-report-of-air-force-research-roswell-incident
       - doc-nsa-ufo-item-02-comint-reports-parts-a-j
+      - doc-nsa-ufo-comint-part-a
+      - doc-nsa-ufo-comint-part-b
+      - doc-nsa-ufo-comint-part-c
+      - doc-nsa-ufo-comint-part-d
+      - doc-nsa-ufo-comint-part-e
+      - doc-nsa-ufo-comint-part-f
+      - doc-nsa-ufo-comint-part-g
+      - doc-nsa-ufo-comint-part-h
+      - doc-nsa-ufo-comint-part-i
+      - doc-nsa-ufo-comint-part-j
       - doc-nsa-1980-10-09-yeates-in-camera-affidavit
       - doc-nsa-1980-09-30-yeates-affidavit
       - doc-caus-v-nsa-1980-11-18-memorandum-order
@@ -100,8 +118,20 @@ releases:
           the GAO and Air Force Roswell reports and an Air Force fact sheet on Project Blue Book.
         refs:
           - doc-cryptome-1997-12-10-nsa-ufo-documents-index
-      - text: The COMINT reports (item 2) are 251 pages on the Black Vault copies, half of the whole set.
+      - text: The COMINT reports (item 2) are 251 PDF pages on the Black Vault copies (241 once the ten cover sheets are set
+          aside), half of the whole set. Read page by page, the visible text is mostly radar-tracking paragraphs, many of
+          which carry the messages' own words "probably balloons"; senders, addressees and places are blacked out.
         refs:
+          - doc-nsa-ufo-comint-part-a
+          - doc-nsa-ufo-comint-part-b
+          - doc-nsa-ufo-comint-part-c
+          - doc-nsa-ufo-comint-part-d
+          - doc-nsa-ufo-comint-part-e
+          - doc-nsa-ufo-comint-part-f
+          - doc-nsa-ufo-comint-part-g
+          - doc-nsa-ufo-comint-part-h
+          - doc-nsa-ufo-comint-part-i
+          - doc-nsa-ufo-comint-part-j
           - doc-nsa-ufo-item-02-comint-reports-parts-a-j
     coverage:
       - doc-cryptome-1997-12-10-nsa-ufo-documents-index
@@ -124,21 +154,27 @@ releases:
     title: Less-redacted Yeates affidavit via mandatory declassification review, July 2014 (per the Black Vault)
     date: 2014-07
     count: 1
-    note: Request July 2013, cases 73445 / MDR 73494; the Black Vault says the NSA page still showed the older version on
-      20 May 2016.
+    note: 'Request 24 July 2013, cases 73445 / MDR 73494; the NSA reply is a letter of 21 July 2014 (MDR-73494) enclosing
+      the in camera affidavit, 21 numbered pages with fewer blacked-out passages than the 1996-era copy (page-image
+      reading). The Black Vault says the NSA page still showed the older version on 20 May 2016. A further NSA letter of 17
+      May 2016 (case 78914A) released three pages of case notes.'
     refs:
       - doc-blackvault-2014-07-yeates-affidavit-less-redacted
+      - doc-blackvault-2014-07-yeates-in-camera-affidavit-file
       - doc-blackvault-nsa-foia-case-73445-notes
+      - doc-blackvault-nsa-foia-case-78914a-release-file
     conflicts:
       - cf-nsa-ufo-affidavit-release
   - id: R5
     title: NSA UMBRA UAP production reported by the Disclosure Foundation, May 2026
     date: '2026-05-18'
     count: 1
-    note: One production of 334 pages as the Disclosure Foundation gives it; not on the NSA page as far as found. The NSA
-      series in NARA Record Group 615 (38 NSA records) is catalogued in col-nara-rg615.
+    note: One production of 334 pages as the Disclosure Foundation gives it; not on the NSA page as far as found. Its first
+      25 pages were read on page images (two-page TOP SECRET UMBRA message sets, places and dates blacked out); pages 26-334
+      were seen only as thumbnails. The NSA series in NARA Record Group 615 (38 NSA records) is catalogued in col-nara-rg615.
     refs:
       - doc-disclosure-2026-05-18-nsa-umbra-uap-release
+      - doc-disclosure-2026-05-18-nsa-umbra-uap-release-pdf
       - doc-classifiedrecord-2026-nsa-umbra-uap-records
       - doc-nara-rg615-metadata-nsa
     conflicts:
@@ -207,6 +243,21 @@ members:
     - doc-classifiedrecord-2026-nsa-umbra-uap-records
     - doc-blackvault-2014-07-yeates-affidavit-less-redacted
     - doc-blackvault-nsa-foia-case-73445-notes
+    - doc-nsa-ufo-comint-part-a
+    - doc-nsa-ufo-comint-part-b
+    - doc-nsa-ufo-comint-part-c
+    - doc-nsa-ufo-comint-part-d
+    - doc-nsa-ufo-comint-part-e
+    - doc-nsa-ufo-comint-part-f
+    - doc-nsa-ufo-comint-part-g
+    - doc-nsa-ufo-comint-part-h
+    - doc-nsa-ufo-comint-part-i
+    - doc-nsa-ufo-comint-part-j
+    - doc-disclosure-2026-05-18-nsa-umbra-uap-release-pdf
+    - doc-blackvault-nsa-ufo-1996-batch-1-pdf
+    - doc-blackvault-nsa-ufo-1996-batch-2-gif-pages
+    - doc-blackvault-2014-07-yeates-in-camera-affidavit-file
+    - doc-blackvault-nsa-foia-case-78914a-release-file
   events:
     - evt-caus-v-nsa-foia-1980
     - evt-nsa-ufo-release-1996-03
@@ -224,6 +275,10 @@ members:
     - ana-aftergood-2005-11-something-to-hide-not-extraterrestrials
     - ana-disclosure-2026-05-blanket-denial-improper
     - ana-blackvault-2016-nsa-page-version-incomplete
+    - ana-nsa-1968-ufo-hypothesis-and-survival-questions
+    - ana-nsa-undated-ufos-and-the-intelligence-community-blind-spot
+    - ana-nsa-ufo-item-18-congo-fragment-electric-armature
+    - ana-lyustiberg-1968-02-flying-saucers-a-myth
   people:
     - person:eugene-yeates
     - person:judge-gesell
@@ -254,17 +309,24 @@ stats:
   items_on_nsa_index_1997: 39
   pdfs_on_nsa_index_1997: 48
   pages_items_1_to_39_black_vault_copies: 498
+  pages_items_1_to_39_without_cover_sheets: 450
   pages_with_three_black_vault_extras: 527
+  pages_with_three_extras_without_cover_sheets: 476
   pdfs_with_extras: 51
   comint_reports_pages: 251
+  comint_reports_pages_without_cover_sheets: 241
   index_file_sizes_mb_total: 36.99
   pages_1996_release_just_cause: 240
   black_vault_batch_pages:
     batch_1: 159
+    batch_1_pdf_actual: 158
     batch_2: 254
   disclosure_2026_production_pages: 334
   note: Page counts of the 498 / 527 were made with pdfinfo on Black Vault copies of the files (24 Dec 2026), not on the
-    NSA-hosted PDFs. File sizes differ from the 1997 index for some files, so the copies may be re-saved or later versions.
+    NSA-hosted PDFs. Page 1 of each of the 48 PDFs (51 with the extras) is a Black Vault cover sheet, so the NSA-posted
+    pages are 450 (476), as read on page images in the reading batches; the NSA's own text on its FOIA case notes says
+    over 450 pages were declassified and put on the Internet (doc-blackvault-nsa-foia-case-78914a-release-file, page 5),
+    and the two figures are set side by side, not equated. File sizes differ from the 1997 index for some files, so the copies may be re-saved or later versions.
     The 1996, Batch and 2026 counts are as the sources give them and are not equated with the NSA-page set.
 timeline:
   - when: Jan 9, 1979
@@ -287,7 +349,8 @@ timeline:
   - when: Nov 18, 1980
     start: '1980-11-18'
     what: Judge Gesell's Memorandum and Order grants summary judgment after reading the in camera affidavit (date as in
-      the event record; the date line of the copy read was illegible).
+      the event record; a later page-image reading of the Black Vault copy gives 18 Nov 1980 as the date on the page. The
+      order says the court did not review the withheld documents themselves, only the affidavit).
     records:
       - doc-caus-v-nsa-1980-11-18-memorandum-order
     sources:
@@ -309,6 +372,16 @@ timeline:
       - doc-nsa-1996-giordano-ufo-release
     sources:
       - ref: doc-justcause-1996-03-n47-new-nsa-release
+        strength: verified_ocr_or_transcription
+  - when: Oct 2, 1996
+    start: '1996-10-02'
+    what: NSA letter to the Black Vault's founder answering FOIA requests of 1 and 16 September 1996 and enclosing what it
+      calls "all the materials which the NSA released" on UFOs, including the Yeates affidavit and the court's order (the
+      Black Vault's "Batch 1").
+    records:
+      - doc-blackvault-nsa-ufo-1996-batch-1-pdf
+    sources:
+      - ref: doc-blackvault-nsa-ufo-1996-batch-1-pdf
         strength: verified_ocr_or_transcription
   - when: Dec 10, 1997
     start: '1997-12-10'
@@ -335,14 +408,26 @@ timeline:
     sources:
       - ref: doc-blackvault-nsa-ufo-collection-page
         strength: secondary_only
-  - when: Jul 2014
-    start: 2014-07
-    what: Less-redacted Yeates affidavit released, per the Black Vault.
+  - when: Jul 21, 2014
+    start: '2014-07-21'
+    what: NSA letter MDR-73494 answers the July 2013 review request and encloses the less-redacted in camera Yeates affidavit
+      (21 numbered pages); the letter says NSA could not locate unredacted copies or originals of the previously released
+      UFO records, other than the enclosed document, and that some portions stay classified.
     records:
+      - doc-blackvault-2014-07-yeates-in-camera-affidavit-file
       - doc-blackvault-2014-07-yeates-affidavit-less-redacted
     sources:
-      - ref: doc-blackvault-2014-07-yeates-affidavit-less-redacted
-        strength: located
+      - ref: doc-blackvault-2014-07-yeates-in-camera-affidavit-file
+        strength: verified_ocr_or_transcription
+  - when: May 17, 2016
+    start: '2016-05-17'
+    what: NSA letter (case 78914A) releases three pages of processing notes for cases 73445 and 73494, with names withheld;
+      the case log runs from 25 July 2013 to 25 August 2014.
+    records:
+      - doc-blackvault-nsa-foia-case-78914a-release-file
+    sources:
+      - ref: doc-blackvault-nsa-foia-case-78914a-release-file
+        strength: verified_ocr_or_transcription
   - when: May 20 and Sep 10, 2016
     start: '2016-05-20'
     what: Black Vault says the NSA page still posts the more redacted affidavit (statement of 20 May; page dated 10 Sep
@@ -362,12 +447,16 @@ timeline:
         strength: located
   - when: May 18, 2026
     start: '2026-05-18'
-    what: Disclosure Foundation announces a 334-page NSA production of mostly formerly TOP SECRET UMBRA material.
+    what: Disclosure Foundation announces a 334-page NSA production of mostly formerly TOP SECRET UMBRA material; its PDF
+      opens with the same message as Part A of the COMINT reports (first 25 pages read).
     records:
       - doc-disclosure-2026-05-18-nsa-umbra-uap-release
+      - doc-disclosure-2026-05-18-nsa-umbra-uap-release-pdf
     sources:
       - ref: doc-disclosure-2026-05-18-nsa-umbra-uap-release
         strength: verified_primary
+      - ref: doc-disclosure-2026-05-18-nsa-umbra-uap-release-pdf
+        strength: verified_ocr_or_transcription
 conflicts:
   - id: cf-nsa-ufo-affidavit-release
     record: col-nsa-ufo-files
@@ -387,6 +476,19 @@ conflicts:
         refs:
           - doc-blackvault-nsa-ufo-collection-page
           - doc-blackvault-2014-07-yeates-affidavit-less-redacted
+          - doc-blackvault-2014-07-yeates-in-camera-affidavit-file
+        note: The NSA's own letter of 21 July 2014 (MDR-73494) is on the file's pages 2-3.
+      - value: Sent to the Black Vault's founder with an NSA letter of 2 Oct 1996 that calls the package "all the materials
+          which the NSA released"
+        refs:
+          - doc-blackvault-nsa-ufo-1996-batch-1-pdf
+        note: Letter on page 2 of the batch file; the in camera affidavit is its pages 17-37.
+      - value: The public affidavit's Black Vault copy shows an NSA release stamp on page 1 that one page-image reading gives
+          as 11-3-2004 (FOIA case 44543), a year before the November 2005 press reports
+        refs:
+          - doc-nsa-1980-09-30-yeates-affidavit
+        note: Read in one reading batch and not entered on the affidavit's record; the stamp year is not cross-checked and
+          the stamp may refer to a different release than the 2005 one.
       - value: Small portions of the affidavit already released by 1996 (Just Cause no. 47)
         refs:
           - doc-justcause-1996-03-n47-new-nsa-release
@@ -394,7 +496,7 @@ conflicts:
       - ana-disclosure-2026-05-blanket-denial-improper
       - ana-blackvault-2016-nsa-page-version-incomplete
     next_step: 'Lean: none picked. Next: read the NSA-hosted PDFs and the NSA reading room for the posting date of each
-      version.'
+      version, and check the stamp on the public affidavit against the original image.'
   - id: cf-nsa-ufo-batch-sizes
     record: col-nsa-ufo-files
     field: size of the NSA batches
@@ -404,17 +506,28 @@ conflicts:
       - value: '240 pages in the March 1996 release (54 on the suit and publicity; 186 earlier: 104 NSA, 7 Army, 75 DIA)'
         refs:
           - doc-justcause-1996-03-n47-new-nsa-release
-      - value: Black Vault "Batch 1" 159 pages and "Batch 2" 254 pages (413 together)
+      - value: Black Vault "Batch 1" 159 pages (the PDF has 158) and "Batch 2" 254 pages (413 together by the site's figures)
         refs:
           - doc-blackvault-nsa-ufo-collection-page
-      - value: 498 pages for items 1-39 of the NSA index, counted on Black Vault copies (527 with extras)
+          - doc-blackvault-nsa-ufo-1996-batch-1-pdf
+          - doc-blackvault-nsa-ufo-1996-batch-2-gif-pages
+        note: Batch 1 holds the same papers as the 39 index items in one file; Batch 2 opens with the in camera affidavit
+          and was not read beyond page 1. Both are 1996 postings.
+      - value: 498 PDF pages for items 1-39 of the NSA index, counted on Black Vault copies (527 with extras); 450 (476) without
+          the cover sheet on each file
         refs:
           - doc-cryptome-1997-12-10-nsa-ufo-documents-index
           - doc-nsa-ufo-item-02-comint-reports-parts-a-j
+      - value: Over 450 pages declassified and put on the Internet, in the NSA's own wording on its FOIA case notes
+        refs:
+          - doc-blackvault-nsa-foia-case-78914a-release-file
       - value: 334 pages in the 2026 production
         refs:
           - doc-disclosure-2026-05-18-nsa-umbra-uap-release
-    next_step: 'Lean: none picked, counts not equated. Next: compare the batch files page by page with the NSA-hosted PDFs.'
+          - doc-disclosure-2026-05-18-nsa-umbra-uap-release-pdf
+        note: The first message in the 334-page PDF is the first message of Part A of the COMINT reports, but the page count
+          and the redaction style differ, so the two are not page-for-page copies (first message only compared).
+    next_step: 'Lean: none picked, counts not equated. Next: compare the batch files and the 334-page PDF page by page with the NSA-hosted PDFs.'
   - id: cf-nsa-ufo-index-filenames
     record: col-nsa-ufo-files
     field: file names of items 1 and 3 on the 1997 mirror
@@ -432,34 +545,74 @@ conflicts:
   - id: cf-nsa-ufo-incamera-pages
     record: col-nsa-ufo-files
     field: pages of the in camera affidavit
-    status: open
+    status: resolved_by_primary
     description: The released in camera affidavit is called 21 pages in the court order text and press, and has 22 pages
-      in the Black Vault PDF.
+      in the Black Vault PDF of the 1996-era copy and 25 in the 2014 file. Page-image readings find 21 numbered pages in each,
+      with the extra PDF pages being a Black Vault cover sheet (22) or the cover sheet, an NSA letter and a transmittal form
+      (25).
     candidates:
       - value: 21 pages (court order, Just Cause and 2005 press)
         refs:
           - doc-caus-v-nsa-1980-11-18-memorandum-order
           - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
-      - value: 22 PDF pages in the Black Vault copy (a cover or extra page is possible)
+      - value: 22 PDF pages in the Black Vault copy of the 1996-era text
         refs:
           - doc-nsa-1980-10-09-yeates-in-camera-affidavit
-    next_step: 'Lean: a cover page. Next: open the NSA-hosted PDF.'
+        note: Read as a cover sheet plus 21 numbered pages in one reading batch; that reading is not entered on the affidavit's record.
+      - value: 21 numbered pages in the 2014 file (25 PDF pages with front matter), page = affidavit page + 4
+        refs:
+          - doc-blackvault-2014-07-yeates-in-camera-affidavit-file
+    next_step: 'Settled by the page-image readings: 21 numbered pages. Not needed: opening an NSA-hosted PDF.'
 open_questions:
   - id: oq-nsa-ufo-page-now
-    question: 'Is the present NSA page the same 39-item set as in 1997, and which affidavit version does it carry? Where
-      to look: nsa.gov declassified UFO page; Wayback captures.'
+    question: "Is the present NSA page the same 39-item set as in 1997, and which affidavit version does it carry? Where
+      to look: nsa.gov declassified UFO page; Wayback captures. The NSA's own text of 2016 says over 450 pages were put on
+      the Internet, which is close to the 450 NSA-posted pages counted on the Black Vault copies; whether the page has changed
+      since is not known."
   - id: oq-nsa-ufo-batches-relation
-    question: 'How do the 1996 240-page release and the Black Vault batches relate to the NSA-page items? Where to look:
-      Black Vault batch files; Just Cause no. 47.'
+    question: "How do the 1996 240-page release and the Black Vault batches relate to the NSA-page items? Where to look:
+      Black Vault batch files; Just Cause no. 47. Partly answered: Batch 1 (158 PDF pages) holds the same papers as the 39
+      items in one file, sent under an NSA letter of 2 Oct 1996; Batch 2 (254 web-page images) opens with the in camera
+      affidavit and is probably the affidavit plus COMINT pages, but only its first page was read. How either relates to the
+      240 pages of Just Cause no. 47 is still not known."
+    records:
+      - doc-blackvault-nsa-ufo-1996-batch-1-pdf
+      - doc-blackvault-nsa-ufo-1996-batch-2-gif-pages
   - id: oq-nsa-ufo-2026-contents
-    question: 'What do the 334 pages of the 2026 production contain, and has the NSA said anything about them? Where to
-      look: the embedded PDF at disclosure.org; NSA FOIA reading room.'
+    question: "What do the 334 pages of the 2026 production contain beyond the first 25 pages read, and has the NSA said
+      anything about them? Partly answered: the first 25 pages are two-page TOP SECRET UMBRA message sets of radar-tracking
+      paragraphs, many saying 'probably a balloon', with places and dates blacked out, and the first message is the first
+      message of COMINT Part A. Pages 26-334 were seen only as thumbnails (layout changes near pages 154, 244 and 296; about
+      50 pages in those ranges are the next to read). Where to look: the embedded PDF at disclosure.org; NSA FOIA reading room."
+    records:
+      - doc-disclosure-2026-05-18-nsa-umbra-uap-release-pdf
   - id: oq-nsa-ufo-dates-4-16
-    question: 'What are the dates and publications of items 4-16 (articles and papers), which the index does not give? Where
-      to look: the NSA PDFs read page by page.'
+    question: "Which dates and publications are still missing for items 4-18 of the index? Answered from page-image readings:
+      item 5 (handwritten 27 Nov 79, National Enquirer), item 6 (handwritten IUR Jan 78, printed pages 6-7), item 7 (New York
+      Times 26 Aug 1987, with a UPI wire stamped 02-15-82), item 8 (handwritten May/June 1981, Frontiers of Science), items 9-11
+      (printed May-June 1981; one 3-page scan under three titles), item 12 (June 1978 or later, periodical not named). Still
+      undated: item 4 (a New York Times Magazine piece, written after a CIA release and the Dec 1977 CAUS suit), items 13 and
+      14 (item 14 shows only AUG, year illegible; declassified 30 Apr 1979), 15 (newest entry July 1969), 16 and 18 (report
+      date not legible). Where to look: the periodicals themselves."
   - id: oq-nsa-ufo-comint-originals
-    question: 'Does the NSA hold the unredacted COMINT originals, as the 1980 affidavits imply, or can it not locate them,
-      as the Black Vault says it was told? Where to look: MDR case file 73445 / 73494.'
+    question: "Does the NSA hold the unredacted COMINT originals, as the 1980 affidavits imply? Partly answered: an NSA letter
+      of 21 July 2014 (MDR-73494) says it could not locate unredacted copies or originals of the previously released UFO
+      records, other than the enclosed affidavit, and its case log of 2013-14 is consistent with a search that found only the
+      affidavit. What the search covered, and whether the 156 COMINT reports the 1980 affidavit describes still exist, is not
+      stated. Where to look: MDR case file 73445 / 73494 and case 78914A."
+    records:
+      - doc-blackvault-2014-07-yeates-in-camera-affidavit-file
+      - doc-blackvault-nsa-foia-case-78914a-release-file
+  - id: oq-nsa-ufo-comint-dates
+    question: "In what years were the COMINT messages sent, and where? Only one year-bearing line is printed in Parts A-J: the
+      serial range 1 Mar-30 Apr 1979 on the first message of Part A (also the first message of the 2026 PDF); Part C has one
+      day group, 4 Aug 1978; Part D one -79 stamp. Senders, addressees and every place name are blacked out. The 1980
+      affidavit (as read on the 2014 copy) says the 156 reports were produced between 1958 and 1979. Where to look: unredacted
+      originals, if any exist."
+    records:
+      - doc-nsa-ufo-comint-part-a
+      - doc-nsa-ufo-comint-part-c
+      - doc-nsa-ufo-comint-part-d
 claims_ledger:
   - claim: The NSA withheld UFO records in 1980 because they were communications intelligence reports.
     status_as_written: Stated in the Yeates public affidavit and accepted by the court after it read the in camera affidavit;
@@ -471,18 +624,26 @@ claims_ledger:
       - ana-caus-1986-12-nsa-affidavit-evidence-of-cover-up
       - ana-aftergood-2005-11-something-to-hide-not-extraterrestrials
   - claim: The NSA cannot find the unredacted original COMINT reports.
-    status_as_written: Said by the Black Vault's author (2016); no NSA wording seen.
+    status_as_written: Said by the Black Vault's author (2016). An NSA letter of 21 July 2014 says it could not locate unredacted
+      copies or originals of the previously released UFO records except the enclosed affidavit; the letter does not name the
+      COMINT reports or say what was searched.
     refs:
       - doc-blackvault-nsa-ufo-collection-page
       - ana-blackvault-2016-nsa-page-version-incomplete
+      - doc-blackvault-2014-07-yeates-in-camera-affidavit-file
   - claim: The 2026 production shows that the NSA tracked many unidentified objects.
     status_as_written: Descriptions by a third-party site of single pages (for example 72 objects tracked); not checked
-      against the PDF.
+      against the PDF. The first 25 pages of the PDF read on images show radar-tracking paragraphs of one to a few objects,
+      often with the message's own words "probably a balloon" or "probably balloons"; a count of 72 objects appears on a page
+      of COMINT Part B (page 4 of the part), not among those 25 pages.
     refs:
       - doc-classifiedrecord-2026-nsa-umbra-uap-records
+      - doc-disclosure-2026-05-18-nsa-umbra-uap-release-pdf
+      - doc-nsa-ufo-comint-part-b
   - claim: The NSA posted its UFO documents as a set.
     status_as_written: 39 numbered entries in 48 PDFs on 10 Dec 1997 per the Cryptome mirror; items include other agencies'
-      papers, press articles and an agency journal article, not only NSA-originated records.
+      papers, press articles and an agency journal article, not only NSA-originated records. The NSA's own 2016 case notes
+      say over 450 pages were declassified and put on the Internet.
     refs:
       - doc-cryptome-1997-12-10-nsa-ufo-documents-index
 narrative_drift:
@@ -497,16 +658,18 @@ narrative_drift:
       - doc-disclosure-2026-05-18-nsa-umbra-uap-release
   - topic: Length of the in camera affidavit
     earliest: 21 pages (court order and Just Cause, 1980s-1996)
-    later: 21 pages in 2005 press; 22 PDF pages in the Black Vault copy examined in 2026
+    later: 21 pages in 2005 press; 22 PDF pages in the Black Vault copy examined in 2026 (a cover sheet and 21 numbered pages)
     refs:
+      - doc-blackvault-2014-07-yeates-in-camera-affidavit-file
       - doc-caus-v-nsa-1980-11-18-memorandum-order
       - doc-nbcnews-2005-11-16-secret-government-ufo-file-unveiled
       - doc-nsa-1980-10-09-yeates-in-camera-affidavit
   - topic: How much the NSA has released
     earliest: 240 pages (Mar 1996)
-    later: 39 items / 48 PDFs (Dec 1997 index); 413 pages in two batches (Black Vault, 2016); 334 pages (Disclosure Foundation,
-      May 2026)
+    later: 39 items / 48 PDFs (Dec 1997 index); 413 pages in two batches (Black Vault, 2016); "over 450 pages" (NSA case notes,
+      May 2016); 334 pages (Disclosure Foundation, May 2026)
     refs:
+      - doc-blackvault-nsa-foia-case-78914a-release-file
       - doc-justcause-1996-03-n47-new-nsa-release
       - doc-cryptome-1997-12-10-nsa-ufo-documents-index
       - doc-blackvault-nsa-ufo-collection-page

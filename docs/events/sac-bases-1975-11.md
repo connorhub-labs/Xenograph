@@ -7,7 +7,7 @@
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 18 | 14 verified, 3 secondary_only, 1 known_unlocated |
+| Documents | 20 | 16 verified, 3 secondary_only, 1 known_unlocated |
 | People | 16 | 11 named (public role or publicly tied to the case), 5 groups, 0 pseudonymous individuals |
 | Analyses | 7 | 7 different authors |
 | Links | 0 |  |

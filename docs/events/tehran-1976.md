@@ -12,7 +12,7 @@ The U.S. account is one message from the Defense Attache Office in Tehran. By it
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 29 | 14 verified, 7 verified_ocr, 6 known_unlocated, 1 sought, 1 secondary_only |
+| Documents | 33 | 18 verified, 7 verified_ocr, 6 known_unlocated, 1 sought, 1 secondary_only |
 | People | 25 | 20 named (public role or publicly tied to the case), 5 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
