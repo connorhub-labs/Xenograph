@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 136 | 364 |
+| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 137 | 365 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 148 | 129 | 54 | 214 | **553** |
+| **All** | 2 | 6 | 148 | 129 | 54 | 215 | **554** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -354,7 +354,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
 | *Coral and Jim Lorenzen, Flying Saucers: The Startling Evidence, pp. 180-182 (Red Bluff)* (`doc-lorenzen-flying-saucers-red-bluff`) | Coral and Jim Lorenzen | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
 | *Don Berliner, "Project Bluebook UFO Unknowns" (list of unexplained Blue Book cases)* (`doc-berliner-bluebook-ufo-unknowns`) | Don Berliner | n.d. | Not located | [Bright round object seen by five airmen at Kimpo Air Base, Korea, 18-19 September 1954](events/kimpo-ab-korea-1954-09-18.md) |  |
-| *Don Berliner, UFOs: The Blue Book Unknowns (compilation of Blue Book unexplained cases)* (`doc-berliner-ufos-the-blue-book-unknowns`) | Don Berliner | n.d. | Not located | [Gaylesville, Alabama, 26 August 1966: four orange-yellow lights over a car on Highway 35](events/gaylesville-alabama-1966.md) |  |
+| *Don Berliner, UFOs: The Blue Book Unknowns (compilation of Blue Book unexplained cases)* (`doc-berliner-ufos-the-blue-book-unknowns`) | Don Berliner | n.d. | Not located | [Gaylesville, Alabama, 26 August 1966: four orange-yellow lights over a car on Highway 35](events/gaylesville-alabama-1966.md); Terceira, Azores, 29 October 1954 (`evt-terceira-azores-1954-10-29`) |  |
 | *Flying Saucers From Beyond the Earth: A UFO Researcher's Odyssey* (`doc-lore-flying-saucers-from-beyond-the-earth`) | Gordon Lore | n.d. | Known second-hand | [South Hill, Virginia, 21 April 1967](events/south-hill-virginia-1967.md) |  |
 | *G. K. Kolchin, NLO: fakty i dokumenty (Russian text, section on March 1990)* (`doc-kolchin-nlo-fakty-i-dokumenty`) | G. K. Kolchin | n.d. | Not located | [Pereslavl-Zalessky region air-defence reports, 21 March 1990](events/pereslavl-zalessky-1990-03-21.md) |  |
 | *Golden Daze* (`doc-doherty-golden-daze`) | Sean Doherty | n.d. | Not located | [Surfers Paradise, Queensland, 1969: a close-range sighting on a night street (told in 2020)](events/surfers-paradise-1969-close-range.md) |  |
@@ -368,6 +368,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Loren Gross, UFOs: A History, 1952 July 21-31 (chapter PDF)* (`doc-gross-ufos-a-history-1952-07-21-31`) | Loren E. Gross | n.d. | Not located | [Patrick AFB, Florida, 18 July 1952 (amber lights over the airfield, a balloon release in the same hour)](events/patrick-afb-florida-1952-07-18.md) |  |
 | *Loren Gross, UFOs: A History, 1958 March-April* (`doc-gross-1958-mar-apr-ufos-a-history`)<br>Volume of UFOs: A History | Loren E. Gross | n.d. | Pointer only | [Healdsburg, California, blackish round object on the ground behind a house, 14 March 1958](events/healdsburg-california-1958-03-14.md) |  |
 | *Loren Gross, UFOs: A History, July-September 1959 (PDF volume)* (`doc-gross-ufos-a-history-1959-jul-sep`) | Loren Gross | n.d. | Not located | [Bunker Hill AFB, Indiana, 13 September 1959: pear-shaped object watched for hours](events/bunker-hill-afb-1959-09-13.md) |  |
+| *Lourenco Victor, PORTUCAT (Portuguese UFO catalogue): Terceira entries for October 1954* (`doc-victor-portucat-terceira-1954`) | Lourenco Victor | n.d. | Not located | Terceira, Azores, 29 October 1954 (`evt-terceira-azores-1954-10-29`) |  |
 | *Marler, Triangular UFOs, pp. 129-130* (`doc-marler-triangular-ufos`) | Marler | n.d. | Not located | [Albany, Georgia (Turner AFB), 28 January 1953: a jet pilot, a tower and radar reports](events/albany-georgia-1953.md) |  |
 | *Meteorites Found in Pennsylvania (Bulletin G 2)* (`doc-stone-pa-geological-survey-bulletin-g2-meteorites`) | Ralph W. Stone | n.d. | Pointer only | [Chicora fireball and meteorite fall, Butler County, Pennsylvania, 24 June 1938](events/butler-county-pennsylvania-meteorite-1938.md) |  |
 | *Nova Scotia regional UFO books and catalogues (for example by Don Ledger and Chris Styles; titles to be confirmed)* (`doc-ledger-nova-scotia-ufo-regional-catalogues`) | Nova Scotia UFO researchers | n.d. | Not located | [Armdale Rotary, Halifax, late September 1967](events/armdale-rotary-halifax-1967.md) |  |
