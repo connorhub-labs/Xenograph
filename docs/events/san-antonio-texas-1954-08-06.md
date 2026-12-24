@@ -10,7 +10,7 @@ Reports say what was reported. The balloon-reflection remark and the Unidentifie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 13 | 5 verified_ocr, 4 located, 2 verified, 1 secondary_only, 1 sought |
+| Documents | 13 | 5 verified_ocr, 3 located, 2 verified, 2 secondary_only, 1 sought |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |

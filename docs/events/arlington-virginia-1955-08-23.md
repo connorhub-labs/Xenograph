@@ -10,7 +10,7 @@ Reports say what was reported. The balloon-and-plane comment, the approving offi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 7 | 3 verified_ocr, 2 secondary_only, 1 verified, 1 located |
+| Documents | 7 | 3 secondary_only, 2 verified_ocr, 1 verified, 1 located |
 | People | 5 | 0 named (public role or publicly tied to the case), 1 groups, 4 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

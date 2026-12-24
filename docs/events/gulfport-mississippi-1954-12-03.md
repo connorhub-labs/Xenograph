@@ -10,7 +10,7 @@ At about noon on Friday 3 December 1954 a recently discharged Air Force navigato
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 5 verified_ocr, 2 located, 1 verified, 1 secondary_only |
+| Documents | 9 | 6 verified_ocr, 1 verified, 1 located, 1 secondary_only |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
