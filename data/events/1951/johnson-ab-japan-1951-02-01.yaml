@@ -1,0 +1,250 @@
+id: evt-johnson-ab-japan-1951-02-01
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Johnson AB, Japan, amber light seen from an F-82, 1 February 1951
+category: uap
+period:
+  start: '1951-02-01'
+  end: '1951-02-01'
+description: At about 1710 on 1 February 1951 the pilot and radar observer of an F-82 night fighter on airborne alert near
+  Johnson Air Base, Japan, saw an amber light larger than a wing-tip light that stayed off the left wing through three or
+  four full left turns, jumped to two o'clock high, then appeared smaller ahead and seemed to turn back and rise until too
+  small to see. Ground radar showed the F-82 and no other blip. A weather balloon had been released at 1815, 65 minutes after
+  the reported time. Blue Book's record card and listing carry two evaluations, balloon for the rising portion and unidentified.
+  The sources are one official case file, listings and two NICAP pages; they are thin, and no press or skeptic literature
+  has been found.
+region: Johnson Air Base (now Iruma), Honshu, Japan
+write_up: docs/events/johnson-ab-japan-1951-02-01.md
+case_types:
+  - aircrew
+  - lights
+witnesses_summary:
+  - role: military
+    note: Two USAF aircrew (pilot and radar observer) of an F-82, unnamed here.
+    source: bluebook-1951-02-01-johnson-ab-japan
+objects_summary:
+  text: One amber light, larger than a wing-tip light, that stayed off the left wing through turns, changed position, then
+    rose until too small to see.
+  source: bluebook-1951-02-01-johnson-ab-japan
+explanation_families:
+  - id: official_unidentified
+    label: Evaluated unidentified by the Air Force
+  - id: balloon_possibility
+    label: Balloon with a light, or a star (wing and division comments)
+members:
+  reports:
+    - bluebook-1951-02-01-johnson-ab-japan
+  documents:
+    - doc-bb-1951-02-01-johnson-ab-file-886
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-08
+    - doc-patrickgross-2015-bluebook-unknowns-list-johnson-ab
+    - doc-nicap-sparks-510201-johnson-ab
+    - doc-nicap-2011-05-02-wilson-avcat-johnson-ab
+    - doc-thinkaboutitdocs-johnson-ab-1951
+  people:
+    - witness:johnson-ab-1951-02-01-f82-crew
+    - anon:johnson-ab-1951-6162-abw-intelligence-officer
+  analyses:
+    - ana-bluebook-1951-02-01-johnson-ab-japan-af-evaluation
+    - ana-bluebook-1951-02-01-johnson-ab-6162-abw-evaluation
+    - ana-nicap-1951-02-01-johnson-ab-bbu-entry
+timeline:
+  - when: 1951-02-01 about 1710 local
+    start: 1951-02-01T17:10+09:00
+    what: The F-82 crew, on airborne alert about a mile south of the base, see an amber light off the left wing through three
+      or four left turns; it changes position, then appears smaller and seems to reverse and rise out of sight.
+    records:
+      - bluebook-1951-02-01-johnson-ab-japan
+    sources:
+      - ref: doc-bb-1951-02-01-johnson-ab-file-886
+        strength: verified_primary
+  - when: 1951-02-01 1815 local
+    start: 1951-02-01T18:15+09:00
+    what: The anti-aircraft battalion's meteorological section releases a balloon; it is visible for ten minutes, reaches
+      11,000 ft and drifts 11,300 yards.
+    records:
+      - bluebook-1951-02-01-johnson-ab-japan
+    sources:
+      - ref: doc-bb-1951-02-01-johnson-ab-file-886
+        strength: verified_primary
+  - when: '1951-02-21'
+    start: '1951-02-21'
+    what: The 314th Air Division Air Intelligence Information Report is dated, with the 6162nd Air Base Wing intelligence
+      officer's evaluation and the division's concurrence (evaluation date not read).
+    records:
+      - ana-bluebook-1951-02-01-johnson-ab-6162-abw-evaluation
+    sources:
+      - ref: doc-bb-1951-02-01-johnson-ab-file-886
+        strength: verified_primary
+  - when: Undated, 1950s
+    start: '1958'
+    what: The case appears in Blue Book's typed case listing as "1. UNIDENTIFIED | 2. Balloon".
+    records:
+      - ana-bluebook-1951-02-01-johnson-ab-japan-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: '1976'
+    start: '1976'
+    what: The NARA index of microfilm T1206 roll 1 lists the file (number 886).
+    records: []
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: '2011-05-02'
+    start: '2011-05-02'
+    what: Dan Wilson posts an email to the AVCAT list pointing to the file pages and a NICAP PDF.
+    records: []
+    sources:
+      - ref: doc-nicap-2011-05-02-wilson-avcat-johnson-ab
+        strength: located
+  - when: '2015'
+    start: '2015'
+    what: A list of Blue Book unexplained cases includes the case as number 886.
+    records: []
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list-johnson-ab
+        strength: secondary_only
+  - when: '2026-10-11'
+    start: '2026-10-11'
+    what: A blog post retells the file and reports a Hynek NL classification.
+    records: []
+    sources:
+      - ref: doc-thinkaboutitdocs-johnson-ab-1951
+        strength: secondary_only
+conflicts:
+  - id: cf-johnson-turn-direction
+    record: evt-johnson-ab-japan-1951-02-01
+    field: direction of the turns
+    description: Which way the plane turned.
+    status: open
+    candidates:
+      - value: Left (the case file report, division comment and sketch)
+        refs:
+          - doc-bb-1951-02-01-johnson-ab-file-886
+      - value: Right (NICAP case page, read through a summary)
+        refs:
+          - doc-nicap-sparks-510201-johnson-ab
+    next_step: 'Lean: the file is the primary source. Next: re-read the NICAP page and the sketch sheet.'
+  - id: cf-johnson-radar
+    record: evt-johnson-ab-japan-1951-02-01
+    field: radar
+    description: Whether radar had any contact.
+    status: open
+    candidates:
+      - value: Good contact on the F-82 and no other blip (the file)
+        refs:
+          - doc-bb-1951-02-01-johnson-ab-file-886
+      - value: No radar contact (NICAP case page; may refer to the light)
+        refs:
+          - doc-nicap-sparks-510201-johnson-ab
+    next_step: 'Lean: the two may not conflict. Next: read the NICAP page itself.'
+  - id: cf-johnson-first-position
+    record: evt-johnson-ab-japan-1951-02-01
+    field: where the light first appeared
+    description: The clock position of the light when first seen.
+    status: open
+    candidates:
+      - value: Eleven o'clock level (the report text)
+        refs:
+          - doc-bb-1951-02-01-johnson-ab-file-886
+      - value: Nine o'clock (the division comment and the crew sketch)
+        refs:
+          - doc-bb-1951-02-01-johnson-ab-file-886
+    next_step: 'Lean: none picked. Next: re-read the sketch sheet.'
+  - id: cf-johnson-time-zone
+    record: evt-johnson-ab-japan-1951-02-01
+    field: time zone of 1710
+    description: The report gives 1710 local; the record card writes the same digits in its GMT box.
+    status: open
+    candidates:
+      - value: 1710 local, I zone (the report)
+        refs:
+          - doc-bb-1951-02-01-johnson-ab-file-886
+      - value: 1710 in the GMT box (the record card)
+        refs:
+          - doc-bb-1951-02-01-johnson-ab-file-886
+    next_step: 'Lean: report time read as local. Next: look for a second timed record.'
+  - id: cf-johnson-balloon-timing
+    record: evt-johnson-ab-japan-1951-02-01
+    field: time of the balloon release against the sighting
+    description: The balloon was released at 1815 local, 65 minutes after the reported 1710.
+    status: open
+    candidates:
+      - value: Sighting about 1710 (the report)
+        refs:
+          - doc-bb-1951-02-01-johnson-ab-file-886
+      - value: Balloon release 1815 (the report, same page)
+        refs:
+          - doc-bb-1951-02-01-johnson-ab-file-886
+    related_analyses:
+      - ana-bluebook-1951-02-01-johnson-ab-6162-abw-evaluation
+    next_step: 'Lean: none picked. Next: re-read scan p. 2 for a typing slip.'
+open_questions:
+  - id: oq-johnson-balloon-time
+    question: Was the balloon released at 1815 an hour after the sighting, or is one of the times wrong?
+  - id: oq-johnson-gmt
+    question: Are the digits in the GMT box of the record card a copy of the local time or a real GMT?
+  - id: oq-johnson-nicap
+    question: What does the NICAP page itself say about turns, radar and electromagnetic effects? Only a summary was read.
+  - id: oq-johnson-year
+    question: A Berliner list remark (seen only in a search summary) says some Air Force records give 1952; the file dates
+      it 1951. Where does the 1952 date appear?
+  - id: oq-johnson-final-date
+    question: When did Blue Book enter its final evaluation on the card?
+  - id: oq-johnson-press
+    question: Did Stars and Stripes, the Japan Times or another 1951 paper print the sighting? None was found.
+claims_ledger:
+  - claim: An amber light stayed off the left wing of an F-82 through several turns, then seemed to reverse and rise
+    status_as_written: Pilot and radar observer; radar showed the F-82 only (file)
+    refs:
+      - doc-bb-1951-02-01-johnson-ab-file-886
+  - claim: The light was a balloon (rising portion)
+    status_as_written: Record card and listing; the balloon was released at 1815 local against a reported 1710
+    refs:
+      - doc-bb-1951-02-01-johnson-ab-file-886
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The case is one of the Blue Book unknowns
+    status_as_written: Listed as unexplained (Gross list; NICAP page, summary read)
+    refs:
+      - doc-patrickgross-2015-bluebook-unknowns-list-johnson-ab
+      - doc-nicap-sparks-510201-johnson-ab
+narrative_drift:
+  - topic: Direction of the turns
+    earliest: '1951 file: left turns (report, comment, sketch)'
+    later: 'NICAP page (undated, summary read): right turns. Blog post (2026): left.'
+    refs:
+      - doc-bb-1951-02-01-johnson-ab-file-886
+      - doc-nicap-sparks-510201-johnson-ab
+      - doc-thinkaboutitdocs-johnson-ab-1951
+  - topic: Radar
+    earliest: '1951 file: good contact on the F-82, no other blip'
+    later: 'NICAP page: no radar contact.'
+    refs:
+      - doc-bb-1951-02-01-johnson-ab-file-886
+      - doc-nicap-sparks-510201-johnson-ab
+  - topic: What the light did at the end
+    earliest: '1951 file: seemed to reverse and head toward the plane, rising slowly'
+    later: Gross list (2015) says the light reversed toward the F-82.
+    refs:
+      - doc-bb-1951-02-01-johnson-ab-file-886
+      - doc-patrickgross-2015-bluebook-unknowns-list-johnson-ab
+  - topic: Evaluation
+    earliest: '1951 card: balloon (rising portion), then unidentified; listing: unidentified, then balloon'
+    later: 'Blog post (2026): the card split plus a Hynek NL classification.'
+    refs:
+      - doc-bb-1951-02-01-johnson-ab-file-886
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-thinkaboutitdocs-johnson-ab-1951
+  - topic: Naming of the crew
+    earliest: '1951 file: names blacked out'
+    later: NICAP page names the crew (not repeated here).
+    refs:
+      - doc-bb-1951-02-01-johnson-ab-file-886
+      - doc-nicap-sparks-510201-johnson-ab
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
