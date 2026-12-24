@@ -1,12 +1,17 @@
 id: evt-san-angelo-texas-lights-1951-09-06
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Moving lights over San Angelo, Texas, 6 September 1951
 category: uap
-description: Not yet compiled. The San Angelo Evening Standard of 7 September 1951 reports that upwards of a dozen people
-  phoned about fast-moving lights on the night of 6 September and early on the 7th, comparing them with the Lubbock reports;
-  meteorologists and an amateur astronomer put them down to meteors.
+description: The San Angelo Evening Standard of 7 September 1951 reports that upwards of a dozen people telephoned the Standard-Times
+  offices on the night of 6 September and the morning of 7 September about fast-moving lights over San Angelo, mostly travelling
+  south-west to north-east. The first call came shortly after 9 p.m., and a woman asked whether it was like the Lubbock sightings
+  (see `evt-lubbock-lights-1951`). One resident reported a single large light at about 2:55 a.m. A reporter who watched for
+  about 10 minutes before 11 p.m. saw an airliner and two meteors. Goodfellow AFB and Weather Bureau meteorologists and the
+  amateur astronomer Frank Friend gave meteors, probably from the shower radiating from Perseus, as the likely cause. The
+  record rests on this one newspaper article; no Blue Book file, UFO-research item or later retelling was found. The callers
+  are not named.
 period:
   start: '1951-09-06'
   end: '1951-09-07'
@@ -16,8 +21,111 @@ referenced_by:
 members:
   documents:
     - doc-sanangelo-standard-1951-09-07-traveling-lights
+    - doc-lubbock-wire-1951-09-07-san-angelo-lights-lead
+    - doc-sanangelo-standard-times-1951-09-08-follow-up-lead
+    - doc-ruppelt-1956-report-on-ufos-lubbock-chapter-san-angelo-check
   analyses:
     - ana-sanangelo-1951-meteors
+  reports:
+    - rpt-1951-09-06-san-angelo-callers-fast-lights
+    - rpt-1951-09-07-san-angelo-single-large-light
+    - rpt-1951-09-06-san-angelo-reporter-watch
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude, Sonnet 5.5)
+write_up: docs/events/san-angelo-texas-lights-1951-09-06.md
+case_types:
+  - lights
+  - multiple_witness_wave
+duration:
+  as_written: not stated for the callers; the reporter's watch lasted about 10 minutes
+  source: rpt-1951-09-06-san-angelo-reporter-watch
+  note: Calls ran from shortly after 9 p.m. on 6 September to the morning of 7 September; no single sighting length is given.
+witnesses_summary:
+  - role: civilian
+    count: 12
+    source: rpt-1951-09-06-san-angelo-callers-fast-lights
+    note: '"Upwards of a dozen" callers, a lower bound, plus one resident and one newspaper reporter; none named.'
+objects_summary:
+  source: rpt-1951-09-06-san-angelo-callers-fast-lights
+  text: Fast-moving lights, mostly travelling south-west to north-east, and one large single light at about 2:55 a.m.; no
+    shape or colour is given.
+explanation_families:
+  - id: meteors
+    label: Meteors from a shower, as given to the newspaper
+timeline:
+  - when: 6 Sep 1951, shortly after 9 p.m.
+    start: 1951-09-06T21:00-06:00
+    what: First telephone call to the Standard-Times about lights; a woman asks whether it is like the Lubbock sightings.
+    records:
+      - rpt-1951-09-06-san-angelo-callers-fast-lights
+    sources:
+      - ref: doc-sanangelo-standard-1951-09-07-traveling-lights
+        strength: verified_primary
+  - when: 6 Sep 1951, about 10:50 p.m.
+    start: 1951-09-06T22:50-06:00
+    what: A reporter watches for about 10 minutes before 11 p.m. and sees an airliner and two meteors, per the paper.
+    records:
+      - rpt-1951-09-06-san-angelo-reporter-watch
+    sources:
+      - ref: doc-sanangelo-standard-1951-09-07-traveling-lights
+        strength: verified_primary
+  - when: 7 Sep 1951
+    start: '1951-09-07'
+    what: Goodfellow AFB and Weather Bureau meteorologists and amateur astronomer Frank Friend give the meteor opinion; the
+      article is printed on page 1.
+    records:
+      - ana-sanangelo-1951-meteors
+    sources:
+      - ref: doc-sanangelo-standard-1951-09-07-traveling-lights
+        strength: verified_primary
+  - when: 7 Sep 1951, about 2:55 a.m.
+    start: 1951-09-07T02:55-06:00
+    what: A resident reports one large single light.
+    records:
+      - rpt-1951-09-07-san-angelo-single-large-light
+    sources:
+      - ref: doc-sanangelo-standard-1951-09-07-traveling-lights
+        strength: verified_primary
+open_questions:
+  - id: oq-sanangelo-followup
+    question: Did the Standard-Times or the wire services run follow-ups on 8 September or later?
+    next_sources:
+      - doc-lubbock-wire-1951-09-07-san-angelo-lights-lead
+      - doc-sanangelo-standard-times-1951-09-08-follow-up-lead
+  - id: oq-sanangelo-bluebook
+    question: Is there a Blue Book or other Air Force file on San Angelo for September 1951? None was found in a partial Texas
+      list.
+    next_sources: []
+  - id: oq-sanangelo-duration
+    question: The callers describe lights over several hours while the reporter's 10-minute watch saw an airliner and two
+      meteors; the article gives no times for most calls and does not say how the callers' lights compare.
+    next_sources:
+      - doc-sanangelo-standard-1951-09-07-traveling-lights
+  - id: oq-sanangelo-perseus
+    question: Was the Perseus shower active on 6-7 September? The archive holds no astronomical source for this and does not
+      assert it.
+    next_sources: []
+  - id: oq-sanangelo-retellings
+    question: Does any later UFO-literature retelling (Ruppelt 1956 or others) mention San Angelo? None found; Ruppelt's Lubbock
+      chapter was not checked.
+    next_sources:
+      - doc-ruppelt-1956-report-on-ufos-lubbock-chapter-san-angelo-check
+claims_ledger:
+  - claim: Upwards of a dozen people saw fast-moving lights over San Angelo, mostly travelling south-west to north-east.
+    refs:
+      - doc-sanangelo-standard-1951-09-07-traveling-lights
+    status_as_written: As the newspaper summarises the calls; no caller is quoted and no caller is named.
+  - claim: The lights were meteors, probably from the shower radiating from Perseus.
+    refs:
+      - doc-sanangelo-standard-1951-09-07-traveling-lights
+      - ana-sanangelo-1951-meteors
+    status_as_written: Opinion of Goodfellow AFB and Weather Bureau meteorologists and Frank Friend as printed; the paper
+      does not say they examined the callers' lights.
+narrative_drift:
+  - topic: Account of the lights
+    earliest: San Angelo Evening Standard, 7 Sep 1951, p. 1
+    later: No later retelling found; the Lubbock record's timeline mentions the article in one line.
+    refs:
+      - doc-sanangelo-standard-1951-09-07-traveling-lights
+conflicts: []
