@@ -89,12 +89,19 @@ sensors:
     verification: verified
 features:
   object_count:
-    value: 2
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1953-09-03-portland-oregon
-    pages: p. 1
-    verification: verified
+    candidates:
+    - value: 2
+      origin: source_text
+      ref: doc-bb-1953-09-03-portland-oregon
+      pages: p. 1
+      note: The number-of-objects field.
+    - value: 1
+      origin: source_text
+      ref: doc-bb-1953-09-03-portland-oregon
+      pages: p. 1
+      note: The summary line describes one object.
     note: The card gives the number of objects as two but its summary describes one object.
   shape:
   - term: oval
