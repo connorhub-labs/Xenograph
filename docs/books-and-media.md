@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 136 | 364 |
+| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 137 | 365 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 148 | 129 | 54 | 214 | **553** |
+| **All** | 2 | 6 | 148 | 129 | 54 | 215 | **554** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -220,6 +220,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Vague d'OVNI sur la Belgique 2 : une enigme non resolue* (`doc-sobeps-1994-vague-ovni-belgique-2`)<br>Volume of Vague d'OVNI sur la Belgique (SOBEPS) | SOBEPS | 1994 | Pointer only | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
 | *Watch the Skies! A Chronicle of the Flying Saucer Myth* (`doc-peebles-1994-watch-the-skies`) | Curtis Peebles | 1994 | Pointer only | [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); [Crash retrievals](topics/crash-retrievals.md); [MJ-12 (the Majestic 12 documents)](topics/mj-12.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *Area 51 Viewer's Guide (version 4.01)* (`doc-campbell-1995-area-51-viewers-guide`) | Glenn Campbell | 1995 | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md) |  |
+| *Don Berliner, Unidentified Flying Objects Briefing Document: The Best Available Evidence (1995)* (`doc-berliner-1995-best-available-evidence`) | Don Berliner | 1995 | Not located | [Mims, Florida, pulsating white-and-blue light seen from U.S. 1, 20 March 1966](events/mims-florida-1966.md) |  |
 | *L'affaire de Trans-en-Provence (SERPAN booklet)* (`doc-figuet-1995-serpan-affaire-trans`) | Michel Figuet | 1995 | Known second-hand | [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *The Pre-Astronauts* (`doc-ryan-1995-pre-astronauts`) | Craig Ryan | 1995 | Not located | [Manned balloon training mishap north-west of Roswell, New Mexico, 21 May 1959](events/holloman-balloon-mishap-1959.md) |  |
 | *The Roswell Report: Fact vs Fiction in the New Mexico Desert* (`doc-usaf-1995-roswell-report-fact-vs-fiction`) | Richard L. Weaver and James McAndrew (Headquarters USAF) | 1995 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Air Force Roswell report released, 8 September 1994](events/af1994-gao1995-roswell-reports.md); [Roswell](topics/roswell.md) |  |
@@ -353,7 +354,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Brad Sparks, The Blue Book Unknowns, Case 23 (Emmett, Idaho)* (`doc-sparks-blue-book-unknowns-case-23`) | Brad Sparks | n.d. | Not located | [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md) |  |
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
 | *Coral and Jim Lorenzen, Flying Saucers: The Startling Evidence, pp. 180-182 (Red Bluff)* (`doc-lorenzen-flying-saucers-red-bluff`) | Coral and Jim Lorenzen | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
-| *Don Berliner, "Project Bluebook UFO Unknowns" (list of unexplained Blue Book cases)* (`doc-berliner-bluebook-ufo-unknowns`) | Don Berliner | n.d. | Not located | [Bright round object seen by five airmen at Kimpo Air Base, Korea, 18-19 September 1954](events/kimpo-ab-korea-1954-09-18.md) |  |
+| *Don Berliner, "Project Bluebook UFO Unknowns" (list of unexplained Blue Book cases)* (`doc-berliner-bluebook-ufo-unknowns`) | Don Berliner | n.d. | Not located | [Bright round object seen by five airmen at Kimpo Air Base, Korea, 18-19 September 1954](events/kimpo-ab-korea-1954-09-18.md); [Mims, Florida, pulsating white-and-blue light seen from U.S. 1, 20 March 1966](events/mims-florida-1966.md) |  |
 | *Don Berliner, UFOs: The Blue Book Unknowns (compilation of Blue Book unexplained cases)* (`doc-berliner-ufos-the-blue-book-unknowns`) | Don Berliner | n.d. | Not located | [Gaylesville, Alabama, 26 August 1966: four orange-yellow lights over a car on Highway 35](events/gaylesville-alabama-1966.md) |  |
 | *Flying Saucers From Beyond the Earth: A UFO Researcher's Odyssey* (`doc-lore-flying-saucers-from-beyond-the-earth`) | Gordon Lore | n.d. | Known second-hand | [South Hill, Virginia, 21 April 1967](events/south-hill-virginia-1967.md) |  |
 | *G. K. Kolchin, NLO: fakty i dokumenty (Russian text, section on March 1990)* (`doc-kolchin-nlo-fakty-i-dokumenty`) | G. K. Kolchin | n.d. | Not located | [Pereslavl-Zalessky region air-defence reports, 21 March 1990](events/pereslavl-zalessky-1990-03-21.md) |  |
