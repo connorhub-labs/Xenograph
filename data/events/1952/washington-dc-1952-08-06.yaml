@@ -1,22 +1,150 @@
 id: evt-washington-dc-1952-08-06
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Southeast Washington, D.C., 6 August 1952 (two disc-shaped objects, morning)
 category: uap
+description: "A civilian man in southeast Washington telephoned the Director of Intelligence at Headquarters Command USAF, Bolling AFB, on 6 August 1952 and reported two bright discs, each about the size of a fifty-cent piece, going toward Seat Pleasant, Maryland, and Andrews AFB faster than jets, one on a straight line while the other circled it. The file gives 0915 hours; a web chronology gives 9:15 p.m. for what looks like the same report. The record rests on one four-page Blue Book file released in 2026 and one secondary chronology entry; no press, skeptic or academic account was found. The file's evaluation entries could not be confirmed on a page image."
 period:
   start: '1952-08-06'
+  end: '1952-08-06'
+  note: The sighting and the paperwork of 6-8 August 1952; the file was released in 2026.
 region: Southeast Washington, D.C.
-description: 'A Project Blue Book case file records a man in southeast Washington who at about 9:15 a.m. saw two bright disc-shaped
-  objects, each the apparent size of a fifty-cent piece, head toward Seat Pleasant and Andrews AFB faster than jets, one going
-  straight and the other circling it. Not compiled: known only from the PURSUE catalog description; the file has not been
-  read here, and no press, UFO-research or skeptic account has been looked for.'
+case_types:
+- other
+duration:
+  as_written: not stated or not legible in the file text read
+  source: bluebook-1952-08-06-washington-dc
+witnesses_summary:
+- role: civilian
+  count: 1
+  note: One civilian man who reported by telephone.
+  source: bluebook-1952-08-06-washington-dc
+objects_summary:
+  text: Two bright discs, each about the size of a fifty-cent piece, moving at what the witness called faster than jets; one kept a straight line and the other circled it.
+  source: bluebook-1952-08-06-washington-dc
+explanation_families:
+- id: unidentified_in_file
+  label: Listed as unknown or insufficient data in the file
 referenced_by:
 - col-pursue
 - doc-pursue-dow-uap-d258
 members:
+  reports:
+  - bluebook-1952-08-06-washington-dc
   documents:
   - doc-pursue-dow-uap-d258
+  - doc-nicap-1952-chronology-washington-dc-aug-entry
+  analyses:
+  - ana-atic-1952-08-06-washington-dc-record-card
+  people:
+  - witness:washington-dc-1952-08-06-a
+  - person:benjamin-l-berkow
+  - person:c-p-mccarty
+timeline:
+  - when: 5-6 Aug 1952 (night)
+    start: '1952-08-05'
+    what: Context only, no source ties it to this report - NICAP lists radar targets at Washington National Airport and Andrews AFB on the night of 5-6 August, and a 6 August entry with a civilian report of two circular objects at 9:15 p.m.
+    records:
+    - doc-nicap-1952-chronology-washington-dc-aug-entry
+    sources:
+    - ref: doc-nicap-1952-chronology-washington-dc-aug-entry
+      strength: secondary_only
+  - when: 6 Aug 1952
+    start: '1952-08-06'
+    what: The man telephones the Director of Intelligence, Headquarters Command USAF; AF Form 112 no. 52-3 is prepared.
+    records:
+    - doc-pursue-dow-uap-d258
+    - person:benjamin-l-berkow
+    sources:
+    - ref: doc-pursue-dow-uap-d258
+      strength: verified_ocr_or_transcription
+  - when: 6 Aug 1952, 0915 hours (1415 GMT)
+    start: 1952-08-06T09:15-05:00
+    what: A civilian man in southeast Washington sees two bright discs head toward Seat Pleasant and Andrews AFB; one keeps a straight line, the other circles it.
+    records:
+    - bluebook-1952-08-06-washington-dc
+    - doc-pursue-dow-uap-d258
+    sources:
+    - ref: doc-pursue-dow-uap-d258
+      strength: verified_ocr_or_transcription
+  - when: 8 Aug 1952
+    start: '1952-08-08'
+    what: Headquarters Command sends the report to the Chief, ATIC, under AF Letter 200-5 (transmittal HC 319).
+    records:
+    - doc-pursue-dow-uap-d258
+    - person:c-p-mccarty
+    sources:
+    - ref: doc-pursue-dow-uap-d258
+      strength: verified_ocr_or_transcription
+  - when: 11 Dec 2026
+    start: '2026-12-11'
+    what: The file is released in the PURSUE release 09 (DOW-UAP-D258).
+    records:
+    - doc-pursue-dow-uap-d258
+    sources:
+    - ref: doc-pursue-dow-uap-d258
+      strength: located
+conflicts:
+- id: cf-time-of-day
+  record: bluebook-1952-08-06-washington-dc
+  field: observed.start
+  description: Time of the civilian report - morning in the file, evening in a web chronology.
+  status: open
+  candidates:
+  - value: 0915 hours, 6 Aug 1952 (GMT 1415 on the record card)
+    refs:
+    - doc-pursue-dow-uap-d258
+  - value: 9:15 p.m. (NICAP chronology; source given as Dan Wilson)
+    refs:
+    - doc-nicap-1952-chronology-washington-dc-aug-entry
+  related_analyses: []
+  next_step: "Lean: the file's 24-hour form and the card's GMT 1415 point to morning, and the 6 August press has not been checked. Next: NICAP's own source, Washington dailies of 7 Aug 1952."
+open_questions:
+- id: oq-washington-0806-image
+  question: What do the record-card conclusion box and the Form 112 evaluation box say on the page image? The text read is garbled.
+  records:
+  - ana-atic-1952-08-06-washington-dc-record-card
+  next_sources:
+  - doc-pursue-dow-uap-d258
+- id: oq-washington-0806-nicap
+  question: Is NICAP's 9:15 p.m. entry a slip for the morning report or a separate evening report, and what is its source?
+  records:
+  - doc-nicap-1952-chronology-washington-dc-aug-entry
+  next_sources: []
+- id: oq-washington-0806-press
+  question: Did any Washington newspaper of 6-7 August 1952 report the call or the sighting? None was found.
+  records:
+  - bluebook-1952-08-06-washington-dc
+  next_sources: []
+- id: oq-washington-0806-radar
+  question: Does any source link this report to the radar targets at Washington National and Andrews on the night of 5-6 August? None was found.
+  records:
+  - doc-nicap-1952-chronology-washington-dc-aug-entry
+  next_sources: []
+claims_ledger:
+- claim: Two bright discs, one on a straight course and one circling it, went toward Andrews AFB faster than jets.
+  status_as_written: Reported by one civilian man by telephone; transmitted by Headquarters Command USAF to ATIC.
+  refs:
+  - doc-pursue-dow-uap-d258
+- claim: The report was evaluated.
+  status_as_written: Evaluation boxes read as unknown or insufficient data in the text read; not confirmed on an image.
+  refs:
+  - doc-pursue-dow-uap-d258
+narrative_drift:
+- topic: Time of day
+  earliest: 0915 hours on 6 Aug 1952 (file, Aug 1952; catalog says 09:15 local time)
+  later: 9:15 p.m. (NICAP chronology, undated)
+  refs:
+  - doc-pursue-dow-uap-d258
+  - doc-nicap-1952-chronology-washington-dc-aug-entry
+- topic: Object count and circling
+  earliest: Two discs, one straight, one circling it (file, Aug 1952)
+  later: Two circular objects, one circling the other (NICAP chronology, undated); no change except the time
+  refs:
+  - doc-pursue-dow-uap-d258
+  - doc-nicap-1952-chronology-washington-dc-aug-entry
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
