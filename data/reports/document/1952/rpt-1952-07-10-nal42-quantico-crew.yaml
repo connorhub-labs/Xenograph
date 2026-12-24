@@ -1,0 +1,177 @@
+id: rpt-1952-07-10-nal42-quantico-crew
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d219
+  pages: 1-2
+  also:
+    - ref: doc-nicap-1952-07-10-quantico-c60-case-page
+      note: NICAP page; adds the 8:18 p.m. EST time and a 10-minute duration.
+    - ref: bluebook-1952-07-10-quantico-virginia
+      note: Blue Book listing entry for Quantico, 10 July 1952, file 1420; same date and place, identity with this report
+        not confirmed (no airline or flight in the listing; the case file was not opened).
+  note: Air Intelligence Information Report IR-405-52 (AF Form 112), dated 11 July 1952, read from the text layer of the PDF.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: '1952-07-10'
+        as_written: 2018E
+        precision: day
+        origin: source_text
+        ref: doc-pursue-dow-uap-d219
+        pages: '2'
+        verification: verified_ocr
+        note: Wall-clock time 20:18 with the suffix E; the text read does not say Eastern standard or daylight time, so only
+          the day is coded.
+      - value: 1952-07-10T20:18-05:00
+        as_written: 8:18 p.m. EST
+        precision: minute
+        origin: secondary
+        ref: doc-nicap-1952-07-10-quantico-c60-case-page
+        verification: verified
+        note: NICAP web page; the page gives EST.
+    note: Same wall-clock minute; the time zone is the open point. See cf-quantico-time-zone.
+  duration:
+    as_written: 10 mins
+    status: known
+    origin: secondary
+    ref: doc-nicap-1952-07-10-quantico-c60-case-page
+    verification: verified
+    note: NICAP header only; the Air Intelligence Information Report gives no duration.
+location:
+  as_written: about 15 miles south of Quantico, Virginia, approaching Clifton Intersection
+  lat: 38.5
+  lon: -77.3
+  precision: region
+  uncertainty_mi: 15
+  status: known
+  origin: source_text
+  ref: doc-pursue-dow-uap-d219
+  note: Point is a rough place south of Quantico; the position is not fixed (see cf-quantico-position). Clifton Intersection
+    was not located on a map.
+witnesses:
+  count:
+    value: 2
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d219
+    pages: '1'
+    verification: verified_ocr
+  kind:
+    - pilot
+  people:
+    - ref: witness:quantico-1952-07-10-nal42-captain
+      role: witness
+      origin: source_text
+      source: doc-pursue-dow-uap-d219
+      verification: verified_ocr
+    - ref: witness:quantico-1952-07-10-nal42-first-officer
+      role: witness
+      origin: source_text
+      source: doc-pursue-dow-uap-d219
+      verification: verified_ocr
+features:
+  shape:
+    - term: point_light
+      origin: source_text
+      ref: doc-pursue-dow-uap-d219
+      pages: '2'
+      as_written: object resembling an airplane landing light
+      verification: verified_ocr
+  light:
+    - color: white
+      origin: source_text
+      ref: doc-pursue-dow-uap-d219
+      pages: '2'
+      as_written: brilliant white
+      verification: verified_ocr
+      attributed_to: witness:quantico-1952-07-10-nal42-captain
+    - color: red
+      origin: source_text
+      ref: doc-pursue-dow-uap-d219
+      pages: '2'
+      as_written: similar to a red flare
+      verification: verified_ocr
+      detail: After the climbing turn away.
+    - color: orange_yellow
+      origin: secondary
+      ref: doc-nicap-1952-07-10-quantico-c60-case-page
+      as_written: very bright amber glow
+      verification: verified
+      detail: Brad Sparks entry on the NICAP page (source Project 1947); the report does not use this wording.
+  motion:
+    - term: approaching_reported
+      origin: source_text
+      ref: doc-pursue-dow-uap-d219
+      pages: '2'
+      as_written: increased perceptibly in brightness as it approached
+      verification: verified_ocr
+      detail: Came from the north toward the airplane, which was flying toward Clifton Intersection from the south-west.
+    - term: climbing_turn
+      origin: source_text
+      ref: doc-pursue-dow-uap-d219
+      pages: '2'
+      as_written: climbing turn away
+      verification: verified_ocr
+    - term: stationary
+      origin: secondary
+      ref: doc-nicap-1952-07-10-quantico-c60-case-page
+      as_written: stationary then climbing slowly
+      verification: verified
+      detail: Sparks wording; not in the report.
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d219
+    pages: '1'
+    verification: verified_ocr
+  altitude:
+    status: conflicting
+    candidates:
+      - value: 1500 ft (the airliner, approaching Clifton Intersection)
+        as_written: 1500 feet altitude
+        origin: source_text
+        ref: doc-pursue-dow-uap-d219
+        pages: '1'
+        verification: verified_ocr
+      - value: 2000 ft (the airliner, flying south)
+        as_written: flying south at 2,000 feet
+        origin: secondary
+        ref: doc-ruppelt-1956-report-on-ufos
+        verification: verified
+    note: Both figures are the airliner's altitude; the report says the object was apparently at the same altitude. NICAP
+      says altitude not reported. See cf-quantico-altitude.
+details:
+  - text: The report says the object was reportedly too fast to be a plane of known type; no size and no speed figure are
+      given.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d219
+    pages: '2'
+    verification: verified_ocr
+  - text: The report states that at no time did the object come closer than 15 miles, and in the same sentence that it was
+      nearly over Quantico at about 1500 feet. The two statements are recorded as written (cf-quantico-position).
+    origin: source_text
+    ref: doc-pursue-dow-uap-d219
+    pages: '2'
+    verification: verified_ocr
+  - text: Weather excellent for observation. No interception attempted. No physical evidence known. No air traffic was reported
+      in the general area at the time. Washington Air Route Traffic Control Center passed the sighting to Olmsted Flight Service
+      Center.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d219
+    pages: 1-2
+    verification: verified_ocr
+summary: The captain and co-pilot of National Airlines Flight 42, a Lockheed C-60, saw a light like an airplane landing light
+  brighten as it came from the north while they flew toward Clifton Intersection about 15 miles south of Quantico, Virginia,
+  on the evening of 10 July 1952 (2018 Eastern in the official report). It made a climbing turn away and changed from brilliant
+  white to a red-flare colour. They reported it too fast for a known plane. Flight Service, MATS, wrote the report the next
+  day.
+privacy:
+  names_removed: true
+  note: The two crew names printed in the official file and on a NICAP page are left out.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
