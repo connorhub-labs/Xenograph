@@ -10,11 +10,13 @@ author:
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's case evaluation as entered in its typed case listing, with the record card, worksheet and typed ATIC summary
+  of the case file, read on the page images.
 evidence_docs:
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
+- doc-bb-1952-08-24-hermanas-new-mexico-file-1961
+- doc-bb-1952-08-24-hermanas-new-mexico-file-1961
 evaluation_as_written: UNIDENTIFIED
 points:
 - claim: Blue Book's case listing evaluates this entry as unidentified.
@@ -25,6 +27,24 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
+- claim: The case file's record card and typed ATIC summary give the conclusion Unknown; the worksheet gives a final evaluation
+    of Unknown, with source rated Excellent and details Good.
+  evidence:
+  - ref: doc-bb-1952-08-24-hermanas-new-mexico-file-1961
+    pages: p. 1, p. 9, p. 10, p. 14
+    verification: verified
+  bearing: supports
+  verification: verified
+  as_written: Unknown
+- claim: The case file's record card and typed ATIC summary give the conclusion Unknown; the worksheet gives a final evaluation
+    of Unknown, with source rated Excellent and details Good.
+  evidence:
+  - ref: doc-bb-1952-08-24-hermanas-new-mexico-file-1961
+    pages: p. 1, p. 9, p. 10, p. 14
+    verification: verified
+  bearing: supports
+  verification: verified
+  as_written: Unknown
 - claim: A later list of the cases Blue Book left unexplained includes this file.
   evidence:
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
@@ -32,10 +52,14 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+limitations: The listing gives the evaluation without reasons. In the file the recorded checks are on White Sands and on balloon
+  releases (see the wing and balloon-check analysis) and the pilot's closing comment; no analyst's own reasoning for "Unknown"
+  is written out on the pages read. The two map pages (p. 12-13) were not transcribed.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-23'
+family: official_unidentified
