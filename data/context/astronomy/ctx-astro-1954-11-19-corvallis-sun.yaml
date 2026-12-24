@@ -1,0 +1,47 @@
+id: ctx-astro-1954-11-19-corvallis-sun
+record_type: context
+layer: astronomy
+about:
+  - bluebook-1954-11-19-corvallis-oregon
+site:
+  name: Corvallis, Oregon (Oregon State College area, approximate)
+  lat: 44.565
+  lon: -123.28
+  uncertainty_mi: 2
+time_window:
+  start: 1954-11-19T16:00-08:00
+  end: 1954-11-19T16:30-08:00
+  timezone: PST (UTC-8)
+fact: At 0015Z on 20 November (4:15 p.m. PST) the Sun stood about 3 degrees above the horizon at azimuth about 238, minutes
+  before sunset; at 0000Z it was about 5.6 degrees up at azimuth 235 and at 0030Z about 1 degree up at azimuth 241. The first
+  bearing in the file (270 degrees, 30 degrees up) lies about 30 degrees to the right of the Sun and well above it. The record
+  card compares the description to a sun dog; a sun dog sits about 22 degrees from the Sun at the Sun's height. That comparison
+  is the card's own.
+values:
+  sun_alt_0000z_deg: 5.6
+  sun_az_0000z_deg: 235.4
+  sun_alt_0015z_deg: 3.4
+  sun_az_0015z_deg: 238.1
+  sun_alt_0030z_deg: 1.1
+  sun_az_0030z_deg: 240.8
+  first_bearing_az_deg: 270
+  first_bearing_alt_deg: 30
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-24'
+  note: Low-precision solar formulae run by hand in Python; not kept as a script in the repository.
+method: Low-precision solar position (mean elements, equation of centre, no refraction), good to about 0.1 degree; geometric
+  altitude.
+inputs:
+  - Observer 44.565, -123.28 (set by hand for Corvallis)
+  - 'Time from the case file: GMT 20/0015Z'
+  - First bearing and elevation from the observer's statement in the case file, p. 5
+data_source:
+  - name: Standard low-precision solar position formulae (Astronomical Almanac)
+    license: public domain
+limitations: The building and window are not located, so the horizon is not known; the observer's bearing is an estimate;
+  no refraction applied.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
