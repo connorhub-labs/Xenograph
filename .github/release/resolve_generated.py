@@ -2,8 +2,10 @@
 """Finish a release merge when the only conflicts are in blocks that build/tidy.py generates.
 
 Use, after `git merge --no-ff --no-commit <branch>` (conflicted or not):
-    python xeno-resolve-generated.py <repo>
+    python resolve_generated.py <repo> [--no-check]
 Exit 0: conflicts resolved, tidy run, validation passed, all staged. The caller commits.
+    With --no-check, tidy and validate are not run here: the caller checks the combined result once
+    (release.py merges many branches and validates them together).
 Exit 2: needs judgement. The caller runs `git merge --abort` and sets the branch aside.
 Exit 3: no merge in progress, or the tool itself failed. Treat like 2.
 
@@ -66,7 +68,7 @@ def merge_text(repo, path, stages, skip):
     return p.stdout if p.returncode == 0 else None
 
 
-def resolve(repo):
+def resolve(repo, check=True):
     if git(repo, "rev-parse", "-q", "--verify", "MERGE_HEAD", check=False).returncode:
         print("no merge in progress")
         return 3
@@ -97,8 +99,8 @@ def resolve(repo):
         git(repo, "add", "--", path)
         print(f"resolved generated block(s): {path}")
 
-    for script in ("build/tidy.py", "validate/validate.py"):
-        p = subprocess.run([sys.executable, script], cwd=repo, capture_output=True,
+    for script in (("build/tidy.py", "validate/validate.py") if check else ()):
+        p =subprocess.run([sys.executable, script], cwd=repo, capture_output=True,
                            env={**os.environ, "PYTHONIOENCODING": "utf-8"})
         if p.returncode:
             lines = (p.stdout + p.stderr).decode("utf-8", errors="replace").splitlines()
@@ -113,7 +115,7 @@ def resolve(repo):
 
 if __name__ == "__main__":
     try:
-        sys.exit(resolve(os.path.abspath(sys.argv[1])))
+        sys.exit(resolve(os.path.abspath(sys.argv[1]), check="--no-check" not in sys.argv[2:]))
     except Exception as e:                          # never let a crash look like success
         print(f"resolver failed: {e}")
         sys.exit(3)

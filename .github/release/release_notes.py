@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Release text for xeno-release.ps1: VERSION bump, RELEASE_NOTES.md, README worked events, citation check.
-No model. Usage: python -P xeno-release-notes.py <spec.json>
-spec: {"repo": path, "jobs": jobs folder, "msg": commit message file, "report": report file,
-       "branches": [{"name","pre","post","tip"}]}
-Everything claimed comes from the merged changes, the branch commit subjects and build result.md files."""
+"""Release text for the auto-release (release.py): VERSION bump, RELEASE_NOTES.md, README worked events, citation check.
+No model. Usage: python -P release_notes.py <spec.json>
+spec: {"repo": path, "msg": commit message file, "report": report file, "branches": [{"name","pre","post","tip"}],
+       "jobs": optional folder of build job results (<nnnn>-xeno-<name>/result.md), "trailer": optional last line}
+Everything claimed comes from the merged changes and the branch commits. A branch can carry its own one-paragraph
+summary in a commit message body, as a paragraph starting "Release-Note:"; without "jobs" that is the summary used."""
 import glob, json, os, re, subprocess, sys
 
 import yaml
@@ -48,15 +49,34 @@ def clip(s, n):
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + " ..."
 
 
-def result_summary(name):
+SKIP = re.compile(r"commit|branch|\bhead\b|push|checks?\b|validat|tidy|check_site|[A-Za-z]:\\|released", re.I)
+
+
+def commit_note(b):
+    """A 'Release-Note:' paragraph from the branch's own commit messages (newest first), or ''."""
+    body = git("log", "--no-merges", "--format=%B%x00", f"{b['pre']}..{b['tip']}")
+    for msg in body.split("\0"):
+        for para in re.split(r"\n\s*\n", msg):
+            m = re.match(r"\s*Release-Note:\s*(.+)", para, re.S)
+            if m:
+                p = neutral(m.group(1))
+                if len(p) > 40 and not SKIP.search(p):
+                    return clip(p, 400)
+    return ""
+
+
+def result_summary(name, b):
     """The summary in the build job's result.md: a 'Summary' section, else the opening before the first section.
-    Lines about commits or checks are left out; nothing is taken from deeper in the file."""
+    Lines about commits or checks are left out; nothing is taken from deeper in the file.
+    Without a results folder, the branch's own Release-Note paragraph (commit_note)."""
+    if not spec.get("jobs"):
+        return commit_note(b)
     files = sorted(glob.glob(os.path.join(spec["jobs"], "[0-9][0-9][0-9][0-9]-xeno-" + glob.escape(name), "result.md")),
                    key=os.path.getmtime)
     if not files:
         return ""
     text = open(files[-1], encoding="utf-8-sig", errors="replace").read()
-    skip = re.compile(r"commit|branch|\bhead\b|push|checks?\b|validat|tidy|check_site|[A-Za-z]:\\|released", re.I)
+    skip = SKIP
     m = re.search(r"(?ims)^##+\s*summary\b[^\n]*\n(.*?)(?=^#|\Z)", text)
     head = m.group(1) if m else re.split(r"(?m)^##", text)[0]
     for para in re.split(r"\n\s*\n", head):
@@ -145,9 +165,10 @@ for b in spec["branches"]:
     if subjects:
         more = f" (and {len(subjects) - 8} more commits)" if len(subjects) > 8 else ""
         parts.append("Commits: " + "; ".join(clip(s, 160) for s in subjects[:8]) + more + ".")
-    summary = result_summary(name)
+    summary = result_summary(name, b)
     if summary:
-        parts.append("From the build job's result file: " + summary)
+        parts.append(("From the build job's result file: " if spec.get("jobs") else "From the branch's release note: ")
+                     + summary)
     bullets.append(f"- **`{name}`.** " + " ".join(parts or ["Merged; see the commit log."]))
 
     # fold-in citation check: every document record added or changed is named by another record
@@ -205,6 +226,7 @@ short = ", ".join(titles or [b["name"] for b in spec["branches"]])
 others = len(spec["branches"]) - len(titles)
 if titles and others > 0:
     short += f" and {others} other branch{'' if others == 1 else 'es'}"
-msg = f"Release {new}: {clip(short, 150)}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+trailer = spec.get("trailer", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
+msg = f"Release {new}: {clip(short, 150)}\n" + (f"\n{trailer}\n" if trailer else "")
 open(spec["msg"], "w", encoding="utf-8", newline="\n").write(msg)
 open(spec["report"], "w", encoding="utf-8", newline="\n").write("\n".join([new] + checks + report) + "\n")
