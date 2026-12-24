@@ -5,37 +5,52 @@ source_ref:
   document: doc-bb-1964-11-19-34-55n-164-05e-file-9183
   pages: p. 1-2
   also:
-  - ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 119, November 1964 list, entry 11
-    note: Blue Book's case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 325
-    item: file 9183
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number only partly legible
-      in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible digits
-      agree with.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-53
-    item: file 9183
-    note: The case file is on this roll (file 9183); read through the archive.org copy.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 9183 34'55" N 164'05" E (Pacific)
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1959-1965
+      pages: PDF p. 119, November 1964 list, entry 11
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 325
+      item: file 9183
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number only partly
+        legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible
+        digits agree with.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-53
+      item: file 9183
+      note: The case file is on this roll (file 9183); read through the archive.org copy.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 9183 34'55" N 164'05" E (Pacific)
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1964-casebook-listing
+      note: NICAP year list; entry for the case, wording not checked on the page.
+      verification: unverified
+    - ref: doc-nicap-bluebook-vessel-database
+      note: 'Vessel database entry: observer Matagorda, 11:00 GMT, 10 seconds, Unidentified (summary only).'
+      verification: secondary_only
   note: Case file read on the page images (record card, Coast Guard message).
 category: aerial
 observed:
   start:
-    as_written: 19 November 64  19/1100Z
-    value: '1964-11-19T11:00:00Z'
-    precision: approx_quarter_hour
-    status: known
-    origin: source_text
-    ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
-    pages: p. 1, p. 2
-    verification: verified
-    note: Message time 191100Z.
+    status: conflicting
+    candidates:
+      - as_written: 19 November 64  19/1100Z
+        value: '1964-11-19T11:00:00Z'
+        origin: source_text
+        ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
+        pages: p. 1, p. 2
+        verification: verified
+        note: Record card date and the message time group 191100Z, as read earlier on the page images; the vessel database also
+          gives 11:00 GMT.
+      - as_written: 1002Z (remarks of the message)
+        value: '1964-11-19T10:02:00Z'
+        origin: source_text
+        ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
+        pages: p. 2
+        verification: verified_ocr
+        note: Observation time in the numbered remarks, as given by a text reading of the message; not rechecked on the page
+          image. Whether 191100Z is the message time and 1002Z the sighting is not settled.
   duration:
     as_written: 10 Seconds
     value: 10 s
@@ -60,7 +75,7 @@ witnesses:
     status: not_stated
     note: The message does not say how many people saw it.
   kind:
-  - military
+    - military
 summary: At about 11:00 UTC on 19 November 1964 a Coast Guard cutter at 34 degrees 55 minutes north, 164 degrees 05 minutes
   east in the Pacific reported one bright flashing white light, low at a position angle of 15 degrees, on a course of 020
   degrees in level flight; in sight 10 seconds, estimated 20 seconds horizon to horizon, at a speed stated as over 10,000
@@ -74,25 +89,25 @@ record_meta:
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
   updated: '2026-12-22'
 details:
-- text: The report came from the cutter's message to Air Force headquarters with copies to Air Defense, the Pacific Fleet
-    and Coast Guard commands; the message says 'advance copy delivered to DIA & NIN'.
-  origin: source_text
-  ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
-  pages: p. 2
-  verification: verified
-- text: 'The record card''s conclusion: UNIDENTIFIED ... ''does not conform with any known object or phenomena. Case regarded
-    and unidentified'' (the card''s own wording, including its typing).'
-  as_written: does not conform with any known object or phenomena
-  origin: source_text
-  ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
-  pages: p. 1
-  verification: verified
-- text: The speed figure on the card and message is the reporter's estimate from the stated 20 seconds horizon to horizon;
-    the message does not say how the horizon distance was obtained.
-  origin: source_text
-  ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
-  pages: p. 2
-  verification: verified
+  - text: The report came from the cutter's message to Air Force headquarters with copies to Air Defense, the Pacific Fleet
+      and Coast Guard commands; the message says 'advance copy delivered to DIA & NIN'.
+    origin: source_text
+    ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
+    pages: p. 2
+    verification: verified
+  - text: 'The record card''s conclusion: UNIDENTIFIED ... ''does not conform with any known object or phenomena. Case regarded
+      and unidentified'' (the card''s own wording, including its typing).'
+    as_written: does not conform with any known object or phenomena
+    origin: source_text
+    ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
+    pages: p. 1
+    verification: verified
+  - text: The speed figure on the card and message is the reporter's estimate from the stated 20 seconds horizon to horizon;
+      the message does not say how the horizon distance was obtained.
+    origin: source_text
+    ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
+    pages: p. 2
+    verification: verified
 features:
   object_count:
     as_written: One
@@ -103,27 +118,27 @@ features:
     pages: p. 1
     verification: verified
   shape:
-  - term: point_light
-    as_written: Bright flashing white light
-    origin: source_text
-    ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
-    pages: p. 1, p. 2
-    verification: verified
+    - term: point_light
+      as_written: Bright flashing white light
+      origin: source_text
+      ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
+      pages: p. 1, p. 2
+      verification: verified
   light:
-  - color: white
-    as_written: Bright white flashing light
-    detail: '''Blinking'' on the card.'
-    origin: source_text
-    ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
-    pages: p. 1, p. 2
-    verification: verified
-    behavior: flashing
+    - color: white
+      as_written: Bright white flashing light
+      detail: '''Blinking'' on the card.'
+      origin: source_text
+      ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
+      pages: p. 1, p. 2
+      verification: verified
+      behavior: flashing
   motion:
-  - term: fast_steady
-    as_written: in level flight ... course 020
-    detail: 'Course 020 degrees true at a speed given as 10,000 mph (card: in excess of 10,000 mph); low, at a position angle
-      of 15 degrees; would take about 20 seconds from horizon to horizon.'
-    origin: source_text
-    ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
-    pages: p. 1, p. 2
-    verification: verified
+    - term: fast_steady
+      as_written: in level flight ... course 020
+      detail: 'Course 020 degrees true at a speed given as 10,000 mph (card: in excess of 10,000 mph); low, at a position
+        angle of 15 degrees; would take about 20 seconds from horizon to horizon.'
+      origin: source_text
+      ref: doc-bb-1964-11-19-34-55n-164-05e-file-9183
+      pages: p. 1, p. 2
+      verification: verified

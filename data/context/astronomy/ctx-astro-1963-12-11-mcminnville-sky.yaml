@@ -1,0 +1,52 @@
+id: ctx-astro-1963-12-11-mcminnville-sky
+record_type: context
+layer: astronomy
+about:
+- bluebook-1963-12-11-mcminnville-oregon
+site:
+  name: McMinnville, Oregon (town centre; the witness's house is not located in the sources)
+  lat: 45.21
+  lon: -123.2
+  uncertainty_mi: 3
+time_window:
+  start: 1963-12-11T07:00-08:00
+  end: 1963-12-11T08:00-08:00
+  timezone: PST (UTC-8)
+fact: On 11 December 1963 the Sun rose at 07:41 PST at McMinnville. At 07:00 PST it was 7.2 deg below the horizon at azimuth
+  116 (south-east), so the sky was in twilight; at 07:30 it was 2.5 deg below, and at 08:00 1.9 deg above. The Moon (waning,
+  phase angle 312 deg) stood 31 deg up in the south-east at 07:00, away from the northern horizon the witness described. Venus
+  (27 deg below) and Jupiter (42 deg below, azimuth 349) were both below the horizon at 07:00-08:00 PST, so neither could
+  have been seen low in the north at that hour.
+values:
+  sunrise_pst: 07:41
+  sun_alt_0700_deg: -7.2
+  sun_az_0700_deg: 115.6
+  sun_alt_0730_deg: -2.5
+  sun_alt_0800_deg: 1.9
+  moon_alt_0700_deg: 31.0
+  moon_az_0700_deg: 145.9
+  moon_phase_angle_deg: 311.6
+  venus_alt_0700_deg: -27.1
+  jupiter_alt_0700_deg: -41.8
+  jupiter_az_0700_deg: 349.3
+  jupiter_alt_0800_deg: -41.9
+method: Skyfield 1.55 with JPL DE421; topocentric apparent alt/az at 50 m; sunrise from skyfield.almanac (upper limb, -0.833
+  deg); altitudes otherwise geometric.
+inputs:
+- Site 45.21 N, 123.20 W, 50 m (McMinnville town centre)
+- 11 December 1963, 07:00-08:00 PST
+- JPL DE421 (skyfield-data)
+data_source:
+- name: JPL DE421 ephemeris
+  license: public domain (NASA/JPL)
+generated_by:
+  script: context/sky_mcminnville1963.py
+  script_status: in_repo
+  run_on: '2026-12-23'
+limitations: 'Describes where the Sun, Moon, Venus and Jupiter were; it does not say what the observer saw. Stars were not
+  computed. The witness''s horizon (trees) and the exact house location are not modelled, and the 7:00 time is the witness''s
+  own approximation. The file says the light was as bright as Jupiter: that is the witness''s comparison, and Jupiter itself
+  was below the horizon.'
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude, Sonnet 5.5)
