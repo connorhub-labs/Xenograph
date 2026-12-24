@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 136 | 364 |
+| [Books](#books) | 1 | 2 | 106 | 76 | 44 | 135 | 364 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 148 | 129 | 54 | 214 | **553** |
+| **All** | 2 | 6 | 148 | 130 | 54 | 213 | **553** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -395,7 +395,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: A History, 1952 September-October (Loren E. Gross), pp. 2-3 cited for Yaak* (`doc-gross-1952-ufos-history-sep-oct`) | Loren E. Gross | n.d. | Not located | [Yaak, Montana, 1 September 1952: lights and radar echoes at an Air Force radar site](events/yaak-montana-1952-09-01.md) |  |
 | *UFOs: A History, 1952: July 21st - July 31st* (`doc-gross-1952-ufos-history-july-21-31`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Kansas City, Missouri, 26 July 1952 (a green light with red-orange flashes watched for an hour)](events/kansas-city-missouri-1952.md); [Ralph Mayher's 16 mm film of a reported object, 29 July 1952](events/mayher-film-1952-07-29.md); [Air Force press conference on the Washington sightings (Gen. Samford), 29 July 1952](events/samford-press-conference-1952-07-29.md); [Washington, D.C. radar-visual sightings, 19-20 and 26-27 July 1952](events/washington-1952.md) |  |
 | *UFOs: A History, 1952: June - July 20th* (`doc-gross-1952-ufos-history-june-july-20`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Misawa, Japan, 29 March 1952](events/misawa-japan-1952-03-29.md); [O'Hare Field Air Police sighting, Park Ridge, Illinois, 29 June 1952 (retold in 2007 as a 1951 tower report)](events/ohare-1952.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md); [Washington, D.C. radar-visual sightings, 19-20 and 26-27 July 1952](events/washington-1952.md) |  |
-| *UFOs: A History, 1953 August-December (Loren E. Gross), p. 5 cited for Yaak* (`doc-gross-1953-ufos-history-aug-dec`) | Loren E. Gross | n.d. | Not located | [Yaak, Montana, 1 September 1952: lights and radar echoes at an Air Force radar site](events/yaak-montana-1952-09-01.md) |  |
+| *UFOs: A History, 1953 August-December (Loren E. Gross), p. 5 cited for Yaak* (`doc-gross-1953-ufos-history-aug-dec`) | Loren E. Gross | n.d. | Pointer only | [Mapleton, Maine, 29 October 1953: three green-white lights over about an hour, reported by two students](events/mapleton-maine-1953.md); [Yaak, Montana, 1 September 1952: lights and radar echoes at an Air Force radar site](events/yaak-montana-1952-09-01.md) |  |
 | *UFOs: A History, 1954 November-December, supplemental notes* (`doc-gross-ufos-history-1954-nov-dec-supplement`) | Loren E. Gross | n.d. | Pages or parts checked | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md); Catete Palace light, Rio de Janeiro, 18 December 1954 (`evt-catete-palace-rio-1954-12-18`); Gravatai air base sighting, Porto Alegre, 24 October 1954 (`evt-gravatai-air-base-1954-10-24`) |  |
 | *UFOs: A History, 1955 (September-December)* (`doc-gross-1955-ufos-history-sep-dec`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Senator Russell's party sighting near Baku, 4 October 1955](events/russell-baku-1955.md); [Air Force releases Project Blue Book Special Report No. 14, 25 October 1955](events/usaf-special-report-14-release-1955-10-25.md) |  |
 | *UFOs: A History, 1956 (January-April)* (`doc-gross-1956-ufos-history-jan-apr-russell`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Senator Russell's party sighting near Baku, 4 October 1955](events/russell-baku-1955.md) |  |

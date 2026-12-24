@@ -12,7 +12,7 @@
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
-| Documents | 14 | 5 verified, 3 verified_ocr, 3 secondary_only, 2 known_unlocated, 1 located |
+| Documents | 14 | 5 verified, 3 verified_ocr, 3 secondary_only, 2 located, 1 known_unlocated |
 | People | 8 | 7 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
