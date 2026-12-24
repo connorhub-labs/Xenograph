@@ -1,0 +1,183 @@
+id: evt-keflavik-iceland-1953-02-03
+record_type: event
+event_kind: encounter
+record_status: complete
+title: 'Keflavik, Iceland, 3 February 1953: radar plots to the north-north-west, one motionless for two minutes'
+category: uap
+region: Keflavik, Iceland
+description: "On 3 February 1953 the 932nd Aircraft Control and Warning Squadron at Keflavik recorded three radar plots to the north-north-west at about 90-115 nautical miles (1825Z, 1836Z, 1849Z), over 24 minutes. The first plot showed no movement for two minutes before it faded. No military or civilian plane was found in the area. The case file notes a C-47 inbound to Reykjavik, a little frontal weather and flocks of geese, and reaches no conclusion; Project Blue Book recorded it as Unidentified (file 2384). The sources are thin: one Blue Book file, listings and two NICAP pages known only from summaries; no press, skeptic or other UFO-research accounts were found."
+period:
+  start: '1953-02-03'
+  end: '1953-02-03'
+write_up: docs/events/keflavik-iceland-1953-02-03.md
+case_types:
+  - radar_visual
+duration:
+  as_written: 24 minutes
+  approx_minutes: 24
+  source: doc-bb-1953-02-03-keflavik-iceland-file-2384
+witnesses_summary:
+  - role: military
+    note: Squadron radar operators and an aircraft controller; count not stated.
+    source: bluebook-1953-02-03-iceland
+objects_summary:
+  text: Three radar plots to the north-north-west at about 90-115 nautical miles; the first without movement for two minutes, about 7,000 ft by an aircraft controller's estimate.
+  source: bluebook-1953-02-03-iceland
+explanation_families:
+  - id: not_identified
+    label: Unidentified
+members:
+  reports:
+    - bluebook-1953-02-03-iceland
+  documents:
+    - doc-bb-1953-02-03-keflavik-iceland-file-2384
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-17
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1953-chronology-keflavik
+    - doc-nicap-radcat-530203-iceland
+  analyses:
+    - ana-bluebook-1953-02-03-iceland-af-evaluation
+    - ana-bluebook-1953-02-03-iceland-ir-141-53-intelligence-officer
+    - ana-nicap-radcat-1953-02-03-iceland-radar-category
+timeline:
+  - when: "3 February 1953, about 0900Z"
+    start: "1953-02-03T09:00Z"
+    what: "Geese are seen near Keflavik at about 1,000 ft heading WNW; the report raises them without linking them to the later plots."
+    records:
+      - ana-bluebook-1953-02-03-iceland-ir-141-53-intelligence-officer
+    sources:
+      - ref: doc-bb-1953-02-03-keflavik-iceland-file-2384
+        strength: verified_primary
+  - when: "3 February 1953, 1825Z"
+    start: "1953-02-03T18:25Z"
+    what: "Plot 1 at bearing 345, 90 nm, altitude about 7,000 ft as estimated by an aircraft controller; no movement for two minutes; fades at 1827Z."
+    records:
+      - bluebook-1953-02-03-iceland
+    sources:
+      - ref: doc-bb-1953-02-03-keflavik-iceland-file-2384
+        strength: verified_primary
+  - when: "3 February 1953, 1836Z"
+    start: "1953-02-03T18:36Z"
+    what: "Plot 2 at bearing 341, 112 nm."
+    records:
+      - bluebook-1953-02-03-iceland
+    sources:
+      - ref: doc-bb-1953-02-03-keflavik-iceland-file-2384
+        strength: verified_primary
+  - when: "3 February 1953, 1840Z"
+    start: "1953-02-03T18:40Z"
+    what: "The civil aviation authority reports a C-47 inbound to Reykjavik; the report puts it about 45 miles north of Reykjavik and landing at 1909Z."
+    records:
+      - ana-bluebook-1953-02-03-iceland-ir-141-53-intelligence-officer
+    sources:
+      - ref: doc-bb-1953-02-03-keflavik-iceland-file-2384
+        strength: verified_primary
+  - when: "3 February 1953, 1849Z"
+    start: "1953-02-03T18:49Z"
+    what: "Plot 3 at bearing 348, 115 nm."
+    records:
+      - bluebook-1953-02-03-iceland
+    sources:
+      - ref: doc-bb-1953-02-03-keflavik-iceland-file-2384
+        strength: verified_primary
+  - when: "4 February 1953"
+    start: "1953-02-04"
+    what: "Intelligence report IR-141-53 (evaluation B-6) and three overlay sheets of the plots are prepared."
+    records:
+      - ana-bluebook-1953-02-03-iceland-ir-141-53-intelligence-officer
+    sources:
+      - ref: doc-bb-1953-02-03-keflavik-iceland-file-2384
+        strength: verified_primary
+conflicts:
+  - id: cf-keflavik-1953-plot-count
+    record: bluebook-1953-02-03-iceland
+    field: observed
+    status: open
+    description: "The case file gives three plots (the card says \"several\" objects); the NICAP chronology summary lists four local-time entries (5:25, 5:27, 5:36, 5:49 pm). The 5:27 entry may be the fade of the first plot."
+    candidates:
+      - value: "three plots (1825Z, 1836Z, 1849Z)"
+        refs:
+          - doc-bb-1953-02-03-keflavik-iceland-file-2384
+      - value: "four entries (NICAP chronology, unchecked summary)"
+        refs:
+          - doc-nicap-1953-chronology-keflavik
+    next_step: "Lean: the file's three plots, with the fade at 1827Z. Next: read the NICAP page and its PDF."
+  - id: cf-keflavik-1953-last-range
+    record: bluebook-1953-02-03-iceland
+    field: observed.range
+    status: open
+    description: The case file gives 115 nm for the third plot; the NICAP chronology summary gives 118 nm.
+    candidates:
+      - value: "115 nm"
+        refs:
+          - doc-bb-1953-02-03-keflavik-iceland-file-2384
+      - value: "118 nm"
+        refs:
+          - doc-nicap-1953-chronology-keflavik
+    next_step: "Lean: the file's 115 nm. Next: read the NICAP entry."
+open_questions:
+  - id: oq-keflavik-1953-timezone
+    question: "Does the NICAP time 5:25 pm match 1825Z? No source read states Iceland's 1953 time zone."
+    records:
+      - bluebook-1953-02-03-iceland
+  - id: oq-keflavik-1953-c47
+    question: "How does the C-47 (reported 1840Z, about 45 miles north of Reykjavik) relate to plots 90 or more nm north-north-west of Keflavik? The file does not settle it."
+    records:
+      - ana-bluebook-1953-02-03-iceland-ir-141-53-intelligence-officer
+  - id: oq-keflavik-1953-geese
+    question: "Why does the file raise geese seen about 0900Z, over nine hours before the plots?"
+    records:
+      - ana-bluebook-1953-02-03-iceland-ir-141-53-intelligence-officer
+  - id: oq-keflavik-1953-press
+    question: "Did Icelandic or U.S. forces newspapers report the plots on 4-10 February 1953? None has been searched or found."
+    records:
+      - bluebook-1953-02-03-iceland
+  - id: oq-keflavik-1953-nicap-pdf
+    question: "What does the one-page NICAP PDF by Dan Wilson and Jean Waskiewicz say? It was not read."
+    records:
+      - bluebook-1953-02-03-iceland
+  - id: oq-keflavik-1953-skeptic
+    question: "Has any skeptic or researcher published an identification hypothesis for the plots? None was found."
+    records:
+      - bluebook-1953-02-03-iceland
+claims_ledger:
+  - claim: "Three radar plots were recorded at 90-115 nm to the north-north-west over 24 minutes."
+    status_as_written: "Reported in the squadron log as summarised in IR-141-53."
+    refs:
+      - doc-bb-1953-02-03-keflavik-iceland-file-2384
+  - claim: "The first plot showed no movement for two minutes."
+    status_as_written: "The report says the lack of movement is still unexplained."
+    refs:
+      - doc-bb-1953-02-03-keflavik-iceland-file-2384
+  - claim: "No military or civilian plane was in the area."
+    status_as_written: "Per all sources contacted; planes unknown to the civil authority were not ruled out."
+    refs:
+      - doc-bb-1953-02-03-keflavik-iceland-file-2384
+  - claim: "The case is Unidentified."
+    status_as_written: "Record card and case listing; the card gives no reasoned conclusion."
+    refs:
+      - doc-bb-1953-02-03-keflavik-iceland-file-2384
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: "There were four plots."
+    status_as_written: "NICAP chronology summary, unchecked."
+    refs:
+      - doc-nicap-1953-chronology-keflavik
+narrative_drift:
+  - topic: Number of plots and range
+    earliest: 'Case file, Feb 1953: three plots, last at 115 nm, 24 minutes'
+    later: 'NICAP chronology (date not read): four entries, 118 nm'
+    refs:
+      - doc-bb-1953-02-03-keflavik-iceland-file-2384
+      - doc-nicap-1953-chronology-keflavik
+  - topic: Assessment
+    earliest: 'Case file and listing: Unidentified, with C-47, weather and geese noted'
+    later: 'Gross unknowns list, 2015: file 2384 named only; NICAP RADCAT: category 9, rating 5'
+    refs:
+      - doc-bb-1953-02-03-keflavik-iceland-file-2384
+      - doc-patrickgross-2015-bluebook-unknowns-list
+      - doc-nicap-radcat-530203-iceland
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
