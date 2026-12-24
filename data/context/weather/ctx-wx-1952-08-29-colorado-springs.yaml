@@ -1,0 +1,31 @@
+id: ctx-wx-1952-08-29-colorado-springs
+record_type: context
+layer: weather
+about:
+  - bluebook-1952-08-29-colorado-springs-colo
+site:
+  name: Colorado Springs, Colo. (conditions as given in the Air Defense Command teletype and the Blue Book weather sheet)
+time_window:
+  start: 1952-08-29T03:35:00Z
+  as_written: 29/0335Z
+  timezone: UTC
+fact: "The teletype in the case file gives 5,000 ft broken cloud, visibility 15, a thunderstorm to the east moving north-east, temperature 59, dew point 55 and wind from the east at 4. The file's weather sheet gives a surface wind of 4 knots from 090, visibility 15 miles and broken cloud. Units on the teletype are not stated; the file also reports one C-47 on a local flight plan and no radar, interception or other reports."
+values:
+  ceiling_ft_broken: 5000
+  visibility_mi: 15
+  thunderstorm: "to the east, moving north-east (teletype)"
+  temperature: 59
+  dew_point: 55
+  wind_surface: "from 090 at 4 kt (weather sheet); east at 4 (teletype)"
+  air_traffic: one C-47 on a local flight plan (teletype)
+method: Read from the case-file page images (teletype page 2 and the weather sheet); nothing computed. Both pages are faint in places.
+inputs:
+  - doc-bb-1952-08-29-colorado-springs-file-2013, frames 1205 and 1208
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-24'
+limitations: Observing station, observation time and temperature unit are not stated on the pages read. No Moon position was computed; the Moon is only named by the observer.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)

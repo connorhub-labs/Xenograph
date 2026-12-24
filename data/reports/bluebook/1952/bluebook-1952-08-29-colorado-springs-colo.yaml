@@ -38,14 +38,20 @@ observed:
     note: Greenwich time. The date boxes on the card and worksheet are faint; the worksheet's local time could not be read with
       certainty, so the local evening of 28 August is an inference, not a reading.
   duration:
-    as_written: 4-5 seconds
-    value: 4-5 s
-    precision: range
-    status: known
-    origin: source_text
-    ref: doc-bb-1952-08-29-colorado-springs-file-2013
-    pages: frame 1203, frame 1204
-    verification: verified
+    as_written: 4-5 seconds (case file); 4-5 mins. (NICAP chronology)
+    status: conflicting
+    candidates:
+      - value: 4-5 s
+        as_written: 4-5 seconds
+        origin: source_text
+        ref: doc-bb-1952-08-29-colorado-springs-file-2013
+        pages: frame 1203, frame 1204
+        verification: verified
+      - value: 4-5 min
+        as_written: 4-5 mins.
+        origin: secondary
+        ref: doc-nicap-1952-chronology
+        verification: verified
 location:
   as_written: Colorado Springs, Colo.; objects sighted 2 miles south at 5000 ft traveling SE
   status: known

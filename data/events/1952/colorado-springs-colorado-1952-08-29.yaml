@@ -1,0 +1,215 @@
+id: evt-colorado-springs-colorado-1952-08-29
+record_type: event
+event_kind: encounter
+record_status: complete
+title: "Colorado Springs, Colorado, 28/29 August 1952 (a Civil Air Patrol pilot reports three round objects in trail passing the Moon)"
+category: uap
+period:
+  start: '1952-08-28'
+  end: '1952-08-29'
+description: "A former Civil Air Patrol squadron commander with 1,500 flying hours was the one observer in a Blue Book file. At 0335 GMT on 29 August 1952 (the evening of the 28th by local clock, if the 8:35 p.m. printed in later lists is local) he reported three round, aluminium-coloured objects, which he put at 50 ft across and 10 ft high, flying in trail with a reddish-yellow exhaust and no sound. They passed in front of the Moon on a south-easterly course, then went straight up and vanished after 4-5 seconds. The Air Defense Command teletype of 30 August gives weather and notes no radar, interception or other reports. The record card says Unknown and Blue Book's listing says Unidentified. The sources are thin: one witness, one case file, no press report found, and later lists that repeat a condensed summary (one gives minutes where the file gives seconds)."
+members:
+  reports:
+    - bluebook-1952-08-29-colorado-springs-colo
+  documents:
+    - doc-bb-1952-08-29-colorado-springs-file-2013
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-15
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-patrickgross-ufologie-bluebook-unexplained-1952
+    - doc-nicap-casebook-1952-aug-dec
+    - doc-nicap-berliner-bluebook-unknowns-list
+    - doc-nicap-1952-chronology
+    - doc-theblackvault-bluebook-unknowns-list
+  analyses:
+    - ana-bluebook-1952-08-29-colorado-springs-colo-af-evaluation
+    - ana-bluebook-1952-08-29-colorado-springs-colo-record-card-unknown
+    - ana-nicap-1952-chronology-colorado-springs-1952-08-29-bbu
+  people:
+    - witness:colorado-springs-1952-08-29-cap-pilot
+  context:
+    - ctx-wx-1952-08-29-colorado-springs
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+region: Colorado Springs, Colorado (objects reported 2 miles south of the observer)
+write_up: docs/events/colorado-springs-colorado-1952-08-29.md
+case_types:
+  - other
+duration:
+  as_written: 4-5 seconds
+  source: bluebook-1952-08-29-colorado-springs-colo
+witnesses_summary:
+  - count: 1
+    role: pilot
+    note: One observer, given as a Civil Air Patrol pilot (card) and a former Civil Air Patrol squadron commander with 1,500 flying hours, reliability unknown (teletype).
+    source: bluebook-1952-08-29-colorado-springs-colo
+objects_summary:
+  source: bluebook-1952-08-29-colorado-springs-colo
+  text: Three round, aluminium-coloured objects in trail, with a reddish-yellow exhaust and no sound, passing the Moon on a south-easterly course and then climbing straight up.
+timeline:
+  - start: "1952"
+    when: "undated 1952"
+    what: "The record card marks the conclusion Unknown (source Good, details Fair per the balloon-data page); the file holds no written reasoning."
+    records:
+      - ana-bluebook-1952-08-29-colorado-springs-colo-record-card-unknown
+    sources:
+      - ref: doc-bb-1952-08-29-colorado-springs-file-2013
+        strength: verified_primary
+  - start: "1952"
+    when: "undated (Blue Book listing)"
+    what: "Blue Book's case listing evaluates the entry as Unidentified."
+    records:
+      - ana-bluebook-1952-08-29-colorado-springs-colo-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - start: "1952-08-28T20:35"
+    when: "28 August 1952, evening local (computed: 0335Z minus 7 hours); 29/0335Z in the file"
+    what: "The observer reports three round objects in trail passing in front of the Moon for 4-5 seconds, then going straight up. The file gives Greenwich time only; the local conversion is arithmetic and later lists print 8:35 p.m."
+    records:
+      - bluebook-1952-08-29-colorado-springs-colo
+    sources:
+      - ref: doc-bb-1952-08-29-colorado-springs-file-2013
+        strength: verified_primary
+  - start: "1952-08-30"
+    when: "30 August 1952"
+    what: "An Air Defense Command teletype from Ent AFB reports the sighting, the weather, one C-47 on a local flight plan and no radar, interception or other reports."
+    records:
+      - bluebook-1952-08-29-colorado-springs-colo
+      - ctx-wx-1952-08-29-colorado-springs
+    sources:
+      - ref: doc-bb-1952-08-29-colorado-springs-file-2013
+        strength: verified_primary
+  - start: "2005-12-15"
+    when: "15 December 2005 (page created; entry undated)"
+    what: "Richard Hall's NICAP 1952 chronology lists the case as a Blue Book unknown with the time 8:35 p.m. and a duration of 4-5 minutes, crediting Berliner."
+    records:
+      - ana-nicap-1952-chronology-colorado-springs-1952-08-29-bbu
+    sources:
+      - ref: doc-nicap-1952-chronology
+        strength: secondary_only
+  - start: "2015-08-28"
+    when: "28 August 2015 (page updated)"
+    what: "Patrick Gross's page of Blue Book unexplained cases for 1952 lists the case at 8:35 p.m., read only through a summarising fetch; it prints the observer's name, which is not repeated here."
+    sources:
+      - ref: doc-patrickgross-ufologie-bluebook-unexplained-1952
+        strength: secondary_only
+conflicts:
+  - id: cf-date-label
+    record: bluebook-1952-08-29-colorado-springs-colo
+    field: observed.start
+    status: open
+    description: "The file gives 29 August (Greenwich date, 0335Z); later lists print 29 August with 8:35 p.m. If that is local clock time the sighting fell on the evening of 28 August. Nothing is picked."
+    candidates:
+      - value: "29/0335Z (teletype); GMT 0335 (record card)"
+        refs:
+          - doc-bb-1952-08-29-colorado-springs-file-2013
+      - value: "29 Aug 1952, 8:35 p.m. (NICAP chronology and casebook, Berliner list)"
+        refs:
+          - doc-nicap-1952-chronology
+          - doc-nicap-casebook-1952-aug-dec
+          - doc-nicap-berliner-bluebook-unknowns-list
+
+    next_step: "Lean: 0335Z minus 7 hours is 8:35 p.m., which fits Mountain Standard Time, so the lists look like converted Greenwich times. Next: find the worksheet's local-time box on a clearer copy, or a 1952 local press report."
+  - id: cf-duration
+    record: bluebook-1952-08-29-colorado-springs-colo
+    field: observed.duration
+    status: open
+    description: "The case file gives 4-5 seconds; the NICAP 1952 chronology gives 4-5 mins."
+    candidates:
+      - value: "4-5 seconds (record card and teletype)"
+        refs:
+          - doc-bb-1952-08-29-colorado-springs-file-2013
+      - value: "4-5 mins. (NICAP chronology, credited to Berliner)"
+        refs:
+          - doc-nicap-1952-chronology
+
+    next_step: "Lean: the file's seconds are first-hand paperwork and the chronology line looks like a slip in a condensed entry. Next: check the Berliner list line for the unit."
+  - id: cf-observer-status
+    record: bluebook-1952-08-29-colorado-springs-colo
+    field: witnesses.kind
+    status: open
+    description: "The file describes a civilian Civil Air Patrol pilot, a former squadron commander; the NICAP chronology calls him a military (with a question mark) pilot."
+    candidates:
+      - value: "CAP pilot (card); former Civil Air Patrol squadron commander, 1,500 hours (teletype)"
+        refs:
+          - doc-bb-1952-08-29-colorado-springs-file-2013
+      - value: "Military [? USAF?] pilot (NICAP chronology)"
+        refs:
+          - doc-nicap-1952-chronology
+
+    next_step: "Lean: the chronology's own question mark shows it was unsure; the file is first-hand. Next: none beyond a local 1952 press search."
+open_questions:
+  - id: oq-colsprings52-local-time
+    question: Which clock does 8:35 p.m. use, and where did Berliner's list get it? The file gives only Greenwich time.
+    records:
+      - bluebook-1952-08-29-colorado-springs-colo
+    next_sources:
+      - doc-bb-1952-08-29-colorado-springs-file-2013
+      - doc-nicap-berliner-bluebook-unknowns-list
+  - id: oq-colsprings52-size-basis
+    question: How were 50 ft by 10 ft judged? The teletype gives the size without a basis, and 2 miles at 5,000 ft is the observer's estimate.
+    records:
+      - bluebook-1952-08-29-colorado-springs-colo
+    next_sources:
+      - doc-bb-1952-08-29-colorado-springs-file-2013
+  - id: oq-colsprings52-moon
+    question: Where was the Moon (altitude and azimuth) at the time and place? No position was computed here; the observer says the objects passed in front of it.
+    records:
+      - bluebook-1952-08-29-colorado-springs-colo
+  - id: oq-colsprings52-press
+    question: Did the local or regional press report the sighting? None was found; no newspaper archive was searched.
+    records:
+      - bluebook-1952-08-29-colorado-springs-colo
+  - id: oq-colsprings52-explanation
+    question: Did any skeptic or Air Force staff member offer a reasoned explanation? None has been found; the card says Unknown and the listing says Unidentified, both without reasons.
+    records:
+      - bluebook-1952-08-29-colorado-springs-colo
+claims_ledger:
+  - claim: A Civil Air Patrol pilot saw three round objects in trail pass in front of the Moon for 4-5 seconds and then go straight up.
+    refs:
+      - doc-bb-1952-08-29-colorado-springs-file-2013
+    status_as_written: Record card and Air Defense Command teletype of 30 August 1952; one observer.
+  - claim: No radar, interception or other reports accompanied the sighting.
+    refs:
+      - doc-bb-1952-08-29-colorado-springs-file-2013
+    status_as_written: Teletype page 2, items 7-9 none; faint in places.
+  - claim: Blue Book evaluated the case as Unidentified.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: Index entry in the case listing; the record card says Unknown; no reasons are given.
+  - claim: The sighting lasted 4-5 minutes.
+    refs:
+      - doc-nicap-1952-chronology
+    status_as_written: NICAP chronology entry credited to Berliner; the case file says seconds.
+narrative_drift:
+  - topic: Duration
+    earliest: '1952 file: 4-5 seconds'
+    later: 'NICAP chronology (2005, updated 2022): 4-5 mins.'
+    refs:
+      - doc-bb-1952-08-29-colorado-springs-file-2013
+      - doc-nicap-1952-chronology
+  - topic: Observer
+    earliest: '1952 file: Civil Air Patrol pilot, former squadron commander, 1,500 hours'
+    later: 'NICAP chronology: military [? USAF?] pilot; later web pages print his name (not repeated here)'
+    refs:
+      - doc-bb-1952-08-29-colorado-springs-file-2013
+      - doc-nicap-1952-chronology
+  - topic: Time of day
+    earliest: '1952 file: 29/0335Z (Greenwich only)'
+    later: 'Lists (Berliner; NICAP; Gross 2015): 8:35 p.m.'
+    refs:
+      - doc-bb-1952-08-29-colorado-springs-file-2013
+      - doc-nicap-berliner-bluebook-unknowns-list
+      - doc-nicap-1952-chronology
+  - topic: Detail carried forward
+    earliest: '1952 file: passed in front of the Moon, then straight up, 1,500 mph, no sound'
+    later: 'Lists keep the three objects, 50 ft by 10 ft, aluminium with red-yellow exhaust, trail, 1,500 mph; none read mentions the Moon or the climb'
+    refs:
+      - doc-bb-1952-08-29-colorado-springs-file-2013
+      - doc-nicap-1952-chronology
+explanation_families:
+  - id: blue_book_unidentified
+    label: Blue Book card, listing and later unknowns lists
