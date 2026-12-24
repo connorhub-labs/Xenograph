@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 124 | 350 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 147 | 129 | 53 | 202 | **539** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -376,6 +376,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *UFOs and Government (Michael Swords et al.), entry 'July 17, over Louisiana and Texas'* (`doc-swords-ufos-and-government-rb47`)<br>Section of UFOs and Government (Swords et al.) | Michael Swords et al. | n.d. | Pages or parts checked | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |
 | *UFOs Over Africa* (`doc-hind-1996-ufos-over-africa`) | Cynthia Hind | n.d. | Not located | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *UFOs Over Arizona (Preston Dennett)* (`doc-dennett-ufos-over-arizona`) | Preston Dennett | n.d. | Known second-hand | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md) |  |
+| *UFOs Over Nevada (book): pointer only* (`doc-unknown-ufos-over-nevada-book`) | not checked | n.d. | Not located | [Lathrop Wells, Nevada, 26 August 1952](events/lathrop-wells-1952.md) |  |
 | *UFOs: A History, 1952 June-July 20 (Loren E. Gross), pp. 35-36 cited for Lexington* (`doc-gross-1952-ufos-history-jun-jul20`) | Loren E. Gross | n.d. | Not located | [Lexington (Hanscom Field), Massachusetts, 1 July 1952](events/lexington-massachusetts-1952-07-01.md) |  |
 | *UFOs: A History, 1952 September-October (Loren E. Gross), pp. 2-3 cited for Yaak* (`doc-gross-1952-ufos-history-sep-oct`) | Loren E. Gross | n.d. | Not located | [Yaak, Montana, 1 September 1952: lights and radar echoes at an Air Force radar site](events/yaak-montana-1952-09-01.md) |  |
 | *UFOs: A History, 1952: July 21st - July 31st* (`doc-gross-1952-ufos-history-july-21-31`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Kansas City, Missouri, 26 July 1952 (a green light with red-orange flashes watched for an hour)](events/kansas-city-missouri-1952.md); [Ralph Mayher's 16 mm film of a reported object, 29 July 1952](events/mayher-film-1952-07-29.md); [Air Force press conference on the Washington sightings (Gen. Samford), 29 July 1952](events/samford-press-conference-1952-07-29.md); [Washington, D.C. radar-visual sightings, 19-20 and 26-27 July 1952](events/washington-1952.md) |  |
