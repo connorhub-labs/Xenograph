@@ -1,0 +1,40 @@
+id: ctx-astro-1952-05-05-tenafly-moon
+record_type: context
+layer: astronomy
+about:
+  - evt-tenafly-new-jersey-1952-05-05
+  - bluebook-1952-05-05-tenafly-new-jersey
+site:
+  name: "Tenafly, Bergen County, New Jersey (set by hand on the town; the report places her beside a school at the edge of town)"
+  lat: 40.92
+  lon: -73.96
+  uncertainty_mi: 3
+time_window:
+  start: 1952-05-05T21:15-04:00
+  end: 1952-05-05T23:30-04:00
+  timezone: EDT (UTC-4)
+fact: "At 22:45 EDT on 5 May 1952 the Moon was a waxing gibbous, about 85 per cent lit and about 11 days old, at geometric altitude about 45 deg and azimuth about 198 deg (south-southwest). It was about 46 deg up at azimuth 167 at 21:15 (the time of the mother-and-daughter sighting in the file), about 47 deg at azimuth 183 at 22:00, about 44 deg at azimuth 203 at 23:00 and about 42 deg at azimuth 212 at 23:30. It set after 03:00 EDT on 6 May. The file says she looked west and thought everything was near the Moon; the Moon was well south of west at those times."
+rows:
+  - {time_edt: '21:15', moon_alt: 46.4, moon_az: 167}
+  - {time_edt: '22:00', moon_alt: 47.0, moon_az: 183}
+  - {time_edt: '22:45', moon_alt: 45.3, moon_az: 198}
+  - {time_edt: '23:00', moon_alt: 44.3, moon_az: 203}
+  - {time_edt: '23:30', moon_alt: 41.6, moon_az: 212}
+values:
+  moon_illuminated_fraction: 0.85
+  moon_elongation_deg: 134
+method: "Meeus' low-precision lunar series (main terms, about 0.3 deg) converted to altitude and azimuth, with the NOAA-style mean solar longitude for phase. Geometric altitudes, no refraction."
+inputs:
+  - Site 40.92 N 73.96 W (hand-set for Tenafly)
+  - Times 21:15-23:30 EDT (UTC-4), from the case file
+data_source:
+  - name: Meeus, Astronomical Algorithms, chapter 47 (no external data)
+    license: public domain
+generated_by:
+  script: context/sky_tenafly1952.py
+  script_status: in_repo
+  run_on: '2026-12-24'
+limitations: "Says where the Moon was, not what the observer saw. The direction she faced (west) and the Moon's position are two statements that this table sets side by side; the file does not say which part of the sky the objects were in. Hand-set site; the school is not identified."
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
