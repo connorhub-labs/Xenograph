@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 125 | 351 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 147 | 129 | 53 | 203 | **540** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -90,6 +90,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Flying Saucers: The Startling Evidence of the Invasion from Outer Space* (`doc-lorenzen-1966-10-flying-saucers-startling-evidence`) | Coral E. Lorenzen | 1966 | Pages or parts checked | [Ubatuba magnesium fragments, Brazil, 1957 (the 'Brazil magnesium')](events/brazil-magnesium-fragments-1957.md); [Governor Haydon Burns's sighting from a plane near Ocala, Florida, 25 April 1966](events/florida-governor-burns-1966.md); [La Madera, New Mexico, 26 April 1964](events/la-madera-1964.md); [Salt Lake City, Utah, 2 October 1961](events/salt-lake-city-utah-1961-10-03.md); [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Flying Saucers—Serious Business* (`doc-edwards-1966-flying-saucers-serious-business`) | Frank Edwards | 1966 | Pages or parts checked | [Campinas "silver rain", Brazil](events/campinas-1954.md); [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md) |  |
 | *Incident at Exeter: The Story of Unidentified Flying Objects Over America Today* (`doc-fuller-1966-incident-at-exeter`) | John G. Fuller | 1966 | Pointer only | [Exeter, New Hampshire, 3 September 1965](events/exeter-1965.md) |  |
+| *Jacques and Janine Vallee, Challenge to Science (Regnery, 1966), pp. 40-41* (`doc-vallee-1966-challenge-to-science-40-41`) | Jacques Vallee and Janine Vallee | 1966 | Not located | [Clinton, Iowa, and Littleton, Illinois, 20 July 1964](events/clinton-littleton-1964.md) |  |
 | *Jacques Vallée, Challenge to Science* (`doc-vallee-1966-challenge-to-science`) | Jacques Vallée | 1966 | Known second-hand | [French wave of reports](events/france-wave-1954-autumn.md) |  |
 | *The Interrupted Journey* (`doc-fuller-1966-interrupted-journey`) | John G. Fuller | 1966 | Pointer only | [Betty and Barney Hill, New Hampshire, 19-20 September 1961: the Route 3 sighting and its retellings](events/hill-1961.md) |  |
 | *My Encounter with the UFO* (`doc-michalak-1967-my-encounter-with-the-ufo`) | Stefan Michalak | 1967 | Pointer only | [Falcon Lake (Stefan Michalak), Manitoba, 20 May 1967](events/falcon-lake-1967.md) |  |
@@ -371,6 +372,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *The Sun and Solar System Debris* (`doc-corliss-sun-and-solar-system-debris`) | William R. Corliss | n.d. | Not located | [Fireball with a reported loop over the northeastern United States, 18 February 1990](events/northeast-fireball-1990-02-18.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Damon, Texas, in 'Do Experienced Observers Still Report UFOs?')* (`doc-hall-ufo-evidence-vol2-damon`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Pascagoula entry)* (`doc-hall-ufo-evidence-vol2-pascagoula`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
+| *Thomas M. Olsen, The Reference for Outstanding UFO Reports (UFO Information Retrieval Center, November 1966), section 3, pp. 100-101 and 103* (`doc-olsen-1966-reference-outstanding-ufo-reports-100-103`) | Thomas M. Olsen | n.d. | Not located | [Clinton, Iowa, and Littleton, Illinois, 20 July 1964](events/clinton-littleton-1964.md) |  |
 | *Thomas M. Olsen, The Reference for Outstanding UFO Reports (UFO Information Retrieval Center, November 1966), section 3, pp. 68-69* (`doc-olsen-1966-reference-outstanding-ufo-reports`) | Thomas M. Olsen | n.d. | Not located | [Lincoln, Nebraska, 6 October 1959: a light that turned abruptly twice](events/lincoln-nebraska-1959-10-06.md) |  |
 | *Touching Space: the Story of Project Manhigh* (`doc-kennedy-touching-space`) | Gregory P. Kennedy | n.d. | Not located | [Manned balloon training mishap north-west of Roswell, New Mexico, 21 May 1959](events/holloman-balloon-mishap-1959.md) |  |
 | *UFOs and Government (Michael Swords et al.), entry 'July 17, over Louisiana and Texas'* (`doc-swords-ufos-and-government-rb47`)<br>Section of UFOs and Government (Swords et al.) | Michael Swords et al. | n.d. | Pages or parts checked | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |
