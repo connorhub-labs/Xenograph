@@ -23,6 +23,10 @@ source_ref:
     item: 1243 Rapid City, South Dakota
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-nicap-1952-chronology-rapid-city-1952-06-01-entry
+    pages: 1 June 1952 entry
+    note: NICAP 1952 chronology entry for the same case (credits Berliner); gives 6:00 p.m.
+    verification: verified
   note: 'Case file read on the page images of NARA roll 10: a faint record card, a one-page Air Intelligence Information Report
     from the wing intelligence office at Rapid City Air Force Base, the teletype that sent the report on, and a Strategic Air
     Command transmittal letter.'
@@ -30,15 +34,23 @@ category: aerial
 observed:
   start:
     as_written: about 1200 hours, 1 June 1952
-    value: 1952-06-01T12:00-06:00
+    status: conflicting
     precision: approx_quarter_hour
-    status: known
     origin: source_text
-    ref: doc-bb-1952-06-01-rapid-city-file-1243
-    pages: frame 00496
-    verification: verified
-    note: Mountain time assumed; the offset is a working assumption. The time is typed on the Air Intelligence Information Report (frame 00496). The teletype gives the time as "1" followed
-      by "5" or "3" and two blurred digits (frame 00499), so it may differ; those digits cannot be read.
+    note: "The time is typed on the Air Intelligence Information Report (frame 00496). The teletype shows \"1\" then \"5\" or \"3\" and two blurred digits (frame 00499). The NICAP chronology gives 6:00 p.m. Mountain time is assumed for the first."
+    candidates:
+      - as_written: about 1200 hours
+        value: 1952-06-01T12:00-06:00
+        origin: source_text
+        ref: doc-bb-1952-06-01-rapid-city-file-1243
+        pages: frame 00496
+        verification: verified
+      - as_written: "6:00 p.m."
+        value: 1952-06-01T18:00-06:00
+        origin: secondary
+        ref: doc-nicap-1952-chronology-rapid-city-1952-06-01-entry
+        pages: 1 June 1952 entry
+        verification: verified
   duration:
     as_written: 15 to 20 seconds
     value: 15-20 s
@@ -66,6 +78,18 @@ witnesses:
       probably "flying saucers"; he did not speak with them and they are not otherwise identified.
   kind:
   - military
+  people:
+  - ref: witness:rapid-city-1952-06-01-airman
+    role: witness
+    origin: source_text
+    source: doc-bb-1952-06-01-rapid-city-file-1243
+    verification: verified
+  - ref: group:rapid-city-1952-06-01-civilians
+    role: witness
+    origin: source_text
+    source: doc-bb-1952-06-01-rapid-city-file-1243
+    verification: verified
+    note: Seen by the airman pointing east; not interviewed.
 details:
 - text: 'Observer column: Military.'
   origin: extracted
