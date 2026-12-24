@@ -41,7 +41,7 @@ The master, chief mate and third mate are private individuals (`witness:north-at
 ## 4. Documents and how they were read
 
 - **Read on the page images:** the Blue Book case file (`doc-bb-1950-08-04-north-atlantic-marcala-case-file`, NARA T1206 roll 7, `doc-nara-t1206-roll-07`) and the listing pages (`doc-usaf-bb-case-listing-1947-1958`, `doc-nara-1976-t1206-roll-1-index`).
-- **Read as web text, second-hand:** the NICAP page (`doc-nicap-1950-08-04-marcala-case-page`), the Wilmington item as reprinted (`doc-wilmington-1950-08-07-ship-officers-object`; the page mixes several articles, so the clipping still needs checking), an anonymous web page (`doc-thinkaboutitdocs-marcala`, which says its names come from catalogues), the UFO Casebook list (`doc-ufocasebook-bluebook-unknowns-1`) and the Gross list (`doc-patrickgross-2015-bluebook-unknowns-list`).
+- **Read as web text, second-hand:** the NICAP page (`doc-nicap-1950-08-04-marcala-case-page`), the Wilmington item as reprinted (`doc-wilmington-1950-08-07-ship-officers-object`; the page mixes several articles, so the clipping still needs checking), an anonymous web page (`doc-thinkaboutitdocs-marcala`, which says its names come from catalogues), the UFO Casebook list (`doc-ufocasebook-bluebook-unknowns-1-north-atlantic`) and the Gross list (`doc-patrickgross-2015-bluebook-unknowns-list`).
 - **Located, not read:** the NICAP/Rullan compilation, section 5.1 (`doc-nicap-rullan-bluebook-ship-reports`).
 - **Leads:** the original Wilmington newspaper page, other papers of 5-8 August 1950 (Philadelphia, Baltimore, Delmarva, wire services), the vessel's log and owner records, the Blue Book record card.
 

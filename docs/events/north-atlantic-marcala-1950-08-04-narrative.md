@@ -27,7 +27,7 @@ A Wilmington Journal-Every Evening item of 7 August 1950 is known only as reprin
 
 - Blue Book's case listing (`doc-usaf-bb-case-listing-1947-1958`, PDF p. 27, entry 31) says Unidentified; NARA's copy (`doc-nara-1976-t1206-roll-1-index`, p. 37) carries the file number 773, and the case is item 773 in the Gross list (`doc-patrickgross-2015-bluebook-unknowns-list`).
 - The NICAP page, with a description credited to Brad Sparks (`doc-nicap-1950-08-04-marcala-case-page`, `ana-nicap-sparks-1950-08-04-marcala-catalog-entry`), places the sighting about 100 miles south-east of New York City and gives a closest approach of 1,000 ft against 10 miles and speeds of 25 to 500 mph. It cites no newspaper.
-- The UFO Casebook list (`doc-ufocasebook-bluebook-unknowns-1`) has a one-line entry: a cylindrical object of about 10 ft at 50 to 100 ft.
+- The UFO Casebook list (`doc-ufocasebook-bluebook-unknowns-1-north-atlantic`) has a one-line entry: a cylindrical object of about 10 ft at 50 to 100 ft.
 - An anonymous web page (`doc-thinkaboutitdocs-marcala`) gives a longitude of 72 deg 43 min W and says its names come from catalogues (`cf-marcala-longitude`).
 - A NICAP/Rullan compilation of Blue Book sea reports (`doc-nicap-rullan-bluebook-ship-reports`, section 5.1) was located but not read.
 
@@ -40,7 +40,7 @@ Blue Book's listing says Unidentified (`ana-bluebook-1950-08-04-north-atlantic-a
 | Topic | Earliest | Later | Records |
 |---|---|---|---|
 | Speed | 12-14 mph up to 70 mph (Wilmington item, 7 Aug 1950, as reprinted) | over 25 to over 500 mph; 400-500 mph (Information Report, 18 Aug 1950); 25-500 mph (NICAP page, undated) | `doc-wilmington-1950-08-07-ship-officers-object`, `doc-bb-1950-08-04-north-atlantic-marcala-case-file`, `doc-nicap-1950-08-04-marcala-case-page` |
-| Size and shape | Large, flat, white metallic; about 10 ft (press) | Oval-cylindrical, about 10 ft (file); cylindrical, 50-100 ft up (UFO Casebook) | `doc-wilmington-1950-08-07-ship-officers-object`, `doc-bb-1950-08-04-north-atlantic-marcala-case-file`, `doc-ufocasebook-bluebook-unknowns-1` |
+| Size and shape | Large, flat, white metallic; about 10 ft (press) | Oval-cylindrical, about 10 ft (file); cylindrical, 50-100 ft up (UFO Casebook) | `doc-wilmington-1950-08-07-ship-officers-object`, `doc-bb-1950-08-04-north-atlantic-marcala-case-file`, `doc-ufocasebook-bluebook-unknowns-1-north-atlantic` |
 | Position | About 100 miles west of Five Fathom Bank light vessel (press) | 39 deg 35 min N, 72 deg 24.5 min W (file); about 100 miles SE of New York City (NICAP) | same, plus the NICAP page |
 | Longitude | 72 deg 24.5 min W (file) | 72 deg 43 min W (web page) | `doc-bb-1950-08-04-north-atlantic-marcala-case-file`, `doc-thinkaboutitdocs-marcala` |
 
