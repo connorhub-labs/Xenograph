@@ -18,7 +18,7 @@ In a follow-up recorded in the file the first observer said the object had been 
 
 ## 3. Checks recorded in the file
 
-Weather was clear with 9 miles' visibility. Three airliners were checked with negative results. A university astronomer, the Knoxville filter center, the 663d Aircraft Control and Warning Squadron (radar negative) and base intelligence had nothing. Weather balloons were released at Nashville and Knoxville at 1500Z; Nashville personnel estimated about 175 miles of drift in three hours. Maxwell flight service reported no experimental planes.
+Weather was clear with 9 miles' visibility. Three airliners were checked with negative results. A university astronomer, the Knoxville filter center, the 663d control and warning squadron (radar negative) and base intelligence had nothing. Weather balloons were released at Nashville and Knoxville at 1500Z; Nashville personnel estimated about 175 miles of drift in three hours. Maxwell flight service reported no experimental planes.
 
 ## 4. Analyses
 

@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 123 | 88 | 55 | 166 | 437 |
+| [Books](#books) | 1 | 4 | 123 | 89 | 55 | 166 | 438 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 8 | 24 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 70 | 109 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 17 | 4 | 3 | 60 |
-| **All** | 2 | 8 | 165 | 143 | 65 | 247 | **630** |
+| **All** | 2 | 8 | 165 | 144 | 65 | 247 | **631** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -475,6 +475,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: A History, 1956 (May-July)* (`doc-gross-1956-ufos-history-may-july-hungary`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Hungary, May-June 1956: a formation said to be seen on radar, and countrywide saucer reports (CIA report of 1957)](events/hungary-1956-radar.md) |  |
 | *UFOs: A History, 1957 (August-September), supplemental notes* (`doc-gross-1957-aug-sept-supplemental-notes`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Upland, California, 5-6 September 1957: green flashes with red tails, air intelligence report](events/upland-california-1957.md) |  |
 | *UFOs: A History, 1957 (December)* (`doc-gross-ufos-a-history-1957-dec`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Coloured objects over Mexico City airport (Col Anahuac), 13 December 1957](events/col-anahuac-mexico-1957-12-13.md) |  |
+| *UFOs: A History, 1957 (November 6th)* (`doc-gross-ufos-a-history-1957-nov-6`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pointer only | Boerne, Texas, orange-red object seen by a young girl, 6 November 1957 (`evt-boerne-texas-1957-11-06`) |  |
 | *UFOs: A History, 1957 (October-November, part 2), supplemental notes* (`doc-gross-1957-oct-nov-supplemental-notes-2`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Tehran, 23 October 1957: a high vapor trail seen by an Army attache's master sergeant](events/tehran-1957.md); [Tokyo Shimbun, 2 October 1957: a Soviet professor's statement on a flying disk, translated in an air intelligence report](events/japan-1957-10-02.md); [Peru, 28 October to 12 November 1957: an aqua sphere at Andahuaylas and a balloon-like object near Cajamarca (air attache report)](events/peru-1957-10-28.md); [Cajamarca, Peru, 26 October to 8 November 1957: a weather observer's theodolite readings of a gleaming object](events/peru-1957-11-08.md) |  |
 | *UFOs: A History, 1957: October 1st - November 2nd* (`doc-gross-ufos-a-history-1957-oct-1-nov-2`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Not located | [Seattle, Washington, two round objects near an airliner, 8 October 1957](events/seattle-washington-1957-10-08.md) |  |
 | *UFOs: A History. 1946: The Ghost Rockets* (`doc-gross-ufos-history-1946-ghost-rockets`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
