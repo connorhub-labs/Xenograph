@@ -1,0 +1,89 @@
+id: ctx-astro-1952-09-12-washington-dc
+record_type: context
+layer: astronomy
+about:
+- evt-washington-dc-1952-09-12
+- rpt-1952-09-12-dc-source-a
+- rpt-1952-09-12-dc-source-b
+- rpt-1952-09-12-dc-source-c
+- rpt-1952-09-12-dc-source-d
+- rpt-1952-09-12-dc-source-e
+- rpt-1952-09-12-dc-source-f
+- rpt-1952-09-12-dc-source-g
+- rpt-1952-09-12-dc-source-h
+- rpt-1952-09-12-dc-source-i
+- rpt-1952-09-12-dc-source-j
+- rpt-1952-09-12-dc-source-k
+site:
+  name: Washington, D.C. (central)
+  lat: 38.9
+  lon: -77.04
+  uncertainty_mi: 5
+  note: Hand-set central point; the eleven places lie within about 10 miles.
+time_window:
+  start: 1952-09-12T19:00-04:00
+  end: 1952-09-12T20:30-04:00
+  timezone: EDT (UTC-4) and EST (UTC-5), both shown; the message uses the zone letter Q.
+fact: 'On 12 September 1952 the Sun set at central Washington at about 19:16 EDT (18:16 EST); civil twilight ended at about
+  19:48 EDT and nautical twilight at about 20:19 EDT. At 20:00 EDT the Sun was about 8.3 degrees below the horizon and at
+  20:10 EDT about 10.2 degrees below; read as EST, the same clock times would be about 19.5 and 21.3 degrees below. The message''s
+  start times (2000 to 2010, zone Q read as EDT) therefore fall in the deepening twilight, after civil twilight. The Moon
+  was not computed here: a waning crescent that rose after midnight is given for the same evening in ctx-astro-1952-09-12-flatwoods.'
+rows:
+- site: Washington
+  date: '1952-09-12'
+  time_local: 19:00 EDT
+  sun_alt: 3.3
+- site: Washington
+  date: '1952-09-12'
+  time_local: 19:30 EDT
+  sun_alt: -2.5
+- site: Washington
+  date: '1952-09-12'
+  time_local: 20:00 EDT
+  sun_alt: -8.3
+- site: Washington
+  date: '1952-09-12'
+  time_local: 20:10 EDT
+  sun_alt: -10.2
+- site: Washington
+  date: '1952-09-12'
+  time_local: 20:30 EDT
+  sun_alt: -14.0
+- site: Washington
+  date: '1952-09-12'
+  time_local: 19:00 EST
+  sun_alt: -8.3
+- site: Washington
+  date: '1952-09-12'
+  time_local: 19:30 EST
+  sun_alt: -14.0
+- site: Washington
+  date: '1952-09-12'
+  time_local: 20:00 EST
+  sun_alt: -19.5
+- site: Washington
+  date: '1952-09-12'
+  time_local: 20:10 EST
+  sun_alt: -21.3
+- site: Washington
+  date: '1952-09-12'
+  time_local: 20:30 EST
+  sun_alt: -24.8
+method: NOAA low-precision solar position equations (geometric altitude, no refraction); sunset and twilight limits found
+  by bisection at the site.
+inputs:
+- Site 38.90 N 77.04 W (hand-set)
+- Clock times from the record (19:00 to 20:30) read as EDT and as EST
+data_source:
+- name: NOAA solar position equations (Meeus)
+  license: public domain formulae
+generated_by:
+  script: context/sky_washington1952.py
+  script_status: in_repo
+  run_on: '2026-12-24'
+limitations: Says where the Sun was; it does not say what anyone saw or which clock a witness used. Sunset is geometric (refraction
+  would put it about two minutes later). Source E wrote that the Sun was still up; this record does not say what that meant.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude, Sonnet 5.5)

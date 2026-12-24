@@ -1,0 +1,54 @@
+id: ctx-wx-1952-09-12-washington-dc
+record_type: context
+layer: weather
+about:
+- evt-washington-dc-1952-09-12
+- rpt-1952-09-12-dc-source-a
+- rpt-1952-09-12-dc-source-b
+- rpt-1952-09-12-dc-source-c
+- rpt-1952-09-12-dc-source-d
+- rpt-1952-09-12-dc-source-e
+- rpt-1952-09-12-dc-source-f
+- rpt-1952-09-12-dc-source-g
+- rpt-1952-09-12-dc-source-h
+- rpt-1952-09-12-dc-source-i
+- rpt-1952-09-12-dc-source-j
+- rpt-1952-09-12-dc-source-k
+site:
+  name: Washington, D.C. area (as given in the message)
+  lat: 38.9
+  lon: -77.04
+  uncertainty_mi: 10
+time_window:
+  start: 1952-09-12T20:00-04:00
+  end: 1952-09-12T20:10-04:00
+  timezone: EDT (UTC-4), zone letter Q read as EDT
+fact: 'Part 6 of the Flying Object Report message gives the weather and winds aloft: clear sky with 2/10 cirrus at 25,000
+  feet, visibility 7 to 9 miles, a surface inversion below 1,000 feet and a weak inversion at 3,800 feet. Winds aloft: 2,000
+  feet 270 degrees at 8; 3,000 feet 280/7; 4,000 feet 310/6; 5,000 feet 360/7; 6,000 feet 020/10 (speed units not read).'
+values:
+  sky: 2/10 cirrus at 25,000 ft, otherwise clear
+  visibility_miles: 7 to 9
+  inversions: surface (below 1,000 ft) and weak at 3,800 ft
+  winds_aloft_deg_speed:
+    2000ft: 270/8
+    3000ft: 280/7
+    4000ft: 310/6
+    5000ft: 360/7
+    6000ft: 020/10
+method: Transcribed from Part 6 of the message (read on the page image, text p. 5, PDF p. 7); no station data were consulted.
+inputs:
+- doc-pursue-dow-uap-d232
+data_source:
+- name: USAF message AFOIN 57785 (13 Sept. 1952), Part 6
+  identifier: doc-pursue-dow-uap-d232
+  license: public domain (U.S. government record)
+generated_by:
+  script: none (transcribed by hand from the message)
+  script_status: manual
+  run_on: '2026-12-24'
+limitations: The message does not name the station or time of the weather entry. Wind speed units are not stated in what was
+  read.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude, Sonnet 5.5)
