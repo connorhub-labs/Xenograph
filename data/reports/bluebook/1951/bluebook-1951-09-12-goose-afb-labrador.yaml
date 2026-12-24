@@ -24,23 +24,24 @@ observed:
   start:
     status: conflicting
     candidates:
-    - as_written: 'GMT 14/0100Z (record card); At 0100Z, 14 September 1951 (both intelligence reports)'
-      value: '1951-09-14T01:00Z'
+    - as_written: GMT 14/0100Z (record card); At 0100Z, 14 September 1951 (both intelligence reports)
+      value: 1951-09-14T01:00Z
       precision: approx_minute
       origin: source_text
       ref: doc-bb-1951-09-12-goose-afb-file-969
       pages: scan p. 1, p. 6, p. 10
       verification: verified
-      note: 0100 GMT on the 14th is 2100 on the 13th in local time if Atlantic Standard Time applied (not stated in the file). The record
-        card's own date box says 13 Sep 51.
+      note: 0100 GMT on the 14th is 2100 on the 13th in local time if Atlantic Standard Time applied (not stated in the file).
+        The record card's own date box says 13 Sep 51.
     - as_written: 'DATE: 10 Sept 51, TIME (Local): 2100 (status report extracts)'
-      value: '1951-09-10T21:00'
+      value: 1951-09-10T21:00
       precision: approx_minute
       origin: source_text
       ref: doc-bb-1951-09-12-goose-afb-file-969
       pages: scan p. 3, p. 4
       verification: verified
-      note: Zone not stated. The first intelligence report's date of information also appears to read 10 September 1951 (faint, not certain).
+      note: Zone not stated. The first intelligence report's date of information also appears to read 10 September 1951 (faint,
+        not certain).
     - as_written: 12 (under the heading for September 1951)
       value: '1951-09-12'
       precision: day
@@ -48,8 +49,17 @@ observed:
       ref: doc-nara-1976-t1206-roll-1-index
       pages: PDF p. 42
       verification: verified_ocr
-      note: The date in Blue Book's own case listing, as read from NARA's copy of it. Nothing in the case file pages gives the 12th.
-        None is picked.
+      note: The date in Blue Book's own case listing, as read from NARA's copy of it. Nothing in the case file pages gives
+        the 12th. None is picked.
+    - as_written: 14 September 1951, about 9:00 pm AST (NICAP RADCAT page); 9:30 pm in Blue Book unknowns lists; 13 Sep in
+        two blog retellings
+      value: 1951-09-14T21:00
+      precision: approx_quarter_hour
+      origin: secondary
+      ref: doc-nicap-goose-bay-1951-09-14-radcat-page
+      verification: unverified
+      note: Later web retellings, undated or 2019. The 14th at 9 pm local is a day later than the file's 0100Z on the 14th
+        (2100 on the 13th local).
   duration:
     as_written: Several Minutes (status extracts); --- (record card)
     status: not_stated
@@ -57,13 +67,15 @@ observed:
     ref: doc-bb-1951-09-12-goose-afb-file-969
     pages: scan p. 3, p. 4
     verification: verified
-    note: The first target was followed about 7 miles in about 3 minutes; the targets appeared over roughly fifteen minutes (0100Z to about 0115Z).
+    note: The first target was followed about 7 miles in about 3 minutes; the targets appeared over roughly fifteen minutes
+      (0100Z to about 0115Z).
 location:
   as_written: Goose AFB, Labrador (reports); Goose AFB, Newfoundland (status extracts)
   status: known
   origin: source_text
   ref: doc-bb-1951-09-12-goose-afb-file-969
-  note: The ground-controlled-approach unit at Goose Bay; the plots are on a Goose Bay map sheet. Targets lay within a few miles of the field.
+  note: The ground-controlled-approach unit at Goose Bay; the plots are on a Goose Bay map sheet. Targets lay within a few
+    miles of the field.
 witnesses:
   count:
     value: 2
@@ -72,7 +84,8 @@ witnesses:
     ref: doc-bb-1951-09-12-goose-afb-file-969
     pages: scan p. 5, p. 9
     verification: verified
-    note: A technical sergeant and a corporal of an Airways and Air Communications Service squadron, on duty at the GCA unit. Names are blacked out.
+    note: A technical sergeant and a corporal of an Airways and Air Communications Service squadron, on duty at the GCA unit.
+      Names are blacked out.
   kind:
   - military
 features:
@@ -87,13 +100,16 @@ features:
   motion:
   - term: transit
     as_written: travelled in a westerly direction passing south of the base
-    detail: Target A made a left turn of about 160 degrees, then a 45-degree right turn when the tower was asked to tell both planes over the field to turn right to avoid a collision course; Target B continued on about 280 degrees true; Target C came on about 0115Z and turned right and went west. All three disappeared on the scope at points marked on the plot.
+    detail: Target A made a left turn of about 160 degrees, then a 45-degree right turn when the tower was asked to tell both
+      planes over the field to turn right to avoid a collision course; Target B continued on about 280 degrees true; Target
+      C came on about 0115Z and turned right and went west. All three disappeared on the scope at points marked on the plot.
     origin: source_text
     ref: doc-bb-1951-09-12-goose-afb-file-969
     pages: scan p. 6, p. 10
     verification: verified
   altitude:
-    as_written: similar to that of a/c at approx 4,000 ft (Target A); similar to a/c flying above 5,000 ft alt (Targets B and C)
+    as_written: similar to that of a/c at approx 4,000 ft (Target A); similar to a/c flying above 5,000 ft alt (Targets B
+      and C)
     value: about 4,000 ft (A); above 5,000 ft (B, C)
     precision: approx
     status: known
@@ -105,53 +121,59 @@ features:
 sensors:
 - kind: radar
   status: known
-  detail: Ground-controlled-approach plan position indicator scope at Goose Bay. Target A was a strong, steady return; B and C were weak and intermittent. A C-54 landing at the time stayed in good radar contact.
+  detail: Ground-controlled-approach plan position indicator scope at Goose Bay. Target A was a strong, steady return; B and
+    C were weak and intermittent. A C-54 landing at the time stayed in good radar contact.
   refs:
   - ref: doc-bb-1951-09-12-goose-afb-file-969
     pages: scan p. 1, p. 6, p. 7
     verification: verified
 details:
-- text: 'Speed of Target A: the GCA operators estimated about 150 mph; from the plotted points and times given (seven miles in three minutes) the report works it out as 140 mph. No speeds were estimated for B and C, which appeared to travel at about the same speed.'
+- text: 'Speed of Target A: the GCA operators estimated about 150 mph; from the plotted points and times given (seven miles
+    in three minutes) the report works it out as 140 mph. No speeds were estimated for B and C, which appeared to travel at
+    about the same speed.'
   origin: source_text
   ref: doc-bb-1951-09-12-goose-afb-file-969
   pages: scan p. 1, p. 7, p. 11
   verification: verified
-- text: 'The control tower said no planes were in the immediate area. No visual contact was made with either of the first two
-    targets, no engine or other noise was noted, and the pilot of a C-54 inbound from Westover, Massachusetts, who was asked to look for other planes, saw none.
-    Weather report for 0001Z-0200Z on 14 September: ceiling 2,200 ft broken, strato-cumulus 8/10, visibility 20 miles, wind north 3 mph.'
+- text: 'The control tower said no planes were in the immediate area. No visual contact was made with either of the first
+    two targets, no engine or other noise was noted, and the pilot of a C-54 inbound from Westover, Massachusetts, who was
+    asked to look for other planes, saw none. Weather report for 0001Z-0200Z on 14 September: ceiling 2,200 ft broken, strato-cumulus
+    8/10, visibility 20 miles, wind north 3 mph.'
   origin: source_text
   ref: doc-bb-1951-09-12-goose-afb-file-969
   pages: scan p. 2, p. 6, p. 10
   verification: verified
-- text: 'Where the two copies of the narrative differ: Target A first appeared about six miles "west" of the base in the Northeast Air Command
-    copy (scan p. 6) and "east" in the Military Air Transport Service copy (scan p. 10); both are faint and neither word can be read with certainty.
-    Course of Target C: the digits are faint on both copies and are not recorded.'
+- text: 'Where the two copies of the narrative differ: Target A first appeared about six miles "west" of the base in the Northeast
+    Air Command copy (scan p. 6) and "east" in the Military Air Transport Service copy (scan p. 10); both are faint and neither
+    word can be read with certainty. Course of Target C: the digits are faint on both copies and are not recorded.'
   origin: source_text
   ref: doc-bb-1951-09-12-goose-afb-file-969
   pages: scan p. 6, p. 10
   verification: verified
-- text: 'Air Force wording in the file (attributed, not findings here): the record card comment says that even if the scope was warming up
-    the blips would not have followed such a definite course, "Therefore case is UNIDENTIFIED". Northeast Air Command''s report
-    rates the information completely reliable and says the warm-up stage of the scope and erratic electrical currents had to be considered, since all
-    targets appeared near the scope centre and vanished in the same area while the C-54 gave a clear steady return; its headquarters
-    communications directorate wrote that the targets were true targets and that warm-up blips would not have followed a course. The
-    Military Air Transport Service report records the operators'' view that the unit was fully warmed up, that malfunction was not considered an exact cause, and that
-    one target obeyed a tower instruction. Evaluation codes in the reports: B-2 (Northeast Air Command), B-3 (Military Air Transport Service).'
+- text: 'Air Force wording in the file (attributed, not findings here): the record card comment says that even if the scope
+    was warming up the blips would not have followed such a definite course, "Therefore case is UNIDENTIFIED". Northeast Air
+    Command''s report rates the information completely reliable and says the warm-up stage of the scope and erratic electrical
+    currents had to be considered, since all targets appeared near the scope centre and vanished in the same area while the
+    C-54 gave a clear steady return; its headquarters communications directorate wrote that the targets were true targets
+    and that warm-up blips would not have followed a course. The Military Air Transport Service report records the operators''
+    view that the unit was fully warmed up, that malfunction was not considered an exact cause, and that one target obeyed
+    a tower instruction. Evaluation codes in the reports: B-2 (Northeast Air Command), B-3 (Military Air Transport Service).'
   as_written: Therefore case is UNIDENTIFIED
   origin: source_text
   ref: doc-bb-1951-09-12-goose-afb-file-969
   pages: scan p. 1, p. 7, p. 8, p. 10
   verification: verified
-summary: 'On a night in September 1951 two Air Force ground-controlled-approach radar operators at Goose Air Base, Labrador, saw three radar
-  returns near the field over about a quarter of an hour; the first, a strong steady return, was followed over roughly 7 miles in 3
-  minutes (about 140-150 mph), and it and a second turned when the tower was asked to tell planes over the field to turn. The tower
-  reported no planes there and nobody saw anything. Dates in the file differ (10, 13 and 14 September). Blue Book carried it as "UNIDENTIFIED".'
+summary: On a night in September 1951 two Air Force ground-controlled-approach radar operators at Goose Air Base, Labrador,
+  saw three radar returns near the field over about a quarter of an hour; the first, a strong steady return, was followed
+  over roughly 7 miles in 3 minutes (about 140-150 mph), and it and a second turned when the tower was asked to tell planes
+  over the field to turn. The tower reported no planes there and nobody saw anything. Dates in the file differ (10, 13 and
+  14 September). Blue Book carried it as "UNIDENTIFIED".
 privacy:
   names_removed: true
   note: The operators' names are blacked out on the copy; they stay unnamed.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-21'
+  updated: '2026-12-23'
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
