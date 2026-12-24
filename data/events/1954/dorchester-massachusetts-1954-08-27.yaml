@@ -1,0 +1,112 @@
+id: evt-dorchester-massachusetts-1954-08-27
+record_type: event
+event_kind: encounter
+record_status: complete
+title: "Dorchester, Massachusetts, 27 August 1954"
+category: uap
+period:
+  start: '1954-08-27'
+  end: '1954-08-27'
+description: >-
+  At about 1 p.m. on 27 August 1954 two men on the ground at Dorchester, Massachusetts, reported seven or so white
+  teardrop-shaped objects in a line, with a leader in front, east of them at 45 degrees elevation. The objects turned
+  blue as they sped up and went out of sight toward the north-west in about two minutes, with no exhaust or trail seen.
+  The Naval Air Station South Weymouth teletyped the report to the Air Force, adding weather data and noting a
+  high-altitude weather balloon aloft and two station planes much lower. Project Blue Book's record card and case
+  listing evaluate it as unidentified. The sources are thin: one four-page case file, listings, and web summaries that
+  repeat it. No contemporary press account has been found.
+case_types:
+  - other
+witnesses_summary:
+  - role: civilian
+    note: Two men on the ground, one wearing polaroid glasses; names blacked out in the file. The card and the Air Force listing give the source as military, a point listed as a conflict.
+    source: bluebook-1954-08-27-dorchester-massachusetts
+objects_summary:
+  text: About seven white teardrop-shaped objects in a line, large as high-flying bombers by the witness's comparison, turning blue as they sped up.
+  source: bluebook-1954-08-27-dorchester-massachusetts
+explanation_families:
+  - id: bluebook_unidentified
+    label: "Blue Book: unidentified"
+members:
+  reports: [bluebook-1954-08-27-dorchester-massachusetts]
+  documents: [doc-bb-1954-08-27-dorchester-file-3185, doc-usaf-bb-case-listing-1947-1958, doc-nara-1976-t1206-roll-1-index, doc-nara-t1206-roll-21, doc-patrickgross-2015-bluebook-unknowns-list, doc-nicap-berliner-bluebook-unknowns-list, doc-nicap-1954-chronology-dorchester-entry, doc-thinkaboutitdocs-1954-august-ufo-alien-sightings]
+  analyses: [ana-bluebook-1954-08-27-dorchester-massachusetts-af-evaluation]
+timeline:
+  - when: undated
+    start: "1954"
+    what: Blue Book evaluates the case as unidentified (record card and case listing); the date of the evaluation is not on the copy read.
+    records: [ana-bluebook-1954-08-27-dorchester-massachusetts-af-evaluation]
+    sources: [{ref: doc-bb-1954-08-27-dorchester-file-3185, strength: verified_primary}, {ref: doc-usaf-bb-case-listing-1947-1958, strength: verified_ocr_or_transcription}]
+  - when: later
+    start: "1954"
+    what: NICAP's unknowns list and 1954 chronology, a web summary and the Gross list repeat or list the case.
+    records: [bluebook-1954-08-27-dorchester-massachusetts]
+    sources: [{ref: doc-nicap-1954-chronology-dorchester-entry, strength: secondary_only}, {ref: doc-nicap-berliner-bluebook-unknowns-list, strength: secondary_only}, {ref: doc-patrickgross-2015-bluebook-unknowns-list, strength: secondary_only}]
+  - when: Aug 27, 1954, about 1:00 pm EDT
+    start: '1954-08-27T13:00:00-04:00'
+    what: Two men on the ground at Dorchester see about seven white teardrop-shaped objects for about two minutes; a high-altitude weather balloon is aloft and two station planes are much lower, according to the station message.
+    records: [bluebook-1954-08-27-dorchester-massachusetts]
+    sources: [{ref: doc-bb-1954-08-27-dorchester-file-3185, strength: verified_primary}]
+  - when: Aug 30, 1954
+    start: '1954-08-30'
+    what: The South Weymouth message is stamped as received at its Air Force addressee.
+    records: [bluebook-1954-08-27-dorchester-massachusetts]
+    sources: [{ref: doc-bb-1954-08-27-dorchester-file-3185, strength: verified_primary}]
+conflicts:
+  - id: cf-observer-category
+    record: bluebook-1954-08-27-dorchester-massachusetts
+    field: witnesses.kind
+    status: open
+    description: The record card and the Air Force case listing give the source as military; a web page citing Berliner calls the witness a civilian. The message gives no service status beyond the witness's past Second World War service.
+    candidates:
+      - {value: military, refs: [doc-bb-1954-08-27-dorchester-file-3185, doc-usaf-bb-case-listing-1947-1958]}
+      - {value: civilian, refs: [doc-thinkaboutitdocs-1954-august-ufo-alien-sightings]}
+    related_analyses: [ana-bluebook-1954-08-27-dorchester-massachusetts-af-evaluation]
+    next_step: "Lean: undecided. Next: read the unreadable header lines of p. 2 of the file and Berliner's own entry."
+  - id: cf-time-gmt
+    record: bluebook-1954-08-27-dorchester-massachusetts
+    field: observed.start
+    status: open
+    description: The record card gives GMT 1800Z, which is an hour later than the 1300 EDT (1700Z) in the message.
+    candidates:
+      - {value: "1800Z", refs: [doc-bb-1954-08-27-dorchester-file-3185]}
+      - {value: "1300 EDT (1700Z)", refs: [doc-bb-1954-08-27-dorchester-file-3185]}
+    related_analyses: []
+    next_step: "Lean: the message gives 1300 EDT and the received stamp reads 27/1300. Next: none beyond the file."
+open_questions:
+  - id: oq-dorchester-coordinates
+    question: The position written in the message (about 42 18 N, 71 57 W, some digits unclear) lies well west of Dorchester. Is it a misreading of the copy or a mistake in the message?
+    records: [bluebook-1954-08-27-dorchester-massachusetts]
+    next_sources: [doc-bb-1954-08-27-dorchester-file-3185]
+  - id: oq-dorchester-balloon
+    question: The message says a high-altitude weather balloon was aloft and was also seen by the witness. The file states no link between it and the seven objects, and the evaluation basis is not in the file. Did the station release a balloon that day, and what did the witness take it to be?
+    records: [bluebook-1954-08-27-dorchester-massachusetts]
+    next_sources: [doc-bb-1954-08-27-dorchester-file-3185]
+  - id: oq-dorchester-card-boxes
+    question: A second conclusion box on the record card looks marked or overprinted beside the ticked Unknown box. Which does the card mean?
+    records: [bluebook-1954-08-27-dorchester-massachusetts]
+    next_sources: [doc-bb-1954-08-27-dorchester-file-3185, doc-thinkaboutitdocs-1954-august-ufo-alien-sightings]
+  - id: oq-dorchester-press
+    question: Did Boston-area newspapers (Globe, Herald, Traveler, Patriot Ledger, wire services, 27-31 August 1954) report it? None has been found.
+    records: [bluebook-1954-08-27-dorchester-massachusetts]
+    next_sources: []
+claims_ledger:
+  - claim: About seven white teardrop-shaped objects in a line crossed the sky east of Dorchester and turned blue as they sped up.
+    status_as_written: Witness report relayed in a Navy station message; verified on the page images of the Air Force case file.
+    refs: [doc-bb-1954-08-27-dorchester-file-3185]
+  - claim: A high-altitude weather balloon and two station planes were in the air at the time.
+    status_as_written: A statement in the station message, not an evaluation; no source says whether the witness's objects were connected with either.
+    refs: [doc-bb-1954-08-27-dorchester-file-3185]
+  - claim: Project Blue Book evaluated the case as unidentified.
+    status_as_written: Record card and case listing; the reasoning is not in the file.
+    refs: [doc-bb-1954-08-27-dorchester-file-3185, doc-usaf-bb-case-listing-1947-1958]
+narrative_drift:
+  - topic: Size and number of the objects
+    earliest: "The message and card (Aug 1954) say about seven teardrop-shaped objects, large as high-flying bombers."
+    later: "The NICAP chronology summary gives seven large white teardrop objects turning blue, in line, speeding up; date of that page not stated."
+    refs: [doc-bb-1954-08-27-dorchester-file-3185, doc-nicap-1954-chronology-dorchester-entry]
+  - topic: Observer category
+    earliest: "The card and the listing (1954 file) say military."
+    later: "A web page citing Berliner (undated) calls the witness a civilian."
+    refs: [doc-bb-1954-08-27-dorchester-file-3185, doc-thinkaboutitdocs-1954-august-ufo-alien-sightings]
+record_meta: {created: '2026-12-24', created_by: xenograph (claude)}
