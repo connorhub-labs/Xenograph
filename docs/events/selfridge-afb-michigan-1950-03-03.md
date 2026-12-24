@@ -72,7 +72,3 @@ Four: `oq-selfridge-witness` (which of the two lieutenants named on the command 
 ## 7. Narrative drift
 
 Two rows in the record: the look of the light (narrative "yellowish glow" on 10 March, card "White" later) and how the case is framed (light plus radar in one folder in the spot report; radar only in the command letter; two listing entries; one Selfridge unknown in the 2015 list). No later retelling by press, UFO-research or skeptic writers was found.
-
-## 8. Counts
-
-Generated counts are in the block above.
