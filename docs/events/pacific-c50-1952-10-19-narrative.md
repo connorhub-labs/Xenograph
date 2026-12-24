@@ -10,7 +10,7 @@ The Project 10073 card (n0) gives 19 October 1952, a GMT entry whose last digit 
 
 ## 2. The teletype
 
-The teletype (n1) is from Headquarters USAF to ATIC and quotes a message of the 1501st Air Transport Wing at Travis AFB, sent at 2145Z on 19 October. It says that the aircraft was a C-50 numbered 5527, that the observers were the co-pilot and engineer, members of an air transport squadron at Hickam, and that the plane was at 9,000 ft. The object was a bright circular yellow light with a reddish glow round the edge, estimated at 100 ft in diameter, seen off the left wing on a track of about 230 degrees magnetic toward Hawaii. The speed estimate is 300-400 knots and the time about 20 seconds; no sound or trail is reported. The file shows no local time and no interview with the crew. The crew's names appear in the message and are not repeated here.
+The teletype (n1) is from Headquarters USAF to ATIC and quotes a message of the 1501st Air Transport Wing at Travis AFB, sent at 2145Z on 19 October. It says that the plane was a C-50 numbered 5527, that the observers were the co-pilot and engineer, members of an air transport squadron at Hickam, and that the plane was at 9,000 ft. The object was a bright circular yellow light with a reddish glow round the edge, estimated at 100 ft in diameter, seen off the left wing on a track of about 230 degrees magnetic toward Hawaii. The speed estimate is 300-400 knots and the time about 20 seconds; no sound or trail is reported. The file shows no local time and no interview with the crew. The crew's names appear in the message and are not repeated here.
 
 ## 3. Listings and later lists
 
