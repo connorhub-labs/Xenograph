@@ -12,7 +12,7 @@ On the evening of 5 March 1954 the crews of at least three U.S. Air Force planes
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 10 | 5 verified_ocr, 2 verified, 2 located, 1 secondary_only |
+| Documents | 10 | 5 verified_ocr, 3 verified, 1 located, 1 secondary_only |
 | People | 2 | 0 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
