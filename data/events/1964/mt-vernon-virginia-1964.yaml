@@ -1,0 +1,155 @@
+id: evt-mt-vernon-virginia-1964
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Mt Vernon, Virginia, 18 May 1964
+description: 'At dusk on 18 May 1964 a civil engineer about a mile west of Mount Vernon Estates, Virginia, watched a small oval white glow beside the Moon for about 17 minutes: it moved around the Moon, then west, dimmed and split in two with a yellowish-gray cloud, and one part split again before fading. Andrews Air Force Base sent a priority teletype report; its operations officer noted a possible missile-stage separation without a contrail, and Project Blue Book''s record card gives a research balloon with a breaking package as a possibility, says the data are not enough, and marks the case Unidentified. The archive holds one witness, one case file and list lines; no press or UFO-research account has been found.'
+period:
+  start: '1964-05-18'
+  end: '1964-05-18'
+  note: One report; the timeline runs to the 2 Nov 1964 wind-data request.
+region: Mount Vernon, Fairfax County, Virginia, USA
+category: uap
+write_up: docs/events/mt-vernon-virginia-1964.md
+case_types:
+  - lights
+duration:
+  as_written: 17 minutes (card); APPROXIMATELY 17 MINUTES (message)
+  approx_minutes: 17
+  source: bluebook-1964-05-18-mt-vernon-virginia
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A civil engineer at a Fort Belvoir organisation; the message says he sounded reliable.
+    source: bluebook-1964-05-18-mt-vernon-virginia
+objects_summary:
+  text: One small oval white glow, brighter than the brightest star, beside the Moon; it moved around the Moon, then west, dimmed, split in two with a yellowish-gray cloud, and one part split again before fading.
+  source: bluebook-1964-05-18-mt-vernon-virginia
+explanation_families:
+  - id: balloon
+    label: Research balloon with a package breaking
+  - id: missile_stage
+    label: Missile or rocket stage separation
+  - id: not_identified
+    label: Not identified
+members:
+  reports:
+    - bluebook-1964-05-18-mt-vernon-virginia
+  documents:
+    - doc-bb-1964-05-18-mount-vernon-virginia-file
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-50
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-bluebook-unknowns-list
+    - doc-bb-1964-04-03-monticello-wisconsin-file
+  people:
+    - witness:mt-vernon-va-1964-05-18-engineer
+    - anon:mt-vernon-va-1964-05-18-andrews-captain
+  analyses:
+    - ana-bluebook-1964-05-18-mt-vernon-virginia-af-evaluation
+    - ana-bluebook-1964-05-18-mt-vernon-virginia-card-balloon
+    - ana-bluebook-1964-05-18-mt-vernon-virginia-andrews-missile
+timeline:
+  - when: undated 1964
+    start: "1964"
+    what: Blue Book's record card gives a research balloon with a breaking package as a possibility, says the data are not sufficient, and marks the case Unidentified; the case appears in the typed case listing as file 8811.
+    records:
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-card-balloon
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-af-evaluation
+    sources:
+      - ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+  - when: 18 May 1964, about 19:15 EDT (or 20:15)
+    start: '1964-05-18T19:15-04:00'
+    what: At dusk a civil engineer sees a small white glow beside the Moon; over about 15 minutes it moves around the Moon, then goes west, dims and splits in two with a yellowish-gray cloud; one part followed in binoculars splits again and fades; about 17 minutes in all. The start hour conflicts (cf-mtvernon64-start-time).
+    records:
+      - bluebook-1964-05-18-mt-vernon-virginia
+    sources:
+      - ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+        strength: verified_primary
+  - when: 19 May 1964, 00:15Z group time
+    start: '1964-05-19T00:15Z'
+    what: The Andrews priority teletype report carries this group time for the sighting; it goes to the 26th Air Division, the Foreign Technology Division and Air Force headquarters, lists pilot-balloon winds, and in item K gives the possible missile-stage reading.
+    records:
+      - bluebook-1964-05-18-mt-vernon-virginia
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-andrews-missile
+    sources:
+      - ref: doc-bb-1964-05-18-mount-vernon-virginia-file
+        strength: verified_primary
+  - when: 2 Nov 1964
+    start: '1964-11-02'
+    what: The Foreign Technology Division asks for surface and wind data for Mount Vernon on 18 May 1964; the request is filed in the Monticello, Wisconsin, case file. Whether it was answered is not known.
+    records:
+      - bluebook-1964-05-18-mt-vernon-virginia
+    sources:
+      - ref: doc-bb-1964-04-03-monticello-wisconsin-file
+        strength: verified_primary
+conflicts:
+  - id: cf-mtvernon64-start-time
+    record: bluebook-1964-05-18-mt-vernon-virginia
+    field: observed.start
+    description: The card's group time (18/2315Z) and the handwritten local time on the message (1915 Local) give 19:15 EDT; the message's own group time (19/0015Z, item D(1)) gives 20:15 EDT.
+    status: open
+    candidates:
+      - value: 1915 EDT (card 18/2315Z; handwritten 1915 Local)
+        refs:
+          - doc-bb-1964-05-18-mount-vernon-virginia-file
+      - value: 2015 EDT (message 19/0015Z)
+        refs:
+          - doc-bb-1964-05-18-mount-vernon-virginia-file
+    related_analyses:
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-card-balloon
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-andrews-missile
+    next_step: "Lean: 1915, which has two entries including a local-time one. Next: check sunset and Moon position for the evening, and read the handwritten note on the card."
+open_questions:
+  - id: oq-mtvernon64-moon
+    question: Where were the Moon and its phase at 19:15 and 20:15 EDT on 18 May 1964, and do they match the file's account of the glow beside the Moon at about 50 degrees up?
+    records:
+      - bluebook-1964-05-18-mt-vernon-virginia
+    next_sources: []
+  - id: oq-mtvernon64-launch
+    question: Was a missile or rocket launch, a balloon release or a satellite pass recorded near the time? None was found.
+    records:
+      - bluebook-1964-05-18-mt-vernon-virginia
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-card-balloon
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-andrews-missile
+    next_sources: []
+  - id: oq-mtvernon64-weather
+    question: What do the weather sheets in the case file show, and was the Foreign Technology Division's wind-data request of 2 Nov 1964 answered?
+    records:
+      - bluebook-1964-05-18-mt-vernon-virginia
+    next_sources:
+      - doc-bb-1964-05-18-mount-vernon-virginia-file
+      - doc-bb-1964-04-03-monticello-wisconsin-file
+  - id: oq-mtvernon64-press
+    question: Did the Washington Evening Star, Washington Post, Northern Virginia Sun or Alexandria Gazette of 19-20 May 1964 print anything, and did NICAP or APRO bulletins of mid-1964 mention the case? None was checked.
+    records:
+      - bluebook-1964-05-18-mt-vernon-virginia
+    next_sources: []
+  - id: oq-mtvernon64-note
+    question: What does the partly legible handwritten bracketed note beside the card comment say?
+    records:
+      - bluebook-1964-05-18-mt-vernon-virginia
+    next_sources:
+      - doc-bb-1964-05-18-mount-vernon-virginia-file
+claims_ledger:
+  - claim: The glow was a research balloon with a package breaking.
+    status_as_written: The record card gives it as a possibility, says the data are not sufficient to support it, and regards the case as unidentified.
+    refs:
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-card-balloon
+  - claim: The glow was a missile with stage separation.
+    status_as_written: The Andrews operations officer says information indicates it might have been, and notes no contrail was evidenced.
+    refs:
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-andrews-missile
+  - claim: Blue Book left the case unidentified.
+    status_as_written: The case listing and the record card mark it Unidentified; NICAP and a 2015 list repeat the file number.
+    refs:
+      - ana-bluebook-1964-05-18-mt-vernon-virginia-af-evaluation
+      - doc-nicap-bluebook-unknowns-list
+narrative_drift: []
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
