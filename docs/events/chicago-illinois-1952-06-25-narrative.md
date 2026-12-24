@@ -18,7 +18,7 @@ A gave 2030 to 2200 CDST (90 minutes); B gave 2120 to 2130 CDST (10 minutes) (`c
 
 ## Evaluation
 
-The form's evaluation box reads F-1, with a hand-written "Unk"; the meaning of F-1 is not given on the page. Blue Book's case listing (`doc-usaf-bb-case-listing-1947-1958`) carries it as Unidentified (`ana-bluebook-1952-06-25-chicago-illinois-af-evaluation`), and Patrick Gross's 2015 list of Blue Book unknowns includes it (`doc-patrickgross-2015-bluebook-unknowns-list`, secondary). No reasoning appears in the pages read, and no skeptic or proponent analysis has been found. Whether the light relates to Venus, the Moon or aircraft has not been computed; no source makes that link.
+The form's evaluation box reads F-1, with a hand-written "Unk"; the meaning of F-1 is not given on the page. Blue Book's case listing (`doc-usaf-bb-case-listing-1947-1958`) carries it as Unidentified (`ana-bluebook-1952-06-25-chicago-illinois-af-evaluation`), and Patrick Gross's 2015 list of Blue Book unknowns includes it (`doc-patrickgross-2015-bluebook-unknowns-list`, secondary). No reasoning appears in the pages read, and no skeptic or proponent analysis has been found. Whether the light relates to Venus, the Moon or air traffic has not been computed; no source makes that link.
 
 ## Later retellings
 
