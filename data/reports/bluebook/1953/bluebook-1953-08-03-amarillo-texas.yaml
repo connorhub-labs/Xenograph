@@ -36,16 +36,27 @@ observed:
     verification: verified
     note: The statement and report give 1204 CST; the card's time group is 3/1804Z.
   duration:
-    as_written: 45 minutes intermittent
-    value: 45 min, intermittent
-    precision: approx
-    status: known
+    status: conflicting
     origin: source_text
     ref: doc-bb-1953-08-03-amarillo-texas
     pages: p. 1, p. 2, p. 3
     verification: verified
-    note: First seen 1204 CST, last about 1300 CST (statement); the first appearance lasted about 7 seconds then 10 seconds
-      in a second position.
+    candidates:
+    - as_written: 45 minutes intermittent
+      value: 45 min, intermittent
+      origin: source_text
+      ref: doc-bb-1953-08-03-amarillo-texas
+      pages: p. 1, p. 2, p. 3
+      verification: verified
+      note: First seen 1204 CST, last about 1300 CST (statement); the first appearance lasted about 7 seconds then 10 seconds
+        in a second position.
+    - as_written: 56 minutes
+      value: 56 min
+      origin: secondary
+      ref: doc-nicap-texas-sightings-list
+      verification: verified
+      note: NICAP Texas list entry BBU 2663, source given as Berliner; the same text is on the UFO Casebook list. The file's
+        own first and last times (1204 to about 1300 CST) span about 56 minutes.
 location:
   as_written: Amarillo, Texas
   status: known
@@ -79,7 +90,7 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
 details:
 - text: The statement's writer, chief airways operations specialist at the tower, first took it for a balloon moving from
     east to west at about 45 degrees above the horizon, then judged it was not a balloon because it did not rise and moved
