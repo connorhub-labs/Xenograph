@@ -1,0 +1,204 @@
+id: "evt-dallas-texas-1956-09-04"
+record_type: "event"
+event_kind: "encounter"
+record_status: "in_progress"
+title: "Dallas (Grand Prairie), Texas, 4 September 1956: a star-shaped light that stood still, then moved west"
+category: "uap"
+write_up: docs/events/dallas-texas-1956-09-04.md
+period:
+  start: "1956-09-04"
+  end: "1956-09-04"
+  note: "Blue Book date-time group 05/0300Z (evening of 4 September on a Central clock); NICAP gives about 9 p.m."
+description: "On the night of 4 September 1956 military and civilian observers at Grand Prairie (the Hensley tower) and Dallas, Texas, reported one star-shaped object, about the size of a dime, white changing to red. It is said to have stood still at about 20,000 ft for about 20 minutes and then moved west at 200 knots (or 300; the sources read differently) in a total of about 23 minutes. Project Blue Book marked the case Unidentified (file 4379); its record card says the westward movement against the prevailing winds ruled out a balloon and that the stationary period suggested a possible astronomical body. The sources are thin: the Blue Book file (a faint teletype from the 745th Aircraft Control and Warning Squadron at Duncanville and a record card), a NICAP chronology entry and unknowns lists. No contemporary press was found."
+referenced_by:
+  - "bluebook-1956-09-04-dallas-texas"
+members:
+  reports:
+    - "bluebook-1956-09-04-dallas-texas"
+  documents:
+    - "doc-bb-1956-09-04-dallas-texas-case-file"
+    - "doc-nara-t1206-roll-26"
+    - "doc-nara-1976-t1206-roll-1-index"
+    - "doc-patrickgross-2015-bluebook-unknowns-list"
+    - "doc-nicap-1956-chronology-dallas-entry"
+    - "doc-ufocasebook-bluebook-unknowns-2-dallas-entry"
+    - "doc-dallasmorningnews-1956-09-05-lead"
+    - "doc-fortworthstartelegram-1956-09-05-lead"
+  people:
+    - "witness:dallas-1956-marine-nco"
+  analyses:
+    - "ana-bluebook-1956-09-04-dallas-texas-af-evaluation"
+    - "ana-bluebook-1956-09-04-dallas-texas-card-comment"
+record_meta:
+  created: "2026-12-24"
+  created_by: "xenograph (claude, Sonnet 5.5)"
+region: "Texas, United States"
+case_types:
+  - "lights"
+duration:
+  as_written: "about 23 minutes (card); about 20 minutes stationary"
+  source: "bluebook-1956-09-04-dallas-texas"
+witnesses_summary:
+  - role: "military"
+    note: "An airman second class at the Hensley tower is named on the teletype (not named here); NICAP adds a Marine Corps technical sergeant and family. The total count is not stated in the file."
+    source: "bluebook-1956-09-04-dallas-texas"
+objects_summary:
+  text: "One star-shaped light, about the size of a dime, white changing to red, stationary at about 20,000 ft, then moving west."
+  source: "bluebook-1956-09-04-dallas-texas"
+explanation_families:
+  - id: "not_explained"
+    label: "Not explained (Blue Book listing)"
+  - id: "astronomical_possible"
+    label: "Possible astronomical body (card remark)"
+timeline:
+  - when: "Undated (1956)"
+    start: "1956"
+    what: "The 745th Aircraft Control and Warning Squadron at Duncanville sends a teletype report (date line not readable)."
+    records:
+      - "bluebook-1956-09-04-dallas-texas"
+    sources:
+      - ref: "doc-bb-1956-09-04-dallas-texas-case-file"
+        strength: "verified_primary"
+  - when: "Undated (1956)"
+    start: "1956"
+    what: "Blue Book completes its record card: Unidentified, with the balloon and astronomical remarks."
+    records:
+      - "ana-bluebook-1956-09-04-dallas-texas-card-comment"
+      - "ana-bluebook-1956-09-04-dallas-texas-af-evaluation"
+    sources:
+      - ref: "doc-bb-1956-09-04-dallas-texas-case-file"
+        strength: "verified_primary"
+  - when: "Undated"
+    start: "1956"
+    what: "NICAP chronology entry (credited to Don Berliner) restates the case with the 9 p.m. time and a Marine Corps sergeant and family."
+    records:
+      - "witness:dallas-1956-marine-nco"
+    sources:
+      - ref: "doc-nicap-1956-chronology-dallas-entry"
+        strength: "secondary_only"
+  - when: "4 Sep 1956, about 9 p.m. local (NICAP) / DTG 05/0300Z (Blue Book)"
+    start: "1956-09-05T03:00+00:00"
+    what: "About 23 minutes of observation of one star-shaped light, from the Hensley tower and elsewhere in Grand Prairie and Dallas."
+    records:
+      - "bluebook-1956-09-04-dallas-texas"
+      - "witness:dallas-1956-marine-nco"
+    sources:
+      - ref: "doc-bb-1956-09-04-dallas-texas-case-file"
+        strength: "verified_primary"
+      - ref: "doc-nicap-1956-chronology-dallas-entry"
+        strength: "secondary_only"
+  - when: "1976"
+    start: "1976"
+    what: "Blue Book case listing (NARA T1206 roll 1 index) carries the case as unidentified."
+    records:
+      - "ana-bluebook-1956-09-04-dallas-texas-af-evaluation"
+    sources:
+      - ref: "doc-nara-1976-t1206-roll-1-index"
+        strength: "verified_ocr_or_transcription"
+  - when: "2015"
+    start: "2015"
+    what: "Unknowns list includes item 4379, Dallas, Texas."
+    records:
+      - "ana-bluebook-1956-09-04-dallas-texas-af-evaluation"
+    sources:
+      - ref: "doc-patrickgross-2015-bluebook-unknowns-list"
+        strength: "secondary_only"
+conflicts:
+  - id: "cf-dallas-time"
+    record: "bluebook-1956-09-04-dallas-texas"
+    field: "observed.start"
+    description: "The date-time group 05/0300Z is 10 p.m. Central Daylight Time; NICAP says about 9 p.m. (zone not stated)."
+    status: "open"
+    candidates:
+      - value: "DTG 05/0300Z"
+        refs:
+          - "doc-bb-1956-09-04-dallas-texas-case-file"
+      - value: "about 9 p.m."
+        refs:
+          - "doc-nicap-1956-chronology-dallas-entry"
+    next_step: "Lean: none; the DTG may be a transmission time. Next: a readable teletype date line or a contemporary press item."
+  - id: "cf-dallas-speed"
+    record: "bluebook-1956-09-04-dallas-texas"
+    field: "features.motion"
+    description: "The speed of the westward movement reads 200 knots on the page image and in NICAP, but the archive.org text layer of the card reads 300 knots."
+    status: "open"
+    candidates:
+      - value: "200 knots"
+        refs:
+          - "doc-bb-1956-09-04-dallas-texas-case-file"
+          - "doc-nicap-1956-chronology-dallas-entry"
+      - value: "300 knots (text-layer reading)"
+        refs:
+          - "doc-bb-1956-09-04-dallas-texas-case-file"
+    next_step: "Lean: 200, as read on the image and in NICAP. Next: a clearer copy of the card."
+open_questions:
+  - id: "oq-dallas-observers"
+    question: "Who and how many observed it, and are the tower airman and the Marine Corps sergeant and family the same group?"
+    next_sources:
+      - "doc-bb-1956-09-04-dallas-texas-case-file"
+      - "doc-nicap-1956-chronology-dallas-entry"
+  - id: "oq-dallas-bodies"
+    question: "Which sky objects stood at azimuths 080 and 330 degrees at the time? No calculation is in the file."
+    next_sources:
+      - "doc-bb-1956-09-04-dallas-texas-case-file"
+  - id: "oq-dallas-press"
+    question: "Did Dallas or Fort Worth papers carry the sighting on 5-6 September 1956?"
+    next_sources:
+      - "doc-dallasmorningnews-1956-09-05-lead"
+      - "doc-fortworthstartelegram-1956-09-05-lead"
+  - id: "oq-dallas-navcat"
+    question: "A secondary snippet gave a different number (4348) in NavCat; is it the same case as file 4379?"
+    next_sources:
+      - "doc-ufocasebook-bluebook-unknowns-2-dallas-entry"
+  - id: "oq-dallas-hensley"
+    question: "The file wording speaks of Hensley as an Air Force base; what was the field called in 1956?"
+    next_sources:
+      - "doc-bb-1956-09-04-dallas-texas-case-file"
+  - id: "oq-dallas-berliner"
+    question: "Where did NICAP get the 9 p.m. time and the sergeant and family: a second Blue Book page, an investigator, or a press item?"
+    next_sources:
+      - "doc-nicap-1956-chronology-dallas-entry"
+claims_ledger:
+  - claim: "One star-shaped object, dime-size, white changing to red, stood still at about 20,000 ft for about 20 minutes and then moved west."
+    status_as_written: "Blue Book record card summary; Unidentified."
+    refs:
+      - "doc-bb-1956-09-04-dallas-texas-case-file"
+      - "doc-nicap-1956-chronology-dallas-entry"
+  - claim: "The westward movement against the prevailing winds rules out a balloon."
+    status_as_written: "Card comment, attributed to Blue Book."
+    refs:
+      - "ana-bluebook-1956-09-04-dallas-texas-card-comment"
+  - claim: "The 20-minute stationary period indicates a possible astronomical body."
+    status_as_written: "Card comment, attributed to Blue Book; the card still evaluates the case Unidentified."
+    refs:
+      - "ana-bluebook-1956-09-04-dallas-texas-card-comment"
+  - claim: "A Marine Corps technical sergeant and family saw it."
+    status_as_written: "NICAP chronology only; not in the readable parts of the file."
+    refs:
+      - "doc-nicap-1956-chronology-dallas-entry"
+narrative_drift:
+  - topic: "Observers"
+    earliest: "Blue Book card: Military and Civilian; teletype: a tower airman second class"
+    later: "NICAP chronology (date unknown): a Marine Corps technical sergeant and family"
+    refs:
+      - "doc-bb-1956-09-04-dallas-texas-case-file"
+      - "doc-nicap-1956-chronology-dallas-entry"
+  - topic: "Time"
+    earliest: "Blue Book DTG 05/0300Z"
+    later: "NICAP: about 9 p.m."
+    refs:
+      - "doc-bb-1956-09-04-dallas-texas-case-file"
+      - "doc-nicap-1956-chronology-dallas-entry"
+  - topic: "Duration and size"
+    earliest: "Blue Book card: dime-size, 23 minutes in all"
+    later: "NICAP drops the dime size and total duration (about 20 minutes hover); unknowns list gives 23 minutes"
+    refs:
+      - "doc-bb-1956-09-04-dallas-texas-case-file"
+      - "doc-nicap-1956-chronology-dallas-entry"
+      - "doc-ufocasebook-bluebook-unknowns-2-dallas-entry"
+  - topic: "Speed"
+    earliest: "Blue Book card: 200 knots on the image, 300 in the text layer"
+    later: "NICAP: 200 knots"
+    refs:
+      - "doc-bb-1956-09-04-dallas-texas-case-file"
+      - "doc-nicap-1956-chronology-dallas-entry"
