@@ -1,23 +1,278 @@
 id: evt-quantico-virginia-1952-07-10
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: South of Quantico, Virginia, 10 July 1952 (National Airlines Flight 42 crew)
 category: uap
 period:
   start: '1952-07-10'
+  end: '1952-07-10'
 region: South of Quantico, Virginia (near Clifton Intersection)
-description: 'An Air Intelligence Information Report records that the crew of National Airlines Flight 42, near Clifton Intersection
-  about 15 miles south of Quantico at about 1,500 ft, saw a light like landing lights grow brighter as it came from the north,
-  then appear to make a climbing turn away and change from white to a red, flare-like colour. The preparing officer raised
-  a jet using landing lights; checks found no jet traffic at Andrews or Bolling AFB. Not compiled: known only from the PURSUE
-  catalog description; the file has not been read here, and no press, UFO-research or skeptic account has been looked for.'
+description: 'The captain and co-pilot of National Airlines Flight 42, a Lockheed C-60 flying toward Clifton Intersection
+  about 15 miles south of Quantico at about 1,500 ft, saw a light like an airplane landing light brighten as it came from
+  the north, then make a climbing turn away and change from white to a red-flare colour (2018 Eastern, 10 July 1952, in the
+  official report). Flight Service, MATS, wrote an Air Intelligence Information Report the next day; its preparing officer
+  suggested a jet using landing lights, and a check found no jet traffic at Andrews or Bolling. A NICAP page adds 8:18 p.m.
+  EST, a 10-minute duration, and a Sparks entry (amber glow, stationary then climbing slowly) tagged as a Blue Book unknown;
+  Ruppelt''s 1956 book gives the altitude as 2,000 ft. Sources are thin: one official report read from its text layer, two
+  NICAP web entries and a book line; no 1952 press item and no Blue Book case file was found or opened.'
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d219
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d219
+members:
+  reports:
+    - rpt-1952-07-10-nal42-quantico-crew
+    - bluebook-1952-07-10-quantico-virginia
+  documents:
+    - doc-pursue-dow-uap-d219
+    - doc-nicap-1952-07-10-quantico-c60-case-page
+    - doc-nicap-1952-chronology-quantico-entry
+    - doc-ruppelt-1956-report-on-ufos
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-bb-1952-07-10-quantico-virginia-file-1420
+    - doc-nara-t1206-roll-11
+  analyses:
+    - ana-tyler-1952-07-11-jet-landing-lights
+    - ana-hq-mats-1952-quantico-intelligence-division-comments
+    - ana-sparks-nicap-1952-quantico-unknown-listing
+    - ana-bluebook-1952-07-10-quantico-virginia-af-evaluation
+  people:
+    - witness:quantico-1952-07-10-nal42-captain
+    - witness:quantico-1952-07-10-nal42-first-officer
+    - person:gerald-e-tyler
+    - person:harold-b-hinton
+write_up: docs/events/quantico-virginia-1952-07-10.md
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: 10 mins (NICAP header)
+  note: The official report gives no duration.
+  source: rpt-1952-07-10-nal42-quantico-crew
+witnesses_summary:
+  - role: aircrew
+    count: 2
+    note: Captain and co-pilot of an airline flight, unnamed here.
+    source: rpt-1952-07-10-nal42-quantico-crew
+objects_summary:
+  text: One light like an airplane landing light that brightened, made a climbing turn away and changed from white to a red-flare
+    colour; Sparks describes an amber glow, stationary then climbing slowly.
+  source: rpt-1952-07-10-nal42-quantico-crew
+explanation_families:
+  - id: jet_landing_lights
+    label: A jet using landing lights (preparing officer, attributed)
+  - id: traffic_checks
+    label: Traffic and base checks reported, no identification (MATS Intelligence Division)
+  - id: unidentified_listing
+    label: Listed as a Blue Book unknown (Sparks / NICAP)
+timeline:
+  - start: 1952-07
+    when: July 1952, undated
+    what: Headquarters MATS Intelligence Division adds comments on the base checks and on the 121st Fighter Interceptor Squadron.
+    records:
+      - ana-hq-mats-1952-quantico-intelligence-division-comments
+    sources:
+      - ref: doc-pursue-dow-uap-d219
+        strength: verified_ocr_or_transcription
+  - start: '1952-07-10'
+    when: '10 Jul 1952, 2018 E (NICAP: 8:18 p.m. EST)'
+    what: The crew of National Airlines Flight 42 sees a light like landing lights south of Quantico; the time zone is not
+      fixed.
+    records:
+      - rpt-1952-07-10-nal42-quantico-crew
+    sources:
+      - ref: doc-pursue-dow-uap-d219
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-1952-07-10-quantico-c60-case-page
+        strength: secondary_only
+  - start: '1952-07-11'
+    when: 11 Jul 1952
+    what: The sighting has gone from Washington Air Route Traffic Control Center to Olmsted Flight Service Center, which sends
+      a Flying Object Report message; Flight Service, MATS, dates its Air Intelligence Information Report IR-405-52.
+    records:
+      - rpt-1952-07-10-nal42-quantico-crew
+      - ana-tyler-1952-07-11-jet-landing-lights
+    sources:
+      - ref: doc-pursue-dow-uap-d219
+        strength: verified_ocr_or_transcription
+  - start: '1956'
+    when: '1956'
+    what: 'Ruppelt''s book lists the sighting in the build-up before the 19-20 July Washington sightings: a light, 2,000 ft,
+      flying south.'
+    records:
+      - rpt-1952-07-10-nal42-quantico-crew
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: secondary_only
+  - start: '2026-12-11'
+    when: 11 Dec 2026
+    what: The Department of War publishes the report in PURSUE release 09.
+    records:
+      - rpt-1952-07-10-nal42-quantico-crew
+    sources:
+      - ref: doc-pursue-dow-uap-d219
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-quantico-time-zone
+    record: rpt-1952-07-10-nal42-quantico-crew
+    field: observed.start
+    status: open
+    description: The official report writes the time as 2018E; NICAP writes 8:18 p.m. EST. The wall-clock minute agrees; whether
+      E means Eastern standard or daylight time is not stated in the text read.
+    candidates:
+      - value: 2018E (report)
+        refs:
+          - doc-pursue-dow-uap-d219
+      - value: 8:18 p.m. EST (NICAP)
+        refs:
+          - doc-nicap-1952-07-10-quantico-c60-case-page
+    next_step: 'Lean: the NICAP zone may be an assumption. Next: view the page image or the Blue Book file.'
+  - id: cf-quantico-altitude
+    record: rpt-1952-07-10-nal42-quantico-crew
+    field: features.altitude
+    status: open
+    description: The report gives about 1,500 ft for the airliner; Ruppelt's 1956 book gives 2,000 ft. NICAP says altitude
+      not reported.
+    candidates:
+      - value: 1500 ft
+        refs:
+          - doc-pursue-dow-uap-d219
+      - value: 2000 ft
+        refs:
+          - doc-ruppelt-1956-report-on-ufos
+    next_step: 'Lean: the book is a later retelling. Next: Blue Book file 1420 or press of 11 July 1952.'
+  - id: cf-quantico-light-description
+    record: rpt-1952-07-10-nal42-quantico-crew
+    field: features.light
+    status: open
+    description: The report describes a landing-light-like light that brightened, turned away in a climbing turn and changed
+      from white to red-flare colour; Sparks gives a very bright amber glow, stationary and then climbing slowly. They may
+      be two summaries of one account or different tellings; no source says.
+    candidates:
+      - value: Landing-light-like, brilliant white to red flare, approaching then climbing turn
+        refs:
+          - doc-pursue-dow-uap-d219
+      - value: Very bright amber glow, stationary then climbing slowly
+        refs:
+          - doc-nicap-1952-07-10-quantico-c60-case-page
+          - doc-nicap-1952-chronology-quantico-entry
+    next_step: 'Lean: compare with Project 1947 and the Blue Book file. Next: open the Sparks catalog entry.'
+  - id: cf-quantico-position
+    record: rpt-1952-07-10-nal42-quantico-crew
+    field: location
+    status: open
+    description: The report puts the sighting about 15 miles south of Quantico, and in the same passage says the object never
+      came closer than 15 miles, "thus" nearly over Quantico at about 1500 ft. The sentence mixes the airliner's position
+      and the object's distance, or contains an error.
+    candidates:
+      - value: About 15 miles south of Quantico
+        refs:
+          - doc-pursue-dow-uap-d219
+      - value: Object nearly over Quantico at about 1500 ft
+        refs:
+          - doc-pursue-dow-uap-d219
+    next_step: 'Lean: the sentence mixes two positions. Next: view the page image.'
+  - id: cf-quantico-evaluation-label
+    record: bluebook-1952-07-10-quantico-virginia
+    field: evaluation
+    status: open
+    description: The Blue Book listing entry for Quantico on 10 July 1952 is evaluated "AIRCRAFT"; the Sparks entry for this
+      flight is tagged BBU (Blue Book unknown). Either the listing entry is another case or the two label the same file differently;
+      the file was not opened.
+    candidates:
+      - value: '"AIRCRAFT" (listing, file 1420)'
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - ana-bluebook-1952-07-10-quantico-virginia-af-evaluation
+      - value: BBU (Sparks / NICAP)
+        refs:
+          - doc-nicap-1952-07-10-quantico-c60-case-page
+          - doc-nicap-1952-chronology-quantico-entry
+    related_analyses:
+      - ana-bluebook-1952-07-10-quantico-virginia-af-evaluation
+      - ana-sparks-nicap-1952-quantico-unknown-listing
+    next_step: 'Lean: ask whether file 1420 is this flight. Next: open file 1420 on NARA T1206 roll 11.'
+open_questions:
+  - id: oq-quantico-file-1420
+    question: Is Blue Book file 1420 (listed as Quantico, 10 July 1952, evaluated "AIRCRAFT") the National Airlines Flight 42
+      case? The listing names no airline or flight and the file was not opened.
+    records:
+      - bluebook-1952-07-10-quantico-virginia
+      - doc-bb-1952-07-10-quantico-virginia-file-1420
+    next_sources:
+      - doc-bb-1952-07-10-quantico-virginia-file-1420
+  - id: oq-quantico-radar
+    question: Was the light on radar? NICAP says no radar contact; a different, undated NICAP chronology entry (a Navy pilot
+      between Fredericksburg and Quantico) mentions radar and is not shown to be this case.
+    records:
+      - doc-nicap-1952-07-10-quantico-c60-case-page
+      - doc-nicap-1952-chronology-quantico-entry
+  - id: oq-quantico-press
+    question: Did Washington or Jacksonville newspapers report the sighting on 11 July 1952? None was found or opened.
+    records:
+      - rpt-1952-07-10-nal42-quantico-crew
+  - id: oq-quantico-page-images
+    question: Do the page images of the Air Intelligence Information Report agree with the text layer (time, date, names,
+      "B-2")? Only the text layer was read.
+    records:
+      - doc-pursue-dow-uap-d219
+    next_sources:
+      - doc-pursue-dow-uap-d219
+claims_ledger:
+  - claim: A light like a landing light brightened as it came from the north, then made a climbing turn away and turned from
+      white to a red-flare colour.
+    refs:
+      - doc-pursue-dow-uap-d219
+    status_as_written: Reported by the aircrew; Part II of the Air Intelligence Information Report.
+  - claim: The description could fit a jet using landing lights in the Washington traffic pattern.
+    refs:
+      - doc-pursue-dow-uap-d219
+    status_as_written: Preparing officer's "conjecturable opinion"; no jet traffic found at Andrews or Bolling.
+  - claim: The light was a very bright amber glow, stationary and then climbing slowly.
+    refs:
+      - doc-nicap-1952-07-10-quantico-c60-case-page
+      - doc-nicap-1952-chronology-quantico-entry
+    status_as_written: Brad Sparks entry tagged BBU, source Project 1947; rating 5 on the NICAP page.
+  - claim: The crew reported a light too bright for a lighted balloon and too slow for a big meteor, flying south at 2,000
+      ft.
+    refs:
+      - doc-ruppelt-1956-report-on-ufos
+    status_as_written: Ruppelt, 1956, in a list of sightings before the July Washington sightings.
+narrative_drift:
+  - topic: Time
+    earliest: 'Report: 2018E, 10 July 1952'
+    later: 'NICAP: 8:18 p.m. EST, 10 minutes'
+    refs:
+      - doc-pursue-dow-uap-d219
+      - doc-nicap-1952-07-10-quantico-c60-case-page
+  - topic: Altitude
+    earliest: 'Report: about 1,500 ft'
+    later: 'Ruppelt, 1956: 2,000 ft'
+    refs:
+      - doc-pursue-dow-uap-d219
+      - doc-ruppelt-1956-report-on-ufos
+  - topic: The light
+    earliest: 'Report: landing-light-like, brightened, white to red-flare colour after a climbing turn'
+    later: 'Sparks entry: very bright amber glow, stationary then climbing slowly; Ruppelt: too bright for a lighted balloon,
+      too slow for a big meteor'
+    refs:
+      - doc-pursue-dow-uap-d219
+      - doc-nicap-1952-07-10-quantico-c60-case-page
+      - doc-ruppelt-1956-report-on-ufos
+  - topic: Who saw it
+    earliest: 'Report: the captain and co-pilot (crew members)'
+    later: 'Sparks entry: "the pilot"; Ruppelt: "the crew"'
+    refs:
+      - doc-pursue-dow-uap-d219
+      - doc-nicap-1952-chronology-quantico-entry
+      - doc-ruppelt-1956-report-on-ufos
+  - topic: Official identification
+    earliest: 'Report: jet using landing lights offered as opinion'
+    later: 'NICAP: Blue Book unknown (BBU), rating 5'
+    refs:
+      - doc-pursue-dow-uap-d219
+      - doc-nicap-1952-07-10-quantico-c60-case-page
