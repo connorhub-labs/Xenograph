@@ -1,0 +1,197 @@
+id: evt-guatemala-volcan-fuego-1953-01-17
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: 'Guatemala, 17 January 1953: a golden oval object seen from a bus beside Volcan Fuego'
+category: uap
+region: Guatemala (Route 3 south-west of Guatemala City, Volcan Fuego)
+description: At 1555 local time on 17 January 1953 a U.S. resident riding a bus from Guatemala City toward Amatitlan saw one
+  brilliant greenish-gold oblate object beside Volcan Fuego. It flew level to the north-west at an estimated 400 mph, nearly
+  stopped, rose about 1,500 ft, hovered about 2 seconds, resumed its heading and was lost behind mountains, in about 22 seconds
+  by stopwatch. The witness reported it to Air Force investigators in New York on 4 and 5 February 1953; Blue Book logged
+  it as unidentified. The archive holds one official case file; other sources are catalogue entries derived from it.
+period:
+  start: '1953-01-17'
+  end: '1953-01-17'
+write_up: docs/events/guatemala-volcan-fuego-1953-01-17.md
+case_types:
+  - other
+duration:
+  as_written: 22 seconds by stopwatch
+  source: bluebook-1953-01-17-guatamala
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A U.S. resident on the bus and a young woman passenger who saw something golden for a few seconds.
+    source: bluebook-1953-01-17-guatamala
+objects_summary:
+  text: One brilliant greenish-gold oblate object, compared to a blimp without fins, moving level, stopping, rising and resuming.
+  source: bluebook-1953-01-17-guatamala
+explanation_families:
+  - id: catalogued_unidentified
+    label: Catalogued as unidentified by Blue Book
+members:
+  reports:
+    - bluebook-1953-01-17-guatamala
+  documents:
+    - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-17
+    - doc-nicap-1953-chronology-guatemala-entry
+    - doc-ufocasebook-bluebook-unknowns-2
+    - doc-barbaradelong-1953-ufo-sightings-page
+  people:
+    - witness:guatemala-1953-bus-passenger
+    - witness:guatemala-1953-bus-woman
+  analyses:
+    - ana-bluebook-1953-01-17-guatamala-af-evaluation
+timeline:
+  - when: Undated, 1953
+    start: '1953'
+    what: The case goes to Blue Book; the record card gives Unknown (Unidentified), the evaluation date not read.
+    records:
+      - bluebook-1953-01-17-guatamala
+      - ana-bluebook-1953-01-17-guatamala-af-evaluation
+    sources:
+      - ref: doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+        strength: verified_primary
+  - when: January 1953 list
+    start: '1953'
+    what: 'Blue Book case listing: entry 27 of the January 1953 list, evaluation UNIDENTIFIED.'
+    records:
+      - ana-bluebook-1953-01-17-guatamala-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 17 January 1953, 1555 CST
+    start: 1953-01-17T15:55-06:00
+    what: The witness sees the object from a bus on Route 3; it is in view about 22 seconds.
+    records:
+      - bluebook-1953-01-17-guatamala
+    sources:
+      - ref: doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+        strength: verified_primary
+  - when: 17 January 1953, about 30 minutes later
+    start: 1953-01-17T16:25-06:00
+    what: The witness draws a sketch of what he saw.
+    records:
+      - bluebook-1953-01-17-guatamala
+    sources:
+      - ref: doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+        strength: verified_primary
+  - when: 4 February 1953
+    start: '1953-02-04'
+    what: The witness telephones the Air Force Office of Special Investigations in New York.
+    records:
+      - bluebook-1953-01-17-guatamala
+    sources:
+      - ref: doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+        strength: verified_primary
+  - when: 5 February 1953
+    start: '1953-02-05'
+    what: He is interviewed in a New York hotel; the investigators write a report and attach a sketch and map.
+    records:
+      - bluebook-1953-01-17-guatamala
+    sources:
+      - ref: doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+        strength: verified_primary
+  - when: 2006, updated 2018
+    start: '2006'
+    what: NICAP chronology entry for the case, citing the Blue Book unknown number.
+    records:
+      - bluebook-1953-01-17-guatamala
+    sources:
+      - ref: doc-nicap-1953-chronology-guatemala-entry
+        strength: secondary_only
+conflicts:
+  - id: cf-guatemala-1953-size
+    record: bluebook-1953-01-17-guatamala
+    field: features.size
+    status: open
+    description: The record card and the report synopsis give twice the size of a DC-3; the detail text gives about the size
+      of a DC-3.
+    candidates:
+      - value: About twice the size of a DC-3 (record card, synopsis)
+        refs:
+          - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+      - value: About the size of a DC-3 (detail text)
+        refs:
+          - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+    next_step: '"Lean: the witness estimate appears in two forms inside one file. Next: reread pages 1, 3 and 5 for the witness
+      own wording."'
+  - id: cf-guatemala-1953-ending
+    record: bluebook-1953-01-17-guatamala
+    field: features.motion
+    status: open
+    description: NICAP says the object went straight up after one more stop; the case file says it rose about 1,500 ft, hovered
+      about 2 seconds and resumed level flight at the new height.
+    candidates:
+      - value: Rose about 1,500 ft, hovered, then resumed level flight to the north-west (case file)
+        refs:
+          - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+      - value: Went straight up after one more stop (NICAP chronology)
+        refs:
+          - doc-nicap-1953-chronology-guatemala-entry
+    next_step: '"Lean: the chronology is a short derivative summary. Next: find the Berliner and Dan Wilson sources it cites."'
+open_questions:
+  - id: oq-guatemala-1953-file-no
+    question: Is the Office of Special Investigations file number 24-322, as the report gives it, or a different number? The
+      page image was not rechecked.
+    records:
+      - bluebook-1953-01-17-guatamala
+  - id: oq-guatemala-1953-occupation
+    question: Does the case file state the witness occupation? Only the NICAP chronology gives one (geologist and salesman).
+    records:
+      - bluebook-1953-01-17-guatamala
+  - id: oq-guatemala-1953-aircraft
+    question: A search snippet reportedly says an evaluation of aircraft (Navy blimp) exists for this case. Which source says
+      so, and does it disagree with the record card?
+    records:
+      - bluebook-1953-01-17-guatamala
+  - id: oq-guatemala-1953-sources
+    question: What are the NICAP chronology sources "Berliner" and Dan Wilson, and did any Guatemalan or New York newspaper
+      cover the sighting?
+    records:
+      - bluebook-1953-01-17-guatamala
+  - id: oq-guatemala-1953-card-date
+    question: When did Blue Book evaluate the case? The date on the record card was not read.
+    records:
+      - bluebook-1953-01-17-guatamala
+claims_ledger:
+  - claim: The object rose about 1,500 ft almost instantly and hovered about 2 seconds before resuming speed.
+    status_as_written: The witness account in the Office of Special Investigations report, one witness.
+    refs:
+      - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+  - claim: A plane was judged not feasible because of the hovering.
+    status_as_written: The Blue Book record card.
+    refs:
+      - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+  - claim: The case is among the Blue Book unknowns.
+    status_as_written: 'Blue Book case listing: UNIDENTIFIED; repeated in list sites.'
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-patrickgross-2015-bluebook-unknowns-list
+narrative_drift:
+  - topic: How the object ended its flight
+    earliest: 'Case file, Feb 1953: rose about 1,500 ft, hovered about 2 s, resumed level flight'
+    later: 'NICAP chronology, 2006/2018: straight up after one more stop'
+    refs:
+      - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+      - doc-nicap-1953-chronology-guatemala-entry
+  - topic: Who the witness was
+    earliest: 'Case file, Feb 1953: a U.S. citizen resident in Guatemala (occupation not read)'
+    later: 'NICAP chronology, 2006/2018: a geologist and salesman'
+    refs:
+      - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+      - doc-nicap-1953-chronology-guatemala-entry
+  - topic: Size
+    earliest: 'Case file, Feb 1953: once DC-3 size, once twice DC-3'
+    later: 'NICAP chronology, 2006/2018: size not given, shape ratio 2 to 1'
+    refs:
+      - doc-bb-1953-01-17-guatemala-volcan-fuego-file-2337
+      - doc-nicap-1953-chronology-guatemala-entry
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
