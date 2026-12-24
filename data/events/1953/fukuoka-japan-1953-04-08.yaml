@@ -1,0 +1,216 @@
+id: evt-fukuoka-japan-1953-04-08
+record_type: event
+event_kind: encounter
+title: Fukuoka, Japan, blue light near an F-94B, 8 April 1953
+category: uap
+region: Near Fukuoka, Kyushu, Japan (approach to Itazuke)
+period:
+  start: '1953-04-08'
+  end: '1953-04-08'
+  note: About 1955 Japan time (record card 08/1055Z).
+description: At about 1955 Japan time on 8 April 1953 the pilot of an F-94B of the 68th Fighter-Interceptor Squadron, returning
+  at 30,000 ft from K-9 in Korea to Itazuke, saw a dark object in his peripheral vision that lit into a bright blue flame
+  about 4,000-5,000 ft above and 20 degrees to the right. It crossed ahead, turned back, paralleled his course 1,000-2,000
+  ft above and went out when he climbed. His radar observer saw nothing, radar showed no contact and a ground controller reported
+  no other traffic above 16,000 ft. The Far East Air Forces comment says weather balloons from Itazuke carry no lights and
+  gives no accounting; the record card says Unidentified. Press coverage and skeptic discussion have not been found; this
+  is a short, thinly sourced case.
+write_up: docs/events/fukuoka-japan-1953-04-08.md
+case_types:
+- aircrew
+- lights
+duration:
+  as_written: 20 seconds (card); about 45 seconds for the whole sighting (AF Form 112)
+  approx_minutes: 0.5
+  source: bluebook-1953-04-08-fukuoka-japan
+  note: See cf-fukuoka53-duration.
+witnesses_summary:
+- role: military
+  count: 1
+  note: The pilot (a first lieutenant); the radar observer in the other seat saw nothing.
+  source: bluebook-1953-04-08-fukuoka-japan
+objects_summary:
+  text: One bright blue light, first seen as a dark object, that crossed ahead and paralleled the F-94B above it, then went
+    out when the pilot climbed.
+  source: bluebook-1953-04-08-fukuoka-japan
+  note: No radar contact; no other traffic above 16,000 ft.
+explanation_families:
+- id: afterburner
+  label: Glow of another jet's afterburner
+- id: balloons
+  label: Balloons
+members:
+  reports:
+  - bluebook-1953-04-08-fukuoka-japan
+  documents:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-nara-1976-t1206-roll-1-index
+  - doc-nara-t1206-roll-18
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-nicap-1953-chronology-fukuoka-entry
+  - doc-patrickgross-bluebook-unknowns-1953
+  - doc-stars-and-stripes-pacific-1953-04-lead
+  - doc-japan-times-1953-04-lead
+  analyses:
+  - ana-bluebook-1953-04-08-fukuoka-japan-af-evaluation
+  - ana-68fis-1953-04-08-fukuoka-afterburner-impression
+  - ana-feaf-1953-04-08-fukuoka-balloon-comment
+  people:
+  - anon:68fis-1953-04-08-f94b-pilot
+  - anon:68fis-1953-04-08-f94b-radar-observer
+timeline:
+  - when: undated (1953)
+    start: '1953'
+    what: The Far East Air Forces comment says weather balloons from Itazuke carry no lights and that it has no accounting information;
+      its date was not read (p. 4).
+    records:
+    - ana-feaf-1953-04-08-fukuoka-balloon-comment
+    sources:
+    - ref: doc-bb-1953-04-08-fukuoka-file-2535
+      strength: verified_primary
+  - when: undated
+    start: '1953'
+    what: Blue Book records the case as Unidentified on the record card and in its typed case listing (April 1953, entry 5);
+      the file is NARA T1206 roll 18, file 2535.
+    records:
+    - ana-bluebook-1953-04-08-fukuoka-japan-af-evaluation
+    sources:
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      strength: verified_ocr_or_transcription
+  - when: undated, later
+    start: '1953'
+    what: A NICAP chronology entry and a Gross list of unknowns repeat the case in one line; the Gross page adds that the light
+      blinked out after 45 seconds (secondary only).
+    records:
+    - bluebook-1953-04-08-fukuoka-japan
+    sources:
+    - ref: doc-nicap-1953-chronology-fukuoka-entry
+      strength: secondary_only
+    - ref: doc-patrickgross-bluebook-unknowns-1953
+      strength: secondary_only
+  - when: 8 April 1953, about 1955 I
+    start: '1953-04-08T19:55:00+09:00'
+    what: The F-94B pilot sees a dark object, then a bright blue flame, about 4,000-5,000 ft above and 20 degrees right at 30,000
+      ft; it crosses ahead and parallels his course until he climbs (pp. 1-3, 5).
+    records:
+    - bluebook-1953-04-08-fukuoka-japan
+    sources:
+    - ref: doc-bb-1953-04-08-fukuoka-file-2535
+      strength: verified_primary
+  - when: 8 April 1953, about 2100 I
+    start: '1953-04-08T21:00:00+09:00'
+    what: The F-94B lands at Itazuke; the pilot had descended because of a tip-tank feed problem (pp. 2, 5).
+    records:
+    - bluebook-1953-04-08-fukuoka-japan
+    sources:
+    - ref: doc-bb-1953-04-08-fukuoka-file-2535
+      strength: verified_primary
+  - when: 9 April 1953
+    start: '1953-04-09'
+    what: The 68th Fighter-Interceptor Squadron dates AF Form 112 IR-1-53 and the pilot's statement (pp. 2-3).
+    records:
+    - ana-68fis-1953-04-08-fukuoka-afterburner-impression
+    sources:
+    - ref: doc-bb-1953-04-08-fukuoka-file-2535
+      strength: verified_primary
+conflicts:
+- id: cf-fukuoka53-duration
+  record: bluebook-1953-04-08-fukuoka-japan
+  field: observed.duration
+  description: Length of the sighting.
+  status: open
+  candidates:
+  - value: 20 seconds (record card, p. 1)
+    refs:
+    - doc-bb-1953-04-08-fukuoka-file-2535
+  - value: about 45 seconds for the whole sighting, about 20 seconds for the flame (AF Form 112, p. 2)
+    refs:
+    - doc-bb-1953-04-08-fukuoka-file-2535
+  - value: blinked out after 45 seconds (Gross list paraphrase)
+    refs:
+    - doc-patrickgross-bluebook-unknowns-1953
+  related_analyses: []
+  next_step: 'Lean: the card''s 20 s and the form''s flame figure agree; the 45 s is the whole sighting. Next: read the pilot''s
+    statement for his own figure.'
+open_questions:
+- id: oq-fukuoka53-second-pilot
+  question: Did the other pilot who climbed toward the position see anything? The statement says he sent no further message
+    (p. 5).
+  records:
+  - bluebook-1953-04-08-fukuoka-japan
+  next_sources:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+- id: oq-fukuoka53-berliner
+  question: What does the Berliner or Fund for UFO Research index entry say, and what is the basis for the 45-second blink-out
+    wording on the Gross page?
+  records:
+  - bluebook-1953-04-08-fukuoka-japan
+  next_sources:
+  - doc-patrickgross-bluebook-unknowns-1953
+  - doc-nicap-1953-chronology-fukuoka-entry
+- id: oq-fukuoka53-press
+  question: Was the sighting reported in the Pacific edition of Stars and Stripes or in Japanese papers? No article has been
+    found; the archives were not searched.
+  records:
+  - bluebook-1953-04-08-fukuoka-japan
+  next_sources:
+  - doc-stars-and-stripes-pacific-1953-04-lead
+  - doc-japan-times-1953-04-lead
+- id: oq-fukuoka53-literature
+  question: Do NARCAP Technical Report 4 (listed only in a search snippet, not opened), Hatch's UFOCAT, Project 1947, Hall,
+    Ruppelt or Special Report 14 discuss the case? They were not searched.
+  records:
+  - bluebook-1953-04-08-fukuoka-japan
+  next_sources: []
+- id: oq-fukuoka53-reportno
+  question: Is the squadron report number IR-1-53 or IR-1-55? The scan text reads one on one page and the other on another;
+    this is likely OCR noise and the record uses IR-1-53.
+  records:
+  - bluebook-1953-04-08-fukuoka-japan
+  next_sources:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+claims_ledger:
+- claim: A bright blue light paralleled the F-94B at 30,000 ft
+  status_as_written: Pilot's statement and AF Form 112 as read on the page images; a single witness.
+  refs:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+- claim: Radar showed no contact and the radar observer saw nothing
+  status_as_written: AF Form 112 and ground controller's report (pp. 2-4).
+  refs:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+- claim: Weather balloons from Itazuke carry no lights
+  status_as_written: Far East Air Forces comment (p. 4).
+  refs:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+- claim: The case is Unidentified
+  status_as_written: Record card and Blue Book case listing; repeated in later unknowns lists.
+  refs:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-bluebook-unknowns-1953
+narrative_drift:
+- topic: Time
+  earliest: About 1955 Japan time (card 08/1055Z) in the 1953 file.
+  later: '7:55 p.m. in the NICAP chronology and the Gross list: the same time in local form.'
+  refs:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+  - doc-nicap-1953-chronology-fukuoka-entry
+  - doc-patrickgross-bluebook-unknowns-1953
+- topic: Duration
+  earliest: 20 seconds on the card; about 45 seconds for the sighting on the AF Form 112 (1953).
+  later: The Gross page says the light blinked out after 45 seconds, folding the whole-sighting figure into the end of the
+    light.
+  refs:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+  - doc-patrickgross-bluebook-unknowns-1953
+- topic: Status
+  earliest: Unidentified on the record card and in the Blue Book listing (1953).
+  later: Included in unknowns lists compiled from Berliner's list (NICAP chronology; Gross, updated 2015).
+  refs:
+  - doc-bb-1953-04-08-fukuoka-file-2535
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
