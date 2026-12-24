@@ -22,6 +22,8 @@ source_ref:
     item: 1095 Duncanville, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-nicap-520404-duncanville-case-page
+    note: UFO-research case page with a different date, hour, unit and radar type.
   note: Case file read on the page images (a record card and a one-page intelligence report). Parts of both are faint.
 category: aerial
 observed:
@@ -29,18 +31,37 @@ observed:
     as_written: 5 April 1952, about 0130 (the letter after the time is faint)
     value: '1952-04-05'
     precision: day
-    status: known
+    status: conflicting
     origin: source_text
     ref: doc-bb-1952-04-05-duncanville-file-1095
     pages: frames 0735, 0736
     verification: verified
-    note: The time zone of the 0130 entry cannot be read, so no clock time is given. The report says the men told their section officer on 7 April, and the report is dated 7 April 1952.
+    note: The time zone of the 0130 entry cannot be read, so no clock time is given. The report says the men told their section
+      officer on 7 April, and the report is dated 7 April 1952.
+    candidates:
+    - as_written: 5 April 1952, about 0130
+      value: '1952-04-05'
+      origin: source_text
+      ref: doc-bb-1952-04-05-duncanville-file-1095
+      note: Record card, report text and case listing; the time letter is faint.
+    - as_written: 4 April 1952, 8:30 p.m. CST
+      value: 1952-04-04T20:30-06:00
+      origin: secondary
+      ref: doc-nicap-520404-duncanville-case-page
+      note: NICAP / Project 1947 page (Sparks). The same page quotes a NARA reference page as giving 8 April, 2000 hours,
+        and a Blue Book list as 5 April.
+    - as_written: 4 April 1952, 7:30 p.m.
+      value: 1952-04-04T19:30
+      origin: secondary
+      ref: doc-nicap-casebook-1952-jan-jun
+      note: NICAP casebook entry, no source given.
 location:
   as_written: Duncanville, Texas, area
   status: known
   origin: source_text
   ref: doc-bb-1952-04-05-duncanville-file-1095
-  note: Frames 0735 and 0736. The target was on a bearing of 310-315 degrees, about 70 nautical miles from the radar station, and was followed out to 260 nautical miles; the station is not otherwise named on the pages read.
+  note: Frames 0735 and 0736. The target was on a bearing of 310-315 degrees, about 70 nautical miles from the radar station,
+    and was followed out to 260 nautical miles; the station is not otherwise named on the pages read.
 witnesses:
   count:
     value: 2
@@ -49,7 +70,8 @@ witnesses:
     ref: doc-bb-1952-04-05-duncanville-file-1095
     pages: frame 0736
     verification: verified
-    note: Two airmen of a radar squadron's maintenance section, a corporal and one other (names blacked out), watching the No. 3 scope in the operations room.
+    note: Two airmen of a radar squadron's maintenance section, a corporal and one other (names blacked out), watching the
+      No. 3 scope in the operations room.
   kind:
   - military
 features:
@@ -62,14 +84,17 @@ features:
     verification: verified
   motion:
   - term: fast_steady
-    as_written: speed estimated at six nautical miles per sweep, antenna revolving at six rpm, giving an estimated speed of 2160 mph
-    detail: A radar return only; no visual appearance. The target was tracked using range delay, maximum expansion and off-centering to a maximum range of 260 nautical miles.
+    as_written: speed estimated at six nautical miles per sweep, antenna revolving at six rpm, giving an estimated speed of
+      2160 mph
+    detail: A radar return only; no visual appearance. The target was tracked using range delay, maximum expansion and off-centering
+      to a maximum range of 260 nautical miles.
     origin: source_text
     ref: doc-bb-1952-04-05-duncanville-file-1095
     pages: frame 0736
     verification: verified
   altitude:
-    as_written: no height reading was taken; minimum altitude at the 260 nautical mile range would have to be about 41,000 ft (last digits faint)
+    as_written: no height reading was taken; minimum altitude at the 260 nautical mile range would have to be about 41,000
+      ft (last digits faint)
     value: at least about 41,000 ft (computed in the report)
     status: known
     origin: source_text
@@ -80,29 +105,43 @@ features:
 sensors:
 - kind: radar
   status: known
-  detail: A target on the No. 3 scope at 310-315 degrees and about 70 nautical miles, followed with range delay, maximum expansion and off-centering to 260 nautical miles; no IFF reading was taken.
+  detail: A target on the No. 3 scope at 310-315 degrees and about 70 nautical miles, followed with range delay, maximum expansion
+    and off-centering to 260 nautical miles; no IFF reading was taken.
   refs:
   - ref: doc-bb-1952-04-05-duncanville-file-1095
     pages: frame 0736
     verification: verified
 details:
-- text: The airmen did not pass the information to the control staff on duty; they told their section officer, a captain, on 7 April 1952, and the report's message was dispatched at 1730 on 7 April. The report cites a flash report (No. 2) from the air defense force.
+- text: The airmen did not pass the information to the control staff on duty; they told their section officer, a captain,
+    on 7 April 1952, and the report's message was dispatched at 1730 on 7 April. The report cites a flash report (No. 2) from
+    the air defense force.
   origin: source_text
   ref: doc-bb-1952-04-05-duncanville-file-1095
   pages: frame 0736
   verification: verified
-- text: The record card gives one object, no photographs, and the comment "Observed by radar maintenance mechanic"; its summary box is blank and its conclusion boxes are unreadable or unmarked. The report's evaluation box is faint (B-6 or similar). No Part II, comment or evaluation text is in the file pages found. The case listing evaluates this entry as Unidentified (see the separate analysis record).
+- text: The record card gives one object, no photographs, and the comment "Observed by radar maintenance mechanic"; its summary
+    box is blank and its conclusion boxes are unreadable or unmarked. The report's evaluation box is faint (B-6 or similar).
+    No Part II, comment or evaluation text is in the file pages found. The case listing evaluates this entry as Unidentified
+    (see the separate analysis record).
   origin: source_text
   ref: doc-bb-1952-04-05-duncanville-file-1095
   pages: frames 0735, 0736
   verification: verified
-summary: 'On 5 April 1952 (about 0130) two airmen of a radar squadron''s maintenance section at a station near Duncanville, Texas, saw on the No. 3 operations scope a target at 310-315 degrees, about 70 nautical miles away, and tracked it to 260 nautical miles; the report estimates its speed at about 2,160 mph from the sweep rate and gives no height. They told no one on duty until 7 April, when they reported to their section officer. The record card says the observation was by a radar maintenance mechanic; the intelligence report is dated 7 April 1952.'
+- text: UFO-research pages (NICAP / Project 1947 case directory, NICAP casebook) give the squadron as the 147th AC&W Squadron,
+    the radar as an FPS-10 and the speed in knots; none of this was read on the faint file pages.
+  origin: secondary
+  ref: doc-nicap-520404-duncanville-case-page
+summary: On 5 April 1952 (about 0130) two airmen of a radar squadron's maintenance section at a station near Duncanville,
+  Texas, saw on the No. 3 operations scope a target at 310-315 degrees, about 70 nautical miles away, and tracked it to 260
+  nautical miles; the report estimates its speed at about 2,160 mph from the sweep rate and gives no height. They told no
+  one on duty until 7 April, when they reported to their section officer. The record card says the observation was by a radar
+  maintenance mechanic; the intelligence report is dated 7 April 1952.
 privacy:
   names_removed: true
   note: The airmen and the intelligence officers are named on the page but blacked out in part; they appear by role.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-22'
+  updated: '2026-12-24'
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
