@@ -1,22 +1,100 @@
 id: evt-florida-2024-01-29
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: South of Destin-Fort Walton Beach Airport, Florida, 29 January 2024
 category: uap
 period:
   start: '2024-01-29'
+  end: '2024-01-29'
 region: About 10 nautical miles south of Destin-Fort Walton Beach Airport (VPS), Florida
-description: 'An FAA SkyWatch Incident Report records a plane''s report of a UAP about 10 nautical miles south of the airport;
-  air traffic control did not see it on radar. The catalog description gives nothing more. Not compiled: known only from the
-  PURSUE catalog description; the file has not been read here, and no press, UFO-research or skeptic account has been looked
-  for.'
+description: A one-page FAA SkyWatch Incident Report logged at VPS (Destin-Fort Walton Beach Airport) records that a plane
+  reported an unidentified aerial phenomenon about 10 nautical miles south of the airport at 16:11 on 29 January 2024 (time
+  zone not stated). The report gave no altitude, direction or description, and the phenomenon was not observed on the ATC
+  facility radar. The form was released in the ninth PURSUE release on 11 December 2026. No press, UFO-research or skeptic
+  account has been found; the form is the only source read.
 referenced_by:
-- col-pursue
-- doc-pursue-faa-uap-d011
-members:
-  documents:
+  - col-pursue
   - doc-pursue-faa-uap-d011
+members:
+  reports:
+    - rpt-2024-01-29-florida-vps-skywatch
+  documents:
+    - doc-pursue-faa-uap-d011
+    - doc-war-2026-12-11-ninth-release-statement
+    - doc-faa-2025-09-25-notice-n7210-970-uap
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+case_types:
+  - aircrew
+  - government_release
+duration:
+  as_written: not stated
+  note: The form gives no duration.
+  source: rpt-2024-01-29-florida-vps-skywatch
+witnesses_summary:
+  - role: pilot
+    note: Crew of a plane, unnamed and not described on the form (the form says "a plane reported").
+    source: rpt-2024-01-29-florida-vps-skywatch
+objects_summary:
+  text: An unidentified aerial phenomenon; no description given
+  source: rpt-2024-01-29-florida-vps-skywatch
+timeline:
+  - when: 29 January 2024, 16:11 (time zone not stated)
+    start: '2024-01-29'
+    what: 'SkyWatch report logged at VPS: a plane reported an unidentified aerial phenomenon about 10 NM south of VPS; not
+      observed on the facility radar (page 1).'
+    records:
+      - rpt-2024-01-29-florida-vps-skywatch
+    sources:
+      - ref: doc-pursue-faa-uap-d011
+        strength: verified_primary
+  - when: 11 December 2026
+    start: '2026-12-11'
+    what: The form is published in PURSUE release 9 (per the catalog and the release record; the release statement itself
+      was not read).
+    sources:
+      - ref: doc-war-2026-12-11-ninth-release-statement
+        strength: located
+conflicts: []
+open_questions:
+  - id: oq-fl2024-tz
+    question: Is 16:11 local time or UTC? The form does not say.
+    records:
+      - rpt-2024-01-29-florida-vps-skywatch
+  - id: oq-fl2024-who
+    question: Who reported, and what type of plane? Call sign and type are redacted; the form says only "a plane reported".
+    records:
+      - rpt-2024-01-29-florida-vps-skywatch
+  - id: oq-fl2024-codes
+    question: 'What do "POD: DEN" and "Paged: YES" mean, and does origin and destination both VPS mean a local flight? The
+      form does not explain them.'
+    records:
+      - rpt-2024-01-29-florida-vps-skywatch
+  - id: oq-fl2024-details
+    question: What was the altitude, direction and appearance of the phenomenon? The form says none was provided.
+    records:
+      - rpt-2024-01-29-florida-vps-skywatch
+  - id: oq-fl2024-followup
+    question: Was there any follow-up, other witness or range or test activity in the area, and why was the form closed? Nothing
+      was found.
+    records:
+      - rpt-2024-01-29-florida-vps-skywatch
+claims_ledger:
+  - claim: A plane reported an unidentified aerial phenomenon about 10 NM south of VPS on 29 January 2024.
+    refs:
+      - doc-pursue-faa-uap-d011
+    status_as_written: Official FAA form; one source; reporter unnamed
+  - claim: The phenomenon was not observed on the ATC facility radar.
+    refs:
+      - doc-pursue-faa-uap-d011
+    status_as_written: Remark on the same FAA form; one source
+narrative_drift:
+  - topic: Wording of the report
+    earliest: 'Form remarks (record dated 29 January 2024; released December 2026): a plane reported an unidentified aerial
+      phenomenon about 10 NM south of VPS, not on radar.'
+    later: Catalog description (December 2026) restates this; aggregator pages repeat it (one calls the file almost blank);
+      no earlier retelling found.
+    refs:
+      - doc-pursue-faa-uap-d011
