@@ -5,38 +5,55 @@ source_ref:
   document: doc-bb-1954-08-26-danville-file-3182
   pages: p. 1-4
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 107, August 1954 list, entry 39
-    note: Blue Book's case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 115
-    item: file 3182
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-21
-    item: file 3182
-    note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy (see the
-      document record). File number read in NARA's margin and confirmed by counting case entries between two numbered cases
-      in the Gross list.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 3182 Danville, Virginia
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 107, August 1954 list, entry 39
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 115
+      item: file 3182
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-21
+      item: file 3182
+      note: Case file on this roll, by file number (roll table in the 1976 index); read through the archive.org copy (see
+        the document record). File number read in NARA's margin and confirmed by counting case entries between two numbered
+        cases in the Gross list.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 3182 Danville, Virginia
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1954-chronology-danville-entry
+      pages: 26 Aug 1954 entry
+      note: 'NICAP chronology entry: 6:15 a.m., 10 ft glow, observer''s title.'
+      verification: verified
+    - ref: doc-nicap-1954-ufocat-danville-entry
+      pages: entry 099
+      note: 'NICAP UFOCAT entry 099: 6:15 a.m., 10 ft glow, 2 minutes.'
+      verification: verified
   note: Case file read on the page images (record card and the reports and messages in the file).
 category: aerial
 observed:
   start:
-    as_written: GMT 26/1115Z (card); 26/1115Z, day (teletype)
-    value: '1954-08-26T11:15:00Z'
-    precision: approx_quarter_hour
-    status: known
-    origin: source_text
-    ref: doc-bb-1954-08-26-danville-file-3182
-    pages: p. 1, p. 3
-    verification: verified
-    note: About 0715 local daylight-saving time; the teletype says daylight.
+    as_written: GMT 26/1115Z (card); 26/1115Z, day (teletype); 6:15 a.m. (NICAP)
+    status: conflicting
+    note: 1115Z is about 0715 EDT; NICAP gives 6:15 a.m. No source says whether the two use different clock bases.
+    candidates:
+      - value: '1954-08-26T11:15:00Z'
+        as_written: 26/1115Z, day
+        origin: source_text
+        ref: doc-bb-1954-08-26-danville-file-3182
+        pages: p. 1, p. 3
+        verification: verified
+        note: About 0715 EDT.
+      - value: 1954-08-26T06:15
+        as_written: 6:15 a.m.
+        origin: secondary
+        ref: doc-nicap-1954-chronology-danville-entry
+        pages: 26 Aug 1954 entry
+        verification: verified
+        note: Clock basis not stated; also in doc-nicap-1954-ufocat-danville-entry.
   duration:
     as_written: 2 Minutes
     status: known
@@ -62,7 +79,10 @@ witnesses:
     pages: p. 3
     verification: verified
   kind:
-  - civilian
+    - civilian
+  people:
+    - ref: witness:danville-va-1954-08-26-observer
+      role: witness
 summary: Shortly after sunrise on 26 August 1954 (GMT 1115Z) one man in Danville, Virginia, saw two silver elliptical objects
   with a dome on top, about 8 ft thick and 20 ft long, with an orange glow extending from each end. They hovered to the north-west
   at about 30 degrees elevation, then climbed side by side vertically, getting brighter, and were out of sight in about two
@@ -76,94 +96,94 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-22
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
 details:
-- text: The one observer, a civilian whose occupation is given as engraver and minister, is listed with reliability unknown;
-    the card comments add that winds were low-speed from the west.
-  origin: source_text
-  ref: doc-bb-1954-08-26-danville-file-3182
-  pages: p. 3
-  verification: verified
-- text: 'Items 7-11 of the report: sky clear, visibility 7 miles, no other unusual activity, no physical evidence, no interception
-    action, no air traffic in the area. Prepared by the operations officer, Olmsted Flight Service Center; ''no further info
-    available this center''.'
-  origin: source_text
-  ref: doc-bb-1954-08-26-danville-file-3182
-  pages: p. 4
-  verification: verified
-- text: The teletype (message time 261752Z, reply 261835Z) went to the Director of Intelligence USAF, the Air Technical Intelligence
-    Center, Air Defense Command, MATS, CONAC and Flight Service headquarters; it is stamped as received on 26 August 1954
-    and routed 'ATIA-2, ATIG-2, file'.
-  origin: source_text
-  ref: doc-bb-1954-08-26-danville-file-3182
-  pages: p. 2
-  verification: verified
-- text: 'Record card: ground-visual, source civilian, course ''Vertical'', no photographs; Unknown ticked, UNIDENTIFIED under
-    Other and in the comments box.'
-  origin: source_text
-  ref: doc-bb-1954-08-26-danville-file-3182
-  pages: p. 1
-  verification: verified
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 107, August 1954 list, entry 39
-  verification: verified_ocr
+  - text: The one observer, a civilian whose occupation is given as engraver and minister, is listed with reliability unknown;
+      the card comments add that winds were low-speed from the west.
+    origin: source_text
+    ref: doc-bb-1954-08-26-danville-file-3182
+    pages: p. 3
+    verification: verified
+  - text: 'Items 7-11 of the report: sky clear, visibility 7 miles, no other unusual activity, no physical evidence, no interception
+      action, no air traffic in the area. Prepared by the operations officer, Olmsted Flight Service Center; ''no further
+      info available this center''.'
+    origin: source_text
+    ref: doc-bb-1954-08-26-danville-file-3182
+    pages: p. 4
+    verification: verified
+  - text: The teletype (message time 261752Z, reply 261835Z) went to the Director of Intelligence USAF, the Air Technical
+      Intelligence Center, Air Defense Command, MATS, CONAC and Flight Service headquarters; it is stamped as received on
+      26 August 1954 and routed 'ATIA-2, ATIG-2, file'.
+    origin: source_text
+    ref: doc-bb-1954-08-26-danville-file-3182
+    pages: p. 2
+    verification: verified
+  - text: 'Record card: ground-visual, source civilian, course ''Vertical'', no photographs; Unknown ticked, UNIDENTIFIED
+      under Other and in the comments box.'
+    origin: source_text
+    ref: doc-bb-1954-08-26-danville-file-3182
+    pages: p. 1
+    verification: verified
+  - text: 'Observer column: a named private observer.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 107, August 1954 list, entry 39
+    verification: verified_ocr
 features:
   shape:
-  - term: oval
-    as_written: ELIPTICAL WITH DOME ON TOP
-    detail: 'Teletype: elliptical with dome on top, about 8 ft thick and 2? ft long (one digit unreadable; the card says 8
-      x 20 ft), two objects side by side on a level plane.'
-    origin: source_text
-    ref: doc-bb-1954-08-26-danville-file-3182
-    pages: p. 1, p. 2
-    verification: verified
+    - term: oval
+      as_written: ELIPTICAL WITH DOME ON TOP
+      detail: 'Teletype: elliptical with dome on top, about 8 ft thick and 2? ft long (one digit unreadable; the card says
+        8 x 20 ft), two objects side by side on a level plane.'
+      origin: source_text
+      ref: doc-bb-1954-08-26-danville-file-3182
+      pages: p. 1, p. 2
+      verification: verified
   light:
-  - color: silver
-    as_written: SILVER WITH ORANGE GLOW AT EITHER END
-    detail: Orange glow extended about 1? ft (digit unreadable) at either end; appeared brighter as the objects climbed.
-    origin: source_text
-    ref: doc-bb-1954-08-26-danville-file-3182
-    pages: p. 1, p. 2
-    verification: verified
-  - color: orange
-    behavior: glow
-    as_written: ORANGE GLOW EITHER END
-    origin: source_text
-    ref: doc-bb-1954-08-26-danville-file-3182
-    pages: p. 2
-    verification: verified
+    - color: silver
+      as_written: SILVER WITH ORANGE GLOW AT EITHER END
+      detail: Orange glow extended about 1? ft (digit unreadable) at either end; appeared brighter as the objects climbed.
+      origin: source_text
+      ref: doc-bb-1954-08-26-danville-file-3182
+      pages: p. 1, p. 2
+      verification: verified
+    - color: orange
+      behavior: glow
+      as_written: ORANGE GLOW EITHER END
+      origin: source_text
+      ref: doc-bb-1954-08-26-danville-file-3182
+      pages: p. 2
+      verification: verified
   motion:
-  - term: hovering
-    as_written: OBJECTS HOVERING AT DISCOVERY
-    detail: Two objects noticed hovering to the north-west at about 30 degrees elevation.
-    origin: source_text
-    ref: doc-bb-1954-08-26-danville-file-3182
-    pages: p. 2, p. 3
-    verification: verified
-  - term: ascending
-    as_written: CLIBED SIDE BY SIDE VERTICALLY AT TERIFIC RATE OF SPEED
-    detail: Then climbed side by side vertically at what the teletype calls a terrific rate of speed and went out of sight,
-      in about two minutes.
-    origin: source_text
-    ref: doc-bb-1954-08-26-danville-file-3182
-    pages: p. 1, p. 2, p. 3
-    verification: verified
-  - term: formation
-    as_written: side by side on level plane
-    detail: Two objects side by side.
-    origin: source_text
-    ref: doc-bb-1954-08-26-danville-file-3182
-    pages: p. 2
-    verification: verified
+    - term: hovering
+      as_written: OBJECTS HOVERING AT DISCOVERY
+      detail: Two objects noticed hovering to the north-west at about 30 degrees elevation.
+      origin: source_text
+      ref: doc-bb-1954-08-26-danville-file-3182
+      pages: p. 2, p. 3
+      verification: verified
+    - term: ascending
+      as_written: CLIBED SIDE BY SIDE VERTICALLY AT TERIFIC RATE OF SPEED
+      detail: Then climbed side by side vertically at what the teletype calls a terrific rate of speed and went out of sight,
+        in about two minutes.
+      origin: source_text
+      ref: doc-bb-1954-08-26-danville-file-3182
+      pages: p. 1, p. 2, p. 3
+      verification: verified
+    - term: formation
+      as_written: side by side on level plane
+      detail: Two objects side by side.
+      origin: source_text
+      ref: doc-bb-1954-08-26-danville-file-3182
+      pages: p. 2
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: NO SOUND
-    origin: source_text
-    ref: doc-bb-1954-08-26-danville-file-3182
-    pages: p. 2
-    verification: verified
+    - term: none_reported
+      as_written: NO SOUND
+      origin: source_text
+      ref: doc-bb-1954-08-26-danville-file-3182
+      pages: p. 2
+      verification: verified
   size:
     as_written: 8 feet by 2? feet (teletype); 8 X 20 ft (card)
     value: about 8 ft by 20 ft as reported
