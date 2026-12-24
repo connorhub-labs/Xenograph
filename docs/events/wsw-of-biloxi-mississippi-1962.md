@@ -10,7 +10,7 @@ On the evening of 21 September 1962 the operator of a fishing vessel in the Gulf
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 7 | 2 verified, 2 verified_ocr, 2 located, 1 secondary_only |
+| Documents | 7 | 3 verified_ocr, 2 verified, 1 located, 1 secondary_only |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

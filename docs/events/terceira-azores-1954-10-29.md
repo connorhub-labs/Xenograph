@@ -12,7 +12,7 @@ Reports say what was reported. The Blue Book card is an attributed analysis, not
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 14 | 4 secondary_only, 4 known_unlocated, 3 verified_ocr, 2 located, 1 verified |
+| Documents | 14 | 5 secondary_only, 4 known_unlocated, 3 verified_ocr, 1 verified, 1 located |
 | People | 8 | 3 named (public role or publicly tied to the case), 0 groups, 5 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

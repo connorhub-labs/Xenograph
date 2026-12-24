@@ -10,7 +10,7 @@ At about 0730 local time on 30 April 1955 an Air Force major, alone near Hurst C
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 3 located, 3 secondary_only, 2 verified_ocr, 1 verified |
+| Documents | 9 | 3 verified_ocr, 3 secondary_only, 2 located, 1 verified |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |

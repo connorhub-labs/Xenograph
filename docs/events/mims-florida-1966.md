@@ -12,7 +12,7 @@ At about 0015 on 20 March 1966 one driver stopped on U.S. 1 some 2 to 4 miles no
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 12 | 3 verified_ocr, 3 secondary_only, 2 verified, 2 located, 1 known_unlocated, 1 sought |
+| Documents | 12 | 3 verified, 3 verified_ocr, 3 secondary_only, 1 located, 1 known_unlocated, 1 sought |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

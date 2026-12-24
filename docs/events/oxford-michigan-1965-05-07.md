@@ -12,7 +12,7 @@ On the evening of Friday 7 May 1965, near Oxford, Oakland County, Michigan, a ma
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 10 | 6 located, 2 verified_ocr, 1 verified, 1 secondary_only |
+| Documents | 10 | 5 located, 3 verified_ocr, 1 verified, 1 secondary_only |
 | People | 2 | 0 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |

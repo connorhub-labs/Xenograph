@@ -10,7 +10,7 @@ Reports say what was reported. The Air Force evaluations are attributed analyses
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 2 Project Blue Book, 0 from other documents |
-| Documents | 13 | 3 verified, 3 located, 3 known_unlocated, 2 verified_ocr, 2 secondary_only |
+| Documents | 13 | 3 verified, 3 verified_ocr, 3 known_unlocated, 2 located, 2 secondary_only |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

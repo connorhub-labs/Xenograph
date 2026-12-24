@@ -10,7 +10,7 @@ Reports say what was reported. The Air Force's "unidentified" listing, the recor
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 11 | 4 verified, 3 located, 2 verified_ocr, 1 secondary_only, 1 known_unlocated |
+| Documents | 11 | 4 verified, 3 verified_ocr, 2 located, 1 secondary_only, 1 known_unlocated |
 | People | 3 | 1 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

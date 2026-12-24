@@ -14,7 +14,7 @@ Reports say what was reported. The Air Force's "unidentified" marking, the torna
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 14 | 5 known_unlocated, 3 located, 2 verified, 2 verified_ocr, 1 secondary_only, 1 sought |
+| Documents | 14 | 5 known_unlocated, 3 verified_ocr, 2 verified, 2 located, 1 secondary_only, 1 sought |
 | People | 10 | 0 named (public role or publicly tied to the case), 0 groups, 10 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |

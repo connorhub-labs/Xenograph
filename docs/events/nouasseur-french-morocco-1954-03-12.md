@@ -12,7 +12,7 @@ On 12 March 1954, at 0935Z on the Air Force record card, a first lieutenant of t
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 2 Project Blue Book, 0 from other documents |
-| Documents | 9 | 3 located, 3 verified_ocr, 2 verified, 1 secondary_only |
+| Documents | 9 | 3 verified, 3 verified_ocr, 2 located, 1 secondary_only |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 1 different authors |
 | Links | 0 |  |

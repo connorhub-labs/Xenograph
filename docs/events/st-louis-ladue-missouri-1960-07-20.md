@@ -12,7 +12,7 @@ On the evening of 20 July 1960 a housewife and her husband in Ladue, a suburb of
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 7 | 3 verified_ocr, 2 located, 1 verified, 1 secondary_only |
+| Documents | 7 | 4 verified_ocr, 1 verified, 1 located, 1 secondary_only |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

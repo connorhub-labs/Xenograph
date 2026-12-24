@@ -8,7 +8,7 @@ At 1555 local time on Saturday 17 January 1953 a U.S. citizen living in Guatemal
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 8 | 2 verified, 2 verified_ocr, 2 located, 1 secondary_only, 1 known_unlocated |
+| Documents | 8 | 3 verified_ocr, 2 verified, 1 secondary_only, 1 located, 1 known_unlocated |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

@@ -8,7 +8,7 @@ The sources are thin: one six-page Air Force file (`doc-bb-1953-08-03-amarillo-t
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 8 | 3 verified, 2 verified_ocr, 2 located, 1 secondary_only |
+| Documents | 8 | 3 verified, 3 verified_ocr, 1 located, 1 secondary_only |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
