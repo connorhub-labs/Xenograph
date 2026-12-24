@@ -47,12 +47,19 @@ observed:
     verification: verified
 location:
   as_written: Edmonton, Alberta, Canada (card); 69 23N 113 48W (message)
-  status: known
-  origin: source_text
-  ref: doc-bb-1959-06-18-edmonton-file-6400
-  note: The record card and the case listing give Edmonton. The radio message (p. 3) gives position 69 23N 113 48W, a DEW
-    Line area far to the north, and says the two observers had an Edmonton address. The two places are not reconciled in the
-    file.
+  status: conflicting
+  candidates:
+    - value: Edmonton, Alberta, Canada
+      origin: source_text
+      ref: doc-bb-1959-06-18-edmonton-file-6400
+      pages: p. 1
+      verification: verified
+    - value: 69 23N 113 48W
+      origin: source_text
+      ref: doc-bb-1959-06-18-edmonton-file-6400
+      pages: p. 3
+      verification: verified
+  note: The record card and the case listing give Edmonton. The radio message (p. 3) gives position 69 23N 113 48W, a DEW Line area far to the north, and says the two observers had an Edmonton address. The file does not reconcile the two places. See cf-edmonton-1959-location.
 witnesses:
   count:
     value: 2
