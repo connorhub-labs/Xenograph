@@ -1,25 +1,415 @@
 id: evt-air-defense-alert-1950-12-06
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Northeastern U.S. air-defense alert, 6 December 1950
 category: other
 period:
-  start:
-    as_written: 6 December 1950
-    value: '1950-12-06'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
-    verification: secondary_only
-description: About 40 unidentified tracks at 32,000 ft over the northeastern United States around 10:30 ET, reported to the
-  White House, CIA and JCS; they faded after about 35 minutes and interceptors identified a U.S. flight from Otis AFB. Not
-  compiled; read through a fetch summary of a USAF release.
+  start: '1950-12-06'
+  end: '1950-12-06'
+  note: One morning; the timeline runs to the 1950 press and FBI items and to retellings (1956-2026).
+description: On the morning of 6 December 1950, at about 10:30 ET, an Air Defense Command controller told the Air Force Command
+  Post that about 40 unidentified planes were approaching the northeastern United States, tracked at 32,000 ft near Limestone,
+  Maine, on a course near 200 degrees. The White House, CIA and Joint Chiefs were told within minutes, fighters were sent,
+  and the tracks faded after about 35 minutes. A U.S. flight from Otis AFB and a C-47 flight are named as identified. Later
+  retellings give geese, an Arctic atmospheric disturbance or a single C-47 from Goose Bay; Bruce Maccabee offers as speculation
+  that it was a flight of unidentified objects, and Kevin Randle holds it has no bearing on the Del Rio account. Compiled
+  from secondary and fetch-summary sources; the Air Force release and the Winkle memo were not read on page images.
 referenced_by:
   - doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
   - doc-thinkaboutit-2015-del-rio-crash
-members: {}
+members:
+  reports:
+    - rpt-1950-12-06-northeast-radar-alert
+  documents:
+    - doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+    - doc-nicap-ridge-1950-national-alert
+    - doc-nicap-todd-1950-alert-group-one
+    - doc-maccabee-1999-nicap-rina4-text
+    - doc-thinkaboutit-2026-limestone-maine-radar-alert
+    - doc-winkle-1950-12-06-memo
+    - doc-acheson-1969-present-at-the-creation
+    - doc-isaacson-thomas-1986-the-wise-men
+    - doc-truman-1956-memoirs-vol2-radar-report
+    - doc-truman-library-1950-12-truman-attlee-notes
+    - doc-ins-1950-12-06-c47-goose-bay
+    - doc-nyt-1950-12-07-alaska-alert
+    - doc-wapo-1950-12-10-emergency-declaration
+    - doc-fbi-1950-12-08-teletype-cic-high-alert
+    - doc-fbi-1950-12-05-memo-oak-ridge-ufo-detection
+    - doc-randle-2014-04-10-ebd-washington-alert
+    - doc-muj-1999-08-symposium-report-maccabee
+    - doc-maccabee-1999-mystery-december-6-1950
+    - doc-mj12-1952-11-18-eisenhower-briefing
+  analyses:
+    - ana-lovett-1950-geese
+    - ana-truman-1956-arctic-atmosphere
+    - ana-usaf-1950-c47-identification
+    - ana-maccabee-1999-saucer-flight-hypothesis
+    - ana-randle-2014-alert-no-ufo-relevance
+  people:
+    - person:harry-truman
+    - person:bruce-maccabee
+    - person:kevin-randle
+    - person:fran-ridge
+    - person:robert-todd
+    - person:todd-zechel
+    - person:don-berliner
+    - person:brad-sparks
 record_meta:
   created: '2026-12-11'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+region: Northeastern United States (radar near Limestone, Maine)
+write_up: docs/events/air-defense-alert-1950-12-06.md
+case_types:
+  - radar_visual
+  - government_release
+duration:
+  as_written: tracks faded after about 35 minutes
+  approx_minutes: 35
+  source: doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+  note: The compilation says about half an hour and radar contact ended about 11:04; Maccabee/NICAP speak of an hour of emergency
+    (cf-alert-duration).
+witnesses_summary:
+  - role: military
+    note: Radar operators and an Air Defense Command controller; no number or names given.
+    source: rpt-1950-12-06-northeast-radar-alert
+objects_summary:
+  text: About 40 radar tracks at 32,000 ft on a course near 200 degrees; no visual observation reported; tracks faded after
+    about 35 minutes.
+  source: rpt-1950-12-06-northeast-radar-alert
+explanation_families:
+  - id: friendly_flight
+    label: Identified as a friendly flight (C-47 or Otis flight)
+  - id: atmosphere_or_geese
+    label: Atmospheric disturbance or geese
+  - id: possible_saucer_flight
+    label: A flight of unidentified objects (speculation)
+  - id: not_ufo_related
+    label: A real alert with no bearing on later saucer accounts
+timeline:
+  - when: 5 Dec 1950
+    start: '1950-12-05'
+    what: FBI memo on an unidentified detection at Oak Ridge, Kentucky, the day before the alert (Zechel suggested 5 December
+      for the alert; not confirmed).
+    records: []
+    sources:
+      - ref: doc-fbi-1950-12-05-memo-oak-ridge-ufo-detection
+        strength: located
+  - when: 6 Dec 1950
+    start: '1950-12-06'
+    what: 'An INS report quotes an Air Force spokesman: a single C-47 from Goose Bay was identified off Maine; Washington
+      civil defense alerted. Truman discusses the reports with Attlee (Truman-Attlee talks).'
+    records:
+      - ana-usaf-1950-c47-identification
+    sources:
+      - ref: doc-ins-1950-12-06-c47-goose-bay
+        strength: located
+      - ref: doc-truman-library-1950-12-truman-attlee-notes
+        strength: located
+  - when: 6 Dec 1950, about 10:30
+    start: 1950-12-06T10:30-05:00
+    what: An Air Defense Command controller tells the Air Force Command Post that about 40 unidentified planes are approaching
+      the northeast and are not believed friendly.
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    sources:
+      - ref: doc-nicap-ridge-1950-national-alert
+        strength: secondary_only
+      - ref: doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+        strength: secondary_only
+  - when: 6 Dec 1950, 10:31
+    start: 1950-12-06T10:31-05:00
+    what: The White House is told within minutes; CIA, Joint Chiefs and others within about 20 minutes; fighters are sent.
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    sources:
+      - ref: doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+        strength: secondary_only
+      - ref: doc-thinkaboutit-2026-limestone-maine-radar-alert
+        strength: secondary_only
+  - when: 6 Dec 1950, by 10:40
+    start: 1950-12-06T10:40-05:00
+    what: Radar near Limestone, Maine, shows about 40 planes at 32,000 ft on a course near 200 degrees (Winkle memo, as quoted).
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    sources:
+      - ref: doc-maccabee-1999-nicap-rina4-text
+        strength: secondary_only
+      - ref: doc-winkle-1950-12-06-memo
+        strength: located
+  - when: 6 Dec 1950, about 11:04
+    start: 1950-12-06T11:04-05:00
+    what: The tracks fade; interceptors identify one U.S. flight from Otis AFB and a C-47 flight remains.
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    sources:
+      - ref: doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+        strength: secondary_only
+      - ref: doc-thinkaboutit-2026-limestone-maine-radar-alert
+        strength: secondary_only
+  - when: 7 Dec 1950
+    start: '1950-12-07'
+    what: 'New York Times (Anchorage dateline): Alaska military alerted; the Air Force calls it precautionary.'
+    records: []
+    sources:
+      - ref: doc-nyt-1950-12-07-alaska-alert
+        strength: located
+  - when: 8 Dec 1950
+    start: '1950-12-08'
+    what: 'FBI teletype: Army counter-intelligence at Richmond on a high alert for flying saucer information; whether related
+      is Maccabee''s question.'
+    records: []
+    sources:
+      - ref: doc-fbi-1950-12-08-teletype-cic-high-alert
+        strength: located
+  - when: 10 Dec 1950
+    start: '1950-12-10'
+    what: 'Washington Post: Truman considering a national emergency declaration (context).'
+    records: []
+    sources:
+      - ref: doc-wapo-1950-12-10-emergency-declaration
+        strength: located
+  - when: '1956'
+    start: '1956'
+    what: Truman's Memoirs vol. 2 recall an Arctic atmospheric disturbance as the cause.
+    records:
+      - ana-truman-1956-arctic-atmosphere
+    sources:
+      - ref: doc-truman-1956-memoirs-vol2-radar-report
+        strength: secondary_only
+  - when: '1969'
+    start: '1969'
+    what: Acheson's Present at the Creation recalls formations on radar and Lovett's later "geese".
+    records:
+      - ana-lovett-1950-geese
+    sources:
+      - ref: doc-acheson-1969-present-at-the-creation
+        strength: secondary_only
+  - when: '1986'
+    start: '1986'
+    what: The Wise Men retells the scare, with objects over Alaska.
+    records:
+      - ana-lovett-1950-geese
+    sources:
+      - ref: doc-isaacson-thomas-1986-the-wise-men
+        strength: secondary_only
+  - when: '1987'
+    start: '1987'
+    what: Winkle memo found by Don Berliner in RG 330 and released (per Maccabee).
+    records: []
+    sources:
+      - ref: doc-winkle-1950-12-06-memo
+        strength: located
+  - when: Jul 1999
+    start: 1999-07
+    what: Maccabee presents "Immediate Saucer Alert!" at the MUFON symposium.
+    records:
+      - ana-maccabee-1999-saucer-flight-hypothesis
+    sources:
+      - ref: doc-maccabee-1999-nicap-rina4-text
+        strength: secondary_only
+      - ref: doc-muj-1999-08-symposium-report-maccabee
+        strength: verified_ocr_or_transcription
+  - when: 10 Apr 2014
+    start: '2014-04-10'
+    what: Randle writes that the alert was real and unrelated to the Del Rio account.
+    records:
+      - ana-randle-2014-alert-no-ufo-relevance
+    sources:
+      - ref: doc-randle-2014-04-10-ebd-washington-alert
+        strength: verified_primary
+  - when: 3 Mar 2021
+    start: '2021-03-03'
+    what: The Black Vault posts a five-page USAF release on the alert.
+    records: []
+    sources:
+      - ref: doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+        strength: located
+  - when: 9 Oct 2026
+    start: '2026-10-09'
+    what: ThinkAboutIt Docs compiles the sources.
+    records: []
+    sources:
+      - ref: doc-thinkaboutit-2026-limestone-maine-radar-alert
+        strength: secondary_only
+conflicts:
+  - id: cf-alert-explanation
+    record: rpt-1950-12-06-northeast-radar-alert
+    field: explanation
+    description: What the tracks were, as the sources give it.
+    status: open
+    candidates:
+      - value: Geese (Lovett via Acheson)
+        refs:
+          - doc-acheson-1969-present-at-the-creation
+          - doc-isaacson-thomas-1986-the-wise-men
+      - value: An unusual Arctic atmospheric disturbance / erroneous atmospheric reading (Truman)
+        refs:
+          - doc-truman-1956-memoirs-vol2-radar-report
+          - doc-truman-library-1950-12-truman-attlee-notes
+      - value: A single C-47 from Goose Bay (INS spokesman)
+        refs:
+          - doc-ins-1950-12-06-c47-goose-bay
+      - value: A U.S. flight from Otis AFB and a C-47 flight (Air Force release); a radar malfunction raised only as a question
+        refs:
+          - doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+      - value: Unexplained in the sources the compiler reviewed
+        refs:
+          - doc-thinkaboutit-2026-limestone-maine-radar-alert
+    next_step: 'Lean: none picked; the retellings are decades later and disagree. Next: the Winkle memo, Air Defense Command
+      logs and the INS text.'
+  - id: cf-alert-location
+    record: rpt-1950-12-06-northeast-radar-alert
+    field: location
+    description: Where the tracks were detected.
+    status: open
+    candidates:
+      - value: Radar near Limestone, Maine; approaching the northeast US
+        refs:
+          - doc-nicap-ridge-1950-national-alert
+          - doc-maccabee-1999-nicap-rina4-text
+      - value: Off the northeast coast (Truman-Attlee notes)
+        refs:
+          - doc-truman-library-1950-12-truman-attlee-notes
+      - value: Over Alaska, about 3,000 miles away; Alaska alert
+        refs:
+          - doc-isaacson-thomas-1986-the-wise-men
+          - doc-nyt-1950-12-07-alaska-alert
+          - doc-randle-2014-04-10-ebd-washington-alert
+      - value: Canadian early-warning radar, heading southeast toward Washington (Acheson)
+        refs:
+          - doc-acheson-1969-present-at-the-creation
+    next_step: 'Lean: Maine and Alaska may be two incidents or one retold. Next: the NYT 7 Dec text and Air Defense Command
+      logs.'
+  - id: cf-alert-duration
+    record: rpt-1950-12-06-northeast-radar-alert
+    field: duration
+    description: How long the tracks lasted.
+    status: open
+    candidates:
+      - value: About 35 minutes (faded about 11:04)
+        refs:
+          - doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+          - doc-maccabee-1999-nicap-rina4-text
+          - doc-thinkaboutit-2026-limestone-maine-radar-alert
+      - value: About half an hour
+        refs:
+          - doc-thinkaboutit-2026-limestone-maine-radar-alert
+      - value: About an hour before the report of an error (Truman, as recalled)
+        refs:
+          - doc-truman-1956-memoirs-vol2-radar-report
+    next_step: 'Lean: roughly half an hour of tracks; the hour may count the whole emergency. Next: the Winkle memo.'
+  - id: cf-alert-date-chain
+    record: rpt-1950-12-06-northeast-radar-alert
+    field: date
+    description: Which day the alert and the saucer-related alert belong to.
+    status: open
+    candidates:
+      - value: 6 December 1950
+        refs:
+          - doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+          - doc-nicap-ridge-1950-national-alert
+          - doc-maccabee-1999-nicap-rina4-text
+      - value: 7 December (Zechel reconstruction, per Maccabee); 5 December also suggested by Zechel
+        refs:
+          - doc-maccabee-1999-nicap-rina4-text
+          - doc-randle-2014-04-10-ebd-washington-alert
+    next_step: 'Lean: 6 December in every document-based source. Next: the Todd file scans.'
+open_questions:
+  - id: oq-alert-winkle-memo
+    question: Does the Black Vault PDF carry the Winkle memo text, and what does RG 330 hold?
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    next_sources:
+      - doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+      - doc-winkle-1950-12-06-memo
+      - doc-nicap-todd-1950-alert-group-one
+  - id: oq-alert-press
+    question: What did the INS, New York Times (7 Dec), Washington Post (10 Dec), Bangor Daily News and Washington Evening
+      Star print?
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    next_sources:
+      - doc-ins-1950-12-06-c47-goose-bay
+      - doc-nyt-1950-12-07-alaska-alert
+      - doc-wapo-1950-12-10-emergency-declaration
+  - id: oq-alert-sites
+    question: Which radar sites first reported, and are the Maine and Alaska alerts one incident or two?
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    next_sources:
+      - doc-nicap-ridge-1950-national-alert
+      - doc-maccabee-1999-nicap-rina4-text
+  - id: oq-alert-cic
+    question: What caused the 8 December Army counter-intelligence high alert, and is it related to the 6 December alert?
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    next_sources:
+      - doc-fbi-1950-12-08-teletype-cic-high-alert
+  - id: oq-alert-delrio
+    question: Does anything in the alert files bear on the Del Rio account, as Maccabee suggests and Randle denies?
+    records:
+      - ana-maccabee-1999-saucer-flight-hypothesis
+      - ana-randle-2014-alert-no-ufo-relevance
+    next_sources:
+      - doc-maccabee-1999-mystery-december-6-1950
+  - id: oq-alert-logs
+    question: Do Air Defense Command logs or Truman Library minutes survive for 6 December?
+    records:
+      - rpt-1950-12-06-northeast-radar-alert
+    next_sources:
+      - doc-truman-library-1950-12-truman-attlee-notes
+claims_ledger:
+  - claim: About 40 planes at 32,000 ft approached the northeastern US.
+    status_as_written: Stated in the Air Force release (as summarised) and in the memo as quoted by NICAP and Maccabee.
+    independent_sources: 'One chain: the memo, passed on by NICAP, Maccabee and the compilation.'
+    refs:
+      - doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+      - doc-nicap-ridge-1950-national-alert
+      - doc-maccabee-1999-nicap-rina4-text
+  - claim: The White House was told within minutes.
+    status_as_written: 'Release (summary): within minutes; 10:31 per the compilation.'
+    refs:
+      - doc-usaf-afd-110719-004-air-defense-alert-1950-12-06
+      - doc-thinkaboutit-2026-limestone-maine-radar-alert
+  - claim: The tracks were geese.
+    status_as_written: Acheson recalls Lovett saying so (1969); retold in 1986.
+    refs:
+      - doc-acheson-1969-present-at-the-creation
+      - doc-isaacson-thomas-1986-the-wise-men
+  - claim: The cause was an Arctic atmospheric disturbance.
+    status_as_written: Truman's memoir (1956); the library notes speak of an erroneous reading.
+    refs:
+      - doc-truman-1956-memoirs-vol2-radar-report
+      - doc-truman-library-1950-12-truman-attlee-notes
+  - claim: The tracks were a flight of unidentified objects linked to Del Rio and Fort Myers.
+    status_as_written: Maccabee offers it as speculation; Randle says the alert has no relevance to Del Rio.
+    refs:
+      - doc-maccabee-1999-nicap-rina4-text
+      - doc-randle-2014-04-10-ebd-washington-alert
+narrative_drift:
+  - topic: What the tracks were
+    earliest: A single C-47 from Goose Bay (INS spokesman, 6 Dec 1950); one U.S. flight from Otis AFB (release)
+    later: Arctic atmospheric disturbance (Truman 1956); geese (Acheson 1969, Wise Men 1986); a saucer flight, as speculation
+      (Maccabee 1999); unexplained in the sources reviewed (2026 compilation)
+    refs:
+      - doc-ins-1950-12-06-c47-goose-bay
+      - doc-truman-1956-memoirs-vol2-radar-report
+      - doc-acheson-1969-present-at-the-creation
+      - doc-maccabee-1999-nicap-rina4-text
+      - doc-thinkaboutit-2026-limestone-maine-radar-alert
+  - topic: Where
+    earliest: Near Limestone, Maine; northeast coast (1950 memo, notes)
+    later: Canadian radar heading for Washington (1969); objects over Alaska 3,000 miles away (1986)
+    refs:
+      - doc-nicap-ridge-1950-national-alert
+      - doc-acheson-1969-present-at-the-creation
+      - doc-isaacson-thomas-1986-the-wise-men
+  - topic: Link to saucer accounts
+    earliest: None in the 1950 items seen; FBI high alert on 8 Dec
+    later: Possible link to Del Rio and Fort Myers (Maccabee 1999); date moved to fit the alert (Randle 2014)
+    refs:
+      - doc-maccabee-1999-nicap-rina4-text
+      - doc-randle-2014-04-10-ebd-washington-alert
