@@ -1,0 +1,157 @@
+id: evt-hayward-california-1953-09-22
+record_type: event
+event_kind: encounter
+record_status: complete
+title: 'Hayward, California, 22 September 1953: a yellow triangular object seen through a telescope, evaluated Unidentified'
+category: uap
+region: Hayward, California (San Francisco Bay area)
+description: 'At 11:45 on 22 September 1953 a civilian woman about one mile south of the centre of Hayward watched, through
+  a low-power telescope and for 5-8 minutes, a yellow triangular object that came slowly from the direction of Oakland, was
+  erratic on approach, climbed near-vertically and disappeared at high speed. The Blue Book file holds the record card, a
+  Hamilton AFB flight service teletype, a check of local planes and balloons by the 566th Air Defense Group, and a Military
+  Air Transport Service report. Blue Book evaluated the case Unidentified. The sources are thin: only the Air Force file is
+  known.'
+period:
+  start: '1953-09-22'
+  end: '1953-09-22'
+write_up: docs/events/hayward-california-1953-09-22.md
+case_types:
+  - government_release
+duration:
+  as_written: 5-8 min
+  source: bluebook-1953-09-22-hayward-california
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A woman; her name is blacked out on the file copy and is not recorded here.
+    source: bluebook-1953-09-22-hayward-california
+objects_summary:
+  text: One yellow triangular object, thin compared with its width, with no visible exhaust and no sound, seen through a low-power
+    telescope; slow and erratic on approach, then a near-vertical climb and departure at high speed.
+  source: bluebook-1953-09-22-hayward-california
+explanation_families:
+  - id: unidentified_after_review
+    label: Evaluated Unidentified by the Air Force
+  - id: no_conclusion_possible
+    label: No conclusion possible from the report
+members:
+  reports:
+    - bluebook-1953-09-22-hayward-california
+  documents:
+    - doc-bb-1953-09-22-hayward-file-2718
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-19
+    - doc-stratocat-1953-balloon-launches
+    - doc-stratocat-1953-09-22-edwards-moby-dick
+    - doc-sparks-2003-bluebook-unknowns-catalog
+    - doc-cdnc-1953-09-hayward-newspaper-search
+  analyses:
+    - ana-bluebook-1953-09-22-hayward-california-af-evaluation
+    - ana-mats-1953-09-24-hayward-no-valid-conclusion
+timeline:
+  - when: Undated
+    start: "1953"
+    what: Blue Book lists the case as Unidentified in its case listing and on the record card.
+    records:
+      - ana-bluebook-1953-09-22-hayward-california-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 22 September 1953, 17:05 (time zone unchecked)
+    start: "1953-09"
+    what: 'Context only: a Stratocat page records a Moby Dick balloon launch from Edwards AFB, California, that day; the page
+      does not mention Hayward.'
+    sources:
+      - ref: doc-stratocat-1953-09-22-edwards-moby-dick
+        strength: secondary_only
+  - when: 22 September 1953, 11:45 P
+    start: 1953-09-22T11:45-08:00
+    what: The woman watches the object for 5-8 minutes; the file does not define "P", and the card gives 22/1945Z.
+    records:
+      - bluebook-1953-09-22-hayward-california
+    sources:
+      - ref: doc-bb-1953-09-22-hayward-file-2718
+        strength: verified_primary
+  - when: 24 September 1953
+    start: '1953-09-24'
+    what: The preparing officer of the MATS flight service report IR-470-53 writes that lack of investigative capability prevents
+      any valid conclusion.
+    records:
+      - ana-mats-1953-09-24-hayward-no-valid-conclusion
+    sources:
+      - ref: doc-bb-1953-09-22-hayward-file-2718
+        strength: verified_primary
+  - when: 28 September 1953
+    start: '1953-09-28'
+    what: ATIC asks Hamilton AFB to report planes in the area and any phenomenon that could have caused the sighting.
+    records:
+      - bluebook-1953-09-22-hayward-california
+    sources:
+      - ref: doc-bb-1953-09-22-hayward-file-2718
+        strength: verified_primary
+  - when: 2 October 1953
+    start: '1953-10-02'
+    what: 'The 566th Air Defense Group replies: three Navy fighters in the Bay area, none near; no Moby Dick balloons known
+      in the area; no inversion or known phenomenon; no information on civil planes.'
+    records:
+      - bluebook-1953-09-22-hayward-california
+    sources:
+      - ref: doc-bb-1953-09-22-hayward-file-2718
+        strength: verified_primary
+conflicts:
+  - id: cf-hayward-1953-balloon-reasons
+    record: bluebook-1953-09-22-hayward-california
+    field: assessment
+    status: open
+    description: The record card reasons say no balloons were in the area, yet also say the manoeuvres were similar to a balloon's
+      and mention a possible Moby Dick balloon (partly legible). The 566th reply says no Moby Dick balloons were known in
+      the area.
+    candidates:
+      - value: 'Card reasons: no known military planes or balloons in the area'
+        refs:
+          - doc-bb-1953-09-22-hayward-file-2718
+      - value: 'Card reasons: manoeuvres similar to a balloon, possible Moby Dick (partly legible)'
+        refs:
+          - doc-bb-1953-09-22-hayward-file-2718
+    related_analyses:
+      - ana-bluebook-1953-09-22-hayward-california-af-evaluation
+    next_step: '"Lean: the card is a faint copy and the full sentence cannot be read. Next: find a clearer copy of file 2718
+      and the Sparks catalogue entry, if any."'
+open_questions:
+  - id: oq-hayward-1953-press
+    question: Did any Bay Area newspaper of 22-24 September 1953 mention the sighting?
+    records:
+      - bluebook-1953-09-22-hayward-california
+  - id: oq-hayward-1953-card
+    question: What does the balloon sentence on the record card fully read?
+    records:
+      - bluebook-1953-09-22-hayward-california
+  - id: oq-hayward-1953-sparks
+    question: Does the Sparks catalogue of Blue Book unknowns have an entry for this case, and what does it say?
+    records:
+      - bluebook-1953-09-22-hayward-california
+  - id: oq-hayward-1953-tz
+    question: What time zone does "P" in 1145P stand for, and was the 17:05 Edwards launch in the same zone?
+    records:
+      - bluebook-1953-09-22-hayward-california
+claims_ledger:
+  - claim: The object was a yellow triangle, thin compared with its width, with an erratic approach and a near-vertical climb.
+    status_as_written: One woman's report as relayed by the flight service; her reliability could not be rated.
+    refs:
+      - doc-bb-1953-09-22-hayward-file-2718
+  - claim: No known military planes or balloons were in the area.
+    status_as_written: The 566th Air Defense Group reply of 2 October and the record card reasons; the card also notes balloon-like
+      manoeuvres.
+    refs:
+      - doc-bb-1953-09-22-hayward-file-2718
+narrative_drift:
+  - topic: Accounts of the sighting
+    earliest: 'Flight service teletype, September 1953: yellow triangular object, 5-8 minutes, near-vertical climb'
+    later: No later retelling found; the Blue Book listing gives only place, date and evaluation
+    refs:
+      - doc-bb-1953-09-22-hayward-file-2718
+      - doc-usaf-bb-case-listing-1947-1958
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
