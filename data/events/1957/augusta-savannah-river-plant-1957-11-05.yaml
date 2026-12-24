@@ -1,21 +1,159 @@
 id: evt-augusta-savannah-river-plant-1957-11-05
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Red light over the Savannah River Plant near Augusta, November 1957'
+record_status: in_progress
+title: Red light over the Savannah River Plant near Augusta, November 1957
 category: uap
 period:
-  start:
-    as_written: 'November 1957 (clipping dated by hand 11-6-57)'
-    value: '1957-11'
-    precision: month
-    status: known
-    origin: press
-    ref: doc-beaumontenterprise-2026-09-15-texas-ufo-files
-description: 'Several people reported a red ball or red light over the atomic plant near Augusta, Georgia, with an unofficial report of radar detection at Aiken, South Carolina. From a clipping in an FBI file, reproduced in a 2026 newspaper. Not compiled yet: these details come only from the records that mention it.'
+  start: '1957-11-05'
+  end: '1957-11-05'
+  note: Day from a web catalog (secondary); the clipping is hand-dated 11-6-57, a publication date.
+description: 'Several people reportedly saw a red ball or red light over the Atomic Energy Commission''s Savannah River Plant
+  near Augusta, Georgia, about 5 November 1957, during the November 1957 wave. An unofficial report said Air Force personnel
+  at Aiken, South Carolina, saw it on radar and issued an alert. The record is thin: it rests on a 1957 press clipping (paper
+  not identified) reproduced in a 2026 newspaper, a 2026 blog summary, and a web catalog citing a NICAP newsletter. No witness
+  is named, no original 1957 article or official statement was read, and no skeptic treatment was found. Project Blue Book
+  lists a 5 November 1957 case at Aiken evaluated "Astro (VENUS)"; whether it is this event is not established.'
 referenced_by:
   - doc-beaumontenterprise-2026-09-15-texas-ufo-files
-members: {}
+members:
+  reports:
+    - rpt-1957-11-05-savannah-river-plant-red-light
+    - bluebook-1957-11-05-aiken-south-carolina
+  documents:
+    - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+    - doc-uapfiles-2026-06-10-levelland-1957-fbi-documents
+    - doc-oocities-nuclear-site-ufo-catalog-doc6
+    - doc-nicap-ufo-investigator-1958-01-v1n3
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-29
+  analyses:
+    - ana-bluebook-1957-11-05-aiken-south-carolina-af-evaluation
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+region: Savannah River Plant (AEC), near Augusta, Georgia, and Aiken, South Carolina
+write_up: docs/events/augusta-savannah-river-plant-1957-11-05.md
+witnesses_summary:
+  - role: unknown
+    note: '"Several people"; none named.'
+    source: rpt-1957-11-05-savannah-river-plant-red-light
+objects_summary:
+  text: A red ball or red light hovering over the plant; an unofficial radar report at Aiken.
+  source: rpt-1957-11-05-savannah-river-plant-red-light
+timeline:
+  - when: 5 November 1957 (listing)
+    start: '1957-11-05'
+    what: Blue Book's case listing has an Aiken, South Carolina, entry for this date (file 5134), evaluated "Astro (VENUS)".
+      Index only; whether it is the same event is not established.
+    records:
+      - bluebook-1957-11-05-aiken-south-carolina
+      - ana-bluebook-1957-11-05-aiken-south-carolina-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 5 November 1957, 18:10 (catalog)
+    start: 1957-11-05T18:10-05:00
+    what: A red glowing ball is reported hovering over the AEC plant; a catalog entry adds an alert, radar and a possible
+      scramble. Date and time come only from the catalog.
+    records:
+      - rpt-1957-11-05-savannah-river-plant-red-light
+    sources:
+      - ref: doc-oocities-nuclear-site-ufo-catalog-doc6
+        strength: secondary_only
+  - when: 6 November 1957 (hand date on clipping)
+    start: '1957-11-06'
+    what: A press clipping hand-dated 11-6-57 in an FBI file lists the Savannah River Plant report with others of the wave.
+    sources:
+      - ref: doc-beaumontenterprise-2026-09-15-texas-ufo-files
+        strength: secondary_only
+  - when: about January 1958
+    start: 1958-01
+    what: NICAP's The UFO Investigator, Vol. 1 No. 3, is the source the catalog cites; not read.
+    sources:
+      - ref: doc-nicap-ufo-investigator-1958-01-v1n3
+        strength: located
+  - when: 10 June 2026
+    start: '2026-06-10'
+    what: A blog post summarizes FBI clippings of 6 to 8 November 1957, including the red ball and the unofficial radar report.
+    sources:
+      - ref: doc-uapfiles-2026-06-10-levelland-1957-fbi-documents
+        strength: secondary_only
+  - when: 15 September 2026
+    start: '2026-09-15'
+    what: A newspaper reproduces the clipping on page A5.
+    sources:
+      - ref: doc-beaumontenterprise-2026-09-15-texas-ufo-files
+        strength: secondary_only
+conflicts:
+  - id: cf-augusta-place
+    record: rpt-1957-11-05-savannah-river-plant-red-light
+    field: location
+    description: 'The place is named three ways: "near Augusta, Georgia" (clipping), "Savannah R., SC" (catalog) and Aiken,
+      South Carolina (Blue Book listing, and the radar report). They may describe one site and one nearby base, or two events.'
+    status: open
+    candidates:
+      - value: near Augusta, Georgia (clipping and blog)
+        refs:
+          - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+          - doc-uapfiles-2026-06-10-levelland-1957-fbi-documents
+      - value: Savannah R., SC (catalog)
+        refs:
+          - doc-oocities-nuclear-site-ufo-catalog-doc6
+      - value: Aiken, South Carolina (Blue Book listing)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+    next_step: 'Lean: treat as one area until a source separates them. Next: open Blue Book file 5134 and the Investigator
+      issue.'
+open_questions:
+  - id: oq-augusta-bb-match
+    question: Is the Blue Book Aiken entry (file 5134, "Astro (VENUS)") the same event? Only place and date agree and the
+      listing has no description.
+    records:
+      - bluebook-1957-11-05-aiken-south-carolina
+      - ana-bluebook-1957-11-05-aiken-south-carolina-af-evaluation
+  - id: oq-augusta-clipping-paper
+    question: Which paper or wire service carried the clipping, and what does the full text say?
+    records: []
+  - id: oq-augusta-investigator
+    question: What does NICAP's The UFO Investigator say, and where does the time 18:10 come from?
+    records:
+      - rpt-1957-11-05-savannah-river-plant-red-light
+  - id: oq-augusta-radar
+    question: Did the Air Force or the AEC say anything about the radar report or an alert?
+    records: []
+  - id: oq-augusta-place
+    question: Are Augusta, the Savannah River Plant and Aiken one place or two?
+    records:
+      - rpt-1957-11-05-savannah-river-plant-red-light
+claims_ledger:
+  - claim: Several people reported a red ball or red light over the AEC plant.
+    status_as_written: Press clipping reproduced in 2026 and a blog summary; no first-hand account
+    refs:
+      - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+      - doc-uapfiles-2026-06-10-levelland-1957-fbi-documents
+  - claim: Air Force personnel at Aiken saw it on radar and issued an alert.
+    status_as_written: Called an "unofficial report" in the sources; no official statement found
+    refs:
+      - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+      - doc-uapfiles-2026-06-10-levelland-1957-fbi-documents
+  - claim: There was a possible scramble.
+    status_as_written: Catalog entry only
+    refs:
+      - doc-oocities-nuclear-site-ufo-catalog-doc6
+narrative_drift:
+  - topic: Radar report
+    earliest: Unofficial report of radar detection and an alert at Aiken (1957 clipping)
+    later: Catalog adds "possible scramble" (undated web page); 2026 blog repeats the unofficial report
+    refs:
+      - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+      - doc-oocities-nuclear-site-ufo-catalog-doc6
+      - doc-uapfiles-2026-06-10-levelland-1957-fbi-documents
+  - topic: Time and place
+    earliest: 'Clipping: near Augusta, Georgia, no time'
+    later: 'Catalog: 18:10, "Savannah R., SC"'
+    refs:
+      - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+      - doc-oocities-nuclear-site-ufo-catalog-doc6
