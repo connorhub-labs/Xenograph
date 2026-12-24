@@ -1,21 +1,100 @@
 id: evt-meridian-mississippi-blimp-like-object-1973-10
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Meridian, Mississippi, blimp-like object seen by a newspaper reporter, October 1973
 category: uap
 period:
-  start:
-    as_written: (reported in an AP item of 16 October 1973; day not clear from the item)
-    value: 1973-10
-    precision: month
-    status: known
-    origin: press
-    ref: doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
-description: 'An AP item printed on 16 October 1973 says a sports reporter for the Meridian Star stopped his car on seeing what looked like a red airplane warning light and watched a blimp-like object with bright, oscillating lights that grew larger and stopped about 600 feet away, hovered, reversed direction and disappeared rapidly to the west; he set up camera equipment but it did not return. The item gives no day. Not compiled yet: a single press item.'
+  start: '1973-10'
+  end: '1973-10-16'
+  note: Month only is supported; the AP item printed on 16 October 1973 gives no day, so the end is the print date.
+description: 'An AP item printed on 16 October 1973 says a newspaper sports reporter at Meridian, Mississippi, stopped his
+  car on seeing what looked like a red airplane warning light and watched a blimp-like object with bright, oscillating lights
+  that grew larger, stopped about 600 feet away, hovered, reversed direction and disappeared rapidly to the west; he set up
+  camera equipment but it did not return. The item gives no day, name or newspaper (an earlier stub text said the Meridian
+  Star; the page read does not print that). Sources are thin: one wire item, no local original, no official file and no research-side
+  listing found.'
 referenced_by:
   - doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
-members: {}
+members:
+  reports:
+    - rpt-1973-10-meridian-mississippi-blimp-like-object
+  documents:
+    - doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
+    - doc-ufo-investigator-1973-10-cufos-issue
+    - doc-meridian-star-1973-10-reporter-sighting-lead
+  people:
+    - witness:meridian-1973-10-sports-reporter
 record_meta:
   created: '2026-12-16'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-24'
+region: Meridian, Lauderdale County, Mississippi, USA
+case_types:
+  - lights
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A newspaper sports reporter; unnamed in the item.
+    source: doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
+objects_summary:
+  text: A blimp-like object with bright, oscillating lights that approached, hovered about 600 feet away, reversed and left
+    to the west.
+  source: rpt-1973-10-meridian-mississippi-blimp-like-object
+timeline:
+  - when: October 1973, day not stated
+    start: 1973-10
+    what: 'The sighting as reported: the reporter stops his car, watches the object approach, hover, reverse and leave to
+      the west, and sets up camera equipment.'
+    records:
+      - rpt-1973-10-meridian-mississippi-blimp-like-object
+    sources:
+      - ref: doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
+        strength: verified_primary
+  - when: 16 October 1973
+    start: '1973-10-16'
+    what: The Bogalusa Daily News prints the AP item from Pascagoula on its front page, within a roundup on calls for a federal
+      inquiry into Mississippi reports.
+    records:
+      - rpt-1973-10-meridian-mississippi-blimp-like-object
+    sources:
+      - ref: doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
+        strength: verified_primary
+claims_ledger:
+  - claim: A newspaper sports reporter at Meridian saw a blimp-like object with oscillating lights that hovered about 600
+      feet away, reversed and left to the west.
+    status_as_written: One witness account as relayed by AP; no second witness, photograph, local article or investigation
+      found.
+    refs:
+      - doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
+  - claim: The reporter worked for the Meridian Star.
+    status_as_written: Stated in the earlier stub text only; the AP page read says "a newspaper sports reporter"; unconfirmed.
+    refs:
+      - doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
+narrative_drift:
+  - topic: Whole account
+    earliest: 'AP item, 16 Oct 1973: blimp-like object, hover at about 600 feet, reversal, departure west, camera set up'
+    later: No later retelling found
+    refs:
+      - doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
+open_questions:
+  - id: oq-meridian-name
+    question: Who was the reporter, and which newspaper did he work for (the Meridian Star is only suggested)?
+    next_sources:
+      - doc-meridian-star-1973-10-reporter-sighting-lead
+  - id: oq-meridian-date
+    question: On what day and hour, and where in Meridian, did the sighting happen?
+    next_sources:
+      - doc-meridian-star-1973-10-reporter-sighting-lead
+      - doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi
+  - id: oq-meridian-original
+    question: Does a local original (Meridian Star, mid-October 1973) exist, and does it differ from the AP text or say whether
+      pictures were taken?
+    next_sources:
+      - doc-meridian-star-1973-10-reporter-sighting-lead
+  - id: oq-meridian-listings
+    question: Does the October 1973 UFO Investigator, an APRO Bulletin or a later catalogue list this report, and did anyone
+      offer an explanation?
+    next_sources:
+      - doc-ufo-investigator-1973-10-cufos-issue
+conflicts: []
