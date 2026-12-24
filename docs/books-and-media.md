@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 105 | 76 | 43 | 123 | 350 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 147 | 130 | 53 | 201 | **539** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -354,6 +354,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *James Paton, The Book of Ghosts, UFOs and the Unexplained (book; Guam F-86D account)* (`doc-paton-book-of-ghosts-ufos-unexplained`) | James Paton | n.d. | Not located | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md) |  |
 | *Journées d'études (CNES/GEPAN), 24-25 juin: résumés et textes des intervenants* (`doc-gepan-1985-06-journees-etudes`) | CNES, GEPAN (foreword by J.-J. Velasco) | n.d. | Pages or parts checked | [Air France flight 3532: crew sighting and radar track near Paris, 28 January 1994](events/air-france-3532-1994-01-28.md); [Rocket-stage re-entry seen across France, 5 November 1990](events/france-reentry-1990.md); [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *Loren E. Gross, UFOs: A History, 1960 July-December, pp. 42-55, 72-76* (`doc-gross-1960-jul-dec-red-bluff`) | Loren E. Gross | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
+| *Loren Gross, UFOs: A History, 1952 August, Supplemental Notes (web edition)* (`doc-gross-ufos-a-history-1952-aug`) | Loren E. Gross | n.d. | Pointer only | Fairfield, California, 18 August 1952 (three observers report a slow light changing colour for about 30 minutes) (`evt-fairfield-california-1952-08-18`) |  |
 | *Loren Gross, UFOs: A History, 1952 July 21-31 (chapter PDF)* (`doc-gross-ufos-a-history-1952-07-21-31`) | Loren E. Gross | n.d. | Not located | [Patrick AFB, Florida, 18 July 1952 (amber lights over the airfield, a balloon release in the same hour)](events/patrick-afb-florida-1952-07-18.md) |  |
 | *Loren Gross, UFOs: A History, 1958 March-April* (`doc-gross-1958-mar-apr-ufos-a-history`)<br>Volume of UFOs: A History | Loren E. Gross | n.d. | Pointer only | [Healdsburg, California, blackish round object on the ground behind a house, 14 March 1958](events/healdsburg-california-1958-03-14.md) |  |
 | *Marler, Triangular UFOs, pp. 129-130* (`doc-marler-triangular-ufos`) | Marler | n.d. | Not located | [Albany, Georgia (Turner AFB), 28 January 1953: a jet pilot, a tower and radar reports](events/albany-georgia-1953.md) |  |
