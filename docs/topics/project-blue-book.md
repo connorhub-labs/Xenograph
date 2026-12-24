@@ -11,7 +11,7 @@ against its critics.
 <!-- xenograph:counts top-project-blue-book -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Events | 31 | 21 encounters, 10 proceedings |
+| Events | 58 | 48 encounters, 10 proceedings |
 | Claims | 6 | 4 allegation, 1 testimony_claim, 1 theory |
 | Documents | 63 | 24 verified, 19 located, 13 verified_ocr, 6 known_unlocated, 1 secondary_only |
 | People | 48 |  |
