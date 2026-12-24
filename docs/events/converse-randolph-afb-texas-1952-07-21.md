@@ -1,5 +1,9 @@
 # Silver fuselage-shaped object seen by a civilian woman at Converse near Randolph AFB, Texas, 21 July 1952
 
+Narrative: [converse-randolph-afb-texas-1952-07-21-narrative.md](converse-randolph-afb-texas-1952-07-21-narrative.md). Source mix: official yes; press none found; UFO-research list-level only (NICAP page, Gross and Black Vault lists); skeptic none found; academic none.
+
+About 1630 CST on 21 July 1952 a civilian woman at Converse, Texas, saw a silver fuselage-shaped object with no wings pass slightly above landing B-29s, turn abruptly and climb out of sight in 3 to 5 seconds (`bluebook-1952-07-21-randolph-afb-texas`). Blue Book's listing says Unidentified. Two open conflicts: duration (seconds in the file, minutes in a 2006 e-mail, `cf-converse-duration`) and speed (`cf-converse-speed`). This is a different case from the same-day San Marcos event (`evt-san-marcos-afb-texas-1952-07-21`).
+
 <!-- xenograph:counts evt-converse-randolph-afb-texas-1952-07-21 -->
 | Kind | Count | Breakdown |
 |---|---|---|
