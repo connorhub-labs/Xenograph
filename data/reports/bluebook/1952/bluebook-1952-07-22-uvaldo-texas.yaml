@@ -5,23 +5,50 @@ source_ref:
   document: doc-bb-1952-07-22-uvalde-file-1536
   pages: p. 1-4
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 53, July 1952 list, entry 33
-    note: Blue Book's own case listing (the original index entry).
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 62
-    item: file 1536
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-12
-    item: file 1536
-    note: The case file is on this roll; read on the page images from NARA's digitised microfilm.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1536 Uvalde, Texas
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 53, July 1952 list, entry 33
+      note: Blue Book's own case listing (the original index entry).
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 62
+      item: file 1536
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-12
+      item: file 1536
+      note: The case file is on this roll; read on the page images from NARA's digitised microfilm.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 1536 Uvalde, Texas
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1952-chronology-uvalde-entry
+      note: NICAP chronology entry (BBU 1536), located.
+      verification: unverified
+    - ref: doc-ufocasebook-bluebook-unknowns-1952-07-uvalde
+      note: UFO Casebook page, located.
+      verification: unverified
+    - ref: doc-thinkaboutitdocs-uvalde-1952
+      note: Blog retelling, located.
+      verification: unverified
+    - ref: doc-nicap-1952-chronology-uvalde-entry
+      note: NICAP chronology entry (BBU 1536), located.
+      verification: unverified
+    - ref: doc-ufocasebook-bluebook-unknowns-1952-07-uvalde
+      note: UFO Casebook page, located.
+      verification: unverified
+    - ref: doc-thinkaboutitdocs-uvalde-1952
+      note: Blog retelling, located.
+      verification: unverified
+    - ref: doc-nicap-1952-chronology-uvalde-entry
+      note: NICAP chronology entry (BBU 1536), located.
+      verification: unverified
+    - ref: doc-ufocasebook-bluebook-unknowns-1952-07-uvalde
+      note: UFO Casebook page, located.
+      verification: unverified
+    - ref: doc-thinkaboutitdocs-uvalde-1952
+      note: Blog retelling, located.
+      verification: unverified
   note: Case file read on the page images. The listing spells the place Uvaldo; the file says Uvalde.
 category: aerial
 observed:
@@ -35,6 +62,15 @@ observed:
     pages: p. 1, p. 4
     verification: verified
     note: Central time; the card's Zulu figure, partly faint, agrees. Broad daylight.
+    attestations:
+      - ref: doc-ufocasebook-bluebook-unknowns-1952-07-uvalde
+        as_written: 2:46 pm
+        origin: secondary
+        verification: unverified
+      - ref: doc-thinkaboutitdocs-uvalde-1952
+        as_written: 2:46 pm
+        origin: secondary
+        verification: unverified
   duration:
     as_written: approximately 45 seconds
     value: ~45 s
@@ -52,16 +88,29 @@ location:
   note: Case file p. 4.
 witnesses:
   count:
-    value: 2
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1952-07-22-uvalde-file-1536
-    pages: p. 4, p. 3
-    verification: verified
-    note: The airline's weather observer and station manager, and an unnamed passenger in the ticket office. The 1968 letter
-      speaks of two adults and a 14-year-old; the report form names two.
+    candidates:
+      - value: 2
+        origin: source_text
+        ref: doc-bb-1952-07-22-uvalde-file-1536
+        pages: p. 4
+        verification: verified
+        note: 'Report form: the observer and a passenger in the ticket office.'
+      - value: two adults and a 14-year-old
+        origin: source_text
+        ref: doc-bb-1952-07-22-uvalde-file-1536
+        pages: p. 2, p. 3
+        verification: verified
+        note: 1968 astronomer letter; the minor is not named.
+      - value: 1
+        origin: secondary
+        ref: doc-thinkaboutitdocs-uvalde-1952
+        verification: unverified
+        note: 'Blog post: the station manager alone (summary read).'
+    note: The sources disagree; nothing is picked.
   kind:
-  - civilian
+    - civilian
 summary: At 1446 on 22 July 1952, in daylight, an airline weather observer and station manager at Uvalde, Texas, and a passenger
   in the ticket office saw a large round silver object with a bright afterglow, estimated about 50 ft across at 20,000 ft,
   travel from the east toward the south-west in a gyrating motion for about 45 seconds, apparently climbing and passing behind
@@ -75,29 +124,29 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
 details:
-- text: 'The report reached the Air Force through a Weather Bureau man at San Antonio; Lackland''s intelligence division then
-    phoned the observer. Weather: scattered cloud, base 3,000 ft, visibility 15 miles, temperature 93, dew point 65. No known
-    planes were in the air, and the wind was thought too strong for crop dusters.'
-  origin: source_text
-  ref: doc-bb-1952-07-22-uvalde-file-1536
-  pages: p. 4
-  verification: verified
-- text: The observer said he had done his job long enough to know the object was not a bird, an airplane or a weather balloon.
-    The report form's evaluation box reads F-2, with hand notes '22 Jul' and 'unk'.
-  as_written: F2
-  origin: source_text
-  ref: doc-bb-1952-07-22-uvalde-file-1536
-  pages: p. 4
-  verification: verified
-- text: A later letter from an astronomer (hand-dated 4 June 1968) to an Air Force officer, filed in the case, calls it an
-    interesting case with two witnesses plus a 14-year-old, says it was not investigated thoroughly, and says it 'must be
-    carried as unknown'. This is the astronomer's own view, added to the file years after the sighting.
-  origin: source_text
-  ref: doc-bb-1952-07-22-uvalde-file-1536
-  pages: p. 2, p. 3
-  verification: verified
+  - text: 'The report reached the Air Force through a Weather Bureau man at San Antonio; Lackland''s intelligence division
+      then phoned the observer. Weather: scattered cloud, base 3,000 ft, visibility 15 miles, temperature 93, dew point 65.
+      No known planes were in the air, and the wind was thought too strong for crop dusters.'
+    origin: source_text
+    ref: doc-bb-1952-07-22-uvalde-file-1536
+    pages: p. 4
+    verification: verified
+  - text: The observer said he had done his job long enough to know the object was not a bird, an airplane or a weather balloon.
+      The report form's evaluation box reads F-2, with hand notes '22 Jul' and 'unk'.
+    as_written: F2
+    origin: source_text
+    ref: doc-bb-1952-07-22-uvalde-file-1536
+    pages: p. 4
+    verification: verified
+  - text: A later letter from an astronomer (hand-dated 4 June 1968) to an Air Force officer, filed in the case, calls it
+      an interesting case with two witnesses plus a 14-year-old, says it was not investigated thoroughly, and says it 'must
+      be carried as unknown'. This is the astronomer's own view, added to the file years after the sighting.
+    origin: source_text
+    ref: doc-bb-1952-07-22-uvalde-file-1536
+    pages: p. 2, p. 3
+    verification: verified
 features:
   object_count:
     value: 1
@@ -107,37 +156,37 @@ features:
     pages: p. 4
     verification: verified
   shape:
-  - term: round
-    as_written: large and round, of silver color
-    detail: Estimated about 50 ft across at about 20,000 ft, with a very bright afterglow; no aerodynamic features visible.
-    origin: source_text
-    ref: doc-bb-1952-07-22-uvalde-file-1536
-    pages: p. 4
-    verification: verified
+    - term: round
+      as_written: large and round, of silver color
+      detail: Estimated about 50 ft across at about 20,000 ft, with a very bright afterglow; no aerodynamic features visible.
+      origin: source_text
+      ref: doc-bb-1952-07-22-uvalde-file-1536
+      pages: p. 4
+      verification: verified
   light:
-  - color: silver
-    as_written: very bright after-glow
-    origin: source_text
-    ref: doc-bb-1952-07-22-uvalde-file-1536
-    pages: p. 4
-    verification: verified
+    - color: silver
+      as_written: very bright after-glow
+      origin: source_text
+      ref: doc-bb-1952-07-22-uvalde-file-1536
+      pages: p. 4
+      verification: verified
   motion:
-  - term: erratic
-    as_written: gyrating
-    detail: From the east about 40 degrees up toward the south-west, covering about 100 degrees of arc; it seemed to climb
-      higher each second, went from in front of a cumulus cloud to behind it, and was lost behind it. Speed estimated well
-      over 1,000 mph.
-    origin: source_text
-    ref: doc-bb-1952-07-22-uvalde-file-1536
-    pages: p. 3, p. 4
-    verification: verified
+    - term: erratic
+      as_written: gyrating
+      detail: From the east about 40 degrees up toward the south-west, covering about 100 degrees of arc; it seemed to climb
+        higher each second, went from in front of a cumulus cloud to behind it, and was lost behind it. Speed estimated well
+        over 1,000 mph.
+      origin: source_text
+      ref: doc-bb-1952-07-22-uvalde-file-1536
+      pages: p. 3, p. 4
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: no sound was audible
-    origin: source_text
-    ref: doc-bb-1952-07-22-uvalde-file-1536
-    pages: p. 4
-    verification: verified
+    - term: none_reported
+      as_written: no sound was audible
+      origin: source_text
+      ref: doc-bb-1952-07-22-uvalde-file-1536
+      pages: p. 4
+      verification: verified
   altitude:
     as_written: 20,000 feet
     value: about 20,000 ft (observer's estimate)
