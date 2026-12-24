@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 107 | 76 | 44 | 136 | 366 |
+| [Books](#books) | 1 | 2 | 107 | 76 | 44 | 137 | 367 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 149 | 130 | 54 | 214 | **555** |
+| **All** | 2 | 6 | 149 | 130 | 54 | 215 | **556** |
 
 Not listed: 196 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -254,6 +254,7 @@ Not listed: 196 footage and recording documents (medium `recording`: sensor vide
 | *Captain Edward J. Ruppelt: Summer of the Saucers, 1952 (pp. 30-35, 'The Lubbock Lights: The Detailed Story')* (`doc-hall-connors-2000-ruppelt-summer-of-saucers`)<br>Section of Captain Edward J. Ruppelt: Summer of the Saucers, 1952 (Hall and Connors, 2000) | Michael David Hall and Wendy Ann Connors | 2000 | Pages or parts checked | [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *Extraordinary Encounters: An Encyclopedia of Extraterrestrial and Other Beings* (`doc-clark-2000-extraordinary-encounters`) | Jerome Clark | 2000 | Pages or parts checked | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md); [Charles Moody, New Mexico, disc report of 13 August 1975](events/moody-holloman-1975.md); [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
 | *Hall and Connors, 'Captain Edward J. Ruppelt: Summer of the Saucers, 1952', passage on the Montana film* (`doc-hall-connors-2000-summer-of-saucers-great-falls`)<br>Section of Captain Edward J. Ruppelt: Summer of the Saucers, 1952 (Hall and Connors, 2000) | Michael David Hall and Wendy Ann Connors | 2000 | Pages or parts checked | [Great Falls, Montana film (Mariana)](events/montana-film-1950.md) |  |
+| *Hall and Connors, Ruppelt: Summer of Saucers (2000) (lead)* (`doc-hall-connors-2000-summer-of-saucers-lead`) | Richard H. Hall and Michael D. Connors | 2000 | Not located | Reports from the southeastern United States (`evt-southeast-reports-1952-09`) |  |
 | *Little Gray Men: Roswell and the Rise of a Popular Culture* (`doc-smith-2000-little-gray-men`) | Toby Smith | 2000 | Not located | [Crash retrievals](topics/crash-retrievals.md) |  |
 | *Maryland Air National Guard 1921-2000 (Ball, ed., 2000)* (`doc-ball-2000-maryland-ang-history`) | Ball (ed.) | 2000 | Not located | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md) |  |
 | *Timothy Good, Unearthly Disclosure (London: Century, 2000), pp. 20-25* (`doc-good-2000-unearthly-disclosure`) | Timothy Good | 2000 | Not located | [Admiralty Bay, Antarctica, 16 March 1961](events/admiralty-bay-antarctica-1961.md) |  |
