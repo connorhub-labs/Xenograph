@@ -1,25 +1,159 @@
 id: evt-east-orange-new-jersey-1947-07-04
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: East Orange, New Jersey, early morning of 4 July 1947 (golden disc across the horizon)
 category: uap
+region: East Orange and Essex Fells, New Jersey
 period:
-  start:
-    as_written: about 3 a.m. "yesterday" in a paper of 5 July 1947
-    value: '1947-07-04'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
-    pages: '1'
-    verification: verified
-description: A woman in East Orange, New Jersey, told the Newark Star-Ledger that in the early hours of 4 July 1947 she saw
-  a golden disc flash across the edge of the horizon at great speed. The paper presented it as New Jersey's first report in
-  the 1947 wave. Not compiled yet; only the one front-page item has been read, and nothing else about the report has been checked.
+  start: '1947-07-04'
+  end: '1947-07-04'
+  note: Clock time conflicts between sources (about 3 a.m. or about 1 a.m.); see cf-eastorange47-time.
+description: "A woman in East Orange, New Jersey, told the Newark Star-Ledger that in the early hours of 4 July 1947 she saw a golden disc flash across the edge of the horizon at great speed. The paper presented it as New Jersey's first report in the 1947 wave. A second-hand summary of an Associated Press story of 7 July gives about 1 a.m. and silent fast \"fireballs\", and adds a Denver woman visiting Essex Fells. A 2024 calendar page says 3 a.m., that planes woke her and that the object was gone within a second. Sources are thin: one front-page item (body read in part), one second-hand summary of the wire story and one unsourced web entry. No official file, analysis or identification hypothesis was found."
 referenced_by:
   - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
-members: {}
+  - evt-portland-oregon-1947-07-04
+members:
+  reports:
+    - rpt-1947-07-04-east-orange-golden-disc
+  documents:
+    - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+    - doc-nyt-1947-07-07-military-planes-hunt-sky-discs-with-cameras
+    - doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+    - doc-mysterious-times-2024-today-in-ufo-history-july
+  people:
+    - witness:east-orange-1947-07-04-woman
+    - witness:essex-fells-1947-07-04-denver-visitor
+case_types:
+  - lights
+duration:
+  as_written: within a second (2024 calendar page; cites no source)
+  note: One unsourced web entry only; the Star-Ledger item gives no duration in the part read.
+  source: doc-mysterious-times-2024-today-in-ufo-history-july
+witnesses_summary:
+  - role: civilian
+    note: A woman in East Orange; a second woman, visiting from Denver at Essex Fells, in a second-hand summary of the AP story.
+    source: rpt-1947-07-04-east-orange-golden-disc
+objects_summary:
+  text: A golden disc crossing the edge of the horizon at great speed (Star-Ledger); silent fast fireballs (AP, second-hand).
+  source: rpt-1947-07-04-east-orange-golden-disc
+timeline:
+  - when: About 1 a.m. or about 3 a.m., 4 July 1947
+    start: '1947-07-04'
+    what: A woman in East Orange sees a golden disc cross the edge of the horizon at great speed. The Star-Ledger gives about 3 a.m.; a second-hand summary of the AP story gives about 1 a.m. and "fireballs".
+    records:
+      - rpt-1947-07-04-east-orange-golden-disc
+    sources:
+      - ref: doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+        strength: verified_primary
+      - ref: doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+        strength: secondary_only
+  - when: 5 July 1947
+    start: '1947-07-05'
+    what: The Newark Star-Ledger prints the item on its front page as New Jersey's first visit of the "flying saucers"; it is the only New Jersey item on the page.
+    sources:
+      - ref: doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+        strength: verified_primary
+  - when: 6 July 1947
+    start: '1947-07-06'
+    what: An Elizabeth, New Jersey, patrolman reports two bright objects the night before (a separate observation, second-hand summary of the AP story).
+    sources:
+      - ref: doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+        strength: secondary_only
+  - when: 7 July 1947
+    start: '1947-07-07'
+    what: The Associated Press story runs in the New York Times, pp. 1 and 5, naming the East Orange woman and an Essex Fells visitor from Denver (known only from the 2013 summary; original not read).
+    sources:
+      - ref: doc-nyt-1947-07-07-military-planes-hunt-sky-discs-with-cameras
+        strength: secondary_only
+      - ref: doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+        strength: secondary_only
+conflicts:
+  - id: cf-eastorange47-time
+    record: rpt-1947-07-04-east-orange-golden-disc
+    field: observed.start
+    description: The Star-Ledger and a 2024 web entry give about 3 a.m.; a second-hand summary of the AP story gives about 1 a.m. Friday.
+    status: open
+    candidates:
+      - value: about 3 a.m. (Newark Star-Ledger, 5 July 1947; also Mysterious Times, 2024)
+        refs:
+          - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+          - doc-mysterious-times-2024-today-in-ufo-history-july
+      - value: about 1 a.m. Friday (AP via New York Times, 7 July 1947, as summarised in 2013)
+        refs:
+          - doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+    next_step: "Lean: none; do not pick. Next: read the New York Times page of 7 July 1947 and the Star-Ledger body text."
+  - id: cf-eastorange47-description
+    record: rpt-1947-07-04-east-orange-golden-disc
+    field: features
+    description: A golden disc crossing the horizon (Star-Ledger) and a "goldenish platter" gone within a second (2024) differ from silent fast "fireballs" (AP, second-hand). It is also open whether the Essex Fells woman is a second witness at another place or the same report restated.
+    status: open
+    candidates:
+      - value: golden disc across the edge of the horizon at stunning speed
+        refs:
+          - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+      - value: strange goldenish platter crossing the sky, gone within a second
+        refs:
+          - doc-mysterious-times-2024-today-in-ufo-history-july
+      - value: silent, fast fireballs; East Orange woman and an Essex Fells visitor from Denver
+        refs:
+          - doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+    next_step: "Lean: none; do not pick. Next: read the AP original and the full Star-Ledger item."
+open_questions:
+  - id: oq-eastorange47-time
+    question: Was it about 1 a.m. or about 3 a.m., and is the AP "fireballs" wording the same report as the Star-Ledger "golden disc"?
+    records:
+      - rpt-1947-07-04-east-orange-golden-disc
+  - id: oq-eastorange47-essexfells
+    question: Is the Denver woman at Essex Fells a separate witness, and where was she when she saw it?
+    records:
+      - witness:essex-fells-1947-07-04-denver-visitor
+  - id: oq-eastorange47-nyt
+    question: Does the New York Times original of 7 July 1947 match the 2013 Spanish summary, and what does the 2024 calendar entry rely on (press, Project 1947 or another list)?
+    records:
+      - doc-nyt-1947-07-07-military-planes-hunt-sky-discs-with-cameras
+      - doc-mysterious-times-2024-today-in-ufo-history-july
+  - id: oq-eastorange47-others
+    question: Is there any link to the Elizabeth patrolman's item of 6 July, or to the Blue Book index-only entry bluebook-1947-07-04-west-trenton-new-jersey (West Trenton, 4 July 1947, no time or description)? Do Bloecher, Aldrich (Project 1947) or Gross list this report? None of these was checked.
+    records:
+      - doc-nyt-1947-07-07-military-planes-hunt-sky-discs-with-cameras
+claims_ledger:
+  - claim: A woman in East Orange saw a golden disc cross the edge of the horizon at great speed about 3 a.m. on 4 July 1947.
+    status_as_written: Newark Star-Ledger front page, 5 July 1947 (page image read; body read in part)
+    refs:
+      - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+  - claim: This was New Jersey's first report in the 1947 wave.
+    status_as_written: The Star-Ledger's wording; the New York Times (second-hand summary) uses similar wording for New Jersey's first reports
+    refs:
+      - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+      - doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+  - claim: An East Orange woman and a Denver woman visiting Essex Fells reported silent fast fireballs about 1 a.m.
+    status_as_written: AP story as summarised in a 2013 Spanish column; original not read
+    refs:
+      - doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+narrative_drift:
+  - topic: Time of the sighting
+    earliest: About 3 a.m. (Star-Ledger, 5 July 1947)
+    later: About 1 a.m. Friday (AP, 7 July 1947, via a 2013 summary); 3:00 a.m. again in a 2024 calendar page
+    refs:
+      - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+      - doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+      - doc-mysterious-times-2024-today-in-ufo-history-july
+  - topic: Description of the object
+    earliest: A golden disc flashing across the edge of the horizon at stunning speed (Star-Ledger, 5 July 1947)
+    later: Silent fast "fireballs" (AP, 7 July, second-hand); a "goldenish platter" gone within a second, with planes waking her (2024)
+    refs:
+      - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+      - doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+      - doc-mysterious-times-2024-today-in-ufo-history-july
+  - topic: Number and place of witnesses
+    earliest: One woman in East Orange (Star-Ledger)
+    later: An East Orange woman and a Denver visitor at Essex Fells (AP, second-hand)
+    refs:
+      - doc-starledger-1947-07-05-east-orange-woman-reports-flying-saucer
+      - doc-marcianitos-verdes-2013-el-dia-despues-de-roswell-98
+write_up: docs/events/east-orange-new-jersey-1947-07-04.md
 record_meta:
   created: '2026-12-16'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-24'
