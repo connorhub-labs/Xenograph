@@ -5,38 +5,59 @@ source_ref:
   document: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
   pages: frames 1333-1337
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 41
-    note: Blue Book's case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 55
-    item: file 1363
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-10
-    item: file 1363
-    note: The case file is on this roll at frames 1333-1337; read on the page images.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1363 Nagoya, Honshu, Japan
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 46, June 1952 list, entry 41
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 55
+      item: file 1363
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-10
+      item: file 1363
+      note: The case file is on this roll at frames 1333-1337; read on the page images.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 1363 Nagoya, Honshu, Japan
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-bluebook-unknowns-nagoya-entry
+      note: UFO-research list entry, time 4:10 p.m.; file number 1363 on the shorter list.
+      verification: unverified
+    - ref: doc-thinkaboutitdocs-nagoya-1952
+      note: Blog retelling; about 0100 local.
+      verification: unverified
+    - ref: doc-gross-1952-ufos-history-june-july-20
+      pages: printed pp. 28-29
+      note: Gross's history retells the case from the observer's statement.
+      verification: verified_ocr
   note: Case file read on the page images (record card, teletype, Air Intelligence Information Report in two parts, observer's
     statement).
 category: aerial
 observed:
   start:
-    as_written: 0110 I, 28 June 1952
-    value: 1952-06-28T01:10+09:00
-    precision: approx_quarter_hour
-    status: known
-    origin: source_text
-    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-    pages: frames 1333, 1334, 1336
-    verification: verified
-    note: Record card, teletype and report give 0110, local time (zone letter I). The observer's statement (frame 1337) is
-      typed with a time that reads 0101 on the copy, where the digits are poorly printed.
+    as_written: 0110 I, 28 June 1952 (card, teletype, report); 0101 (observer statement, poor print); 4:10 p.m. (NICAP)
+    status: conflicting
+    candidates:
+      - as_written: 0110 I, 28 June 1952
+        value: 1952-06-28T01:10+09:00
+        origin: source_text
+        ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+        pages: frames 1333, 1334, 1336
+        verification: verified
+      - as_written: 0101 (observer statement, poorly printed digits)
+        value: 1952-06-28T01:01+09:00
+        origin: source_text
+        ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+        pages: frame 1337
+        verification: verified
+      - as_written: 4:10 p.m.
+        origin: secondary
+        ref: doc-nicap-bluebook-unknowns-nagoya-entry
+        verification: unverified
+    note: The record card, teletype and report say 0110 local (zone letter I); the observer's statement reads 0101 on a poor
+      copy. NICAP gives 4:10 p.m.; a blog gives about 0100. Nothing is picked.
 location:
   as_written: American Village area, Nagoya, Honshu, Japan (35 02 N / 136 56 E)
   status: known
@@ -52,7 +73,13 @@ witnesses:
     pages: frames 1333, 1336
     verification: verified
   kind:
-  - military
+    - military
+  people:
+    - ref: anon:nagoya-1952-06-28-observer
+      role: witness
+      origin: source_text
+      source: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+      verification: verified
 features:
   object_count:
     value: 1
@@ -62,44 +89,44 @@ features:
     pages: frames 1333, 1336
     verification: verified
   shape:
-  - term: oval
-    as_written: single, elliptical in shape
-    detail: Dark blue, with a pulsating irregular border of a brighter hue about as wide as the radius of the darker centre.
-    origin: source_text
-    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-    pages: frame 1336
-    verification: verified
+    - term: oval
+      as_written: single, elliptical in shape
+      detail: Dark blue, with a pulsating irregular border of a brighter hue about as wide as the radius of the darker centre.
+      origin: source_text
+      ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+      pages: frame 1336
+      verification: verified
   light:
-  - color: blue
-    as_written: a dark blue color
-    detail: The teletype says purplish blue; the observer's statement describes a blue light that pulsated around the object.
-    origin: source_text
-    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-    pages: frames 1334, 1336, 1337
-    verification: verified
+    - color: blue
+      as_written: a dark blue color
+      detail: The teletype says purplish blue; the observer's statement describes a blue light that pulsated around the object.
+      origin: source_text
+      ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+      pages: frames 1334, 1336, 1337
+      verification: verified
   motion:
-  - term: fast_steady
-    as_written: maintained constant altitude and direction
-    detail: Straight line from south-west to north-east at an estimated 700 to 800 mph, until it went behind clouds. The observer
-      himself wrote only "somewhat faster than a Jet".
-    origin: source_text
-    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-    pages: frames 1336, 1337
-    verification: verified
-  - term: passing_over_observer_reported
-    as_written: passed directly over observer's head parallel to the earth
-    origin: source_text
-    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-    pages: frame 1336
-    verification: verified
+    - term: fast_steady
+      as_written: maintained constant altitude and direction
+      detail: Straight line from south-west to north-east at an estimated 700 to 800 mph, until it went behind clouds. The
+        observer himself wrote only "somewhat faster than a Jet".
+      origin: source_text
+      ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+      pages: frames 1336, 1337
+      verification: verified
+    - term: passing_over_observer_reported
+      as_written: passed directly over observer's head parallel to the earth
+      origin: source_text
+      ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+      pages: frame 1336
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: no sound, trail
-    detail: The report adds that no means of drive was visible.
-    origin: source_text
-    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-    pages: frame 1336
-    verification: verified
+    - term: none_reported
+      as_written: no sound, trail
+      detail: The report adds that no means of drive was visible.
+      origin: source_text
+      ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+      pages: frame 1336
+      verification: verified
   altitude:
     as_written: between 15,000 and 25,000 feet
     value: 15,000-25,000 ft
@@ -111,46 +138,46 @@ features:
     verification: verified
     note: The teletype gives 15,000 ft; the observer estimated 15 to 25 thousand.
 details:
-- text: The observer, an Air Force captain rated as an electronic countermeasures officer on flying status, had driven home
-    from a club and stepped out to look at the weather; the sky overhead was clear with stars and no moon, with thunderheads
-    and lightning to the north and south. He first took the light for a meteor, then judged it too slow and tailless.
-  origin: source_text
-  ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-  pages: frames 1336, 1337
-  verification: verified
-- text: 'Seen without optical aids. The nearest radar site, about 85 miles away, reported no sightings for the period. Weather
-    from Komaki Air Base (about six miles away): 4/10 cumulus at 2,500 ft, 7/10 stratocumulus at 6,000 ft, 9/10 cirrostratus
-    at 20,000 ft, visibility eight miles, wind calm. Unusual conditions that might account for the sighting: none. Physical
-    evidence: none. Interception or identification action: none. Komaki tower reported no planes in the vicinity within
-    an hour.'
-  origin: source_text
-  ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-  pages: frame 1336
-  verification: verified
-- text: The Air Intelligence Information Report (IR 30-52, prepared by a captain for the Deputy for Intelligence, Japan Air
-    Defense Force, 9 July 1952) carries "C-6" in its evaluation box; the report's own rating, not Blue Book's evaluation. The
-    record card's conclusion box could not be read.
-  as_written: C-6
-  origin: source_text
-  ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-  pages: frames 1333, 1335
-  verification: verified
-- text: 'Record card summary: pulsating irregular border of darker hue; no sound, trail; speed 700-800 mph.'
-  origin: source_text
-  ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
-  pages: frame 1333
-  verification: verified
-- text: 'Observer column of the case listing: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 41
-  verification: verified_ocr
-  as_written: Military
-summary: 'At about 1:10 a.m. on 28 June 1952 an Air Force captain (an electronic countermeasures officer) standing outside
+  - text: The observer, an Air Force captain rated as an electronic countermeasures officer on flying status, had driven home
+      from a club and stepped out to look at the weather; the sky overhead was clear with stars and no moon, with thunderheads
+      and lightning to the north and south. He first took the light for a meteor, then judged it too slow and tailless.
+    origin: source_text
+    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+    pages: frames 1336, 1337
+    verification: verified
+  - text: 'Seen without optical aids. The nearest radar site, about 85 miles away, reported no sightings for the period. Weather
+      from Komaki Air Base (about six miles away): 4/10 cumulus at 2,500 ft, 7/10 stratocumulus at 6,000 ft, 9/10 cirrostratus
+      at 20,000 ft, visibility eight miles, wind calm. Unusual conditions that might account for the sighting: none. Physical
+      evidence: none. Interception or identification action: none. Komaki tower reported no planes in the vicinity within
+      an hour.'
+    origin: source_text
+    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+    pages: frame 1336
+    verification: verified
+  - text: The Air Intelligence Information Report (IR 30-52, prepared by a captain for the Deputy for Intelligence, Japan
+      Air Defense Force, 9 July 1952) carries "C-6" in its evaluation box; the report's own rating, not Blue Book's evaluation.
+      The record card's conclusion box could not be read.
+    as_written: C-6
+    origin: source_text
+    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+    pages: frames 1333, 1335
+    verification: verified
+  - text: 'Record card summary: pulsating irregular border of darker hue; no sound, trail; speed 700-800 mph.'
+    origin: source_text
+    ref: doc-bb-1952-06-28-nagoya-honshu-japan-file-1363
+    pages: frame 1333
+    verification: verified
+  - text: 'Observer column of the case listing: Military.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 41
+    verification: verified_ocr
+    as_written: Military
+summary: At about 1:10 a.m. on 28 June 1952 an Air Force captain (an electronic countermeasures officer) standing outside
   in the American Village area of Nagoya saw one elliptical dark-blue object with a pulsating brighter border cross the sky
   from south-west to north-east, passing overhead at an estimated 15,000-25,000 ft and 700-800 mph, with no sound or trail,
-  before it went behind clouds. The nearest radar site, about 85 miles away, reported nothing. Report IR 30-52 of Japan
-  Air Defense Force, 9 July 1952.'
+  before it went behind clouds. The nearest radar site, about 85 miles away, reported nothing. Report IR 30-52 of Japan Air
+  Defense Force, 9 July 1952.
 privacy:
   names_removed: true
   note: The observer's name is blacked out on the copy; the record leaves him unnamed.
