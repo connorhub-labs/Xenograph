@@ -1,0 +1,210 @@
+id: evt-manila-philippines-1954
+record_type: event
+event_kind: encounter
+title: Manila, Philippines, 28 November 1954
+category: uap
+description: A 37-year-old physician riding in a car south-east of Manila reported one orange dome-shaped object with yellow
+  discs that approached for about three minutes, stopped for about a minute, reversed and left north in seconds, 4 min 3 s
+  in all. Project Blue Book evaluated the case Unidentified. The archive holds one Air Force file and two later listings;
+  the listings differ from the file on time and number of witnesses.
+period:
+  start: '1954-11-28'
+  end: '1954-11-28'
+region: Manila, Philippines
+write_up: docs/events/manila-philippines-1954.md
+case_types:
+  - lights
+duration:
+  as_written: 4 min, 3 sec
+  source: bluebook-1954-11-28-manila-philippines
+witnesses_summary:
+  - role: civilian
+    note: One physician, the observer; his chauffeur saw it only briefly at the end.
+    source: bluebook-1954-11-28-manila-philippines
+objects_summary:
+  text: One bright orange dome on a flat base with four evenly spaced yellow discs and part of a fifth, silent, with an orange
+    exhaust trail.
+  source: bluebook-1954-11-28-manila-philippines
+explanation_families:
+  - id: af_unidentified
+    label: Air Force evaluation Unidentified (no other camp found in the sources read)
+members:
+  reports:
+    - bluebook-1954-11-28-manila-philippines
+  documents:
+    - doc-bb-1954-11-28-manila-philippines-file-3341
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-22
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1954-chronology
+    - doc-berliner-bluebook-unknowns
+    - doc-olsen-1966-reference-outstanding-ufo-reports
+    - doc-hall-1964-ufo-evidence
+    - doc-cufos-1954-11-12-history
+  people:
+    - witness:manila-physician-1954
+    - witness:manila-chauffeur-1954
+  analyses:
+    - ana-bluebook-1954-11-28-manila-philippines-af-evaluation
+timeline:
+  - when: '1954'
+    start: '1954'
+    what: Blue Book evaluates the case Unidentified.
+    records:
+      - ana-bluebook-1954-11-28-manila-philippines-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: Nov 28, 1954, 0250Z (10:50 a.m. local by conversion)
+    start: '1954-11-28T02:50:00Z'
+    what: The sighting, as dated on the record card and the Air Intelligence report.
+    records:
+      - bluebook-1954-11-28-manila-philippines
+    sources:
+      - ref: doc-bb-1954-11-28-manila-philippines-file-3341
+        strength: verified_primary
+  - when: Dec 1, 1954
+    start: '1954-12-01'
+    what: Air Intelligence Information Report IR-359-54 is dated at Flight A, 6002d Air Intelligence Service Squadron.
+    sources:
+      - ref: doc-bb-1954-11-28-manila-philippines-file-3341
+        strength: verified_primary
+  - when: Dec 27, 1954
+    start: '1954-12-27'
+    what: The report is marked for ATIC.
+    sources:
+      - ref: doc-bb-1954-11-28-manila-philippines-file-3341
+        strength: verified_primary
+  - when: '1964'
+    start: '1964'
+    what: Hall's The UFO Evidence is cited by NICAP for a Manila entry (page 59); the book was not read.
+    sources:
+      - ref: doc-nicap-1954-chronology
+        strength: secondary_only
+  - when: Nov 1966
+    start: 1966-11
+    what: Olsen's Reference is cited by NICAP as case 61; the book was not read.
+    sources:
+      - ref: doc-nicap-1954-chronology
+        strength: secondary_only
+  - when: Jan 29, 2006 (updated Jul 20, 2022)
+    start: '2006-01-29'
+    what: NICAP's 1954 chronology gives two Manila entries for 28 November.
+    sources:
+      - ref: doc-nicap-1954-chronology
+        strength: secondary_only
+conflicts:
+  - id: cf-manila54-time
+    record: bluebook-1954-11-28-manila-philippines
+    field: observed.start
+    status: open
+    description: Local time of day. The file gives 0250Z (10:50 a.m. at UTC+8, our conversion) but the report notes read describe
+      night and new moon; Berliner and one NICAP entry say 10:50 a.m.; a second NICAP entry says 12:45 p.m.
+    candidates:
+      - value: 0250Z, described as night
+        refs:
+          - doc-bb-1954-11-28-manila-philippines-file-3341
+      - value: 10:50 a.m.
+        refs:
+          - doc-berliner-bluebook-unknowns
+          - doc-nicap-1954-chronology
+      - value: 12:45 p.m.
+        refs:
+          - doc-nicap-1954-chronology
+    next_step: 'Lean: none; nothing is picked. Next: re-read file pp. 1 and 4 for the time wording, and find Olsen and Hall.'
+  - id: cf-manila54-witnesses
+    record: bluebook-1954-11-28-manila-philippines
+    field: witnesses
+    status: open
+    description: One observer aged 37 with a chauffeur (file) against two 39-year-old men, one a doctor (second NICAP entry).
+    candidates:
+      - value: one observer, 37, plus chauffeur
+        refs:
+          - doc-bb-1954-11-28-manila-philippines-file-3341
+      - value: two men aged 39, one a doctor
+        refs:
+          - doc-nicap-1954-chronology
+    next_step: 'Lean: none. Next: find the Olsen and Hall entries.'
+  - id: cf-manila54-discs
+    record: bluebook-1954-11-28-manila-philippines
+    field: features.shape
+    status: open
+    description: Four discs and part of a fifth (file sketch, first NICAP entry) against five portholes (second NICAP entry).
+    candidates:
+      - value: four evenly spaced discs and part of a fifth
+        refs:
+          - doc-bb-1954-11-28-manila-philippines-file-3341
+          - doc-nicap-1954-chronology
+      - value: five evenly spaced yellow portholes
+        refs:
+          - doc-nicap-1954-chronology
+    next_step: 'Lean: none. Next: compare with Olsen and Hall.'
+  - id: cf-manila54-location
+    record: bluebook-1954-11-28-manila-philippines
+    field: location
+    status: open
+    description: East of Manila (record card, second NICAP entry) against south-east (Air Intelligence report).
+    candidates:
+      - value: 5 miles east of Manila
+        refs:
+          - doc-bb-1954-11-28-manila-philippines-file-3341
+          - doc-nicap-1954-chronology
+      - value: 5 miles south-east of Manila
+        refs:
+          - doc-bb-1954-11-28-manila-philippines-file-3341
+    next_step: 'Lean: none; both wordings are in the file. Next: none further from the file.'
+claims_ledger:
+  - claim: The observer was a physician, returning from golf, with a chauffeur.
+    status_as_written: Golf is stated by NICAP only; the file notes read do not mention it.
+    refs:
+      - doc-nicap-1954-chronology
+      - doc-bb-1954-11-28-manila-philippines-file-3341
+  - claim: The case is an Air Force unknown.
+    status_as_written: Card evaluation Unidentified; also in later unknowns lists.
+    refs:
+      - ana-bluebook-1954-11-28-manila-philippines-af-evaluation
+      - doc-berliner-bluebook-unknowns
+      - doc-patrickgross-2015-bluebook-unknowns-list
+narrative_drift:
+  - topic: Time of day
+    earliest: 'File, Dec 1954: 0250Z, with night noted.'
+    later: 'Berliner (undated) and NICAP (2006/2022): 10:50 a.m.; NICAP''s second entry: 12:45 p.m.'
+    refs:
+      - doc-bb-1954-11-28-manila-philippines-file-3341
+      - doc-berliner-bluebook-unknowns
+      - doc-nicap-1954-chronology
+  - topic: Witnesses
+    earliest: 'File: one 37-year-old physician; his chauffeur saw the last two seconds.'
+    later: 'NICAP second entry: two 39-year-old men, one a doctor.'
+    refs:
+      - doc-bb-1954-11-28-manila-philippines-file-3341
+      - doc-nicap-1954-chronology
+  - topic: Discs
+    earliest: 'File sketch: four discs and part of a fifth.'
+    later: 'NICAP second entry: five portholes.'
+    refs:
+      - doc-bb-1954-11-28-manila-philippines-file-3341
+      - doc-nicap-1954-chronology
+  - topic: Setting
+    earliest: 'File: passenger in the back seat, told the driver to stop.'
+    later: NICAP first entry adds a round of golf.
+    refs:
+      - doc-bb-1954-11-28-manila-philippines-file-3341
+      - doc-nicap-1954-chronology
+open_questions:
+  - id: oq-manila54-same-case
+    question: 'Is the second NICAP entry (12:45 p.m., two 39-year-old men) the same case? It cites the same Blue Book number;
+      that is not proof. Next: Olsen case 61 and Hall p. 59.'
+    records:
+      - doc-nicap-1954-chronology
+  - id: oq-manila54-night
+    question: 'What local time does the file give, and does it say night? Next: re-read file pp. 1 and 4.'
+    records:
+      - doc-bb-1954-11-28-manila-philippines-file-3341
+  - id: oq-manila54-press
+    question: 'Did Manila or US newspapers of 28-30 November 1954 report it? None found. Next: Manila Times, Manila Bulletin,
+      Philippines Free Press.'
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
