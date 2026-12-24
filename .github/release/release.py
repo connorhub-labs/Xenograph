@@ -306,6 +306,23 @@ def check_data(repo, base, incremental=False):
     return good, msgs, time.time() - t0
 
 
+def check_pages(repo, base):
+    """site/check_site.py --changed-since base: the one-page site checks on the pages of what changed since base
+    (render those pages only, no search index). Returns (ok, failure lines, [summary line], seconds).
+    Only FAIL lines fail a branch. If the quick check itself breaks (no summary line), the branch is not judged here
+    and goes on to round 0, whose full site check judges it as before: a fault in the quick check must not hold back
+    every branch."""
+    assert_checkers_from(repo, base)
+    r, sl, t = py(repo, "site/check_site.py", "--changed-since", base, "--jobs", "1")
+    fails = [l for l in sl if l.startswith("FAIL ")]
+    sumline = [l for l in sl if "pages checked" in l][-1:]
+    if not fails and (r or not sumline):
+        why = (errors_of(sl, 1) or ["no output"])[0]
+        log(f"   page check did not finish ({why[:200]}); left to the full site check")
+        return True, [], [f"page check did not finish: {why[:200]}"], t
+    return not fails, fails, sumline, t
+
+
 def cmd_precheck(a):
     repo = a.repo
     plan = read_json(a.plan)
@@ -328,8 +345,15 @@ def cmd_precheck(a):
             log(f"   conflict: {files[:10]}")
             continue
         good, msgs, secs = check_data(repo, base, incremental=not a.full)
-        results.append({"name": name, "ok": good, "code": None if good else rc.ASIDE_VALIDATE,
-                        "reason": "" if good else "validation fails on main + this branch",
+        code, reason = (None, "") if good else (rc.ASIDE_VALIDATE, "validation fails on main + this branch")
+        if good and not a.no_pages:
+            # cheap checks first: the one-page site checks on just this branch's pages, so a banned word or a broken
+            # link to a record fails here in seconds and not in the release's full site check
+            pgood, pfails, psum, _ps = check_pages(repo, base)
+            msgs = pfails[:15] + msgs + psum         # failure lines first (the hand-off shows the first ones)
+            if not pgood:
+                good, code, reason = False, rc.ASIDE_SITE, "the page check fails on main + this branch"
+        results.append({"name": name, "ok": good, "code": code, "reason": reason,
                         "resolved": files, "messages": msgs, "seconds": round(time.time() - t0)})
         log(f"   {'ok' if good else 'FAILS'} in {round(time.time() - t0)}s: {msgs[-1]}")
     clean_tree(repo)
@@ -540,9 +564,16 @@ def decide_state(state, rnd, force_final=False):
     kind, v = rc.decide(order, results_map(state), MAX_ROUNDS if force_final else rnd, state["slots"],
                         state.get("suspects") or [], max_rounds=MAX_ROUNDS)
     state["round"] = rnd
+    state["fast"] = None
     if kind == "tests":
         state["pending"] = [{"id": f"r{rnd + 1}-{i}", "names": list(t)} for i, t in enumerate(v)]
         state["final"] = None
+        if rnd == 0:
+            # fast path: the test that settles the search alone if it passes runs as its own job, and the release
+            # goes ahead as soon as it passes (relcore.settles_alone)
+            i = rc.fast_test(order, results_map(state), v, state["slots"], state.get("suspects") or [],
+                             max_rounds=MAX_ROUNDS)
+            state["fast"] = state["pending"][i]["id"] if i is not None else None
     else:
         state["pending"] = []
         state["final"] = {"release": v["release"], "rejected": {n: list(k) for n, k in v["rejected"].items()},
@@ -552,7 +583,15 @@ def decide_state(state, rnd, force_final=False):
 
 
 def matrix_of(state):
-    return {"test": [{"id": t["id"], "size": len(t["names"])} for t in state["pending"]]}
+    """The round's matrix jobs: every pending test but the fast-path one (state['fast']), which has its own job."""
+    return {"test": [{"id": t["id"], "size": len(t["names"])} for t in state["pending"]
+                     if t["id"] != state.get("fast")]}
+
+
+def round_outputs(state):
+    """Step outputs after a round is decided: next (matrix jobs to run), matrix, fast (the fast-path test id)."""
+    m = matrix_of(state)
+    gh_output(next="true" if m["test"] else "false", matrix=m, fast=state.get("fast") or "")
 
 
 def cmd_combine(a):
@@ -617,7 +656,7 @@ def cmd_combine(a):
     if state["tests"]:
         write_json(os.path.join(out, "r0-0.json"), state["tests"][0])
     if a.stage == "round0":
-        gh_output(next="true" if state["pending"] else "false", matrix=matrix_of(state))
+        round_outputs(state)
         return 0
     # local run: the rounds one test after another, in this clone
     while state["pending"]:
@@ -683,7 +722,7 @@ def cmd_decide(a):
         decide_state(state, rnd)
     os.makedirs(a.out_dir, exist_ok=True)
     write_json(os.path.join(a.out_dir, a.name), state)
-    gh_output(next="true" if state["pending"] else "false", matrix=matrix_of(state))
+    round_outputs(state)
     return 0
 
 
@@ -697,6 +736,38 @@ def cmd_finalize(a):
     if state["pending"] or not state["final"]:
         rnd = merge_results(state, a.results) if state["pending"] else state["round"]
         decide_state(state, rnd, force_final=True)       # the last round: nothing more can run
+    os.makedirs(a.out_dir, exist_ok=True)
+    return finalize(state, read_json(a.plan), a.out_dir, None, a.results)
+
+
+def cmd_fast(a):
+    """The fast path (workflow job, git and the standard library only): round 0's state plus the result of its
+    fast-path test alone. If that test passed and settles the search by itself (relcore.settles_alone), this is the
+    final choice, written exactly as finalize writes it (built=true); otherwise nothing is written (built=false)
+    and the round's other tests decide as usual."""
+    state = read_json(a.state)
+    tid = state.get("fast")
+    path = os.path.join(a.results or "", f"{tid}.json") if tid else ""
+    rec = read_json(path) if tid and os.path.exists(path) else None
+    if rec is None or rec.get("ok") is not True or rec.get("id") != tid:
+        why = "no fast-path test" if not tid else "the fast-path test left no result" if rec is None else \
+            f"the fast-path test did not pass ({rec.get('stage') or 'not run'})"
+        log(summary([f"- [{stamp()}] fast path: {why}; the round's other tests decide"]))
+        gh_output(built="false")
+        return 0
+    log(test_line(rec))
+    state["tests"].append(rec)
+    state["pending"] = [t for t in state["pending"] if t["id"] == tid]
+    kind, v = rc.decide(state["order"], results_map(state), 1, state["slots"], state.get("suspects") or [],
+                        max_rounds=MAX_ROUNDS)
+    if kind != "final" or v["deferred"] or tuple(v["release"]) != tuple(rec["names"]):
+        log(summary([f"- [{stamp()}] fast path: {tid} passed but does not settle the release alone; "
+                     "the round's other tests decide"]))
+        gh_output(built="false")
+        return 0
+    log(summary([f"- [{stamp()}] fast path: {tid} passed and settles the release; the round's other tests are "
+                 "not waited for"]))
+    decide_state(state, 1)
     os.makedirs(a.out_dir, exist_ok=True)
     return finalize(state, read_json(a.plan), a.out_dir, None, a.results)
 
@@ -834,7 +905,8 @@ def fix_request(doc, fix):
         "(data/**.yaml) = merge field by field: keep every fact, ref, member and alias from both sides; for short scalar "
         "fields pick the more complete correct one, never concatenate. Write-ups and narratives = keep both sides' rows "
         "and paragraphs in order. Never drop a member or a conflict.",
-        "3. Run `python build/tidy.py`, then `python validate/validate.py` (0 errors), then `python site/check_site.py` "
+        "3. Run `python build/tidy.py`, then `python validate/validate.py` (0 errors), then "
+        "`python site/check_site.py --changed-since origin/main` (seconds) and `python site/check_site.py` "
         "(0 problems). Fix the records, not the checks: never change validate/, build/, site/, tools/ or .github/.",
         "4. Do not edit VERSION, README.md or RELEASE_NOTES.md; the release writes them.",
         "5. Commit with a clear message; add a paragraph starting `Release-Note:` that says in one or two neutral "
@@ -902,6 +974,8 @@ def main(argv=None):
     p.add_argument("--fetch", action="store_true", help="fetch planned tips that are not here yet")
     p.add_argument("--out", required=True)
     p.add_argument("--full", action="store_true", help="full validate instead of --changed-since")
+    p.add_argument("--no-pages", action="store_true",
+                   help="skip the one-page site checks (check_site.py --changed-since) on each branch's pages")
 
     p = sub.add_parser("base")
     p.add_argument("--repo", default=".")
@@ -941,6 +1015,13 @@ def main(argv=None):
     p.add_argument("--results", help="folder with every test's <test-id>.json and <test-id>.bundle")
     p.add_argument("--out-dir", required=True)
 
+    p = sub.add_parser("fast", help="the fast path: settle the release from round 0 and its fast-path test alone")
+    p.add_argument("--repo", default=".")
+    p.add_argument("--plan", required=True)
+    p.add_argument("--state", required=True, help="round 0's state (state-r0.json)")
+    p.add_argument("--results", required=True, help="folder with the fast-path test's <test-id>.json and .bundle")
+    p.add_argument("--out-dir", required=True)
+
     p = sub.add_parser("verify")
     p.add_argument("--repo", default=".")
     p.add_argument("--bundle", required=True)
@@ -952,7 +1033,8 @@ def main(argv=None):
     a.repo = os.path.abspath(a.repo)
     try:
         return {"plan": cmd_plan, "precheck": cmd_precheck, "base": cmd_base, "combine": cmd_combine,
-                "test": cmd_test, "decide": cmd_decide, "finalize": cmd_finalize, "verify": cmd_verify}[a.cmd](a)
+                "test": cmd_test, "decide": cmd_decide, "finalize": cmd_finalize, "fast": cmd_fast,
+                "verify": cmd_verify}[a.cmd](a)
     except Fail as e:
         log(summary(["## Release stopped", "", f"    {e}"]))
         return 2

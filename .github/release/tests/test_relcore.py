@@ -349,5 +349,44 @@ class Rounds(unittest.TestCase):
         self.assertEqual(rc.prefix_lengths(1, 10), [])
 
 
+class FastPath(unittest.TestCase):
+    """Round 1's fast-path test: with one blamed suspect, 'the rest without it' settles the release alone."""
+
+    def test_one_suspect_has_a_fast_test(self):
+        order = tuple(f"b{i:02d}" for i in range(40))
+        res = {order: False}
+        tests = rc.first_round(order, res, ["b17"], 10)
+        i = rc.fast_test(order, res, tests, 10, ["b17"])
+        self.assertEqual(tests[i], tuple(n for n in order if n != "b17"))
+        # and when it passes, the final choice is exactly what the whole round would give with it passing
+        res2 = {**res, tests[i]: True}
+        kind, v = rc.decide(order, res2, 1, 10, ["b17"])
+        self.assertEqual((kind, len(v["release"]), list(v["rejected"]), v["deferred"]), ("final", 39, ["b17"], []))
+
+    def test_no_fast_test_without_clean_single_suspect(self):
+        order = tuple(f"b{i:02d}" for i in range(40))
+        res = {order: False}
+        self.assertIsNone(rc.fast_test(order, res, rc.first_round(order, res, [], 10), 10, []))
+        two = ["b05", "b30"]                            # the rest passing proves neither suspect: they would wait
+        self.assertIsNone(rc.fast_test(order, res, rc.first_round(order, res, two, 10), 10, two))
+
+    def test_fast_release_never_smaller_than_the_full_round(self):
+        """Whatever the other tests show, the fast release (when its test passes) is as large as the release the
+        whole round would choose, and the suspect it sets aside is proven bad."""
+        import itertools
+        order = tuple("abcdefg")
+        res = {order: False}
+        for s in order:
+            tests = rc.first_round(order, res, [s], 10)
+            i = rc.fast_test(order, res, tests, 10, [s])
+            self.assertIsNotNone(i)
+            others = [t for j, t in enumerate(tests) if j != i]
+            for outcome in itertools.product([True, False], repeat=len(others)):
+                full = {**res, tests[i]: True, **dict(zip(others, outcome))}
+                kind, v = rc.decide(order, full, 1, 10, [s])
+                self.assertEqual(kind, "final")
+                self.assertEqual(len(v["release"]), len(order) - 1)
+
+
 if __name__ == "__main__":
     unittest.main()

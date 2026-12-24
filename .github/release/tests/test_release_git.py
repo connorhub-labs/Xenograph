@@ -29,9 +29,18 @@ print(f"\n{len(recs)} files checked (x); {len(bad) + pair} errors, 0 warnings")
 sys.exit(1 if bad or pair else 0)
 '''
 TIDY = 'print("tidy: nothing to do")\n'
+# The stand-in site check: SITEFAIL is a one-page problem (the quick --changed-since check finds it on the branch's own
+# files, as the real one finds a banned word); SITEWHOLE shows only in the whole-site check (as a sitemap problem).
 SITE = r'''
-import glob, sys
-bad = [p for p in glob.glob("data/**/*.yaml", recursive=True) if "SITEFAIL" in open(p, encoding="utf-8").read()]
+import glob, subprocess, sys
+files = [p.replace("\\", "/") for p in glob.glob("data/**/*.yaml", recursive=True)]
+marks = ["SITEFAIL", "SITEWHOLE"]
+if "--changed-since" in sys.argv:
+    ref = sys.argv[sys.argv.index("--changed-since") + 1]
+    base = subprocess.run(["git", "merge-base", ref, "HEAD"], capture_output=True, text=True).stdout.strip() or ref
+    changed = set(subprocess.run(["git", "diff", "--name-only", base], capture_output=True, text=True).stdout.split())
+    files, marks = [p for p in files if p in changed], ["SITEFAIL"]
+bad = [p for p in files if any(m in open(p, encoding="utf-8").read() for m in marks)]
 for p in bad:
     print("FAIL", p)
 print(f"\n3 pages checked; {len(bad)} problems")
@@ -119,7 +128,8 @@ class ReleaseFlow(unittest.TestCase):
                date="2026-12-20T10:07:30+00:00")
         branch("stale", {"data/events/2000/b.yaml": "id: evt-b\nnote: stale\n"}, date="2026-12-20T10:07:40+00:00")
         branch("checker", {"validate/validate.py": "import sys; sys.exit(0)\n"}, date="2026-12-20T10:08:00+00:00")
-        branch("site", ev("site", "note: SITEFAIL\n"), date="2026-12-20T10:09:00+00:00")
+        branch("site", ev("site", "note: SITEWHOLE\n"), date="2026-12-20T10:09:00+00:00")
+        branch("page", ev("page", "note: SITEFAIL\n"), date="2026-12-20T10:09:30+00:00")
         branch("held", ev("held"), date="2026-12-20T10:10:00+00:00")
         branch("fresh", ev("fresh"), date="2026-12-23T21:58:00+00:00")
         branch("old", ev("old"), date="2026-11-01T10:00:00+00:00")
@@ -156,7 +166,8 @@ class ReleaseFlow(unittest.TestCase):
                  "--now", "2026-12-23T22:00:00Z")
         plan = load(plan_path)
         ready = [r["name"] for r in plan["ready"]]
-        self.assertEqual(ready, ["good1", "bad", "pairA", "good2", "good3", "pairB", "edit1", "edit2", "stale", "site"])
+        self.assertEqual(ready, ["good1", "bad", "pairA", "good2", "good3", "pairB", "edit1", "edit2", "stale", "site",
+                                 "page"])
         self.assertEqual({a["name"]: a["code"] for a in plan["aside"]}, {"checker": "protected_paths"})
         skipped = {s["name"]: s["reason"] for s in plan["skipped"]}
         self.assertEqual(skipped["held"], "held")
@@ -173,6 +184,9 @@ class ReleaseFlow(unittest.TestCase):
         self.assertEqual(res["stale"]["code"], "merge_conflict")
         self.assertTrue(res["edit1"]["ok"] and res["edit2"]["ok"])
         self.assertTrue(res["pairA"]["ok"] and res["pairB"]["ok"] and res["site"]["ok"], res)
+        # cheap checks first: a one-page site problem sets the branch aside in its pre-check, with the line
+        self.assertEqual((res["page"]["ok"], res["page"]["code"]), (False, "check_site_failed"))
+        self.assertIn("FAIL data/events/2001/page.yaml", res["page"]["messages"])
 
         out = os.path.join(self.out, "rel")
         self.rel("combine", "--repo", self.work, "--plan", plan_path, "--prechecks", *pres, "--out-dir", out,
@@ -182,7 +196,8 @@ class ReleaseFlow(unittest.TestCase):
         self.assertEqual([m["name"] for m in r["merged"]], ["good1", "pairA", "good2", "good3", "edit1"])
         codes = {a["name"]: a["code"] for a in r["aside"]}
         self.assertEqual(codes, {"checker": "protected_paths", "bad": "validate_failed", "stale": "merge_conflict",
-                                 "pairB": "fails_in_combination", "site": "check_site_failed"})
+                                 "pairB": "fails_in_combination", "site": "check_site_failed",
+                                 "page": "check_site_failed"})
         self.assertEqual([d["name"] for d in r["deferred"]], ["edit2"])     # clashes with edit1: next release
         # good2 and good3 both changed the generated media block: the resolver merged them
         head = r["head"]
@@ -196,7 +211,7 @@ class ReleaseFlow(unittest.TestCase):
         self.assertIn("Merge remote-tracking branch 'origin/build/good1' into release-work", subjects)
         aside = load(os.path.join(out, "set-aside.json"))
         fixable = {e["name"] for e in aside["branches"] if e["fixable"]}
-        self.assertEqual(fixable, {"bad", "stale", "pairB", "site"})
+        self.assertEqual(fixable, {"bad", "stale", "pairB", "site", "page"})
         self.assertIn("build/relfix", read(os.path.join(out, "fix-request.md")))
 
         # push check: a fresh clone (like the push job) sees the bundle sit on main -> push
@@ -252,7 +267,7 @@ class ReleaseFlow(unittest.TestCase):
         self.assertEqual([m["name"] for m in r["merged"]], ["good1", "pairA", "good2", "good3", "edit1"])
         self.assertEqual({a["name"]: a["code"] for a in r["aside"]},
                          {"checker": "protected_paths", "bad": "validate_failed", "stale": "merge_conflict",
-                          "pairB": "fails_in_combination", "site": "check_site_failed"})
+                          "pairB": "fails_in_combination", "site": "check_site_failed", "page": "check_site_failed"})
         self.assertEqual((r["rounds"], r["chosen_test"][:3]), (2, "r2-"))
         self.assertTrue(os.path.exists(os.path.join(fin, "release.bundle")))
 
@@ -389,6 +404,7 @@ class StagedFlow(unittest.TestCase):
         self.assertEqual(st0["suspects"], ["shared"])
         self.assertEqual(len(st0["pending"]), 4)                     # the rest, plus three prefixes at the same time
         self.assertEqual(st0["pending"][0]["names"], ["g1", "g2", "g3", "g4", "g5"])
+        self.assertEqual(st0["fast"], "r1-0")                       # one suspect: the rest settles it alone
         states, results = os.path.join(out, "states"), os.path.join(out, "results")
         os.makedirs(states)
         shutil.copy(os.path.join(c0, "state.json"), os.path.join(states, "state-r0.json"))
@@ -399,6 +415,16 @@ class StagedFlow(unittest.TestCase):
             log = self.rel(job, "test", "--state", os.path.join(states, "state-r0.json"), "--test-id", t["id"],
                            "--out-dir", results, "--fetch")
             self.assertRegex(log, rf"test {t['id']} \(\d+ branches\): (PASS|FAIL)")
+            if t["id"] == st0["fast"]:
+                # fast path (fastfinal job): with only this test's result, the release is settled at once
+                fres = os.path.join(out, "fastres")
+                os.makedirs(fres)
+                for ext in (".json", ".bundle"):
+                    shutil.copy(os.path.join(results, t["id"] + ext), fres)
+                ff = os.path.join(out, "fastfin")
+                flog = self.rel(work, "fast", "--plan", plan, "--state", os.path.join(states, "state-r0.json"),
+                                "--results", fres, "--out-dir", ff)
+                self.assertIn("fast path: r1-0 passed and settles the release", flog)
         self.rel(work, "decide", "--state", os.path.join(states, "state-r0.json"), "--results", results,
                  "--out-dir", states, "--name", "state-r1.json")
         st1 = load(os.path.join(states, "state-r1.json"))
@@ -412,6 +438,25 @@ class StagedFlow(unittest.TestCase):
         self.assertEqual({a["name"]: a["code"] for a in r["aside"]}, {"shared": "fails_in_combination"})
         self.assertEqual((r["deferred"], r["rounds"], r["chosen_test"]), ([], 1, "r1-0"))
         self.assertIn("doc-shared is pages_checked", " ".join(r["aside"][0]["messages"]))
+        # the fast path released the same set, from the same candidate's bundle, without the other tests
+        rf = load(os.path.join(ff, "result.json"))
+        for k in ("merged", "deferred", "head", "version", "chosen_test", "rounds"):
+            self.assertEqual(rf[k], r[k], k)
+        # the same branches set aside for the same reason; the evidence quoted may be another failing test's lines
+        # (the whole round can show a smaller failing set than round 0)
+        strip = lambda lst: [(a["name"], a["code"], a["reason"]) for a in lst]      # noqa: E731
+        self.assertEqual(strip(rf["aside"]), strip(r["aside"]))
+        self.assertIn("doc-shared is pages_checked", " ".join(rf["aside"][0]["messages"]))
+        self.assertEqual(read(os.path.join(ff, "commit-message.txt")), read(os.path.join(fin, "commit-message.txt")))
+        with open(os.path.join(ff, "release.bundle"), "rb") as a, open(os.path.join(fin, "release.bundle"), "rb") as b:
+            self.assertEqual(a.read(), b.read())
+        # a fast-path test that failed, or left no result, settles nothing (the round's other tests decide)
+        none = os.path.join(out, "fastnone")
+        os.makedirs(none)
+        nlog = self.rel(work, "fast", "--plan", plan, "--state", os.path.join(states, "state-r0.json"),
+                        "--results", none, "--out-dir", os.path.join(out, "fastnone-out"))
+        self.assertIn("fast path: the fast-path test left no result", nlog)
+        self.assertFalse(os.path.exists(os.path.join(out, "fastnone-out", "result.json")))
         # the bundle is the checked tree, and the push check accepts it
         pushc = self.clone("pushc")
         p = run(pushc, sys.executable, RELEASE, "verify", "--repo", pushc, "--bundle", os.path.join(fin, "release.bundle"),
@@ -455,12 +500,23 @@ class WorkflowShape(unittest.TestCase):
         for name, job in jobs.items():
             perms = job.get("permissions")
             self.assertIsNotNone(perms, name)
-            if name != "push":
+            if name not in ("push", "push-fast"):
                 self.assertNotEqual(perms.get("contents"), "write", name)
             if name not in ("plan", "switched-off"):
                 self.assertIn("plan", upstream(name), f"{name} does not wait for the plan (and its switch)")
         self.assertIn("vars.AUTO_RELEASE == 'on'", jobs["plan"]["if"])
-        self.assertIn("needs.plan.outputs.mode == 'live'", jobs["push"]["if"])
+        for push in ("push", "push-fast"):
+            self.assertIn("needs.plan.outputs.mode == 'live'", jobs[push]["if"])
+            self.assertEqual(jobs[push]["permissions"], {"contents": "write"})
+        # push-fast is push for the fast path: the same steps, reading fastfinal's outputs instead of finalize's;
+        # after-fast likewise for after. finalize (so push) is skipped once fastfinal has built a release.
+        for a, b, src in (("push", "push-fast", "finalize"), ("after", "after-fast", "finalize")):
+            ja = json.dumps({k: v for k, v in jobs[a].items() if k not in ("needs", "if")}, sort_keys=True)
+            jb = json.dumps({k: v for k, v in jobs[b].items() if k not in ("needs", "if")}, sort_keys=True)
+            self.assertEqual(jb, ja.replace(f"needs.{src}.", "needs.fastfinal.").replace("needs.push.", "needs.push-fast."))
+        self.assertIn("needs.fastfinal.outputs.built != 'true'", jobs["finalize"]["if"])
+        self.assertIn("needs.fastfinal.outputs.built != 'true'", jobs["decide1"]["if"])
+        self.assertEqual(needs("push-fast"), {"plan", "fastfinal"})
 
 
 if __name__ == "__main__":

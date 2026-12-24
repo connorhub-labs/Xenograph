@@ -504,6 +504,31 @@ def later_round(order, results, slots):
     return tests[:slots]
 
 
+def settles_alone(order, results, test, rounds_done, slots, suspects=(), max_rounds=2):
+    """Whether `test` passing would settle the search by itself: with what is known so far plus this test, decide()
+    gives the final choice, releases exactly this test's set and proves every other branch bad (nothing deferred).
+    After round 0 this holds for the rest-without-the-suspect test when blame names one suspect: the full set failed,
+    so no larger set can pass, and the suspect is proven bad. The workflow runs such a test as its own job and
+    releases as soon as it passes, without waiting for the other tests of the round (README, "fast path")."""
+    res = dict(_known(results))
+    res[tuple(test)] = True
+    kind, v = decide(order, res, rounds_done, slots, suspects, max_rounds)
+    return kind == "final" and not v["deferred"] and tuple(v["release"]) == tuple(test)
+
+
+def fast_test(order, results, tests, slots, suspects=(), max_rounds=2):
+    """The index of the round-1 test that settles the search alone if it passes (the rest of the release without
+    the blamed suspects), or None. Only with clean blame: the suspects named, the rest of the set untouched."""
+    S = set(suspects or ())
+    if not S:
+        return None
+    rest = tuple(n for n in order if n not in S)
+    for i, t in enumerate(tests):
+        if tuple(t) == rest and settles_alone(order, results, t, 1, slots, suspects, max_rounds):
+            return i
+    return None
+
+
 def decide(order, results, rounds_done, slots, suspects=(), max_rounds=2):
     """Next step after round `rounds_done` (0 = the full set alone was tested).
     Returns ('tests', [sets]) or ('final', {'release', 'rejected', 'deferred'}):

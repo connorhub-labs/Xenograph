@@ -11,12 +11,13 @@ off and pushes nothing.
 |---|---|---|
 | `plan` | contents: read, actions: read | Lists `build/*` branches not yet in `main`; applies the hold list, `RELEASE_SINCE`, the quiet period and the protected-path rule; drops a branch whose tip is inside another candidate; checks the cadence; splits the ready branches into groups. |
 | `base` | contents: read | `tidy --check` and `validate.py` on `main`. No release if `main` itself fails. |
-| `precheck` (matrix) | contents: read | For each branch of its group: `main` + that branch, generated-block conflicts through `resolve_generated.py`, `tidy`, `validate.py --changed-since main`. |
+| `precheck` (matrix) | contents: read | For each branch of its group: `main` + that branch, generated-block conflicts through `resolve_generated.py`, `tidy`, `validate.py --changed-since main`, then `check_site.py --changed-since main`: the site's one-page checks (banned words, titles and headings, JSON-LD, links to record pages, private people's labels) on just the pages of what the branch changed, in seconds. A branch that fails either is set aside here with its lines, so round 0 starts clean. |
 | `combine` | contents: read | Round 0: merges every clean branch onto `main` in order of their last commit, runs `tidy` (its changes are one commit), writes the release notes and the release commit, then **one** full `validate.py` and, only if that passes, **one** `check_site.py`. If that fails, maps the failure lines to branches (blame, below) and queues round 1. |
 | `round1`, `round2` (matrix) | contents: read | One candidate per job, all at once (up to `RELEASE_BISECT_JOBS`, default 10): `main` + an ordered subset, tidy, notes, release commit, full validate, full site check. A passing candidate uploads its bundle. |
-| `decide1` | contents: read | Records round 1 and queues round 2, or settles the choice. git and the standard library only. |
+| `fast1`, `fastfinal` | contents: read | The fast path (below): round 1's "everything but the one suspect" test in a job of its own, and, if it passes, the final choice from it alone (git and the standard library only). |
+| `decide1` | contents: read | Records round 1 and queues round 2, or settles the choice. git and the standard library only. Skipped when the fast path released. |
 | `finalize` | contents: read | Takes the largest set that passed and uploads **that candidate's own bundle** (the tree that passed the full checks, nothing rebuilt), the report and the set-aside list. |
-| `push` | contents: write | Checks the bundle with git (descends from the planned `main`, no protected path changed, `main` has not moved) and pushes it, not forced. If `main` moved, nothing is pushed and the run starts again from the new `main`. |
+| `push`, `push-fast` | contents: write | (`push-fast` is the same job for a release the fast path settled; at most one of the two runs.) Checks the bundle with git (descends from the planned `main`, no protected path changed, `main` has not moved) and pushes it, not forced. If `main` moved, nothing is pushed and the run starts again from the new `main`. |
 | `after` | actions: write | Dispatches `validate.yml`, `pages.yml` and `release.yml` on the new `main` (a push made with `GITHUB_TOKEN` starts no workflow on its own), and a new auto-release run if branches are still waiting. |
 
 The checks always run with `main`'s checker code: a branch that changes `.github/`, `validate/`, `build/`, `site/` or
@@ -40,6 +41,14 @@ A branch that changes `VERSION`, `README.md` or `RELEASE_NOTES.md` is set aside 
    `validate_failed` without pre-checks) when validate failed, `check_site_failed` when the site check did. Every
    other branch waits for the next run (`more` starts it at once), so good branches never wait on a bad one longer
    than one run. A test whose subset no longer merges counts as not run.
+
+**Fast path.** When blame names exactly one suspect, round 1's first test (everything but the suspect) settles the
+release by itself if it passes: the full set failed, so no larger set can pass, and the suspect is proven bad
+(`relcore.settles_alone`). That test runs in its own job (`fast1`), not in round 1's matrix. When it passes,
+`fastfinal` makes the final choice from it alone, exactly as `finalize` would, and `push-fast` pushes it at once; the
+other round-1 tests are not waited for (they finish unread, and `decide1`, `finalize` and `push` are skipped). When it
+fails, `decide1` reads its result together with the other tests and the search goes on as above. A local `combine`
+gets the same effect by stopping a round once it is settled.
 
 Every line of the log is a test finishing (`[HH:MM:SS] test r1-3 (37 branches): FAIL (validate) in 95 s ...`), and
 the run summary gets one line per round as soon as it is decided. With one bad branch among 40, the simulation in
@@ -87,8 +96,9 @@ python .github/release/release.py combine --repo CLONE --plan plan.json [--prech
 
 Run the scripts from a checkout of `main`, against a different clone: `combine` resets and cleans the clone. A local
 `combine` runs the search rounds itself, one test after another, and stops a round as soon as it is settled. The
-workflow's split (`combine --stage round0`, then `test --state S --test-id ID`, `decide`, `finalize`) can be run by
-hand the same way (`tests/test_release_git.py` does).
+workflow's split (`combine --stage round0`, then `test --state S --test-id ID`, `decide`, `finalize`, and `fast` for
+the fast path) can be run by hand the same way (`tests/test_release_git.py` does). `precheck --no-pages` skips the
+one-page site check.
 
 ## One releaser at a time
 
