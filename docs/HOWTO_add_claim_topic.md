@@ -76,6 +76,7 @@ A topic write-up (`docs/topics/<slug>.md`) is optional; it takes a counts block 
 ```
 python build/tidy.py          # sorts topic timelines, writes counts blocks
 python validate/validate.py   # must end "0 errors"; read the claim/topic warnings
+python site/check_site.py --changed-since origin/main   # seconds: one-page checks on the pages you changed
 python site/check_site.py     # topic and claim pages, their JSON, links both ways with events
 ```
 

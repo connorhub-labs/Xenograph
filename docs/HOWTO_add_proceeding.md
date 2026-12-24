@@ -57,5 +57,6 @@ Add a stub for each (see [HOWTO_add_event.md section 5](HOWTO_add_event.md#5-stu
 ```
 python build/tidy.py
 python validate/validate.py   # checks the proceeding type, participant / statement / topic IDs, stubs
+python site/check_site.py --changed-since origin/main   # seconds: one-page checks on the pages you changed
 python site/check_site.py     # the proceeding page, and the "Discussed in" link on every event it cites
 ```

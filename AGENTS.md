@@ -125,6 +125,10 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
   1930 and CC0 / CC BY / CC BY-SA / public-domain-mark pictures; link everything else with a credit. No fair-use copies.
 - When a record mentions an event that has no record yet, add a stub (`record_status: stub`, with `referenced_by`) rather than leaving the mention unlinked ([HOWTO_add_event.md](docs/HOWTO_add_event.md) section 5).
 - Run `python build/tidy.py` (sorts timelines, refreshes write-up counts), then `python validate/validate.py` (must say 0 errors) before proposing changes.
+  Before every commit, also run `python site/check_site.py --changed-since origin/main` (0 problems): it renders just
+  the pages of the records you added or changed and runs the site's one-page checks on them (banned words, titles and
+  headings, links to record pages, names of private people) in seconds. The release runs the same check on each branch
+  first and sets a failing branch aside; the full `python site/check_site.py` still runs at release.
 - People acting in an official role get an `agency` value object (status `not_stated` when no source names it).
 - **Books and media.** A document that is a film, broadcast, online video or podcast gets a `medium` (terms in
   `schema/vocab/medium.yaml`: `documentary`, `tv`, `radio`, `online_video`, `podcast` ...; raw or official footage is

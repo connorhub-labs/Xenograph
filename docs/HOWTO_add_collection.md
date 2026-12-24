@@ -71,6 +71,7 @@ the whole program); answer it with another analysis and `responds_to` / `respons
 ```
 python build/tidy.py          # sorts the timeline, fills missing timeline starts, writes the counts table
 python validate/validate.py   # must end "0 errors"
+python site/check_site.py --changed-since origin/main   # seconds: one-page checks on the pages you changed
 python site/check_site.py     # the collection page, its JSON and the links to and from its events
 ```
 

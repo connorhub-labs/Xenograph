@@ -10,7 +10,17 @@ pip install -r site/requirements.txt
 python site/build_site.py        # writes build/site/ (gitignored), with the search index in build/site/pagefind/
 python site/check_site.py        # builds into a temp folder and checks it; must report 0 problems
 python site/check_site.py --checked-build build/site   # checks the build you already made (faster)
+python site/check_site.py --changed-since origin/main  # seconds: only the pages of what you changed, one-page checks
 ```
+
+`check_site.py` spreads the page checks over every CPU (`--jobs N` to choose; the output is the same for any N) and
+runs Pagefind while it checks the pages. `--changed-since REF` (or `--files PATH...`) is the quick check to run before
+each commit: it renders only the pages of the records changed since the merge base with REF (committed, uncommitted
+and untracked), with no search index, and runs on them the checks that need one page alone: banned words, page
+furniture (title, meta description, heading, canonical link, AI-agent box), JSON-LD, navigation and breadcrumbs, links
+to record pages and to anchors on the rendered pages, private people's labels and `internal_notes` wording. What needs
+the whole site (sitemaps, unique titles, links back, the search index, the API, links to browse pages) waits for the
+full check. The auto-release pre-check runs it on every branch.
 
 To try search locally, serve the folder over HTTP (search does not work from `file://`):
 `python -m http.server 8000 --directory build/site`, then open http://localhost:8000/.

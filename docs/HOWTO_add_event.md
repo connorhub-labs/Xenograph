@@ -88,6 +88,11 @@ itself with `python validate/test_privacy.py`.
 - The website regenerates from the records: nothing to edit by hand. `python site/build_site.py` builds it
   (its event page, narrative page, record pages, `llms.txt` and sitemap entries appear automatically) and
   `python site/check_site.py` must pass.
+- Before every commit run `python site/check_site.py --changed-since origin/main` (0 problems). It renders only the
+  pages of the records you added or changed (the event page and its narrative, the record pages) and runs the
+  one-page site checks on them in seconds: banned words outside quotes, titles, headings, JSON-LD, links to record
+  pages and anchors, private people's labels. The release runs it on each branch before anything else and sets a
+  failing branch aside with the line.
 
 ## 5. Stubs
 
