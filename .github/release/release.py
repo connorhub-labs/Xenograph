@@ -344,18 +344,21 @@ def cmd_precheck(a):
                             "reason": "merge conflict in " + ", ".join(files[:10]), "seconds": round(time.time() - t0)})
             log(f"   conflict: {files[:10]}")
             continue
+        t_merge = time.time() - t0
         good, msgs, secs = check_data(repo, base, incremental=not a.full)
+        timing = f"merge {round(t_merge)} s, tidy + validate {round(secs)} s"
         code, reason = (None, "") if good else (rc.ASIDE_VALIDATE, "validation fails on main + this branch")
         if good and not a.no_pages:
             # cheap checks first: the one-page site checks on just this branch's pages, so a banned word or a broken
             # link to a record fails here in seconds and not in the release's full site check
-            pgood, pfails, psum, _ps = check_pages(repo, base)
+            pgood, pfails, psum, psecs = check_pages(repo, base)
+            timing += f", page check {round(psecs)} s"
             msgs = pfails[:15] + msgs + psum         # failure lines first (the hand-off shows the first ones)
             if not pgood:
                 good, code, reason = False, rc.ASIDE_SITE, "the page check fails on main + this branch"
         results.append({"name": name, "ok": good, "code": code, "reason": reason,
-                        "resolved": files, "messages": msgs, "seconds": round(time.time() - t0)})
-        log(f"   {'ok' if good else 'FAILS'} in {round(time.time() - t0)}s: {msgs[-1]}")
+                        "resolved": files, "messages": msgs, "seconds": round(time.time() - t0), "timing": timing})
+        log(f"   {'ok' if good else 'FAILS'} in {round(time.time() - t0)}s ({timing}): {msgs[-1]}")
     clean_tree(repo)
     write_json(a.out, {"base": base, "results": results})
     return 0
