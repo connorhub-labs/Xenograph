@@ -5,20 +5,31 @@ source_ref:
   document: doc-bb-1954-01-28-rangeley-maine-file-2889
   pages: p. 1-19
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 98, January 1954 list, entry 41
-    note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 107
-    item: file 2889
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-20
-    item: file 2889
-    note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
-      named in the main reference. File number as read in NARA's margin by a model; not cross-checked, may be off by one entry.
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 98, January 1954 list, entry 41
+      note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 107
+      item: file 2889
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in
+        NARA's margin by a model; not cross-checked, may be off by one entry.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-20
+      item: file 2889
+      note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
+        named in the main reference. File number as read in NARA's margin by a model; not cross-checked, may be off by one
+        entry.
+    - ref: doc-reich-1957-contact-with-space
+      pages: about pp. 48-71, 95
+      verification: verified_ocr
+      note: 'Reich''s book prints his own account (Survey on Ea: ''between 22:00 and 22:15 hrs. on January 28, 1954'' from
+        a northern window of the lower house at Orgonon), his 29 January letter and the Technical Information Sheet answers.
+        Page numbers approximate.'
+    - ref: doc-patrickgross-bluebook-unknowns-1954-page
+      pages: entry "Jan. 28, 1954, Rangeley, Maine"
+      verification: secondary_only
+      note: 'Gross list: witness Wilhelm Reich; time printed garbled as 10-10:15 a.m.'
   note: Case file read on the page images (record card, questionnaire, sketches, maps, teletypes, letters).
 category: aerial
 observed:
@@ -32,7 +43,8 @@ observed:
     pages: p. 1, p. 15
     verification: verified
     note: Card; the questionnaire gives 28 January 1954, 10 to 10:15 p.m. Eastern standard time. The Air Force teletype of
-      15 February 1954 dates the sightings from '29 Jan', which matches the card's Greenwich date.
+      15 February 1954 dates the sightings from '29 Jan', which matches the card's Greenwich date. Reich's book gives 22:00
+      to 22:15; the Gross list prints '10-10:15 a.m.' (a.m., against every other source).
   duration:
     as_written: 15 minutes
     value: 15 min
@@ -61,56 +73,73 @@ witnesses:
     verification: verified
     note: A second person at the house was called to watch the second object (name blacked out).
   kind:
-  - civilian
-summary: At 2215 on 28 January 1954 a private observer in a house at Rangeley, Maine, watching the sky with binoculars, saw
-  two bright yellow-white lights, at times orange, each as large as a pea at arm's length, about 15 minutes, one after the
-  other moving into the valley to the north-west and behind a ridge and trees, about 2 miles away. A second person was called
-  to watch the second. He had seen similar lights on earlier evenings and sent a questionnaire, sketches and a theory to the
-  Air Force. The card is marked Unidentified.
+    - civilian
+  people:
+    - ref: person:wilhelm-reich
+      role: witness
+      origin: secondary
+      source: doc-patrickgross-bluebook-unknowns-1954-page
+      verification: secondary_only
+      note: 'Identified by match, not by an unredacted file page: the file blacks the observer''s name out; the Gross list
+        names Reich for this date and his own book gives the same date, time, place, binoculars and theory sent to the Air
+        Force.'
+    - ref: person:ilse-ollendorff
+      role: other
+      origin: secondary
+      source: doc-reich-1957-contact-with-space
+      verification: verified_ocr
+      note: Not established that she is the second person called to see the second light; in Reich's book she is credited
+        with a brighter object seen near midnight.
+summary: At 2215 on 28 January 1954 a private observer (named in later sources as Wilhelm Reich) in a house at Rangeley, Maine,
+  watching the sky with binoculars, saw two bright yellow-white lights, at times orange, each as large as a pea at arm's length,
+  about 15 minutes, one after the other moving into the valley to the north-west and behind a ridge and trees, about 2 miles
+  away. A second person was called to watch the second. He had seen similar lights on earlier evenings and sent a questionnaire,
+  sketches and a theory to the Air Force. The card is marked Unidentified.
 privacy:
   names_removed: true
-  note: The observer's name, address and telephone are blacked out on the copy and left out here.
+  note: The case file blacks the observer's name, address and telephone out, and none is taken from it. The observer is named
+    here from the Gross list and from his own published book, which tie him publicly to the case; no address is given.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-23'
 details:
-- text: The observer wrote that he was watching the sky from his study with binoculars as a matter of routine, as part of
-    research on what he described as atmospheric energy phenomena, and that he had seen similar objects on several earlier
-    evenings (13, 14, 17 and 19 January 1954).
-  origin: source_text
-  ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-  pages: p. 2, p. 4, p. 15
-  verification: verified
-- text: The questionnaire estimates the distance at about 1.98 miles, gives no speed, places the first sighting about 25 degrees
-    west of north and 10-15 degrees above the horizon, and says the sky was clear, dry and cold with no moon.
-  origin: source_text
-  ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-  pages: p. 2, p. 6, p. 17
-  verification: verified
-- text: A 15 February 1954 teletype from the 4602d Air Intelligence Service Squadron says an object 'allegedly sighted often
-    since 29 Jan' by the observer was reported to have appeared three times the size of a star, yellow and bright; the sighting
-    went to the intelligence officer of the 506th Strategic Fighter Wing at Dow AFB, then to the squadron's flight at Presque
-    Isle AFB, and the observer's reliability was rated 'F-6' (reliability not judged).
-  origin: source_text
-  ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-  pages: p. 14
-  verification: verified
-- text: The Air Technical Intelligence Center's reply of 23 April 1954 to the observer says his report and his theory had
-    been received and that the theory, with many others, was being reviewed.
-  origin: source_text
-  ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-  pages: p. 12
-  verification: verified
-- text: 'The record card marks the conclusion box ''Other: UNIDENTIFIED'' and repeats UNIDENTIFIED under comments; its summary
-    ends ''(See Case File)''.'
-  origin: source_text
-  ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-  pages: p. 1
-  verification: verified
-  as_written: UNIDENTIFIED
+  - text: The observer wrote that he was watching the sky from his study with binoculars as a matter of routine, as part of
+      research on what he described as atmospheric energy phenomena, and that he had seen similar objects on several earlier
+      evenings (13, 14, 17 and 19 January 1954).
+    origin: source_text
+    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+    pages: p. 2, p. 4, p. 15
+    verification: verified
+  - text: The questionnaire estimates the distance at about 1.98 miles, gives no speed, places the first sighting about 25
+      degrees west of north and 10-15 degrees above the horizon, and says the sky was clear, dry and cold with no moon.
+    origin: source_text
+    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+    pages: p. 2, p. 6, p. 17
+    verification: verified
+  - text: A 15 February 1954 teletype from the 4602d Air Intelligence Service Squadron says an object 'allegedly sighted often
+      since 29 Jan' by the observer was reported to have appeared three times the size of a star, yellow and bright; the sighting
+      went to the intelligence officer of the 506th Strategic Fighter Wing at Dow AFB, then to the squadron's flight at Presque
+      Isle AFB, and the observer's reliability was rated 'F-6' (reliability not judged).
+    origin: source_text
+    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+    pages: p. 14
+    verification: verified
+  - text: The Air Technical Intelligence Center's reply of 23 April 1954 to the observer says his report and his theory had
+      been received and that the theory, with many others, was being reviewed.
+    origin: source_text
+    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+    pages: p. 12
+    verification: verified
+  - text: 'The record card marks the conclusion box ''Other: UNIDENTIFIED'' and repeats UNIDENTIFIED under comments; its summary
+      ends ''(See Case File)''.'
+    origin: source_text
+    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+    pages: p. 1
+    verification: verified
+    as_written: UNIDENTIFIED
 features:
   object_count:
     as_written: two
@@ -123,42 +152,42 @@ features:
     note: 'The questionnaire says the two objects moved one at a time: the first vanished in the valley to the east, then
       the second appeared where the first had been.'
   shape:
-  - term: point_light
-    as_written: Edges of obj like a bright star
-    detail: Size of a pea at arm's length; 'about twice as large as Jupiter, when largest'.
-    origin: source_text
-    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-    pages: p. 1, p. 18
-    verification: verified
+    - term: point_light
+      as_written: Edges of obj like a bright star
+      detail: Size of a pea at arm's length; 'about twice as large as Jupiter, when largest'.
+      origin: source_text
+      ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+      pages: p. 1, p. 18
+      verification: verified
   light:
-  - color: yellow
-    as_written: Bright yellow white, at time changing to orange
-    behavior: color_change
-    origin: source_text
-    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-    pages: p. 1, p. 18
-    verification: verified
-    detail: The questionnaire adds that the surrounding atmosphere was illuminated in the valley and that the object changed
-      brightness.
-  - color: orange
-    as_written: at times changing to orange
-    origin: source_text
-    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-    pages: p. 1, p. 18
-    verification: verified
+    - color: yellow
+      as_written: Bright yellow white, at time changing to orange
+      behavior: color_change
+      origin: source_text
+      ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+      pages: p. 1, p. 18
+      verification: verified
+      detail: The questionnaire adds that the surrounding atmosphere was illuminated in the valley and that the object changed
+        brightness.
+    - color: orange
+      as_written: at times changing to orange
+      origin: source_text
+      ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+      pages: p. 1, p. 18
+      verification: verified
   motion:
-  - term: transit
-    as_written: moving into the valley
-    detail: Course NW, about 25 degrees on the card; seen moving among trees and behind a ridge, then silhouetted against
-      Spotted Mountain.
-    origin: source_text
-    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-    pages: p. 1, p. 18
-    verification: verified
+    - term: transit
+      as_written: moving into the valley
+      detail: Course NW, about 25 degrees on the card; seen moving among trees and behind a ridge, then silhouetted against
+        Spotted Mountain.
+      origin: source_text
+      ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+      pages: p. 1, p. 18
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: none; on other occasions a hum was heard
-    origin: source_text
-    ref: doc-bb-1954-01-28-rangeley-maine-file-2889
-    pages: p. 18
-    verification: verified
+    - term: none_reported
+      as_written: none; on other occasions a hum was heard
+      origin: source_text
+      ref: doc-bb-1954-01-28-rangeley-maine-file-2889
+      pages: p. 18
+      verification: verified
