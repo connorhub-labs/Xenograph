@@ -1,0 +1,199 @@
+id: evt-pope-afb-1950-10-15
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Pope AFB, North Carolina, 15 October 1950
+category: uap
+period:
+  start: '1950-10-15'
+  end: '1950-10-15'
+description: On the afternoon of 15 October 1950 the captain and co-pilot of a Miami Airlines DC-4 flying from Raleigh to Miami told the press they saw four shiny round objects in a line near Pope AFB, apparently about 100 feet across, which moved away and left in a burst of speed. Project Blue Book marked the card UNIDENTIFIED without reasons. The file also holds a letter from an Army Reserve captain who saw an object cross the path of jets and thought it the same. Sources are thin; no skeptic discussion has been found.
+members:
+  reports:
+    - bluebook-1950-10-15-pope-afb-n-carolina
+    - bluebook-1950-10-15-pope-afb-reserve-captain
+  documents:
+    - doc-bb-1950-10-15-pope-afb-file-821
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-07
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-501015-pope-afb-case-page
+    - doc-nicap-501015-pope-afb-jet-crossing-case-page
+    - doc-gross-ufos-a-history-1950
+    - doc-thinkaboutit-2026-pope-afb-1950
+    - doc-florence-times-1950-10-16-miami-airlines-pilots
+  people:
+    - witness:pope-afb-1950-reserve-captain
+  analyses:
+    - ana-bluebook-1950-10-15-pope-afb-n-carolina-af-evaluation
+    - ana-pope-afb-1950-reserve-captain-link
+region: Pope Air Force Base and Fort Bragg, North Carolina, United States
+write_up: docs/events/pope-afb-1950.md
+case_types:
+  - aircrew
+witnesses_summary:
+  - role: aircrew
+    note: Captain and co-pilot of an airline DC-4, unnamed here.
+    source: bluebook-1950-10-15-pope-afb-n-carolina
+  - role: military
+    note: One Army Reserve captain, writing separately.
+    source: bluebook-1950-10-15-pope-afb-reserve-captain
+objects_summary:
+  text: Four shiny round objects in a line (airline crew); one oblate aluminum-like object crossing the jets' path (Reserve captain).
+  source: bluebook-1950-10-15-pope-afb-n-carolina
+explanation_families:
+  - id: same_object
+    label: One object seen by both witnesses (the Reserve captain's view)
+  - id: unidentified
+    label: Left unidentified in the Blue Book listing
+timeline:
+  - when: about 1600 EST, 15 Oct 1950
+    start: '1950-10-15T16:00-05:00'
+    what: The DC-4 leaves Raleigh for Miami, according to the press story in the file.
+    records:
+      - bluebook-1950-10-15-pope-afb-n-carolina
+    sources:
+      - ref: doc-bb-1950-10-15-pope-afb-file-821
+        strength: verified_primary
+  - when: about 1620 EST, 15 Oct 1950
+    start: '1950-10-15T16:20-05:00'
+    what: The crew sees four objects near Pope AFB; the record card gives 1620 EST.
+    records:
+      - bluebook-1950-10-15-pope-afb-n-carolina
+    sources:
+      - ref: doc-bb-1950-10-15-pope-afb-file-821
+        strength: verified_primary
+  - when: about 1623 EST, 15 Oct 1950
+    start: '1950-10-15T16:23-05:00'
+    what: The Reserve captain assumes the airline pursuit broke off about now, about 10 miles north of Pope AFB (his assumption).
+    records:
+      - ana-pope-afb-1950-reserve-captain-link
+    sources:
+      - ref: doc-bb-1950-10-15-pope-afb-file-821
+        strength: computed
+  - when: 1623 or 1625 EST, 15 Oct 1950
+    start: '1950-10-15T16:23-05:00'
+    what: The Reserve captain sees an object cross the line of two jets (time conflicting; see cf-reserve-time).
+    records:
+      - bluebook-1950-10-15-pope-afb-reserve-captain
+    sources:
+      - ref: doc-bb-1950-10-15-pope-afb-file-821
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-501015-pope-afb-jet-crossing-case-page
+        strength: secondary_only
+  - when: 16 Oct 1950
+    start: '1950-10-16'
+    what: A wire story is printed in the Florence (Alabama) Times (lead only).
+    sources:
+      - ref: doc-florence-times-1950-10-16-miami-airlines-pilots
+        strength: located
+  - when: 17 Oct 1950
+    start: '1950-10-17'
+    what: The Raleigh News and Observer prints the story that is clipped into the file.
+    sources:
+      - ref: doc-bb-1950-10-15-pope-afb-file-821
+        strength: verified_primary
+  - when: 24 Oct 1950
+    start: '1950-10-24'
+    what: Third Army G-2 and the Air Force Directorate of Intelligence forward the clipping and the Reserve captain's letter to the Air Materiel Command.
+    sources:
+      - ref: doc-bb-1950-10-15-pope-afb-file-821
+        strength: verified_primary
+conflicts:
+  - id: cf-reserve-time
+    record: bluebook-1950-10-15-pope-afb-reserve-captain
+    field: observed.start
+    description: The Reserve captain's time reads 1623 (and 1623:40) in an OCR of the letter, but 1625 (1625:40) in the existing report and on a NICAP page. The captain's own arithmetic fits about 1625.
+    status: open
+    candidates:
+      - value: 1623 EST
+        refs:
+          - doc-bb-1950-10-15-pope-afb-file-821
+      - value: 1625 EST
+        refs:
+          - doc-nicap-501015-pope-afb-jet-crossing-case-page
+    related_analyses:
+      - ana-pope-afb-1950-reserve-captain-link
+    next_step: "Lean: none. Next: read p. 5 on the page image."
+  - id: cf-reserve-identity
+    record: bluebook-1950-10-15-pope-afb-reserve-captain
+    field: witnesses.kind
+    description: The file gives an Army Reserve infantry captain; a NICAP page calls the observer an Air Force pilot following a jet. The letter does not say he was flying.
+    status: open
+    candidates:
+      - value: Army Reserve infantry captain
+        refs:
+          - doc-bb-1950-10-15-pope-afb-file-821
+      - value: an Air Force pilot
+        refs:
+          - doc-nicap-501015-pope-afb-jet-crossing-case-page
+    next_step: "Lean: the file wording. Next: read the NICAP PDFs."
+  - id: cf-jet-altitude
+    record: bluebook-1950-10-15-pope-afb-reserve-captain
+    field: details
+    description: The jets' altitude reads 33-40,000 ft in the OCR and 35,000-40,000 ft in the existing report.
+    status: open
+    candidates:
+      - value: 33,000-40,000 ft
+        refs:
+          - doc-bb-1950-10-15-pope-afb-file-821
+      - value: 35,000-40,000 ft
+        refs:
+          - bluebook-1950-10-15-pope-afb-n-carolina
+    next_step: "Lean: none. Next: read p. 5 on the page image."
+  - id: cf-crew-names
+    record: bluebook-1950-10-15-pope-afb-n-carolina
+    field: witnesses
+    description: Secondary sources spell the co-pilot's surname in different ways (Bradsley, Bardsley, Daniel), so the crew is left unnamed here. These spellings come from a search of secondary pages and were not checked.
+    status: open
+    candidates:
+      - value: Bradsley
+        refs:
+          - doc-nicap-501015-pope-afb-case-page
+      - value: Bardsley
+        refs:
+          - doc-thinkaboutit-2026-pope-afb-1950
+    next_step: "Lean: leave unnamed. Next: find the AP original."
+open_questions:
+  - id: oq-pope-link
+    question: Is the Reserve captain's object one of the airline crew's? He thinks it likely; the record card links nothing.
+  - id: oq-pope-ap
+    question: What is the text and page of the original AP story and the Raleigh News and Observer clipping?
+  - id: oq-pope-caa
+    question: Do the earlier similar reports said to have reached the Florence CAA office exist anywhere?
+  - id: oq-pope-army
+    question: Is there a Third Army record of the Army investigation that a NICAP note mentions, and what did Ruppelt mean by missing 1950 files?
+  - id: oq-pope-skeptic
+    question: Did any skeptical writer discuss the case?
+claims_ledger:
+  - claim: Four shiny objects about 100 feet across were seen from an airline DC-4 near Pope AFB.
+    status_as_written: Press report in the file; Blue Book card UNIDENTIFIED with no reasoning
+    refs:
+      - doc-bb-1950-10-15-pope-afb-file-821
+  - claim: The Reserve captain's object may be the same as the airline's, moving at about 1,200 mph.
+    status_as_written: His own conjecture from assumed figures
+    refs:
+      - doc-bb-1950-10-15-pope-afb-file-821
+narrative_drift:
+  - topic: Number, size and behaviour of the airline objects
+    earliest: '17 Oct 1950 clipping and record card: four objects, about 100 ft, backed away, burst of speed'
+    later: 'NICAP page (undated), via Gross: same account with 4:20 p.m. and two observers.'
+    refs:
+      - doc-bb-1950-10-15-pope-afb-file-821
+      - doc-nicap-501015-pope-afb-case-page
+  - topic: The Reserve captain's observer and time
+    earliest: '24 Oct 1950 letter: Army Reserve captain, 1623 or 1625 EST'
+    later: 'NICAP (undated): an Air Force pilot following a jet, 4:25 p.m.'
+    refs:
+      - doc-bb-1950-10-15-pope-afb-file-821
+      - doc-nicap-501015-pope-afb-jet-crossing-case-page
+  - topic: Length of pursuit
+    earliest: '24 Oct 1950 letter: about 3 minutes, an assumption'
+    later: '7 Oct 2026 web retelling: a three-minute pursuit (search summary only).'
+    refs:
+      - doc-bb-1950-10-15-pope-afb-file-821
+      - doc-thinkaboutit-2026-pope-afb-1950
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
