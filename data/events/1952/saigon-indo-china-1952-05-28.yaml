@@ -1,0 +1,147 @@
+id: evt-saigon-indo-china-1952-05-28
+record_type: event
+event_kind: encounter
+title: White-silver disc reported over Saigon, Indo-China, 28 May 1952
+category: uap
+region: Saigon, French Indo-China
+period: {start: '1952-05-28', end: '1952-05-28', note: 'About 10:30 local time, per the Blue Book record card.'}
+description: "On the morning of 28 May 1952 people in central Saigon, including two businessmen quoted by a local newspaper, saw one round white-silver object come out of a cloud and move fast and in a straight line to another. The U.S. air attache's office forwarded the 12 June newspaper account in translation, could find no other observers, and Project Blue Book recorded the case as Unknown. The file is four pages; no press, skeptic or French-language source beyond the translation has been found."
+write_up: docs/events/saigon-indo-china-1952-05-28.md
+case_types: [lights, government_release]
+duration:
+  as_written: approximately two minutes
+  approx_minutes: 2
+  source: bluebook-1952-05-28-saigon-indo-china
+  note: The record card gives two minutes; the second witness in the newspaper speaks of several seconds in clear view (conflict cf-saigon-duration).
+witnesses_summary:
+- role: civilian
+  note: Two businessmen quoted by the newspaper, within a crowd the article describes as large; the reporting officer found no other observers.
+  source: bluebook-1952-05-28-saigon-indo-china
+- role: unknown
+  note: The number of other people who looked up is not known.
+  source: bluebook-1952-05-28-saigon-indo-china
+objects_summary:
+  text: One round white-silver disc in daylight, no sound, trail or halo reported; it passed from one cloud to another in a straight line at high speed.
+  source: bluebook-1952-05-28-saigon-indo-china
+explanation_families:
+- id: unidentified_per_blue_book
+  label: Recorded as unidentified by Project Blue Book
+- id: balloon_considered
+  label: A weather balloon, raised and questioned in the sources
+members:
+  reports: [bluebook-1952-05-28-saigon-indo-china]
+  documents: [doc-bb-1952-05-28-saigon-indo-china, doc-saigon-1952-06-12-newspaper-article, doc-usaf-bb-case-listing-1947-1958, doc-nara-1976-t1206-roll-1-index, doc-nara-t1206-roll-10, doc-patrickgross-2015-bluebook-unknowns-list, doc-nicap-casebook-1952-jan-jun, doc-thinkaboutitdocs-1952-05-16-31-archive]
+  people: ['anon:saigon-1952-businessman-1', 'anon:saigon-1952-businessman-2', 'anon:saigon-1952-air-attache-reporting-officer']
+  analyses: [ana-bluebook-1952-05-28-saigon-indo-china-af-evaluation, ana-saigon-1952-first-witness-balloon-considered, ana-saigon-1952-weather-service-no-balloon, ana-saigon-1952-air-attache-comments]
+timeline:
+  - when: "1952, undated"
+    start: "1952"
+    what: "Blue Book records the case as Unknown (record card) and Unidentified (case listing)."
+    records: [ana-bluebook-1952-05-28-saigon-indo-china-af-evaluation]
+    sources: [{ref: doc-usaf-bb-case-listing-1947-1958, strength: verified_ocr_or_transcription}]
+  - when: "28 May 1952, 8:00 a.m."
+    start: "1952-05-28T08:00"
+    what: "A weather balloon is released and bursts after about 50 minutes (per the weather service as quoted in the newspaper)."
+    sources: [{ref: doc-bb-1952-05-28-saigon-indo-china, strength: verified_primary}]
+  - when: "28 May 1952, about 10:15"
+    start: "1952-05-28T10:15"
+    what: "The reporting officer later says he passed the area and saw nothing."
+    records: [ana-saigon-1952-air-attache-comments]
+    sources: [{ref: doc-bb-1952-05-28-saigon-indo-china, strength: verified_primary}]
+  - when: "28 May 1952, about 10:00-11:00"
+    start: "1952-05-28T10:30"
+    what: "The sighting over central Saigon; the record card gives 1030 local, two minutes."
+    records: [bluebook-1952-05-28-saigon-indo-china]
+    sources: [{ref: doc-bb-1952-05-28-saigon-indo-china, strength: verified_primary}]
+  - when: "12 June 1952"
+    start: "1952-06-12"
+    what: "A Saigon French-language newspaper prints the account with two businessmen quoted (seen only in translation)."
+    sources: [{ref: doc-saigon-1952-06-12-newspaper-article, strength: secondary_only}]
+  - when: "about 14 June 1952"
+    start: "1952-06-14"
+    what: "The acting air attache forwards the translation in report IR-172-52 with the officer's comments."
+    records: [ana-saigon-1952-air-attache-comments]
+    sources: [{ref: doc-bb-1952-05-28-saigon-indo-china, strength: verified_primary}]
+  - when: "1976"
+    start: "1976"
+    what: "The NARA index of microfilm T1206 lists the file (roll 10, file number 1232 as counted)."
+    sources: [{ref: doc-nara-1976-t1206-roll-1-index, strength: verified_ocr_or_transcription}]
+conflicts:
+  - id: cf-saigon-time
+    record: bluebook-1952-05-28-saigon-indo-china
+    field: observed.start
+    description: "Time of the sighting."
+    status: open
+    candidates:
+      - {value: "1030 local and 0230 GMT on the record card (1030 at +7 would be 0330 GMT)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+      - {value: "Between 10:00 and 11:00 (newspaper)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+      - {value: "Exactly 10:30 (one witness)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+    next_step: "Lean: the sources agree on about 10:30 local and disagree on the GMT conversion. Next: read the original card entry and the French newspaper."
+  - id: cf-saigon-altitude
+    record: bluebook-1952-05-28-saigon-indo-china
+    field: features.altitude
+    description: "Height of the object."
+    status: open
+    candidates:
+      - {value: "3,500 m (newspaper)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+      - {value: "7,000-8,000 ft (air attache)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+    next_step: "Lean: 3,500 m is about 11,500 ft, so the two figures differ. Next: find the French original."
+  - id: cf-saigon-size
+    record: bluebook-1952-05-28-saigon-indo-china
+    field: features.size
+    description: "Apparent size of the object."
+    status: open
+    candidates:
+      - {value: "As big around as a B-29 fuselage (first witness)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+      - {value: "A 2-3 cm chip (second witness)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+    next_step: "Lean: different kinds of comparison (real size at a distance and apparent size). Next: none without the original wording."
+  - id: cf-saigon-duration
+    record: bluebook-1952-05-28-saigon-indo-china
+    field: observed.duration
+    description: "How long the object was in view."
+    status: open
+    candidates:
+      - {value: "About 2 min (record card)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+      - {value: "Several seconds in clear view (second witness)", refs: [doc-bb-1952-05-28-saigon-indo-china]}
+    next_step: "Lean: the card may count more than the clear view. Next: the French original."
+open_questions:
+  - id: oq-saigon-newspaper
+    question: "Which newspaper printed the 12 June 1952 article, and what does the French original say?"
+    records: [doc-saigon-1952-06-12-newspaper-article]
+  - id: oq-saigon-card-date
+    question: "Is the date on the record card 28 May or, as one catalogue suggests, 26 May? The report reads 28 May; the newspaper date is 12 June."
+    records: [bluebook-1952-05-28-saigon-indo-china, doc-thinkaboutitdocs-1952-05-16-31-archive]
+  - id: oq-saigon-delay
+    question: "Why did the report take about two weeks, and did any military or air observer see it?"
+    records: [ana-saigon-1952-air-attache-comments]
+  - id: oq-saigon-balloon
+    question: "What altitude does the 8:00 a.m. balloon figure give (one digit unreadable), and is there a release log?"
+    records: [ana-saigon-1952-weather-service-no-balloon]
+  - id: oq-saigon-margin
+    question: "Does the unsigned margin estimate of about 90 mph use the 3,500 m or the 7,000-8,000 ft figure?"
+    records: [doc-bb-1952-05-28-saigon-indo-china]
+  - id: oq-saigon-catalogs
+    question: "Do the NICAP chronology and NOUFORS pages add any independent source beyond the Blue Book card and Berliner?"
+    records: [doc-nicap-casebook-1952-jan-jun, doc-thinkaboutitdocs-1952-05-16-31-archive]
+claims_ledger:
+  - claim: A balloon was not released at the time of the sighting
+    status_as_written: The weather service's remark as quoted in the newspaper; no log seen.
+    refs: [doc-bb-1952-05-28-saigon-indo-china]
+  - claim: Other observers, including military, existed
+    status_as_written: The newspaper says many people looked; the reporting officer found none besides the quoted businessmen.
+    refs: [doc-bb-1952-05-28-saigon-indo-china]
+  - claim: The object's speed and altitude
+    status_as_written: Jet or meteor speed (second witness); altitude 3,500 m (newspaper) or 7,000-8,000 ft (attache); an unsigned margin estimate of about 90 mph.
+    refs: [doc-bb-1952-05-28-saigon-indo-china]
+narrative_drift:
+  - topic: Who saw it and how
+    earliest: The translated newspaper and officer's file (12-14 June 1952) name two businessmen, a ceremony at the port, a balloon query, two altitude figures and the officer's doubts.
+    later: Later catalogues (NICAP casebook, undated; Think About It Docs, 2026) keep the 10:30 time, the crowd at a ceremony and about two minutes, and drop the businessmen, balloon query, altitudes and officer's doubts.
+    refs: [doc-bb-1952-05-28-saigon-indo-china, doc-nicap-casebook-1952-jan-jun, doc-thinkaboutitdocs-1952-05-16-31-archive]
+  - topic: Date
+    earliest: 28 May 1952 (newspaper and report).
+    later: One catalogue notes the record card's date may read 26 May and keeps 28 May following another list.
+    refs: [doc-thinkaboutitdocs-1952-05-16-31-archive]
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)

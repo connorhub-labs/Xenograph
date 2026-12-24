@@ -12,7 +12,7 @@ At about 11:20 on 29 March 1952 the pilot of a T-6, climbing at about 6,000 ft s
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 12 | 4 verified_ocr, 3 verified, 3 located, 2 secondary_only |
+| Documents | 12 | 4 verified_ocr, 3 verified, 3 secondary_only, 2 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
