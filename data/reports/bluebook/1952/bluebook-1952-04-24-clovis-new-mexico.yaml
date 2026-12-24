@@ -22,8 +22,18 @@ source_ref:
     item: 1151 Clovis, New Mexico
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Case file read on the page images (record card, two teletypes, extract from a status report). The first teletype
-    body is too faint to read.
+  - ref: doc-nicap-1952jj-casebook-clovis-entry
+    note: 'NICAP casebook entry: 8:10 p.m., many orange-amber lights, about five minutes (UFO-research side; derived from
+      the Blue Book list and the Berliner/FUFOR Index).'
+    verification: verified
+  - ref: doc-nicap-chronology-1952-clovis-entry
+    note: 'NICAP chronology entry (BBU 1151): 8:10 p.m., motionless to very fast.'
+    verification: verified
+  - ref: doc-thinkaboutitdocs-1952-april-sightings
+    note: Compiled web page, appears derived from the file; adds the wife, moonlight and about 30 seconds.
+    verification: secondary_only
+  note: Case file read on the page images (record card, two teletypes, extract from a status report). The first teletype body
+    is too faint to read.
 category: aerial
 observed:
   start:
@@ -50,8 +60,7 @@ location:
   status: known
   origin: source_text
   ref: doc-bb-1952-04-24-clovis-file-1151
-  note: The teletype also gives map coordinates, but some digits are too faint to read. The record card says Clovis, New
-    Mexico.
+  note: The teletype also gives map coordinates, but some digits are too faint to read. The record card says Clovis, New Mexico.
 witnesses:
   count:
     value: 2
@@ -66,13 +75,25 @@ witnesses:
   - civilian
 features:
   object_count:
-    as_written: many
-    status: known
+    as_written: many / not sure many or one
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1952-04-24-clovis-file-1151
-    pages: p. 1, p. 2
-    verification: verified
-    note: The card says "many"; the teletype says the source was not sure whether there were many or just one.
+    candidates:
+    - as_written: many
+      value: many
+      origin: source_text
+      ref: doc-bb-1952-04-24-clovis-file-1151
+      pages: p. 1
+      verification: verified
+      note: Record card.
+    - as_written: not sure whether many or just one
+      value: unsure
+      origin: source_text
+      ref: doc-bb-1952-04-24-clovis-file-1151
+      pages: p. 2
+      verification: verified
+      note: Teletype from the wing intelligence office.
+    note: The card and the teletype of the same file differ on how many lights there were.
   shape:
   - term: point_light
     as_written: '"Lights" shape'
@@ -93,8 +114,8 @@ features:
   motion:
   - term: erratic
     as_written: Moved all directions in erratic manner
-    detail: The teletype says the lights stayed motionless for periods of seconds (the number is faint) and then moved
-      at "terrific speed" in different directions; no formation.
+    detail: The teletype says the lights stayed motionless for periods of seconds (the number is faint) and then moved at
+      "terrific speed" in different directions; no formation.
     origin: source_text
     ref: doc-bb-1952-04-24-clovis-file-1151
     pages: p. 1, p. 2
@@ -132,23 +153,23 @@ details:
   pages: p. 4
   verification: verified
 - text: 'Air Force evaluation as stated: the record card has "Unknown" ticked in the conclusions box; the case listing gives
-    the evaluation as Unidentified. The estimates of altitude, distance and speed in the teletype have unreadable digits
-    and are not recorded here.'
+    the evaluation as Unidentified. The estimates of altitude, distance and speed in the teletype have unreadable digits and
+    are not recorded here.'
   as_written: Unknown
   origin: source_text
   ref: doc-bb-1952-04-24-clovis-file-1151
   pages: p. 1
   verification: verified
-summary: 'At about 2010 on 24 April 1952 the Clovis air base flight surgeon, with his wife confirming, saw from the ground
+summary: At about 2010 on 24 April 1952 the Clovis air base flight surgeon, with his wife confirming, saw from the ground
   a group of orange-amber lights between the base and Clovis, New Mexico, to the south-east toward Lubbock. They were first
   separate and then a blob, fused and split, went on and off as if controlled, stayed still for seconds, then moved fast in
-  different directions and went out, over about 5 minutes on a clear moonlit night. The record card has "Unknown" ticked.'
+  different directions and went out, over about 5 minutes on a clear moonlit night. The record card has "Unknown" ticked.
 privacy:
   names_removed: true
   note: The names of the flight surgeon and his wife are blacked out on the copy; they stay unnamed.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-21'
+  updated: '2026-12-24'
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
