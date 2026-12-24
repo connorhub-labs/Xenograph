@@ -1,22 +1,94 @@
 id: evt-annandale-virginia-1952-07-29
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Annandale, Virginia, 29 July 1952 (orange light)
 category: uap
 period:
-  start: '1952-07-29'
+  start: 1952-07-29T21:35-04:00
+  end: 1952-07-29T21:35-04:00
 region: Annandale, Virginia
-description: 'A Flying Object Report message records a woman near Annandale who at 9:35 p.m. saw a bright orange light high
-  in the sky moving jerkily westward, brighter and higher than the lights of two planes she saw flying away from it; two other
-  adults saw it too. Not compiled: known only from the PURSUE catalog description; the file has not been read here, and no
-  press, UFO-research or skeptic account has been looked for.'
+description: At 9:35 p.m. Eastern Daylight Time on 29 July 1952 a woman near Annandale, Virginia, saw a bright orange light
+  high in the sky moving in jumps toward the west. She saw two planes flying away from it and judged it was not a plane, because
+  it was much brighter and higher than plane lights; two other adults also saw it. The only source found is an Air Force Flying
+  Object Report teletype of 30 July 1952, released in PURSUE in December 2026. It gives no duration, weather, sketch or evaluation,
+  and no press, UFO-research or skeptic account was found.
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d244
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d244
+members:
+  reports:
+    - annandale-1952-07-29-flyobrpt
+  documents:
+    - doc-pursue-dow-uap-d244
+  people:
+    - witness:annandale-1952-07-29-observer
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+conflicts: []
+write_up: docs/events/annandale-virginia-1952-07-29.md
+case_types:
+  - lights
+  - government_release
+witnesses_summary:
+  - role: civilian
+    count: 3
+    note: A woman and two other adults, all private persons.
+    source: annandale-1952-07-29-flyobrpt
+objects_summary:
+  text: One bright orange light high in the sky, moving in jumps toward the west; two planes seen flying away from it.
+  source: annandale-1952-07-29-flyobrpt
+timeline:
+  - when: 29 July 1952, 9:35 p.m. EDT
+    start: 1952-07-29T21:35-04:00
+    what: A woman and two other adults near Annandale see a bright orange light high in the sky moving in jumps westward.
+    records:
+      - annandale-1952-07-29-flyobrpt
+    sources:
+      - ref: doc-pursue-dow-uap-d244
+        strength: verified_primary
+  - when: 30 July 1952, 0448Z (12:48 a.m. EDT, computed)
+    start: 1952-07-30T00:48-04:00
+    what: Air Force headquarters files the Flying Object Report to the Air Technical Intelligence Center and Air Defense Command
+      (AFOIN 54697).
+    records:
+      - annandale-1952-07-29-flyobrpt
+    sources:
+      - ref: doc-pursue-dow-uap-d244
+        strength: computed
+  - when: 30 July 1952, 9:19 a.m.
+    start: 1952-07-30T09:19-04:00
+    what: The Army G-2 message centre stamps the message as received.
+    records:
+      - annandale-1952-07-29-flyobrpt
+    sources:
+      - ref: doc-pursue-dow-uap-d244
+        strength: verified_primary
+  - when: 11 December 2026
+    start: '2026-12-11'
+    what: The teletype is released in PURSUE release 09 as DOW-UAP-D244.
+    records:
+      - annandale-1952-07-29-flyobrpt
+    sources:
+      - ref: doc-pursue-dow-uap-d244
+        strength: verified_primary
+claims_ledger:
+  - claim: The observer was positive the light was not a plane, being much brighter and higher than plane lights.
+    refs:
+      - doc-pursue-dow-uap-d244
+    status_as_written: Teletype text, p. 3; the observer's own judgement as relayed; no evaluation is attached.
+open_questions:
+  - id: oq-ann-press
+    question: Did Washington-area papers of 30-31 July 1952 carry an Annandale item? Not searched.
+    records:
+      - annandale-1952-07-29-flyobrpt
+  - id: oq-ann-file
+    question: Does a Blue Book case file exist for this date? None was found by name in the archive.
+    records:
+      - annandale-1952-07-29-flyobrpt
+  - id: oq-ann-dist
+    question: Why was the message copied to CIA and JCS, and was that the standard distribution? Not stated.
+    records:
+      - annandale-1952-07-29-flyobrpt
