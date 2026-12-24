@@ -1,0 +1,61 @@
+id: ana-nicap-chronology-1955-cochise-state-and-card-error
+record_type: analysis
+kind: data_quality
+title: 'NICAP 1955 chronology: the Cochise place is in Arizona and the 1 January 1955 record cards belong to the 1 February
+  sighting'
+about:
+  - bluebook-1955-02-01-chochise-new-mexico
+  - bluebook-1955-01-01-cochise-new-mexico
+responds_to:
+  - ana-bluebook-1955-02-01-chochise-new-mexico-af-evaluation
+response_stance:
+  ana-bluebook-1955-02-01-chochise-new-mexico-af-evaluation: partly_agrees
+family: records_misfiled
+author:
+  type: organization
+  name: 'NICAP (chronology entries; researchers credited on the page: Sparks, Greenwood, Ridge, Berliner, NARCAP)'
+date:
+  status: not_stated
+  note: The chronology page is undated.
+method: A chronology note comparing the two Blue Book Cochise entries. The page credits other researchers; the reasoning behind
+  the note is not given in the text read.
+evidence_docs:
+  - doc-nicap-chronology-1955-full-report
+  - doc-bb-1955-01-01-cochise-file-3382
+  - doc-bb-1955-02-01-cochise-file-3414
+points:
+  - claim: Cochise in the 1 February entry is Cochise in Arizona, not New Mexico.
+    as_written: Arizona [not NM as previously presented]
+    evidence:
+      - ref: doc-nicap-chronology-1955-full-report
+        pages: 1 February 1955 entry
+        verification: verified_ocr
+    bearing: supports
+    verification: secondary_only
+    note: The teletype's weather item names Tucson and Douglas, Arizona (p. 5), which fits an Arizona location without settling
+      it.
+  - claim: The 1 January 1955 record cards carry a wrong date, time and place, and the correct date is 1 February.
+    evidence:
+      - ref: doc-nicap-chronology-1955-full-report
+        pages: 1 January 1955 entry
+        verification: verified_ocr
+    bearing: supports
+    verification: secondary_only
+  - claim: 'The two files differ on object, time and place: the 1 January cards give a metallic disc, 6:44 a.m., 30 miles
+      east, and a B-25 with an instructor and a student; the 1 February teletype gives a red and white sphere, an evening
+      time and 20 miles east.'
+    evidence:
+      - ref: doc-bb-1955-01-01-cochise-file-3382
+        pages: p. 1
+        verification: verified
+      - ref: doc-bb-1955-02-01-cochise-file-3414
+        pages: p. 1, p. 5
+        verification: verified
+    bearing: complicates
+    verification: verified
+    note: Recorded because it complicates the note's own hypothesis that the cards describe one incident.
+limitations: Read as extracted web text; the page gives no reasoning of its own and credits others.
+verification: verified_ocr
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
