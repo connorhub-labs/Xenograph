@@ -16,20 +16,33 @@ source_ref:
     item: 4379 Dallas, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-nicap-1956-chronology-dallas-entry
+    pages: the Dallas entry
+    note: NICAP chronology entry (compilation credited to Don Berliner) restates the case with a clock time of about 9 p.m. and a Marine Corps technical sergeant and family as observers.
+    verification: verified
+  - ref: doc-ufocasebook-bluebook-unknowns-2-dallas-entry
+    note: Unknowns list entry (secondary read) gives a duration of 23 minutes.
+    verification: secondary_only
   note: Case file read on page images (record card and three faint teletype pages).
 category: aerial
 observed:
   start:
-    as_written: 4 September 1956; GMT 05/0300Z; "night"
-    value: '1956-09-05T03:00:00+00:00'
-    precision: approx_hour
-    status: known
-    origin: source_text
-    ref: doc-bb-1956-09-04-dallas-texas-case-file
-    pages: p. 1, p. 3
-    verification: verified
-    note: 0300Z on the 5th falls in the evening of the 4th on a US Central clock. The teletype's own date line (p. 3) is partly
-      unreadable.
+    as_written: 4 September 1956; GMT 05/0300Z (card); about 9 p.m. (NICAP)
+    status: conflicting
+    candidates:
+    - value: '1956-09-05T03:00:00+00:00'
+      as_written: GMT 05/0300Z
+      origin: source_text
+      ref: doc-bb-1956-09-04-dallas-texas-case-file
+      pages: p. 1, p. 3
+      verification: verified
+    - value: about 9 p.m. on 4 September 1956 (time zone not stated)
+      as_written: about 9 p.m.
+      origin: secondary
+      ref: doc-nicap-1956-chronology-dallas-entry
+      pages: the Dallas entry
+      verification: verified
+    note: 0300Z is 10 p.m. Central Daylight Time (computed). If NICAP's 9 p.m. is also Central Daylight Time (0200Z) the two are an hour apart; the group may be a transmission time. The teletype's own date line is partly unreadable.
   duration:
     as_written: 23 minutes (card); approx 23 min (teletype)
     value: 23 min
@@ -57,8 +70,8 @@ witnesses:
   kind:
   - military
   - civilian
-summary: On the night of 4 September 1956 (date-time group 05/0300Z) military and civilian observers at Hensley Air Force
-  Base (Grand Prairie) and Dallas, Texas, reported one star-shaped object, about the size of a dime, white changing to red,
+summary: On the night of 4 September 1956 (date-time group 05/0300Z) military and civilian observers at the Hensley tower
+  (Hensley Field, Grand Prairie) and Dallas, Texas, reported one star-shaped object, about the size of a dime, white changing to red,
   stationary at about 20,000 ft for around 20 minutes and then moving west at about 200 knots; the observation lasted about
   23 minutes. The record card marks it Unidentified, with a comment that it moved against the prevailing wind and stood still
   for 20 minutes, which the card says suggests a possible astronomical body.
@@ -98,6 +111,16 @@ details:
   origin: source_text
   ref: doc-bb-1956-09-04-dallas-texas-case-file
   pages: p. 1
+  verification: verified
+- text: The speed digits on the card conflict between readings. The page-image reading gave about 200 knots, the NICAP entry says 200 knots, and the archive.org text layer of the card reads 300 knots. The teletype digits are not readable.
+  origin: source_text
+  ref: doc-bb-1956-09-04-dallas-texas-case-file
+  pages: p. 1
+  verification: verified
+- text: NICAP's entry names a U.S. Marine Corps technical sergeant and family as the observers. The case file does not say whether the tower airman on the teletype and these observers are the same people, and they are not linked here.
+  origin: secondary
+  ref: doc-nicap-1956-chronology-dallas-entry
+  pages: the Dallas entry
   verification: verified
 features:
   object_count:
