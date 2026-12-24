@@ -10,13 +10,23 @@ author:
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+method: Blue Book's case evaluation as entered in its typed case listing and on the case-file record card, which gives two
+  conclusions, "(1) UNIDENTIFIED (2) Astro (VENUS)", with the summary box reading "SEE CASE FILE".
 evidence_docs:
+- doc-bb-1967-02-27-grand-haven-michigan
 - doc-usaf-bb-case-listing-1966-1969
 - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: 1. UNIDENTIFIED | 2. Astro (VENUS)
 points:
+- claim: The record card of the case file carries both conclusions, Unidentified and Astro (Venus), and refers the reader
+    to the file; the card does not say which holds.
+  as_written: (1) UNIDENTIFIED (2) Astro (VENUS)
+  evidence:
+  - ref: doc-bb-1967-02-27-grand-haven-michigan
+    pages: p. 1
+    verification: verified
+  bearing: neutral
+  verification: verified
 - claim: Blue Book's case listing evaluates this entry as two or more evaluations, numbered in the listing.
   as_written: 1. UNIDENTIFIED | 2. Astro (VENUS)
   evidence:
@@ -32,10 +42,13 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+limitations: The card does not date the evaluation or give reasons; the reasoning sits in the investigator's report, attributed
+  to the investigator (see the Dearborn investigator analysis), not to Blue Book's evaluators.
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-23'
+family: not_identified
