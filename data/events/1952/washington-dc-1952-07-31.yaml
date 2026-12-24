@@ -1,23 +1,154 @@
 id: evt-washington-dc-1952-07-31
 record_type: event
 event_kind: encounter
-record_status: stub
-title: South of Bolling AFB, Washington, D.C., July 1952 (silver object; date from the catalog only)
+record_status: in_progress
+title: South of Bolling AFB, Washington, D.C., 30 or 31 July 1952 (silver object with two lights)
 category: uap
 period:
   start: '1952-07-31'
+  end: '1952-07-31'
+  note: The catalog's incident date, which is also the date of the message; the message gives no observation date and its
+    date-time group precedes 1840 EDT on 31 July (cf-wdc52-0731-date).
 region: About two miles south of Bolling AFB, Washington, D.C.
-description: 'A Flying Object Report message records an Air Force captain who, watching a plane land at Bolling AFB at 6:40
-  p.m., saw a stationary silver object with two lights like headlights, silent and without a trail, for about two minutes
-  by eye and with binoculars. The catalog gives the incident date as 31 July 1952 but says the report itself gives no date,
-  so the day here is the catalog''s. Not compiled: known only from the PURSUE catalog description; the file has not been read
-  here, and no press, UFO-research or skeptic account has been looked for.'
+description: 'A Department of the Army staff copy of an Air Force Flying Object Report message (AFOIN 54777, sent 31 July
+  1952) records that an Air Force captain, watching a plane land at Bolling AFB at 1840 EDT, saw one silver-colored object
+  with two lights described as head-lights, apparently immobile, silent and without a visible trail, for about two minutes,
+  by eye and through 50 mm binoculars, from a point about two miles south of the base. The message gives no observation date;
+  the catalog''s 31 July is the message date, and the message was sent at 08:44 EDT that day, before the time of the sighting,
+  so the day is open. The file is the only source found: no Blue Book entry, press story, UFO-research account or skeptic
+  commentary was located, and no analysis is attributed.'
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d246
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d246
+members:
+  reports:
+    - rpt-1952-07-31-bolling-south-silver-object
+  documents:
+    - doc-pursue-dow-uap-d246
+    - doc-afoin-1952-08-01-public-release-sensitive-subject
+    - doc-dod-1952-07-29-samford-press-conference-minutes
+    - doc-evening-star-1952-07-30-pentagon-says-saucers
+  people:
+    - anon:wdc-1952-07-31-af-captain
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - lights
+duration:
+  as_written: about 2 minutes
+  approx_minutes: 2
+  source: rpt-1952-07-31-bolling-south-silver-object
+witnesses_summary:
+  - role: military
+    count: 1
+    note: A USAF captain.
+    source: rpt-1952-07-31-bolling-south-silver-object
+objects_summary:
+  text: One silver-colored object with two lights, silent, apparently immobile, no trail.
+  source: rpt-1952-07-31-bolling-south-silver-object
+timeline:
+  - when: 31 Jul 1952
+    start: '1952-07-31'
+    what: The Army Staff Communications Office logs its copy as DA IN 167530.
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    sources:
+      - ref: doc-pursue-dow-uap-d246
+        strength: verified_ocr_or_transcription
+  - when: 31 Jul 1952, 12:44Z (08:44 EDT)
+    start: 1952-07-31T08:44-04:00
+    what: HQ USAF (AFOIN) sends the Flying Object Report to ATIC, Wright-Patterson, and Ent AFB, Colorado (message AFOIN 54777).
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    sources:
+      - ref: doc-pursue-dow-uap-d246
+        strength: verified_ocr_or_transcription
+  - when: 30 or 31 Jul 1952 (day not stated), 18:40 EDT
+    start: 1952-07-31T18:40-04:00
+    what: A USAF captain watching a plane land at Bolling AFB sees one silver object with two lights about two miles south
+      of the base for about two minutes.
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    sources:
+      - ref: doc-pursue-dow-uap-d246
+        strength: verified_ocr_or_transcription
+  - when: about 1 Aug 1952
+    start: '1952-08-01'
+    what: An Army G-2 receipt stamp is on the copy; the date is garbled in the text layer and approximate.
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    sources:
+      - ref: doc-pursue-dow-uap-d246
+        strength: verified_ocr_or_transcription
+  - when: 11 Dec 2026
+    start: '2026-12-11'
+    what: The message is published in the PURSUE release 09 collection.
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    sources:
+      - ref: doc-pursue-dow-uap-d246
+        strength: located
+conflicts:
+  - id: cf-wdc52-0731-date
+    record: rpt-1952-07-31-bolling-south-silver-object
+    field: observed.start
+    description: The day of the sighting. The catalog gives 31 July 1952; the message gives no day, and its date-time group
+      (311244Z, 08:44 EDT on 31 July) is earlier than the stated sighting time of 1840 EDT.
+    status: open
+    candidates:
+      - value: 31 July 1952 (catalog incident date; also the message date)
+        refs:
+          - doc-pursue-dow-uap-d246
+      - value: 30 July 1952 or earlier (computed from the date-time group; not stated in the message)
+        refs:
+          - doc-pursue-dow-uap-d246
+    next_step: 'Lean: none. Next: find the Blue Book folder or ATIC copy of the message, and Washington press for 30 Jul to
+      1 Aug 1952.'
+open_questions:
+  - id: oq-wdc52-0731-date
+    question: 'Which day was the object seen: 30 July, 31 July or another?'
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    next_sources:
+      - doc-pursue-dow-uap-d246
+  - id: oq-wdc52-0731-unit
+    question: Which unit was the captain with, and what was his role at Bolling?
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    next_sources: []
+  - id: oq-wdc52-0731-file
+    question: Did ATIC or Project Blue Book open a file or give an evaluation?
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    next_sources: []
+  - id: oq-wdc52-0731-items
+    question: What do items 6 to 9 of the message (answered "Unknown" and "Negative") ask?
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    next_sources:
+      - doc-pursue-dow-uap-d246
+  - id: oq-wdc52-0731-press
+    question: Did Washington papers (Evening Star, Post, Daily News, 31 Jul to 2 Aug 1952) mention it? None found.
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    next_sources: []
+  - id: oq-wdc52-0731-wave
+    question: Is it related to the late-July 1952 Washington reports? The message states no link.
+    records:
+      - rpt-1952-07-31-bolling-south-silver-object
+    next_sources: []
+claims_ledger:
+  - claim: A silver object with two lights hung motionless about two miles south of Bolling AFB for about two minutes.
+    status_as_written: Reported by one USAF captain in the Flying Object Report message; no other source found and no evaluation
+      seen.
+    refs:
+      - doc-pursue-dow-uap-d246
+narrative_drift:
+  - topic: Account of the sighting
+    earliest: 'Message of 31 July 1952: silver object, two "incandescent head-lights", immobile, silent, about two minutes
+      (as read on the text layer)'
+    later: 'Catalog description (2026): the same facts, with 31 July as the incident date; no retellings found'
+    refs:
+      - doc-pursue-dow-uap-d246
