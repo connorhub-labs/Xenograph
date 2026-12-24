@@ -105,13 +105,29 @@ features:
     verification: verified
     note: The witnesses' estimate.
   altitude:
-    as_written: first spotted at 8,000 feet; leveled off about 1,000 feet
-    value: 8,000 ft at first sighting, 1,000 ft at level-off
-    status: known
+    status: conflicting
     origin: source_text
     ref: doc-bb-1952-06-22-korea-file-1323
-    pages: p. 3, p. 5
-    verification: verified
+    note: Read on shrunk page images the file gives 8,000 ft first seen and about 1,000 ft at level-off. Printed quotations of the same report text (Hynek 1977, Gross) give eight hundred and one hundred feet. See cf-korea-k6-altitude.
+    candidates:
+    - value: 8,000 ft at first sighting, 1,000 ft at level-off
+      as_written: first spotted at 8,000 feet; leveled off about 1,000 feet
+      origin: source_text
+      ref: doc-bb-1952-06-22-korea-file-1323
+      pages: p. 3, p. 5
+      verification: verified
+    - value: 800 ft at first sighting, 100 ft at level-off
+      as_written: first spotted at the altitude of eight hundred feet; leveled off about one hundred feet above the west end of the airstrip
+      origin: secondary
+      ref: doc-hynek-1977-hynek-ufo-report
+      pages: pp. 82-83
+      verification: verified_ocr
+    - value: 100 ft at level-off (first-sighting height not quoted)
+      as_written: suddenly leveled off at a point approximately one hundred feet above the west end of the airstrip
+      origin: secondary
+      ref: doc-gross-1952-ufos-history-june-july-20
+      pages: pp. 19-20
+      verification: verified_ocr
 details:
 - text: The observers were two Marine sergeants (a staff sergeant and a sergeant) working in the operations office of a Marine
     attack squadron, returning by jeep from the mess hall to work. The intelligence officer of the Marine air group who prepared
