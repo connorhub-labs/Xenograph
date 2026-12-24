@@ -17,14 +17,24 @@ source_ref:
     verification: verified_ocr
   - ref: doc-nara-t1206-roll-07
     item: file 824
-    note: The case file is on this roll (frames 1180-1184, inside the catalog unit titled for Pope AFB); read through
-      NARA's catalog images.
+    note: The case file is on this roll (frames 1180-1184, inside the catalog unit titled for Pope AFB); read through NARA's
+      catalog images.
   - ref: doc-patrickgross-2015-bluebook-unknowns-list
     item: 824 Bonlee, North Carolina
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Case file read on the page images (teletype, transmittal slip, Air Intelligence Information Report, back of form
-    and the observer's statement).
+  - ref: doc-patrickgross-bluebook-unknowns-1950-page-bonleen19501023
+    item: Bonlee, North Carolina entry
+    note: Secondary summary credited to a Berliner compilation; differs from the file on hover time, shape and porthole count.
+    verification: secondary_only
+  - ref: doc-thinkaboutitdocs-bonlee-dirigible
+    note: Secondary page citing the file; repeats its figures and takes four portholes from the statement.
+    verification: secondary_only
+  - ref: doc-rantnc-2024-10-01-history-unexplained-aerial
+    note: Late local retelling without sources.
+    verification: secondary_only
+  note: Case file read on the page images (teletype, transmittal slip, Air Intelligence Information Report, back of form and
+    the observer's statement).
 category: aerial
 observed:
   start:
@@ -53,8 +63,7 @@ location:
   status: known
   origin: source_text
   ref: doc-bb-1950-10-23-bonlee-file-824
-  note: The observer was driving south-east on the highway; the object was about two miles away beneath
-    the overcast.
+  note: The observer was driving south-east on the highway; the object was about two miles away beneath the overcast.
 witnesses:
   count:
     value: 1
@@ -66,6 +75,11 @@ witnesses:
   kind:
   - civilian
   - pilot
+  people:
+  - ref: witness:bonlee-1950-driver
+    role: witness
+    origin: source_text
+    source: doc-bb-1950-10-23-bonlee-file-824
 features:
   object_count:
     value: 1
@@ -77,10 +91,9 @@ features:
   shape:
   - term: oval
     as_written: similar in shape to a dirigible
-    detail: The observer's sketch is a long oval with a row of circles drawn inside it, annotated as four portholes that
-      looked dark against the light metallic surface. The message and the report form say three portholes about the centre,
-      one third from the top; the statement and sketch show four (see details). First taken for a water tank in Bonlee
-      until it moved.
+    detail: The observer's sketch is a long oval with a row of circles drawn inside it, annotated as four portholes that looked
+      dark against the light metallic surface. The message and the report form say three portholes about the centre, one third
+      from the top; the statement and sketch show four (see details). First taken for a water tank in Bonlee until it moved.
     origin: source_text
     ref: doc-bb-1950-10-23-bonlee-file-824
     pages: p. 1, p. 3, p. 5
@@ -117,14 +130,28 @@ features:
     pages: p. 1, p. 3
     verification: verified
   size:
+    status: conflicting
     as_written: approximately size of B-36 fuselage stacked double
-    value: apparent size about two B-36 fuselages stacked one above the other
-    status: known
-    origin: source_text
-    ref: doc-bb-1950-10-23-bonlee-file-824
-    pages: p. 1, p. 3, p. 5
-    verification: verified
-    note: An apparent size judged by a former Air Force pilot from about two miles; no length is given in feet.
+    candidates:
+    - value: apparent size about two B-36 fuselages stacked one above the other
+      as_written: approximately size of B-36 fuselage stacked double
+      origin: source_text
+      ref: doc-bb-1950-10-23-bonlee-file-824
+      pages: p. 1, p. 3, p. 5
+      verification: verified
+      note: Judged by a former Air Force pilot from about two miles; no length in feet.
+    - value: shape of a Convair C-99
+      as_written: dirigible or Convair C-99
+      origin: secondary
+      ref: doc-patrickgross-bluebook-unknowns-1950-page-bonleen19501023
+      verification: secondary_only
+      note: A shape comparison, not a size.
+    - value: about 100 feet long
+      as_written: about 100 feet long
+      origin: secondary
+      ref: doc-rantnc-2024-10-01-history-unexplained-aerial
+      verification: secondary_only
+      note: No source given.
   altitude:
     as_written: object beneath overcast of 600-800 feet
     status: not_stated
@@ -135,8 +162,7 @@ features:
     note: No altitude of the object is given; only that it was below the cloud base.
 details:
 - text: The observer reported no trail, exhaust, drive system or control surfaces visible, and made no estimate of speed.
-    The teletype adds that the report was sent under an Air Force letter of 8 September 1950 on reporting unconventional
-    aircraft.
+    The teletype adds that the report was sent under an Air Force letter of 8 September 1950 on reporting unconventional aircraft.
   origin: source_text
   ref: doc-bb-1950-10-23-bonlee-file-824
   pages: p. 1, p. 5
@@ -161,16 +187,23 @@ details:
   ref: doc-bb-1950-10-23-bonlee-file-824
   pages: p. 1, p. 3
   verification: verified
-summary: 'At 1242 on 23 October 1950 a former Air Force pilot driving south-east on Highway 421 about two miles west of Bonlee,
+- text: 'Secondary versions differ from the file on several points: a hover of 3 to 5 seconds (Gross page, credited to Berliner)
+    against 35 seconds in the file; three portholes (Gross) or three to four on each side (Rant) against three or four in
+    the file; the object about 700 feet up (Rant) where the file gives only the cloud base; south (Rant) against south-east
+    to south-south-east.'
+  origin: secondary
+  ref: doc-patrickgross-bluebook-unknowns-1950-page-bonleen19501023
+  verification: secondary_only
+summary: At 1242 on 23 October 1950 a former Air Force pilot driving south-east on Highway 421 about two miles west of Bonlee,
   North Carolina, saw one aluminum-coloured object of dirigible shape, about two miles away beneath a 600-800 ft overcast,
   with a row of portholes. It was about the size of two B-36 fuselages stacked, made no sound and showed no trail. It moved
-  south-east to south-south-east, hovered for 35 seconds and disappeared into the overcast, about 40 seconds in all. The
-  Ninth Air Force teletype and the Air Intelligence Information Report carry no evaluation of their own; Blue Book''s case
-  listing evaluates the case Unidentified.'
+  south-east to south-south-east, hovered for 35 seconds and disappeared into the overcast, about 40 seconds in all. The Ninth
+  Air Force teletype and the Air Intelligence Information Report carry no evaluation of their own; Blue Book's case listing
+  evaluates the case Unidentified.
 privacy:
   names_removed: true
-  note: The message and the statement name the observer and give a home address; both are left out. Officers' names on
-    the forwarding papers are not repeated.
+  note: The message and the statement name the observer and give a home address; both are left out. Officers' names on the
+    forwarding papers are not repeated.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
