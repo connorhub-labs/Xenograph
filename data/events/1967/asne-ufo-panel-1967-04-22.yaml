@@ -1,26 +1,190 @@
 id: evt-asne-ufo-panel-1967-04-22
 record_type: event
 event_kind: proceeding
-record_status: stub
+record_status: in_progress
 title: American Society of Newspaper Editors UFO panel, 22 April 1967
 category: uap
+description: "A session titled 'The UFOs -- What Goes on Here?' at the annual convention of the American Society of Newspaper Editors in Washington, D.C., on Saturday 22 April 1967. McDonald (1968) says he sat on the panel, that Powell was asked there to summarize his Willow Grove sighting, and that Menzel and Klass were present. A 2008 blog post lists Quintanilla, Menzel, McDonald, Powell and McClave among the speakers. The session is printed in the society's 1967 proceedings, which the archive has not read, so every account of what was said is second-hand. McDonald's prepared paper for the meeting is also held."
 period:
-  start:
-    as_written: April 22, 1967
-    value: '1967-04-22'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-description: 'A UFO panel at the annual meeting of the American Society of Newspaper Editors. McDonald (1968) says he sat
-  on the panel, that Powell was asked there to summarize his Willow Grove sighting, and that Menzel and Klass were present;
-  a 2008 blog post lists Quintanilla, Menzel and McDonald and says Powell and McClave spoke first. Not compiled yet: these
-  details come only from the records that mention it. McDonald''s paper for the meeting is doc-mcdonald-1967-04-22-greatest-scientific-problem-damon.'
+  start: '1967-04-22'
+  end: '1967-04-22'
+  note: The session on Saturday 22 April, within the convention of 20-22 April.
+write_up: docs/events/asne-ufo-panel-1967-04-22.md
+proceeding:
+  type: public_meeting
+  body: American Society of Newspaper Editors
+  venue: "Washington, D.C. (annual convention, 20-22 April 1967)"
+  date: '1967-04-22'
+  format: in_person
+  transcript: doc-asne-1967-problems-of-journalism
+  participants:
+    - ref: person:james-mcdonald
+      role: panelist
+      affiliation: University of Arizona
+      note: Says in 1968 he sat on the panel; the blog post lists him among the speakers.
+    - ref: person:william-c-powell
+      role: witness
+      affiliation: Pilot in the Willow Grove report
+      note: Asked to summarize his sighting (McDonald 1968); the blog post says he spoke first.
+    - ref: person:muriel-mcclave
+      role: witness
+      affiliation: Passenger in the Willow Grove report
+      note: Listed by the blog post as speaking; nothing she said is available.
+    - ref: person:maj-quintanilla
+      role: spokesperson
+      affiliation: U.S. Air Force, Project Blue Book
+      note: Listed by the blog post only; gave a short Air Force position.
+    - ref: person:donald-menzel
+      role: panelist
+      affiliation: Harvard College Observatory
+    - ref: person:philip-klass
+      role: other
+      affiliation: Aviation Week and Space Technology
+      note: McDonald 1968 says Klass was present; the blog post does not list him. His role is not established.
+  statements:
+    - by: person:donald-menzel
+      summary: "Called the Air Force questionnaire for witnesses amateurish and said the Air Force had made its mistakes (as relayed by the blog post)."
+      ref: doc-barrow-2008-09-newspaper-editors-ufos
+    - by: person:james-mcdonald
+      summary: "Spoke on the ridicule that, in his view, kept the subject out of the press, and said Powell's report never got on the wires (as relayed by the blog post)."
+      ref: doc-barrow-2008-09-newspaper-editors-ufos
+    - by: person:james-mcdonald
+      summary: "Says in 1968 that he was on the panel and that Powell was asked to summarize his sighting there; cites the 1967 proceedings for it."
+      ref: doc-hssa-1968-07-29-symposium
+      pages: 45-46
+    - by: person:maj-quintanilla
+      summary: "Gave a short statement of the Air Force position (as relayed by the blog post; no wording available)."
+      ref: doc-barrow-2008-09-newspaper-editors-ufos
+  topics_cited:
+    - event: evt-willow-grove-pennsylvania-1966-05-21
+      text: Powell's 1966 sighting, summarized by him at the session
+      ref: doc-hssa-1968-07-29-symposium
+      pages: 45-46
+    - event: evt-red-bluff-california-1960
+      text: Case 4 of McDonald's prepared paper
+      ref: doc-mcdonald-1967-04-22-asne-case-4-red-bluff
+    - event: evt-damon-texas-1965-09-03
+      text: Case 13 of McDonald's prepared paper
+      ref: doc-mcdonald-1967-04-22-greatest-scientific-problem-damon
+related_events:
+  - evt-willow-grove-pennsylvania-1966-05-21
+  - evt-red-bluff-california-1960
+  - evt-damon-texas-1965-09-03
 referenced_by:
   - evt-willow-grove-pennsylvania-1966-05-21
   - doc-hssa-1968-07-29-symposium
   - doc-asne-1967-problems-of-journalism
-members: {}
+members:
+  documents:
+    - doc-asne-1967-problems-of-journalism
+    - doc-barrow-2008-09-newspaper-editors-ufos
+    - doc-hssa-1968-07-29-symposium
+    - doc-mcdonald-1967-04-22-greatest-scientific-problem-damon
+    - doc-mcdonald-1967-04-22-asne-case-4-red-bluff
+    - doc-nicap-mcdonald-1967-asne-talk
+  people:
+    - person:james-mcdonald
+    - person:william-c-powell
+    - person:muriel-mcclave
+    - person:maj-quintanilla
+    - person:donald-menzel
+    - person:philip-klass
+  analyses:
+    - ana-mcdonald-1967-red-bluff-star-positions-radiosonde
+timeline:
+  - when: '1967'
+    start: '1967'
+    what: ASNE publishes the proceedings volume containing the session (not read).
+    sources:
+      - ref: doc-asne-1967-problems-of-journalism
+        strength: located
+  - when: 20-22 Apr 1967
+    start: '1967-04-20'
+    what: ASNE annual convention in Washington, D.C.
+    sources:
+      - ref: doc-barrow-2008-09-newspaper-editors-ufos
+        strength: secondary_only
+  - when: 22 Apr 1967
+    start: '1967-04-22'
+    what: UFO session. Powell summarizes his Willow Grove sighting; Quintanilla, Menzel and McDonald speak (Menzel and Klass present per McDonald 1968).
+    sources:
+      - ref: doc-barrow-2008-09-newspaper-editors-ufos
+        strength: secondary_only
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald's statement to the House symposium recalls the panel.
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_ocr_or_transcription
+  - when: 15 Sep 2008
+    start: '2008-09-15'
+    what: Barrow blog post retells the session.
+    sources:
+      - ref: doc-barrow-2008-09-newspaper-editors-ufos
+        strength: secondary_only
+conflicts:
+  - id: cf-asne-participants
+    record: evt-asne-ufo-panel-1967-04-22
+    field: proceeding.participants
+    description: Who was on the panel.
+    status: open
+    candidates:
+      - value: "Menzel and Klass present, McDonald on the panel, Powell asked to summarize (McDonald 1968, pp. 45-46)"
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: "Quintanilla, Menzel, McDonald, Powell and McClave; Klass not mentioned (Barrow 2008)"
+        refs:
+          - doc-barrow-2008-09-newspaper-editors-ufos
+    next_step: "Lean: both lists may be partial. Next: the 1967 proceedings volume."
+  - id: cf-asne-text
+    record: evt-asne-ufo-panel-1967-04-22
+    field: description
+    description: Prepared versus delivered text of McDonald's address.
+    status: open
+    candidates:
+      - value: "Prepared paper with numbered cases, including Case 4 and Case 13"
+        refs:
+          - doc-mcdonald-1967-04-22-greatest-scientific-problem-damon
+          - doc-mcdonald-1967-04-22-asne-case-4-red-bluff
+      - value: "A note relayed with the NICAP scan says the delivered talk differed from the prepared paper"
+        refs:
+          - doc-nicap-mcdonald-1967-asne-talk
+    next_step: "Lean: not checkable here. Next: read the NICAP scan and the proceedings."
+claims_ledger:
+  - claim: Powell's report never got on the wires (McDonald, as quoted by Barrow).
+    status_as_written: Second-hand; no wire story checked.
+    refs:
+      - doc-barrow-2008-09-newspaper-editors-ufos
+narrative_drift:
+  - topic: What the session was and who spoke
+    earliest: "McDonald 1968: he sat on the panel; Powell summarized; Menzel and Klass present"
+    later: "Barrow 2008: Quintanilla, Menzel, McDonald, Powell and McClave; Powell and McClave first"
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-barrow-2008-09-newspaper-editors-ufos
+open_questions:
+  - id: oq-asne-pages
+    question: Which pages of the 1967 proceedings hold the UFO session, and what do they say Powell, McClave and Quintanilla said?
+    next_sources:
+      - doc-asne-1967-problems-of-journalism
+  - id: oq-asne-order
+    question: Did Powell and McClave speak first, as one blog post says?
+    next_sources:
+      - doc-asne-1967-problems-of-journalism
+  - id: oq-asne-moderator
+    question: Who chaired the session, and what was Klass's role?
+    next_sources:
+      - doc-asne-1967-problems-of-journalism
+  - id: oq-asne-press
+    question: Did Editor and Publisher, the New York Times or the Washington Post report the session (22-29 April 1967)?
+    next_sources: []
+  - id: oq-asne-nicap
+    question: Is the NICAP scan the prepared paper or the delivered talk?
+    next_sources:
+      - doc-nicap-mcdonald-1967-asne-talk
 record_meta:
   created: '2026-12-20'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-24'
