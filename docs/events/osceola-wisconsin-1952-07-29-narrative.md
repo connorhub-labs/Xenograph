@@ -30,4 +30,4 @@ Blue Book's listing has Osceola entries for 13 July (file 1442) and 25 July (fil
 
 ## 5. What is missing
 
-Press coverage (none searched), the radar unit and the F-51 unit, who took the photographs and what the circled spot is, Wilson's detail report, and any skeptic or academic treatment. The two analyses (Blue Book listing, NICAP) both leave the case unexplained and give no reasoning, so no explanation is on record to weigh.
+Press coverage (none searched; `oq-osceola-press`), the radar unit and the F-51 unit (`oq-osceola-unit`), who took the photographs and what the circled spot is (`oq-osceola-photos`), Wilson's detail report (`oq-osceola-wilson`), and any skeptic or academic treatment. The two analyses (Blue Book listing, NICAP) both leave the case unexplained and give no reasoning, so no explanation is on record to weigh.
