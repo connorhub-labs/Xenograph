@@ -5,23 +5,27 @@ source_ref:
   document: doc-bb-1953-06-24-iwo-jima
   pages: p. 1, p. 12
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 90, June 1953 list, entry 26
-    note: Blue Book's case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 99
-    item: file 2605
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-18
-    item: file 2605
-    note: Case file on this microfilm roll, by file number. Read through the archive.org copy of the scan.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 2605 Iwo Jima
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 90, June 1953 list, entry 26
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 99
+      item: file 2605
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-18
+      item: file 2605
+      note: Case file on this microfilm roll, by file number. Read through the archive.org copy of the scan.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 2605 Iwo Jima
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1953-chronology-iwo-jima-entry
+      item: 24 June 1953 entry
+      note: NICAP's chronology repeats the radar part in one sentence (credited to Berliner).
+      verification: secondary_only
   note: Case file read on the page images (record card and Air Intelligence Information Report IR-1-53; enclosures not matched).
 category: aerial
 observed:
@@ -64,7 +68,7 @@ witnesses:
     note: The radar observer made the three radar observations; the right scanner saw lights at the second contact. The crew
       size is not stated.
   kind:
-  - military
+    - military
 summary: On 24 June 1953 the crew of a KB-29 at 10,100 ft near Iwo Jima had three radar contacts, at 1330Z, 1340Z and 1350Z,
   each lasting 15 to 90 seconds, with a target at 6 to 20 miles that closed to within half a mile twice and was estimated
   at 500-800 mph. At the second contact the right scanner saw two red lights and one white. The report records no interference
@@ -78,53 +82,53 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
 details:
-- text: 'Radar contacts: 1330Z about 20 miles, 15 seconds, no visual observation; 1340Z about 6 miles ahead at 1 o''clock
-    for about 1.5 minutes, about 500 mph; 1350Z about 15 miles approaching from 6 o''clock for 15 seconds, about 600 mph.'
-  origin: source_text
-  ref: doc-bb-1953-06-24-iwo-jima
-  pages: p. 12
-  verification: verified
-- text: The radar observer checked the set for interference and found none; no known plane was near, and the plane commander
-    was told no plane was scheduled near the area for about 2 more hours.
-  origin: source_text
-  ref: doc-bb-1953-06-24-iwo-jima
-  pages: p. 1, p. 12
-  verification: verified
-- text: The preparing officer's comment says the right scanner saw 2 red lights and 1 white light at the second observation
-    and that these lights "were believed to be from Iwo-Jima" because of the nearness of the island.
-  origin: source_text
-  ref: doc-bb-1953-06-24-iwo-jima
-  pages: p. 12
-  verification: verified
-- text: The card's conclusion line is partly struck through and annotated by hand. It reads, as far as legible, that the visual
-    observation is believed to be lights from Iwo Jima, not related to the radar returns, and that the radar contacts are
-    unidentified.
-  origin: source_text
-  ref: doc-bb-1953-06-24-iwo-jima
-  pages: p. 1
-  verification: verified
-- text: The report is marked evaluation B-2 and is dated 29 June 1953, with the information dated 24 June 1953. The card does
-    not give a time zone beyond Z.
-  origin: source_text
-  ref: doc-bb-1953-06-24-iwo-jima
-  pages: p. 12
-  verification: verified
-- text: The listing in Blue Book's index shows the case as air visual and air intercept (radar). This differs in detail from
-    the report, which says the radar observer saw no visual object and only the right scanner saw lights.
-  origin: source_text
-  ref: doc-bb-1953-06-24-iwo-jima
-  pages: p. 12
-  verification: verified
-sensors:
-- kind: radar
-  status: known
-  detail: Airborne radar on the KB-29; the report lists a sketch of radar tracks and three individual observations as enclosures.
-  refs:
-  - ref: doc-bb-1953-06-24-iwo-jima
+  - text: 'Radar contacts: 1330Z about 20 miles, 15 seconds, no visual observation; 1340Z about 6 miles ahead at 1 o''clock
+      for about 1.5 minutes, about 500 mph; 1350Z about 15 miles approaching from 6 o''clock for 15 seconds, about 600 mph.'
+    origin: source_text
+    ref: doc-bb-1953-06-24-iwo-jima
+    pages: p. 12
+    verification: verified
+  - text: The radar observer checked the set for interference and found none; no known plane was near, and the plane commander
+      was told no plane was scheduled near the area for about 2 more hours.
+    origin: source_text
+    ref: doc-bb-1953-06-24-iwo-jima
     pages: p. 1, p. 12
     verification: verified
+  - text: The preparing officer's comment says the right scanner saw 2 red lights and 1 white light at the second observation
+      and that these lights "were believed to be from Iwo-Jima" because of the nearness of the island.
+    origin: source_text
+    ref: doc-bb-1953-06-24-iwo-jima
+    pages: p. 12
+    verification: verified
+  - text: The card's conclusion line is partly struck through and annotated by hand. It reads, as far as legible, that the
+      visual observation is believed to be lights from Iwo Jima, not related to the radar returns, and that the radar contacts
+      are unidentified.
+    origin: source_text
+    ref: doc-bb-1953-06-24-iwo-jima
+    pages: p. 1
+    verification: verified
+  - text: The report is marked evaluation B-2 and is dated 29 June 1953, with the information dated 24 June 1953. The card
+      does not give a time zone beyond Z.
+    origin: source_text
+    ref: doc-bb-1953-06-24-iwo-jima
+    pages: p. 12
+    verification: verified
+  - text: The listing in Blue Book's index shows the case as air visual and air intercept (radar). This differs in detail
+      from the report, which says the radar observer saw no visual object and only the right scanner saw lights.
+    origin: source_text
+    ref: doc-bb-1953-06-24-iwo-jima
+    pages: p. 12
+    verification: verified
+sensors:
+  - kind: radar
+    status: known
+    detail: Airborne radar on the KB-29; the report lists a sketch of radar tracks and three individual observations as enclosures.
+    refs:
+      - ref: doc-bb-1953-06-24-iwo-jima
+        pages: p. 1, p. 12
+        verification: verified
 features:
   object_count:
     value: 1
@@ -135,34 +139,34 @@ features:
     verification: verified
     note: One object at a time, on three occasions.
   light:
-  - color: red
-    as_written: 2 red lights
-    detail: Seen by the right scanner at the time of the second radar contact.
-    origin: source_text
-    ref: doc-bb-1953-06-24-iwo-jima
-    pages: p. 1, p. 12
-    verification: verified
-  - color: white
-    as_written: 1 white light
-    origin: source_text
-    ref: doc-bb-1953-06-24-iwo-jima
-    pages: p. 1, p. 12
-    verification: verified
+    - color: red
+      as_written: 2 red lights
+      detail: Seen by the right scanner at the time of the second radar contact.
+      origin: source_text
+      ref: doc-bb-1953-06-24-iwo-jima
+      pages: p. 1, p. 12
+      verification: verified
+    - color: white
+      as_written: 1 white light
+      origin: source_text
+      ref: doc-bb-1953-06-24-iwo-jima
+      pages: p. 1, p. 12
+      verification: verified
   motion:
-  - term: approaching_reported
-    as_written: approached from 7 o'clock position and closed to within 1/2 mile
-    detail: First and third contacts; an estimated 600-800 mph and about 600 mph. The second contact was about 6 miles ahead
-      at 500 mph.
-    origin: source_text
-    ref: doc-bb-1953-06-24-iwo-jima
-    pages: p. 12
-    verification: verified
-  - term: disappearing_reappearing_reported
-    as_written: no known breakaway but just disappeared
-    origin: source_text
-    ref: doc-bb-1953-06-24-iwo-jima
-    pages: p. 12
-    verification: verified
+    - term: approaching_reported
+      as_written: approached from 7 o'clock position and closed to within 1/2 mile
+      detail: First and third contacts; an estimated 600-800 mph and about 600 mph. The second contact was about 6 miles ahead
+        at 500 mph.
+      origin: source_text
+      ref: doc-bb-1953-06-24-iwo-jima
+      pages: p. 12
+      verification: verified
+    - term: disappearing_reappearing_reported
+      as_written: no known breakaway but just disappeared
+      origin: source_text
+      ref: doc-bb-1953-06-24-iwo-jima
+      pages: p. 12
+      verification: verified
   altitude:
     as_written: 10,100 FLPA
     value: 10,100 ft (the KB-29)
