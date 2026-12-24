@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 107 | 76 | 44 | 136 | 366 |
+| [Books](#books) | 1 | 2 | 107 | 77 | 44 | 136 | 367 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 149 | 130 | 54 | 214 | **555** |
+| **All** | 2 | 6 | 149 | 131 | 54 | 214 | **556** |
 
 Not listed: 196 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -317,7 +317,7 @@ Not listed: 196 footage and recording documents (medium `recording`: sensor vide
 | *No Return (book on the Gerry Irwin case)* (`doc-booher-2017-no-return`) | Booher | 2017 | Not located | [Cedar City, Utah, 28 February 1959: soldier found unconscious (the Gerry Irwin case)](events/cedar-city-utah-1959-02-28.md) |  |
 | *When They Appeared: Falcon Lake 1967 - The Inside Story of a Close Encounter* (`doc-michalak-rutkowski-2017-when-they-appeared`) | Stan Michalak and Chris Rutkowski | 2017 | Pointer only | [Falcon Lake (Stefan Michalak), Manitoba, 20 May 1967](events/falcon-lake-1967.md) |  |
 | *Pascagoula - The Closest Encounter: My Story* (`doc-parker-2018-closest-encounter`) | Calvin Parker | 2018 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
-| *A History of Canada's UFO Investigation, 1950-1995* (`doc-hayes-2019-history-canadas-ufo-investigation`) | Matthew Hayes | 2019 | Pages or parts checked | [Government Point / Shelburne Harbour underwater search claim, October 1967 (later claim)](events/government-point-1967.md); [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md) |  |
+| *A History of Canada's UFO Investigation, 1950-1995* (`doc-hayes-2019-history-canadas-ufo-investigation`) | Matthew Hayes | 2019 | Pages or parts checked | [Government Point / Shelburne Harbour underwater search claim, October 1967 (later claim)](events/government-point-1967.md); [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md); [Canada's UFOs (Library and Archives Canada government records; "Canada - FOIA" scans on the Internet Archive)](collections/canada-government-ufo-files.md) |  |
 | *American Cosmic: UFOs, Religion, Technology* (`doc-pasulka-2019-american-cosmic`) | D. W. Pasulka | 2019 | Not located | [Alien technology and reverse engineering](topics/alien-technology.md) |  |
 | *Dreamland: An Autobiography* (`doc-lazar-2019-dreamland`) | Bob Lazar | 2019 | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Pascagoula - The Story Continues: New Evidence & New Witnesses* (`doc-parker-2019-story-continues`) | Calvin Parker | 2019 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
@@ -334,6 +334,7 @@ Not listed: 196 footage and recording documents (medium `recording`: sensor vide
 | *UFOs Before Roswell: European Foo Fighters 1940-1945* (`doc-rendall-2021-ufos-before-roswell`) | Graeme Rendall | 2021 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
 | *Chris Rutkowski, Canada's UFOs: Declassified (2022), p. 262* (`doc-rutkowski-2022-canadas-ufos-declassified`) | Chris Rutkowski | 2022 | Not located | [Goose AFB, Labrador, 1-2 May 1953: F-94 crew report a white light for about 30 minutes](events/goose-afb-labrador-1953-05-01.md); [Goose Bay, Labrador, green and red light circling an F-89D, radar contacts, 12 February 1956](events/goose-bay-labrador-1956-02-12.md) |  |
 | *Loose Threads (compilation, 241 pages)* (`doc-anomalyarchives-loose-threads`) | not stated | 2022 | Pointer only | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md) |  |
+| *Search for the Unknown: Canada's UFO Files and the Rise of Conspiracy Theory* (`doc-hayes-2022-search-for-the-unknown`) | Matthew Hayes | 2022 | Pointer only | [Canada's UFOs (Library and Archives Canada government records; "Canada - FOIA" scans on the Internet Archive)](collections/canada-government-ufo-files.md) |  |
 | *Beyond Reasonable Doubt: The Pascagoula Alien Abduction* (`doc-mantle-scott-2023-beyond-reasonable-doubt`) | Philip Mantle and Irena Scott | 2023 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *Calibrating the Instrument: How Reliable Is Eyewitness Testimony?* (`doc-bullard-2023-witness-reliability`)<br>Chapter of The Reliability of UFO Witness Testimony (UPIAR, 2023) | Thomas E. Bullard | 2023 | Pages or parts checked | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md) |  |
 | *Estranhos domínios: Objetos voadores não identificados na História política do Brasil (1945-1969)* (`doc-schramm-2023-estranhos-dominios`) | João Francisco Schramm | 2023 | Pages or parts checked | [Lins, São Paulo: reports to the Air Force's SIOANI, August 1968 to March 1969](events/lins-sioani-1968-1969.md); [SIOANI, the Brazilian Air Force's UFO investigation system (IV Zona Aérea, 1969-1972)](topics/sioani.md) |  |
