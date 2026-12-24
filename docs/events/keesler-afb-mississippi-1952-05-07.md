@@ -1,6 +1,10 @@
 # Keesler AFB, Mississippi, 7 May 1952
 
-Event record: `evt-keesler-afb-mississippi-1952-05-07`. Full account: [narrative](keesler-afb-mississippi-1952-05-07-narrative.md).
+Around 12:15 p.m. on 7 May 1952, four Air Force personnel (one officer, three enlisted men, names blacked out in the file) at a radio range site about twelve miles from Keesler AFB reported roughly ten small, bright, metallic, cylinder-shaped objects, one or two in view at a time, moving in a straight line to the southeast faster than jets and going into cloud. Record: `evt-keesler-afb-mississippi-1952-05-07` (new; no stub existed). Narrative: [keesler-afb-mississippi-1952-05-07-narrative.md](keesler-afb-mississippi-1952-05-07-narrative.md).
+
+**Source mix.** Official: one Blue Book case file (`doc-bb-1952-05-07-keesler-afb-file-1185`, pages 1-3 read on the page images, pages 4-5 too faint) plus case listings. Press: none found. UFO-research side: web lists and one NICAP page of Blue Book images, known from summaries only. Skeptic: none found. Academic: none. This is a short write-up because the sources support little more.
+
+The report (`bluebook-1952-05-07-keesler-afb-mississippi`) says what was reported. The card entry "Unknown" and the listing entry "Unidentified" are attributed analyses (`ana-usaf-1952-05-07-keesler-afb-case-file-unknown`, `ana-bluebook-1952-05-07-keesler-afb-mississippi-af-evaluation`), not facts about the sighting.
 
 <!-- xenograph:counts evt-keesler-afb-mississippi-1952-05-07 -->
 | Kind | Count | Breakdown |
