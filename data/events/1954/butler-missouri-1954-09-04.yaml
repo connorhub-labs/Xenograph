@@ -1,0 +1,246 @@
+id: evt-butler-missouri-1954-09-04
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Strings of lights over Butler, Missouri, 4 and 5 September 1954
+category: uap
+region: Butler, Missouri, United States
+period:
+  start: '1954-09-04'
+  end: '1954-09-05'
+  note: Two night sightings by one airways observer; the date of the first is given as 5 September in two lists.
+description: 'In the early hours of 4 September 1954 a civil airways communications specialist at Butler, Missouri, taking
+  a weather observation, reported 20 to 30 white lights in a string passing overhead, level and silent, towards the south-west
+  for about 90 seconds. The observer said two other civilians had seen the same thing the evening before. Radar checks at
+  two GCI sites and a plane check were negative. The same observer reported one thin silver-white object with a swept-back
+  edge for 25 to 30 seconds in the early hours of 5 September, when a B-47 was recorded in the area. Project Blue Book recorded
+  both as Unidentified. A third, index-only Blue Book entry for Butler on 26 September is listed as Other (birds) and is not
+  equated with these. The sources are thin: the Blue Book scans, an official listing and UFO-research compilations that repeat
+  them. No contemporary press or independent analysis has been found.'
+case_types:
+  - lights
+duration:
+  as_written: 1 1/2 minutes (4 September); 25 to 30 seconds (5 September)
+  approx_minutes: 1.5
+  source: bluebook-1954-09-04-butler-missouri
+  note: Minutes figure is for the 4 September lights; the 5 September object was seen for 25-30 seconds (second report).
+witnesses_summary:
+  - role: civilian
+    note: One civil airways communications specialist reporting both nights; two further civilians reported second-hand for
+      the evening before.
+    source: bluebook-1954-09-04-butler-missouri
+objects_summary:
+  text: '4 Sep: a string of 20-30 white lights, level and silent, heading about south-west. 5 Sep: one thin silver-white object
+    with a swept-back leading edge and a faint light.'
+  source: bluebook-1954-09-04-butler-missouri
+members:
+  reports:
+    - bluebook-1954-09-04-butler-missouri
+    - bluebook-1954-09-05-butler-missouri
+    - bluebook-1954-09-26-butler-missouri
+  documents:
+    - doc-bb-1954-09-04-butler-missouri
+    - doc-bb-1954-09-05-butler-missouri
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-chronology-1954-full-report
+    - doc-nicap-bluebook-unknowns-list
+    - doc-thinkaboutitdocs-butler-missouri-1954
+  analyses:
+    - ana-bluebook-1954-09-04-butler-missouri-af-evaluation
+    - ana-bluebook-1954-09-05-butler-missouri-af-evaluation
+    - ana-bluebook-1954-09-26-butler-missouri-af-evaluation
+  people:
+    - witness:butler-mo-1954-airways-observer
+    - group:butler-mo-1954-two-civilians-reported
+timeline:
+  - when: about 3 Sep 1954, evening
+    start: '1954-09-03'
+    what: Two civilians reportedly saw an object of the same description; known only from the observer's statement on the
+      teletype.
+    records:
+      - bluebook-1954-09-04-butler-missouri
+    sources:
+      - ref: doc-bb-1954-09-04-butler-missouri
+        strength: secondary_only
+  - when: 4 Sep 1954, 0900Z
+    start: 1954-09-04T09:00Z
+    what: The airways observer at Butler sees 20-30 white lights in a string overhead for about 90 seconds; two GCI sites
+      and a plane check find nothing.
+    records:
+      - bluebook-1954-09-04-butler-missouri
+    sources:
+      - ref: doc-bb-1954-09-04-butler-missouri
+        strength: verified_primary
+  - when: 4 Sep 1954, 1455Z
+    start: 1954-09-04T14:55Z
+    what: The teletype report is sent from the Lowry Flight Service Center.
+    records:
+      - bluebook-1954-09-04-butler-missouri
+    sources:
+      - ref: doc-bb-1954-09-04-butler-missouri
+        strength: verified_primary
+  - when: 5 Sep 1954, 0623Z
+    start: 1954-09-05T06:23Z
+    what: The same observer sees one thin silver-white object pass overhead for 25-30 seconds; a B-47 is recorded in the area;
+      GCI sites PICNIC and MASTIFF report no contact.
+    records:
+      - bluebook-1954-09-05-butler-missouri
+    sources:
+      - ref: doc-bb-1954-09-05-butler-missouri
+        strength: verified_primary
+  - when: 7 Sep 1954
+    start: '1954-09-07'
+    what: ATIC stamps both messages as received.
+    records:
+      - bluebook-1954-09-04-butler-missouri
+      - bluebook-1954-09-05-butler-missouri
+    sources:
+      - ref: doc-bb-1954-09-04-butler-missouri
+        strength: verified_primary
+      - ref: doc-bb-1954-09-05-butler-missouri
+        strength: verified_primary
+  - when: 26 Sep 1954
+    start: '1954-09-26'
+    what: A separate Butler entry (file 3232, Other (birds)) appears in the Blue Book listing; description not read.
+    records:
+      - bluebook-1954-09-26-butler-missouri
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-butler-time-0904
+    record: bluebook-1954-09-04-butler-missouri
+    field: observed.start
+    description: 'Time of the 4 September lights: 0900Z on the card and teletype versus "3 a.m. CST" in the NICAP chronology.
+      0900Z equals 3 a.m. standard time, so they may agree; the card gives no zone.'
+    status: open
+    candidates:
+      - value: 04/0900Z
+        refs:
+          - doc-bb-1954-09-04-butler-missouri
+      - value: 3 a.m. CST
+        refs:
+          - doc-nicap-chronology-1954-full-report
+    related_analyses:
+      - ana-bluebook-1954-09-04-butler-missouri-af-evaluation
+    next_step: '"Lean: probably one instant expressed in two zones. Next: find the NICAP compilers'' source for the time."'
+  - id: cf-butler-date
+    record: bluebook-1954-09-04-butler-missouri
+    field: observed.start
+    description: 'Date of the first case: 4 September in the Blue Book listing, the case file and the NICAP chronology; 5
+      September in the NICAP unknowns list and the Gross list.'
+    status: open
+    candidates:
+      - value: 4 Sep 1954
+        refs:
+          - doc-bb-1954-09-04-butler-missouri
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-nicap-chronology-1954-full-report
+      - value: 5 Sep 1954
+        refs:
+          - doc-nicap-bluebook-unknowns-list
+          - doc-patrickgross-2015-bluebook-unknowns-list
+    related_analyses:
+      - ana-bluebook-1954-09-04-butler-missouri-af-evaluation
+    next_step: '"Lean: the unknowns lists look to have grouped both cases under one date. Next: read the file numbers on the
+      case file."'
+  - id: cf-butler-time-0905
+    record: bluebook-1954-09-05-butler-missouri
+    field: observed.start
+    description: 'Time of the 5 September object: 0623Z (card) versus "12:23 a.m." (NICAP chronology, zone marked with a question
+      mark). A one-hour difference if daylight time is meant.'
+    status: open
+    candidates:
+      - value: 05/0623Z
+        refs:
+          - doc-bb-1954-09-05-butler-missouri
+      - value: 12:23 a.m.
+        refs:
+          - doc-nicap-chronology-1954-full-report
+    related_analyses:
+      - ana-bluebook-1954-09-05-butler-missouri-af-evaluation
+    next_step: '"Lean: the NICAP time matches 0623Z in standard time. Next: confirm which zone the teletype used."'
+  - id: cf-butler-count
+    record: bluebook-1954-09-04-butler-missouri
+    field: features.object_count
+    description: 'Number of lights on 4 September: 20 to 30 on the card versus 23 to 33 in the NICAP chronology.'
+    status: open
+    candidates:
+      - value: 20-30
+        refs:
+          - doc-bb-1954-09-04-butler-missouri
+      - value: 23-33
+        refs:
+          - doc-nicap-chronology-1954-full-report
+    related_analyses:
+      - ana-bluebook-1954-09-04-butler-missouri-af-evaluation
+    next_step: '"Lean: a transcription difference. Next: recheck the teletype wording on the scan."'
+open_questions:
+  - id: oq-butler-press
+    question: Did any contemporary newspaper cover the sightings? None found.
+  - id: oq-butler-two-civilians
+    question: Did the two other civilians report to anyone, and who were they? Only the observer mentions them.
+    records:
+      - bluebook-1954-09-04-butler-missouri
+  - id: oq-butler-file-numbers
+    question: Which Blue Book file numbers go with the two cases? The lists give 3196 and 3198; the numbers were not read
+      on the scans.
+    records:
+      - bluebook-1954-09-04-butler-missouri
+      - bluebook-1954-09-05-butler-missouri
+  - id: oq-butler-26sep
+    question: What does the 26 September Butler file (3232, Other (birds)) describe, and is it connected to the earlier cases?
+    records:
+      - bluebook-1954-09-26-butler-missouri
+  - id: oq-butler-aug-dating
+    question: A later web post is said to date the Butler cases 24-25 August 1954. It was not retrieved and is not treated
+      as a candidate value; where does that dating come from?
+  - id: oq-butler-pages
+    question: Pages 8-10 of the archive.org item were not read for these cases.
+    records:
+      - bluebook-1954-09-04-butler-missouri
+      - bluebook-1954-09-05-butler-missouri
+claims_ledger:
+  - claim: Two other civilians saw the same lights on the evening before 4 September.
+    status_as_written: 'Hearsay: reported by the observer, no other record; the operations officer''s comment was "no comment".'
+    refs:
+      - doc-bb-1954-09-04-butler-missouri
+  - claim: Radar and plane checks for the 4 September lights were negative.
+    status_as_written: Stated on the record card and teletype; GCI sites to the west, only known traffic eastbound.
+    refs:
+      - doc-bb-1954-09-04-butler-missouri
+  - claim: A B-47 was in the area at the time of the 5 September object.
+    status_as_written: Stated on the teletype and card as a recorded aircraft check; the card still reads Unidentified.
+    refs:
+      - doc-bb-1954-09-05-butler-missouri
+narrative_drift:
+  - topic: Number of lights, 4 September
+    earliest: 20 to 30 lights (record card and teletype, Sep 1954).
+    later: 23 to 33 lights (NICAP chronology, undated web page); the Think About It Docs compilation of the cards gives no
+      count in the part read.
+    refs:
+      - doc-bb-1954-09-04-butler-missouri
+      - doc-nicap-chronology-1954-full-report
+      - doc-thinkaboutitdocs-butler-missouri-1954
+  - topic: Time and date
+    earliest: 0900Z on 4 Sep and 0623Z on 5 Sep (card and teletype).
+    later: 3 a.m. CST and 12:23 a.m. (NICAP chronology); both cases under 5 September in the NICAP unknowns list and the Gross
+      list; one unretrieved web post dates them 24-25 August.
+    refs:
+      - doc-bb-1954-09-04-butler-missouri
+      - doc-bb-1954-09-05-butler-missouri
+      - doc-nicap-chronology-1954-full-report
+      - doc-nicap-bluebook-unknowns-list
+      - doc-patrickgross-2015-bluebook-unknowns-list
+  - topic: Whether the two cases are linked
+    earliest: The 5 September teletype notes the observer had reported a different object the previous night, differing in
+      shape and number of lights.
+    later: Compilations present them together as the Butler cases without further analysis.
+    refs:
+      - doc-bb-1954-09-05-butler-missouri
+      - doc-thinkaboutitdocs-butler-missouri-1954
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
