@@ -1,22 +1,150 @@
 id: evt-washington-dc-1952-07-23
 record_type: event
 event_kind: encounter
-record_status: stub
-title: McLean Gardens, Washington, D.C., 23 July 1952 (orange round light)
+record_status: complete
+title: McLean Gardens, Washington, D.C., 22 or 23 July 1952 (orange round light)
 category: uap
 period:
-  start: '1952-07-23'
+  start: '1952-07-22'
+  end: '1952-07-23'
 region: McLean Gardens, Washington, D.C.
-description: 'A Flying Object Report message records a woman at McLean Gardens who at about 9:22 p.m. saw two star-like lights
-  high up and a lower round, fiery orange light at about 500 ft that seemed to be followed by a helicopter with white lights;
-  the lower one made a noise like a plane. The catalog gives the date as 23 July 1952. Not compiled: known only from the PURSUE
-  catalog description; the file has not been read here, and no press, UFO-research or skeptic account has been looked for.'
+description: "A Flying Object Report message from HQ USAF to the Air Technical Intelligence Center records one woman at McLean Gardens, Washington, D.C., who at 2122 EDT saw two star-like objects very high and one low (about 500 ft), round and fiery orange, that seemed to be followed by a helicopter-like object with white lights; noise like a plane was reported. The date is uncertain: the message is dated 23 July 1952 but says it was received at 1500 EDT, and Blue Book's index lists a McLean Gardens case on 22 July with the evaluation INSUFFICIENT DATA (file 1656, not opened). The two are probably the same observation, which is not established. The message and the index entry are the only sources found; no press, UFO-research or skeptic account was found."
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d237
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d237
+members:
+  reports:
+    - rpt-1952-07-23-mclean-gardens-orange-light
+    - bluebook-1952-07-22-mclean-gardens
+  analyses:
+    - ana-bluebook-1952-07-22-mclean-gardens-af-evaluation
+  documents:
+    - doc-pursue-dow-uap-d237
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-12
+  people:
+    - "witness:mclean-gardens-1952-07-23-a"
+write_up: docs/events/washington-dc-1952-07-23.md
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - lights
+  - government_release
+witnesses_summary:
+  - role: civilian
+    note: One woman named on the message; whether others saw it is not stated.
+    source: rpt-1952-07-23-mclean-gardens-orange-light
+objects_summary:
+  text: Two star-like objects very high and one round, fiery orange object low (about 500 ft), reported followed by a helicopter-like object with white lights; noise like a plane.
+  source: rpt-1952-07-23-mclean-gardens-orange-light
+explanation_families:
+  - id: insufficient_data_listing
+    label: Blue Book index entry evaluated insufficient data (possibly this case)
+timeline:
+  - when: "Undated, July 1952"
+    start: "1952-07"
+    what: "Blue Book's Washington-area index lists a McLean Gardens case on 22 July 1952, file 1656, evaluation INSUFFICIENT DATA; the evaluation date was not read."
+    records:
+      - bluebook-1952-07-22-mclean-gardens
+      - ana-bluebook-1952-07-22-mclean-gardens-af-evaluation
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: "22 or 23 July 1952, 2122 EDT"
+    start: "1952-07-22T21:22-04:00"
+    what: "One woman at McLean Gardens sees two high star-like objects and one low round fiery orange object followed by a helicopter-like object with white lights. The date is conflicting (cf-mcl-date)."
+    records:
+      - rpt-1952-07-23-mclean-gardens-orange-light
+    sources:
+      - ref: doc-pursue-dow-uap-d237
+        strength: verified_primary
+  - when: "23 July 1952, 1500 EDT"
+    start: "1952-07-23T15:00-04:00"
+    what: "The message says the report was received by AFOIN-2A2 at 1500 EDT."
+    records:
+      - rpt-1952-07-23-mclean-gardens-orange-light
+    sources:
+      - ref: doc-pursue-dow-uap-d237
+        strength: verified_primary
+  - when: "23 July 1952, 2142Z (1742 EDT)"
+    start: "1952-07-23T17:42-04:00"
+    what: "HQ USAF AFOIN-2A2 dates the outgoing clear message 23 July 1952, with the date-time group 232142Z, addressed to the Air Technical Intelligence Center."
+    records:
+      - rpt-1952-07-23-mclean-gardens-orange-light
+    sources:
+      - ref: doc-pursue-dow-uap-d237
+        strength: verified_primary
+  - when: "24 July 1952, 10:45"
+    start: "1952-07-24T10:45-04:00"
+    what: "The Army G-2 message centre stamps its copy as received."
+    records:
+      - rpt-1952-07-23-mclean-gardens-orange-light
+    sources:
+      - ref: doc-pursue-dow-uap-d237
+        strength: verified_primary
+  - when: "11 December 2026"
+    start: "2026-12-11"
+    what: "PURSUE release 09 puts the message online."
+    records:
+      - rpt-1952-07-23-mclean-gardens-orange-light
+    sources:
+      - ref: doc-pursue-dow-uap-d237
+        strength: verified_primary
+conflicts:
+  - id: cf-mcl-date
+    record: rpt-1952-07-23-mclean-gardens-orange-light
+    field: observed.start
+    description: "The message gives 2122 EDT as the time of sighting and is itself dated 23 July 1952 (DTG 232142Z), yet says the report was received at 1500 EDT, which is earlier than 2122 EDT on 23 July. Blue Book's index dates a McLean Gardens case 22 July."
+    status: open
+    candidates:
+      - value: "23 July 1952, 2122 EDT (message date)"
+        refs:
+          - doc-pursue-dow-uap-d237
+      - value: "22 July 1952, 2122 EDT (Blue Book index date; fits the receipt time)"
+        refs:
+          - doc-nara-1976-t1206-roll-1-index
+    next_step: "Lean: none; a slip in the message cannot be excluded. Next: open Blue Book file 1656 on NARA T1206 roll 12 and read Washington papers of 23-24 July 1952."
+  - id: cf-mcl-identity
+    record: bluebook-1952-07-22-mclean-gardens
+    field: identity
+    description: "Whether Blue Book's index entry (McLean Gardens, 22 July 1952, file 1656) and the teletype are one observation. Same place; the index gives no description; the dates differ by one day."
+    status: open
+    candidates:
+      - value: "Same observation (same place, adjacent dates)"
+        refs:
+          - doc-nara-1976-t1206-roll-1-index
+          - doc-pursue-dow-uap-d237
+      - value: "Separate observations (index gives no description to compare)"
+        refs:
+          - doc-nara-1976-t1206-roll-1-index
+    next_step: "Lean: probably the same, not established. Next: read file 1656."
+open_questions:
+  - id: oq-mcl-night
+    question: Which night was it, 22 or 23 July 1952, and is the 22 July Blue Book entry this case?
+    records: [rpt-1952-07-23-mclean-gardens-orange-light, bluebook-1952-07-22-mclean-gardens]
+  - id: oq-mcl-noise
+    question: Which object made the noise like a plane? The message wording does not say.
+    records: [rpt-1952-07-23-mclean-gardens-orange-light]
+  - id: oq-mcl-file
+    question: What does Blue Book file 1656 contain, such as an interview or the reasoning for INSUFFICIENT DATA?
+    records: [ana-bluebook-1952-07-22-mclean-gardens-af-evaluation]
+  - id: oq-mcl-press
+    question: Did Washington papers of 23-24 July 1952 print it? None was read (Evening Star, Post, Times-Herald and Daily News are leads).
+    records: [rpt-1952-07-23-mclean-gardens-orange-light]
+  - id: oq-mcl-route
+    question: How did the report reach AFOIN-2A2? The message does not say.
+    records: [rpt-1952-07-23-mclean-gardens-orange-light]
+claims_ledger:
+  - claim: One woman at McLean Gardens reported two high star-like objects and one low round fiery orange object followed by a helicopter-like object with white lights.
+    status_as_written: Air Force Flying Object Report message, 23 July 1952
+    refs: [doc-pursue-dow-uap-d237]
+  - claim: Blue Book evaluated a McLean Gardens case of 22 July 1952 as insufficient data.
+    status_as_written: INSUFFICIENT DATA in Blue Book's Washington-area index (reasoning not read)
+    refs: [doc-nara-1976-t1206-roll-1-index]
+narrative_drift:
+  - topic: Later retellings
+    earliest: "Air Force message, 23 July 1952: one observer, three objects, helicopter-like following object, noise like a plane."
+    later: "No later retelling found. The PURSUE catalog (December 2026) repeats the message, reading the noise as the low object's."
+    refs: [doc-pursue-dow-uap-d237]
