@@ -1,28 +1,223 @@
 id: evt-maryland-1952-07-29
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Maryland, 29 July 1952 (Silver Spring; Negro Mountain near Frostburg)
 category: uap
 period:
   start: '1952-07-29'
+  end: '1952-07-29'
 region: Silver Spring and Negro Mountain (between Frostburg and Grantsville), Maryland
-description: 'Two separate files grouped here by date and state only: a Flying Object Report message on a man in Silver Spring
-  who at 12:36 a.m., through a window, saw for three to five seconds an egg-shaped object, reddish-pink in the centre with
-  black dots and a greenish edge and a reddish beam downward, that seemed almost to hit three radio towers and swerved away
-  (DOW-UAP-D245); and a Project Blue Book case file on a man near Negro Mountain who at 10:00 a.m., in ground fog, said a
-  round gunmetal-grey object came down through the clouds to about 100 ft some 600 ft away, with a revolving centre section,
-  blue then red glow, and a deep roar as it climbed back, over about 45 seconds (DOW-UAP-D249). Not compiled: known only from
-  the PURSUE catalog descriptions; the files have not been read here, and no press, UFO-research or skeptic account has been
-  looked for.'
+description: Two separate observations in Maryland on 29 July 1952, grouped by date and state only; no source read links them.
+  At 00:36 a government employee in the Silver Spring area, looking through a window, saw for three to five seconds an egg-shaped
+  object, reddish pink in the middle with black dots and a greenish edge, trailing a reddish stream toward the ground; it
+  seemed almost to strike three radio towers, swerved away and reappeared on the horizon (Air Force message AFOIN 54696, sent
+  30 July). At about 10:00 a man near Negro Mountain on Route 40, in ground fog, reported one gunmetal-grey object with an
+  orange hue and a hexagon-shaped top coming down through cloud to about 100 ft some 600 ft away, with a revolving centre
+  section, blue then red glow and a deep roar, for 30 to 45 seconds (information report of 6 August 1952). The first file
+  carries no evaluation; the second case file's evaluation field reads "See Inclosure", while the Blue Book case listing carries
+  the Negro Mountain entry as "AIRCRAFT". The record rests on two PURSUE files read through a rough text layer and the Blue
+  Book listing; no press, UFO-research or skeptic account was found.
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d245
-- doc-pursue-dow-uap-d249
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d245
   - doc-pursue-dow-uap-d249
+members:
+  reports:
+    - rpt-1952-07-29-silver-spring-d245
+    - rpt-1952-07-29-negro-mountain-d249
+    - bluebook-1952-07-29-negro-mountain-grantsville-maryland
+  analyses:
+    - ana-bluebook-1952-07-29-negro-mountain-grantsville-maryland-af-evaluation
+  documents:
+    - doc-pursue-dow-uap-d245
+    - doc-pursue-dow-uap-d249
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-13
+    - doc-uapbrowser-dow-uap-d245-flying-object-report-maryland-1952
+    - doc-uapbrowser-dow-uap-d249-bluebook-case-file-maryland-1952
+    - doc-gazette-wapo-as-ufo-scare-swept-dc-military-logged-sightings
+  people:
+    - witness:maryland-1952-07-29-silver-spring
+    - witness:maryland-1952-07-29-negro-mountain
+    - person:maryland-1952-07-29-81st-abs-intel-officer
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+write_up: docs/events/maryland-1952-07-29.md
+case_types:
+  - other
+duration:
+  as_written: 'Silver Spring: 3 to 5 seconds; Negro Mountain: 30 or 45 seconds'
+  approx_minutes: 0.75
+  source: rpt-1952-07-29-negro-mountain-d249
+witnesses_summary:
+  - role: civilian
+    note: Two separate private observers, one at each place; one a government employee.
+    source: rpt-1952-07-29-silver-spring-d245
+objects_summary:
+  text: 'Silver Spring: one egg-shaped object, reddish pink with black dots, silent. Negro Mountain: one gunmetal-grey object
+    with a hexagon-shaped top and a revolving centre section, roaring, descending and rising through fog.'
+  source: rpt-1952-07-29-negro-mountain-d249
+explanation_families:
+  - id: official_entry
+    label: Air Force entries (listing label for Negro Mountain; none for Silver Spring)
+timeline:
+  - when: Undated
+    start: '1952'
+    what: Blue Book case listing enters the Negro Mountain case with the evaluation "AIRCRAFT" (Blue Book file 1744 per NARA
+      margin).
+    records:
+      - bluebook-1952-07-29-negro-mountain-grantsville-maryland
+      - ana-bluebook-1952-07-29-negro-mountain-grantsville-maryland-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 29 July 1952, 00:36
+    start: 1952-07-29T00:36
+    what: A government employee in the Silver Spring area sees an egg-shaped object through a window for 3-5 seconds (time
+      zone not stated in the message).
+    records:
+      - rpt-1952-07-29-silver-spring-d245
+    sources:
+      - ref: doc-pursue-dow-uap-d245
+        strength: verified_ocr_or_transcription
+  - when: 29 July 1952, about 10:00
+    start: 1952-07-29T10:00
+    what: A man near Negro Mountain on Route 40 reports a round object descending through ground fog to about 100 ft and rising
+      again.
+    records:
+      - rpt-1952-07-29-negro-mountain-d249
+    sources:
+      - ref: doc-pursue-dow-uap-d249
+        strength: verified_ocr_or_transcription
+  - when: 30 July 1952, 01:57Z
+    start: 1952-07-30T01:57Z
+    what: Air Force message AFOIN 54696 (FLYOBRPT) on the Silver Spring report goes to ATIC and the Air Defense Command; the
+      Army copy is received on 30 July.
+    records:
+      - rpt-1952-07-29-silver-spring-d245
+    sources:
+      - ref: doc-pursue-dow-uap-d245
+        strength: verified_ocr_or_transcription
+  - when: 6 August 1952
+    start: '1952-08-06'
+    what: The 81st Air Base Squadron, Coraopolis, Pennsylvania, prepares an Air Intelligence Information Report forwarding
+      the Negro Mountain FLYOBRPT; source and evaluation fields read "See Inclosure".
+    records:
+      - rpt-1952-07-29-negro-mountain-d249
+    sources:
+      - ref: doc-pursue-dow-uap-d249
+        strength: verified_ocr_or_transcription
+  - when: 11 December 2026
+    start: '2026-12-11'
+    what: Both files are released in PURSUE release 9.
+    records:
+      - rpt-1952-07-29-silver-spring-d245
+      - rpt-1952-07-29-negro-mountain-d249
+    sources:
+      - ref: doc-pursue-dow-uap-d245
+        strength: located
+      - ref: doc-pursue-dow-uap-d249
+        strength: located
+conflicts:
+  - id: cf-md-nm-duration
+    record: rpt-1952-07-29-negro-mountain-d249
+    field: observed.duration
+    description: 'Length of the Negro Mountain observation: the witness drawing says about 30 seconds hovering then a rapid
+      rise; the catalog summary gives 45 seconds from FLYOBRPT item 5, which is not legible in the text layer.'
+    status: open
+    candidates:
+      - value: about 30 seconds (drawing)
+        refs:
+          - doc-pursue-dow-uap-d249
+      - value: about 45 seconds (catalog summary of item 5)
+        refs:
+          - doc-pursue-dow-uap-d249
+          - doc-uapbrowser-dow-uap-d249-bluebook-case-file-maryland-1952
+    next_step: 'Lean: both versions are reported. Next: read item 5 on the page image.'
+  - id: cf-md-nm-size
+    record: rpt-1952-07-29-negro-mountain-d249
+    field: features.size
+    description: 'Size of the Negro Mountain object: about 60 ft in circumference in the FLYOBRPT, 50 to 60 ft in diameter
+      on the witness drawing.'
+    status: open
+    candidates:
+      - value: about 60 ft in circumference
+        refs:
+          - doc-pursue-dow-uap-d249
+      - value: 50 to 60 ft in diameter
+        refs:
+          - doc-pursue-dow-uap-d249
+    next_step: 'Lean: both versions are reported. Next: check the page image.'
+open_questions:
+  - id: oq-md-link
+    question: Are the Silver Spring and Negro Mountain observations related? They are about nine and a half hours apart and
+      roughly 140 miles apart, and no source read connects them.
+    records:
+      - rpt-1952-07-29-silver-spring-d245
+      - rpt-1952-07-29-negro-mountain-d249
+  - id: oq-md-ss-eval
+    question: Did the Air Force evaluate the Silver Spring report? The message carries none, and no Silver Spring entry for
+      29 July 1952 is in the Blue Book listing as read.
+    records:
+      - rpt-1952-07-29-silver-spring-d245
+  - id: oq-md-nm-eval
+    question: What is the basis of the listing label "AIRCRAFT" for Negro Mountain when the case file's evaluation field reads
+      "See Inclosure"? Is file 1744 this case file?
+    records:
+      - bluebook-1952-07-29-negro-mountain-grantsville-maryland
+      - rpt-1952-07-29-negro-mountain-d249
+      - ana-bluebook-1952-07-29-negro-mountain-grantsville-maryland-af-evaluation
+  - id: oq-md-date
+    question: A later press item dates the Silver Spring sighting to 30 July; the message and catalog give 29 July. Is 30
+      July the message date? The article itself was not read.
+    records:
+      - rpt-1952-07-29-silver-spring-d245
+  - id: oq-md-press
+    question: Did local papers report either case? Evening Star 30-31 July 1952, Cumberland papers 29-31 July, Frostburg and
+      Pittsburgh papers are not read.
+    records:
+      - rpt-1952-07-29-silver-spring-d245
+      - rpt-1952-07-29-negro-mountain-d249
+  - id: oq-md-research
+    question: Did NICAP, APRO or later UFO-research or skeptic writers treat either case? Nothing was found; most print sources
+      were not searched.
+    records:
+      - rpt-1952-07-29-silver-spring-d245
+      - rpt-1952-07-29-negro-mountain-d249
+claims_ledger:
+  - claim: An egg-shaped object with a red-pink centre almost struck three radio towers near Silver Spring at 00:36 on 29
+      July 1952.
+    status_as_written: Observer's account in an Air Force FLYOBRPT message; no evaluation
+    refs:
+      - doc-pursue-dow-uap-d245
+  - claim: A gunmetal-grey object with a hexagon-shaped top descended through fog near Negro Mountain at about 10:00 on 29
+      July 1952.
+    status_as_written: Observer's account in a Blue Book case file; evaluation field "See Inclosure"
+    refs:
+      - doc-pursue-dow-uap-d249
+  - claim: The Negro Mountain case is carried as a plane.
+    status_as_written: Blue Book case listing entry "AIRCRAFT"; reasons not in the listing
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: Date of the Silver Spring sighting
+    earliest: 29 July, 0036 (Air Force message, 30 July 1952)
+    later: 30 July (search snippet of a later Gazette / Washington Post article, date not found)
+    refs:
+      - doc-pursue-dow-uap-d245
+      - doc-gazette-wapo-as-ufo-scare-swept-dc-military-logged-sightings
+  - topic: Length of the Negro Mountain observation
+    earliest: about 30 seconds hovering (drawing with the 1952 report)
+    later: about 45 seconds (PURSUE catalog, 2026)
+    refs:
+      - doc-pursue-dow-uap-d249
+  - topic: Negro Mountain evaluation
+    earliest: '"See Inclosure" (information report, 6 August 1952)'
+    later: '"AIRCRAFT" (Blue Book case listing, undated)'
+    refs:
+      - doc-pursue-dow-uap-d249
+      - doc-usaf-bb-case-listing-1947-1958
