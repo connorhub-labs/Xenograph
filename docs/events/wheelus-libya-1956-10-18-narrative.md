@@ -1,6 +1,6 @@
 # Wheelus Air Base, Libya, two slow radar tracks and F-86D intercepts, 17-18 October 1956: narrative
 
-> **Summary.** On the night of 17-18 October 1956 radar operators of the 633d Aircraft Control and Warning Squadron at Wheelus Air Base, Libya, followed two slow-moving tracks, one at about 9,000 ft and one picked up at 2317Z at about 5,400 ft. Two F-86D fighters made airborne radar contact and several intercepts, but no one saw anything, and they were released for low fuel (`doc-bb-1956-10-18-wheelus-ab-libya-case-file`). The preparing officers of intelligence report IR-1-56 (29 October 1956) found no definite explanation. The Blue Book listing says UNIDENTIFIED; the record card has WEATHER RETURNS typed under Other; a 1965 Foreign Technology Division memo says an atmospheric change may have caused the return. The record rests on one Air Force file and is short.
+> **Summary.** On the night of 17-18 October 1956 radar operators of the 633d AC&W Squadron at Wheelus Air Base, Libya, followed two slow-moving tracks, one at about 9,000 ft and one picked up at 2317Z at about 5,400 ft. Two F-86D fighters made airborne radar contact and several intercepts, but no one saw anything, and they were released for low fuel (`doc-bb-1956-10-18-wheelus-ab-libya-case-file`). The preparing officers of intelligence report IR-1-56 (29 October 1956) found no definite explanation. The Blue Book listing says UNIDENTIFIED; the record card has WEATHER RETURNS typed under Other; a 1965 Foreign Technology Division memo says an atmospheric change may have caused the return. The record rests on one Air Force file and is short.
 
 Readable companion: [wheelus-libya-1956-10-18.md](wheelus-libya-1956-10-18.md). The records (`evt-wheelus-libya-1956-10-18`) win where the two differ.
 
@@ -12,7 +12,7 @@ Wheelus Air Base was an Air Force installation in Libya. The file gives the weat
 
 ## 2. The radar tracks
 
-According to the file, the first ground radar contact came at 2217Z on 17 October, and the last contact by aircraft at 0048Z on the record card or 0047Z in the report cards (`cf-wheelus56-end-time`, pp. 1-3). The tracks were carried by the 633d Aircraft Control and Warning Squadron. Track 1 was at about 9,000 ft on a heading of 210 degrees until 2303Z, then 170 degrees. Track 2 was picked up at 2317Z at about 5,400 ft and was last at about 3,800 ft (p. 2). Both are described as slow-moving. The report gives a three-hour window beginning at 2217Z.
+According to the file, the first ground radar contact came at 2217Z on 17 October, and the last radar contact at 0048Z on the record card or 0047Z in the report cards (`cf-wheelus56-end-time`, pp. 1-3). The tracks were carried by the 633d AC&W Squadron. Track 1 was at about 9,000 ft on a heading of 210 degrees until 2303Z, then 170 degrees. Track 2 was picked up at 2317Z at about 5,400 ft and was last at about 3,800 ft (p. 2). Both are described as slow-moving. The report gives a three-hour window beginning at 2217Z.
 
 ## 3. The intercepts
 
