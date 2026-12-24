@@ -2,52 +2,143 @@ id: bluebook-1965-08-04-dallas-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 138, August 1965 list, entry 2
+  document: doc-bb-1965-08-04-dallas-texas-case-file
+  pages: p. 1 (record card), p. 12 and p. 23 (teletype), p. 26-27 (faint second copy of the teletype)
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 344
-    item: file number not read
-    note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
-    verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 344
+      item: file number not read
+      note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
+      verification: verified_ocr
+    - ref: doc-usaf-bb-case-listing-1959-1965
+      pages: PDF p. 138, August 1965 list, entry 9
+      note: The other Dallas entry of the same date (the dim red light, Unidentified) is a separate report.
+      verification: verified_ocr
+  note: Case papers read on the page images of the archive.org scan of file 9675 (the scan holds two Dallas cases; this is
+    the one with the orange object). The index entry is entry 2 of the August 1965 list.
+category: aerial
 observed:
   start:
-    as_written: 4 (under the heading for August 1965)
-    value: '1965-08-04'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 138, August 1965 list, entry 2
-    verification: verified_ocr
+    status: conflicting
+    as_written: 04/0730Z (card); 04/2730Z (teletype line D, not a valid time)
+    precision: part_of_day
+    origin: source_text
+    note: The card gives the time group 04/0730Z, which would be 2:30 a.m. Central Daylight Time on 4 August; the teletype
+      was sent at 050220Z (9:20 p.m. on 4 August Central Daylight Time) and its time line was read as 04/2730Z, which cannot
+      be a clock time. Nothing is picked; the sighting is dated 4 August 1965, at night.
+    candidates:
+      - as_written: 04/0730Z
+        origin: source_text
+        ref: doc-bb-1965-08-04-dallas-texas-case-file
+        pages: p. 1
+        verification: verified
+        note: Time group on the record card, read on the page image.
+      - as_written: 04/2730Z - NIGHT
+        origin: source_text
+        ref: doc-bb-1965-08-04-dallas-texas-case-file
+        pages: p. 23
+        verification: verified
+        note: Line D of the teletype, read on the page image; the digits are not a valid time group.
+  duration:
+    as_written: Not Reported
+    status: not_stated
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
 location:
   as_written: Dallas, Texas
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 138, August 1965 list, entry 2).
+  origin: source_text
+  ref: doc-bb-1965-08-04-dallas-texas-case-file
+  note: Pages p. 1, p. 23. The teletype names a street intersection in Dallas; it is not given here. The witness was in a
+    car.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 1, p. 23
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 August 1965 at Dallas, Texas. The listing gives no
-  description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - civilian
+summary: On the night of 4 August 1965 a Dallas man driving a car saw a large orange object that looked like flames, first
+  noticed when a reddish-blue light struck his car and he took it for a police light. It passed at what he judged 3 or 4 times
+  the speed of a plane in the area and lower than it. A Carswell AFB controller relayed the report by teletype on 5 August
+  (UTC); Blue Book's card calls it a probable meteor. No time of day is settled.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private person, blacked out in the file, and stays unnamed; the street location is left out.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-23'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 138, August 1965 list, entry 2
-  verification: verified_ocr
+  - text: 'Record card: source civilian, one object, ground-visual, length of observation and course not reported, no photographs
+      or physical evidence; conclusion "Astronomical (METEOR)", "Probable meteor sighting"; a handwritten "Get 164" asks for
+      the questionnaire.'
+    as_written: Probable meteor sighting.
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
+  - text: The Carswell AFB message (7th Bomb Wing, priority, to SAC, 2nd Air Force and the Foreign Technology Division, stamped
+      received 5 August 1965) is in the numbered UFO report format. Weather is given as clear, visibility unknown, with no
+      other sightings or physical evidence. The serial number was not read reliably.
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 12, p. 23
+    verification: verified
+  - text: The file for this case has no letter from the witness and no completed questionnaire that can be matched to it;
+      the 17 January 1966 letter on p. 25 may belong to it (cf-dallas-jan66-letter).
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 25
+    verification: verified
+  - text: A private man, blacked out in the file; unnamed here. A sergeant at Carswell AFB signed the teletype as the controller
+      reporting it.
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 23
+    verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1965-08-04-dallas-texas-case-file
+    pages: p. 1
+    verification: verified
+  shape:
+    - term: not_stated
+      as_written: one huge big orange object
+      detail: Looked like orange flames; no outline is given.
+      origin: source_text
+      ref: doc-bb-1965-08-04-dallas-texas-case-file
+      pages: p. 23
+      verification: verified
+  light:
+    - color: orange
+      as_written: orange flames
+      detail: The witness first noticed a reddish-blue light strike his car and thought it was a police light.
+      origin: source_text
+      ref: doc-bb-1965-08-04-dallas-texas-case-file
+      pages: p. 1, p. 23
+      verification: verified
+  motion:
+    - term: fast_steady
+      as_written: shot by at terrific speed
+      detail: About 3 or 4 times faster than a plane in the area, and lower than that plane (type of plane unknown).
+      origin: source_text
+      ref: doc-bb-1965-08-04-dallas-texas-case-file
+      pages: p. 1, p. 23
+      verification: verified
+  sound:
+    - term: not_stated
+      origin: source_text
+      ref: doc-bb-1965-08-04-dallas-texas-case-file
+      pages: p. 23
+      as_written: no sound is listed on the teletype
