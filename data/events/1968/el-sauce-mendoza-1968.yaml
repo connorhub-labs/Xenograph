@@ -1,24 +1,204 @@
-id: evt-el-sauce-mendoza-1968
-record_type: event
-event_kind: encounter
-record_status: stub
-title: El Sauce hospital, Mendoza (Argentina), 1968
-category: uap
+id: "evt-el-sauce-mendoza-1968"
+record_type: "event"
+event_kind: "encounter"
+record_status: "in_progress"
+title: "El Sauce hospital, Mendoza (Argentina), 1968"
+category: "uap"
+region: "El Sauce, near Mendoza, Argentina"
+description: "A night nurse at the Neuropsychiatric Hospital of El Sauce, near Mendoza, reported in July 1968 an object in the hospital patio, with a strong hum, a light that burned her face and paralysis of her legs. The earliest source read is a 1968 Flying Saucer Review extract of a Buenos Aires magazine of 5 September 1968; a Mendoza newspaper of 16 August 1968 and a NICAP catalogue entry were seen only through summaries and give a different date and more details. No official file, skeptical review or investigator report was found."
 period:
-  start:
-    as_written: '1968'
-    value: '1968'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-fsr-1969-01-rimes-another-hospital-visited
-    pages: 4-5, 24
-    verification: secondary_only
-description: A report from a hospital in Mendoza (a nurse's eyes said to have been burned) that Rimes cites from an FSR round-up
-  of November/December 1968. Not compiled.
+  start: "1968-07-22"
+  end: "1968-07-23"
+  note: "Date conflicting: 23 July 1968, 1.20 a.m. (FSR 14(6) p. 32, quoting a magazine of 5 September) against 22 July (Los Andes summary; NICAP). See cf-el-sauce-date."
+write_up: "docs/events/el-sauce-mendoza-1968.md"
 referenced_by:
-  - doc-fsr-1969-01-rimes-another-hospital-visited
-members: {}
+  - "doc-fsr-1969-01-rimes-another-hospital-visited"
+case_types:
+  - "landing_trace"
+  - "close_encounter"
+  - "physiological_effects"
+duration:
+  as_written: "not stated"
+  source: "rpt-1968-07-22-el-sauce-nurse"
+  note: "No source read gives a length."
+witnesses_summary:
+  - role: "civilian"
+    count: 1
+    note: "A night nurse at the hospital; adult, private, named in the press."
+    source: "rpt-1968-07-22-el-sauce-nurse"
+objects_summary:
+  text: "A spinning-top-like object with two antennae in a hospital patio, a strong hum and a light that burned; it rose through a pepper tree (nurse, as quoted)."
+  source: "rpt-1968-07-22-el-sauce-nurse"
+explanation_families:
+  - id: "ordinary_state"
+    label: "Ordinary state of the witness (heat, confinement)"
+members:
+  reports:
+    - "rpt-1968-07-22-el-sauce-nurse"
+  documents:
+    - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+    - "doc-fsr-1968-11-bowen-one-day-in-mendoza"
+    - "doc-fsr-1969-01-rimes-another-hospital-visited"
+    - "doc-gente-1968-09-05-enfermera-el-sauce"
+    - "doc-losandes-1968-08-16-enfermera-ovni"
+    - "doc-visionovni-648-losandes-1968-enfermera"
+    - "doc-nicap-humcat-1968-89-mendoza"
+  people:
+    - "witness:el-sauce-nurse"
+    - "person:guillermo-j-gainza-paz"
+    - "person:c-bowen-fsr"
+  analyses:
+    - "ana-gente-1968-09-05-ordinary-state-explanation"
+    - "ana-fsr-1969-01-editor-hospital-landings-grouping"
+timeline:
+  - when: "22 or 23 July 1968, 1.20 a.m."
+    start: "1968-07-22"
+    what: "The nurse reports the hum, the object in the patio and the burning light (date conflicting)."
+    records:
+      - "rpt-1968-07-22-el-sauce-nurse"
+    sources:
+      - ref: "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+        strength: "secondary_only"
+  - when: "16 August 1968"
+    start: "1968-08-16"
+    what: "Los Andes of Mendoza prints an account (known only from a web summary)."
+    sources:
+      - ref: "doc-losandes-1968-08-16-enfermera-ovni"
+        strength: "located"
+  - when: "5 September 1968"
+    start: "1968-09-05"
+    what: "Gente y la Actualidad prints the nurse's testimony, with the \"case of the burnt nurse\" label."
+    sources:
+      - ref: "doc-gente-1968-09-05-enfermera-el-sauce"
+        strength: "located"
+  - when: "November/December 1968"
+    start: "1968-11"
+    what: "FSR 14(6) prints the item in its World round-up and mentions the case in passing in the Mendoza article."
+    sources:
+      - ref: "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+        strength: "verified_ocr_or_transcription"
+      - ref: "doc-fsr-1968-11-bowen-one-day-in-mendoza"
+        strength: "verified_ocr_or_transcription"
+  - when: "January/February 1969"
+    start: "1969-01"
+    what: "An FSR editor's note groups it with La Baleia, Botucatu and Lins as landings near medical sites."
+    sources:
+      - ref: "doc-fsr-1969-01-rimes-another-hospital-visited"
+        strength: "verified_ocr_or_transcription"
+conflicts:
+  - id: "cf-el-sauce-date"
+    record: "rpt-1968-07-22-el-sauce-nurse"
+    field: "observed.start"
+    status: "open"
+    description: "23 July 1968 (FSR, quoting the 5 September magazine) against 22 July (Los Andes summary; NICAP)."
+    candidates:
+      - value: "23 July 1968, 1.20 a.m."
+        refs:
+          - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+      - value: "22 July 1968, 1.20 a.m."
+        refs:
+          - "doc-visionovni-648-losandes-1968-enfermera"
+          - "doc-nicap-humcat-1968-89-mendoza"
+    next_step: "Lean: none; the Mendoza paper is earlier in print but was read only second-hand. Next: read the original Los Andes and Gente texts."
+  - id: "cf-el-sauce-injury"
+    record: "rpt-1968-07-22-el-sauce-nurse"
+    field: "details"
+    status: "open"
+    description: "What was hurt: burns on the face (FSR 1968), eyes burned (FSR 1969 note), facial injuries with the eyes shielded (Los Andes summary), first-degree burns on face and hands (NICAP)."
+    candidates:
+      - value: "burns on her face"
+        refs:
+          - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+      - value: "eyes burned by the light"
+        refs:
+          - "doc-fsr-1969-01-rimes-another-hospital-visited"
+      - value: "facial injuries; eyes shielded"
+        refs:
+          - "doc-visionovni-648-losandes-1968-enfermera"
+      - value: "burns on face and hands"
+        refs:
+          - "doc-nicap-humcat-1968-89-mendoza"
+    next_step: "Lean: none. Next: find the nurse's own statement or a medical note."
+  - id: "cf-el-sauce-object"
+    record: "rpt-1968-07-22-el-sauce-nurse"
+    field: "features.shape"
+    status: "open"
+    description: "What was seen: a spinning-top object with two antennae in the patio (Gente via FSR), a saucer-shaped object on the ground with a red beam and figures at portholes (NICAP), a landing with no entity seen (FSR 1969 note)."
+    candidates:
+      - value: "spinning-top object, two antennae"
+        refs:
+          - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+      - value: "saucer-shaped, red beam, figures at portholes"
+        refs:
+          - "doc-nicap-humcat-1968-89-mendoza"
+      - value: "landing in the hospital grounds, no entity seen"
+        refs:
+          - "doc-fsr-1969-01-rimes-another-hospital-visited"
+    next_step: "Lean: the FSR text is the only one read. Next: read the NICAP entry and the 1968 press in full."
+open_questions:
+  - id: "oq-el-sauce-date"
+    question: "Was it 22 or 23 July 1968?"
+    records:
+      - "rpt-1968-07-22-el-sauce-nurse"
+    next_sources:
+      - "doc-losandes-1968-08-16-enfermera-ovni"
+      - "doc-gente-1968-09-05-enfermera-el-sauce"
+  - id: "oq-el-sauce-exam"
+    question: "Was the nurse medically examined, and by whom?"
+    records:
+      - "rpt-1968-07-22-el-sauce-nurse"
+    next_sources:
+      - "doc-losandes-1968-08-16-enfermera-ovni"
+  - id: "oq-el-sauce-radio"
+    question: "Who made the reported radioactivity and Geiger-counter findings, and with what record?"
+    records:
+      - "rpt-1968-07-22-el-sauce-nurse"
+    next_sources:
+      - "doc-visionovni-648-losandes-1968-enfermera"
+  - id: "oq-el-sauce-skeptic"
+    question: "Is there a technical or skeptical assessment? None was found; a search snippet mentioning a television episode and other staff hearing screams was not opened and is not cited."
+    records:
+      - "rpt-1968-07-22-el-sauce-nurse"
+  - id: "oq-el-sauce-catalogues"
+    question: "What do the Vallee, Gross, CEFAI and Baragiola catalogues say?"
+    records:
+      - "rpt-1968-07-22-el-sauce-nurse"
+claims_ledger:
+  - claim: "A night nurse saw an object in the hospital patio and was burned by its light."
+    status_as_written: "The nurse's own account, as quoted by a magazine and printed in FSR; no independent witness or examination read."
+    refs:
+      - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+  - claim: "The patients were unusually quiet that night and a mark in the patio vanished in about ten hours."
+    status_as_written: "Her statement as quoted; no other source read."
+    refs:
+      - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+  - claim: "Radioactivity was found."
+    status_as_written: "Unnamed men with a Geiger counter, per a web summary of Los Andes; NICAP says a watch and ring. Not verified."
+    refs:
+      - "doc-visionovni-648-losandes-1968-enfermera"
+      - "doc-nicap-humcat-1968-89-mendoza"
+narrative_drift:
+  - topic: "What was seen"
+    earliest: "5 Sep 1968 (as quoted in FSR Nov/Dec 1968): a spinning-top object with two antennae in the patio"
+    later: "1969 FSR note: a landing, no entity seen; NICAP catalogue: saucer-shaped object on the ground, figures at square portholes"
+    refs:
+      - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+      - "doc-fsr-1969-01-rimes-another-hospital-visited"
+      - "doc-nicap-humcat-1968-89-mendoza"
+  - topic: "The injury"
+    earliest: "1968: burns on the face; a light that \"burnt\" her"
+    later: "1969: eyes burned by the light; NICAP: first-degree burns on face and hands"
+    refs:
+      - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+      - "doc-fsr-1969-01-rimes-another-hospital-visited"
+      - "doc-nicap-humcat-1968-89-mendoza"
+  - topic: "The date"
+    earliest: "FSR 1968: 23 July"
+    later: "Los Andes summary and NICAP: 22 July"
+    refs:
+      - "doc-fsr-1968-11-world-roundup-hospital-landing-el-sauce"
+      - "doc-visionovni-648-losandes-1968-enfermera"
+      - "doc-nicap-humcat-1968-89-mendoza"
 record_meta:
-  created: '2026-12-11'
-  created_by: xenograph (claude)
+  created: "2026-12-11"
+  created_by: "xenograph (claude)"
