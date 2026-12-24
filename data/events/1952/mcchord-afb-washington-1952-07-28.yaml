@@ -1,0 +1,147 @@
+id: evt-mcchord-afb-washington-1952-07-28
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Glowing ball over McChord AFB, Washington, and a Ground Observer Corps report, 28 July 1952
+category: uap
+region: McChord AFB and Auburn, Washington
+period:
+  start: '1952-07-28'
+  end: '1952-07-28'
+  note: Reports at 0915Z and 0940Z on 28 July 1952, about 0215 and 0240 PDT.
+description: "Two airmen of the 635th Aircraft Control and Warning Squadron at McChord AFB, Washington, reported a dull bluish-green glowing ball that passed overhead very fast at about 0215 PDT on 28 July 1952, with no sound, trail or radar contact. A Ground Observer Corps observer near Auburn reported a metallic-white object moving back and forth some 25 minutes later; both went by one teletype to HQ USAF. Blue Book lists the McChord case as Unidentified with no reasons given. The sources are thin: one three-page case file, list entries, and a 30 July wire item that may or may not concern this case. No press report of the sighting and no published explanation by anyone were found."
+write_up: docs/events/mcchord-afb-washington-1952-07-28.md
+case_types:
+- lights
+duration:
+  as_written: not stated (the card duration box is not legible and the teletype gives none)
+  source: doc-bb-1952-07-28-mcchord-afb-washington
+witnesses_summary:
+- role: military
+  count: 2
+  note: A technical sergeant and a staff sergeant of the 635th AC&W Squadron.
+  source: bluebook-1952-07-28-mcchord-afb-washington
+- role: civilian
+  count: 1
+  note: A woman on Ground Observer Corps duty near Auburn.
+  source: bluebook-1952-07-28-auburn-washington-goc
+objects_summary:
+  text: A dull bluish-green glowing ball, very fast and steady, seen overhead by two airmen; a separate metallic-white object moving back and forth seen by a Ground Observer Corps observer.
+  source: bluebook-1952-07-28-mcchord-afb-washington
+explanation_families:
+- id: bluebook_unidentified
+  label: 'Blue Book: unidentified'
+members:
+  reports:
+  - bluebook-1952-07-28-mcchord-afb-washington
+  - bluebook-1952-07-28-auburn-washington-goc
+  documents:
+  - doc-bb-1952-07-28-mcchord-afb-washington
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-nara-1976-t1206-roll-1-index
+  - doc-nara-t1206-roll-13
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-patrickgross-ufologie-bluebook-unexplained-1952
+  - doc-nicap-1952-chronology-mcchord-bbu-1708
+  - doc-walla-walla-union-bulletin-1952-07-30-montana-air-base-flying-discs
+  analyses:
+  - ana-bluebook-1952-07-28-mcchord-afb-washington-af-evaluation
+timeline:
+  - when: "Undated"
+    start: "1952"
+    what: "Project Blue Book enters the McChord case as Unidentified in its case listing; the card's conclusion boxes are not legible."
+    records: [bluebook-1952-07-28-mcchord-afb-washington]
+    sources: [{ref: doc-usaf-bb-case-listing-1947-1958, strength: verified_ocr_or_transcription}, {ref: doc-bb-1952-07-28-mcchord-afb-washington, strength: verified_primary}]
+  - when: "28 July 1952"
+    start: "1952-07-28"
+    what: "A two-page teletype from the 25th Air Division, McChord, to HQ USAF, ATIC and ADC carries both observations. Its send time is not recorded in the notes available."
+    records: [bluebook-1952-07-28-mcchord-afb-washington, bluebook-1952-07-28-auburn-washington-goc]
+    sources: [{ref: doc-bb-1952-07-28-mcchord-afb-washington, strength: verified_primary}]
+  - when: "28 July 1952, 0915Z (0215 PDT)"
+    start: "1952-07-28T09:15Z"
+    what: "Two airmen of the 635th Aircraft Control and Warning Squadron at McChord AFB see a dull bluish-green glowing ball, first directly overhead, moving very fast on a steady course with no sound or trail. They estimate it at 20,000 ft; there is no radar contact."
+    records: [bluebook-1952-07-28-mcchord-afb-washington]
+    sources: [{ref: doc-bb-1952-07-28-mcchord-afb-washington, strength: verified_primary}]
+  - when: "28 July 1952, 0940Z (0240 PDT)"
+    start: "1952-07-28T09:40Z"
+    what: "A woman on Ground Observer Corps duty near Auburn, Washington, sees a metallic-white object at about 10,000 ft that moves back and forth, generally southward, and is straight overhead at 0940Z; no sound or trail."
+    records: [bluebook-1952-07-28-auburn-washington-goc]
+    sources: [{ref: doc-bb-1952-07-28-mcchord-afb-washington, strength: verified_primary}]
+  - when: "29 July 1952"
+    start: "1952-07-29"
+    what: "A McChord spokesman is quoted (printed 30 July) saying nothing unusual was logged over McChord that afternoon and that two high, fast objects seen that morning were jets from the base. The article does not tie this to the 28 July report."
+    records: [bluebook-1952-07-28-mcchord-afb-washington]
+    sources: [{ref: doc-walla-walla-union-bulletin-1952-07-30-montana-air-base-flying-discs, strength: secondary_only}]
+  - when: "1974"
+    start: "1974"
+    what: "Don Berliner reviews the Blue Book files at Maxwell AFB; his one-paragraph summary later appears in Gross's list and the NICAP chronology (BBU 1708)."
+    records: [bluebook-1952-07-28-mcchord-afb-washington]
+    sources: [{ref: doc-nicap-1952-chronology-mcchord-bbu-1708, strength: verified_ocr_or_transcription}]
+conflicts:
+- id: cf-mcchord-1952-size-wording
+  record: bluebook-1952-07-28-mcchord-afb-washington
+  field: features.shape
+  description: How the apparent size was written. The case file gives half the size of a 12-cent coin at arm's length; the later lists say dime-size.
+  status: resolved_by_primary
+  candidates:
+  - value: about half as big as a 12-cent coin at arm's length
+    refs:
+    - doc-bb-1952-07-28-mcchord-afb-washington
+  - value: size of a dime at arm's length (Berliner summary in the NICAP chronology)
+    refs:
+    - doc-nicap-1952-chronology-mcchord-bbu-1708
+  next_step: "Lean: the case file wording is the primary. Next: none."
+open_questions:
+- id: oq-mcchord-1952-tacoma
+  question: What is the Tacoma incident named in the record card comment, and does it refer to the Auburn Ground Observer Corps report?
+  records:
+  - bluebook-1952-07-28-mcchord-afb-washington
+  - bluebook-1952-07-28-auburn-washington-goc
+- id: oq-mcchord-1952-spokesman
+  question: Did the McChord spokesman's remark about jets seen in the morning (printed 30 July) refer to this case? The article's morning appears to be 29 July.
+  records:
+  - bluebook-1952-07-28-mcchord-afb-washington
+- id: oq-mcchord-1952-reasoning
+  question: What did Blue Book conclude and why? The card's conclusion boxes are not legible and the listing gives no reasons.
+  records:
+  - bluebook-1952-07-28-mcchord-afb-washington
+- id: oq-mcchord-1952-press
+  question: Did Tacoma or Seattle newspapers of 28-30 July 1952 report the sightings? Newspaper archives were not searched.
+  records:
+  - bluebook-1952-07-28-mcchord-afb-washington
+claims_ledger:
+- claim: Two airmen saw a fast, steady, bluish-green glowing ball overhead at McChord AFB
+  status_as_written: Stated in the teletype from the 25th Air Division; visual only, no radar contact.
+  refs:
+  - doc-bb-1952-07-28-mcchord-afb-washington
+- claim: The McChord case is unexplained
+  status_as_written: Listed as Unidentified in the Blue Book case listing and in later lists of unknowns; no reasoning is in the listing.
+  refs:
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+- claim: Two objects seen from McChord on a morning were jets from the base
+  status_as_written: Attributed to a McChord spokesman in a wire story of 30 July; the date of that morning and any link to this case are not stated.
+  refs:
+  - doc-walla-walla-union-bulletin-1952-07-30-montana-air-base-flying-discs
+narrative_drift:
+- topic: Size of the ball
+  earliest: About half as big as a 12-cent coin at arm's length (teletype, 28 July 1952).
+  later: Size of a dime at arm's length (Berliner summary as quoted in the NICAP chronology, undated web page).
+  refs:
+  - doc-bb-1952-07-28-mcchord-afb-washington
+  - doc-nicap-1952-chronology-mcchord-bbu-1708
+- topic: Motion
+  earliest: Very fast, four times as fast as any jet, about half the speed of a shooting star, steady course (teletype).
+  later: Fast, straight and level (NICAP chronology summary); the comparisons with jets and shooting stars are dropped.
+  refs:
+  - doc-bb-1952-07-28-mcchord-afb-washington
+  - doc-nicap-1952-chronology-mcchord-bbu-1708
+- topic: Scope
+  earliest: A teletype carrying two observations, McChord and Auburn.
+  later: A single-observation entry (the airmen only) in the NICAP and Gross lists.
+  refs:
+  - doc-bb-1952-07-28-mcchord-afb-washington
+  - doc-nicap-1952-chronology-mcchord-bbu-1708
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
