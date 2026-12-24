@@ -10,15 +10,15 @@ Full account: [narrative](upington-1954-narrative.md).
 <!-- xenograph:counts evt-upington-south-africa-1954-12-07 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 3 | 2 verified, 1 known_unlocated |
+| Reports | 2 | 1 Project Blue Book, 1 from other documents |
+| Documents | 12 | 4 verified, 3 known_unlocated, 3 verified_ocr, 1 located, 1 secondary_only |
 | People | 2 | 2 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 2 open, 1 resolved_by_primary |
-| Open questions | 4 |  |
-| Timeline entries | 4 |  |
+| Open questions | 6 |  |
+| Timeline entries | 8 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
