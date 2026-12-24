@@ -23,20 +23,42 @@ source_ref:
     item: 3800 Loogootee, Indiana
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-nicap-1955-chronology
+    note: NICAP chronology entry for the case (read on the page); gives the time as 4:38 [5:38?] p.m.
+    verification: secondary_only
+  - ref: doc-project1947-navcat-2
+    note: Catalogue entry known from a search summary only; gives 4:58 p.m.
+    verification: secondary_only
   note: Case file read on the page images of an archive.org copy (page numbers below are scan pages).
 category: aerial
 observed:
   start:
     as_written: approximately 1638 on the afternoon of 8 October 1955; GMT 08/2338Z
-    value: 1955-10-08T23:38Z
-    precision: minute
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1955-10-08-loogootee-file-3800
-    pages: p. 1, p. 4
-    verification: verified
-    note: The statement gives 1638 in the afternoon; the card gives 2338Z, which is 6:38 p.m. Eastern Standard Time or 5:38
-      p.m. Central Standard Time, so the two do not match exactly. Both are given as written; the zone is not stated.
+    precision: minute
+    note: "The sources give four times. 1638 (statement) is 2138Z if Eastern Standard and 2238Z if Central Standard; the card's 2338Z is 6:38 p.m. EST or 5:38 p.m. CST, so card and statement do not match in either zone. The zone is not stated. NICAP bracketed 5:38 p.m. as a possible alternative to 4:38."
+    candidates:
+      - as_written: approximately 1638 on the afternoon of 8 October 1955
+        value: 1955-10-08T16:38
+        origin: source_text
+        ref: doc-bb-1955-10-08-loogootee-file-3800
+        pages: p. 4
+        verification: verified
+      - as_written: GMT 08/2338Z
+        value: 1955-10-08T23:38Z
+        origin: source_text
+        ref: doc-bb-1955-10-08-loogootee-file-3800
+        pages: p. 1
+        verification: verified
+      - as_written: 4:38 [5:38?] p.m.
+        origin: secondary
+        ref: doc-nicap-1955-chronology
+        verification: secondary_only
+      - as_written: 4:58 p.m.
+        origin: secondary
+        ref: doc-project1947-navcat-2
+        verification: secondary_only
   duration:
     as_written: approximately ten to fifteen seconds
     value: 10-15 s
@@ -169,4 +191,4 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
