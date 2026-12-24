@@ -54,13 +54,29 @@ observed:
       ref: doc-bb-1963-10-23-meridian-file-8603
       pages: p. 8
       verification: verified
+    - as_written: 8:35 p.m. (October 23, 1963)
+      value: 1963-10-23T20:35
+      precision: approx_quarter_hour
+      origin: secondary
+      verification: verified
+      note: NICAP chronology, wording derived from the card.
+      ref: doc-nicap-chronology-1963
+    - as_written: About 8:45 p.m. (October "2S", read as 23)
+      value: 1963-10-23T20:45
+      precision: approx_quarter_hour
+      origin: secondary
+      verification: verified_ocr
+      note: NICAP U.F.O. Investigator, Dec 1963 - Jan 1964; date digit garbled in OCR.
+      ref: doc-nicap-1963-12-ufo-investigator
+      pages: PDF p. 3
     note: The card's GMT 0335Z on 24 October is consistent with the evening of 23 October in Idaho; the other dates are the
       clipping's and the memo's. Nothing is picked.
   duration:
     as_written: 6 Minutes
     value: 6 min
     precision: approx
-    note: 'Card and teletype: 4.5 minutes hovering, 1 minute south, 0.5 minute southwest. The clipping says about five minutes.'
+    note: 'Card and teletype: 4.5 minutes hovering, 1 minute south, 0.5 minute southwest. The clipping says about five minutes.
+      NICAP''s U.F.O. Investigator says "several minutes".'
     status: known
     origin: source_text
     ref: doc-bb-1963-10-23-meridian-file-8603
@@ -94,6 +110,21 @@ witnesses:
       note: Periodical clipping.
       ref: doc-bb-1963-10-23-meridian-file-8603
       pages: p. 12
+    - as_written: A woman and her two sons
+      value: 3
+      precision: exact
+      origin: secondary
+      verification: verified_ocr
+      note: NICAP U.F.O. Investigator.
+      ref: doc-nicap-1963-12-ufo-investigator
+      pages: PDF p. 3
+    - as_written: Several students and an adult
+      value: several
+      precision: approx
+      origin: secondary
+      verification: verified
+      note: NICAP chronology.
+      ref: doc-nicap-chronology-1963
   kind:
   - civilian
 features:
@@ -243,4 +274,4 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-23'
