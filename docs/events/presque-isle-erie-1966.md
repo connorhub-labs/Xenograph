@@ -53,11 +53,11 @@ Nine attributed interpretations, none ranked.
 | Analysis | Author | Says | Family |
 |---|---|---|---|
 | `ana-bluebook-1966-07-31-presque-isle-state-park-pa-af-evaluation` | Blue Book (card) | lights Unidentified; indentations not related; dark shape probable animal | lights_unidentified |
-| `ana-presque-isle-1966-niagara-falls-airmen-hoax-or-bear` | Air Force captain and staff sergeant, Niagara Falls | "could very well be a hoax"; a large black bear | air_force_animal_or_fabrication |
+| `ana-presque-isle-1966-niagara-falls-airmen-fabrication-or-bear` | Air Force captain and staff sergeant, Niagara Falls | "could very well be a hoax"; a large black bear | air_force_animal_or_fabrication |
 | `ana-presque-isle-1966-youngstown-910th-1966-08-03-report` | 910th Troop Carrier Group (Reserve) | no explanation of lights; raccoon or its shadow; marks matched the named site | air_force_animal_or_fabrication |
 | `ana-presque-isle-1966-fdl-1966-08-08-depressions` | Flight Dynamics Laboratory | sand compressed, about 750-1000 lb each; not likely support contact points | no_landing_evidence |
 | `ana-presque-isle-1966-bluebook-1966-08-08-office-of-information-conclusions` (agrees with the card) | Blue Book to the Office of Information | no correlation among the three parts; no evidence of a landing; lights unexplained, meteor considered | no_landing_evidence |
-| `ana-presque-isle-1966-nicap-buffalo-subcommittee-probable-hoax` | NICAP Buffalo subcommittee, via APRO | impressions unconvincing; main witnesses suspect; "probable hoax" | fabrication_view |
+| `ana-presque-isle-1966-nicap-buffalo-subcommittee-probable-fabrication` | NICAP Buffalo subcommittee, via APRO | impressions unconvincing; main witnesses suspect; "probable hoax" | fabrication_view |
 | `ana-presque-isle-1966-apro-bulletin-1966-editors-landing` (disagrees with NICAP Buffalo and the Office of Information conclusions) | APRO editors | a machine landed; no bears on the peninsula | real_event_view |
 | `ana-presque-isle-1966-keel-1966-investigation` (disagrees with NICAP Buffalo) | John Keel | officers believed the account; wet sand reported analysed as silicon, third hand | real_event_view |
 | `ana-presque-isle-1966-later-claimant-balloon-prank` | a person quoted in 2021 | a balloon sent up by local boys | fabrication_view |
