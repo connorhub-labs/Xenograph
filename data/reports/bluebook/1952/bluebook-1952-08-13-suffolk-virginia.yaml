@@ -5,54 +5,129 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 66, August 1952 list, entry 20
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 75
-    item: file 1894
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
-      two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-14
-    item: file 1894
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-suffolk-1952-08-13-771acw-teletype
+      pages: '3-page file: ATIC Form 329 record card and teletype from the 771st AC&W Squadron'
+      note: Teletype body read as OCR text; the record-card boxes were not seen on a page image.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 75
+      item: file 1894
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
+        two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-14
+      item: file 1894
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
+        from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+  note: Index entry plus the 3-page PURSUE case file (teletype read as OCR text; record card not seen on an image).
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for August 1952)
+    as_written: '0555Z 13 Aug 1952 (teletype); catalog: 00:55 local'
     value: '1952-08-13'
     precision: day
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 66, August 1952 list, entry 20
+    origin: source_text
+    ref: doc-suffolk-1952-08-13-771acw-teletype
     verification: verified_ocr
+    note: 'The clock time is not converted: 0555Z matches 00:55 local only with a five-hour offset (see cf-suffolk1952-time).'
+  duration:
+    as_written: three seconds (teletype OCR); about 30 seconds (catalog)
+    status: conflicting
+    origin: source_text
+    candidates:
+      - value: three seconds
+        origin: source_text
+        ref: doc-suffolk-1952-08-13-771acw-teletype
+        pages: teletype par 2 (OCR)
+        verification: verified_ocr
+      - value: about 30 seconds
+        origin: secondary
+        ref: doc-pursue-dow-uap-d263
+    note: The page image would settle it.
 location:
-  as_written: Suffolk, Virginia
+  as_written: Suffolk, Virginia, lat 36 45'N, long 76 35'W
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 66, August 1952 list, entry 20).
+  origin: source_text
+  ref: doc-suffolk-1952-08-13-771acw-teletype
+  note: Teletype par 4 (OCR).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 2
+    as_written: two observers named
+    status: known
+    origin: source_text
+    ref: doc-suffolk-1952-08-13-771acw-teletype
+    verification: verified_ocr
+    note: Both of Suffolk; experience unknown. Names and phone number left out.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 13 August 1952 at Suffolk, Virginia, Blue Book file
-  1894. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - civilian
+summary: Two people at Suffolk, Virginia, reported to the 771st AC&W Squadron at Fort Custis three round orange objects in
+  a V, very high and fast and weaving from southeast to northwest, with no sound, trail or exhaust. The teletype reads 0555Z
+  on 13 August 1952 (the catalog says 00:55 local); it gives three seconds where the catalog says about 30. No physical evidence;
+  Langley AFB reported nothing. Blue Book's listing evaluates the case as insufficient data.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The listing and the teletype name private observers (one with a telephone number); names and number are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-24'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 66, August 1952 list, entry 20
-  verification: verified_ocr
+  - text: 'Observer column: a named private observer.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 66, August 1952 list, entry 20
+    verification: verified_ocr
+  - text: 'Teletype under AF 200-5: no meteorological activity reported, visibility and ceiling unknown, no physical evidence;
+      Langley AFB was contacted and had no report; the information came from the Richmond Filter Center. No means of drive,
+      size or manner of disappearance is given.'
+    origin: source_text
+    ref: doc-suffolk-1952-08-13-771acw-teletype
+    pages: teletype pars 5-10 (OCR)
+    verification: verified_ocr
+features:
+  object_count:
+    value: 3
+    as_written: three objects
+    status: known
+    origin: source_text
+    ref: doc-suffolk-1952-08-13-771acw-teletype
+    verification: verified_ocr
+  shape:
+    - term: round
+      as_written: round
+      origin: source_text
+      ref: doc-suffolk-1952-08-13-771acw-teletype
+      verification: verified_ocr
+    - term: chevron
+      as_written: in a V formation
+      origin: source_text
+      ref: doc-suffolk-1952-08-13-771acw-teletype
+      verification: verified_ocr
+  light:
+    - color: orange
+      as_written: orange
+      origin: source_text
+      ref: doc-suffolk-1952-08-13-771acw-teletype
+      verification: verified_ocr
+  motion:
+    - term: formation
+      as_written: V formation
+      origin: source_text
+      ref: doc-suffolk-1952-08-13-771acw-teletype
+      verification: verified_ocr
+    - term: erratic
+      as_written: weaving back and forth from southeast to northwest
+      detail: Also described as very high and fast.
+      origin: source_text
+      ref: doc-suffolk-1952-08-13-771acw-teletype
+      verification: verified_ocr
+  sound:
+    - term: none_reported
+      as_written: no sound
+      origin: source_text
+      ref: doc-suffolk-1952-08-13-771acw-teletype
+      verification: verified_ocr
