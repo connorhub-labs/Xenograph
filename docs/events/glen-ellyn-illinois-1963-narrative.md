@@ -10,7 +10,7 @@ The case file (`doc-bb-1963-07-01-glen-ellyn-file-8434`, pp. 3-4, read on the pa
 
 The record card (p. 1) gives 1 July 1963, local 2000 daylight time, one object seen from the ground by a civilian, no photographs. It places the light first at azimuth 140 degrees, moving west over the horizon, with the brightness of Venus, for 1 hour 30 minutes. A letter postmarked 12 November 1963 (p. 5) gives "10:00 to 11:00", azimuth 140 and a theodolite altitude whose first digit is overstamped. Form FTD 164 (pp. 9-12) gives 10 PM, 1.5 hours, and a longer description: three solid flashing bodies joined in a line, yellow with a reddish tint and an aura; the flashes came at equal intervals; the light stood still, then suddenly sped up; there was no sound. The boy followed it with the telescope, then unaided, to below the horizon. Others present: three looked through the telescope and two watched without it. The conflicts are `cf-glen-start-time` and `cf-glen-appearance`; both are open and nothing is picked.
 
-NICAP's 1963 chronology (`doc-nicap-1963-chronology`, located; the page says it draws on Berliner's list) lists the case as "BBU 8434" at 8 p.m., with a theodolite used and a single light the size of a match head at arm's length. That agrees with the card's hour and differs from the form's description. The three-bodies description may reflect the telescope view and the single light the unaided view; the sources do not say.
+NICAP's 1963 chronology (`doc-nicap-1963-chronology-glen-ellyn`, located; the page says it draws on Berliner's list) lists the case as "BBU 8434" at 8 p.m., with a theodolite used and a single light the size of a match head at arm's length. That agrees with the card's hour and differs from the form's description. The three-bodies description may reflect the telescope view and the single light the unaided view; the sources do not say.
 
 ## 2. The reports and the routing
 
@@ -22,7 +22,7 @@ The Blue Book card marks the case "UNIDENTIFIED" (Other) (`ana-bluebook-1963-07-
 
 ## 4. Later retellings
 
-The case appears in Berliner's list of Blue Book unknowns (`doc-nicap-berliner-bluebook-unknowns-list`), on the BlackVault list (`doc-theblackvault-bluebook-unknowns-list`) and in Patrick Gross's 2015 list and 1963 page (`doc-patrickgross-2015-bluebook-unknowns-list`, `doc-patrickgross-bluebook-unknowns-1963-page`). These establish list membership only. A March-April 2025 issue of SUNlite (`doc-sunlite-2025-17-2-glen-ellyn`), a skeptic-side review of Blue Book unknowns, may discuss the case, but it could not be read, so no analysis is recorded and its content is not stated here (`oq-glen-sunlite`). A search snippet suggested a different telescope size; that is unconfirmed and not used.
+The case appears in Berliner's list of Blue Book unknowns (`doc-nicap-berliner-bluebook-unknowns-list`), on the BlackVault list (`doc-theblackvault-bluebook-unknowns-list`) and in Patrick Gross's 2015 list and 1963 page (`doc-patrickgross-2015-bluebook-unknowns-list`, `doc-patrickgross-bluebook-unknowns-1963-page-glen-ellyn`). These establish list membership only. A March-April 2025 issue of SUNlite (`doc-sunlite-2025-17-2-glen-ellyn`), a skeptic-side review of Blue Book unknowns, may discuss the case, but it could not be read, so no analysis is recorded and its content is not stated here (`oq-glen-sunlite`). A search snippet suggested a different telescope size; that is unconfirmed and not used.
 
 ## 5. What changed between the first report and the retellings
 

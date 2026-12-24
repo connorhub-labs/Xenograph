@@ -39,7 +39,7 @@ The file does not give a distance between Copemish and Beulah or say how the two
 - **Read on page images:** `doc-bb-1961-07-07-copemish-file-7491` (ten pages: record card, analysis sheet, the 8 July message, the 12 July message, a radiosonde memo), verified. NARA roll: `doc-nara-t1206-roll-42`; index `doc-nara-1976-t1206-roll-1-index`.
 - **Listings:** `doc-usaf-bb-case-listing-1959-1965` (PDF p. 46, entry 15, Unidentified; verified_ocr); `doc-patrickgross-2015-bluebook-unknowns-list` (secondary only).
 - **Located, read from a page summary, not checked on the page itself:** `doc-nicap-1961-chronology-copemish-entry` (date 7 July, waitress only); `doc-patrickgross-2004-beulah61-page` (date 8 July, Beulah only, from a 1968 magazine).
-- **Known, not located:** `doc-science-mechanics-1968-official-guide-to-ufos`; `doc-nicap-1961-07-07-copemish-pdf`.
+- **Known, not located:** `doc-science-mechanics-1968-official-guide-to-ufos-copemish`; `doc-nicap-1961-07-07-copemish-pdf`.
 
 ## 4. Analyses
 

@@ -34,7 +34,7 @@ The record card gives the conclusion Other, UNIDENTIFIED. Its comments name Spic
 
 ## 6. Later retellings
 
-- **1964-1966.** A Saucer News extract in the file calls the object elliptical (`doc-saucernews-1964-norwich-extract`; issue not identified). Olsen's reference catalogue (1966, section 3, p. 101) lists the case (`doc-olsen-1966-reference-outstanding-ufo-reports`, second-hand).
+- **1964-1966.** A Saucer News extract in the file calls the object elliptical (`doc-saucernews-1964-norwich-extract`; issue not identified). Olsen's reference catalogue (1966, section 3, p. 101) lists the case (`doc-olsen-1966-reference-outstanding-ufo-reports-norwich`, second-hand).
 - **1969.** Vallee's catalogue, case 618, as read from a web listing, gives about 21:00, six minutes and "three light beams" (`doc-vallee-1969-magonia-618`).
 - **2015 and later.** Gross's list of Blue Book unknowns includes file 8969; a web listing of it is read as giving 7:30 p.m. (`doc-patrickgross-2015-bluebook-unknowns-list`, unchecked). Sparks's Blue Books Unknowns Catalogue lists the case as 1576, p. 299 (`doc-sparks-bb-unknowns-catalogue-1576`). A 2020s forum thread compiles these pointers (`doc-uapdiscovery-norwich-ny-1964-07-27-thread`).
 

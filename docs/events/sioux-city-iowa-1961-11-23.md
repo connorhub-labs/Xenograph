@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 - Report: `bluebook-1961-11-23-sioux-city-iowa` (what the case file records; no verdict).
 - Analyses: `ana-bluebook-1961-11-23-sioux-city-iowa-af-evaluation` (the listing entry, "Unidentified") and `ana-bluebook-1961-11-23-sioux-city-iowa-case-note` (the typed note, responding to it).
-- Conflict: `cf-colour`. The case file gives the colour as the same as a bright star (the report records white); NICAP's 1961 chronology (`doc-nicap-1961-ufo-chronology`, located) and the UFO Casebook list (`doc-ufocasebook-bluebook-unknowns-2-sioux-city`, secondary only) say "bright red star". The two lists are probably not independent of each other or of Blue Book's listing.
+- Conflict: `cf-colour`. The case file gives the colour as the same as a bright star (the report records white); NICAP's 1961 chronology (`doc-nicap-1961-ufo-chronology-sioux-city`, located) and the UFO Casebook list (`doc-ufocasebook-bluebook-unknowns-2-sioux-city`, secondary only) say "bright red star". The two lists are probably not independent of each other or of Blue Book's listing.
 - Open questions: `oq-sioux-city-echo`, `oq-sioux-city-red`, `oq-sioux-city-press`, `oq-sioux-city-groups`, `oq-sioux-city-leads`.
 - Leads not read: `doc-sparks-nicap-bluebook-unknowns-catalog`, `doc-sioux-city-journal-1961-11-24-lead`.
 - Witness: `witness:siouxcity-1961-11-23-produce-owner` (private; unnamed).

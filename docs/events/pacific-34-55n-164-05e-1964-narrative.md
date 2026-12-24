@@ -8,7 +8,7 @@ The report record is `bluebook-1964-11-19-34-55n-164-05e`. The Blue Book record 
 
 ## 2. The message
 
-The second page is an unclassified message (routing AF IN 41884) addressed to the Chief of Staff, USAF, with Coast Guard commands and the Commander in Chief, Pacific Fleet among the other addressees; an advance copy went to DIA and NIN (`doc-bb-1964-11-19-34-55n-164-05e-file-9183`). Its numbered remarks, as read from a text version, give an observation time of 1002Z, a speed of about 10,300 mph, about 20 seconds horizon to horizon, a calm sea and clear weather. The originator is garbled in the text reading. The cutter is named Matagorda only by a later vessel database (`doc-nicap-bluebook-ship-database`), which the archive has seen through a summary and so treats as secondary (`oq-pacific-unit`).
+The second page is an unclassified message (routing AF IN 41884) addressed to the Chief of Staff, USAF, with Coast Guard commands and the Commander in Chief, Pacific Fleet among the other addressees; an advance copy went to DIA and NIN (`doc-bb-1964-11-19-34-55n-164-05e-file-9183`). Its numbered remarks, as read from a text version, give an observation time of 1002Z, a speed of about 10,300 mph, about 20 seconds horizon to horizon, a calm sea and clear weather. The originator is garbled in the text reading. The cutter is named Matagorda only by a later vessel database (`doc-nicap-bluebook-vessel-database`), which the archive has seen through a summary and so treats as secondary (`oq-pacific-unit`).
 
 The Coast Guard's history page for Matagorda (WHEC-373) says the cutter was stationed at Honolulu from 1954 to 1967 (`doc-uscg-history-matagorda-whec-373`). That is context for why a cutter might be in the area; it says nothing about this sighting.
 
@@ -28,16 +28,16 @@ A second Blue Book entry for the same day, entry 12, file 9184, sits at 33 59N 1
 
 ## 6. Research-side listings
 
-NICAP's 1964 year page lists the case with 20 seconds horizon to horizon and no vessel name (`doc-nicap-1964-casebook-listing`; wording not rechecked). NICAP's vessel database, mirrored on waterufo.net, gives Matagorda, 11:00 GMT, 10 seconds, Unidentified (`doc-nicap-bluebook-ship-database`). A list of Blue Book unknowns names file 9183 (`doc-patrickgross-2015-bluebook-unknowns-list`). These are listings; none adds a witness account or an argument.
+NICAP's 1964 year page lists the case with 20 seconds horizon to horizon and no vessel name (`doc-nicap-1964-casebook-listing`; wording not rechecked). NICAP's vessel database, mirrored on waterufo.net, gives Matagorda, 11:00 GMT, 10 seconds, Unidentified (`doc-nicap-bluebook-vessel-database`). A list of Blue Book unknowns names file 9183 (`doc-patrickgross-2015-bluebook-unknowns-list`). These are listings; none adds a witness account or an argument.
 
 ## 7. What changed between the first report and later listings
 
 | Detail | Earliest (1964 file) | Later | Where |
 |---|---|---|---|
 | Time | card 1100Z; message remarks 1002Z | vessel database: 11:00 GMT | `cf-pacific-time` |
-| Duration | about 10 s in sight; about 20 s horizon to horizon | NICAP year page: 20 s; vessel database: 10 s | `doc-nicap-1964-casebook-listing`, `doc-nicap-bluebook-ship-database` |
+| Duration | about 10 s in sight; about 20 s horizon to horizon | NICAP year page: 20 s; vessel database: 10 s | `doc-nicap-1964-casebook-listing`, `doc-nicap-bluebook-vessel-database` |
 | Speed | over 10,000 mph (card); about 10,300 mph (message) | not repeated in the later listings seen | |
-| Observer | military (card); originator garbled | cutter Matagorda (vessel database); NICAP year page gives no ship | |
+| Observer | military (card); originator garbled | cutter Matagorda (vessel database); NICAP year page gives no vessel | |
 | Evaluation | Unidentified | Unidentified in every listing | |
 
 The later listings do not embroider the case; each keeps one of the two durations.

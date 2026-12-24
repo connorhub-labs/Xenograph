@@ -36,7 +36,7 @@ Times are Eastern Daylight Time (UTC-4). The record card gives the time as GMT 2
 
 **Read on page images:** the Blue Book case file (`doc-bb-1964-07-27-norwich-file-8969`, 9 images: record card, investigators' report, interview sheet, press clippings, map, a magazine extract; some images blurred or faint), and the case listing (`doc-usaf-bb-case-listing-1959-1965`, PDF p. 110) and NARA index (`doc-nara-1976-t1206-roll-1-index`, p. 316), read as OCR.
 
-**Known second-hand only:** `doc-bingpress-1964-07-28-glowing-ufo-seen-by-norwich-man` (Binghamton Evening Press, 28 July 1964; not located); `doc-ufoinvestigator-1964-09-new-york-and-montana-flurries` (NICAP, Sept.-Oct. 1964, p. 6; not read); `doc-olsen-1966-reference-outstanding-ufo-reports`; `doc-vallee-1969-magonia-618`; `doc-sparks-bb-unknowns-catalogue-1576`; `doc-patrickgross-2015-bluebook-unknowns-list`; `doc-saucernews-1964-norwich-extract` (the extract in the file, not the periodical); `doc-uapdiscovery-norwich-ny-1964-07-27-thread` (a forum compilation, used only as a pointer).
+**Known second-hand only:** `doc-bingpress-1964-07-28-glowing-ufo-seen-by-norwich-man` (Binghamton Evening Press, 28 July 1964; not located); `doc-ufoinvestigator-1964-09-new-york-and-montana-flurries` (NICAP, Sept.-Oct. 1964, p. 6; not read); `doc-olsen-1966-reference-outstanding-ufo-reports-norwich`; `doc-vallee-1969-magonia-618`; `doc-sparks-bb-unknowns-catalogue-1576`; `doc-patrickgross-2015-bluebook-unknowns-list`; `doc-saucernews-1964-norwich-extract` (the extract in the file, not the periodical); `doc-uapdiscovery-norwich-ny-1964-07-27-thread` (a forum compilation, used only as a pointer).
 
 ## 4. People
 

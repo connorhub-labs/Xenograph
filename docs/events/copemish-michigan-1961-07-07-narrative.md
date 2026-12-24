@@ -33,7 +33,7 @@ An August 1961 memo from a weather data office, filed twice (pp. 2, 10), enclose
 ## 4. Later retellings
 
 - **NICAP chronology** (`doc-nicap-1961-chronology-copemish-entry`, read from a page summary): an entry dated 7 July 1961, giving 11 p.m. local, a waitress near Copemish and a round object, with the Blue Book number. A separate entry, citing a NICAP list, says a large ball flew slowly and split into four after 45 minutes. There is no Beulah entry.
-- **Patrick Gross, 2004** (`doc-patrickgross-2004-beulah61-page`, read from a page summary): the page covers the Beulah half only, dates the case 8 July, marks the number "#749?" and gives its source as a 1968 magazine guide (`doc-science-mechanics-1968-official-guide-to-ufos`, not located). It notes the Coast Guard's no-rescue-mission report and reads it as excluding flares and searchlights (`ana-gross-2004-copemish-coast-guard-exclusion`). It restates the Unidentified evaluation.
+- **Patrick Gross, 2004** (`doc-patrickgross-2004-beulah61-page`, read from a page summary): the page covers the Beulah half only, dates the case 8 July, marks the number "#749?" and gives its source as a 1968 magazine guide (`doc-science-mechanics-1968-official-guide-to-ufos-copemish`, not located). It notes the Coast Guard's no-rescue-mission report and reads it as excluding flares and searchlights (`ana-gross-2004-copemish-coast-guard-exclusion`). It restates the Unidentified evaluation.
 
 The retellings differ on the date (`cf-copemish-date`). The card's 0400Z on 8 July could account for the Gross page's date, but no source says so.
 

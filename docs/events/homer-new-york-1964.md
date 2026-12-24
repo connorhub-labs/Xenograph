@@ -44,7 +44,7 @@ The witnesses are recorded as one group, `group:homer-1964-04-11-picnic-family` 
 - **Index entries:** `doc-usaf-bb-case-listing-1959-1965`, `doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-50`, `doc-patrickgross-2015-bluebook-unknowns-list`.
 - **Secondary only:** the NICAP 1964 chronology entry (`doc-nicap-1964-chronology-homer`), read through a summary; a 2026 forum thread (`doc-uapdiscovery-2026-04-11-homer-thread`).
 - **Located, not read:** a 2022 social-media thread (`doc-knox-2022-homer-thread`); Hynek's book (`doc-hynek-1972-ufo-experience`; the Homer pages were not read).
-- **Sought:** Olsen 1966 (`doc-olsen-1966-reference-outstanding-ufo-reports`), the Sparks catalogue entry (`doc-sparks-bb-unknowns-catalogue-1559`), Taylor in IUR 2004 (`doc-taylor-2004-iur-satellite-objects-cloud-cigars`), a 2024 online video (`doc-ufosunset-2024-04-21-homer-video`, not watched).
+- **Sought:** Olsen 1966 (`doc-olsen-1966-reference-outstanding-ufo-reports-homer`), the Sparks catalogue entry (`doc-sparks-bb-unknowns-catalogue-1559`), Taylor in IUR 2004 (`doc-taylor-2004-iur-satellite-objects-cloud-cigars`), a 2024 online video (`doc-ufosunset-2024-04-21-homer-video`, not watched).
 
 ## 5. Analyses
 

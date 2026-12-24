@@ -24,7 +24,7 @@ It ends "Case listed as unidentified", and the record card has the Unknown box m
 
 ## 3. Later lists
 
-NICAP's "1961 UFO Chronology" (`doc-nicap-1961-ufo-chronology`, located; the entry is tagged with the Blue Book number 7742 and a "(Berliner)" tag whose meaning is unverified), the UFO Casebook's "List of Unknowns from Project Bluebook, Page 2" (`doc-ufocasebook-bluebook-unknowns-2-sioux-city`, secondary only) and a 2015 list of Blue Book unknowns (`doc-patrickgross-2015-bluebook-unknowns-list`, secondary only, item 7742) repeat the case in a line or so. The first two give a bright red star flying straight and level for 15 minutes. The UFO Casebook entry prints a witness name that the case file blacks out; the archive does not use it.
+NICAP's "1961 UFO Chronology" (`doc-nicap-1961-ufo-chronology-sioux-city`, located; the entry is tagged with the Blue Book number 7742 and a "(Berliner)" tag whose meaning is unverified), the UFO Casebook's "List of Unknowns from Project Bluebook, Page 2" (`doc-ufocasebook-bluebook-unknowns-2-sioux-city`, secondary only) and a 2015 list of Blue Book unknowns (`doc-patrickgross-2015-bluebook-unknowns-list`, secondary only, item 7742) repeat the case in a line or so. The first two give a bright red star flying straight and level for 15 minutes. The UFO Casebook entry prints a witness name that the case file blacks out; the archive does not use it.
 
 ## 4. What changed between the case file and the lists
 
