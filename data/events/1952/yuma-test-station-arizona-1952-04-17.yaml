@@ -1,0 +1,217 @@
+id: evt-yuma-test-station-arizona-1952-04-17
+record_type: event
+event_kind: encounter
+title: Yuma Test Station, Arizona, 17-18 April 1952 (weather observers on a hike)
+category: uap
+description: About 3:05 p.m. on 17 April 1952, a group of military weather observers resting on a hike three miles south of
+  Yuma Test Station, Arizona, reported one flat-white round object that crossed from nearly overhead to the horizon in about
+  seven seconds, with an intermittent thin trail and no sound. The next day two of the men reported a similar object for 5-10
+  seconds that they could not follow with a theodolite. The case file is Army correspondence and the leader's statement; Blue
+  Book's listing has it as Unidentified. No contemporary press was found.
+period:
+  start: '1952-04-17'
+  end: '1952-04-18'
+region: Yuma, Arizona
+write_up: docs/events/yuma-test-station-arizona-1952-04-17.md
+case_types:
+  - government_release
+duration:
+  as_written: 7 seconds (17 April); 5 to 10 seconds (18 April)
+  approx_minutes: 0.1
+  source: doc-bb-1952-04-17-yuma-test-station-file-1127
+witnesses_summary:
+  - role: military
+    count: 12
+    note: Weather observers in training on a hike, led by an officer; the file lists twelve men by rank, NICAP and a 2021
+      Army article say 13. Two of them made the 18 April sighting.
+    source: doc-bb-1952-04-17-yuma-test-station-file-1127
+objects_summary:
+  text: One flat-white round object, a short intermittent trail, silent, crossing from near the zenith to the horizon in about
+    seven seconds on a course not quite smooth; on 18 April a dull-white object on an erratic easterly path.
+  source: doc-bb-1952-04-17-yuma-test-station-file-1127
+members:
+  reports:
+    - bluebook-1952-04-17-yuma-test-station-arizona
+  documents:
+    - doc-bb-1952-04-17-yuma-test-station-file-1127
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-09
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1952-chronology-yuma-entries
+    - doc-nicap-1952-casebook-jj-yuma-entries
+    - doc-nicap-bluebook-unknowns-list-yumatest19520417
+    - doc-army-2021-schauer-yuma-uap-mystery
+  people:
+    - group:yuma-test-station-weather-observer-group-1952
+  analyses:
+    - ana-bluebook-1952-04-17-yuma-test-station-arizona-af-evaluation
+    - ana-yuma-test-station-1952-04-17-witnesses-not-balloon
+    - ana-army-2021-schauer-yuma-test-station-remarks
+explanation_families:
+  - id: unidentified_per_record
+    label: Left unidentified or not a weather balloon (Blue Book listing, the group)
+  - id: context_notes
+    label: Remarks on possible natural context (2021 Army article)
+timeline:
+  - when: Apr 17, 1952, about 3:05 p.m. MST
+    start: 1952-04-17T15:05-07:00
+    what: Twelve weather observers on a hike by the Colorado River see one flat-white round object cross from overhead to
+      the horizon in about seven seconds.
+    records:
+      - bluebook-1952-04-17-yuma-test-station-arizona
+    sources:
+      - ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+        strength: verified_primary
+  - when: Apr 18, 1952
+    start: '1952-04-18'
+    what: Two of the men practising with a theodolite see a dull-white object for 5-10 seconds on an erratic easterly path
+      and cannot read it; the record card has Insufficient Data for Evaluation.
+    records:
+      - bluebook-1952-04-17-yuma-test-station-arizona
+    sources:
+      - ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+        strength: verified_primary
+  - when: Apr 25, 1952
+    start: '1952-04-25'
+    what: The Yuma Test Station sends its spot report on the sightings.
+    sources:
+      - ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+        strength: verified_primary
+  - when: May 9, 1952
+    start: '1952-05-09'
+    what: The Sixth Army G-2 forwards the report to ATIC with a cover letter and the leader's statement.
+    sources:
+      - ref: doc-bb-1952-04-17-yuma-test-station-file-1127
+        strength: verified_primary
+  - when: Jul 26, 2021
+    start: '2021-07-26'
+    what: A U.S. Army web article retells the case, mentions the Lyrid meteor shower and quotes a present-day meteorologist.
+    records:
+      - ana-army-2021-schauer-yuma-test-station-remarks
+    sources:
+      - ref: doc-army-2021-schauer-yuma-uap-mystery
+        strength: secondary_only
+conflicts:
+  - id: cf-yuma52-witness-count
+    record: bluebook-1952-04-17-yuma-test-station-arizona
+    field: witnesses.count
+    description: The case file lists twelve men by rank for the 17 April hike; the file's own wording is not clear on whether
+      the leader is among the twelve. NICAP's chronology and the 2021 Army article both give 13.
+    status: open
+    candidates:
+      - value: 12 (list of men by rank)
+        refs:
+          - doc-bb-1952-04-17-yuma-test-station-file-1127
+      - value: '13'
+        refs:
+          - doc-nicap-1952-chronology-yuma-entries
+          - doc-army-2021-schauer-yuma-uap-mystery
+    next_step: '"Lean: the file is the primary source and its list is what the record uses. Next: recount the names list (page
+      11) on the page image, noting whether the leader is counted."'
+  - id: cf-yuma52-two-days
+    record: bluebook-1952-04-17-yuma-test-station-arizona
+    field: observed.start
+    description: The case file keeps two record cards, 17 April (Unknown) and 18 April (Insufficient Data for Evaluation).
+      Blue Book's case listing has one entry for 17-18 April (Unidentified); NICAP gives two entries, both file 1127, and
+      says BB Rpt 6 wrongly merges them.
+    status: open
+    candidates:
+      - value: two cards with different conclusions
+        refs:
+          - doc-bb-1952-04-17-yuma-test-station-file-1127
+      - value: one listing entry for both days
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+      - value: two entries, one file number
+        refs:
+          - doc-nicap-1952-chronology-yuma-entries
+    related_analyses:
+      - ana-bluebook-1952-04-17-yuma-test-station-arizona-af-evaluation
+    next_step: '"Lean: treat the days as two observations in one file. Next: read the BB Rpt 6 table entry for Yuma (not read
+      here)."'
+open_questions:
+  - id: oq-yuma52-count
+    question: How many men were on the hike, and is the leader counted in the list of twelve?
+    records:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+  - id: oq-yuma52-rpt6
+    question: Does Blue Book Special Report 6 merge the two days, as NICAP says? The report was not read here.
+    records:
+      - doc-nicap-1952-chronology-yuma-entries
+  - id: oq-yuma52-press
+    question: Did the Yuma Daily Sun or the Arizona Republic carry the sighting in April-May 1952? No newspaper was searched
+      with access here.
+    records:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+  - id: oq-yuma52-nicap-pdfs
+    question: What do the NICAP-hosted PDFs for 17 and 18 April (520417yuma_docs1.pdf, 520418yuma_docs1.pdf) hold, and do
+      they add pages beyond the Blue Book file? Not opened.
+    records:
+      - doc-nicap-1952-chronology-yuma-entries
+claims_ledger:
+  - claim: A flat-white round object crossed the sky in about seven seconds in front of a group of weather observers on 17
+      April 1952.
+    status_as_written: Station spot report and leader's statement; the group were the only witnesses.
+    refs:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+  - claim: The men said the object was unlike natural objects and not a weather balloon.
+    status_as_written: Stated in the leader's statement, reporting the group.
+    refs:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+  - claim: Blue Book evaluated the case as Unidentified.
+    status_as_written: Case listing entry; card 17 April Unknown; card 18 April Insufficient Data. No reasoning in the file.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+  - claim: The sightings coincided with the Lyrid meteor shower.
+    status_as_written: Stated in a 2021 Army article, without saying the group saw a meteor.
+    refs:
+      - doc-army-2021-schauer-yuma-uap-mystery
+narrative_drift:
+  - topic: Number of witnesses
+    earliest: '1952 file: a list of twelve men by rank.'
+    later: 'NICAP chronology (undated) and the 2021 Army article: 13.'
+    refs:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+      - doc-nicap-1952-chronology-yuma-entries
+      - doc-army-2021-schauer-yuma-uap-mystery
+  - topic: Apparent size
+    earliest: '1952 statement: about a quarter inch at arm''s length.'
+    later: 'NICAP entry: roughly the size of the full Moon; the 2021 article repeats the quarter inch.'
+    refs:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+      - doc-nicap-1952-chronology-yuma-entries
+      - doc-army-2021-schauer-yuma-uap-mystery
+  - topic: Unit
+    earliest: '1952 spot report: members of the 9575th TSU, Yuma Test Station.'
+    later: NICAP repeats the unit and adds Army and former Air Force observers; the 2021 article says the post's meteorology
+      team.
+    refs:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+      - doc-nicap-1952-chronology-yuma-entries
+      - doc-army-2021-schauer-yuma-uap-mystery
+  - topic: Explanations
+    earliest: '1952 file: none given beyond the group''s statement that it was not a balloon.'
+    later: 2021 Army article adds the Lyrid meteor shower as context and a present-day meteorologist's remark on speed.
+    refs:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+      - doc-army-2021-schauer-yuma-uap-mystery
+  - topic: The two days
+    earliest: '1952 file: two cards with different conclusions.'
+    later: 'Listing: one entry; NICAP: two entries and a note that BB Rpt 6 merges them; 2021 article: both days told in one
+      story.'
+    refs:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-1952-chronology-yuma-entries
+      - doc-army-2021-schauer-yuma-uap-mystery
+  - topic: Direction and length of the sightings
+    earliest: '1952 file: course about 60 degrees azimuth on 17 April; on 18 April generally easterly, 5 to 10 seconds.'
+    later: '2021 Army article: the 17 April object moves toward the south-east horizon; the 18 April object is gone within 10 seconds.'
+    refs:
+      - doc-bb-1952-04-17-yuma-test-station-file-1127
+      - doc-army-2021-schauer-yuma-uap-mystery
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
