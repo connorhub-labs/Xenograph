@@ -1,0 +1,199 @@
+id: evt-columbus-ohio-1966-08-23
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Columbus, Ohio, 23 August 1966
+period:
+  start: '1966-08-23'
+  end: '1966-08-23'
+category: uap
+region: Columbus, Ohio, United States
+write_up: docs/events/columbus-ohio-1966-08-23.md
+description: Two adults in a Columbus backyard reported one luminous white disc-like object nearly overhead for about 15 minutes
+  at about 7 p.m. One watched it in binoculars as five (or six) smaller silver elliptical objects fanned out westward and
+  the original was gone. Blue Book's file, with a consultant's letter after a home visit, ends Unidentified. No contemporary
+  press and no skeptic comment was found.
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 15 minutes (disappeared at 7:15 by my watch)
+  approx_minutes: 15
+  source: bluebook-1966-08-23-columbus-ohio
+  note: From the witness's questionnaire and the record card. The consultant's letter says the central object was watched
+    more than 10 minutes before it broke up.
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A sixth-grade teacher and a woman of his household; both private, names blacked out.
+    source: bluebook-1966-08-23-columbus-ohio
+objects_summary:
+  text: One luminous white disc-like object nearly overhead and still; five (or six) smaller silver elliptical objects fanned
+    out west and the first was gone.
+  source: bluebook-1966-08-23-columbus-ohio
+explanation_families:
+  - id: not_identified
+    label: Object not identified
+members:
+  reports:
+    - bluebook-1966-08-23-columbus-ohio
+  documents:
+    - doc-bb-1966-08-23-columbus-file-10888
+    - doc-nicap-ufo-casebook-1966
+    - doc-columbusunderground-government-files-columbus-ufo-sightings
+    - doc-thinkaboutitdocs-1966-august-compilation
+    - doc-usaf-bb-case-listing-1966-1969
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-65
+    - doc-patrickgross-2015-bluebook-unknowns-list
+  people:
+    - person:j-allen-hynek
+    - person:maj-quintanilla
+    - person:lt-marley-bluebook-1966
+    - witness:columbus-1966-a
+    - witness:columbus-1966-b
+  analyses:
+    - ana-bluebook-1966-08-23-columbus-ohio-af-evaluation
+    - ana-hynek-1966-11-03-columbus-ohio-unidentified
+timeline:
+  - when: undated (1966)
+    start: "1966"
+    what: The record card gives the conclusion Unidentified and the Blue Book case listing carries the entry as unidentified.
+    records:
+      - ana-bluebook-1966-08-23-columbus-ohio-af-evaluation
+    sources:
+      - ref: doc-bb-1966-08-23-columbus-file-10888
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1966-1969
+        strength: verified_ocr_or_transcription
+  - when: undated
+    start: "1966"
+    what: NICAP's 1966 casebook page prints an entry for the case.
+    sources:
+      - ref: doc-nicap-ufo-casebook-1966
+        strength: verified_ocr_or_transcription
+  - when: 23 Aug 1966, about 19:00
+    start: 1966-08-23T19:00
+    what: Two people in a backyard see a luminous white object nearly overhead; the record card gives 2359Z.
+    records:
+      - bluebook-1966-08-23-columbus-ohio
+    sources:
+      - ref: doc-bb-1966-08-23-columbus-file-10888
+        strength: verified_primary
+  - when: 23 Aug 1966, about 19:15
+    start: 1966-08-23T19:15
+    what: By the witness's watch the object had gone, after the smaller objects left westward.
+    records:
+      - bluebook-1966-08-23-columbus-ohio
+    sources:
+      - ref: doc-bb-1966-08-23-columbus-file-10888
+        strength: verified_primary
+  - when: 28 Aug 1966
+    start: '1966-08-28'
+    what: One witness completes the seven-page Form 164 questionnaire with sketches and narrative.
+    records:
+      - bluebook-1966-08-23-columbus-ohio
+    sources:
+      - ref: doc-bb-1966-08-23-columbus-file-10888
+        strength: verified_primary
+  - when: 3 Nov 1966
+    start: '1966-11-03'
+    what: J. Allen Hynek writes from the Dearborn Observatory to Maj. Quintanilla after visiting the witnesses; the case must
+      remain unidentified unless Columbus papers print a note seeking other witnesses.
+    records:
+      - ana-hynek-1966-11-03-columbus-ohio-unidentified
+    sources:
+      - ref: doc-bb-1966-08-23-columbus-file-10888
+        strength: verified_primary
+conflicts:
+  - id: cf-columbus1966-time
+    record: bluebook-1966-08-23-columbus-ohio
+    field: time of day
+    description: The record card gives 2359Z; the witness wrote about 7:00 p.m. and circled Eastern and Standard time. Whether
+      Columbus was on daylight time that evening is not established here.
+    status: open
+    candidates:
+      - value: 2359Z on the record card
+        refs:
+          - doc-bb-1966-08-23-columbus-file-10888
+      - value: about 7:00 p.m. as the witness wrote it
+        refs:
+          - doc-bb-1966-08-23-columbus-file-10888
+    related_analyses: []
+    next_step: 'Lean: the witness''s own time. Next: check the local clock in use in Columbus on 23 Aug 1966 and read the
+      card''s time entry again.'
+  - id: cf-columbus1966-count
+    record: bluebook-1966-08-23-columbus-ohio
+    field: number of smaller objects
+    description: The card and the consultant's letter say one object then five; the witness's narrative says five or six.
+    status: open
+    candidates:
+      - value: five
+        refs:
+          - doc-bb-1966-08-23-columbus-file-10888
+      - value: five or six
+        refs:
+          - doc-bb-1966-08-23-columbus-file-10888
+    related_analyses:
+      - ana-hynek-1966-11-03-columbus-ohio-unidentified
+    next_step: 'Lean: five or six as the witness''s own words. Next: read the narrative page (n009) again at full size.'
+  - id: cf-columbus1966-date
+    record: bluebook-1966-08-23-columbus-ohio
+    field: date
+    description: The file, NICAP and the listings give 23 August; a search snippet of a local web article (unread) seems to
+      give 22 August.
+    status: open
+    candidates:
+      - value: 23 August 1966
+        refs:
+          - doc-bb-1966-08-23-columbus-file-10888
+          - doc-nicap-ufo-casebook-1966
+      - value: 22 August 1966 (snippet only, page unread)
+        refs:
+          - doc-columbusunderground-government-files-columbus-ufo-sightings
+    related_analyses: []
+    next_step: 'Lean: 23 August, per the file. Next: read the article.'
+open_questions:
+  - id: oq-columbus1966-papers
+    question: Did the Columbus Citizen or Dispatch print a note seeking other witnesses, and did Blue Book write to them?
+      The file shows no reply.
+  - id: oq-columbus1966-clock
+    question: Was daylight time in use in Columbus that evening?
+  - id: oq-columbus1966-others
+    question: Were there other witnesses in Columbus or nearby?
+  - id: oq-columbus1966-context
+    question: What were the moon, planets, satellites and balloon launches that evening? None was checked.
+  - id: oq-columbus1966-date22
+    question: Is the 22 August in the local web article's snippet real, and which case does it concern?
+claims_ledger:
+  - claim: One luminous disc-like object stood nearly overhead for about 15 minutes and gave off five smaller objects that
+      left westward.
+    status_as_written: Two witnesses of one household; the file holds one questionnaire and the consultant's letter; no other
+      witness found
+    independent_sources: one household
+    refs:
+      - doc-bb-1966-08-23-columbus-file-10888
+  - claim: The case was left Unidentified by Blue Book.
+    status_as_written: UNIDENTIFIED
+    independent_sources: record card and case listing
+    refs:
+      - doc-bb-1966-08-23-columbus-file-10888
+      - doc-usaf-bb-case-listing-1966-1969
+narrative_drift:
+  - topic: What the object did
+    earliest: '1966 (card and letter): one object, then five smaller objects; the witness''s narrative says five or six that
+      fanned out west.'
+    later: 'NICAP casebook (undated): one circular luminous white object split into five that streaked west.'
+    refs:
+      - doc-bb-1966-08-23-columbus-file-10888
+      - doc-nicap-ufo-casebook-1966
+  - topic: Time of the sighting
+    earliest: '1966 witness: about 7:00 p.m.; card 2359Z.'
+    later: NICAP casebook prints the time as 77 p.m. (an evident typo); a snippet of another site gives about 7 p.m.
+    refs:
+      - doc-bb-1966-08-23-columbus-file-10888
+      - doc-nicap-ufo-casebook-1966
+      - doc-thinkaboutitdocs-1966-august-compilation
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude, Sonnet 5.5)
