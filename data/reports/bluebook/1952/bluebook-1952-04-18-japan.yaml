@@ -27,15 +27,26 @@ category: aerial
 observed:
   start:
     as_written: first appeared at 1207-I, faded at 1209-I, 18 April 1952
-    value: 1952-04-18T12:07+09:00
-    precision: approx_minute
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1952-04-18-japan-file-1130
-    pages: p. 4, p. 6
-    verification: verified
-    note: The "I" suffix is taken as the +9 hours zone used in Japan (assumed). The record card lists 1207 in its GMT line
-      without converting it.
+    precision: approx_minute
+    candidates:
+    - value: 1952-04-18T12:07+09:00
+      as_written: 1207-I
+      origin: source_text
+      ref: doc-bb-1952-04-18-japan-file-1130
+      note: The "I" suffix is taken as the +9 hours zone used in Japan (assumed); the date-time group and the radar report give 1207 to 1209.
+    - value: 1952-04-18T12:07Z
+      as_written: 1207 in the GMT line of the record card
+      origin: source_text
+      ref: doc-bb-1952-04-18-japan-file-1130
+      note: The card lists 1207 in its GMT line without converting it (p. 1); read here as a possible 12:07 GMT, which is not what the radar report's own suffix says.
+    - value: 1952-04-18T21:07+09:00
+      as_written: 12:07 p.m. [9:07 p.m.?]
+      origin: secondary
+      ref: doc-nicap-radcat-1952-04-18-kyushu-directory
+      note: Brad Sparks's directory entry gives 12:07 p.m. and queries 9:07 p.m. without saying why.
+    note: Lean to the local reading (the file's own "I" suffix). Nothing is picked here.
   duration:
     as_written: appeared for only two minutes on the scope
     value: 2 min
