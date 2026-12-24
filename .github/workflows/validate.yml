@@ -3,6 +3,8 @@ name: validate
 on:
   push:
   pull_request:
+  # auto-release dispatches this after it pushes main (a GITHUB_TOKEN push starts no workflows by itself)
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -23,3 +25,5 @@ jobs:
         run: python validate/validate.py --data docs/templates -q
       - name: Bad fixtures must fail
         run: python validate/validate.py --data validate/fixtures/bad --expect-errors -q
+      - name: Release automation unit tests
+        run: python -m unittest discover -s .github/release/tests

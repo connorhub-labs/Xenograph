@@ -1,0 +1,339 @@
+name: auto-release
+
+# Merges finished build/<name> branches into main, writes VERSION, RELEASE_NOTES.md and README entries, and pushes
+# main. Engine: .github/release/release.py (how it works and how to run it locally: .github/release/README.md).
+#
+# SWITCHED OFF unless the repository variable AUTO_RELEASE is "on". While it is off, only a manual dry run works
+# (Run workflow, dry_run ticked): it builds and checks a release and uploads it as an artifact, and pushes nothing.
+#
+# Settings are repository variables (Settings > Secrets and variables > Actions > Variables), all optional:
+#   AUTO_RELEASE            "on" lets scheduled and manual runs push main. Anything else: off.
+#   RELEASE_HOLD            branch names never to release (comma, space or new line separated)
+#   RELEASE_MIN_BRANCHES    release as soon as this many branches are ready (default 4)
+#   RELEASE_MAX_WAIT_H      or when the oldest ready branch has waited this many hours (default 2)
+#   RELEASE_SLOTS           or at these hours, if no release since the hour began (default "7,19")
+#   RELEASE_TZ              time zone of RELEASE_SLOTS, an IANA name (default UTC)
+#   RELEASE_QUIET_MIN       a branch counts as finished this many minutes after its last commit (default 10)
+#   RELEASE_MAX_BRANCHES    branches per release; the rest go in the next one (default 40)
+#   RELEASE_SINCE           ignore branches whose last commit is older than this ISO date (old leftovers)
+#   RELEASE_PRECHECK_JOBS   parallel pre-check jobs (default 8, at most 20)
+#   RELEASE_REQUIRE_TRAILER "on": only branches whose last commit message has a "Release: ready" trailer
+#   RELEASE_KICK_ON_PUSH    "on": release-kick.yml starts a run once build/* pushes have gone quiet
+#
+# Security: only the push job can write to the repository, and it runs git and main's own copy of this folder's
+# scripts, never code from a branch. Everything that touches branch content runs with a read-only token, with the
+# checker code from main: branches that change .github/, validate/, build/, site/ or tools/ are never merged.
+# A push made with GITHUB_TOKEN starts no other workflow, so the last job dispatches validate, pages and release.
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: build and check a release, push nothing (works while AUTO_RELEASE is off)"
+        type: boolean
+        default: true
+      force:
+        description: "Release now, ignoring the cadence rules"
+        type: boolean
+        default: false
+      branches:
+        description: "Only these build names (without build/), comma or space separated; empty = all ready"
+        type: string
+        default: ""
+      attempt:
+        description: "Internal: how many times main moved under this release"
+        type: string
+        default: "1"
+
+permissions: {}
+
+# One release at a time. A run that starts while another is going waits; none is cancelled halfway.
+concurrency:
+  group: auto-release
+  cancel-in-progress: false
+
+env:
+  PYTHONUTF8: "1"
+  AUTO_RELEASE: ${{ vars.AUTO_RELEASE }}
+  RELEASE_HOLD: ${{ vars.RELEASE_HOLD }}
+  RELEASE_MIN_BRANCHES: ${{ vars.RELEASE_MIN_BRANCHES }}
+  RELEASE_MAX_WAIT_H: ${{ vars.RELEASE_MAX_WAIT_H }}
+  RELEASE_SLOTS: ${{ vars.RELEASE_SLOTS || '7,19' }}
+  RELEASE_TZ: ${{ vars.RELEASE_TZ }}
+  RELEASE_QUIET_MIN: ${{ vars.RELEASE_QUIET_MIN }}
+  RELEASE_MAX_BRANCHES: ${{ vars.RELEASE_MAX_BRANCHES }}
+  RELEASE_SINCE: ${{ vars.RELEASE_SINCE }}
+  RELEASE_PRECHECK_JOBS: ${{ vars.RELEASE_PRECHECK_JOBS }}
+  RELEASE_REQUIRE_TRAILER: ${{ vars.RELEASE_REQUIRE_TRAILER }}
+
+jobs:
+  # Runs only when everything else is skipped, to say why in the run summary.
+  switched-off:
+    if: >-
+      !(github.ref == 'refs/heads/main' &&
+        (vars.AUTO_RELEASE == 'on' || (github.event_name == 'workflow_dispatch' && inputs.dry_run)))
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - run: |
+          echo "## auto-release: switched off" >> "$GITHUB_STEP_SUMMARY"
+          echo "Repository variable AUTO_RELEASE is not \`on\` (or this is not main). A manual dry run still works." >> "$GITHUB_STEP_SUMMARY"
+
+  plan:
+    # The switch is checked first: with AUTO_RELEASE off, a scheduled run stops here without checking anything out.
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (vars.AUTO_RELEASE == 'on' || (github.event_name == 'workflow_dispatch' && inputs.dry_run))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read          # the previous run's set-aside list
+    outputs:
+      mode: ${{ steps.plan.outputs.mode }}
+      go: ${{ steps.plan.outputs.go }}
+      base: ${{ steps.plan.outputs.base }}
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none           # commits and trees are enough to plan
+          persist-credentials: false
+      - name: Last live run's set-aside list (branches with the same tip are not tried again)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/prev"
+          for id in $(gh run list --repo "$GITHUB_REPOSITORY" --workflow auto-release.yml --branch main \
+                        --status success --limit 20 --json databaseId --jq '.[].databaseId'); do
+            if gh run download "$id" --repo "$GITHUB_REPOSITORY" --name release-state --dir "$RUNNER_TEMP/prev" 2>/dev/null; then
+              echo "set-aside list from run $id"; break
+            fi
+          done
+      - name: Plan
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          DRY: ${{ inputs.dry_run }}
+          FORCE: ${{ inputs.force }}
+          BRANCHES: ${{ inputs.branches }}
+        run: |
+          args=()
+          [ "$FORCE" = "true" ] && args+=(--force)
+          [ -n "$BRANCHES" ] && args+=(--branches "$BRANCHES")
+          [ -f "$RUNNER_TEMP/prev/set-aside.json" ] && args+=(--previous "$RUNNER_TEMP/prev/set-aside.json")
+          python3 .github/release/release.py plan --repo . --fetch --out "$RUNNER_TEMP/plan.json" \
+            --event "$EVENT" --dry-run-input "${DRY:-false}" --ref "$GITHUB_REF" "${args[@]}"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: plan
+          path: ${{ runner.temp }}/plan.json
+          retention-days: 14
+
+  # Main must validate before a release. Runs beside the pre-checks.
+  base:
+    needs: plan
+    if: needs.plan.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.plan.outputs.base }}
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: validate/requirements.txt
+      - run: pip install -r validate/requirements.txt
+      - name: tidy --check and validate on main
+        run: python .github/release/release.py base --repo . --base "${{ needs.plan.outputs.base }}" --out "$RUNNER_TEMP/base.json"
+
+  # Each group: main + one branch at a time, read-only, checker code from main.
+  precheck:
+    needs: plan
+    if: needs.plan.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.plan.outputs.base }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: validate/requirements.txt
+      - run: pip install -r validate/requirements.txt
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: plan
+          path: ${{ runner.temp }}
+      - name: Pre-check group ${{ matrix.group.id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python .github/release/release.py precheck --repo . --fetch --plan "$RUNNER_TEMP/plan.json" \
+            --group "${{ matrix.group.id }}" --out "$RUNNER_TEMP/precheck-${{ matrix.group.id }}.json"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: precheck-${{ matrix.group.id }}
+          path: ${{ runner.temp }}/precheck-${{ matrix.group.id }}.json
+          retention-days: 14
+
+  # Merge the clean branches together, notes, one validate and one site check; split the set only on failure.
+  combine:
+    needs: [plan, base, precheck]
+    if: >-
+      always() && needs.plan.outputs.go == 'true' && needs.base.result == 'success' &&
+      needs.precheck.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: read
+    outputs:
+      built: ${{ steps.combine.outputs.built }}
+      head: ${{ steps.combine.outputs.head }}
+      version: ${{ steps.combine.outputs.version }}
+      more: ${{ steps.more.outputs.more }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.plan.outputs.base }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            validate/requirements.txt
+            site/requirements.txt
+      - run: pip install -r validate/requirements.txt -r site/requirements.txt
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: "{plan,precheck-*}"
+          path: ${{ runner.temp }}/in
+          merge-multiple: true
+      - name: Build and check the release
+        id: combine
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          shopt -s nullglob
+          python .github/release/release.py combine --repo . --fetch --plan "$RUNNER_TEMP/in/plan.json" \
+            --prechecks "$RUNNER_TEMP"/in/precheck-*.json --out-dir "$RUNNER_TEMP/out"
+      - name: More branches waiting?
+        id: more
+        run: |
+          python3 -c "import json,sys; r=json.load(open(sys.argv[1])); print('more=' + ('true' if r.get('deferred') else 'false'))" \
+            "$RUNNER_TEMP/out/result.json" >> "$GITHUB_OUTPUT" || echo "more=false" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.combine.outputs.built == 'true'
+        with:
+          name: release-bundle
+          path: ${{ runner.temp }}/out/release.bundle
+          retention-days: 14
+      # set-aside.json is the hand-off for fixing branches (.github/release/README.md, "Set-aside branches").
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: release-report
+          path: |
+            ${{ runner.temp }}/out/result.json
+            ${{ runner.temp }}/out/set-aside.json
+            ${{ runner.temp }}/out/fix-request.md
+            ${{ runner.temp }}/out/commit-message.txt
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: needs.plan.outputs.mode == 'live'
+        with:
+          name: release-state
+          path: ${{ runner.temp }}/out/set-aside.json
+          retention-days: 30
+
+  # The only job that can write. It checks out main's copy of .github/release and runs git; no branch code.
+  push:
+    needs: [plan, combine]
+    if: needs.plan.outputs.mode == 'live' && needs.combine.outputs.built == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      decision: ${{ steps.push.outputs.decision }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.plan.outputs.base }}
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: .github/release
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-bundle
+          path: ${{ runner.temp }}
+      - name: Check the bundle and push main
+        id: push
+        env:
+          BASE: ${{ needs.plan.outputs.base }}
+          HEAD_SHA: ${{ needs.combine.outputs.head }}
+          ATTEMPT: ${{ inputs.attempt || '1' }}
+        run: |
+          python3 .github/release/release.py verify --repo . --bundle "$RUNNER_TEMP/release.bundle" \
+            --base "$BASE" --head "$HEAD_SHA" --attempt "$ATTEMPT" | tee "$RUNNER_TEMP/verify.txt"
+          decision=$(head -1 "$RUNNER_TEMP/verify.txt" | cut -d: -f1)
+          if [ "$decision" = "push" ]; then
+            # not forced: if main moved in the last seconds, git refuses and the release starts again
+            if git push origin "$HEAD_SHA:refs/heads/main"; then
+              echo "pushed ${{ needs.combine.outputs.version }} ($HEAD_SHA)" >> "$GITHUB_STEP_SUMMARY"
+            else
+              decision=restart
+            fi
+          fi
+          echo "decision=$decision" >> "$GITHUB_OUTPUT"
+
+  # GITHUB_TOKEN pushes start no workflows: dispatch the ones a push to main would have started.
+  after:
+    needs: [plan, combine, push]
+    if: always() && needs.push.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: write
+    steps:
+      - name: Start validate, pages and release on the new main, or start again from it
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DECISION: ${{ needs.push.outputs.decision }}
+          MORE: ${{ needs.combine.outputs.more }}
+          ATTEMPT: ${{ inputs.attempt || '1' }}
+        run: |
+          if [ "$DECISION" = "push" ]; then
+            for wf in validate.yml pages.yml release.yml; do
+              gh workflow run "$wf" --repo "$GITHUB_REPOSITORY" --ref main
+            done
+            # branches over the per-release limit, or that clashed with another branch: next release right away
+            if [ "$MORE" = "true" ]; then
+              gh workflow run auto-release.yml --repo "$GITHUB_REPOSITORY" --ref main -f dry_run=false
+            fi
+          elif [ "$DECISION" = "restart" ]; then
+            gh workflow run auto-release.yml --repo "$GITHUB_REPOSITORY" --ref main -f dry_run=false -f force=true \
+              -f attempt=$((ATTEMPT + 1))
+          fi

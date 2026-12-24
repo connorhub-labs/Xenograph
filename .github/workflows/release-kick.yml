@@ -1,0 +1,35 @@
+name: release-kick
+
+# Starts auto-release soon after build/* pushes stop, instead of waiting for its next scheduled run.
+# Debounced: every new push to a build branch cancels the waiting kick, so one kick fires once pushes have been
+# quiet for RELEASE_QUIET_MIN minutes (default 10). The scheduled run is the backstop when pushes never stop.
+# Off unless the repository variables AUTO_RELEASE and RELEASE_KICK_ON_PUSH are both "on". It only dispatches;
+# auto-release itself decides whether a release is due. (A push event runs the copy of this file on the pushed
+# branch; it can do no more than dispatch a workflow on main, which runs main's copy.)
+
+on:
+  push:
+    branches: ["build/**"]
+
+permissions: {}
+
+concurrency:
+  group: release-kick
+  cancel-in-progress: true
+
+jobs:
+  kick:
+    if: vars.AUTO_RELEASE == 'on' && vars.RELEASE_KICK_ON_PUSH == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      actions: write
+    steps:
+      - name: Wait for pushes to go quiet
+        env:
+          QUIET: ${{ vars.RELEASE_QUIET_MIN || '10' }}
+        run: sleep $(( QUIET * 60 + 60 ))
+      - name: Start auto-release on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run auto-release.yml --repo "$GITHUB_REPOSITORY" --ref main -f dry_run=false
