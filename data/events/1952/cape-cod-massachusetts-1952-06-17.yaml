@@ -1,0 +1,148 @@
+id: evt-cape-cod-massachusetts-1952-06-17
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Cape Cod, Massachusetts, 17 June 1952 (F-94 pilot sees a bright light cross at night)
+category: uap
+period:
+  start: '1952-06-17'
+  end: '1952-06-17'
+description: "At 0128 EDT on 17 June 1952 the pilot of an F-94B of the 58th Fighter-Interceptor Squadron, Otis AFB, flying heading 180 at 40,700 feet off Cape Cod, saw for about 15 seconds a light the colour of the stars but much brighter, about the size of a planet against a star. It crossed from port to starboard parallel to the horizon, with no exhaust or trail and no manoeuvres seen, and faded out near the Milky Way. The squadron's message records no action taken and no known traffic in the area. Blue Book's case listing evaluates the case as unidentified; the record card was not in the scan, so no date or reasoning is known. The record is thin: it rests on one Blue Book message and short list entries, and no 1952 press item, skeptic comment or astronomical check has been found."
+members:
+  reports:
+    - bluebook-1952-06-17-cape-cod-massachusetts
+  documents:
+    - doc-bb-1952-06-17-cape-cod-file-1299
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-10
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1952-chronology
+    - doc-nicap-1952-ufo-casebook-jan-jun
+  analyses:
+    - ana-bluebook-1952-06-17-cape-cod-massachusetts-af-evaluation
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+region: Cape Cod, Massachusetts
+write_up: docs/events/cape-cod-massachusetts-1952-06-17.md
+case_types:
+  - lights
+duration:
+  as_written: about 15 seconds
+  source: bluebook-1952-06-17-cape-cod-massachusetts
+witnesses_summary:
+  - count: 1
+    role: military
+    note: The pilot of an F-94B, about 1,500 flying hours; unnamed on the message.
+    source: bluebook-1952-06-17-cape-cod-massachusetts
+objects_summary:
+  source: bluebook-1952-06-17-cape-cod-massachusetts
+  text: One light brighter than the stars, about planet-sized against a star, crossing the sky parallel to the horizon without exhaust or trail and fading near the Milky Way.
+timeline:
+  - start: "1952"
+    when: "1952, date not stated"
+    what: "Blue Book's typed case listing evaluates the case as unidentified (June 1952 list, entry 16); no evaluation date was read."
+    records:
+      - ana-bluebook-1952-06-17-cape-cod-massachusetts-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - start: "1952-06-15"
+    when: "15 to 22 June 1952"
+    what: "A summary table of sightings for these dates lists the case as Military, UNIDENTIFIED (frame 00738 of another file)."
+    sources:
+      - ref: doc-bb-1952-06-17-cape-cod-file-1299
+        strength: verified_primary
+  - start: "1952-06-17"
+    when: "17 June 1952 (message group 171415Z)"
+    what: "The 58th Fighter-Interceptor Squadron, Otis AFB, sends a message to the Secretary of Defense, Air Defense Command and Eastern Air Defense Force headquarters, relayed to ATIC; it reports no action taken and no known traffic in the area."
+    sources:
+      - ref: doc-bb-1952-06-17-cape-cod-file-1299
+        strength: verified_primary
+  - start: "1952-06-17T01:28-04:00"
+    when: "17 June 1952, 0128 EDT"
+    what: "The pilot of an F-94B at 40,700 feet, heading 180, sees a bright light cross from port to starboard for about 15 seconds."
+    records:
+      - bluebook-1952-06-17-cape-cod-massachusetts
+    sources:
+      - ref: doc-bb-1952-06-17-cape-cod-file-1299
+        strength: verified_primary
+  - start: "1976"
+    when: "1976"
+    what: "The NARA index places the file (number 1299) on microfilm roll 10."
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - start: "2015"
+    when: "2015"
+    what: "A published list of Blue Book unknowns includes file 1299, Cape Cod."
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+conflicts:
+  - id: cf-position-longitude
+    record: bluebook-1952-06-17-cape-cod-massachusetts
+    field: observed.location
+    status: open
+    description: "The typed position gives longitude 70 deg 30 min E, but the place is the sea off Cape Cod, Massachusetts, which lies west of Greenwich. Nothing is picked."
+    candidates:
+      - value: "41 deg 55 N 70 deg 30 E, as typed on both copies of the message (frames 00873-00874)"
+        refs:
+          - doc-bb-1952-06-17-cape-cod-file-1299
+      - value: "a position off Cape Cod, Massachusetts, as the place named in the file and the listing (west longitude)"
+        refs:
+          - doc-bb-1952-06-17-cape-cod-file-1299
+          - doc-usaf-bb-case-listing-1947-1958
+    next_step: "Lean: none; the typed E may be a slip, but that is not established. Next: read the record card or a clean copy of file 1299."
+open_questions:
+  - id: oq-capecod52-card
+    question: "What did Blue Book's record card say, when was the case evaluated, and why? The card is not in the scan."
+    records:
+      - bluebook-1952-06-17-cape-cod-massachusetts
+    next_sources:
+      - doc-nara-t1206-roll-10
+  - id: oq-capecod52-traffic
+    question: "Was ground radar or other traffic checked beyond the message's 'no known traffic in the area'?"
+    records:
+      - bluebook-1952-06-17-cape-cod-massachusetts
+  - id: oq-capecod52-astro
+    question: "Did anyone check the Moon, planets, stars or meteors for that hour? No source found does, and no context fact is sourced."
+    records:
+      - bluebook-1952-06-17-cape-cod-massachusetts
+  - id: oq-capecod52-wording
+    question: "The NICAP summary says the light crossed the nose of the plane; the file says it crossed from port to starboard parallel to the horizon. Is this only a shortened summary?"
+    records:
+      - bluebook-1952-06-17-cape-cod-massachusetts
+    next_sources:
+      - doc-nicap-1952-ufo-casebook-jan-jun
+  - id: oq-capecod52-press
+    question: "Did 1952 newspapers (Cape Cod Standard-Times, Boston Globe and Herald, Barnstable Patriot) report the sighting? None has been searched."
+    records:
+      - bluebook-1952-06-17-cape-cod-massachusetts
+claims_ledger:
+  - claim: "An F-94B pilot saw a bright light cross his path for about 15 seconds at 0128 on 17 June 1952."
+    refs:
+      - doc-bb-1952-06-17-cape-cod-file-1299
+    status_as_written: "Squadron message as typed; no further inquiry is in the scanned frames."
+  - claim: "Blue Book evaluated the case as unidentified."
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: "Index entry in the case listing, without reasons."
+narrative_drift:
+  - topic: "Path of the light"
+    earliest: "17 Jun 1952 (message): crossed from port to starboard, parallel to the horizon, fading into the Milky Way"
+    later: "NICAP casebook entry (web, undated, read second-hand): a light like a bright star crossed the nose of the plane, seen about 15 seconds"
+    refs:
+      - doc-bb-1952-06-17-cape-cod-file-1299
+      - doc-nicap-1952-ufo-casebook-jan-jun
+  - topic: "Detail kept in later lists"
+    earliest: "17 Jun 1952 (message): height, heading, speed, pilot experience, weather, items 8 to 10"
+    later: "NICAP and list entries (web, undated and 2015): time, witness type, brief description, no further information in the files"
+    refs:
+      - doc-bb-1952-06-17-cape-cod-file-1299
+      - doc-nicap-1952-ufo-casebook-jan-jun
+      - doc-patrickgross-2015-bluebook-unknowns-list
+explanation_families:
+  - id: not_identified
+    label: Blue Book listing as unidentified
