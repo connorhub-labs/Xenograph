@@ -1,0 +1,175 @@
+id: evt-clovis-new-mexico-1952-04-24
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Clovis, New Mexico, 24 April 1952 (base flight surgeon sees orange-amber lights)
+category: uap
+period:
+  start: '1952-04-24'
+  end: '1952-04-24'
+  note: About 8:10 p.m. Mountain Standard Time (0310Z on 25 April), about five minutes.
+description: 'At about 8:10 p.m. on 24 April 1952 the flight surgeon of Clovis Air Force Base, with his wife confirming from
+  the car, saw from the ground a group of orange-amber lights between the base and the town, to the south-east toward Lubbock,
+  Texas. The lights were first separate, then a "blob", fused and split, seemed to go on and off as if controlled, stayed
+  still for seconds and then moved fast in different directions, silently, over about five minutes on a clear moonlit night.
+  The account is known from one Project Blue Book case file (file 1151: record card with "Unknown" ticked, two teletypes from
+  the base wing intelligence office, and a status-report extract), the Blue Book case listing, and NICAP entries derived from
+  it. No 1952 press report, identification hypothesis or skeptic comment has been found; the sources are thin.'
+members:
+  reports:
+    - bluebook-1952-04-24-clovis-new-mexico
+  documents:
+    - doc-bb-1952-04-24-clovis-file-1151
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-09
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1952jj-casebook-clovis-entry
+    - doc-nicap-chronology-1952-clovis-entry
+    - doc-thinkaboutitdocs-1952-april-sightings
+  analyses:
+    - ana-bluebook-1952-04-24-clovis-new-mexico-af-evaluation
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+region: Clovis, New Mexico
+write_up: docs/events/clovis-new-mexico-1952-04-24.md
+case_types:
+  - lights
+duration:
+  as_written: 5 minutes
+  source: bluebook-1952-04-24-clovis-new-mexico
+witnesses_summary:
+  - count: 2
+    role: military
+    note: The base flight surgeon, and his wife (a civilian) who confirmed the sighting from the car; names blacked out in
+      the file.
+    source: bluebook-1952-04-24-clovis-new-mexico
+objects_summary:
+  source: bluebook-1952-04-24-clovis-new-mexico
+  text: Orange-amber lights, first separate then a "blob", fusing and splitting, seeming to go on and off, still for seconds and then fast.
+timeline:
+  - start: '1952'
+    when: 1952, date not stated
+    what: Blue Book lists the case (April 1952, entry 34, observers "Military") with the evaluation Unidentified.
+    records:
+      - ana-bluebook-1952-04-24-clovis-new-mexico-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - start: '1952'
+    when: Date not stated
+    what: NICAP's casebook and chronology list the case (8:10 p.m., many orange-amber lights), credited to Berliner and the
+      FUFOR Index.
+    sources:
+      - ref: doc-nicap-1952jj-casebook-clovis-entry
+        strength: secondary_only
+      - ref: doc-nicap-chronology-1952-clovis-entry
+        strength: secondary_only
+  - start: 1952-04
+    when: April 1952, dates not read
+    what: 'The base wing intelligence office sends two teletypes (dates and times on the copy are faint) and an extract of
+      status report no. 6 is added: heading 135 degrees, speed "High", altitude "Unknown", "No conclusions". The record card
+      has "Unknown" ticked.'
+    sources:
+      - ref: doc-bb-1952-04-24-clovis-file-1151
+        strength: verified_primary
+  - start: 1952-04-24T20:10-07:00
+    when: 24 April 1952, 2010 MST (0310Z on 25 April)
+    what: The flight surgeon of Clovis AFB, with his wife in the car, sees orange-amber lights between the base and Clovis,
+      to the south-east; about five minutes.
+    records:
+      - bluebook-1952-04-24-clovis-new-mexico
+    sources:
+      - ref: doc-bb-1952-04-24-clovis-file-1151
+        strength: verified_primary
+  - start: '1976'
+    when: 1976 (NARA microfilm index)
+    what: NARA's index for microfilm T1206 shows the file as number 1151; the file is on roll 9.
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-clovis52-object-count
+    record: bluebook-1952-04-24-clovis-new-mexico
+    field: features.object_count
+    description: The record card says "many" lights; the teletype of the same file says the source was not sure whether there
+      were many or just one.
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-1952-04-24-clovis-file-1151
+        value: many (record card, p. 1)
+      - refs:
+          - doc-bb-1952-04-24-clovis-file-1151
+        value: not sure many or one (teletype, p. 2)
+    next_step: 'Lean: both are in one file and may reflect one observer''s uncertainty. Next: read the unreadable first teletype
+      (p. 3) on a better scan.'
+open_questions:
+  - id: oq-clovis52-teletype
+    question: What does the first teletype (p. 3 of the scans) say? Its body is too faint to read and may hold altitude, distance
+      or radar information.
+    records:
+      - bluebook-1952-04-24-clovis-new-mexico
+    next_sources:
+      - doc-nara-t1206-roll-09
+  - id: oq-clovis52-digits
+    question: 'What are the faint figures: altitude, distance, speed, eyesight rating, ceiling and the seconds of stillness?
+      A compiled web page gives about 30 seconds; the file digits cannot be read.'
+    records:
+      - bluebook-1952-04-24-clovis-new-mexico
+  - id: oq-clovis52-second-observer
+    question: Was there any observer or radar contact beyond the surgeon and his wife? A search snippet mentioning other observers
+      could not be tied to this case and is not used.
+    records:
+      - bluebook-1952-04-24-clovis-new-mexico
+  - id: oq-clovis52-press
+    question: Did a newspaper report the sighting between 25 and 30 April 1952? None has been found; free newspaper archives
+      were not searched.
+    records:
+      - bluebook-1952-04-24-clovis-new-mexico
+  - id: oq-clovis52-berliner
+    question: What does the Berliner / FUFOR Index entry say, and does it rest on anything beyond the Blue Book list?
+    records:
+      - bluebook-1952-04-24-clovis-new-mexico
+  - id: oq-clovis52-reasoning
+    question: Why was the case evaluated Unknown? The card gives no reasons and no identification hypothesis, official or
+      private, has been found.
+    records:
+      - ana-bluebook-1952-04-24-clovis-new-mexico-af-evaluation
+  - id: oq-clovis52-direction
+    question: How exact is "toward Lubbock, Texas"? The teletype gives map coordinates with faint digits; no link to the Lubbock
+      Lights of August 1951 was found in the sources read.
+    records:
+      - bluebook-1952-04-24-clovis-new-mexico
+claims_ledger:
+  - claim: The base flight surgeon and his wife saw orange-amber lights that fused, split and moved fast, silently, for about
+      five minutes.
+    refs:
+      - doc-bb-1952-04-24-clovis-file-1151
+    status_as_written: Reported by the observers and relayed by the wing intelligence office; record card "Unknown"; status
+      report "No conclusions".
+  - claim: The lights seemed to go on and off as if controlled.
+    refs:
+      - doc-bb-1952-04-24-clovis-file-1151
+    status_as_written: The teletype's wording of the observer's impression; not an Air Force finding.
+narrative_drift:
+  - topic: The lights and their motion
+    earliest: '1952 (case file): orange-amber lights, separate then a "blob", fusing and splitting, on and off as if controlled,
+      still for seconds then fast, about 5 minutes'
+    later: 'NICAP casebook (undated): "many orange-amber lights, sometimes separate, sometimes fused", 5 minutes; chronology:
+      motion "motionless to very fast"'
+    refs:
+      - doc-bb-1952-04-24-clovis-file-1151
+      - doc-nicap-1952jj-casebook-clovis-entry
+      - doc-nicap-chronology-1952-clovis-entry
+  - topic: Added detail
+    earliest: '1952 (case file): the seconds of stillness are faint and unread'
+    later: 'thinkaboutitdocs.com (undated): still about 30 seconds, wife, moonlit sky, 7 miles visibility, lights switching
+      on and off; appears derived from the file'
+    refs:
+      - doc-bb-1952-04-24-clovis-file-1151
+      - doc-thinkaboutitdocs-1952-april-sightings
+explanation_families:
+  - id: not_identified
+    label: No identification offered
