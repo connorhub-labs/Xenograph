@@ -1,22 +1,41 @@
 id: ana-bluebook-1958-10-27-lock-raven-dam-maryland-af-evaluation
 record_type: analysis
 kind: other
-title: 'Project Blue Book evaluation in its case listing: 27 October 1958 at Lock Raven Dam, Maryland'
+title: 'Project Blue Book evaluation of the 26 October 1958 Loch (Lock) Raven Dam case: unknown'
 about:
 - bluebook-1958-10-27-lock-raven-dam-maryland
+- evt-lock-raven-dam-maryland-1957
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The record card is not dated on the page read; the case listing is dated 27 October 1958.
+method: Blue Book's case card and case listing. The card marks the case Unknown with the comment "Unknown pending further
+  investigation". The reasoning is in the investigating officer's report (see the separate analysis).
 evidence_docs:
+- doc-bb-1958-10-26-lock-raven-dam-file-6148
 - doc-usaf-bb-case-listing-1947-1958
 - doc-patrickgross-2015-bluebook-unknowns-list
-evaluation_as_written: UNIDENTIFIED
+- doc-patrickgross-bluebook-unknowns-1958
+evaluation_as_written: Unknown pending further investigation (card); UNIDENTIFIED (listing)
 points:
+- claim: The record card has the Unknown box marked, with the comment "Unknown pending further investigation."
+  as_written: Unknown pending further investigation.
+  evidence:
+  - ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 1
+    verification: verified
+  bearing: supports
+  verification: verified
+- claim: The typed summary says no valid conclusion could be reached and that the evidence does not indicate a threat to the
+    security of the United States.
+  evidence:
+  - ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 12
+    verification: verified
+  bearing: supports
+  verification: verified
 - claim: Blue Book's case listing evaluates this entry as unidentified.
   as_written: UNIDENTIFIED
   evidence:
@@ -32,10 +51,20 @@ points:
     verification: secondary_only
   bearing: supports
   verification: secondary_only
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
-verification: verified_ocr
+- claim: The file records that Lakehurst was asked about Navy blimps (negative) and that two advertising balloons had broken
+    loose near New York on an unknown date; no staff paper ties either to this sighting.
+  evidence:
+  - ref: doc-bb-1958-10-26-lock-raven-dam-file-6148
+    pages: p. 20, p. 22
+    verification: verified
+  bearing: complicates
+  verification: verified
+limitations: The card is a one-line evaluation; the staff notes are handwritten and partly undated. Several scan pages of
+  the file (n010, n016, n017, n020, n024-n028, n031) were not read.
+verification: verified
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  updated: '2026-12-23'
+family: not_identified
