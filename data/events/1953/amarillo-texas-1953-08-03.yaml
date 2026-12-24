@@ -1,0 +1,192 @@
+id: evt-amarillo-texas-1953-08-03
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: 'Amarillo, Texas, 3 August 1953: control tower staff report round objects stopping over the field'
+category: uap
+region: Amarillo Air Terminal and Amarillo AFB, Texas
+description: "On 3 August 1953 at about 1204 CST, control tower staff at the Amarillo Air Terminal, beside Amarillo AFB, reported a round, sun-reflecting object that stopped abruptly twice, then a second identical object, both leaving within seconds, and further appearances near the sun until about 1300. Blue Book's card concludes Unidentified. The sources are thin: one six-page Air Force file and later list entries; no press or UFO-group account has been found."
+period:
+  start: '1953-08-03'
+  end: '1953-08-03'
+write_up: docs/events/amarillo-texas-1953-08-03.md
+case_types:
+- lights
+- government_release
+duration:
+  as_written: "45 minutes intermittent"
+  approx_minutes: 45
+  source: doc-bb-1953-08-03-amarillo-texas
+  note: "The NICAP Texas list gives 56 minutes."
+witnesses_summary:
+- role: official
+  count: 2
+  note: Chief airways operations specialist and an assistant controller in the control tower, unnamed.
+  source: doc-bb-1953-08-03-amarillo-texas
+objects_summary:
+  text: "One round, sun-reflecting, translucent object, joined by a second identical one, stopping abruptly, then departing in seconds; later objects near the sun on and off."
+  source: doc-bb-1953-08-03-amarillo-texas
+explanation_families:
+- id: unidentified
+  label: Left unidentified by the Air Force
+- id: balloons
+  label: Small balloons near the tower (card remark)
+members:
+  reports:
+    - bluebook-1953-08-03-amarillo-texas
+  documents:
+    - doc-bb-1953-08-03-amarillo-texas
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-19
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-texas-sightings-list
+    - doc-ufocasebook-bluebook-unknowns-2
+    - doc-gross-1953-ufos-history-aug-dec
+  people:
+    - witness:amarillo-1953-tower-chief
+    - witness:amarillo-1953-tower-assistant
+  analyses:
+    - ana-bluebook-1953-08-03-amarillo-texas-af-evaluation
+    - ana-bluebook-1953-08-03-amarillo-texas-card-remarks-balloons
+    - ana-amarillo-afb-1953-10-01-intelligence-report-b6
+timeline:
+  - when: "Undated, Blue Book evaluation"
+    start: "1953-08-03"
+    what: "The record card gives the conclusion UNIDENTIFIED with remarks on balloons and plane performance; Blue Book's case listing evaluates the entry Unidentified."
+    records:
+      - ana-bluebook-1953-08-03-amarillo-texas-af-evaluation
+      - ana-bluebook-1953-08-03-amarillo-texas-card-remarks-balloons
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: "3 August 1953, about 1204 CST"
+    start: "1953-08-03T12:04:00-06:00"
+    what: "The chief airways operations specialist in the Amarillo control tower sees a round, sun-reflecting, translucent object north of the tower; it stops abruptly for about 7 seconds, moves south fast and stops over the field for about 10 seconds. An assistant controller sees it and a second identical object. After about 10 seconds one goes straight up and the other south; both are gone in about 4 seconds."
+    records:
+      - bluebook-1953-08-03-amarillo-texas
+    sources:
+      - ref: doc-bb-1953-08-03-amarillo-texas
+        strength: verified_primary
+  - when: "3 August 1953, about 1215 to 1300 CST"
+    start: "1953-08-03T12:15:00-06:00"
+    what: "About 15 minutes later objects are seen near the sun, appearing to circle, on and off until clouds cover the sky, about 1300 CST."
+    records:
+      - bluebook-1953-08-03-amarillo-texas
+    sources:
+      - ref: doc-bb-1953-08-03-amarillo-texas
+        strength: verified_primary
+  - when: "1 October 1953"
+    start: "1953-10-01"
+    what: "Air Intelligence Information Report ATRC-IR-37-53 of Amarillo AFB is dated, graded B-6, significance unknown; a comment on p. 4 says it was delayed because it was first forwarded in erroneous form."
+    records:
+      - ana-amarillo-afb-1953-10-01-intelligence-report-b6
+    sources:
+      - ref: doc-bb-1953-08-03-amarillo-texas
+        strength: verified_primary
+  - when: "1976, NARA index"
+    start: "1976"
+    what: "NARA's T1206 roll 1 index carries file number 2663 beside the entry."
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-amarillo-1953-object-count
+    record: bluebook-1953-08-03-amarillo-texas
+    field: features.object_count
+    description: The tower statement describes two identical objects; the record card gives the number of objects as "Several". The NICAP list (one object joined by a similar one) is consistent with two.
+    status: open
+    candidates:
+      - value: Two objects
+        refs:
+          - doc-bb-1953-08-03-amarillo-texas
+      - value: Several
+        refs:
+          - doc-bb-1953-08-03-amarillo-texas
+    next_step: "Lean: nothing is picked; the statement gives two, the card gives a word. Next: look for the card's wording on a better copy of the page."
+  - id: cf-amarillo-1953-duration
+    record: bluebook-1953-08-03-amarillo-texas
+    field: observed.duration
+    description: The file gives 45 minutes, intermittent, and its own first and last times (1204 to about 1300 CST) span about 56 minutes. The NICAP list gives 56 minutes. The two figures may measure different things.
+    status: open
+    candidates:
+      - value: About 45 minutes, intermittent
+        refs:
+          - doc-bb-1953-08-03-amarillo-texas
+      - value: 56 minutes
+        refs:
+          - doc-nicap-texas-sightings-list
+    next_step: "Lean: the file's own times are consistent with the longer figure. Next: find the source Berliner used for the 56 minutes."
+  - id: cf-amarillo-1953-sequence
+    record: bluebook-1953-08-03-amarillo-texas
+    field: features.motion
+    description: The file has both objects leaving about 10 seconds after the second stop, with later recurrences near the sun. The NICAP list puts the departure in different directions at the end of the 56 minutes.
+    status: open
+    candidates:
+      - value: Both objects gone in about 4 seconds, about 10 seconds after the second stop; later recurrences
+        refs:
+          - doc-bb-1953-08-03-amarillo-texas
+      - value: Departure in different directions after 56 minutes
+        refs:
+          - doc-nicap-texas-sightings-list
+    next_step: "Lean: the later lists compress the account; the file is the earlier text. Next: find the source of the list entry."
+open_questions:
+  - id: oq-amarillo-1953-names
+    question: Who were the tower staff? Their names are blacked out in the file and the NICAP and UFO Casebook lists print a name for the tower chief; it is not repeated here.
+    records:
+      - bluebook-1953-08-03-amarillo-texas
+  - id: oq-amarillo-1953-card
+    question: What are the unreadable last words of the card's remarks?
+    records:
+      - bluebook-1953-08-03-amarillo-texas
+  - id: oq-amarillo-1953-press
+    question: Did the Amarillo papers or the wire services report it on 4 August 1953? No newspaper account has been found.
+    records:
+      - bluebook-1953-08-03-amarillo-texas
+  - id: oq-amarillo-1953-erroneous
+    question: What was the first, erroneous forwarding of the report, and why was the report dated 1 October?
+    records:
+      - bluebook-1953-08-03-amarillo-texas
+  - id: oq-amarillo-1953-gross
+    question: Does Gross's heading "Another August 3rd report" refer to this case or a separate one? Its paragraph describes round objects stopping abruptly above the Amarillo air field and cites the base intelligence officer's report.
+    records:
+      - bluebook-1953-08-03-amarillo-texas
+  - id: oq-amarillo-1953-56
+    question: Where does the 56-minute figure of the NICAP list come from?
+    records:
+      - bluebook-1953-08-03-amarillo-texas
+claims_ledger:
+  - claim: "Round objects stopped abruptly over the tower and field, then left in seconds."
+    status_as_written: "Tower staff statement; the intelligence report forwards it with significance unknown, grade B-6."
+    refs:
+      - doc-bb-1953-08-03-amarillo-texas
+  - claim: "The objects may have been small air balloons close to the tower."
+    status_as_written: "A remark on the record card, partly legible; the statement's writer first thought of a balloon and judged against it."
+    refs:
+      - doc-bb-1953-08-03-amarillo-texas
+  - claim: "Planes are not capable of such manoeuvres."
+    status_as_written: "Card remark (p. 1)."
+    refs:
+      - doc-bb-1953-08-03-amarillo-texas
+  - claim: "The case is Unidentified."
+    status_as_written: "The card conclusion and Blue Book's case listing."
+    refs:
+      - doc-bb-1953-08-03-amarillo-texas
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: Duration and sequence
+    earliest: "Statement and report, 1953: two objects, both gone in about 4 seconds about 10 seconds after the second stop, later appearances on and off to about 1300 CST (about 45 minutes, intermittent)"
+    later: "NICAP Texas list (from Berliner): one object joined by a similar one, 56 minutes, flew off in different directions"
+    refs:
+      - doc-bb-1953-08-03-amarillo-texas
+      - doc-nicap-texas-sightings-list
+  - topic: What the later accounts keep
+    earliest: "File, 1953: round, sun-reflecting, translucent; stopped abruptly twice"
+    later: "Gross (Aug-Dec 1953 volume): a short paragraph that round objects came to an abrupt stop above the air field, citing the intelligence officer's report"
+    refs:
+      - doc-bb-1953-08-03-amarillo-texas
+      - doc-gross-1953-ufos-history-aug-dec
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+  updated: '2026-12-24'
