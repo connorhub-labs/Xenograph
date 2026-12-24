@@ -1,26 +1,176 @@
 id: evt-washington-dc-1952-08-01
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Washington, D.C., 1 August 1952 (orange-red circular light; a second August report)
 category: uap
 period:
   start: '1952-08-01'
+  end: '1952-08-01'
 region: Washington, D.C.
-description: 'Two Project Blue Book case files the catalog dates 1 August 1952: two people in an apartment who at about 12:15
-  a.m. saw an orange-red circular light larger than the full moon, with stars visible and no moon, that grew a white edge
-  and left fast after about two minutes (DOW-UAP-D252); and a woman at home who on an evening in August saw a solid red-orange
-  object about the size of a plate stay still, seem to spin inside, and a plane pass over it (DOW-UAP-D257; the catalog description
-  gives only "an evening in August", so the day is the catalog''s). Not compiled: known only from the PURSUE catalog descriptions;
-  the files have not been read here, and no press, UFO-research or skeptic account has been looked for.'
+description: 'Two Project Blue Book case files, released in the PURSUE catalog with an incident date of 1 August 1952. DOW-UAP-D252:
+  a woman in a Washington apartment reported, at about 12:15 a.m. on 1 August, an orange-red circular light larger than the
+  full moon, with stars visible and no moon; it grew a white edge and moved rapidly out of sight in about two minutes; a second
+  person reportedly also saw it; Blue Book sent a questionnaire and its case listing carries "Insufficient Data" for a 1 August
+  1952 Washington entry that appears to be this case. DOW-UAP-D257: a woman at home saw a solid red-orange object about the
+  size of a plate stay still and seem to spin inside, with a plane passing over it; its date is in conflict (the catalog says
+  1 August, a third-party transcript of the handwritten form says 5 August) and it may belong with the 5 or 6 August Washington
+  reports. Sources are thin: the D252 card was read in OCR text only, the D257 handwriting only through a machine-made transcript;
+  no press, UFO-research or skeptic account was found.'
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d252
-- doc-pursue-dow-uap-d257
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d252
   - doc-pursue-dow-uap-d257
+members:
+  reports:
+    - bluebook-1952-08-01-washington-dc-d252
+    - bluebook-1952-08-01-washington-dc-d257
+    - bluebook-1952-08-01-washington-d-c
+  documents:
+    - doc-pursue-dow-uap-d252
+    - doc-pursue-dow-uap-d257
+    - doc-uapbrowser-dow-uap-d252-d257
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-13
+  analyses:
+    - ana-bluebook-1952-08-01-washington-d-c-af-evaluation
+  people:
+    - witness:dc-1952-08-01-woman-apartment
+    - witness:dc-1952-08-01-second-person
+    - witness:dc-1952-08-d257-woman
+    - anon:dc-1952-08-01-bluebook-officer
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+write_up: docs/events/washington-dc-1952-08-01.md
+timeline:
+  - records:
+      - bluebook-1952-08-01-washington-d-c
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+    start: '1952'
+    what: Blue Book's case listing enters a 1 August 1952 Washington, D. C. case as "Insufficient Data".
+    when: Undated
+  - records:
+      - bluebook-1952-08-01-washington-dc-d257
+    sources:
+      - ref: doc-pursue-dow-uap-d257
+        strength: located
+    start: 1952-08
+    what: 'D257 sighting: a red-orange plate-sized object, stationary, seeming to spin, with a plane passing over; date in
+      conflict (cf-d257-date).'
+    when: An evening in August 1952
+  - records:
+      - bluebook-1952-08-01-washington-dc-d252
+    sources:
+      - ref: doc-pursue-dow-uap-d252
+        strength: verified_ocr_or_transcription
+    start: 1952-08-01T00:15-04:00
+    what: A woman in a Washington apartment sees an orange-red circular light larger than the full moon; it grows a white
+      edge and leaves fast after about two minutes (card read in OCR; time from the catalog).
+    when: 1 Aug 1952, about 00:15
+  - records:
+      - bluebook-1952-08-01-washington-dc-d252
+    sources:
+      - ref: doc-uapbrowser-dow-uap-d252-d257
+        strength: secondary_only
+    start: '1952-08-02'
+    what: Interview with the D252 witness, per a machine-made transcript (unverified).
+    when: 2 Aug 1952
+  - records:
+      - bluebook-1952-08-01-washington-dc-d252
+      - bluebook-1952-08-01-washington-dc-d257
+    sources:
+      - ref: doc-uapbrowser-dow-uap-d252-d257
+        strength: secondary_only
+    start: '1952-08-05'
+    what: Date of the officer's notes on D252, per the same transcript; the same day is one candidate for the D257 sighting
+      (about 6 p.m.).
+    when: 5 Aug 1952
+  - records: []
+    sources:
+      - ref: doc-pursue-dow-uap-d252
+        strength: located
+      - ref: doc-pursue-dow-uap-d257
+        strength: located
+    start: '2026-12-11'
+    what: Both case files are released in the PURSUE release of 11 December 2026.
+    when: 11 Dec 2026
+conflicts:
+  - id: cf-d257-date
+    record: bluebook-1952-08-01-washington-dc-d257
+    field: observed.start
+    description: The catalog gives D257 an incident date of 1 August 1952; a machine-made transcript of the handwritten questionnaire
+      says Wednesday 5 August 1952 at about 6 p.m. 1 August 1952 was a Friday and 5 August a Tuesday, so the relayed weekday
+      fits neither.
+    status: open
+    candidates:
+      - refs:
+          - doc-pursue-dow-uap-d257
+        value: 1 Aug 1952 (catalog incident-date column)
+      - refs:
+          - doc-uapbrowser-dow-uap-d252-d257
+        value: Wednesday 5 Aug 1952, about 6 p.m. (transcript of the handwritten form)
+    related_analyses: []
+    next_step: 'Lean: none; nothing is picked. Next: read the handwritten date and time on the D257 page images; if it is
+      5 or 6 August, the report belongs with the 5 or 6 August Washington records.'
+open_questions:
+  - id: oq-d252-second-witness
+    question: The catalog says a second person also saw the D252 light, but the card's OCR shows one observer line. Who the
+      second person was, and what they said, is not recorded.
+    records:
+      - bluebook-1952-08-01-washington-dc-d252
+    next_sources:
+      - doc-pursue-dow-uap-d252
+  - id: oq-listing-1773
+    question: Is Blue Book file 1773 in the case listing the D252 file? Date, place and evaluation agree, but the file number
+      as read in NARA's margin was not cross-checked.
+    records:
+      - bluebook-1952-08-01-washington-d-c
+      - bluebook-1952-08-01-washington-dc-d252
+    next_sources:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nara-t1206-roll-13
+  - id: oq-d257-evaluation
+    question: Did Blue Book evaluate D257, and which listing entry, if any, is it? No evaluation was found in what was read.
+    records:
+      - bluebook-1952-08-01-washington-dc-d257
+    next_sources:
+      - doc-pursue-dow-uap-d257
+  - id: oq-d252-moon
+    question: The file says no moon was present; the moon's position that night was not checked here.
+    records:
+      - bluebook-1952-08-01-washington-dc-d252
+    next_sources: []
+claims_ledger:
+  - claim: The D252 light was larger than the full moon, grew a white edge and left in about two minutes.
+    refs:
+      - doc-pursue-dow-uap-d252
+    status_as_written: Catalog description and card summary; the witness's account as the file records it, not checked against
+      anything else.
+  - claim: Blue Book evaluated the 1 August 1952 Washington case as Insufficient Data.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+    status_as_written: Case listing entry; the reasoning is in the file and was not read.
+  - claim: D257 happened on 5 August 1952 at about 6 p.m.
+    refs:
+      - doc-uapbrowser-dow-uap-d252-d257
+      - doc-pursue-dow-uap-d257
+    status_as_written: Machine-made transcript only; conflicts with the catalog date (cf-d257-date).
+narrative_drift:
+  - topic: What the D252 light did
+    earliest: 'Card: orange-red ball larger than the moon, took on a white edge, moved rapidly out of sight; 2 min (OCR)'
+    later: Catalog description (2026) adds stars visible, a second observer and about 00:15; a third-party transcript adds
+      a west window and a fast departure to the southwest
+    refs:
+      - doc-pursue-dow-uap-d252
+      - doc-uapbrowser-dow-uap-d252-d257
+  - topic: Date of D257
+    earliest: Catalog incident date 1 Aug 1952
+    later: 'Transcript of the form: Wednesday 5 Aug 1952, about 6 p.m.'
+    refs:
+      - doc-pursue-dow-uap-d257
+      - doc-uapbrowser-dow-uap-d252-d257
