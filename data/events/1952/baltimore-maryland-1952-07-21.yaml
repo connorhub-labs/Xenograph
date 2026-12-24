@@ -1,23 +1,187 @@
 id: evt-baltimore-maryland-1952-07-21
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
+write_up: docs/events/baltimore-maryland-1952-07-21.md
 title: Baltimore, Maryland, 21 July 1952 (cone-shaped orange object, daytime)
 category: uap
 period:
   start: '1952-07-21'
+  end: '1952-07-21'
 region: Baltimore, Maryland
-description: 'An Air Intelligence Information Report records two civilians in Baltimore who at about 1:03 p.m. saw a large
-  cone-shaped object with an orange glow too bright to look at, which they said climbed from about 2,000 ft to 15,000-20,000
-  ft and dived away to the southwest within about a minute; no known planes were in the area. Not compiled: known only from
-  the PURSUE catalog description; the file has not been read here, and no press, UFO-research or skeptic account has been
-  looked for.'
+description: 'Two civilians in Baltimore reported at about 1:03 p.m. EDT on 21 July 1952 a large cone-shaped object with a
+  brilliant orange glow that hurt the eyes to look at, about the size of a four-engine plane, travelling southwest and in
+  sight for about a minute. An Air Intelligence Information Report (52-3) by HQ 26th Air Division, Roslyn, New York, dated
+  22 July 1952 and relayed from the Baltimore Filter Center of the Ground Observer Corps, says the object was first seen at
+  about 2,000 ft, that the observers thought it must have been at 15,000 or 20,000 ft before it dove at great speed, and that
+  no known plane was in the area. Blue Book''s Washington-area list has a Baltimore entry for 21 July 1952 (file 1653) evaluated
+  "Possible: AIRCRAFT"; it appears to be the same sighting but the file was not opened. NICAP''s 1952 chronology condenses
+  the report. The record is thin: one one-page report, an index entry and one secondary chronology line. No press account,
+  skeptic analysis or witness''s own account has been found.'
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d218
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d218
+members:
+  reports:
+    - rpt-1952-07-21-baltimore-cone-orange-aiir
+    - bluebook-1952-07-21-baltimore-maryland
+  documents:
+    - doc-pursue-dow-uap-d218
+    - doc-usaf-1952-07-22-aiir-52-3-baltimore
+    - doc-nicap-1952-chronology-baltimore-entry
+    - doc-baltimore-papers-1952-07-22-lead
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-12
+  analyses:
+    - ana-bluebook-1952-07-21-baltimore-maryland-af-evaluation
+  people:
+    - witness:baltimore-1952-07-21-observer-1
+    - witness:baltimore-1952-07-21-observer-2
+    - person:william-h-greenhalgh-jr-usaf
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - other
+duration:
+  as_written: about one minute
+  source: rpt-1952-07-21-baltimore-cone-orange-aiir
+witnesses_summary:
+  - count: 2
+    role: civilian
+    note: Two civilians, relayed through the Baltimore Filter Center of the Ground Observer Corps; names, ages and occupations
+      not recorded here.
+    source: rpt-1952-07-21-baltimore-cone-orange-aiir
+objects_summary:
+  source: rpt-1952-07-21-baltimore-cone-orange-aiir
+  text: One large cone-shaped object with a brilliant orange glow, about the size of a four-engine plane, reported diving
+    at great speed toward the southwest.
+timeline:
+  - start: '1952'
+    when: undated, 1952
+    what: 'Blue Book''s Washington-area list enters a Baltimore case of 21 July 1952 (file 1653) with the evaluation "Possible:
+      AIRCRAFT"; index only, probably the same sighting.'
+    records:
+      - bluebook-1952-07-21-baltimore-maryland
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - start: '1952'
+    when: undated web page
+    what: NICAP's 1952 chronology carries a condensed entry tagged "(BB)".
+    sources:
+      - ref: doc-nicap-1952-chronology-baltimore-entry
+        strength: secondary_only
+  - start: '1952-07-21'
+    when: 21-22 July 1952 (time not given)
+    what: The Baltimore Filter Center, Ground Observer Corps, relays the report to HQ 26th Air Division (Defense), Roslyn,
+      New York.
+    sources:
+      - ref: doc-usaf-1952-07-22-aiir-52-3-baltimore
+        strength: verified_ocr_or_transcription
+  - start: 1952-07-21T13:03
+    when: 21 July 1952, 1303 EDT
+    what: Two civilians in Baltimore see a cone-shaped object with a brilliant orange glow for about a minute; it dives toward
+      the southwest.
+    records:
+      - rpt-1952-07-21-baltimore-cone-orange-aiir
+    sources:
+      - ref: doc-usaf-1952-07-22-aiir-52-3-baltimore
+        strength: verified_ocr_or_transcription
+  - start: '1952-07-22'
+    when: 22 July 1952
+    what: Air Intelligence Information Report 52-3 is dated, prepared by Maj. William H. Greenhalgh Jr; copies go to Hq USAF
+      Director of Intelligence and ATIC, Wright-Patterson.
+    records:
+      - rpt-1952-07-21-baltimore-cone-orange-aiir
+    sources:
+      - ref: doc-usaf-1952-07-22-aiir-52-3-baltimore
+        strength: verified_ocr_or_transcription
+  - start: '2026-12-11'
+    when: 11 December 2026
+    what: The Department of War publishes the report in PURSUE release 09 as DOW-UAP-D218.
+    sources:
+      - ref: doc-usaf-1952-07-22-aiir-52-3-baltimore
+        strength: located
+conflicts:
+  - id: cf-baltimore-0721-altitude
+    record: rpt-1952-07-21-baltimore-cone-orange-aiir
+    field: features.altitude
+    status: open
+    description: The Air Force report says the object was first seen at about 2,000 ft and the observers estimated 15,000
+      or 20,000 ft before the dive; the NICAP entry gives the 15,000-20,000 ft estimate and a dive "to 2000 feet". The order
+      and meaning of the figures differ.
+    candidates:
+      - value: first seen at about 2,000 ft; estimated 15,000-20,000 ft before diving
+        refs:
+          - doc-usaf-1952-07-22-aiir-52-3-baltimore
+      - value: estimate 15,000-20,000 ft; dove to 2,000 ft
+        refs:
+          - doc-nicap-1952-chronology-baltimore-entry
+    next_step: 'Lean: the report is the primary text and NICAP condensed it. Next: read Blue Book file 1653 and any press.'
+open_questions:
+  - id: oq-baltimore0721-file
+    question: What does Blue Book file 1653 contain, and is it this sighting? D218 carries no Blue Book number.
+    records:
+      - rpt-1952-07-21-baltimore-cone-orange-aiir
+    next_sources:
+      - doc-nara-t1206-roll-12
+  - id: oq-baltimore0721-press
+    question: Did any Baltimore paper carry the sighting? None has been found.
+    records:
+      - rpt-1952-07-21-baltimore-cone-orange-aiir
+    next_sources:
+      - doc-baltimore-papers-1952-07-22-lead
+  - id: oq-baltimore0721-observers
+    question: Where were the observers, what were their occupations and ages, and were they Ground Observer Corps volunteers?
+      The report calls them "civilians"; NICAP calls them "ground observers".
+    records:
+      - rpt-1952-07-21-baltimore-cone-orange-aiir
+  - id: oq-baltimore0721-form-code
+    question: 'What does the form evaluation "F-6" mean? It is not the same field as Blue Book''s "Possible: AIRCRAFT".'
+    records:
+      - rpt-1952-07-21-baltimore-cone-orange-aiir
+  - id: oq-baltimore0721-altitude
+    question: Was the altitude sequence a climb then a dive, or a descent to 2,000 ft (cf-baltimore-0721-altitude)?
+    records:
+      - rpt-1952-07-21-baltimore-cone-orange-aiir
+  - id: oq-baltimore0721-plane
+    question: 'Why does Blue Book''s list say "Possible: AIRCRAFT" when the report says no known plane was in the area? The
+      reasons are not in the index.'
+    records:
+      - rpt-1952-07-21-baltimore-cone-orange-aiir
+claims_ledger:
+  - claim: Two civilians saw a large cone-shaped object with a brilliant orange glow at 1303 EDT on 21 July 1952 over Baltimore.
+    refs:
+      - doc-usaf-1952-07-22-aiir-52-3-baltimore
+    status_as_written: Air Intelligence Information Report 52-3, source "Civilian Observation"; one page.
+  - claim: No known plane was in the area at the time.
+    refs:
+      - doc-usaf-1952-07-22-aiir-52-3-baltimore
+    status_as_written: The report's own statement (para 4); how it was established is not given.
+  - claim: The case was evaluated as possibly a plane.
+    refs:
+      - doc-nara-1976-t1206-roll-1-index
+    status_as_written: Index entry without reasons; it appears to correspond to this report but was not confirmed.
+narrative_drift:
+  - topic: Who the observers were
+    earliest: '22 Jul 1952 report: "Civilian Observation", two civilians, position and occupation unknown'
+    later: 'NICAP chronology (undated): "ground observers"'
+    refs:
+      - doc-usaf-1952-07-22-aiir-52-3-baltimore
+      - doc-nicap-1952-chronology-baltimore-entry
+  - topic: Altitude
+    earliest: '22 Jul 1952 report: first seen about 2,000 ft; estimate 15,000 or 20,000 ft before the dive'
+    later: 'NICAP chronology: estimate 15,000-20,000 ft, dove to 2,000 ft'
+    refs:
+      - doc-usaf-1952-07-22-aiir-52-3-baltimore
+      - doc-nicap-1952-chronology-baltimore-entry
+  - topic: Climb
+    earliest: '22 Jul 1952 report: no climb stated, only an estimate of the height before the dive'
+    later: '2026 PURSUE catalog description: "rapidly climbed" to 15,000-20,000 ft'
+    refs:
+      - doc-usaf-1952-07-22-aiir-52-3-baltimore
+explanation_families:
+  - id: blue_book_possible_plane
+    label: 'Blue Book list: possible plane'
