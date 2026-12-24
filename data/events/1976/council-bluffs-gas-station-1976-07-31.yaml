@@ -1,25 +1,218 @@
 id: evt-council-bluffs-gas-station-1976-07-31
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Council Bluffs, Iowa, gas station hover and electrical damage, 31 July 1976
 category: uap
 period:
-  start:
-    as_written: 7/31/76, app. 11:45 PM
-    value: '1976-07-31'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-iur-1977-03-council-bluffs-ce2-update
-description: 'A light or object reported hovering over a gas station in Council Bluffs at night, with electrical damage
-  to the station equipment found the next day; the owner put it down to rain and lightning. Not compiled: known here only
-  from a March 1977 progress note in the International UFO Reporter.'
+  start: '1976-07-31'
+  end: '1976-07-31'
+description: At about 11:45 p.m. on 31 July 1976 a woman driving into Council Bluffs on I-80 reportedly saw a bright stationary
+  light that proved, on her account, to be an oblong object with lit windows hovering about 100 ft over a service station;
+  other drivers stopped. Equipment at the station was found damaged afterwards. The owner and staff attributed the damage
+  to rain and lightning; the weather service and several neighbours said there was neither. Known from two International UFO
+  Reporter items and a catalogue line; the main witness is not heard first-hand.
 referenced_by:
   - doc-iur-1977-03-council-bluffs-ce2-update
 members:
+  reports:
+    - rpt-1976-07-31-council-bluffs-gas-station-hover
+    - rpt-1976-07-31-council-bluffs-station-equipment-damage
   documents:
+    - doc-iur-1976-12-gas-station-damaged-by-ufo
     - doc-iur-1977-03-council-bluffs-ce2-update
+    - doc-intcat-1976-council-bluffs-entry
+    - doc-newspaper-1976-08-council-bluffs-gas-station-story
+  people:
+    - witness:council-bluffs-1976-driver
+    - witness:council-bluffs-1976-brother-in-law
+    - anon:council-bluffs-1976-station-owner
+    - group:council-bluffs-1976-station-attendants
+    - person:ralph-degraw
+  analyses:
+    - ana-council-bluffs-1976-owner-staff-lightning
+    - ana-iur-1976-12-doubts-lightning-account
+    - ana-iur-1977-03-insurance-and-power-checks
+    - ana-intcat-2018-second-hand-note
 record_meta:
   created: '2026-12-11'
   created_by: xenograph (claude)
+timeline:
+  - when: 31 Jul 1976, about 11:30 p.m.
+    start: 1976-07-31T23:30
+    what: The main witness leaves work and drives on I-80 toward and into Council Bluffs.
+    records:
+      - rpt-1976-07-31-council-bluffs-gas-station-hover
+    sources:
+      - ref: doc-iur-1976-12-gas-station-damaged-by-ufo
+        strength: verified_ocr_or_transcription
+  - when: 31 Jul 1976, 11:40-11:55 p.m.
+    start: 1976-07-31T23:40
+    what: The attendants' stated window for two lightning strikes and hard rain, which the weather service and neighbours
+      later said did not occur.
+    records:
+      - rpt-1976-07-31-council-bluffs-station-equipment-damage
+    sources:
+      - ref: doc-iur-1976-12-gas-station-damaged-by-ufo
+        strength: verified_ocr_or_transcription
+  - when: 31 Jul 1976, about 11:45 p.m.
+    start: 1976-07-31T23:45
+    what: An oblong object with lit windows is reported hovering about 100 ft over the station; other cars stop. It is gone
+      when she returns with her brother-in-law.
+    records:
+      - rpt-1976-07-31-council-bluffs-gas-station-hover
+    sources:
+      - ref: doc-iur-1976-12-gas-station-damaged-by-ufo
+        strength: verified_ocr_or_transcription
+      - ref: doc-iur-1977-03-council-bluffs-ce2-update
+        strength: verified_ocr_or_transcription
+      - ref: doc-intcat-1976-council-bluffs-entry
+        strength: secondary_only
+  - when: Early Aug 1976
+    start: 1976-08
+    what: A local newspaper carries the story after the brother-in-law tells it about the damage (story not found).
+    sources:
+      - ref: doc-newspaper-1976-08-council-bluffs-gas-station-story
+        strength: located
+  - when: 1 Aug 1976
+    start: '1976-08-01'
+    what: Damage to station equipment is found.
+    records:
+      - rpt-1976-07-31-council-bluffs-station-equipment-damage
+    sources:
+      - ref: doc-iur-1977-03-council-bluffs-ce2-update
+        strength: verified_ocr_or_transcription
+  - when: About 13 Aug 1976
+    start: '1976-08-13'
+    what: The investigators interview the main people, 13 days after the event as stated.
+    sources:
+      - ref: doc-iur-1976-12-gas-station-damaged-by-ufo
+        strength: verified_ocr_or_transcription
+  - when: Dec 1976
+    start: 1976-12
+    what: IUR prints the case report.
+    sources:
+      - ref: doc-iur-1976-12-gas-station-damaged-by-ufo
+        strength: verified_ocr_or_transcription
+  - when: Mar 1977
+    start: 1977-03
+    what: IUR prints a progress note on the insurer, power company and equipment checks.
+    sources:
+      - ref: doc-iur-1977-03-council-bluffs-ce2-update
+        strength: verified_ocr_or_transcription
+  - when: Dec 2018
+    start: 2018-12
+    what: INTCAT lists the case in its 1976 update.
+    sources:
+      - ref: doc-intcat-1976-council-bluffs-entry
+        strength: secondary_only
+conflicts:
+  - id: cf-council-bluffs-damage-cause
+    record: rpt-1976-07-31-council-bluffs-station-equipment-damage
+    field: cause of damage and weather
+    description: Whether rain and lightning occurred at the time of the damage.
+    status: open
+    candidates:
+      - value: hard rain and two lightning strikes between 11:40 and 11:55 p.m. (owner and attendants)
+        refs:
+          - doc-iur-1976-12-gas-station-damaged-by-ufo
+          - doc-iur-1977-03-council-bluffs-ce2-update
+      - value: no lightning, thunder or rain that night (NWS Omaha, a nearby resident, a hotel employee, a man in town)
+        refs:
+          - doc-iur-1976-12-gas-station-damaged-by-ufo
+          - doc-iur-1977-03-council-bluffs-ce2-update
+      - value: 'damage internal with an undamaged AC cord; repair technician: resembles lightning damage'
+        refs:
+          - doc-iur-1976-12-gas-station-damaged-by-ufo
+    related_analyses:
+      - ana-council-bluffs-1976-owner-staff-lightning
+      - ana-iur-1976-12-doubts-lightning-account
+    next_step: '"Lean: no direct weather record read. Next: NWS Omaha climatological data and local press for 31 Jul-1 Aug
+      1976."'
+open_questions:
+  - id: oq-cb1976-newspaper
+    question: 'What did the first local newspaper story (August 1976) say? Next places to look: Daily Nonpareil; Omaha World-Herald.'
+  - id: oq-cb1976-witness
+    question: What would the main witness say first-hand? The sources read give only the brother-in-law's relay; the other
+      watchers are unidentified.
+  - id: oq-cb1976-pages
+    question: Do the IUR page images match the text layers (December 1976 item on p. 13; March 1977 item on p. 7 or 8; the
+      rain onset time)?
+  - id: oq-cb1976-iur-followup
+    question: Is there an IUR item of January-February 1977 on this case? A web summary points to 2(1) p. 6; the January 1977
+      text layer has no Council Bluffs item.
+  - id: oq-cb1976-insurance
+    question: What did the insurer pay, and did Iowa Power and Light records or equipment analysis settle anything? Only IUR
+      summaries are known.
+claims_ledger:
+  - claim: An oblong object with lit windows hovered about 100 ft over the station.
+    independent_sources: 'one chain: main witness to brother-in-law to IUR'
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+      - doc-intcat-1976-council-bluffs-entry
+    status_as_written: Second-hand account; investigator did not hear it from the witness
+  - claim: Other cars stopped and people watched.
+    independent_sources: one chain
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+    status_as_written: Said by the witness; the owner said customers told him they saw it but would not say so publicly; others
+      not identified
+  - claim: The equipment damage came from lightning.
+    independent_sources: owner and staff
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+      - doc-iur-1977-03-council-bluffs-ce2-update
+    status_as_written: Disputed by weather service and neighbours, as printed by IUR
+  - claim: The FAA radar approach control at Omaha recorded nothing suggestive of a UFO.
+    independent_sources: one (via IUR)
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+    status_as_written: Reported by IUR; no radar record seen
+narrative_drift:
+  - topic: Time
+    earliest: 'Dec 1976 IUR: about 11:45 p.m.'
+    later: '2018 INTCAT: 2345 hrs; same value.'
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+      - doc-intcat-1976-council-bluffs-entry
+  - topic: Height
+    earliest: 'Dec 1976 IUR: about 100 ft.'
+    later: '2018 INTCAT: about 30 m; the same figure converted.'
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+      - doc-intcat-1976-council-bluffs-entry
+  - topic: Sound
+    earliest: 'Dec 1976 IUR: no noise beyond the interstate traffic.'
+    later: '2018 INTCAT: a silent hover.'
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+      - doc-intcat-1976-council-bluffs-entry
+  - topic: Witness access
+    earliest: 'Dec 1976 IUR: account through the brother-in-law; her testimony awaited.'
+    later: 'Mar 1977 IUR: her testimony still not received. 2018 INTCAT: notes the investigator spoke to the brother-in-law.'
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+      - doc-iur-1977-03-council-bluffs-ce2-update
+      - doc-intcat-1976-council-bluffs-entry
+  - topic: Cause of damage
+    earliest: 'Dec 1976 IUR: owner and staff say lightning; IUR doubts it.'
+    later: 'Mar 1977 IUR: insurer took the owner''s word; power logs showed nothing unusual; no new evidence.'
+    refs:
+      - doc-iur-1976-12-gas-station-damaged-by-ufo
+      - doc-iur-1977-03-council-bluffs-ce2-update
+case_types:
+  - close_encounter
+  - physiological_effects
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A woman driver, relayed through her brother-in-law; IUR also mentions other unidentified people at the scene.
+    source: rpt-1976-07-31-council-bluffs-gas-station-hover
+objects_summary:
+  text: An oblong object with lit windows, hovering silently about 100 ft over a service station and lighting the area, as
+    relayed by the main witness's brother-in-law.
+  source: rpt-1976-07-31-council-bluffs-gas-station-hover
+explanation_families:
+  - id: lightning
+    label: Rain and lightning damage (owner and staff)
+  - id: unresolved
+    label: Doubt about the lightning account; cause not settled
