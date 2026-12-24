@@ -37,7 +37,7 @@ claims and collections that hold or cite it.
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
 | **All** | 2 | 6 | 149 | 130 | 54 | 214 | **555** |
 
-Not listed: 196 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
+Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
 ## Books
 
