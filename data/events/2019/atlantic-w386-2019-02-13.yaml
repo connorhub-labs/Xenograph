@@ -1,23 +1,177 @@
 id: evt-atlantic-w386-2019-02-13
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Warning area W-386, Atlantic Ocean, 13 February 2019 (EA-18G crew, red balloon)
 category: uap
 period:
-  start: '2019-02-13'
-region: Atlantic Ocean, warning area W-386
-description: 'A Navy aviation hazard report records an EA-18G crew in a four-plane test event who saw a red object at 27,000
-  ft that the report itself identifies as an unannounced weather balloon, with several radar contacts at similar altitudes
-  and speeds; neither controlling agency knew of a balloon release and no notice had been issued. The report rated it a minor-risk
-  hazard, blaming an unknown agency''s failure to coordinate. Not compiled: known only from the PURSUE catalog description;
-  the file has not been read here, and no press, UFO-research or skeptic account has been looked for.'
-referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d274
+  start: 2019-02-13T16:35
+  end: 2019-02-13T16:35
+  note: Local time as printed (zone letter R); the report gives no end time.
+region: Atlantic Ocean, warning area W-386 (NAS Patuxent River Test Track), off Maryland
+description: A Navy hazard report from Air Test and Evaluation Squadron 23 (VX-23) records that an EA-18G crew, in a four-aircraft
+  tactical-intercept test event in warning area W-386 at 1635 local time on 13 February 2019, saw a red object at 27,000 ft
+  that the report calls a weather balloon. Asked, the controllers "Giant Killer" and "Echo control" knew of no balloon activity,
+  and no notice to airmen existed. The crew also noted other radar contacts at similar altitudes and 0.1-0.2 indicated Mach,
+  with several surface vessels in the area. The report rates it a minor-risk general flight hazard, blames an unknown agency
+  for releasing the balloon without coordination and advises crews to treat radar contacts as real objects until shown otherwise.
+  It was sent in 2019 to the New York Times request through the Naval Safety Center, published in 2020 and re-released in
+  the PURSUE release R09 (11 Dec 2026). The record rests on one report in two releases; no witness account, press report of
+  the day, UFO-research account or skeptic commentary on this report was found. The report does not say who made the identification
+  or whether the releasing agency was found.
 members:
+  reports:
+    - rpt-2019-02-13-vx23-w386-red-balloon
   documents:
-  - doc-pursue-dow-uap-d274
+    - doc-navy-vx23-2019-02-13-w386-hazard-report
+    - doc-pursue-dow-uap-d274
+    - doc-nsc-2020-10-08-foia-2020-nsc-345
+    - doc-twz-2020-05-12-hazard-reports
+  people:
+    - group:atlantic-w386-2019-ea18g-aircrew
+  analyses:
+    - ana-navy-vx23-2019-w386-hazard-cause-factors
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+write_up: docs/events/atlantic-w386-2019-02-13.md
+case_types:
+  - aircrew
+  - radar_visual
+  - government_release
+witnesses_summary:
+  - role: aircrew
+    count: 2
+    note: Two aircrew of one EA-18G in a four-aircraft event; the report does not say who saw the balloon.
+    source: rpt-2019-02-13-vx23-w386-red-balloon
+objects_summary:
+  text: A red object seen visually at 27,000 ft MSL, called a weather balloon in the report, with several other radar contacts
+    at similar altitudes and 0.1-0.2 indicated Mach.
+  source: rpt-2019-02-13-vx23-w386-red-balloon
+explanation_families:
+  - id: balloon_uncoordinated
+    label: Weather balloon released without coordination
+timeline:
+  - when: 13 Feb 2019 to May 2019
+    start: 2019-02
+    what: 'VX-23 files a hazard report (WESS serial 1552924575619, local serial 12-19): minor risk, cause an unknown agency,
+      recommendation to brief all aircrew. The commanding officer submits it for tracking.'
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+      - ana-navy-vx23-2019-w386-hazard-cause-factors
+    sources:
+      - ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+        strength: verified_ocr_or_transcription
+  - when: 13 Feb 2019, 16:35
+    start: 2019-02-13T16:35
+    what: During a daytime four-aircraft test event in W-386 an EA-18G crew sees a red object at 27,000 ft, named a weather
+      balloon in the report; the controllers know of no balloon activity.
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    sources:
+      - ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+        strength: verified_ocr_or_transcription
+      - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+        strength: verified_ocr_or_transcription
+  - when: 29 May 2019
+    start: '2019-05-29'
+    what: The Naval Safety Center prints the report and sends it with seven others to the New York Times request (case 2019-NSC-275).
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    sources:
+      - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+        strength: verified_ocr_or_transcription
+  - when: 12 May 2020
+    start: '2020-05-12'
+    what: The War Zone publishes the eight reports, the W-386 report among them.
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    sources:
+      - ref: doc-twz-2020-05-12-hazard-reports
+        strength: secondary_only
+  - when: 8 Oct 2020
+    start: '2020-10-08'
+    what: The Black Vault posts the Safety Center FOIA release 2020-NSC-345; the report is pp. 40-42.
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    sources:
+      - ref: doc-nsc-2020-10-08-foia-2020-nsc-345
+        strength: verified_ocr_or_transcription
+  - when: 24 Sep 2025
+    start: '2025-09-24'
+    what: A declassification-review stamp (page determined unclassified) is placed on the file later released as DOW-UAP-D274.
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    sources:
+      - ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+        strength: verified_ocr_or_transcription
+  - when: 11 Dec 2026
+    start: '2026-12-11'
+    what: PURSUE release R09 lists the report as DOW-UAP-D274 with a catalog description.
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    sources:
+      - ref: doc-pursue-dow-uap-d274
+        strength: located
+      - ref: doc-navy-vx23-2019-02-13-w386-hazard-report
+        strength: verified_ocr_or_transcription
+conflicts: []
+open_questions:
+  - id: oq-w386-releaser
+    question: Which agency released the balloon, and was it ever traced? The report says only "unknown agency".
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    next_sources:
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+  - id: oq-w386-other-contacts
+    question: 'What were the other radar contacts at similar altitudes and speeds: further balloons, surface vessels or clutter?
+      The report does not say.'
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    next_sources:
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+  - id: oq-w386-identification
+    question: Who identified the red object as a weather balloon, and how (visually on first sight, by comparison with the
+      radar contacts, or afterwards)? The report states the identification without saying.
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    next_sources:
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+  - id: oq-w386-fields
+    question: 'Two printed fields are unclear in both releases: the weather entry "dayNMC" and the VMC/IMC field "N". What
+      did the form intend?'
+    records:
+      - rpt-2019-02-13-vx23-w386-red-balloon
+    next_sources:
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+      - doc-nsc-2020-10-08-foia-2020-nsc-345
+claims_ledger:
+  - claim: The red object was a weather balloon.
+    refs:
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+      - doc-nsc-2020-10-08-foia-2020-nsc-345
+    status_as_written: Stated in the event narrative and accepted cause of the report; the report does not say how it was
+      identified.
+  - claim: No agency in the area knew of a balloon release and no NOTAM was issued.
+    refs:
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+    status_as_written: Reported by the controllers "Giant Killer" and "Echo control" when asked, per the report.
+  - claim: The balloon was released by an unknown agency without coordination.
+    refs:
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+    status_as_written: The report's accepted cause factor; no releasing agency is named.
+narrative_drift:
+  - topic: The report text across releases
+    earliest: '29 May 2019 Safety Center printout (read in the 2020 FOIA release): red weather balloon at 27,000 ft, controllers
+      unaware, other radar contacts at 0.1-0.2 IMN, cause an unknown agency'
+    later: The 2026 PURSUE copy has the same text in every field compared; it adds only the 2025 review stamps and the file
+      number
+    refs:
+      - doc-nsc-2020-10-08-foia-2020-nsc-345
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+  - topic: Who detected the other contacts
+    earliest: 'Report: "multiple other radar contacts ... were noted" at similar altitudes and speeds (passive wording)'
+    later: 'PURSUE catalog description (Dec 2026): "the aircrew also detected multiple radar contacts"'
+    refs:
+      - doc-navy-vx23-2019-02-13-w386-hazard-report
+      - doc-pursue-dow-uap-d274
