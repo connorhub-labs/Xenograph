@@ -30,7 +30,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|
 | Report | `bluebook-1963-06-15-14-27n-69-57e` (time and place `conflicting`) |
 | Case file | `doc-bb-1963-06-15-14-27n-69-57e-file-8388` (verified) |
-| Listings | `doc-usaf-bb-case-listing-1959-1965`, `doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-48`, `doc-patrickgross-2015-bluebook-unknowns-list`, `doc-gross-1963-bluebook-unknowns-page`, `doc-nicap-1963-ufo-chronology`, `doc-mysterioustimes-2024-06-15-thetis-entry` (snippet only) |
+| Listings | `doc-usaf-bb-case-listing-1959-1965`, `doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-48`, `doc-patrickgross-2015-bluebook-unknowns-list`, `doc-gross-1963-bluebook-unknowns-page`, `doc-nicap-1963-ufo-chronology-thetis`, `doc-mysterioustimes-2024-06-15-thetis-entry` (snippet only) |
 | Witnesses (private) | `witness:thetis-1963-third-mate`, `witness:thetis-1963-master`, `witness:thetis-1963-bridge-third`; the lists name the third mate, which is not recorded here |
 | Analyses | `ana-bluebook-1963-06-15-14-27n-69-57e-af-evaluation` (Unidentified), `ana-thetis-1963-third-mate-echo-comparison` (the writer's own Echo comparison, points both ways), `ana-nicap-1963-chronology-thetis-entry` and `ana-gross-2015-thetis-unknowns-entry` (both agree with the Air Force card) |
 
@@ -41,4 +41,4 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 3. Open questions
 
-`oq-thetis-echo` (no Echo 1 pass computation found), `oq-thetis-list-wording` (why the lists say Venezuela and 10:39 a.m.), `oq-thetis-ship` (vessel, operator, clock zone), `oq-thetis-nasa` (Goddard reply), `oq-thetis-narrative-page` (which page the photocopy note means), `oq-thetis-skeptic` (any skeptical or astronomical review).
+`oq-thetis-echo` (no Echo 1 pass computation found), `oq-thetis-list-wording` (why the lists say Venezuela and 10:39 a.m.), `oq-thetis-vessel` (vessel, operator, clock zone), `oq-thetis-nasa` (Goddard reply), `oq-thetis-narrative-page` (which page the photocopy note means), `oq-thetis-skeptic` (any skeptical or astronomical review).

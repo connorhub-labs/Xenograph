@@ -10,7 +10,7 @@ At about 1:35 pm local time on 26 March 1962 a Captain of the 36th Tactical Figh
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 12 | 5 verified, 3 located, 2 verified_ocr, 1 secondary_only, 1 known_unlocated |
+| Documents | 12 | 5 verified, 3 verified_ocr, 2 located, 1 secondary_only, 1 known_unlocated |
 | People | 4 | 4 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |

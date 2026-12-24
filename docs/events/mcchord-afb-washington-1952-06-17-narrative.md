@@ -20,7 +20,7 @@ Weather as written: thin broken cloud at 22,000 ft, winds aloft 290 degrees at 6
 
 ## 3. 15, 19 and 23 June
 
-The 23 June teletype (`doc-bb-1952-06-23-mcchord-file-1332`) says similar sightings occurred on 15, 17 and 19 June, while the memorandum, Gross and NICAP name 17, 19 and 23 June (`cf-earlier-dates`). Nothing about 15 June has been found (`oq-mcchord52-15june`). The 19 June Tacoma entry (`bluebook-1952-06-19-tacoma-washington`) is index-only. On 23 June a lieutenant saw a very large light about 4 miles west of the base at about 2100 (`bluebook-1952-06-23-mcchord-afb-washington`). An aggregator page (`doc-thinkaboutitdocs-1952-june-16-30-sightings-archive`, secondary only) adds Spokane reports that evening and cites two Spokane papers of 24 June, which have not been seen.
+The 23 June teletype (`doc-bb-1952-06-23-mcchord-file-1332`) says similar sightings occurred on 15, 17 and 19 June, while the memorandum, Gross and NICAP name 17, 19 and 23 June (`cf-earlier-dates`). Nothing about 15 June has been found (`oq-mcchord52-15june`). The 19 June Tacoma entry (`bluebook-1952-06-19-tacoma-washington`) is index-only. On 23 June a lieutenant saw a very large light about 4 miles west of the base at about 2100 (`bluebook-1952-06-23-mcchord-afb-washington`). An aggregator page (`doc-thinkaboutitdocs-1952-june-16-30-sightings-archive-mcchord`, secondary only) adds Spokane reports that evening and cites two Spokane papers of 24 June, which have not been seen.
 
 ## 4. The visit and the memorandum
 

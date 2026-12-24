@@ -14,14 +14,14 @@ Reports say what was reported (`bluebook-1958-10-27-lock-raven-dam-maryland`). T
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 17 | 5 located, 5 secondary_only, 4 verified_ocr, 2 known_unlocated, 1 verified |
+| Documents | 30 | 8 located, 8 known_unlocated, 6 secondary_only, 4 verified, 4 verified_ocr |
 | People | 9 | 3 named (public role or publicly tied to the case), 1 groups, 5 pseudonymous individuals |
-| Analyses | 7 | 7 different authors |
+| Analyses | 11 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
-| Open questions | 6 |  |
-| Timeline entries | 12 |  |
+| Conflicts | 8 | 8 open |
+| Open questions | 14 |  |
+| Timeline entries | 23 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -109,7 +109,7 @@ Times are Eastern Standard Time (UTC-5). The record covers the main sighting at 
 | `ana-usaf-1958-11-13-lock-raven-dam-investigating-officer` | 1001st Air Base Wing officer | height rules out a plane, noise rules out natural gases; unidentified; agrees with the card |
 | `ana-nicap-1958-lock-raven-dam-committee-measurements` | civilian committee, by the men's account | measurements described, no results known; partly agrees |
 | `ana-nicap-web-lock-raven-dam-summary` | NICAP web page | "remains unexplained"; agrees |
-| `ana-gross-2004-lock-raven-dam-vehicle-interference` | Patrick Gross | car failure fits a recurring pattern; agrees |
+| `ana-gross-2004-lock-raven-dam-car-interference` | Patrick Gross | car failure fits a recurring pattern; agrees |
 
 No analysis proposing an ordinary explanation was found. The Blue Book file records an inquiry to Lakehurst about Navy blimps (negative) and a note of two advertising balloons that had broken loose near New York on an unknown date; the file does not tie either to this sighting.
 

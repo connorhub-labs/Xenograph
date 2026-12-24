@@ -28,7 +28,7 @@ The record card marks "Other: Unidentified, Unknown", with the comment "UNIDENTI
 
 ## 5. Later lists
 
-Patrick Gross's page of Blue Book unknowns for 1963 (`doc-gross-1963-bluebook-unknowns-page`, read as text; analysis `ana-gross-2015-thetis-unknowns-entry`) and the NICAP 1963 chronology, updated 17 March 2017 and crediting Berliner's list of unknowns (`doc-nicap-1963-ufo-chronology`; `ana-nicap-1963-chronology-thetis-entry`) both list the case as unexplained, and each agrees with the Air Force card. Both give the speed as 1.5 times that of a satellite (NICAP: its angular speed), put the sighting "about 200 miles north of Venezuela" while quoting the file's Indian Ocean coordinates, and give the time as 10:39 a.m. A 2024 web post (`doc-mysterioustimes-2024-06-15-thetis-entry`), seen only as a search snippet, gives 8:39 p.m. Neither list says where its place and time wording comes from. The Berliner list was not seen.
+Patrick Gross's page of Blue Book unknowns for 1963 (`doc-gross-1963-bluebook-unknowns-page`, read as text; analysis `ana-gross-2015-thetis-unknowns-entry`) and the NICAP 1963 chronology, updated 17 March 2017 and crediting Berliner's list of unknowns (`doc-nicap-1963-ufo-chronology-thetis`; `ana-nicap-1963-chronology-thetis-entry`) both list the case as unexplained, and each agrees with the Air Force card. Both give the speed as 1.5 times that of a satellite (NICAP: its angular speed), put the sighting "about 200 miles north of Venezuela" while quoting the file's Indian Ocean coordinates, and give the time as 10:39 a.m. A 2024 web post (`doc-mysterioustimes-2024-06-15-thetis-entry`), seen only as a search snippet, gives 8:39 p.m. Neither list says where its place and time wording comes from. The Berliner list was not seen.
 
 ## 6. Where the sources disagree
 
@@ -47,7 +47,7 @@ Patrick Gross's page of Blue Book unknowns for 1963 (`doc-gross-1963-bluebook-un
 
 - Has anyone computed an Echo 1 pass for this position and time? (`oq-thetis-echo`)
 - Why do the lists say "north of Venezuela" and 10:39 a.m.? (`oq-thetis-list-wording`)
-- Which vessel was the Thetis, who operated it, what clock zone did it keep? (`oq-thetis-ship`)
+- Which vessel was the Thetis, who operated it, what clock zone did it keep? (`oq-thetis-vessel`)
 - What did NASA Goddard reply? (`oq-thetis-nasa`)
 - Which narrative page was photocopied? (`oq-thetis-narrative-page`)
 - Has any skeptical or astronomical review been published? (`oq-thetis-skeptic`)
