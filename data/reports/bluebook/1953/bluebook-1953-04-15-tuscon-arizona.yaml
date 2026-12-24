@@ -5,36 +5,58 @@ source_ref:
   document: doc-bb-1953-04-15-tucson-file-2542
   pages: p. 1-16
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 88, April 1953 list, entry 12
-    note: Blue Book's case listing entry (evaluation Unidentified).
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 97
-    item: file 2542
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-18
-    item: file 2542
-    note: The case file is on this roll (by file number); read through the archive.org copy, see the case-file document.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 2542 Tucson, Arizona
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 88, April 1953 list, entry 12
+      note: Blue Book's case listing entry (evaluation Unidentified).
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 97
+      item: file 2542
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-18
+      item: file 2542
+      note: The case file is on this roll (by file number); read through the archive.org copy, see the case-file document.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 2542 Tucson, Arizona
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1953-chronology-tucson-entry
+      item: 15 April 1953 entry
+      note: Lists the case with 5:45 p.m. MST and three orange lights.
+      verification: verified
+    - ref: doc-ufocasebook-1953-04-15-tucson-entry
+      item: Tucson 15 April 1953 entry
+      note: Same entry; three orange lights for 3 minutes, 30 seconds and a few seconds.
+      verification: secondary_only
   note: Case file read on the page images (record card, questionnaire, observer's summary and sketch, 36th Air Division report).
 category: aerial
 observed:
   start:
-    as_written: 15 April 1953, between 2145 and 2210 (Mountain time)
-    value: 1953-04-15T21:45-07:00
-    precision: approx_quarter_hour
-    status: known
+    as_written: 15 April 1953; the file gives 2145-2210 (Mountain), later lists give 5:45 p.m. MST
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1953-04-15-tucson-file-2542
-    pages: p. 6-8
-    verification: verified
-    note: 'First of four sightings: 2145 for 3 minutes, 2200 for 1 minute, 2207 for a few seconds, 2210 for 30 seconds.'
+    precision: approx_quarter_hour
+    candidates:
+      - value: 1953-04-15T21:45-07:00
+        as_written: 2145-2210 Mountain time (four sightings)
+        origin: source_text
+        ref: doc-bb-1953-04-15-tucson-file-2542
+        pages: p. 6-8
+        verification: verified
+      - value: 1953-04-15T17:45-07:00
+        as_written: 5:45 p.m. MST
+        origin: secondary
+        ref: doc-nicap-1953-chronology-tucson-entry
+        pages: entry for 15 April 1953
+        verification: verified
+      - value: 1953-04-15T17:45-07:00
+        as_written: 5:45 p.m.
+        origin: secondary
+        ref: doc-ufocasebook-1953-04-15-tucson-entry
+        verification: secondary_only
+    note: Nothing is picked; the cause of the difference is not known.
   duration:
     as_written: 3 minutes, 1 minute, a few seconds and 30 seconds for the four sightings
     value: 4 sightings, a few s to 3 min
@@ -61,7 +83,7 @@ witnesses:
     verification: verified
     note: Observer and his wife; a handwritten '2 witnesses' also appears on the cover. The wife saw two lights.
   kind:
-  - military
+    - military
 summary: On the night of 15 April 1953 an Air Force staff sergeant (a former radar observer and plotter) and his wife, lying
   on a blanket in their yard in Tucson, Arizona, saw four separate orange to orange-red flickering lights between 2145 and
   2210. Three came from the north heading south and then turned to about 280 degrees; the third was a blue light that made
@@ -76,32 +98,32 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-23'
 details:
-- text: 'Record card conclusion: lights 1, 2 and 4 UNIDENTIFIED, light 3 AIRCRAFT; remark that the duration might hold the
-    key and that sighting 3 is regarded as an aircraft.'
-  origin: source_text
-  ref: doc-bb-1953-04-15-tucson-file-2542
-  pages: p. 1
-  verification: verified
-- text: 'The observer''s summary sheet (dated 19 May 1953) and sketch: lights 1, 2 and 4 ''broke off a true southern course''
-    about 30 miles further north each and headed about 280 degrees; he wrote that the turns ''must have pulled impossible
-    G''s''.'
-  origin: source_text
-  ref: doc-bb-1953-04-15-tucson-file-2542
-  pages: p. 5-6
-  verification: verified
-- text: '36th Air Division report IR-23-53: observer 24, about 7 years'' service; weather clear; no known meteorological activity;
-    the report says no positive type of identification was made.'
-  origin: source_text
-  ref: doc-bb-1953-04-15-tucson-file-2542
-  pages: p. 8-9
-  verification: verified
-- text: The record card gives an age of 25 and the report 24; the difference is not resolved.
-  origin: source_text
-  ref: doc-bb-1953-04-15-tucson-file-2542
-  pages: p. 4, p. 8
-  verification: verified
+  - text: 'Record card conclusion: lights 1, 2 and 4 UNIDENTIFIED, light 3 AIRCRAFT; remark that the duration might hold the
+      key and that sighting 3 is regarded as an aircraft.'
+    origin: source_text
+    ref: doc-bb-1953-04-15-tucson-file-2542
+    pages: p. 1
+    verification: verified
+  - text: 'The observer''s summary sheet (dated 19 May 1953) and sketch: lights 1, 2 and 4 ''broke off a true southern course''
+      about 30 miles further north each and headed about 280 degrees; he wrote that the turns ''must have pulled impossible
+      G''s''.'
+    origin: source_text
+    ref: doc-bb-1953-04-15-tucson-file-2542
+    pages: p. 5-6
+    verification: verified
+  - text: '36th Air Division report IR-23-53: observer 24, about 7 years'' service; weather clear; no known meteorological
+      activity; the report says no positive type of identification was made.'
+    origin: source_text
+    ref: doc-bb-1953-04-15-tucson-file-2542
+    pages: p. 8-9
+    verification: verified
+  - text: The record card gives an age of 25 and the report 24; the difference is not resolved.
+    origin: source_text
+    ref: doc-bb-1953-04-15-tucson-file-2542
+    pages: p. 4, p. 8
+    verification: verified
 features:
   object_count:
     value: 4
@@ -112,33 +134,33 @@ features:
     verification: verified
     note: Four separate sightings, one object each.
   shape:
-  - term: point_light
-    as_written: bright lights, size of the head of a pin
-    origin: source_text
-    ref: doc-bb-1953-04-15-tucson-file-2542
-    pages: p. 8, p. 13
-    verification: verified
+    - term: point_light
+      as_written: bright lights, size of the head of a pin
+      origin: source_text
+      ref: doc-bb-1953-04-15-tucson-file-2542
+      pages: p. 8, p. 13
+      verification: verified
   light:
-  - color: orange
-    as_written: orange or orange-red, flickering; one blinking bluish light
-    detail: The third light was described as a steady or blinking blue light making a turn; the observer judged it a probable
-      aircraft at 15,000-18,000 ft.
-    origin: source_text
-    ref: doc-bb-1953-04-15-tucson-file-2542
-    pages: p. 5, p. 8, p. 12
-    verification: verified
+    - color: orange
+      as_written: orange or orange-red, flickering; one blinking bluish light
+      detail: The third light was described as a steady or blinking blue light making a turn; the observer judged it a probable
+        aircraft at 15,000-18,000 ft.
+      origin: source_text
+      ref: doc-bb-1953-04-15-tucson-file-2542
+      pages: p. 5, p. 8, p. 12
+      verification: verified
   motion:
-  - term: course_change_reported
-    as_written: turn to a northwest heading of about 280 degrees
-    detail: Lights 1, 2 and 4 came from the north heading south, then turned to about 280 degrees; the observer judged the
-      turns impossible for an aircraft because there was no sign of inertia. Speed estimate 1,500+ mph.
-    origin: source_text
-    ref: doc-bb-1953-04-15-tucson-file-2542
-    pages: p. 5-6, p. 4
-    verification: verified
+    - term: course_change_reported
+      as_written: turn to a northwest heading of about 280 degrees
+      detail: Lights 1, 2 and 4 came from the north heading south, then turned to about 280 degrees; the observer judged the
+        turns impossible for an aircraft because there was no sign of inertia. Speed estimate 1,500+ mph.
+      origin: source_text
+      ref: doc-bb-1953-04-15-tucson-file-2542
+      pages: p. 5-6, p. 4
+      verification: verified
   sound:
-  - term: none_reported
-    origin: source_text
-    ref: doc-bb-1953-04-15-tucson-file-2542
-    pages: p. 12
-    verification: verified
+    - term: none_reported
+      origin: source_text
+      ref: doc-bb-1953-04-15-tucson-file-2542
+      pages: p. 12
+      verification: verified
