@@ -2,57 +2,218 @@ id: bluebook-1957-11-05-san-antonio-texas
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 164, November 1957 list, entry 42
+  document: doc-bb-1957-11-05-san-antonio-file
+  pages: pp. 1, 7-9
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 177
-    item: file 5161
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-29
-    item: file 5161
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 164, November 1957 list, entry 42
+      note: 'Blue Book''s case listing: evaluation Astro (METEOR).'
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 177
+      item: file 5161
+      note: NARA's copy of the listing, with the Blue Book file number in the margin. File number read by a model; not cross-checked,
+        may be off by one entry.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-29
+      item: file 5161
+      note: Case file on this microfilm roll, by file number; the file itself was read through the Commons copy.
+    - ref: doc-nicap-ufoe-section-8-em-effects
+      note: NICAP lists the case as an electromagnetic-effects entry, crediting the San Antonio Light of 6 November 1957.
+      verification: secondary_only
+    - ref: doc-beaumontenterprise-2026-09-15-texas-ufo-files
+      pages: A5
+      note: Reproduces a November 1957 press clipping in an FBI file that appears to cover this case; paper not identified.
+      verification: verified
+  note: Case file read on the page images (see the document record). The 7, 9 and 12 November cards in the same file are other
+    reports.
 category: not_stated
 observed:
   start:
-    as_written: 5 (under the heading for November 1957)
-    value: '1957-11-05'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 164, November 1957 list, entry 42
-    verification: verified_ocr
+    as_written: night; GMT 05/1545Z (?) on the card, typed 06/0345Z beside it
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 1, 7-9
+    verification: verified
+    note: The card says "night" but its GMT entry 1545Z is 9:45 a.m. local; a handwritten note on the teletype reads "1545-6
+      = 0945" and calls the time inconsistent. A typed 06/0345Z on the card would be 9:45 p.m. CST on 5 November. A web page
+      gives about 9:30 p.m. Nothing is picked.
+    candidates:
+      - value: 1957-11-05T15:45Z
+        origin: source_text
+        ref: doc-bb-1957-11-05-san-antonio-file
+        pages: pp. 1, 7-9
+        verification: verified
+        note: Card GMT entry and teletype, 1545Z, marked with a question mark on the card; equals 9:45 a.m. CST.
+      - value: 1957-11-06T03:45Z
+        origin: source_text
+        ref: doc-bb-1957-11-05-san-antonio-file
+        pages: p. 1
+        verification: verified
+        note: Typed correction on the card, faint reading; equals 9:45 p.m. CST on 5 November.
+      - value: 1957-11-05T21:30-06:00
+        origin: secondary
+        ref: doc-uapglobe-san-antonio-1957-car-stop
+        verification: secondary_only
+        note: About 9:30 p.m., per a web catalogue page seen through a summary.
+  duration:
+    as_written: 5 seconds (card)
+    value: 5 s
+    precision: approx
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: p. 1
+    verification: verified
+    note: Other sources give a few minutes (FBI-file clipping) and about 10 seconds (newspaper, per a web page); the web page
+      also says 53 seconds on the card, which reads 5.
+    candidates:
+      - value: 5 s
+        origin: source_text
+        ref: doc-bb-1957-11-05-san-antonio-file
+        pages: p. 1
+        verification: verified
+      - value: a few minutes
+        origin: press
+        ref: doc-beaumontenterprise-2026-09-15-texas-ufo-files
+        pages: A5
+        verification: verified
+      - value: 10 s
+        origin: secondary
+        ref: doc-uapglobe-san-antonio-1957-car-stop
+        verification: secondary_only
 location:
-  as_written: San Antonio, Texas
+  as_written: Frio City Road, about 5 miles from San Antonio (south-west of the city)
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 164, November 1957 list, entry 42).
+  origin: source_text
+  ref: doc-bb-1957-11-05-san-antonio-file
+  note: The first letters of the road name are cut off in the teletype; a web page reads Frio City Road. A NICAP chronology
+    line, seen through a snippet, says US 81 from Devine.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    note: A civilian man, 39, a cook at a Lackland AFB dining hall (teletype item 6); name blacked out. The FBI-file clipping
+      calls him a civil-service worker at Lackland.
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 7-9
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 November 1957 at San Antonio, Texas, Blue Book file
-  5161. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - civilian
+summary: On the night of 5 November 1957 a 39-year-old civilian base worker driving on Frio City Road, about five miles south-west
+  of San Antonio, reported that his car radio and lights went out and the engine stopped as the car slowed. He saw a lighted,
+  oval object about 60 ft long, more blunt at one end, about 200 yards to the left of the road in a pasture, horizontal and
+  on or just above the ground. It rose vertically to about 50 ft and then moved off fast to the north-east, with a swishing
+  sound and a gust of warm air; no trail. The time is conflicting in the file and the card gives 5 seconds. A Lackland squadron
+  sent a teletype to Blue Book on 7-8 November; reviewers' handwritten notes link it to publicity about a "blue light" that
+  stopped ignitions.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness's name is blacked out in the file and left out here; web pages name someone, not relied on.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-24
+  updated: '2026-12-24'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 164, November 1957 list, entry 42
-  verification: verified_ocr
+  - text: 'Car effects as reported: the radio and the lights on the car went out and the engine stopped (a 1957 Mercury that
+      was running); the witness noticed the object as the car slowed. NICAP says the headlights "dimmed"; a web page says
+      lights, radio and engine came back by themselves.'
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 1, 7-9
+    verification: verified
+  - text: The witness felt a gust of warm air as the object left; no exhaust trail was seen.
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 1, 7-9
+    verification: verified
+  - text: 'Weather on the teletype: ceiling 1,800 ft broken and 8,000 broken, surface wind from 135 degrees at 14 knots, visibility
+      7 miles, no thunderstorms. Much local flying near San Antonio is noted. The preparing officer (Chief, Emergency War
+      Plans/Passive Defense Branch, Wing Operations, Lackland) wrote that no explanation could be given from the preliminary
+      analysis.'
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 7-9
+    verification: verified
+  - text: Handwritten reviewer notes (author unnamed, ATIC stamp) say the account was probably influenced by publicity the
+      previous day about a "blue light" that stops ignition, and probably the result of an over-active imagination; a comment
+      on the card notes the time error and that the report has a meteor's features except for being stationary.
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 1, 7-9
+    verification: verified
+  - text: The Blue Book file holds no interview with the witness and no direction or elevation measurements.
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 1-13
+    verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 1, 7-9
+    verification: verified
+  shape:
+    - term: oval
+      as_written: oval-shaped, about 60 ft long, more blunt on one end; moved blunt end first
+      detail: Press and web accounts call it egg-shaped; the file says oval.
+      origin: source_text
+      ref: doc-bb-1957-11-05-san-antonio-file
+      pages: pp. 1, 7-9
+      verification: verified
+  size:
+    as_written: about 60 ft long (diameter could not be estimated)
+    value: 60 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 1, 7-9
+    verification: verified
+  light:
+    - behavior: steady
+      as_written: similar to a fluorescent light but with no apparent light on the ground surface
+      origin: source_text
+      ref: doc-bb-1957-11-05-san-antonio-file
+      pages: pp. 7-9
+      verification: verified
+  motion:
+    - term: hovering
+      as_written: horizontal to the ground when first sighted, on the ground or hovering near it
+      origin: source_text
+      ref: doc-bb-1957-11-05-san-antonio-file
+      pages: pp. 7-9
+      verification: verified
+    - term: ascending
+      as_written: rose vertically in a horizontal attitude to about 50 ft
+      origin: source_text
+      ref: doc-bb-1957-11-05-san-antonio-file
+      pages: pp. 1, 7-9
+      verification: verified
+    - term: rapid_departure
+      as_written: then moved forward fast in a north-easterly direction
+      origin: source_text
+      ref: doc-bb-1957-11-05-san-antonio-file
+      pages: pp. 1, 7-9
+      verification: verified
+  sound:
+    - term: other
+      as_written: a swishing sound like a strong gust of wind
+      origin: source_text
+      ref: doc-bb-1957-11-05-san-antonio-file
+      pages: pp. 1, 7-9
+      verification: verified
+  altitude:
+    as_written: on or near the ground, rising to about 50 ft
+    value: about 50 ft
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1957-11-05-san-antonio-file
+    pages: pp. 7-9
+    verification: verified
