@@ -6,7 +6,7 @@ An encounter (`evt-healdsburg-1958-03-14`): at about 8:45 on the morning of 14 M
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 3 located, 2 verified, 2 verified_ocr, 2 secondary_only |
+| Documents | 9 | 3 verified, 2 verified_ocr, 2 located, 2 secondary_only |
 | People | 3 | 0 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |
