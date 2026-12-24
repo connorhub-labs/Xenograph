@@ -1,0 +1,173 @@
+id: evt-nicosia-cyprus-1950
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Nicosia airfield, Cyprus, 20 August 1950
+category: uap
+period:
+  start: '1950-08-20'
+  end: '1950-08-20'
+description: 'Around 1130Z on 20 August 1950, a liaison officer of the Military Air Transport Service and U.S. Air Force officers
+  at Nicosia airfield, Cyprus, saw one small bright round or elliptical object cross the sky from overhead to the west in
+  15 to 20 seconds, with no sound apparent. Project Blue Book marked the case UNIDENTIFIED. The sources are thin: a two-page
+  Blue Book file (names blacked out), case listings, and two UFO-research listings known only second-hand. No press or skeptic
+  text was found.'
+region: Nicosia, Cyprus
+write_up: docs/events/nicosia-cyprus-1950.md
+members:
+  reports:
+    - bluebook-1950-08-20-nicosia-cyprus
+  analyses:
+    - ana-bluebook-1950-08-20-nicosia-cyprus-af-evaluation
+    - ana-1603abg-1950-08-20-nicosia-c47-sound-remark
+  documents:
+    - doc-bb-1950-08-20-nicosia-cyprus-case-file
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-07
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-casebook-1950
+    - doc-berliner-blue-book-unknowns
+    - doc-cyprus-press-1950-08-nicosia-lead
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: 15 or 20 seconds
+  approx_minutes: 0.3
+  source: bluebook-1950-08-20-nicosia-cyprus
+witnesses_summary:
+  - role: military
+    note: A MATS liaison officer and two USAF officers, one a colonel, per the report; names blacked out and the count is
+      unclear.
+    source: bluebook-1950-08-20-nicosia-cyprus
+objects_summary:
+  text: One small round or elliptical bright object, unchanged in brightness against the sun, crossing from overhead to the
+    west and vanishing 30 to 35 degrees up; no sound apparent.
+  source: bluebook-1950-08-20-nicosia-cyprus
+explanation_families:
+  - id: no_explanation_offered
+    label: Unidentified in Blue Book; none other offered
+timeline:
+  - when: Undated
+    start: "1950"
+    what: Blue Book stamps the record card UNIDENTIFIED and lists the case; NARA later indexes the file on microfilm T1206
+      (1976 index).
+    records:
+      - ana-bluebook-1950-08-20-nicosia-cyprus-af-evaluation
+    sources:
+      - ref: doc-bb-1950-08-20-nicosia-cyprus-case-file
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: 20 August 1950, 1130Z
+    start: 1950-08-20T11:30+00:00
+    what: One bright object crosses the sky over Nicosia airfield and is seen by military officers (one witness statement
+      says about 1330 local time).
+    records:
+      - bluebook-1950-08-20-nicosia-cyprus
+    sources:
+      - ref: doc-bb-1950-08-20-nicosia-cyprus-case-file
+        strength: verified_primary
+  - when: 20 August 1950, 1130
+    start: 1950-08-20T11:30+00:00
+    what: The control tower logs a Turkish State Airlines C-47 for Beirut over Nicosia at 9,500 ft; the report says its engines
+      were what the first witness heard.
+    records:
+      - ana-1603abg-1950-08-20-nicosia-c47-sound-remark
+    sources:
+      - ref: doc-bb-1950-08-20-nicosia-cyprus-case-file
+        strength: verified_primary
+  - when: 27 September 1950
+    start: '1950-09-27'
+    what: Date a UFO-research list gives for the Hq MATS Air Intelligence Information Report; not seen.
+    sources:
+      - ref: doc-berliner-blue-book-unknowns
+        strength: secondary_only
+  - when: 28 August 2015
+    start: '2015-08-28'
+    what: Page of cases Blue Book left unexplained, listing this case as item 793, last updated.
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+conflicts:
+  - id: cf-nicosia-start-time
+    record: bluebook-1950-08-20-nicosia-cyprus
+    field: observed.start
+    description: The card and report give 1130Z; one witness statement gives about 1330 local time; NICAP gives 1:30 p.m.
+      They may be the same moment if local time was two hours ahead of UTC (our inference; the file names no time zone).
+    status: open
+    candidates:
+      - value: 1130Z
+        refs:
+          - doc-bb-1950-08-20-nicosia-cyprus-case-file
+      - value: about 1330 local (witness statement)
+        refs:
+          - doc-bb-1950-08-20-nicosia-cyprus-case-file
+      - value: 1:30 p.m. (NICAP, second-hand)
+        refs:
+          - doc-nicap-casebook-1950
+    next_step: 'Lean: probably one moment, not a disagreement. Next: check clock time in Cyprus in August 1950.'
+open_questions:
+  - id: oq-nicosia-report-p1
+    question: Report page 1 is missing from the scan. Does another copy (NARA, Blue Book Archive, Fold3) hold it, and what
+      report date does it carry (a list gives 27 September 1950)?
+    records:
+      - bluebook-1950-08-20-nicosia-cyprus
+  - id: oq-nicosia-c47
+    question: Was the object's relation to the C-47 tested beyond the remark about sound?
+    records:
+      - ana-1603abg-1950-08-20-nicosia-c47-sound-remark
+  - id: oq-nicosia-motion
+    question: The file says "erratic"; NICAP is said to say "straight and level". What do the witness statements on p. 2 say,
+      and what is NICAP's own wording?
+    records:
+      - bluebook-1950-08-20-nicosia-cyprus
+  - id: oq-nicosia-witnesses
+    question: The file names a liaison officer and two confirming officers; NICAP (second-hand) lists three officers by rank.
+      Are they the same people?
+    records:
+      - bluebook-1950-08-20-nicosia-cyprus
+  - id: oq-nicosia-press
+    question: Did the Cyprus or British press of August 1950 report it? None found free.
+    records: []
+claims_ledger:
+  - claim: Blue Book judged the case unidentified.
+    status_as_written: The card is stamped UNIDENTIFIED and the listing says Unidentified; no reasoning is on the pages read.
+    refs:
+      - doc-bb-1950-08-20-nicosia-cyprus-case-file
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The sound of a C-47 explains the sound heard.
+    status_as_written: The reporting officer says the logged C-47 was undoubtedly the aircraft whose engines the first witness
+      heard; this concerns sound only.
+    refs:
+      - doc-bb-1950-08-20-nicosia-cyprus-case-file
+  - claim: The witnesses were very reliable.
+    status_as_written: A UFO-research list is reported to rate them so; known only from a search summary.
+    refs:
+      - doc-berliner-blue-book-unknowns
+narrative_drift:
+  - topic: Motion
+    earliest: '"somewhat erratic westerly path" (card); "erratic westerly path" (report), 1950'
+    later: '"flew fast, straight and level" (NICAP casebook, date not established; second-hand)'
+    refs:
+      - doc-bb-1950-08-20-nicosia-cyprus-case-file
+      - doc-nicap-casebook-1950
+  - topic: Time
+    earliest: 1130Z (card, report); about 1330 local (one statement)
+    later: 1:30 p.m. (NICAP)
+    refs:
+      - doc-bb-1950-08-20-nicosia-cyprus-case-file
+      - doc-nicap-casebook-1950
+  - topic: Witnesses
+    earliest: A liaison officer and two confirming officers, one a colonel; names blacked out
+    later: Three officers with ranks named (NICAP); witnesses "very reliable" (Berliner list, second-hand)
+    refs:
+      - doc-bb-1950-08-20-nicosia-cyprus-case-file
+      - doc-nicap-casebook-1950
+      - doc-berliner-blue-book-unknowns
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
