@@ -1,0 +1,222 @@
+id: evt-kemah-texas-1961
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Kemah, Texas, spring 1961
+category: uap
+period:
+  start: 1961-03
+  end: '1961-05-31'
+  note: The Blue Book case file says only "Spring 1961"; the Air Force case listing files it under March 1961. The period
+    runs from March to the end of spring; no day is known.
+description: 'A woman in Kemah, Texas, reported in 1965 that, about four years earlier on a bright afternoon, long white strands
+  like spider web came down over wires and trees, and a round silver object with a band of windows moved slowly just above
+  the treetops for four or five minutes. The Air Force answered her three ways in 1965 (chaff, ballooning spiders, a sun dog),
+  its record card carries both "Spider web" and "Unidentified", and its case listing marks the case Unidentified. Apart from
+  the Blue Book file, only list entries were found: no press, NICAP, APRO or skeptic account of the sighting itself.'
+region: Kemah, Texas
+members:
+  reports:
+    - bluebook-1961-03-kemah-texas
+  documents:
+    - doc-bb-1961-03-kemah-texas-file-7321
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-41
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1961-chronology-kemah-entry
+    - doc-nicap-berliner-bluebook-unknowns-list
+    - doc-printy-2025-sunlite-17-2-701-club-weak-cases
+  people:
+    - witness:kemah-1961-observer
+  analyses:
+    - ana-bluebook-1961-03-kemah-texas-af-evaluation
+    - ana-usaf-1965-06-30-kemah-chaff-reply
+    - ana-ftd-1965-08-30-kemah-spiders-sun-dog
+    - ana-printy-2025-kemah-unreliable-late-report
+case_types:
+  - close_encounter
+duration:
+  as_written: 4 or 5 [minutes]
+  source: bluebook-1961-03-kemah-texas
+witnesses_summary:
+  - role: civilian
+    note: Two people watched, the observer (a woman) and one other; a neighbour is said to have watched the strands. None
+      named; ages not given.
+    source: bluebook-1961-03-kemah-texas
+objects_summary:
+  text: Long white strands like cotton or spider web, and one round silver object about 50 ft across (estimate) with a band
+    of windows, silent, slow, just above the treetops.
+  source: bluebook-1961-03-kemah-texas
+explanation_families:
+  - id: chaff_or_spiders
+    label: Chaff, spiders and a sun dog (Air Force letters, 1965)
+  - id: unidentified_listing
+    label: Listed Unidentified in Blue Book's case listing and later lists
+  - id: late_report
+    label: Report made years later, removed from the unknowns list (SUNlite, 2025)
+timeline:
+  - when: Spring 1961 (March per Blue Book's case listing)
+    start: 1961-03
+    what: 'About 2 or 2:30 p.m., clear sky: strands fall over Kemah and a round silver object moves slowly out of sight to
+      the west-south-west after four or five minutes. The observer says she telephoned Ellington AFB, was told to send a sample,
+      and mailed one.'
+    records:
+      - bluebook-1961-03-kemah-texas
+    sources:
+      - ref: doc-bb-1961-03-kemah-texas-file-7321
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+  - when: March 1965 (per SUNlite)
+    start: 1965-03
+    what: SUNlite says the report was made in a letter written in March 1965. The date of her first letter was not read in
+      the case file.
+    sources:
+      - ref: doc-printy-2025-sunlite-17-2-701-club-weak-cases
+        strength: secondary_only
+  - when: 30 Jun 1965
+    start: '1965-06-30'
+    what: 'Air Force reply: the yard material was probably chaff from radar training; a questionnaire is enclosed.'
+    records:
+      - ana-usaf-1965-06-30-kemah-chaff-reply
+    sources:
+      - ref: doc-bb-1961-03-kemah-texas-file-7321
+        strength: verified_primary
+  - when: 16 Jul 1965
+    start: '1965-07-16'
+    what: The observer completes the Air Force questionnaire with a drawing and a handwritten account.
+    sources:
+      - ref: doc-bb-1961-03-kemah-texas-file-7321
+        strength: verified_primary
+  - when: 30 Aug 1965
+    start: '1965-08-30'
+    what: 'Foreign Technology Division letter: strands probably ballooning spiders; the object resembles a sun dog if it stayed
+      in place and vanished in seconds, otherwise the Air Force is at a loss.'
+    records:
+      - ana-ftd-1965-08-30-kemah-spiders-sun-dog
+    sources:
+      - ref: doc-bb-1961-03-kemah-texas-file-7321
+        strength: verified_primary
+  - when: Sep 1965
+    start: 1965-09
+    what: A further letter in the file repeats the sun dog comparison.
+    sources:
+      - ref: doc-bb-1961-03-kemah-texas-file-7321
+        strength: verified_primary
+conflicts:
+  - id: cf-kemah-date
+    record: bluebook-1961-03-kemah-texas
+    field: observed.start
+    description: Whether the sighting is dated spring 1961 or March 1961.
+    status: open
+    candidates:
+      - value: Spring 1961 (card and questionnaire)
+        refs:
+          - doc-bb-1961-03-kemah-texas-file-7321
+      - value: March 1961 (Blue Book case listing, entry 28)
+        refs:
+          - doc-usaf-bb-case-listing-1959-1965
+    next_step: 'Lean: spring 1961, since the file itself gives only the season. Next: the card''s date entry and any 1961
+      local paper.'
+  - id: cf-kemah-time
+    record: bluebook-1961-03-kemah-texas
+    field: observed.start
+    description: About 2 p.m. or about 2:30 p.m.
+    status: open
+    candidates:
+      - value: about 2 p.m. (questionnaire, p. 5)
+        refs:
+          - doc-bb-1961-03-kemah-texas-file-7321
+      - value: about 2:30 p.m. (card p. 1, account p. 17)
+        refs:
+          - doc-bb-1961-03-kemah-texas-file-7321
+    next_step: 'Lean: none; both are her estimates. Next: none likely.'
+  - id: cf-kemah-object-count
+    record: bluebook-1961-03-kemah-texas
+    field: features.object_count
+    description: Two objects on the record card, "only one" on the questionnaire.
+    status: open
+    candidates:
+      - value: 'two (card, p. 1: strands and round object)'
+        refs:
+          - doc-bb-1961-03-kemah-texas-file-7321
+      - value: 'only one (questionnaire, p. 9: the round object)'
+        refs:
+          - doc-bb-1961-03-kemah-texas-file-7321
+    next_step: 'Lean: the two answers count different things (strands included or not). Next: re-read p. 1 and p. 9.'
+  - id: cf-kemah-evaluation
+    record: bluebook-1961-03-kemah-texas
+    field: evaluation
+    description: 'Three different Air Force answers in 1965 plus a card and listing carrying two: chaff, ballooning spiders,
+      sun dog, "Spider web" and "Unidentified".'
+    status: open
+    candidates:
+      - value: probably chaff (30 Jun 1965)
+        refs:
+          - doc-bb-1961-03-kemah-texas-file-7321
+      - value: ballooning spiders; sun dog if conditions fit (30 Aug 1965)
+        refs:
+          - doc-bb-1961-03-kemah-texas-file-7321
+      - value: 'Spider web and Unidentified (record card; listing: Other (SPIDER WEB) | Unidentified)'
+        refs:
+          - doc-bb-1961-03-kemah-texas-file-7321
+          - doc-usaf-bb-case-listing-1959-1965
+    related_analyses:
+      - ana-usaf-1965-06-30-kemah-chaff-reply
+      - ana-ftd-1965-08-30-kemah-spiders-sun-dog
+      - ana-bluebook-1961-03-kemah-texas-af-evaluation
+      - ana-printy-2025-kemah-unreliable-late-report
+    next_step: 'Lean: none; the answers sit side by side. Next: the card''s evaluation date.'
+open_questions:
+  - id: oq-kemah-date
+    question: What month was it, and who put it under March in the case listing?
+  - id: oq-kemah-second-witness
+    question: Who was the second person who watched, and how are they related to the observer?
+  - id: oq-kemah-ellington
+    question: Did Ellington AFB keep a record of her call, and what became of the sample (the card marks a specimen received)?
+  - id: oq-kemah-card
+    question: The card says Blue Book's files held no Kemah report, yet lists the case as Unidentified; why, and why do NICAP
+      lists call the case missing when a 1965 file survives?
+  - id: oq-kemah-press
+    question: Did a Houston or Galveston paper mention strands or an object over Kemah in March to May 1961? None was found.
+claims_ledger:
+  - claim: Long white strands fell over Kemah and hung on wires and trees; a round silver object with windows passed just
+      above the trees.
+    status_as_written: The observer's 1965 questionnaire and account; no contemporary record
+    refs:
+      - doc-bb-1961-03-kemah-texas-file-7321
+  - claim: The case is among Blue Book's unknowns.
+    status_as_written: 'Case listing: Unidentified; NICAP and Gross lists carry it'
+    refs:
+      - doc-usaf-bb-case-listing-1959-1965
+      - doc-nicap-berliner-bluebook-unknowns-list
+  - claim: The report is unreliable because it was made four years later.
+    status_as_written: SUNlite 2025, one table row
+    refs:
+      - doc-printy-2025-sunlite-17-2-701-club-weak-cases
+narrative_drift:
+  - topic: What the Air Force said it was
+    earliest: '30 Jun 1965: probably chaff from radar training'
+    later: '30 Aug 1965: ballooning spiders and a sun dog; Sep 1965: sun dog again; card and listing: Spider web and Unidentified'
+    refs:
+      - doc-bb-1961-03-kemah-texas-file-7321
+      - doc-usaf-bb-case-listing-1959-1965
+  - topic: Whether the file exists
+    earliest: The card says Blue Book held no Kemah report
+    later: 'NICAP chronology and list (compiled by Berliner): case missing; Gross and Black Vault lists: entry 7321, unknown;
+      the file is on NARA roll 41'
+    refs:
+      - doc-bb-1961-03-kemah-texas-file-7321
+      - doc-nicap-1961-chronology-kemah-entry
+      - doc-nicap-berliner-bluebook-unknowns-list
+  - topic: How reliable the report is
+    earliest: Listed Unidentified without comment
+    later: 'SUNlite 2025: unreliable, removed from the unknowns'
+    refs:
+      - doc-usaf-bb-case-listing-1959-1965
+      - doc-printy-2025-sunlite-17-2-701-club-weak-cases
+write_up: docs/events/kemah-texas-1961.md
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
