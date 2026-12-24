@@ -12,7 +12,7 @@ On the morning of 1 July 1952 three Air Force members, a captain and two master 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 1 Project Blue Book, 3 from other documents |
-| Documents | 13 | 4 verified, 3 verified_ocr, 3 located, 2 known_unlocated, 1 sought |
+| Documents | 13 | 4 verified_ocr, 4 verified, 3 located, 1 sought, 1 known_unlocated |
 | People | 5 | 0 named (public role or publicly tied to the case), 0 groups, 5 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
