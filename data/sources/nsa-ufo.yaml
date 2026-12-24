@@ -1,0 +1,25 @@
+id: nsa-ufo
+record_type: source
+name: NSA declassified UFO documents (nsa.gov) and court-affidavit releases
+url: https://www.nsa.gov/news-features/declassified-documents/ufo/
+license: public_domain (U.S. government records); third-party articles in the set stay under their authors' rights
+storage_mode: pointer
+collection:
+  method: A web page of PDF files the NSA posted (39 numbered items in 48 PDFs in the 10 Dec 1997 index), plus the Citizens
+    Against UFO Secrecy v. NSA affidavits and later FOIA and declassification-review releases. Files were read from Black
+    Vault copies because the NSA host refused the fetch tool; pages were counted with pdfinfo and the text layer read where
+    legible.
+  coverage_geo: worldwide (message traffic and State Department airgrams from Iran, Tunisia, Angola, Mexico, Cuba, the Congo
+    and others)
+  note: 'The set mixes NSA-originated records with other agencies'' papers, press clippings and an agency journal article.
+    No reports are ingested from it; documents are recorded as pointers. Collection: col-nsa-ufo-files.'
+known_biases:
+  - The set is what NSA chose to post and what a few requesters obtained; it is not a count of NSA holdings.
+  - Many files are redacted or poor scans; the text layer is often unreadable.
+  - Page counts are from Black Vault copies, not NSA-hosted files.
+datasheet_status: draft
+ingested_at: '2026-12-24'
+note: Counts:48 PDFs, 498 pages (items 1-39); 527 pages with three extras.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
