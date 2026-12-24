@@ -6,8 +6,8 @@ The Department of War's continuing publication of UAP files from several agencie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 9 | 602 files in the publisher's counts |
-| Documents | 640 | 425 located, 130 verified, 85 verified_ocr |
-| Events | 179 | 27 stubs, 152 compiled |
+| Documents | 640 | 423 located, 131 verified, 86 verified_ocr |
+| Events | 180 | 18 stubs, 162 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 4 | 4 open |
@@ -143,7 +143,7 @@ Catalog count; by type: 78 PDF, 3 audio; agencies: Department of War 67, Federal
 - Seven Navy hazard reports from warning area W-72 off Virginia, June 2013 to April 2014 (the same span as the seven released under FOIA in 2019-2020 that the Virginia Beach record describes), and four FAA SkyWatch reports from the same area, November 2015 to February 2016. (`evt-virginia-beach-2014`, `evt-atlantic-w72-2015-11`)
 - Two George W. Bush Presidential Library emails: a second-hand account of a body recovered near Minot AFB in the mid-1960s, and Dan Wilmot's July 1947 Roswell sighting. (`evt-minot-north-dakota-1960s`, `evt-roswell-1947`)
 
-- **Records listed (files and documents about the release):** 81 (78 located, 3 verified_ocr)
+- **Records listed (files and documents about the release):** 81 (76 located, 4 verified_ocr, 1 verified)
 - **Events with files in this release (43):** `evt-roswell-1947`, `evt-washington-dc-1952-07`, `evt-langley-virginia-1952-07-27`, `evt-newport-news-virginia-1952-07-14`, `evt-samford-press-conference-1952-07-29`, `evt-virginia-beach-2014`, `evt-quantico-virginia-1952-07-10`, `evt-round-bay-maryland-1952-07-12`, `evt-southwest-of-washington-1952-07-13`, `evt-washington-dc-1952-07-18`, `evt-fairfax-virginia-1952-07-19`, `evt-baltimore-maryland-1952-07-21`, `evt-alexandria-virginia-1952-07-23`, `evt-washington-dc-1952-07-23`, `evt-washington-dc-1952-07-24`, `evt-manassas-virginia-1952-07-25`, `evt-langley-virginia-1952-07-25`, `evt-virginia-1952-07-27`, `evt-maryland-1952-07-27`, `evt-virginia-1952-07-28`, `evt-baltimore-maryland-1952-07-28`, `evt-maryland-1952-07-29`, `evt-annandale-virginia-1952-07-29`, `evt-washington-dc-1952-07-31`, `evt-washington-dc-1952-08-01` and 18 more
 - **Coverage:** `doc-aa-2026-12-11-release-9`, `doc-tnnd-2026-12-11-smoke-object`, `doc-intereng-2026-12-11-pursue-r09-1952-sightings`, `doc-komonews-2026-12-11-pentagon-new-ufo-videos`, `doc-militaryspot-2026-12-14-dow-statement-release-9`, `doc-earthsky-2026-12-16-release-9`
 - **Where sources disagree:** `cf-pursue-r09-d276-date`
