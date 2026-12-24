@@ -1,0 +1,40 @@
+id: ctx-astro-1964-05-09-chicago
+record_type: context
+layer: astronomy
+about:
+  - bluebook-1964-05-09-chicago-illinois
+site:
+  name: South-western Chicago (approximate)
+  lat: 41.8
+  lon: -87.7
+  uncertainty_mi: 8
+time_window:
+  start: 1964-05-09T23:00-05:00
+  end: 1964-05-09T23:45-05:00
+  timezone: CDT (UTC-5)
+fact: Two moon-calendar pages give the Moon as a waning crescent on 9 May 1964, with new moon on 11 May, which puts moonrise
+  in the small hours of 10 May, after the sighting; the Moon was not a light in the sky at 11:23 p.m. The witness's own letter
+  says the sky was cloudless and exceptionally clear. Planets, satellites, weather records, aurora and the eta Aquariid meteors
+  were not checked.
+values:
+  moon_phase: waning crescent
+  new_moon: '1964-05-11'
+  moon_up_at_sighting: no (inferred from phase)
+method: Read from two public moon-calendar pages; moonrise is inferred from the phase, not computed. No ephemeris was run.
+inputs:
+  - https://theskylive.com/moon-calendar?year=1964&month=05
+  - https://mooncalendar.astro-seek.com/moon-phases-calendar-may-1964
+  - Witness letter of 11 May 1964 (sky clear), doc-bb-1964-05-09-chicago-illinois-file p. 7
+data_source:
+  - name: theskylive.com moon calendar
+  - name: astro-seek.com moon phases calendar
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-23'
+  note: Calendar pages read by hand; secondary.
+limitations: Secondary calendar pages only; the Moon's rise time and every other sky body were not computed. The site is approximate
+  to the city.
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
