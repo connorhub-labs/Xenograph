@@ -23,19 +23,31 @@ source_ref:
     item: 8182 Farmington, Utah
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-nicap-1962-chronology-farmington-utah-entry
+    note: NICAP's 1962 chronology entry (credited to Berliner), a digest that adds the label Duck Hunter Case and gives the time as 3 p.m.
+    verification: verified
   note: Case file read on the page images (see the document record for which pages carry case text).
 category: aerial
 observed:
   start:
-    as_written: 2300Z 23 Oct 1962 (card GMT 23/2300Z)
-    value: '1962-10-23T23:00:00Z'
-    precision: approx_hour
-    status: known
-    origin: source_text
-    ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
-    pages: p. 1
-    verification: verified
-    note: About 5 pm local. The FBI received the report at 0336Z on 25 October and the interview was at 1400Z on 25 October.
+    as_written: 2300Z 23 Oct 1962 (card); 3 p.m. (NICAP chronology)
+    status: conflicting
+    candidates:
+    - value: '1962-10-23T23:00:00Z'
+      as_written: 2300Z 23 Oct 1962 (card GMT 23/2300Z)
+      precision: approx_hour
+      origin: source_text
+      ref: doc-bb-1962-10-23-farmington-utah-duck-hunter-case-file-8182
+      pages: p. 1
+      verification: verified
+      note: About 5 pm local, as the pilot read the file; the local-time conversion was not checked against Utah's 1962 daylight-saving rules. The FBI received the report at 0336Z on 25 October and the interview was at 1400Z on 25 October.
+    - value: 3 p.m. (date as 23 October 1962; time zone not stated)
+      as_written: 3 p.m.
+      origin: secondary
+      ref: doc-nicap-1962-chronology-farmington-utah-entry
+      pages: entry for 23 October 1962
+      verification: verified
+    note: See event conflict cf-farmington-utah-1962-time.
   duration:
     as_written: 20 seconds (card); about 20 s (report)
     value: 20 s
