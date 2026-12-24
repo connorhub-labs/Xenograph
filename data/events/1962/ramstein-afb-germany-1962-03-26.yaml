@@ -1,0 +1,205 @@
+id: evt-ramstein-afb-germany-1962-03-26
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Ramstein AFB, Germany, 26 March 1962
+category: uap
+period:
+  start: '1962-03-26'
+  end: '1962-03-26'
+  note: Date on the Blue Book record card and teletype.
+description: 'On 26 March 1962 at about 1:35 pm local time a Captain of the 36th Tactical Fighter Wing, flying at about 35,000
+  ft near Ramstein AB, Germany, reported one silver object for 5-8 seconds. It looked first like a very fast plane or small
+  delta-wing fighter, then like a Sidewinder missile, then like a dart target; it flew straight and level toward the east
+  with no visible sign of what drove it. The Blue Book card notes that a dart-type target was thought quite possible but unchecked,
+  reaches no conclusion, and lists the case as Unidentified. The sources are thin: one pilot, no radar, no contemporary press
+  found.'
+members:
+  reports:
+    - bluebook-1962-03-26-ramstein-afb-germany
+  documents:
+    - doc-bb-1962-03-26-ramstein-file-7840
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-45
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-chronology-1962-ramstein-entry
+    - doc-nicap-ramstein-1962-case-page
+    - doc-nicap-ramstein-1962-wilson-email
+    - doc-blackvault-2024-ramstein-1962-page
+    - doc-blackvault-2024-ramstein-1962-casefile-page
+    - doc-ufocasebook-bluebook-unknowns-2
+    - doc-footnote-fold3-ramstein-1962-copy
+  people:
+    - person:brad-sparks
+    - person:dan-wilson
+    - person:fran-ridge
+    - person:john-greenewald
+  analyses:
+    - ana-bluebook-1962-03-26-ramstein-afb-germany-af-evaluation
+    - ana-ramstein-1962-bluebook-card-comments
+    - ana-ramstein-1962-nicap-ridge-rating
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+  updated: '2026-12-24'
+region: Ramstein, Germany
+write_up: docs/events/ramstein-afb-germany-1962-03-26.md
+case_types:
+  - aircrew
+duration:
+  as_written: 5-8 seconds
+  approx_minutes: 0.1
+  source: bluebook-1962-03-26-ramstein-afb-germany
+witnesses_summary:
+  - role: pilot
+    note: One Captain of the 36th Tactical Fighter Wing; unnamed.
+    source: bluebook-1962-03-26-ramstein-afb-germany
+objects_summary:
+  text: One silver object, first like a fast plane or small delta-wing fighter, then a Sidewinder, then a dart target; straight
+    and level, no visible sign of what drove it.
+  source: bluebook-1962-03-26-ramstein-afb-germany
+explanation_families:
+  - id: dart_target_remark
+    label: Dart-type target thought possible (record card)
+  - id: listed_unidentified
+    label: Listed as Unidentified / insufficient data
+timeline:
+  - when: March 1962 listing (undated)
+    start: 1962-03
+    what: Blue Book's case listing records entry 18 as Unidentified.
+    sources:
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+  - when: 26 Mar 1962 (transmission time not read)
+    start: '1962-03-26'
+    what: The 36th Tactical Fighter Wing sends the teletype report AF IN 27168 in AFR 200-2 format; the unit intelligence
+      officer enters no comment.
+    sources:
+      - ref: doc-bb-1962-03-26-ramstein-file-7840
+        strength: verified_primary
+  - when: 26 Mar 1962, 1235Z (1335 local)
+    start: 1962-03-26T12:35Z
+    what: The pilot, at about 35,000 ft on 290 degrees at Mach 0.93, sees the object for 5-8 seconds.
+    records:
+      - bluebook-1962-03-26-ramstein-afb-germany
+    sources:
+      - ref: doc-bb-1962-03-26-ramstein-file-7840
+        strength: verified_primary
+  - when: '1976'
+    start: '1976'
+    what: NARA's microfilm index copy carries the Blue Book file number 7840 for the case.
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: 16 Feb 2012
+    start: '2012-02-16'
+    what: Dan Wilson tells Fran Ridge that a PDF of resized file pages is hosted on NICAP; originals from Fold3.
+    sources:
+      - ref: doc-nicap-ramstein-1962-wilson-email
+        strength: secondary_only
+  - when: 7 Aug 2024
+    start: '2024-08-07'
+    what: The Black Vault posts the 4-page file PDF with a short summary.
+    sources:
+      - ref: doc-blackvault-2024-ramstein-1962-page
+        strength: secondary_only
+conflicts:
+  - id: cf-ramstein-speed
+    record: bluebook-1962-03-26-ramstein-afb-germany
+    field: features.motion
+    description: Estimated speed of the object.
+    status: open
+    candidates:
+      - value: Mach 2 (record card)
+        refs:
+          - doc-bb-1962-03-26-ramstein-file-7840
+      - value: Mach 2 to 2.7 (teletype)
+        refs:
+          - doc-bb-1962-03-26-ramstein-file-7840
+      - value: About Mach 2.7 (NICAP Sparks entry, NICAP chronology, UFO Casebook)
+        refs:
+          - doc-nicap-ramstein-1962-case-page
+          - doc-nicap-chronology-1962-ramstein-entry
+          - doc-ufocasebook-bluebook-unknowns-2
+      - value: About Mach 2 (Black Vault summary)
+        refs:
+          - doc-blackvault-2024-ramstein-1962-page
+    next_step: '"Lean: the file itself gives a range, so later flat figures pick one of its values. Next: none; the file is
+      the only primary source."'
+  - id: cf-ramstein-shape
+    record: bluebook-1962-03-26-ramstein-afb-germany
+    field: features.shape
+    description: 'Shape wording: a sequence of three impressions in the file, one thin cylinder in some later lists.'
+    status: open
+    candidates:
+      - value: Delta-wing fighter look, then Sidewinder, then dart-target impression (file)
+        refs:
+          - doc-bb-1962-03-26-ramstein-file-7840
+      - value: Thin cylinder, one-third snout and two-thirds tail fins (Sparks; UFO Casebook)
+        refs:
+          - doc-nicap-ramstein-1962-case-page
+          - doc-ufocasebook-bluebook-unknowns-2
+    next_step: '"Lean: the cylinder wording condenses the Sidewinder impression. Next: ask whether the Sparks entry used the
+      file or a second source."'
+open_questions:
+  - id: oq-ramstein-aircraft
+    question: What plane was the pilot flying? NICAP says unknown; no type is recorded in the archive record of the file.
+  - id: oq-ramstein-dart-check
+    question: Was the dart-type target check at the reporting base ever made? The file has no follow-up.
+  - id: oq-ramstein-berliner
+    question: Who or what is "Berliner", cited by NICAP authors? The pages do not say.
+  - id: oq-ramstein-eval-date
+    question: When was the card evaluation entered? The date was not read.
+  - id: oq-ramstein-clock
+    question: Web summaries give clock positions ("8 to 5", "3 to 5") that differ from the file's one o'clock and three o'clock;
+      the file pages should be rechecked before treating this as a conflict.
+  - id: oq-ramstein-press
+    question: Did Stars and Stripes (Europe) or a Kaiserslautern or Pfalz paper report it in March 1962? None was found; no
+      APRO, FSR, skeptic or academic item was found either.
+claims_ledger:
+  - claim: One pilot saw a silver object for 5-8 seconds that looked like a fast plane, a Sidewinder, then a dart target.
+    status_as_written: Blue Book file 7840 (teletype and card)
+    refs:
+      - doc-bb-1962-03-26-ramstein-file-7840
+  - claim: A missile is ruled out; a dart-type target is quite possible but unchecked; no conclusion.
+    status_as_written: Record card comments
+    refs:
+      - doc-bb-1962-03-26-ramstein-file-7840
+  - claim: The case is Unidentified.
+    status_as_written: Blue Book listing
+    refs:
+      - doc-usaf-bb-case-listing-1959-1965
+  - claim: The object was a thin cylinder at about Mach 2.7.
+    status_as_written: Sparks (NICAP), UFO Casebook; file gives Mach 2 to 2.7
+    refs:
+      - doc-nicap-ramstein-1962-case-page
+      - doc-ufocasebook-bluebook-unknowns-2
+narrative_drift:
+  - topic: Shape
+    earliest: 'File: delta-wing look, then Sidewinder, then dart-target impression'
+    later: 'Sparks and UFO Casebook: one thin cylinder with snout and tail fins (undated)'
+    refs:
+      - doc-bb-1962-03-26-ramstein-file-7840
+      - doc-nicap-ramstein-1962-case-page
+      - doc-ufocasebook-bluebook-unknowns-2
+  - topic: Speed
+    earliest: 'File: Mach 2 (card), 2 to 2.7 (message)'
+    later: Flat Mach 2.7 in NICAP chronology, Sparks, UFO Casebook; about Mach 2 in Black Vault 2024
+    refs:
+      - doc-bb-1962-03-26-ramstein-file-7840
+      - doc-nicap-chronology-1962-ramstein-entry
+      - doc-blackvault-2024-ramstein-1962-page
+  - topic: Reason for Unidentified
+    earliest: 'File: no conclusion; dart-type target unchecked'
+    later: 'Black Vault 2024: data insufficient for a definitive evaluation'
+    refs:
+      - doc-bb-1962-03-26-ramstein-file-7840
+      - doc-blackvault-2024-ramstein-1962-page
+  - topic: Unit and plane
+    earliest: 'File: Captain of the 36th Tactical Fighter Wing'
+    later: 'Retellings: a military observer or USAF captain, aircraft unspecified'
+    refs:
+      - doc-bb-1962-03-26-ramstein-file-7840
+      - doc-nicap-ramstein-1962-case-page
+      - doc-ufocasebook-bluebook-unknowns-2
