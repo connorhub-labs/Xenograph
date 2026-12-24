@@ -3318,14 +3318,25 @@ class Site(BR.BrowsePages):
 
     def build_search_index(self):
         """Run Pagefind over the built site: writes /pagefind/ (the static full-text index the search box uses)."""
+        self.finish_search_index(self.start_search_index())
+
+    def start_search_index(self):
+        """Start Pagefind over the written pages (it runs on its own; check_site.py checks pages meanwhile).
+        Returns the process for finish_search_index()."""
         try:
             import pagefind  # noqa: F401  (pip install "pagefind[extended]")
         except ImportError:
             raise SystemExit("Pagefind is not installed: pip install -r site/requirements.txt (or build with --no-search)")
-        res = subprocess.run([sys.executable, "-m", "pagefind", "--site", self.out, "--output-subdir", "pagefind",
-                              "--quiet"], capture_output=True, text=True, encoding="utf-8", errors="replace")
-        if res.returncode != 0:
-            raise SystemExit(f"Pagefind failed:\n{res.stdout}\n{res.stderr}")
+        self.flush_writes()
+        return subprocess.Popen([sys.executable, "-m", "pagefind", "--site", self.out, "--output-subdir", "pagefind",
+                                 "--quiet"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+                                encoding="utf-8", errors="replace")
+
+    @staticmethod
+    def finish_search_index(proc):
+        out, err = proc.communicate()
+        if proc.returncode != 0:
+            raise SystemExit(f"Pagefind failed:\n{out}\n{err}")
 
 
 def _write_file(full, text):
