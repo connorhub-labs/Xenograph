@@ -60,7 +60,7 @@ No skeptic or proponent analysis was found, so there are no responses to link (`
 | ID | Field | Versions |
 |---|---|---|
 | `cf-wpb52-time` | time | about 1013 E (file); about 1:10 a.m. (Post); 10:10 p.m. (NICAP, Berliner); 2100 (Ruppelt, per a snippet, not read) |
-| `cf-wpb52-aircraft` | plane approached | SA-16 (file, NICAP); "Navy trainer" (Post) |
+| plane-type conflict (`cf-wpb52-` series) | plane approached | SA-16 (file, NICAP); "Navy trainer" (Post) |
 | `cf-wpb52-witness-count` | witnesses | 3 civilian men (card); four statements (report); observer, brother, neighbour (Post); a witness "and 2 others" (NICAP) |
 | `cf-wpb52-duration` | duration | 1 to 1.5 minutes (file); about 2 minutes (Post); 40 to 60 seconds (NICAP) |
 | `cf-wpb52-altitude` | heights | object 2,000 ft above a plane at 4,000 (observer); plane 5,000 (pilots); plane 6,000, object 20,000 or more (Post) |
