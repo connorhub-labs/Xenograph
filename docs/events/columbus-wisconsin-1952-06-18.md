@@ -1,6 +1,6 @@
 # Columbus, Wisconsin, 18 June 1952: a crescent-shaped object seen near two jets
 
-At about 9 a.m. on 18 June 1952 a civilian at Columbus, Wisconsin, reported a crescent-shaped object that stayed motionless for several seconds, moved up and north and vanished. Record: `evt-columbus-wisconsin-1952-06-18`.
+At about 9 a.m. on 18 June 1952 a civilian at Columbus, Wisconsin, reported a crescent-shaped object that stayed motionless for several seconds, moved up and north and vanished. Record: `evt-columbus-wisconsin-1952-06-18`. Narrative: [columbus-wisconsin-1952-06-18-narrative.md](columbus-wisconsin-1952-06-18-narrative.md). Source mix: official (one case file in two scans, listings, NARA index) / press none found / UFO research thin (NICAP chronology, Black Vault and Gross lists) / skeptic none found / academic none. Conflicts: `cf-columbus-date-of-information` (resolved by the primary scan) and `cf-columbus-latitude` (open).
 
 <!-- xenograph:counts evt-columbus-wisconsin-1952-06-18 -->
 | Kind | Count | Breakdown |
