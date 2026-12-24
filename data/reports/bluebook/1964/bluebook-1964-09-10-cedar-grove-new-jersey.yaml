@@ -26,15 +26,23 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: 20:09 EDT, September 10, 1964
-    value: 1964-09-10T20:09-04:00
-    precision: minute
-    status: known
-    origin: source_text
-    ref: doc-bb-1964-09-10-cedar-grove-file-9104
-    pages: p. 3
-    verification: verified
-    note: The card's time group reads 11/0009Z (last digit unclear), which would be 20:09 EDT on 10 September.
+    status: conflicting
+    candidates:
+    - value: 1964-09-10T20:09-04:00
+      as_written: 20:09 EDT, September 10, 1964
+      origin: source_text
+      ref: doc-bb-1964-09-10-cedar-grove-file-9104
+      pages: p. 3
+      verification: verified
+      note: "The witness's letter of the same day. The card's time group reads 11/0009Z (last digit unclear), which would be 20:09 EDT on 10 September."
+    - value: 1964-09-10T19:09
+      as_written: 7:09 p.m.
+      origin: secondary
+      ref: doc-nicap-1964-chronology-cedar-grove-entry
+      pages: the 10 September 1964 entry
+      verification: verified
+      note: "NICAP's 1964 chronology entry; the time zone is not given and the entry is a one-line summary credited to Berliner."
+    note: "Two times an hour apart; none is picked. The primary document is the witness's own letter."
   duration:
     as_written: 45 Seconds
     value: 45 s
@@ -73,7 +81,7 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
 details:
 - text: The witness is described in his letter as a 31-year-old man with a scientific background (chemist), some amateur astronomy
     experience and excellent eyesight; sky clear with slight haze.
