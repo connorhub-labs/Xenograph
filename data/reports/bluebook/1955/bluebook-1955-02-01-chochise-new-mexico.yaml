@@ -5,38 +5,54 @@ source_ref:
   document: doc-bb-1955-02-01-cochise-file-3414
   pages: p. 1-10
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 114, February 1955 list, entry 1
-    note: Blue Book's case listing (entry for this case), evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 122
-    item: file 3414
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 3414 Cochise, New Mexico
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  - ref: doc-nara-t1206-roll-22
-    item: file 3414
-    note: The case file is on this roll (by the file number in the 1976 roll index); read through the archive.org copy.
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 114, February 1955 list, entry 1
+      note: Blue Book's case listing (entry for this case), evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 122
+      item: file 3414
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 3414 Cochise, New Mexico
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nara-t1206-roll-22
+      item: file 3414
+      note: The case file is on this roll (by the file number in the 1976 roll index); read through the archive.org copy.
   note: 'Case file read on the page images: record card, UFOB index card and a three-page teletype, in several copies. The
     listing spells the place Chochise; the cards read Cochise.'
 category: aerial
 observed:
   start:
+    status: conflicting
     as_written: GMT 02/0255Z, 2 Feb 55, night
-    value: '1955-02-02T02:55:00Z'
     precision: minute
-    status: known
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 1, p. 9
-    verification: verified
-    note: Record card and teletype item 4. This is the evening of 1 February in New Mexico (about 1955 local on a 7-hour offset).
-      The UFOB index card gives the date as 2 February, the GMT date.
+    candidates:
+      - value: '1955-02-02T02:55:00Z'
+        as_written: GMT 02/0255Z, 2 Feb 55, night
+        origin: source_text
+        ref: doc-bb-1955-02-01-cochise-file-3414
+        pages: p. 1, p. 9
+        verification: verified
+        note: Record card and teletype item 4; 7:55 p.m. on 1 February at a 7-hour offset. The UFOB index card gives the date
+          as 2 February.
+      - value: '1955-02-01T19:55:00-07:00'
+        as_written: 7:55 p.m.
+        origin: secondary
+        ref: doc-nicap-newmexicosightings-1955-cochise
+        verification: verified_ocr
+        note: Consistent with the card. The NICAP lists cite Berliner.
+        pages: Cochise entry (1 February 1955)
+      - value: '1955-02-01T18:55:00-07:00'
+        as_written: '[6:55?]'
+        origin: secondary
+        ref: doc-nicap-chronology-1955-full-report
+        verification: verified_ocr
+        note: NICAP brackets 6:55 p.m. as a possible alternative, in its chronology and its New Mexico list.
+        pages: Cochise entry (1 February 1955)
   duration:
     as_written: 8 minutes
     value: 8 min
@@ -53,20 +69,46 @@ location:
   origin: source_text
   ref: doc-bb-1955-02-01-cochise-file-3414
   note: Teletype item 5 adds that the object was over mountains to the left of the plane's course. Observed from the air.
-    Read on p. 1, p. 5 of the case file.
+    Read on p. 1, p. 5 of the case file. NICAP's chronology places the sighting in Cochise, Arizona, "not NM as previously
+    presented" (see cf-cochise-1955-state).
 witnesses:
   count:
-    value: 3
-    status: known
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 5, p. 9
-    verification: verified
-    note: Teletype item 6 lists an instructor pilot (reliability good) and two student pilots (reliability unknown), all military;
-      the index card gives the source as a military student pilot. Names are blacked out.
+    status: conflicting
+    candidates:
+      - value: 3
+        as_written: instructor pilot and two student pilots
+        origin: source_text
+        ref: doc-bb-1955-02-01-cochise-file-3414
+        pages: p. 5, p. 9
+        verification: verified
+        note: Teletype item 6.
+      - value: 2
+        as_written: an instructor captain and an aviation cadet
+        origin: secondary
+        ref: doc-nicap-newmexicosightings-1955-cochise
+        verification: verified_ocr
+        note: Also in the NICAP chronology, the UFO Casebook list and the Gross list (all print names, not repeated here).
+        pages: Cochise entry (1 February 1955)
   kind:
-  - military
-  - pilot
+    - military
+    - pilot
+  people:
+    - ref: witness:cochise-1955-instructor-pilot
+      role: witness
+      origin: source_text
+      source: doc-bb-1955-02-01-cochise-file-3414
+    - ref: witness:cochise-1955-student-pilot-a
+      role: witness
+      origin: source_text
+      source: doc-bb-1955-02-01-cochise-file-3414
+    - ref: witness:cochise-1955-student-pilot-b
+      role: witness
+      origin: source_text
+      source: doc-bb-1955-02-01-cochise-file-3414
+    - ref: anon:cochise-1955-reporting-captain
+      role: reporting_person
+      origin: source_text
+      source: doc-bb-1955-02-01-cochise-file-3414
 features:
   object_count:
     as_written: ONE
@@ -77,56 +119,56 @@ features:
     pages: p. 5
     verification: verified
   shape:
-  - term: sphere
-    as_written: Spherical
-    detail: Size given as baseball or grapefruit (apparent, at arm's length on the index card).
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 1, p. 5
-    verification: verified
+    - term: sphere
+      as_written: Spherical
+      detail: Size given as baseball or grapefruit (apparent, at arm's length on the index card).
+      origin: source_text
+      ref: doc-bb-1955-02-01-cochise-file-3414
+      pages: p. 1, p. 5
+      verification: verified
   light:
-  - color: red
-    as_written: Red & white, Very bright
-    detail: 'Teletype: ''fireball''.'
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 1, p. 5
-    verification: verified
-  - color: white
-    as_written: Red & white, Very bright
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 1, p. 5
-    verification: verified
+    - color: red
+      as_written: Red & white, Very bright
+      detail: 'Teletype: ''fireball''.'
+      origin: source_text
+      ref: doc-bb-1955-02-01-cochise-file-3414
+      pages: p. 1, p. 5
+      verification: verified
+    - color: white
+      as_written: Red & white, Very bright
+      origin: source_text
+      ref: doc-bb-1955-02-01-cochise-file-3414
+      pages: p. 1, p. 5
+      verification: verified
   motion:
-  - term: hovering
-    as_written: Object hovered off left wing of observation a/c approx 5 min
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 1, p. 5
-    verification: verified
-  - term: ascending
-    as_written: began steady climb parallel to course of a/c
-    detail: About five degrees above the plane and about five miles north of it; climbed out of sight at a five degree angle.
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 1, p. 5, p. 7
-    verification: verified
-  - term: rapid_departure
-    as_written: at extremely high speed
-    detail: The teletype says it appeared to dim momentarily as it pulled away.
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 5
-    verification: verified
+    - term: hovering
+      as_written: Object hovered off left wing of observation a/c approx 5 min
+      origin: source_text
+      ref: doc-bb-1955-02-01-cochise-file-3414
+      pages: p. 1, p. 5
+      verification: verified
+    - term: ascending
+      as_written: began steady climb parallel to course of a/c
+      detail: About five degrees above the plane and about five miles north of it; climbed out of sight at a five degree angle.
+      origin: source_text
+      ref: doc-bb-1955-02-01-cochise-file-3414
+      pages: p. 1, p. 5, p. 7
+      verification: verified
+    - term: rapid_departure
+      as_written: at extremely high speed
+      detail: The teletype says it appeared to dim momentarily as it pulled away.
+      origin: source_text
+      ref: doc-bb-1955-02-01-cochise-file-3414
+      pages: p. 5
+      verification: verified
   sound:
-  - term: not_stated
-    as_written: UNK
-    detail: Teletype item 1h gives unknown.
-    origin: source_text
-    ref: doc-bb-1955-02-01-cochise-file-3414
-    pages: p. 5
-    verification: verified
+    - term: not_stated
+      as_written: UNK
+      detail: Teletype item 1h gives unknown.
+      origin: source_text
+      ref: doc-bb-1955-02-01-cochise-file-3414
+      pages: p. 5
+      verification: verified
   size:
     as_written: Baseball or grapefruit
     value: apparent size of a baseball or grapefruit
@@ -137,36 +179,43 @@ features:
     verification: verified
     note: The index card says the size of a baseball at arm's length.
 details:
-- text: 'Observer column: Military Air.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 114, February 1955 list, entry 1
-  verification: verified_ocr
-  as_written: Military Air
-- text: The plane was a TB-25 (serial digits partly illegible) on a ground speed of 238 mph, flying from Reese AFB, Texas;
-    the sighting was air to air visual, with no equipment other than the eye.
-  origin: source_text
-  ref: doc-bb-1955-02-01-cochise-file-3414
-  pages: p. 5
-  verification: verified
-- text: 'Weather per teletype item 7: clear, bright moonlight; Tucson and Douglas, Arizona reports clear or thin scattered.'
-  origin: source_text
-  ref: doc-bb-1955-02-01-cochise-file-3414
-  pages: p. 5
-  verification: verified
-- text: 'Conclusion boxes: the record card has the Unknown box marked and ''UNIDENTIFIED'' typed under Comments; the UFOB
-    index card comment reads that further investigation was not directed by the sending headquarters. The conclusion boxes
-    on the index card copy are hard to read.'
-  as_written: UNIDENTIFIED
-  origin: source_text
-  ref: doc-bb-1955-02-01-cochise-file-3414
-  pages: p. 1, p. 7
-  verification: verified
-- text: Teletype item 12 gives the reporting officer, a captain whose name is blacked out, with the comment 'no comment'.
-  origin: source_text
-  ref: doc-bb-1955-02-01-cochise-file-3414
-  pages: p. 6, p. 9
-  verification: verified
+  - text: 'Observer column: Military Air.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 114, February 1955 list, entry 1
+    verification: verified_ocr
+    as_written: Military Air
+  - text: The plane was a TB-25 (serial digits partly illegible) on a ground speed of 238 mph, flying from Reese AFB, Texas;
+      the sighting was air to air visual, with no equipment other than the eye.
+    origin: source_text
+    ref: doc-bb-1955-02-01-cochise-file-3414
+    pages: p. 5
+    verification: verified
+  - text: 'Weather per teletype item 7: clear, bright moonlight; Tucson and Douglas, Arizona reports clear or thin scattered.'
+    origin: source_text
+    ref: doc-bb-1955-02-01-cochise-file-3414
+    pages: p. 5
+    verification: verified
+  - text: 'Conclusion boxes: the record card has the Unknown box marked and ''UNIDENTIFIED'' typed under Comments; the UFOB
+      index card comment reads that further investigation was not directed by the sending headquarters. The conclusion boxes
+      on the index card copy are hard to read.'
+    as_written: UNIDENTIFIED
+    origin: source_text
+    ref: doc-bb-1955-02-01-cochise-file-3414
+    pages: p. 1, p. 7
+    verification: verified
+  - text: Teletype item 12 gives the reporting officer, a captain whose name is blacked out, with the comment 'no comment'.
+    origin: source_text
+    ref: doc-bb-1955-02-01-cochise-file-3414
+    pages: p. 6, p. 9
+    verification: verified
+  - text: NICAP's chronology (crediting Sparks, Berliner and NARCAP among others) says Blue Book's record cards for the 1
+      January 1955 Cochise case carry the wrong date, time and place and that the incident belongs on 1 February; the file
+      for 1 January (file 3382) describes a different object and time (see cf-cochise-1955-same-incident).
+    origin: secondary
+    ref: doc-nicap-chronology-1955-full-report
+    verification: verified_ocr
+    pages: 1 January 1955 entry
 summary: On the evening of 1 February 1955 (0255Z on the 2nd) three military pilots in a TB-25 type plane on Airway Green
   5, about 20 miles east of Cochise, New Mexico, saw one spherical red and white very bright object, of apparent size of a
   baseball or grapefruit, hover off the left wing for about five minutes, then climb at about five degrees parallel to the
