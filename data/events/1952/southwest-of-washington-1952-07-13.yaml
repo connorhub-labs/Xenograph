@@ -1,23 +1,186 @@
 id: evt-southwest-of-washington-1952-07-13
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Southwest of Washington, D.C., 13 July 1952 (National Airlines Flight 611 crew)
 category: uap
 period:
   start: '1952-07-13'
+  end: '1952-07-13'
 region: About 60 miles southwest of Washington, D.C.
-description: 'An Air Intelligence Information Report records that the crew of National Airlines Flight 611, a DC-4 flying
-  from Jacksonville to Washington at about 11,000 ft, saw a round bluish-white light west of the plane at about 3:00 a.m.
-  that came up to their altitude and kept pace about two miles off the left wing, then left upward when the captain turned
-  on the plane''s lights; the crew put its departure at 1,000 mph. Not compiled: known only from the PURSUE catalog description;
-  the file has not been read here, and no press, UFO-research or skeptic account has been looked for.'
+description: On 13 July 1952 the crew of National Airlines Flight 611, a DC-4 flying from Jacksonville to Washington at about
+  11,000 ft, reported a round bluish-white light west of the plane, about 60 miles south-west of Washington. Per the catalog
+  description of the Air Intelligence Information Report, the light came up to the plane's altitude, kept pace within about
+  two miles of the left wing, and left upward and away when the captain turned on the exterior lights; the crew put its departure
+  at 1,000 mph and the preparing officer rated the information's reliability as excellent on the crew's occupation. A forum
+  compilation gives the time as about 4:00 a.m. rather than the catalog's 3:00. Ruppelt (1956) places the report in the run-up
+  to the Washington nights. The primary file was not read here, no contemporary press was found, and the Blue Book entry 'SW
+  Washington, D. C.' (evaluated Astro (METEOR), index only) may or may not be this flight. Sources are thin.
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d223
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d223
+members:
+  reports:
+    - rpt-1952-07-13-national-611-pursue
+    - bluebook-1952-07-13-sw-washington-d-c
+  documents:
+    - doc-pursue-dow-uap-d223
+    - doc-uapdiscovery-2025-07-13-flight-611-post
+    - doc-project1947-1952-d-chronology-page
+    - doc-ruppelt-1956-report-on-ufos
+    - doc-hynek-1977-hynek-ufo-report
+    - doc-sparks-blue-book-unknowns-catalogue
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+  analyses:
+    - ana-bluebook-1952-07-13-sw-washington-d-c-af-evaluation
+  people:
+    - group:national-airlines-611-crew
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+write_up: docs/events/southwest-of-washington-1952-07-13.md
+case_types:
+  - aircrew
+  - lights
+  - government_release
+duration:
+  as_written: not stated in the catalog description
+  source: rpt-1952-07-13-national-611-pursue
+witnesses_summary:
+  - role: pilot
+    note: The flight crew of a National Airlines DC-4; none named in the catalog description.
+    source: rpt-1952-07-13-national-611-pursue
+objects_summary:
+  text: One round, bluish-white light that came up to the plane's altitude, paced it off the left wing, then left upward.
+  source: rpt-1952-07-13-national-611-pursue
+timeline:
+  - when: 13 Jul 1952 (listing gives the day only)
+    start: '1952-07-13'
+    what: Blue Book's case listing carries an entry "SW Washington, D. C." for 13 July 1952 (file 1435, evaluation Astro (METEOR),
+      cards missing); whether it is this flight is not established.
+    records:
+      - bluebook-1952-07-13-sw-washington-d-c
+      - ana-bluebook-1952-07-13-sw-washington-d-c-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 13 Jul 1952, about 03:00 (catalog) or about 04:00 (forum post)
+    start: 1952-07-13T03:00
+    what: The crew of Flight 611 reports a round bluish-white light west of the plane, 60 miles south-west of Washington;
+      it paces the plane off the left wing and leaves upward after the exterior lights are turned on.
+    records:
+      - rpt-1952-07-13-national-611-pursue
+    sources:
+      - ref: doc-pursue-dow-uap-d223
+        strength: located
+      - ref: doc-uapdiscovery-2025-07-13-flight-611-post
+        strength: secondary_only
+  - when: '1956'
+    start: '1956'
+    what: Ruppelt, in his Washington chapter, lists a 13 July airline report of a light rising to the crew's altitude 60 miles
+      south-west of Washington and climbing away when the pilot switched on his landing lights, as part of the build-up to
+      the Washington nights.
+    records: []
+    sources:
+      - ref: doc-ruppelt-1956-report-on-ufos
+        strength: verified_primary
+  - when: 13 Jul 2025
+    start: '2025-07-13'
+    what: A forum compilation post retells the case with a 4:00 a.m. time and a named captain.
+    records: []
+    sources:
+      - ref: doc-uapdiscovery-2025-07-13-flight-611-post
+        strength: secondary_only
+  - when: 11 Dec 2026
+    start: '2026-12-11'
+    what: The Department of War's PURSUE release 9 publishes the Air Intelligence Information Report (DOW-UAP-D223).
+    records: []
+    sources:
+      - ref: doc-pursue-dow-uap-d223
+        strength: located
+conflicts:
+  - id: cf-swwdc-start-time
+    record: rpt-1952-07-13-national-611-pursue
+    field: observed.start
+    description: The catalog description of the Air Intelligence Information Report gives about 03:00 local time; a 2025 forum
+      compilation gives about 4:00 a.m. No source states a time zone, so none is assumed to explain the hour.
+    status: open
+    candidates:
+      - refs:
+          - doc-pursue-dow-uap-d223
+        value: approximately 03:00 local time (catalog description)
+      - refs:
+          - doc-uapdiscovery-2025-07-13-flight-611-post
+        value: about 4:00 a.m. (forum post, second-hand)
+    related_analyses: []
+    next_step: '"Lean: none. Next: read the PDF (DOW-UAP-D223) for the time and its basis; check Project 1947 and NICAP chronologies."'
+open_questions:
+  - id: oq-swwdc-pdf
+    question: What does the Air Intelligence Information Report itself say (time, preparing unit and date, crew names or redactions,
+      the reasoning behind the reliability rating)?
+    records:
+      - rpt-1952-07-13-national-611-pursue
+    next_sources:
+      - doc-pursue-dow-uap-d223
+  - id: oq-swwdc-bb-1435
+    question: Is Blue Book file 1435, "SW Washington, D. C." (Astro (METEOR), cards missing, observer a private individual),
+      this flight, or a different report? The separate index entry bluebook-1952-07-13-washington-d-c (observers "Multiple",
+      no file number) is also undetermined.
+    records:
+      - bluebook-1952-07-13-sw-washington-d-c
+      - ana-bluebook-1952-07-13-sw-washington-d-c-af-evaluation
+    next_sources:
+      - doc-nara-1976-t1206-roll-1-index
+      - doc-nara-t1206-roll-11
+  - id: oq-swwdc-lit
+    question: Do Hynek, The Hynek UFO Report (pp. 90-91) and Sparks, Blue Book Unknowns Catalogue (case 676) describe this
+      flight, and with what time and detail?
+    records:
+      - rpt-1952-07-13-national-611-pursue
+    next_sources:
+      - doc-hynek-1977-hynek-ufo-report
+      - doc-sparks-blue-book-unknowns-catalogue
+  - id: oq-swwdc-press
+    question: Did contemporary newspapers (Washington, Jacksonville, wire services) report the sighting on 13-14 July 1952?
+    records:
+      - rpt-1952-07-13-national-611-pursue
+    next_sources:
+      - doc-project1947-1952-d-chronology-page
+claims_ledger:
+  - claim: The crew of National Airlines Flight 611 reported a round bluish-white light that paced the plane and left upward.
+    independent_sources: Air Intelligence Information Report (catalog description); Ruppelt (1956, shorter); forum compilation
+      (second-hand)
+    refs:
+      - doc-pursue-dow-uap-d223
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-uapdiscovery-2025-07-13-flight-611-post
+    status_as_written: Reported by the crew; the preparing officer rated the information's reliability "excellent" on the
+      crew's occupation and probable experience (catalog wording). No source read gives an explanation of this report.
+  - claim: The light left at about 1,000 mph.
+    independent_sources: Crew estimate in the catalog description; repeated in the forum post
+    refs:
+      - doc-pursue-dow-uap-d223
+      - doc-uapdiscovery-2025-07-13-flight-611-post
+    status_as_written: A crew estimate, as stated in the catalog description.
+narrative_drift:
+  - topic: Time
+    earliest: Approximately 03:00 local time (catalog description of the 1952 report)
+    later: About 4:00 a.m. (forum post, 2025)
+    refs:
+      - doc-pursue-dow-uap-d223
+      - doc-uapdiscovery-2025-07-13-flight-611-post
+  - topic: Departure
+    earliest: Departed upward and away after the captain turned on the exterior lights (catalog)
+    later: Light rose when the pilot switched on his landing lights (Ruppelt, 1956); "takes off vertically" at about 1,000
+      mph once all lights were on (forum headline, 2025)
+    refs:
+      - doc-pursue-dow-uap-d223
+      - doc-ruppelt-1956-report-on-ufos
+      - doc-uapdiscovery-2025-07-13-flight-611-post
+  - topic: Crew named
+    earliest: Crew not named in the catalog description
+    later: Captain named in the forum post
+    refs:
+      - doc-pursue-dow-uap-d223
+      - doc-uapdiscovery-2025-07-13-flight-611-post
