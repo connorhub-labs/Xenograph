@@ -12,13 +12,38 @@ off and pushes nothing.
 | `plan` | contents: read, actions: read | Lists `build/*` branches not yet in `main`; applies the hold list, `RELEASE_SINCE`, the quiet period and the protected-path rule; drops a branch whose tip is inside another candidate; checks the cadence; splits the ready branches into groups. |
 | `base` | contents: read | `tidy --check` and `validate.py` on `main`. No release if `main` itself fails. |
 | `precheck` (matrix) | contents: read | For each branch of its group: `main` + that branch, generated-block conflicts through `resolve_generated.py`, `tidy`, `validate.py --changed-since main`. |
-| `combine` | contents: read | Merges every clean branch onto `main` in order of their last commit, runs `tidy` (its changes are one commit), writes the release notes, then **one** full `validate.py` and **one** `check_site.py`. Only if that fails does it split the set (`relcore.bisect`) to find the branches that break it. Uploads `release.bundle` and the report. |
+| `combine` | contents: read | Round 0: merges every clean branch onto `main` in order of their last commit, runs `tidy` (its changes are one commit), writes the release notes and the release commit, then **one** full `validate.py` and, only if that passes, **one** `check_site.py`. If that fails, maps the failure lines to branches (blame, below) and queues round 1. |
+| `round1`, `round2` (matrix) | contents: read | One candidate per job, all at once (up to `RELEASE_BISECT_JOBS`, default 10): `main` + an ordered subset, tidy, notes, release commit, full validate, full site check. A passing candidate uploads its bundle. |
+| `decide1` | contents: read | Records round 1 and queues round 2, or settles the choice. git and the standard library only. |
+| `finalize` | contents: read | Takes the largest set that passed and uploads **that candidate's own bundle** (the tree that passed the full checks, nothing rebuilt), the report and the set-aside list. |
 | `push` | contents: write | Checks the bundle with git (descends from the planned `main`, no protected path changed, `main` has not moved) and pushes it, not forced. If `main` moved, nothing is pushed and the run starts again from the new `main`. |
 | `after` | actions: write | Dispatches `validate.yml`, `pages.yml` and `release.yml` on the new `main` (a push made with `GITHUB_TOKEN` starts no workflow on its own), and a new auto-release run if branches are still waiting. |
 
 The checks always run with `main`'s checker code: a branch that changes `.github/`, `validate/`, `build/`, `site/` or
 `tools/` is never merged automatically, and before any check runs `release.py` confirms those folders match `main`.
 A branch that changes `VERSION`, `README.md` or `RELEASE_NOTES.md` is set aside too: the release writes those.
+
+## When the combined set fails: blame, then at most two rounds
+
+1. **Blame** (`relcore.blame`). Every `ERROR` / `FAIL` line is mapped to the branches that changed what it names:
+   the file (validate prints data paths relative to `data/`), a record ID in the text (a branch that changes a
+   shared record breaks records it never touched, and the validator names the shared record in each line), a page
+   slug or file-safe ID (site pages), or a write-up's stem (`docs/**/<stem>.md`). It is *clean* when every line names
+   a branch and at most 6 branches, fewer than all, are named.
+2. **Round 1**, all at once: with clean blame, the rest without the suspects, the rest with all suspects but one,
+   and the rest with one suspect; in the slots left (at least 3), prefixes of the merge order spread evenly, so a
+   wrong blame costs no extra round.
+3. **Round 2** (only if round 1 did not settle it), all at once: on top of the largest set that passed, the
+   prefixes that pin the first bad branch, everything but one candidate branch (each), then shorter tails and pairs.
+4. **Final choice** (`relcore.decide`): the largest set that passed is released as it was checked. A branch is set
+   aside only with evidence (a set that passed, the same set plus that branch failed): `fails_in_combination` (or
+   `validate_failed` without pre-checks) when validate failed, `check_site_failed` when the site check did. Every
+   other branch waits for the next run (`more` starts it at once), so good branches never wait on a bad one longer
+   than one run. A test whose subset no longer merges counts as not run.
+
+Every line of the log is a test finishing (`[HH:MM:SS] test r1-3 (37 branches): FAIL (validate) in 95 s ...`), and
+the run summary gets one line per round as soon as it is decided. With one bad branch among 40, the simulation in
+`tests/test_relcore.py` always releases the other 39 within two rounds.
 
 ## Settings (repository variables)
 
@@ -57,10 +82,13 @@ with the `origin/build/*` refs. Nothing is pushed: the result is a commit on `re
 ```
 python .github/release/release.py plan --repo CLONE --out plan.json --mode dry [--branches "a b c"] [--base SHA]
 python .github/release/release.py precheck --repo CLONE --plan plan.json --group 0 --out pre0.json   # optional
-python .github/release/release.py combine --repo CLONE --plan plan.json [--prechecks pre0.json] --out-dir out
+python .github/release/release.py combine --repo CLONE --plan plan.json [--prechecks pre0.json] --out-dir out [--bisect-jobs N]
 ```
 
-Run the scripts from a checkout of `main`, against a different clone: `combine` resets and cleans the clone.
+Run the scripts from a checkout of `main`, against a different clone: `combine` resets and cleans the clone. A local
+`combine` runs the search rounds itself, one test after another, and stops a round as soon as it is settled. The
+workflow's split (`combine --stage round0`, then `test --state S --test-id ID`, `decide`, `finalize`) can be run by
+hand the same way (`tests/test_release_git.py` does).
 
 ## One releaser at a time
 

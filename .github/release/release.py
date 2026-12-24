@@ -614,6 +614,8 @@ def cmd_combine(a):
     else:
         state["final"] = {"release": [], "rejected": {}, "deferred": []}
     write_json(os.path.join(out, "state.json"), state)
+    if state["tests"]:
+        write_json(os.path.join(out, "r0-0.json"), state["tests"][0])
     if a.stage == "round0":
         gh_output(next="true" if state["pending"] else "false", matrix=matrix_of(state))
         return 0

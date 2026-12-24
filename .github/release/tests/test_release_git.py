@@ -221,6 +221,41 @@ class ReleaseFlow(unittest.TestCase):
         self.assertEqual(p.returncode, 1)
         self.assertTrue(p.stdout.startswith("refuse:"), p.stdout)
 
+    def test_flow_staged_two_rounds(self):
+        """The workflow's path on the same branches: nothing maps (the pair message names no file), so round 1 tests
+        prefixes, round 2 settles pairB and site, and finalize picks the passing candidate of round 2."""
+        out = os.path.join(self.out, "staged")
+        os.makedirs(out)
+        plan = os.path.join(out, "plan.json")
+        self.rel("plan", "--repo", self.work, "--out", plan, "--mode", "dry", "--fetch", "--now", "2026-12-23T22:00:00Z")
+        pres = []
+        for i in range(len(load(plan)["groups"])):
+            pres.append(os.path.join(out, f"pre{i}.json"))
+            self.rel("precheck", "--repo", self.work, "--plan", plan, "--group", str(i), "--out", pres[-1])
+        states, res = os.path.join(out, "states"), os.path.join(out, "res")
+        os.makedirs(states)
+        self.rel("combine", "--repo", self.work, "--plan", plan, "--prechecks", *pres, "--out-dir", res, "--trailer", "",
+                 "--stage", "round0")
+        shutil.copy(os.path.join(res, "state.json"), os.path.join(states, "state-r0.json"))
+        for rnd in (1, 2):
+            st = load(os.path.join(states, f"state-r{rnd - 1}.json"))
+            self.assertTrue(st["pending"], f"round {rnd} has tests")
+            for t in st["pending"]:
+                self.rel("test", "--repo", self.work, "--state", os.path.join(states, f"state-r{rnd - 1}.json"),
+                         "--test-id", t["id"], "--out-dir", res)
+            if rnd == 1:
+                self.rel("decide", "--repo", self.work, "--state", os.path.join(states, "state-r0.json"), "--results",
+                         res, "--out-dir", states, "--name", "state-r1.json")
+        fin = os.path.join(out, "fin")
+        self.rel("finalize", "--repo", self.work, "--plan", plan, "--states", states, "--results", res, "--out-dir", fin)
+        r = load(os.path.join(fin, "result.json"))
+        self.assertEqual([m["name"] for m in r["merged"]], ["good1", "pairA", "good2", "good3", "edit1"])
+        self.assertEqual({a["name"]: a["code"] for a in r["aside"]},
+                         {"checker": "protected_paths", "bad": "validate_failed", "stale": "merge_conflict",
+                          "pairB": "fails_in_combination", "site": "check_site_failed"})
+        self.assertEqual((r["rounds"], r["chosen_test"][:3]), (2, "r2-"))
+        self.assertTrue(os.path.exists(os.path.join(fin, "release.bundle")))
+
     def test_previous_aside_not_retried(self):
         prev = os.path.join(self.out, "prev.json")
         tip = git(self.work, "rev-parse", "refs/remotes/origin/build/bad") or git(self.seed, "rev-parse", "b-bad")
