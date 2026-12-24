@@ -44,13 +44,20 @@ location:
     from the first point of pickup. Page 1, 3 of the case file.
 witnesses:
   count:
-    value: 1
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1950-03-27-motobu-okinawa-case-file
-    pages: p. 3
-    verification: verified
-    note: The radar operator, a corporal of a gun battalion; the observation is described as ground-visual and ground-radar.
+    candidates:
+      - value: 1
+        origin: source_text
+        ref: doc-bb-1950-03-27-motobu-okinawa-case-file
+        pages: p. 3
+        verification: verified
+        note: The radar operator, a corporal of a gun battalion; the observation is described as ground-visual and ground-radar.
+      - value: 2
+        origin: secondary
+        ref: doc-nicap-radcat-1950-03-27-okinawa
+        verification: verified
+        note: The NICAP entry says sighted visually by two witnesses.
   kind:
   - military
 features:
