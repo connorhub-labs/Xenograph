@@ -1,0 +1,193 @@
+id: evt-tierra-amarilla-new-mexico-1952-10-17
+record_type: event
+event_kind: encounter
+title: Fast white streak seen by one observer near Tierra Amarilla, New Mexico, 17 October 1952
+category: uap
+record_status: complete
+description: "At about 2300 MST on 17 October 1952 one observer walking north in open country near Tierra Amarilla, New Mexico, looking at the stars, saw an object cross more than the normal field of view and vanish suddenly; the questionnaire gives about 3-4 seconds, no sound and no change in direction, size, colour or brightness, and a handwritten remark likens it to a vapor trail. The Blue Book case listing marks it Unidentified. Berliner's list of Blue Book unknowns, repeated by NICAP, gives one military witness, a white streamer moving in an arc at an estimated 3,000 mph for 20 seconds. The two accounts differ on duration and detail. The sources are thin: one questionnaire, one listing line and two Berliner-derived summaries; no press, skeptic or meteor record was found. Taos (17 October, 2115 MST) and Killeen (17 October) are separate cases in the Blue Book numbering."
+period:
+  start: '1952-10-17'
+  end: '1952-10-17'
+  note: The sighting. The timeline runs through the Blue Book file and listing, Berliner's 1974 reading, the NICAP chronology and a 2015 list.
+region: 'New Mexico: near Tierra Amarilla, Rio Arriba County'
+write_up: docs/events/tierra-amarilla-new-mexico-1952.md
+case_types:
+  - lights
+duration:
+  as_written: about 3 to 4 seconds (questionnaire); 20 seconds (Berliner list)
+  source: bluebook-1952-10-17-tierra-amarilla-new-mexico
+  note: The two figures differ; nothing is picked.
+witnesses_summary:
+  - role: unknown
+    count: 1
+    note: One observer; the questionnaire leaves the job blank, the Berliner list says a military person.
+    source: bluebook-1952-10-17-tierra-amarilla-new-mexico
+objects_summary:
+  text: One fast streak, described as a white streamer in an arc (Berliner) or crossing more than the normal field of view like a vapor trail (questionnaire), that vanished suddenly.
+  source: bluebook-1952-10-17-tierra-amarilla-new-mexico
+explanation_families:
+  - id: unidentified_in_file
+    label: Listed as unidentified or unknown
+members:
+  reports:
+    - bluebook-1952-10-17-tierra-amarilla-new-mexico
+  documents:
+    - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-16
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+    - doc-nicap-1952-chronology-tierra-amarilla-entry
+  people:
+    - anon:tierra-amarilla-1952-10-17-observer
+    - person:don-berliner
+  analyses:
+    - ana-bluebook-1952-10-17-tierra-amarilla-new-mexico-af-evaluation
+    - ana-berliner-nicap-tierra-amarilla-unidentified-streamer
+timeline:
+  - when: Undated
+    start: '1952'
+    what: Blue Book's case listing carries the case as Unidentified (October 1952 list, entry 6); the reasoning is not in the listing.
+    records:
+      - ana-bluebook-1952-10-17-tierra-amarilla-new-mexico-af-evaluation
+      - doc-usaf-bb-case-listing-1947-1958
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: Undated
+    start: '1952'
+    what: The NICAP 1952 chronology repeats the Berliner entry for BBU 2173 and adds in brackets that the witness was at a USAF radar site.
+    records:
+      - doc-nicap-1952-chronology-tierra-amarilla-entry
+    sources:
+      - ref: doc-nicap-1952-chronology-tierra-amarilla-entry
+        strength: secondary_only
+  - when: 17 Oct 1952, about 2300 MST
+    start: 1952-10-17T23:00-07:00
+    what: One observer outdoors near Tierra Amarilla sees an object cross the sky and vanish; the Berliner list also gives 11 p.m.
+    records:
+      - bluebook-1952-10-17-tierra-amarilla-new-mexico
+      - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    sources:
+      - ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+        strength: verified_primary
+      - ref: doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+        strength: secondary_only
+  - when: 18 Oct 1952, 0600Z
+    start: 1952-10-18T06:00Z
+    what: A handwritten Greenwich time on the questionnaire, which fits 2300 MST on 17 October.
+    records:
+      - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+    sources:
+      - ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+        strength: verified_primary
+  - when: Jan 1974
+    start: 1974-01
+    what: Berliner reads the original Blue Book files at Maxwell AFB (his own account in his list's introduction); the list later gives this case as BBU 2173 with 20 seconds and 3,000 mph.
+    records:
+      - doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+      - ana-berliner-nicap-tierra-amarilla-unidentified-streamer
+    sources:
+      - ref: doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+        strength: secondary_only
+  - when: '2015'
+    start: '2015'
+    what: Patrick Gross's list of Blue Book unknowns includes file 2173 Tierra Amarilla, with no description.
+    records:
+      - doc-patrickgross-2015-bluebook-unknowns-list
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+conflicts:
+  - id: cf-tierra-amarilla-duration
+    record: bluebook-1952-10-17-tierra-amarilla-new-mexico
+    field: observed.duration
+    description: How long the object was seen.
+    status: open
+    candidates:
+      - value: about 3 to 4 seconds
+        refs:
+          - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+        note: Questionnaire (n2), handwriting partly legible.
+      - value: 20 seconds
+        refs:
+          - doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+          - doc-nicap-1952-chronology-tierra-amarilla-entry
+        note: Berliner list and the NICAP chronology entry derived from it.
+    next_step: "Lean: none; the Berliner figure may come from a record card not found among the frames read, or from another observer. Next: locate the record card."
+  - id: cf-tierra-amarilla-description
+    record: bluebook-1952-10-17-tierra-amarilla-new-mexico
+    field: features.motion
+    description: How the object and its path are described.
+    status: open
+    candidates:
+      - value: crossed more than the normal field of view and vanished suddenly; a handwritten remark likens it to a vapor trail; first thought a missile
+        refs:
+          - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+      - value: one white streamer moving in an arc at an estimated 3,000 mph
+        refs:
+          - doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+          - doc-nicap-1952-chronology-tierra-amarilla-entry
+    related_analyses:
+      - ana-berliner-nicap-tierra-amarilla-unidentified-streamer
+    next_step: "Lean: none; the speed and the arc are not in the questionnaire as read. Next: locate the record card."
+open_questions:
+  - id: oq-tierra-amarilla-source-of-figures
+    question: Which page of the Blue Book file gives the 20 seconds, the 3,000 mph and the military witness that Berliner lists? The record card was not found among the frames read.
+    records:
+      - bluebook-1952-10-17-tierra-amarilla-new-mexico
+    next_sources:
+      - doc-nara-t1206-roll-16
+  - id: oq-tierra-amarilla-observer-place
+    question: Was the observer at a radar site, as NICAP's bracket says, or walking in open country checking guards at a gate, as the partly legible questionnaire reads? The job line is blank.
+    records:
+      - bluebook-1952-10-17-tierra-amarilla-new-mexico
+    next_sources:
+      - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  - id: oq-tierra-amarilla-meteor-record
+    question: Was a bright meteor or fireball recorded in New Mexico at 0600Z on 18 October 1952, for example by the University of New Mexico Institute of Meteorites? None was located.
+    records:
+      - bluebook-1952-10-17-tierra-amarilla-new-mexico
+    next_sources: []
+  - id: oq-tierra-amarilla-press
+    question: Did newspapers of 18-20 October 1952 (Albuquerque, Santa Fe, the Chama valley weekly) report anything? Archives were not searched.
+    records:
+      - bluebook-1952-10-17-tierra-amarilla-new-mexico
+    next_sources: []
+claims_ledger:
+  - claim: The object was a missile.
+    status_as_written: The observer wrote that this was his first thought and that he had never seen the like; no official statement on it was found.
+    refs:
+      - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+  - claim: The case is a Blue Book unknown.
+    status_as_written: The case listing says UNIDENTIFIED; Berliner and Gross list it among the unknowns.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+      - doc-patrickgross-2015-bluebook-unknowns-list
+narrative_drift:
+  - topic: Duration
+    earliest: About 3 to 4 seconds (questionnaire, Oct 1952)
+    later: 20 seconds (Berliner list, from a January 1974 reading; NICAP chronology, undated)
+    refs:
+      - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+      - doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+      - doc-nicap-1952-chronology-tierra-amarilla-entry
+  - topic: Shape and path
+    earliest: Crossed more than the normal field of view and vanished; likened to a vapor trail (questionnaire, Oct 1952)
+    later: A white streamer in an arc at an estimated 3,000 mph (Berliner list; NICAP chronology)
+    refs:
+      - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+      - doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+      - doc-nicap-1952-chronology-tierra-amarilla-entry
+  - topic: Observer
+    earliest: No job given; walking in open country (questionnaire, Oct 1952)
+    later: A military person (Berliner list); a witness at a USAF radar site (NICAP bracket)
+    refs:
+      - doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+      - doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+      - doc-nicap-1952-chronology-tierra-amarilla-entry
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
