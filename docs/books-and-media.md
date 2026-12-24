@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 106 | 75 | 43 | 123 | 350 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 148 | 129 | 53 | 201 | **539** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -262,6 +262,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *In the Devil's Snare: The Salem Witchcraft Crisis of 1692* (`doc-norton-2002-in-the-devils-snare`) | Mary Beth Norton | 2002 | Pointer only | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *Out of the Shadows: UFOs, the Establishment and the Official Cover-Up* (`doc-clarke-roberts-2002-out-of-the-shadows`) | David Clarke and Andy Roberts | 2002 | Pointer only | [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
 | *UFOs and the National Security State: Chronology of a Cover-up, 1941-1973* (`doc-dolan-2002-ufos-national-security-state`) | Richard M. Dolan | 2002 | Not located | [Alien technology and reverse engineering](topics/alien-technology.md); [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md); The Air Force knows more about UFOs than it tells the public (`clm-air-force-withholding-ufo-facts`) |  |
+| *UFOs: A History, 1952 August, Supplemental Notes (Loren E. Gross, 2002), Lake Charles entry* (`doc-gross-1952-aug-supplemental-notes`) | Loren E. Gross | 2002 | Pages or parts checked | [Lake Charles AFB, Louisiana, 9 August 1952: airman sees a disc-like object hover about two seconds](events/lake-charles-afb-1952.md) |  |
 | *Firestorm: Dr. James E. McDonald's Fight for UFO Science* (`doc-druffel-2003-firestorm`) | Ann Druffel | 2003 | Known second-hand | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Mango Country: a journey beyond the brochures of tropical Queensland* (`doc-vantiggelen-2003-mango-country`) | John van Tiggelen | 2003 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *Lynne D. Kitei, The Phoenix Lights: A Skeptic's Discovery That We Are Not Alone (2004)* (`doc-kitei-2004-phoenix-lights-book`) | Lynne D. Kitei | 2004 | Pointer only | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md); [Air National Guard flare drop near the third anniversary, Arizona](events/phoenix-flare-reenactment-2000-03.md); [Amber lights south of Phoenix seen from Paradise Valley, 2001-2006](events/phoenix-kitei-sightings-2001-2006.md); [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md); [Red lights over north Phoenix (Deer Valley), 21 April 2008](events/phoenix-lights-2008-04.md); [Amber lights south of Phoenix during Michigan ANG flare training, 12-14 January 1998](events/phoenix-lights-january-1998.md); [Amber lights south of Phoenix, 22 January - 10 March 1997](events/phoenix-lights-january-march-1997.md); [Boomerang of lights before the Sierra Estrella, date not given](events/phoenix-nurse-boomerang-lights-undated.md); [Daytime video of amber balls from Rainbow Valley, Arizona, 12 April 1997](events/rainbow-valley-daytime-lights-1997-04-12.md); [St. Petersburg, Russia, lights, 19 February 1997](events/st-petersburg-russia-1997-02-19.md); [Tinley Park, Illinois, lights, 2004-2006](events/tinley-park-2004-2006.md) |  |

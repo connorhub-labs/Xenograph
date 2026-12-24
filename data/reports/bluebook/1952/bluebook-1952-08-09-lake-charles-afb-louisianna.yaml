@@ -5,55 +5,82 @@ source_ref:
   document: doc-bb-1952-08-09-lake-charles-afb-file-1869
   pages: scans n0-n15
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 74
-    item: file 1869
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-14
-    item: file 1869
-    note: Case file on this microfilm roll (catalog unit "Lake Charles, AFB, La., August 1952", 16 frames from 0218), read
-      through the archive.org copy of the same pages.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1870 Lake Charles AFB, Louisiana
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 74
+      item: file 1869
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in
+        NARA's margin by a model; not cross-checked, may be off by one entry.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-14
+      item: file 1869
+      note: Case file on this microfilm roll (catalog unit "Lake Charles, AFB, La., August 1952", 16 frames from 0218), read
+        through the archive.org copy of the same pages.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 1870 Lake Charles AFB, Louisiana
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
   note: Case pages read on the page images (card, questionnaire, Form 112, statement, analyst sheet); teletype pages not fully
     legible.
 category: aerial
 observed:
   start:
-    as_written: 09/1050 CST (local); 09/1650Z; about 1050 hours 9 August 1952
-    value: 1952-08-09T10:50-06:00
-    precision: approx_quarter_hour
-    status: known
+    as_written: 09/1050 CST (card); 0150 (typed statement, as read); 1:50 a.m. (press release as quoted by Gross); 1:45 a.m.
+      (NICAP, from questionnaire)
+    status: conflicting
     origin: source_text
     ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-    pages: scans n0, n9
+    pages: scans n0, n9, n10
+    candidates:
+      - value: 1952-08-09T10:50-06:00
+        as_written: 09/1050 CST (local); about 1050 hours
+        origin: source_text
+        ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+        pages: scans n0, n9
+        verification: verified
+        note: Record card and Form 112 (10:50 a.m.; 1650Z).
+      - value: 1952-08-09T01:50-06:00
+        as_written: '0150'
+        origin: source_text
+        ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+        pages: scan n10
+        verification: verified
+        note: Typed observer statement, as far as it can be read.
+      - value: 1952-08-09T01:50-06:00
+        as_written: 1:50 a.m. Aug. 9
+        origin: secondary
+        ref: doc-gross-1952-aug-supplemental-notes
+        pages: printed p. 63
+        verification: verified
+        note: Gross quoting a base press release printed in the Monroe World, 29 Aug 1952 (not read).
+      - value: 1952-08-09T01:45-06:00
+        as_written: 1:45 a.m.
+        origin: secondary
+        ref: doc-nicap-520809-lakecharles
+        verification: verified
+        note: NICAP Wilson entry, said by Fran Ridge to follow the observer questionnaire; the questionnaire time was too
+          faint to read here.
+    note: Sources disagree between about 10:50 a.m. and about 1:45-1:50 a.m.; nothing is picked. See cf-lake-charles-afb-1952-time.
     verification: verified
-    note: The card local time reads 1050 CST with some faint digits; Form 112 says about 1050 hours. The typed observer statement
-      reads "0150" as far as it can be made out; the questionnaire time is faint and could not be read.
   duration:
     as_written: 5 - 6 minutes (card); one minute (questionnaire)
     status: conflicting
     origin: source_text
     ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
     candidates:
-    - value: 5-6 min
-      as_written: 5 - 6 minutes
-      origin: source_text
-      ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-      pages: scan n0
-      verification: verified
-      note: Record card.
-    - value: 1 min
-      as_written: One (1) minute
-      origin: source_text
-      ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-      pages: scan n2
-      verification: verified
-      note: Observer questionnaire, question 12; read at reduced size.
+      - value: 5-6 min
+        as_written: 5 - 6 minutes
+        origin: source_text
+        ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+        pages: scan n0
+        verification: verified
+        note: Record card.
+      - value: 1 min
+        as_written: One (1) minute
+        origin: source_text
+        ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+        pages: scan n2
+        verification: verified
+        note: Observer questionnaire, question 12; read at reduced size.
     note: The statement itself says the object hovered about two seconds over the base.
     verification: verified
     pages: scans n0, n2
@@ -75,7 +102,7 @@ witnesses:
     note: A 19-year-old male airman, a clerk assigned to the adjutant section of the 806th Air Base Group (name blacked).
       A captain signed as witness to the written statement; he is not recorded as an observer.
   kind:
-  - military
+    - military
 features:
   object_count:
     as_written: '1'
@@ -86,44 +113,44 @@ features:
     pages: scans n0, n9
     verification: verified
   shape:
-  - term: sphere
-    as_written: spherical, disk-like
-    detail: No particular aerodynamic features; the card says "Spherical, disc-like object".
-    origin: source_text
-    ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-    pages: scans n0, n9
-    verification: verified
+    - term: sphere
+      as_written: spherical, disk-like
+      detail: No particular aerodynamic features; the card says "Spherical, disc-like object".
+      origin: source_text
+      ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+      pages: scans n0, n9
+      verification: verified
   light:
-  - color: orange_yellow
-    as_written: Reddish yellow
-    detail: 'Questionnaire: gave off a light, reddish yellow.'
-    origin: source_text
-    ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-    pages: scans n2, n5 (read at reduced size)
-    verification: verified
+    - color: orange_yellow
+      as_written: Reddish yellow
+      detail: 'Questionnaire: gave off a light, reddish yellow.'
+      origin: source_text
+      ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+      pages: scans n2, n5 (read at reduced size)
+      verification: verified
   motion:
-  - term: fast_steady
-    as_written: terrific speed
-    detail: Moved several hundred miles per hour faster than any known jet in the observer's words as put in Form 112; the
-      observer says he does not know the speed.
-    origin: source_text
-    ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-    pages: scans n7, n9, n10
-    verification: verified
-  - term: hovering
-    as_written: stopped and hovered for approximately two seconds
-    detail: Moving north to south until over the base, then it stopped, hovered, and moved due west.
-    origin: source_text
-    ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-    pages: scans n9, n10
-    verification: verified
+    - term: fast_steady
+      as_written: terrific speed
+      detail: Moved several hundred miles per hour faster than any known jet in the observer's words as put in Form 112; the
+        observer says he does not know the speed.
+      origin: source_text
+      ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+      pages: scans n7, n9, n10
+      verification: verified
+    - term: hovering
+      as_written: stopped and hovered for approximately two seconds
+      detail: Moving north to south until over the base, then it stopped, hovered, and moved due west.
+      origin: source_text
+      ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+      pages: scans n9, n10
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: no sound
-    origin: source_text
-    ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-    pages: scans n9, n10
-    verification: verified
+    - term: none_reported
+      as_written: no sound
+      origin: source_text
+      ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+      pages: scans n9, n10
+      verification: verified
   size:
     as_written: approximately 12 inches in diameter as seen from a distance of 3000 feet
     value: apparent size about 12 in at 3,000 ft
@@ -145,33 +172,33 @@ features:
     verification: verified
     note: The statement says it seemed to be below the clouds.
 details:
-- text: 'Form 112 (report IR-106-52, 806th Air Division, 11 August 1952, evaluation line C-3) gives the observer''s position
-    as facing east with the object going north to south until over the base, then due west, about 3,000 ft away; it records
-    no interception, no physical evidence and no air traffic in the area. Weather: slightly cloudy, very little wind.'
-  origin: source_text
-  ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-  pages: scan n9
-  verification: verified
-- text: 'The questionnaire answers (read at reduced size): walking to work; certain of direction; scattered clouds, slight
-    breeze; the observer had no idea what it was and thought it could have been caused by the weather.'
-  origin: source_text
-  ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-  pages: scans n1-n7
-  verification: verified
-- text: The record card marks Unknown and adds "No local a/c". The ATIC analyst sheet (Test Form 334, dated 13 Aug 52) rates
-    the source fair and the report poor, marks balloons released in the area, and marks the final evaluation Unknown with
-    the handwritten comment (as read) "Poor report to read - could be condensed. Maneuvers negate possibility of a balloon.
-    Unknown."
-  as_written: Unknown
-  origin: source_text
-  ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
-  pages: scans n0, n13, n14
-  verification: verified
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 65, August 1952 list, entry 19
-  verification: verified_ocr
+  - text: 'Form 112 (report IR-106-52, 806th Air Division, 11 August 1952, evaluation line C-3) gives the observer''s position
+      as facing east with the object going north to south until over the base, then due west, about 3,000 ft away; it records
+      no interception, no physical evidence and no air traffic in the area. Weather: slightly cloudy, very little wind.'
+    origin: source_text
+    ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+    pages: scan n9
+    verification: verified
+  - text: 'The questionnaire answers (read at reduced size): walking to work; certain of direction; scattered clouds, slight
+      breeze; the observer had no idea what it was and thought it could have been caused by the weather.'
+    origin: source_text
+    ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+    pages: scans n1-n7
+    verification: verified
+  - text: The record card marks Unknown and adds "No local a/c". The ATIC analyst sheet (Test Form 334, dated 13 Aug 52) rates
+      the source fair and the report poor, marks balloons released in the area, and marks the final evaluation Unknown with
+      the handwritten comment (as read) "Poor report to read - could be condensed. Maneuvers negate possibility of a balloon.
+      Unknown."
+    as_written: Unknown
+    origin: source_text
+    ref: doc-bb-1952-08-09-lake-charles-afb-file-1869
+    pages: scans n0, n13, n14
+    verification: verified
+  - text: 'Observer column: a named private observer.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 65, August 1952 list, entry 19
+    verification: verified_ocr
 summary: At about 10:50 a.m. on 9 August 1952 an airman standing on a road at Lake Charles Air Force Base, Louisiana, saw
   one spherical, disc-like object, about 12 inches across as seen from 3,000 ft, moving north to south below scattered cloud
   at an estimated 5,000 ft until over the base, where it stopped for about two seconds before leaving due west at high speed,
@@ -185,4 +212,4 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-23'
