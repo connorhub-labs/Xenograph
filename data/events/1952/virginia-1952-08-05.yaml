@@ -1,29 +1,273 @@
 id: evt-virginia-1952-08-05
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Virginia, 5 August 1952 (Manassas and Norfolk reports)
+record_status: complete
+title: Manassas and Norfolk, Virginia, 5 August 1952
 category: uap
+region: Near Manassas and Norfolk, Virginia
 period:
   start: '1952-08-05'
-region: Near Manassas and Norfolk, Virginia
-description: 'Three files grouped here by date and state only. Two (a Flying Object Report message, DOW-UAP-D229, and a Blue
-  Book case file, DOW-UAP-D253) record several observers near Manassas who at about 9:40 p.m. saw very bright oval lights
-  south of Washington dim as they moved south, return brighter and recede north. A Blue Book file (DOW-UAP-D254) records a
-  Ground Observer Corps member near Norfolk who at about 10:30 p.m. saw several objects move fast north to south on a downward
-  path and, when questioned, allowed they might be lights on clouds or tracer fire. The same evening''s Washington report
-  is evt-washington-dc-1952-08-05. Not compiled: known only from the PURSUE catalog descriptions; the files have not been
-  read here, and no press, UFO-research or skeptic account has been looked for.'
+  end: '1952-08-05'
+  note: Manassas about 21:40 EDT; Norfolk about 22:30 local (time basis in conflict, see cf-virginia-norfolk-time).
+description: Two separate observations from the evening of 5 August 1952, known from Air Force teletypes and ATIC record cards
+  released in 2026. About 9:40 p.m. a civilian man and others near Manassas watched a very bright oval light south of the
+  Washington area dim as it moved south, return brighter seconds later and recede north; the card concludes "Possibly Aircraft".
+  About 10:30 p.m. a Ground Observer Corps member near Norfolk saw several objects move fast north to south on a 45-degree
+  downward path for about five minutes and thought they might be lights on clouds or tracers; the card concludes "Insufficient
+  Data for Evaluation". The files are thin, no press, UFO-research or skeptic account of either was found, and the same evening's
+  Washington report is evt-washington-dc-1952-08-05.
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d229
-- doc-pursue-dow-uap-d253
-- doc-pursue-dow-uap-d254
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d229
   - doc-pursue-dow-uap-d253
   - doc-pursue-dow-uap-d254
+write_up: docs/events/virginia-1952-08-05.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 'Norfolk: about five minutes; Manassas: not stated'
+  approx_minutes: 5
+  source: doc-pursue-dow-uap-d254
+  note: Norfolk only; the Manassas duration is not stated in either file.
+witnesses_summary:
+  - role: civilian
+    count: 3
+    note: 'Manassas: a man and others in company (number not stated, so at least two); Norfolk: one Ground Observer Corps
+      member. Total is a lower bound.'
+    source: rpt-1952-08-05-manassas-group-oval-lights
+objects_summary:
+  text: 'Manassas: one or more very bright oval lights that dimmed moving south, returned brighter and receded north. Norfolk:
+    several objects moving fast north to south on a downward path.'
+  source: rpt-1952-08-05-manassas-group-oval-lights
+explanation_families:
+  - id: plane_in_area
+    label: Plane or planes in the area (record card, Manassas)
+  - id: lights_on_clouds_or_tracers
+    label: Lights on clouds or tracers (the Norfolk observer)
+  - id: not_identified
+    label: Insufficient data (record card, Norfolk)
+members:
+  reports:
+    - rpt-1952-08-05-manassas-group-oval-lights
+    - rpt-1952-08-05-norfolk-goc-objects
+    - bluebook-1952-08-05-manassas-virginia
+    - bluebook-1952-08-05-manassas-virginia-2
+    - bluebook-1952-08-05-norfolk-virginia
+  documents:
+    - doc-pursue-dow-uap-d229
+    - doc-pursue-dow-uap-d253
+    - doc-pursue-dow-uap-d254
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nicap-ufoe-section-11-chronology-1952-aug-5
+    - doc-gross-1952-aug-ufos-a-history-index
+    - doc-evening-star-1952-08-06-lead
+    - doc-washington-post-1952-08-06-lead
+    - doc-virginian-pilot-1952-08-06-lead
+  people:
+    - witness:manassas-1952-08-05-source
+    - group:manassas-1952-08-05-companions
+    - witness:norfolk-1952-08-05-goc-observer
+    - person:r-l-carey-usaf-major
+  analyses:
+    - ana-atic-1952-08-05-manassas-record-card-plane-in-area
+    - ana-gocobserver-1952-08-05-norfolk-lights-on-clouds-or-tracers
+    - ana-atic-1952-08-05-norfolk-record-card-insufficient-data
+    - ana-bluebook-1952-08-05-manassas-virginia-af-evaluation
+    - ana-bluebook-1952-08-05-manassas-virginia-2-af-evaluation
+    - ana-bluebook-1952-08-05-norfolk-virginia-af-evaluation
+timeline:
+  - when: 5 August 1952, about 21:40 EDT
+    start: 1952-08-05T21:40-04:00
+    what: Observers near Manassas watch a very bright oval light dim moving south, return brighter and recede north.
+    records:
+      - rpt-1952-08-05-manassas-group-oval-lights
+    sources:
+      - ref: doc-pursue-dow-uap-d253
+        strength: verified_primary
+  - when: 5 August 1952, about 22:30 local (03:30Z 6 August by the teletype)
+    start: 1952-08-05T22:30
+    what: A Ground Observer Corps member near Norfolk sees several objects move fast from north to south on a downward path
+      for about five minutes.
+    records:
+      - rpt-1952-08-05-norfolk-goc-objects
+    sources:
+      - ref: doc-pursue-dow-uap-d254
+        strength: verified_primary
+  - when: 6 August 1952, 07:39Z
+    start: 1952-08-06T07:39Z
+    what: HQ USAF sends the Manassas Flying Object Report teletype (AFOIN 203 55164) to ATIC and ADC; the Army copy is stamped
+      6 Aug 52.
+    records:
+      - rpt-1952-08-05-manassas-group-oval-lights
+    sources:
+      - ref: doc-pursue-dow-uap-d253
+        strength: verified_primary
+      - ref: doc-pursue-dow-uap-d229
+        strength: verified_primary
+  - when: 6 August 1952, 17:00Z header; 22:10Z filing
+    start: 1952-08-06T17:00Z
+    what: The 771st squadron at Fort Custis sends the Norfolk message to HQ USAF, ATIC, ADC and others.
+    records:
+      - rpt-1952-08-05-norfolk-goc-objects
+    sources:
+      - ref: doc-pursue-dow-uap-d254
+        strength: verified_primary
+  - when: 7 August 1952
+    start: '1952-08-07'
+    what: The Norfolk message copy carries the stamp "1952 AUG 7".
+    sources:
+      - ref: doc-pursue-dow-uap-d254
+        strength: verified_primary
+  - when: After 26 September 1952
+    start: '1952-09-26'
+    what: Both record cards are made on a form marked as revised 26 Sep 52, so after that date; the cards are undated.
+    records:
+      - ana-atic-1952-08-05-manassas-record-card-plane-in-area
+      - ana-atic-1952-08-05-norfolk-record-card-insufficient-data
+    sources:
+      - ref: doc-pursue-dow-uap-d253
+        strength: computed
+      - ref: doc-pursue-dow-uap-d254
+        strength: computed
+  - when: 11 December 2026
+    start: '2026-12-11'
+    what: The files are released in PURSUE release 9.
+    sources:
+      - ref: doc-pursue-dow-uap-d253
+        strength: verified_primary
+conflicts:
+  - id: cf-virginia-norfolk-time
+    record: rpt-1952-08-05-norfolk-goc-objects
+    field: observed.start
+    description: The Norfolk card gives 22:30 local ("EST") with GMT 03:30Z of 5 or 6 August; in August Eastern Daylight Time
+      applied, so 03:30Z is 23:30 EDT and 22:30 EDT is 02:30Z. The teletype gives about 0330Z 6 August.
+    status: open
+    candidates:
+      - value: 22:30 local (card)
+        refs:
+          - doc-pursue-dow-uap-d254
+      - value: 03:30Z 6 August (teletype and card GMT entry)
+        refs:
+          - doc-pursue-dow-uap-d254
+    related_analyses:
+      - ana-atic-1952-08-05-norfolk-record-card-insufficient-data
+    next_step: '"Lean: keep the source wording and pick nothing. Next: Norfolk press of 6 August 1952 and any Ground Observer
+      Corps log."'
+  - id: cf-virginia-manassas-count
+    record: rpt-1952-08-05-manassas-group-oval-lights
+    field: features.object_count
+    description: 'How many objects: the card says 1 and the D253 copy of the message says "object"; the D229 copy reads as
+      the plural "objects" in a poor text copy.'
+    status: open
+    candidates:
+      - value: one object
+        refs:
+          - doc-pursue-dow-uap-d253
+      - value: objects (plural)
+        refs:
+          - doc-pursue-dow-uap-d229
+    related_analyses:
+      - ana-atic-1952-08-05-manassas-record-card-plane-in-area
+    next_step: '"Lean: singular, as on the card; the D229 reading is from a poor copy. Next: re-read the D229 page image."'
+  - id: cf-virginia-manassas-wording
+    record: rpt-1952-08-05-manassas-group-oval-lights
+    field: analyses
+    description: The ATIC card concludes "Possibly Aircraft"; the Blue Book case listing gives "Aircraft" for both Manassas
+      entries.
+    status: open
+    candidates:
+      - value: '"Possibly Aircraft" (card)'
+        refs:
+          - doc-pursue-dow-uap-d253
+      - value: '"Aircraft" (listing)'
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+    related_analyses:
+      - ana-atic-1952-08-05-manassas-record-card-plane-in-area
+      - ana-bluebook-1952-08-05-manassas-virginia-af-evaluation
+      - ana-bluebook-1952-08-05-manassas-virginia-2-af-evaluation
+    next_step: '"Lean: record both as separate attributed evaluations. Next: NARA T1206 rolls for files 1828 and 1838."'
+open_questions:
+  - id: oq-virginia-listing-entry
+    question: Which Blue Book listing entry (file 1828 or 1838, both marked missing in the listing) matches the PURSUE Manassas
+      file, and why does one entry name an observer and the other not?
+    records:
+      - bluebook-1952-08-05-manassas-virginia
+      - bluebook-1952-08-05-manassas-virginia-2
+      - rpt-1952-08-05-manassas-group-oval-lights
+    next_sources:
+      - doc-nara-t1206-roll-13
+      - doc-nara-t1206-roll-14
+  - id: oq-virginia-norfolk-box
+    question: Is "Insufficient Data" the only conclusion box marked on the Norfolk card, or do the other dark marks record
+      a second choice?
+    records:
+      - ana-atic-1952-08-05-norfolk-record-card-insufficient-data
+  - id: oq-virginia-norfolk-time
+    question: On what time basis were 22:30 and 03:30Z written, and which is the observation time?
+    records:
+      - rpt-1952-08-05-norfolk-goc-objects
+  - id: oq-virginia-press
+    question: Did the Evening Star, Washington Post, Virginian-Pilot or Daily Press carry either report? None was found.
+    records:
+      - doc-evening-star-1952-08-06-lead
+      - doc-washington-post-1952-08-06-lead
+      - doc-virginian-pilot-1952-08-06-lead
+  - id: oq-virginia-gross
+    question: Is the "Manassas, Md." entry at p. 23 of the Gross August 1952 volume this report, and does a repost giving
+      9:46 p.m. for Manassas rest on another source?
+    records:
+      - doc-gross-1952-aug-ufos-a-history-index
+  - id: oq-virginia-washington
+    question: Is the same-evening Washington report (about 22:05) or any Andrews radar report related? No source reviewed
+      says so.
+    records:
+      - rpt-1952-08-05-manassas-group-oval-lights
+  - id: oq-virginia-handnote
+    question: What does the handwritten note beside the Manassas time ("2140 / 4 / 2540? / 0140 Z") record?
+    records:
+      - rpt-1952-08-05-manassas-group-oval-lights
+claims_ledger:
+  - claim: Observers near Manassas saw a very bright oval light dim, return brighter and recede
+    status_as_written: Stated in the HQ USAF Flying Object Report message and the ATIC card.
+    refs:
+      - doc-pursue-dow-uap-d253
+      - doc-pursue-dow-uap-d229
+  - claim: The Manassas light was a plane or planes
+    status_as_written: '"Possibly Aircraft" on the card, "Aircraft" in the listing; the file gives no identification.'
+    refs:
+      - doc-pursue-dow-uap-d253
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: The Norfolk objects were lights on clouds or tracers
+    status_as_written: The observer's tentative opinion on questioning, relayed in the message.
+    refs:
+      - doc-pursue-dow-uap-d254
+  - claim: The Norfolk report cannot be evaluated
+    status_as_written: '"Insufficient Data for Evaluation" on the card and in the listing.'
+    refs:
+      - doc-pursue-dow-uap-d254
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: Number of Manassas objects
+    earliest: One object on the card; "object" in one copy of the message.
+    later: '"Objects" in the other message copy (same teletype, different copy).'
+    refs:
+      - doc-pursue-dow-uap-d253
+      - doc-pursue-dow-uap-d229
+  - topic: Manassas evaluation
+    earliest: '"Possibly Aircraft" on the ATIC card (made after Sep 1952).'
+    later: '"Aircraft" in the Blue Book listing.'
+    refs:
+      - doc-pursue-dow-uap-d253
+      - doc-usaf-bb-case-listing-1947-1958
+  - topic: Later retellings
+    earliest: No retelling found in the NICAP chronology; the Gross index lists a "Manassas, Md." entry (text unread).
+    later: None found.
+    refs:
+      - doc-nicap-ufoe-section-11-chronology-1952-aug-5
+      - doc-gross-1952-aug-ufos-a-history-index
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
