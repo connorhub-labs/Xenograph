@@ -1,10 +1,11 @@
-# v0.204.0
+# v0.205.0
 
-4 build branches merged. New write-ups: 3.
+5 build branches merged. No new worked events.
 
-- **`e-media-n04`.** Record files: 20 added, 0 changed. Commits: Add Blue Book record-card pictures for 19 April-May 1952 events (batch n04).
-- **`e-media-n07`.** Record files: 13 added, 0 changed. Commits: Media batch n07: 13 pictures for 12 events of July 1952 (Blue Book covers and cards, PURSUE release 9 pages).
-- **`e-relfix1224s`.** New write-up: Northwest Baltimore, Maryland, 28 July 1952 (17 lights) (`evt-baltimore-maryland-1952-07-28`): 1 report, 2 documents, 2 people, 1 analysis, 0 conflicts (0 open), 6 open questions. New write-up: Virginia, 11 August 1952: Hampton, Hopewell and Fort Myer reports (`evt-virginia-1952-08-11`): 6 reports, 12 documents, 6 people, 4 analyses, 4 conflicts (4 open), 8 open questions. New write-up: Southeast Washington, D.C., 6 August 1952 (two disc-shaped objects, morning) (`evt-washington-dc-1952-08-06`): 1 report, 2 documents, 3 people, 1 analysis, 1 conflict (1 open), 4 open questions. Record files: 25 added, 4 changed. Commits: Expand Baltimore 28 July 1952 stub: report, analysis, NICAP entry, people; Write-ups for Northwest Baltimore, 28 July 1952 (17 lights); Virginia, 11 August 1952: records for Hampton, Hopewell and Fort Myer reports (event in progress); Washington DC 6 Aug 1952: compile event from the Blue Book file, add report, analysis, people, NICAP entry; Virginia, 11 August 1952: write-ups, event complete; Washington DC 6 Aug 1952: write-up and narrative; Tidy and fix after merging Baltimore, Virginia and Washington (Aug 1952) builds; Fix first time candidate in Hopewell 1952 report to a dated value. From the branch's release note: Adds three 1952 events: Baltimore, Maryland (28 July), Washington, D.C. (6 August) and Virginia (11 August).
-- **`e-media-n08`.** Record files: 10 added, 0 changed. Commits: Media batch n08: Los Alamos Blue Book card and released July 1952 Air Force pages (10 pictures).
+- **`e-media-n10`.** Record files: 13 added, 0 changed. Commits: Add 13 Project Blue Book record-card pictures for batch n10 (Aug-Sep 1952 events).
+- **`e-media-n09`.** Record files: 18 added, 0 changed. Commits: Media batch n09: 18 picture records for 15 events of July-August 1952.
+- **`e-media-n11`.** Record files: 20 added, 0 changed. Commits: Add 20 Project Blue Book record-card pictures for 1952 September-October events (batch n11).
+- **`e-media-n13`.** Record files: 17 added, 0 changed. Commits: Add Blue Book summary-form pictures for 17 events of media batch n13.
+- **`e-media-n12`.** Record files: 15 added, 0 changed. Commits: Media batch n12: 15 pictures for Nov 1952 to Feb 1953 events (13 Blue Book cards, Sherman NARA report page, Opheim NICAP map link).
 
 These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
