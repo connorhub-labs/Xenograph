@@ -10,7 +10,7 @@ At 1401 local time on Monday 3 November 1958, in daylight, a military observer a
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 10 | 4 secondary_only, 3 located, 2 verified_ocr, 1 verified |
+| Documents | 10 | 4 secondary_only, 2 verified, 2 verified_ocr, 2 located |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

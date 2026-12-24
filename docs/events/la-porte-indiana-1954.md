@@ -10,7 +10,7 @@ The report says what was reported; the card's reasoning and the observer's reply
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 10 | 4 located, 3 verified_ocr, 2 verified, 1 secondary_only |
+| Documents | 10 | 3 verified, 3 verified_ocr, 3 located, 1 secondary_only |
 | People | 4 | 2 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

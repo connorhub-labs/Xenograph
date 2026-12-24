@@ -12,7 +12,7 @@ Reports say what was reported. The Air Force's Unidentified entry (`ana-bluebook
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 4 located, 2 verified, 2 verified_ocr, 1 secondary_only |
+| Documents | 9 | 3 verified, 3 located, 2 verified_ocr, 1 secondary_only |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |

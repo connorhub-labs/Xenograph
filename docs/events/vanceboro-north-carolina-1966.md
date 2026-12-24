@@ -12,7 +12,7 @@ In the early hours of 25 July 1966 a 22-year-old college student driving on the 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 10 | 4 located, 2 verified_ocr, 2 secondary_only, 1 verified, 1 known_unlocated |
+| Documents | 10 | 3 located, 2 verified, 2 verified_ocr, 2 secondary_only, 1 known_unlocated |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 2 | 1 different authors |
 | Links | 0 |  |
