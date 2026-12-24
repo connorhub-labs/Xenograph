@@ -47,7 +47,7 @@ Four attributed interpretations, none ranked:
 - `ana-bluebook-1952-06-21-kelly-afb-texas-af-evaluation`: the case listing's Unidentified.
 - `ana-bluebook-1952-06-21-kelly-afb-texas-record-card-unknown`: the record card's ticked unknown box.
 - `ana-3510th-ftw-1952-06-21-kelly-afb-preparing-officer-comment`: the report's comments (sincere observer, no known cause, no physical evidence, slight resemblance to the earlier San Antonio-area report).
-- `ana-nicap-2026-kelly-afb-1952-06-21-sparks-catalogue`: NICAP's catalogue entry, Preliminary rating 5, category Sightings from Aircraft.
+- `ana-nicap-2026-kelly-afb-1952-06-21-sparks-catalogue`: NICAP's catalogue entry, Preliminary rating 5, category "Sightings from Aircraft".
 
 No skeptic analysis was found, and no reasoning behind the Blue Book evaluation was read.
 
