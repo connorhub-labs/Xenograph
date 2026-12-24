@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 136 | 364 |
+| [Books](#books) | 1 | 2 | 106 | 75 | 44 | 137 | 365 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 148 | 129 | 54 | 214 | **553** |
+| **All** | 2 | 6 | 148 | 129 | 54 | 215 | **554** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -353,7 +353,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Brad Sparks, The Blue Book Unknowns, Case 23 (Emmett, Idaho)* (`doc-sparks-blue-book-unknowns-case-23`) | Brad Sparks | n.d. | Not located | [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md) |  |
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
 | *Coral and Jim Lorenzen, Flying Saucers: The Startling Evidence, pp. 180-182 (Red Bluff)* (`doc-lorenzen-flying-saucers-red-bluff`) | Coral and Jim Lorenzen | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
-| *Don Berliner, "Project Bluebook UFO Unknowns" (list of unexplained Blue Book cases)* (`doc-berliner-bluebook-ufo-unknowns`) | Don Berliner | n.d. | Not located | [Bright round object seen by five airmen at Kimpo Air Base, Korea, 18-19 September 1954](events/kimpo-ab-korea-1954-09-18.md) |  |
+| *Don Berliner, "Project Bluebook UFO Unknowns" (list of unexplained Blue Book cases)* (`doc-berliner-bluebook-ufo-unknowns`) | Don Berliner | n.d. | Not located | [Bright round object seen by five airmen at Kimpo Air Base, Korea, 18-19 September 1954](events/kimpo-ab-korea-1954-09-18.md); [Minneapolis, Minnesota, 1 June 1954 (aircrew, first seen 400 nautical miles south)](events/minneapolis-minnesota-1954-06-01.md) |  |
 | *Don Berliner, UFOs: The Blue Book Unknowns (compilation of Blue Book unexplained cases)* (`doc-berliner-ufos-the-blue-book-unknowns`) | Don Berliner | n.d. | Not located | [Gaylesville, Alabama, 26 August 1966: four orange-yellow lights over a car on Highway 35](events/gaylesville-alabama-1966.md) |  |
 | *Flying Saucers From Beyond the Earth: A UFO Researcher's Odyssey* (`doc-lore-flying-saucers-from-beyond-the-earth`) | Gordon Lore | n.d. | Known second-hand | [South Hill, Virginia, 21 April 1967](events/south-hill-virginia-1967.md) |  |
 | *G. K. Kolchin, NLO: fakty i dokumenty (Russian text, section on March 1990)* (`doc-kolchin-nlo-fakty-i-dokumenty`) | G. K. Kolchin | n.d. | Not located | [Pereslavl-Zalessky region air-defence reports, 21 March 1990](events/pereslavl-zalessky-1990-03-21.md) |  |
@@ -362,6 +362,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *History of the United States (passage on Cotton Mather and a case of witchcraft in his parish)* (`doc-bancroft-history-united-states-mather-rule`)<br>Section of History of the United States (Bancroft) | George Bancroft | n.d. | Pages or parts checked | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *Intercept - But Don't Shoot (Intercettateli senza sparare)* (`doc-vesco-intercept-but-dont-shoot`) | Renato Vesco | n.d. | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
 | *James Paton, The Book of Ghosts, UFOs and the Unexplained (book; Guam F-86D account)* (`doc-paton-book-of-ghosts-ufos-unexplained`) | James Paton | n.d. | Not located | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md) |  |
+| *Jay Rath, The M-Files: True Reports of Minnesota's Unexplained Phenomena (book)* (`doc-rath-m-files-minnesota-unexplained`) | Jay Rath | n.d. | Not located | [Minneapolis, Minnesota, 1 June 1954 (aircrew, first seen 400 nautical miles south)](events/minneapolis-minnesota-1954-06-01.md) |  |
 | *Jerome Clark, encyclopedia entry on the George AFB sightings of 1952 (3rd ed. p. 376; 4th ed. p. 420, as cited)* (`doc-clark-ufo-encyclopedia-george-afb-1952`) | Jerome Clark | n.d. | Not located | [Five white discs seen by Air Force personnel at and near George AFB, California, 1 May 1952](events/george-afb-california-1952-05-01.md) |  |
 | *Journées d'études (CNES/GEPAN), 24-25 juin: résumés et textes des intervenants* (`doc-gepan-1985-06-journees-etudes`) | CNES, GEPAN (foreword by J.-J. Velasco) | n.d. | Pages or parts checked | [Air France flight 3532: crew sighting and radar track near Paris, 28 January 1994](events/air-france-3532-1994-01-28.md); [Rocket-stage re-entry seen across France, 5 November 1990](events/france-reentry-1990.md); [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *Loren E. Gross, UFOs: A History, 1960 July-December, pp. 42-55, 72-76* (`doc-gross-1960-jul-dec-red-bluff`) | Loren E. Gross | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
