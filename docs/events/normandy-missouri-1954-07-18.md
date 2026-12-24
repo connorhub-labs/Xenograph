@@ -55,7 +55,7 @@ Three ledger entries (the sighting, the reflection suggestion, the unidentified 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 7 | 3 verified_ocr, 2 located, 1 verified, 1 secondary_only |
+| Documents | 7 | 3 verified_ocr, 2 verified, 1 located, 1 secondary_only |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
