@@ -268,22 +268,131 @@ def cmd_plan(a):
 
 
 # ---------------------------------------------------------------- precheck
+DOCS = "data/documents"
+
+
+def _id_rx(rid):
+    return re.compile(r"(?<![A-Za-z0-9-])" + re.escape(rid) + r"(?![A-Za-z0-9-])")
+
+
+def _blob(repo, rev, path):
+    """The file's text at rev, or None when it is not there (or is not text)."""
+    p = subprocess.run(["git", "-C", repo, "cat-file", "blob", f"{rev}:{path}"], capture_output=True)
+    if p.returncode:
+        return None
+    try:
+        return p.stdout.decode("utf-8")
+    except UnicodeDecodeError:
+        return None
+
+
+def _write_add(repo, path, text):
+    full = os.path.join(repo, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8", newline="") as fh:
+        fh.write(text)
+    git(repo, "add", "--", path)
+
+
+def split_documents(repo, name):
+    """During a merge: a document record this branch adds under an ID that HEAD already has (another build described
+    the same page or list, often filed under another year). Both records are kept, because each says what its own
+    event read there: the branch's one gets the ID <id>-<branch>. Returns {old id: new id}, or None when that name
+    is taken too. An identical record is simply not added twice (old id: old id). Only data/documents: a person or
+    an organization with the same ID is the same person, and needs judgement."""
+    tip = ref_of(name)
+    base = git(repo, "merge-base", "HEAD", tip).split()[0]
+    added = git(repo, "diff", "--name-only", "--no-renames", "--diff-filter=A", base, tip, "--", DOCS).split("\n")
+    have = {os.path.basename(f): f for f in git(repo, "ls-tree", "-r", "--name-only", "HEAD", "--", DOCS).split("\n") if f}
+    suffix = re.sub(r"[^a-z0-9]+", "-", re.sub(r"^[ep]-", "", name.lower())).strip("-")
+    out = {}
+    for f in added:
+        if not f.endswith(".yaml") or os.path.basename(f) not in have:
+            continue
+        there = have[os.path.basename(f)]
+        rid = os.path.basename(f)[:-5]
+        theirs, ours = _blob(repo, tip, f), _blob(repo, "HEAD", there)
+        if theirs is None or ours is None:
+            return None
+        same = theirs == ours
+        if same and there == f:
+            continue
+        new = rid if same else f"{rid}-{suffix}"
+        if not same and new + ".yaml" in have:
+            return None
+        if there == f:
+            git(repo, "checkout", "-q", "HEAD", "--", f)          # both added this path: HEAD keeps it
+        else:
+            git(repo, "rm", "-q", "-f", "--", f)
+        if not same:
+            _write_add(repo, f"{os.path.dirname(f)}/{new}.yaml", _id_rx(rid).sub(new, theirs))
+        out[rid] = new
+        log(f"    same document ID as {there}: " + ("identical, kept once" if same else f"kept both, this one as {new}"))
+    return out
+
+
+def repoint_documents(repo, name, renamed):
+    """After split_documents: this branch's own mentions of a renamed document follow it; HEAD's mentions stay.
+    False when a line cannot be told apart (the branch and HEAD both added the same line)."""
+    renamed = {a: b for a, b in renamed.items() if a != b}
+    if not renamed:
+        return True
+    tip = ref_of(name)
+    base = git(repo, "merge-base", "HEAD", tip).split()[0]
+    files = git(repo, "diff", "--name-only", "--no-renames", "--diff-filter=AM", base, tip).split("\n")
+    for f in files:
+        if not f or not os.path.exists(os.path.join(repo, f)):
+            continue
+        if f.startswith(DOCS + "/") and os.path.basename(f)[:-5] in renamed:
+            continue                                             # HEAD's record of that ID, kept as it is
+        theirs = _blob(repo, tip, f)
+        if theirs is None or not any(r in theirs for r in renamed):
+            continue
+        old = set((_blob(repo, base, f) or "").splitlines())
+        head = set((_blob(repo, "HEAD", f) or "").splitlines())
+        mine = set(theirs.splitlines()) - old
+        with open(os.path.join(repo, f), encoding="utf-8", newline="") as fh:
+            lines = fh.read().splitlines(keepends=True)
+        out = []
+        for line in lines:
+            bare = line.rstrip("\r\n")
+            for rid, new in renamed.items():
+                if bare in mine and rid in line and _id_rx(rid).search(line):
+                    if bare in head:
+                        log(f"    {f}: both sides mention {rid} in the same words")
+                        return False
+                    line = _id_rx(rid).sub(new, line)
+            out.append(line)
+        if out != lines:
+            _write_add(repo, f, "".join(out))
+    return True
+
+
 def merge_one(repo, name, check_in_resolver):
-    """git merge --no-ff --no-commit, then the resolver. Returns (True, files) or (False, conflicted files)."""
+    """git merge --no-ff --no-commit, documents added twice under one ID split (split_documents), then the
+    resolver. Returns (True, files) or (False, conflicted files)."""
     p = git(repo, "merge", "--no-ff", "--no-commit", ref_of(name), check=False)
     if "Automatic merge failed" not in (p.stdout + p.stderr) and p.returncode not in (0, 1):
         return False, [f"merge failed: {(p.stderr or p.stdout).strip()[:300]}"]
-    files = [f for f in git(repo, "diff", "--name-only", "--diff-filter=U").split("\n") if f]
-    if not files and p.returncode == 0:
-        return True, []
-    args = [sys.executable, os.path.join(HERE, "resolve_generated.py"), repo] + ([] if check_in_resolver else ["--no-check"])
-    r = subprocess.run(args, capture_output=True, encoding="utf-8", errors="replace",
-                       env={**os.environ, "PYTHONUTF8": "1"})
-    for line in (r.stdout + r.stderr).splitlines():
-        log(f"    resolve: {line}")
-    if r.returncode == 0:
-        return True, files
-    return False, files or ["(merge failed without conflicted files)"]
+    unmerged = lambda: [f for f in git(repo, "diff", "--name-only", "--diff-filter=U").split("\n") if f]
+    files = unmerged()
+    renamed = {}
+    if ok(repo, "rev-parse", "-q", "--verify", "MERGE_HEAD"):
+        renamed = split_documents(repo, name)
+        if renamed is None:
+            return False, files or ["(a document ID is taken twice)"]
+    left = unmerged()
+    if left or (p.returncode and not renamed):
+        args = [sys.executable, os.path.join(HERE, "resolve_generated.py"), repo] + ([] if check_in_resolver else ["--no-check"])
+        r = subprocess.run(args, capture_output=True, encoding="utf-8", errors="replace",
+                           env={**os.environ, "PYTHONUTF8": "1"})
+        for line in (r.stdout + r.stderr).splitlines():
+            log(f"    resolve: {line}")
+        if r.returncode:
+            return False, left or ["(merge failed without conflicted files)"]
+    if renamed and not repoint_documents(repo, name, renamed):
+        return False, ["(two builds cite a document with the same ID in the same words)"]
+    return True, files
 
 
 def errors_of(lines, n=12):
