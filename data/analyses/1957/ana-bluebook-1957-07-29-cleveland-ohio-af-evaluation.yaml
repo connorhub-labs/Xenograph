@@ -3,7 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 29 July 1957 at Cleveland, Ohio'
 about:
-- bluebook-1957-07-29-cleveland-ohio
+  - bluebook-1957-07-29-cleveland-ohio
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -13,34 +13,34 @@ date:
 method: Blue Book's case evaluation as entered in its typed case listing and, in the case file, on the project record card
   and in the file's own comments; the file's pages were read on the page images (see the document record).
 evidence_docs:
-- doc-bb-1957-07-29-cleveland-file-4847
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-bb-1957-07-29-cleveland-file-4847
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 154, July 1957 list, entry 26
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 154, July 1957 list, entry 26
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: 'The case file''s record card gives the evaluation as: Other: UNIDENTIFIED, Unknown ticked (record card, p. 1). The
-    card comment is the single word UNIDENTIFIED.'
-  evidence:
-  - ref: doc-bb-1957-07-29-cleveland-file-4847
-    pages: p. 1
+  - claim: 'The case file''s record card gives the evaluation as: Other: UNIDENTIFIED, Unknown ticked (record card, p. 1).
+      The card comment is the single word UNIDENTIFIED.'
+    evidence:
+      - ref: doc-bb-1957-07-29-cleveland-file-4847
+        pages: p. 1
+        verification: verified
+    bearing: supports
     verification: verified
-  bearing: supports
-  verification: verified
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '4847'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '4847'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
 limitations: The listing gives the evaluation without reasons; the reasons in this file are those on the pages cited. The
   evaluations and notes were made by different people at different dates and are listed here without being ranked.
 verification: verified_ocr
@@ -49,4 +49,5 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
-  updated: '2026-12-22'
+  updated: '2026-12-24'
+family: blue_book_unidentified

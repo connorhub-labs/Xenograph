@@ -5,39 +5,76 @@ source_ref:
   document: doc-bb-1957-07-29-cleveland-file-4847
   pages: p. 1-4
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 154, July 1957 list, entry 26
-    note: Blue Book's case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 168
-    item: file 4847
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-28
-    item: file 4847
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org copy
-      of the file. File number read in NARA's margin and confirmed by counting case entries between two numbered cases in
-      the Gross list.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 4847 Cleveland, Ohio
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 154, July 1957 list, entry 26
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 168
+      item: file 4847
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-28
+      item: file 4847
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Read through the archive.org
+        copy of the file. File number read in NARA's margin and confirmed by counting case entries between two numbered cases
+        in the Gross list.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 4847 Cleveland, Ohio
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1957-chronology-bbu4847
+      note: NICAP chronology entry BBU4847, derived from the Blue Book file.
+      verification: verified
+    - ref: doc-nicap-casebook-1957
+      note: NICAP casebook entry; time differs.
+      verification: verified
+    - ref: doc-nicap-1957-chronology-bbu4847
+      note: NICAP chronology entry BBU4847, derived from the Blue Book file.
+      verification: verified
+    - ref: doc-nicap-casebook-1957
+      note: NICAP casebook entry; time differs.
+      verification: verified
+    - ref: doc-nicap-1957-chronology-bbu4847
+      note: NICAP chronology entry BBU4847, derived from the Blue Book file.
+      verification: verified
+    - ref: doc-nicap-casebook-1957
+      note: NICAP casebook entry; time differs.
+      verification: verified
+    - ref: doc-nicap-1957-chronology-bbu4847
+      note: NICAP chronology entry BBU4847, derived from the Blue Book file.
+      verification: verified
+    - ref: doc-nicap-casebook-1957
+      note: NICAP casebook entry; time differs.
+      verification: verified
   note: Case file read on the page images (see the document record). Replaces the index-only note.
 category: aerial
 observed:
   start:
     as_written: 0431Z, 30 JUL 1957, NIGHT
-    value: 1957-07-30T04:31Z
-    precision: approx_minute
-    status: known
-    origin: source_text
-    ref: doc-bb-1957-07-29-cleveland-file-4847
-    pages: p. 1, p. 4
-    verification: verified
-    note: The card gives the date as 29 July 1957 and the group as 30/0431Z; 0431Z on 30 July is the evening of 29 July in
-      the Eastern time zone.
+    status: conflicting
+    note: The card gives the group as 0431Z on 30 July and the title date as 29 July. 0431Z is 11:31 p.m. on 29 July at UTC-5
+      (the NICAP chronology) or 12:31 a.m. on 30 July if daylight time was in use at Cleveland (computed here; no source states
+      the local time). The NICAP casebook gives 10:31 p.m.
+    candidates:
+      - value: 1957-07-30T04:31Z
+        as_written: 0431Z, 30 JUL 1957, NIGHT
+        origin: source_text
+        ref: doc-bb-1957-07-29-cleveland-file-4847
+        pages: p. 1, p. 4
+        verification: verified
+      - value: 1957-07-30T04:31Z
+        as_written: 11:31 p.m. EST (0431Z)
+        origin: secondary
+        ref: doc-nicap-1957-chronology-bbu4847
+        verification: verified
+        note: Same instant as the file, converted at UTC-5.
+      - as_written: 10:31 p.m.
+        origin: secondary
+        ref: doc-nicap-casebook-1957
+        verification: verified
+        note: Clock time only; no date or zone; one hour before the chronology entry.
   duration:
     as_written: 8 minutes
     value: 8 min
@@ -64,12 +101,12 @@ witnesses:
     verification: verified
     note: Pilot and co-pilot of Capital Airlines Flight 841; both names blacked out.
   kind:
-  - pilot
-summary: Late on the evening of 29 July 1957 (0431Z, 30 July) two airline pilots of Capital Airlines Flight 841 near Cleveland,
-  Ohio, reported one large, round, yellowish-white object with no sound. It was said to look brilliant, then dim, then brilliant
-  again, to hover over the city for about eight minutes, and to pass in front of their plane from the north at about 40-50
-  miles. They chased it, but it moved ahead of them and went out of sight on a north-west heading beyond Akron. The pilots
-  said it was not a star or a jet.
+    - pilot
+summary: On 29-30 July 1957 (0431Z, 30 July; local clock time not stated in the file) two airline pilots of Capital Airlines
+  Flight 841 near Cleveland, Ohio, reported one large, round, yellowish-white object with no sound. It was said to look brilliant,
+  then dim, then brilliant again, to hover over the city for about eight minutes, and to pass in front of their plane from
+  the north at about 40-50 miles. They chased it, but it moved ahead of them and went out of sight on a north-west heading
+  beyond Akron. The pilots said it was not a star or a jet.
 privacy:
   names_removed: false
 record_meta:
@@ -77,25 +114,26 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
 details:
-- text: According to the teletype the object came from the north and passed in front of the plane about 40-50 miles out; the
-    plane then chased it, and it sped ahead and disappeared over the horizon on a north-west heading, north-west of Akron.
-  origin: source_text
-  ref: doc-bb-1957-07-29-cleveland-file-4847
-  pages: p. 3
-  verification: verified
-- text: Both pilots were reported sure the object was not a star or a jet. Weather clear.
-  origin: source_text
-  ref: doc-bb-1957-07-29-cleveland-file-4847
-  pages: p. 3
-  verification: verified
-- text: The report is serial INT 7-054, sent by the radar squadron's intelligence officer to Air Defense Command, Air Technical
-    Intelligence Center and the Director of Intelligence, USAF.
-  origin: source_text
-  ref: doc-bb-1957-07-29-cleveland-file-4847
-  pages: p. 2, p. 4
-  verification: verified
+  - text: According to the teletype the object came from the north and passed in front of the plane about 40-50 miles out;
+      the plane then chased it, and it sped ahead and disappeared over the horizon on a north-west heading, north-west of
+      Akron.
+    origin: source_text
+    ref: doc-bb-1957-07-29-cleveland-file-4847
+    pages: p. 3
+    verification: verified
+  - text: Both pilots were reported sure the object was not a star or a jet. Weather clear.
+    origin: source_text
+    ref: doc-bb-1957-07-29-cleveland-file-4847
+    pages: p. 3
+    verification: verified
+  - text: The report is serial INT 7-054, sent by the radar squadron's intelligence officer to Air Defense Command, Air Technical
+      Intelligence Center and the Director of Intelligence, USAF.
+    origin: source_text
+    ref: doc-bb-1957-07-29-cleveland-file-4847
+    pages: p. 2, p. 4
+    verification: verified
 features:
   object_count:
     value: 1
@@ -105,45 +143,45 @@ features:
     pages: p. 1, p. 4
     verification: verified
   shape:
-  - term: round
-    as_written: round shape, large; no size estimate could be made
-    origin: source_text
-    ref: doc-bb-1957-07-29-cleveland-file-4847
-    pages: p. 3, p. 4
-    verification: verified
+    - term: round
+      as_written: round shape, large; no size estimate could be made
+      origin: source_text
+      ref: doc-bb-1957-07-29-cleveland-file-4847
+      pages: p. 3, p. 4
+      verification: verified
   light:
-  - color: yellow
-    as_written: yellowish white
-    origin: source_text
-    ref: doc-bb-1957-07-29-cleveland-file-4847
-    pages: p. 4
-    verification: verified
-  - behavior: color_change
-    as_written: appeared brilliant then went to dim and back to brilliant
-    origin: source_text
-    ref: doc-bb-1957-07-29-cleveland-file-4847
-    pages: p. 1, p. 4
-    verification: verified
+    - color: yellow
+      as_written: yellowish white
+      origin: source_text
+      ref: doc-bb-1957-07-29-cleveland-file-4847
+      pages: p. 4
+      verification: verified
+    - behavior: color_change
+      as_written: appeared brilliant then went to dim and back to brilliant
+      origin: source_text
+      ref: doc-bb-1957-07-29-cleveland-file-4847
+      pages: p. 1, p. 4
+      verification: verified
   motion:
-  - term: hovering
-    as_written: hovered over Cleveland, then moved north-west
-    origin: source_text
-    ref: doc-bb-1957-07-29-cleveland-file-4847
-    pages: p. 4
-    verification: verified
-  - term: rapid_departure
-    as_written: '''extremely fast''; chased by the plane but sped ahead and disappeared over the horizon north-west of Akron'
-    origin: source_text
-    ref: doc-bb-1957-07-29-cleveland-file-4847
-    pages: p. 3, p. 4
-    verification: verified
+    - term: hovering
+      as_written: hovered over Cleveland, then moved north-west
+      origin: source_text
+      ref: doc-bb-1957-07-29-cleveland-file-4847
+      pages: p. 4
+      verification: verified
+    - term: rapid_departure
+      as_written: '''extremely fast''; chased by the plane but sped ahead and disappeared over the horizon north-west of Akron'
+      origin: source_text
+      ref: doc-bb-1957-07-29-cleveland-file-4847
+      pages: p. 3, p. 4
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: no sound
-    origin: source_text
-    ref: doc-bb-1957-07-29-cleveland-file-4847
-    pages: p. 4
-    verification: verified
+    - term: none_reported
+      as_written: no sound
+      origin: source_text
+      ref: doc-bb-1957-07-29-cleveland-file-4847
+      pages: p. 4
+      verification: verified
   altitude:
     as_written: ALTITUDE 2? ANGELS
     value: about 20,000 ft
