@@ -1,0 +1,41 @@
+id: ctx-wx-1952-09-02-midway
+record_type: context
+layer: weather
+about:
+  - evt-chicago-illinois-1952-09-02
+  - bluebook-1952-09-02-chicago-illinois
+site:
+  name: Chicago Midway Airport, as given in the Air Force intelligence report and the 11 September teletype
+time_window:
+  start: '1952-09-02T02:50:00-06:00'
+  end: '1952-09-02T02:50:00-06:00'
+  timezone: CST as written in the report
+fact: The Air Force intelligence report (4 September 1952) gives the weather at 0250 CST as 10,000 ft broken cloud, visibility
+  12 miles, wind west-northwest 8 knots. The teletype of 11 September says no inversion was indicated at the surface. The
+  ATIC worksheet's balloon data name two stations (faint) and its handwritten comment asks for a radiosonde sounding; the
+  file does not show whether one was obtained.
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-23'
+  note: Values typed from the case file.
+values:
+  ceiling: 10,000 ft broken
+  visibility_miles: 12
+  wind: WNW 8 kt
+  surface_inversion: none indicated (teletype)
+method: Values copied from the case file; no modern weather data were consulted.
+inputs:
+  - AF Form 112 part I (frame 1247)
+  - teletype of 11 September 1952 (frame 1255)
+  - ATIC worksheet (frames 1248-1249)
+data_source:
+  - name: Project Blue Book case file, NARA T1206 roll 15
+    identifier: file 2025, frames 1247, 1248-1249, 1255
+    license: public domain (U.S. government record)
+limitations: A single surface observation at 0250 and a teletype remark; no sounding is in the file, so lapse rates and any
+  elevated layer are not shown. The record card comment (erratic moisture lapse rate) and the teletype (no surface inversion)
+  are the Air Force's own, kept apart.
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
