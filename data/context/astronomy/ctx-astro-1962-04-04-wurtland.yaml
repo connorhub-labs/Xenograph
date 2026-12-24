@@ -1,0 +1,33 @@
+id: ctx-astro-1962-04-04-wurtland
+record_type: context
+layer: astronomy
+about:
+  - evt-wurtland-kentucky-1962-04-04
+site:
+  name: Wurtland, Kentucky (approximate point)
+  lat: 38.55
+  lon: -82.72
+  uncertainty_mi: 15
+  note: Hand-set point; the street address is blacked out on the case file.
+time_window:
+  start: 1962-04-04T20:30-05:00
+  end: 1962-04-04T21:15-05:00
+  timezone: EST (UTC-5); the case card gives GMT 05/0150Z
+fact: "The Moon was new on 4 April 1962 (about 14:45 EST, from a published moon-phase table, secondary), so the questionnaire's remark 'no moon' fits. A hand calculation (standard sidereal-time formula, no ephemeris software, J2000 positions without precession to 1962, good to about a degree) puts Gamma Virginis, the star the witness gives as the object's neighbour, about 27 degrees up at azimuth about 117 at 20:50 EST, and Spica about 13 degrees up at azimuth about 116. The witness gave a direction of about 105 degrees (file p. 2), so his stated direction and the star's computed azimuth differ by roughly a dozen degrees. Comet Seki-Lines (C/1962 C1, perihelion 1 April 1962) is reported in the literature as a north-western evening-twilight object in Cassiopeia and Perseus, not in Virgo (secondary, not recomputed here). Planets, satellites such as Echo 1, and launches that evening were not checked."
+method: Hand calculation in Python (Greenwich sidereal time from the Julian date, altitude and azimuth from right ascension and declination of Gamma Virginis and Spica, J2000 coordinates); Moon phase and comet position taken from published secondary sources. No ephemeris was run.
+inputs:
+  - Site 38.55N 82.72W (hand-set)
+  - 20:50 EST on 4 April 1962 (01:50 UT on 5 April)
+  - Gamma Virginis RA 12h41.7m, Dec -1.45; Spica RA 13h25.2m, Dec -11.16 (J2000)
+data_source:
+  - name: Published moon-phase tables and comet literature (secondary)
+    license: not applicable
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-24'
+  note: Short hand calculation, not kept as a script.
+limitations: Says where two stars stood and that the Moon was new; it does not say what the witness saw. Planet positions, satellite passes and the Sun's altitude were not computed, and the star positions are good only to about a degree.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
