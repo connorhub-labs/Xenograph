@@ -1,23 +1,106 @@
 id: evt-washington-dc-1952-07-18
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Northwest Washington, D.C., 18 July 1952 (golden round light)
 category: uap
 period:
-  start: '1952-07-18'
+  start: 1952-07-18T00:45
+  end: 1952-07-18T00:55
 region: Northwest Washington, D.C.
-description: 'A Flying Object Report message records four civilians in northwest Washington who at about 12:45 a.m. saw a
-  very bright golden round light to the northwest, which they put 15 to 20 miles off, moving in an orbit, rising and falling
-  and leaving a light trail for about ten minutes before it went off to the northwest. Bolling, Andrews and Washington National
-  reported no similar sightings and no radar activity. Not compiled: known only from the PURSUE catalog description; the file
-  has not been read here, and no press, UFO-research or skeptic account has been looked for.'
+description: At 0045 hours on 18 July 1952 a woman, her husband and their two teenage daughters in northwest Washington, D.C.,
+  saw a round, very bright golden light to the northwest. By the mother's telephone account to the Air Force it went round
+  an orbit right to left, rose rapidly to about 2,000 ft and brightened, dropped to about 1,500 ft looking steely and dimmer,
+  paused, repeated the orbit and climbed again, then went off to the northwest after about ten minutes. Bolling, Andrews and
+  Washington National reported nothing unusual, and the last reported no radar activity. HQ USAF Flying Object Report message
+  AFOIN 53915 (filed 180713Z) is the only source found; its flash evaluation adds no information. No press, UFO-research or
+  skeptic account was found.
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d234
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d234
+members:
+  reports:
+    - rpt-1952-07-18-washington-golden-light
+  analyses:
+    - ana-usaf-1952-07-18-washington-flash-evaluation
+  documents:
+    - doc-pursue-dow-uap-d234
+  people:
+    - witness:dc-1952-07-18-mother
+    - witness:dc-1952-07-18-husband
+    - person:maj-w-r-ostrom-usaf
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - lights
+duration:
+  as_written: about 10 minutes
+  approx_minutes: 10
+  source: rpt-1952-07-18-washington-golden-light
+witnesses_summary:
+  - role: civilian
+    note: A woman, her husband and their two teenage daughters; the account is the mother's, by telephone.
+    source: rpt-1952-07-18-washington-golden-light
+objects_summary:
+  text: One round, very bright golden light that went round an orbit, rose and fell between about 1,500 and 2,000 ft and seemed
+    to trail light.
+  source: rpt-1952-07-18-washington-golden-light
+timeline:
+  - when: 18 July 1952, time not stated
+    start: '1952-07-18'
+    what: An Air Force officer takes a preliminary telephone interview from the mother.
+    records:
+      - rpt-1952-07-18-washington-golden-light
+    sources:
+      - ref: doc-pursue-dow-uap-d234
+        strength: verified_primary
+  - when: 18 July 1952, 0045 hours
+    start: 1952-07-18T00:45
+    what: Four civilians in northwest Washington see a round golden light to the northwest for about 10 minutes.
+    records:
+      - rpt-1952-07-18-washington-golden-light
+    sources:
+      - ref: doc-pursue-dow-uap-d234
+        strength: verified_primary
+  - when: 18 July 1952, 0713Z
+    start: 1952-07-18T07:13Z
+    what: Message AFOIN 53915 (Flying Object Report) is filed from HQ USAF AFOIN to ATIC, info Air Defense Command, with a
+      flash evaluation by the Estimates Duty Officer.
+    records:
+      - ana-usaf-1952-07-18-washington-flash-evaluation
+    sources:
+      - ref: doc-pursue-dow-uap-d234
+        strength: verified_primary
+  - when: 18 July 1952, 13:56
+    start: 1952-07-18T13:56
+    what: Army G-2 message center stamps the message received.
+    records: []
+    sources:
+      - ref: doc-pursue-dow-uap-d234
+        strength: verified_primary
+open_questions:
+  - id: oq-geometry
+    question: The size (1 ft), altitude (1,500-2,000 ft) and distance (15-20 miles) are all given for one light and cannot
+      describe one measured geometry. They are the witnesses' estimates as summarized by the officer; the file does not reconcile
+      them.
+    records:
+      - rpt-1952-07-18-washington-golden-light
+  - id: oq-later-evaluation
+    question: Was the promised further evaluation made, and does Blue Book hold a case card? None was found among the sources
+      read.
+    records:
+      - ana-usaf-1952-07-18-washington-flash-evaluation
+  - id: oq-press
+    question: Did Washington newspapers of 18-19 July 1952 report it? No press was searched or found.
+    records:
+      - rpt-1952-07-18-washington-golden-light
+claims_ledger:
+  - claim: Four civilians saw a round golden light for about ten minutes at 0045 on 18 July 1952.
+    status_as_written: 'Single source: the officer''s summary of a preliminary telephone interview with one witness; no confirmation
+      from the three fields queried.'
+    refs:
+      - doc-pursue-dow-uap-d234
+narrative_drift: []
+conflicts: []
