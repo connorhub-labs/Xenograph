@@ -12,7 +12,7 @@ Lins is a country town about 450 km north-west of São Paulo, on the plain beyon
 
 The IV Zona Aérea's commander, José Vaz da Silva (`person:jose-vaz-da-silva`), founded SIOANI in 1968-69 as a system for collecting reports through local "nuclei" and investigators. Its central office, CIOANI, numbered the cases (`doc-schramm-2016-fab-objetos-aereos`). The first bulletin, dated March 1969, says a new wave of reports began in August 1968, centred on São Paulo state and mostly from people with little schooling in thinly settled places. It lists a nucleus at Lins (`doc-fab-1969-sioani-boletim-1`). The case sheets record the witness's schooling, job and whether they owned a television, then the time, the setting, a narrative and a drawing. Fourteen of those that survive in dossiers ARX.0.0.13-37 are from Lins. The SIOANI topic hub (`top-sioani`) describes the system as a whole; this account covers Lins only.
 
-Lins already had a place in Brazilian UFO literature before 1968. Rimes opens his first article by noting that Bauru, 100 km nearer São Paulo, is where José Higgins said he met beings from a landed machine on 23 July 1947 (`doc-fsr-1969-01-rimes-another-hospital-visited`, p. 4; stub `evt-bauru-higgins-1947-07-23`).
+Lins already had a place in Brazilian UFO literature before 1968. Rimes opens his first article by noting that Bauru, 100 km nearer São Paulo, is where, in Rimes's wording, José Higgins reportedly met beings from a landed machine on 23 July 1947 (other sources place that account near Pitanga, Paraná; see `cf-higgins-place`) (`doc-fsr-1969-01-rimes-another-hospital-visited`, p. 4; stub `evt-bauru-higgins-1947-07-23`).
 
 ## 2. The sanatorium visitor, late August 1968
 

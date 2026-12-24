@@ -1,24 +1,219 @@
 id: evt-bauru-higgins-1947-07-23
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Bauru, José Higgins encounter, 23 July 1947
 category: uap
 period:
-  start:
-    as_written: 23 July 1947
-    value: '1947-07-23'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-fsr-1969-01-rimes-another-hospital-visited
-    pages: 4-5, 24
-    verification: secondary_only
-description: An encounter near Bauru that Rimes mentions in his Lins article. Not compiled; nothing beyond the mention has
-  been checked.
+  start: '1947-07-23'
+  end: '1947-07-23'
+description: A surveyor, José Carlos Higgins, is said in Brazilian and UFO-research sources to have met three tall figures
+  beside a landed disc in 1947 and to have refused an invitation to enter it. The sources disagree on the place (Bauru, São
+  Paulo, or near Pitanga, Paraná) and the 1947 letter that is said to be the first print was not read. Almost everything here
+  is second-hand; the sources are thin.
 referenced_by:
   - doc-fsr-1969-01-rimes-another-hospital-visited
-members: {}
+members:
+  reports:
+    - rpt-1947-higgins-landed-object-three-beings
+  documents:
+    - doc-fsr-1969-01-rimes-another-hospital-visited
+    - doc-press-1947-08-05-diario-da-tarde-higgins
+    - doc-press-1947-08-08-diario-da-tarde-reprint
+    - doc-press-1947-correio-do-noroeste-bauru-higgins
+    - doc-press-1947-08-15-a-noite-marcianos-descem-no-parana
+    - doc-press-1954-11-13-o-cruzeiro-martins-higgins
+    - doc-book-martins-chaves-do-misterio
+    - doc-fsr-1961-11-fontes-higgins
+    - doc-lorenzen-1966-higgins
+    - doc-web-vigilia-2004-o-fantastico-caso-higgins
+    - doc-suenaga-2007-contatados
+    - doc-web-blomqvist-2017-jose-higgins
+    - doc-web-ptwikipedia-caso-higgins
+    - doc-web-nicap-1947-wave-addendum
+  people:
+    - person:jose-higgins
+    - person:nigel-rimes
+    - person:joao-martins
+    - person:olavo-fontes
+    - person:gordon-creighton
+    - person:claudio-suenaga
+    - person:l-j-lorenzen
+  analyses:
+    - ana-2007-suenaga-higgins-protocase
+    - ana-creighton-higgins-comparison
+timeline:
+  - when: 23 Jul 1947
+    what: Date given by Rimes for the reported encounter; no other source read confirms it.
+    sources:
+      - ref: doc-fsr-1969-01-rimes-another-hospital-visited
+        strength: verified_ocr_or_transcription
+    start: '1947-07-23'
+    records:
+      - rpt-1947-higgins-landed-object-three-beings
+  - when: Aug 1947
+    start: "1947-08"
+    what: Correio do Noroeste (Bauru) said to carry the account; date unknown.
+    sources:
+      - ref: doc-press-1947-correio-do-noroeste-bauru-higgins
+        strength: secondary_only
+  - when: 5 Aug 1947
+    what: Higgins's letter said to appear in Diário da Tarde, Curitiba (Wikipedia pt).
+    sources:
+      - ref: doc-press-1947-08-05-diario-da-tarde-higgins
+        strength: secondary_only
+    start: '1947-08-05'
+  - when: 8 Aug 1947
+    what: Date Blomqvist gives for the first print; Wikipedia pt calls it a reprint.
+    sources:
+      - ref: doc-press-1947-08-08-diario-da-tarde-reprint
+        strength: secondary_only
+    start: '1947-08-08'
+  - when: 15 Aug 1947
+    what: A Noite headline "Marcianos descem no Paraná".
+    sources:
+      - ref: doc-press-1947-08-15-a-noite-marcianos-descem-no-parana
+        strength: secondary_only
+    start: '1947-08-15'
+  - when: 13 Nov 1954
+    what: João Martins revives the account in O Cruzeiro.
+    sources:
+      - ref: doc-press-1954-11-13-o-cruzeiro-martins-higgins
+        strength: secondary_only
+    start: '1954-11-13'
+  - when: '1961'
+    what: Olavo Fontes translation in the APRO Bulletin (May) and Flying Saucer Review (Nov-Dec).
+    sources:
+      - ref: doc-fsr-1961-11-fontes-higgins
+        strength: secondary_only
+    start: '1961'
+  - when: '1966'
+    what: Lorenzen treats the account (pp. 156-157).
+    sources:
+      - ref: doc-lorenzen-1966-higgins
+        strength: secondary_only
+    start: '1966'
+  - when: Jan 1969
+    what: Rimes mentions the account in passing in his Lins article.
+    sources:
+      - ref: doc-fsr-1969-01-rimes-another-hospital-visited
+        strength: verified_ocr_or_transcription
+    start: 1969-01
+  - when: 13 Jan 2004
+    what: Portal Vigília retelling with the Bauru place.
+    sources:
+      - ref: doc-web-vigilia-2004-o-fantastico-caso-higgins
+        strength: secondary_only
+    start: '2004-01-13'
+  - when: '2007'
+    what: Suenaga calls the account a "protocaso" of contactism.
+    sources:
+      - ref: doc-suenaga-2007-contatados
+        strength: secondary_only
+    start: '2007'
+    records:
+      - ana-2007-suenaga-higgins-protocase
+  - when: Jul 2017
+    what: Blomqvist blog post.
+    sources:
+      - ref: doc-web-blomqvist-2017-jose-higgins
+        strength: secondary_only
+    start: 2017-07
+conflicts:
+  - id: cf-higgins-place
+    record: rpt-1947-higgins-landed-object-three-beings
+    field: location
+    description: Where the encounter took place.
+    status: open
+    candidates:
+      - value: Near the Goio-Bang colony, northwest of Pitanga, Paraná
+        refs:
+          - doc-web-ptwikipedia-caso-higgins
+          - doc-web-blomqvist-2017-jose-higgins
+      - value: Bauru, São Paulo
+        refs:
+          - doc-fsr-1969-01-rimes-another-hospital-visited
+          - doc-web-vigilia-2004-o-fantastico-caso-higgins
+    next_step: '"Lean: none; nothing is picked. Next: read the 1947 letter and the Correio do Noroeste item."'
+  - id: cf-higgins-first-print
+    record: rpt-1947-higgins-landed-object-three-beings
+    field: first print date
+    description: Date of the first newspaper print.
+    status: open
+    candidates:
+      - value: 5 Aug 1947, p. 6
+        refs:
+          - doc-press-1947-08-05-diario-da-tarde-higgins
+      - value: 8 Aug 1947
+        refs:
+          - doc-web-blomqvist-2017-jose-higgins
+          - doc-press-1947-08-08-diario-da-tarde-reprint
+    next_step: '"Lean: none. Next: read Di\u00e1rio da Tarde, Aug 1947, at the Hemeroteca Digital."'
+  - id: cf-higgins-object-size
+    record: rpt-1947-higgins-landed-object-three-beings
+    field: features.size
+    description: Reported width of the landed object.
+    status: open
+    candidates:
+      - value: about 30 m
+        refs:
+          - doc-web-ptwikipedia-caso-higgins
+      - value: 45 m
+        refs:
+          - doc-web-vigilia-2004-o-fantastico-caso-higgins
+    next_step: '"Lean: none. Next: read the 1947 letter for the figure."'
+open_questions:
+  - id: oq-higgins-date
+    question: Where does 23 July 1947 come from? Only Rimes (1969) gives it among the sources read; it may be the date of
+      the encounter or only his date.
+    records:
+      - doc-fsr-1969-01-rimes-another-hospital-visited
+  - id: oq-higgins-bauru
+    question: Does Rimes's "Bauru" reflect a source that placed the account there (one secondary source suggests the Correio
+      do Noroeste), or a mix-up with Pitanga? He cites nothing.
+    records:
+      - doc-fsr-1969-01-rimes-another-hospital-visited
+      - doc-press-1947-correio-do-noroeste-bauru-higgins
+  - id: oq-higgins-letter
+    question: What does the 1947 letter itself say? It has not been read.
+    records:
+      - doc-press-1947-08-05-diario-da-tarde-higgins
+    next_sources:
+      - doc-press-1947-08-05-diario-da-tarde-higgins
+      - doc-fsr-1961-11-fontes-higgins
+      - doc-lorenzen-1966-higgins
+claims_ledger:
+  - claim: Higgins met three tall beings beside a landed disc and declined to enter it.
+    status_as_written: 'Told in the secondary sources read; the 1947 letter is unread. Verification: secondary_only.'
+    refs:
+      - doc-web-ptwikipedia-caso-higgins
+      - doc-web-blomqvist-2017-jose-higgins
+      - doc-web-vigilia-2004-o-fantastico-caso-higgins
+  - claim: The encounter took place on 23 July 1947.
+    status_as_written: Rimes (Flying Saucer Review, Jan 1969, p. 4) says "reportedly"; no other source read gives the date.
+    refs:
+      - doc-fsr-1969-01-rimes-another-hospital-visited
+narrative_drift:
+  - topic: Place
+    earliest: 'Letter headline: "northwest of Pitanga" (Diário da Tarde, 1947, per Wikipedia pt)'
+    later: Bauru (Rimes 1969; Vigília 2004)
+    refs:
+      - doc-press-1947-08-05-diario-da-tarde-higgins
+      - doc-fsr-1969-01-rimes-another-hospital-visited
+      - doc-web-vigilia-2004-o-fantastico-caso-higgins
+  - topic: Object size
+    earliest: About 30 m (Wikipedia pt, summarising the letter)
+    later: 45 m (Vigília 2004)
+    refs:
+      - doc-web-ptwikipedia-caso-higgins
+      - doc-web-vigilia-2004-o-fantastico-caso-higgins
+  - topic: Details added later
+    earliest: Three figures gesturing, then departing
+    later: A drawn sun with seven circles and a photo of the wife (Blomqvist 2017); workers fleeing, a tube pointed at him
+      and stones thrown (Vigília 2004)
+    refs:
+      - doc-web-blomqvist-2017-jose-higgins
+      - doc-web-vigilia-2004-o-fantastico-caso-higgins
 record_meta:
-  created: '2026-12-11'
+  created: '2026-12-24'
   created_by: xenograph (claude)
