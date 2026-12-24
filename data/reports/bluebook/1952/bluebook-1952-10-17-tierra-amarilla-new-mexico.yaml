@@ -38,15 +38,27 @@ observed:
     note: The hour reads 23; the minutes are not clearly legible. The observer marked the time as fairly certain. The handwritten
       GMT note 18/0600Z fits 2300 MST.
   duration:
-    as_written: about 3 to 4 seconds (handwriting only partly legible)
-    value: 3-4 s
-    precision: approx
-    status: known
+    as_written: about 3 to 4 seconds (questionnaire); 20 secs (Berliner list)
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
-    pages: n2
-    verification: verified
-    note: Read as '3 to 4 seconds'; the first figure is not certain.
+    precision: approx
+    candidates:
+    - value: 3-4 s
+      as_written: about 3 to 4 seconds (handwriting only partly legible)
+      precision: approx
+      origin: source_text
+      ref: doc-bb-1952-10-17-tierra-amarilla-new-mexico-file-2173
+      pages: n2
+      verification: verified
+      note: Read as '3 to 4 seconds'; the first figure is not certain.
+    - value: 20 s
+      as_written: 20 seconds
+      precision: approx
+      origin: secondary
+      ref: doc-nicap-berliner-bluebook-unknowns-list-tierra-amarilla
+      pages: Part 3, 17 Oct 1952 entry
+      verification: verified
+      note: Also in the NICAP 1952 chronology (doc-nicap-1952-chronology-tierra-amarilla-entry). The source in the Blue Book file is not identified.
 location:
   as_written: near Tierra Amarilla, New Mexico
   status: known
