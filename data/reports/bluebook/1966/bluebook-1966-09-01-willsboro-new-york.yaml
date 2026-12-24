@@ -5,37 +5,55 @@ source_ref:
   document: doc-bb-1966-09-01-willsboro-file-10917
   pages: scans n000-n009
   also:
-  - ref: doc-usaf-bb-case-listing-1966-1969
-    pages: PDF p. 31, September 1966 list, entry 6
-    note: Blue Book case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 390
-    item: file 10917
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-65
-    item: file 10917
-    note: The case file is on this roll; read through the archive.org copy.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 10917 Willsboro, New York
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Case file read on the page images (record card, the witness's letter, questionnaire narrative); some card text is faint.
+    - ref: doc-usaf-bb-case-listing-1966-1969
+      pages: PDF p. 31, September 1966 list, entry 6
+      note: Blue Book case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 390
+      item: file 10917
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-65
+      item: file 10917
+      note: The case file is on this roll; read through the archive.org copy.
+    - ref: doc-nicap-berliner-bluebook-unknowns-list
+      item: Sept. 1, 1966 Willsboro, New York entry
+      note: Gives the time as 2:45 p.m., oval object, red and white and occasionally blue lights, west, vanished downward,
+        returned minutes later with loud noise, 30 minutes. Read through a summary of the web page, not checked on it.
+      verification: unverified
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 10917 Willsboro, New York
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+  note: Case file read on the page images (record card, the witness's letter, questionnaire narrative); some card text is
+    faint.
 category: aerial
 observed:
   start:
-    as_written: "02 45 A.M., 1st September 1966, local time (card: 1 Sept 66, 0745Z)"
-    value: 1966-09-01T02:45-04:00
-    precision: approx_quarter_hour
-    status: known
+    as_written: '02 45 A.M., 1st September 1966, local time (card: 1 Sept 66, 0745Z); the NICAP unknowns list (second-hand,
+      unchecked) gives 2:45 p.m.'
+    status: conflicting
     origin: source_text
     ref: doc-bb-1966-09-01-willsboro-file-10917
     pages: n000, n002
     verification: verified
-    note: The witness wrote "New York State" for the time zone and a reader added "presumably Eastern Saving". The card's
-      0745Z does not match 02:45 on that basis (it would be 0645Z); both are as written.
+    note: The case file says a.m. on the card and the questionnaire, and the witness's 03:15 a.m. telephone call to a newspaper
+      (n007) follows it. The card's 0745Z equals 02:45 at UTC-5 and does not match 02:45 Eastern Daylight (0645Z); a p.m.
+      reading would be 1845Z or 1945Z, matching neither. The witness wrote "New York State" for the time zone and a reader
+      added "presumably Eastern Saving". No conclusion is drawn.
+    candidates:
+      - as_written: 02 45 A.M., 1st September 1966 (card 0745Z)
+        value: 1966-09-01T02:45-04:00
+        origin: source_text
+        ref: doc-bb-1966-09-01-willsboro-file-10917
+        pages: n000, n002
+        verification: verified
+      - as_written: Sept. 1, 1966; Willsboro, New York. 2:45 p.m. (NICAP list entry, read through a summary of the web page)
+        origin: secondary
+        ref: doc-nicap-berliner-bluebook-unknowns-list
+        verification: unverified
   duration:
     as_written: Approx 30 minutes
     value: 30 min
@@ -63,7 +81,7 @@ witnesses:
     verification: verified
     note: The questionnaire writer and five other people (item 31); the others are not named. The card gives no number.
   kind:
-  - civilian
+    - civilian
 features:
   object_count:
     value: 1
@@ -73,103 +91,104 @@ features:
     pages: n000
     verification: verified
   shape:
-  - term: oval
-    as_written: oval shaped object with flashing lights
-    detail: The outline is drawn as an elongated oval; the card says the shape could not be determined and the actual colour
-      could not be seen.
-    origin: source_text
-    ref: doc-bb-1966-09-01-willsboro-file-10917
-    pages: n000, n005
-    verification: verified
+    - term: oval
+      as_written: oval shaped object with flashing lights
+      detail: The outline is drawn as an elongated oval; the card says the shape could not be determined and the actual colour
+        could not be seen.
+      origin: source_text
+      ref: doc-bb-1966-09-01-willsboro-file-10917
+      pages: n000, n005
+      verification: verified
   light:
-  - color: red
-    as_written: lights flashing mainly red and white with occasionally blue
-    detail: The witness wrote that red and white flashed in random order at random intervals, and blue was seen only once
-      or twice.
-    origin: source_text
-    ref: doc-bb-1966-09-01-willsboro-file-10917
-    pages: n000, n008
-    verification: verified
-  - color: white
-    as_written: red and white at random intervals
-    origin: source_text
-    ref: doc-bb-1966-09-01-willsboro-file-10917
-    pages: n000, n008
-    verification: verified
-  - color: blue
-    as_written: blue only seen once or twice
+    - color: red
+      as_written: lights flashing mainly red and white with occasionally blue
+      detail: The witness wrote that red and white flashed in random order at random intervals, and blue was seen only once
+        or twice.
+      origin: source_text
+      ref: doc-bb-1966-09-01-willsboro-file-10917
+      pages: n000, n008
+      verification: verified
+    - color: white
+      as_written: red and white at random intervals
+      origin: source_text
+      ref: doc-bb-1966-09-01-willsboro-file-10917
+      pages: n000, n008
+      verification: verified
+    - color: blue
+      as_written: blue only seen once or twice
+      origin: source_text
+      ref: doc-bb-1966-09-01-willsboro-file-10917
+      pages: n008
+      verification: verified
+  motion:
+    - term: slow_steady
+      as_written: travel slowly toward the western sky
+      detail: First seen over water, it came inland and stayed over land until it vanished the second time.
+      origin: source_text
+      ref: doc-bb-1966-09-01-willsboro-file-10917
+      pages: n000, n008
+      verification: verified
+    - term: disappearing_reappearing_reported
+      as_written: disappeared vertically downward and reappeared several minutes later
+      detail: The witnesses watched for about twenty minutes after the second disappearance and saw and heard nothing more.
+      origin: source_text
+      ref: doc-bb-1966-09-01-willsboro-file-10917
+      pages: n000, n008
+      verification: verified
+    - term: descending
+      as_written: disappearing downwards
+      origin: source_text
+      ref: doc-bb-1966-09-01-willsboro-file-10917
+      pages: n000, n008
+      verification: verified
+  sound:
+    - term: other
+      as_written: a noise was heard when the object came closer
+      detail: Louder as it came toward the witnesses and when moving fast; quieter when disappearing downward; none when out
+        of sight.
+      origin: source_text
+      ref: doc-bb-1966-09-01-willsboro-file-10917
+      pages: n000, n005, n008
+      verification: verified
+details:
+  - text: The witness wrote that after about ten minutes a house nearer to the object (about half way) was seen to have its
+      lights switched on and off twice, and a car was seen going in the direction of the object.
     origin: source_text
     ref: doc-bb-1966-09-01-willsboro-file-10917
     pages: n008
     verification: verified
-  motion:
-  - term: slow_steady
-    as_written: travel slowly toward the western sky
-    detail: First seen over water, it came inland and stayed over land until it vanished the second time.
+  - text: The witness, writing from Exmouth, Devon, Great Britain, returned the questionnaire after an Air Force letter of
+      1 November 1966; he said he would rather leave the other people who saw the object anonymous. His name is blacked out.
     origin: source_text
     ref: doc-bb-1966-09-01-willsboro-file-10917
-    pages: n000, n008
+    pages: n001, n007, n009
     verification: verified
-  - term: disappearing_reappearing_reported
-    as_written: disappeared vertically downward and reappeared several minutes later
-    detail: The witnesses watched for about twenty minutes after the second disappearance and saw and heard nothing more.
+  - text: The record card says the description is in several ways consistent with an astronomical observation, but that something
+      (a few words are faint, apparently the movement) is the lone factor ruling such an evaluation out. Conclusion "Unidentified".
+      Photos No; physical evidence No.
+    as_written: Unidentified
     origin: source_text
     ref: doc-bb-1966-09-01-willsboro-file-10917
-    pages: n000, n008
+    pages: n000
     verification: verified
-  - term: descending
-    as_written: disappearing downwards
+  - text: The witness estimated the distance at about 4 miles and the speed at up to 5,000 mph at times (item 20-21; the figure
+      is hand-written and small). Two of the other people watched through binoculars; he used none. He first reported it at
+      03:15 a.m. on 1 September to a Plattsburgh newspaper (item 33).
     origin: source_text
     ref: doc-bb-1966-09-01-willsboro-file-10917
-    pages: n000, n008
+    pages: n005, n007
     verification: verified
-  sound:
-  - term: other
-    as_written: a noise was heard when the object came closer
-    detail: Louder as it came toward the witnesses and when moving fast; quieter when disappearing downward; none when out
-      of sight.
+  - text: The Air Force letter of 1 November 1966, a reply to a letter from the witness dated 13 September (not in the file),
+      says no reports from the Lake Champlain area had reached the Blue Book office and encloses the questionnaire (read in
+      part on a contact view).
     origin: source_text
     ref: doc-bb-1966-09-01-willsboro-file-10917
-    pages: n000, n005, n008
+    pages: n009
     verification: verified
-details:
-- text: 'The witness wrote that after about ten minutes a house nearer to the object (about half way) was seen to have its
-    lights switched on and off twice, and a car was seen going in the direction of the object.'
-  origin: source_text
-  ref: doc-bb-1966-09-01-willsboro-file-10917
-  pages: n008
-  verification: verified
-- text: The witness, writing from Exmouth, Devon, Great Britain, returned the questionnaire after an Air Force letter of 1
-    November 1966; he said he would rather leave the other people who saw the object anonymous. His name is blacked out.
-  origin: source_text
-  ref: doc-bb-1966-09-01-willsboro-file-10917
-  pages: n001, n007, n009
-  verification: verified
-- text: 'The record card says the description is in several ways consistent with an astronomical observation, but that something
-    (a few words are faint, apparently the movement) is the lone factor ruling such an evaluation out. Conclusion "Unidentified".
-    Photos No; physical evidence No.'
-  as_written: Unidentified
-  origin: source_text
-  ref: doc-bb-1966-09-01-willsboro-file-10917
-  pages: n000
-  verification: verified
-- text: The witness estimated the distance at about 4 miles and the speed at up to 5,000 mph at times (item 20-21; the figure
-    is hand-written and small). Two of the other people watched through binoculars; he used none. He first reported it at
-    03:15 a.m. on 1 September to a Plattsburgh newspaper (item 33).
-  origin: source_text
-  ref: doc-bb-1966-09-01-willsboro-file-10917
-  pages: n005, n007
-  verification: verified
-- text: The Air Force letter of 1 November 1966 says no reports from the Lake Champlain area had reached the Blue Book office
-    and encloses the questionnaire (read in part on a contact view).
-  origin: source_text
-  ref: doc-bb-1966-09-01-willsboro-file-10917
-  pages: n009
-  verification: verified
-summary: Around 2:45 a.m. local time on 1 September 1966 a witness at Willsboro Point on Lake Champlain, New
-  York, watched for about 30 minutes (with five others) an oval-shaped object with flashing red, white and occasionally blue lights travel slowly
-  west, noisier as it approached, drop out of sight downward, reappear some minutes later and vanish again. Blue Book's record
-  card concludes Unidentified, noting that the description is in some ways like an astronomical observation but a factor
+summary: Around 2:45 a.m. local time on 1 September 1966 a witness at Willsboro Point on Lake Champlain, New York, watched
+  for about 30 minutes (with five others) an oval-shaped object with flashing red, white and occasionally blue lights travel
+  slowly west, noisier as it approached, drop out of sight downward, reappear some minutes later and vanish again. Blue Book's
+  record card concludes Unidentified, noting that the description is in some ways like an astronomical observation but a factor
   rules that out.
 privacy:
   names_removed: true
@@ -178,6 +197,6 @@ privacy:
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-22'
+  updated: '2026-12-23'
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
