@@ -1,21 +1,153 @@
 id: evt-danville-illinois-police-1957-11
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Danville, Illinois, police pursuit of a reported object, November 1957
 category: uap
+write_up: docs/events/danville-illinois-police-1957-11.md
 period:
-  start:
-    as_written: Nov 1957
-    value: 1957-11
-    precision: month
-    status: known
-    origin: secondary
-    ref: doc-menzel-boyd-1963-world-of-flying-saucers
-description: Menzel and Boyd (1963) list police in squad cars pursuing UFOs at Danville, Illinois, in the November 1957 flap.
-  Not compiled; nothing beyond that mention has been checked.
+  start: '1957-11-06'
+  end: '1957-11-06'
+description: 'NICAP''s lists give 6 November 1957 for a police pursuit of a UFO near Danville, Illinois: the officers could
+  not notify headquarters because their radio went dead. Menzel and Boyd (1963) list it only as one of several police pursuits
+  in the November 1957 flap. NICAP''s 1964 chronology adds that State Police chased it for 15 miles. No contemporary newspaper
+  text, official file or witness account has been read, so the time, the officers, their agency and what they saw are not
+  established. The record rests on short one-line list entries that cite each other or a Hammond Times item of 7 November
+  that has not been found. It is a separate event from the Elmwood Park chase of 4 November.'
 referenced_by:
   - doc-menzel-boyd-1963-world-of-flying-saucers
 record_meta:
   created: '2026-12-16'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+members:
+  reports:
+    - rpt-1957-11-06-danville-illinois-police-chase
+  documents:
+    - doc-menzel-boyd-1963-world-of-flying-saucers
+    - doc-nicap-challenge-of-ufos-appendix-e-entry-54
+    - doc-nicap-1964-ufo-evidence-section-viii-case-67
+    - doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+    - doc-intcat-1957-blog
+    - doc-hammondtimes-1957-11-07-danville-police-chase
+    - doc-commercialnews-1957-11-06-danville-police
+region: Danville, Vermilion County, Illinois
+conflicts:
+  - id: cf-danville57-agency
+    record: evt-danville-illinois-police-1957-11
+    field: witnesses.agency
+    description: Which police agency the officers belonged to.
+    status: open
+    candidates:
+      - value: '"Police" (no agency)'
+        refs:
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+          - doc-nicap-challenge-of-ufos-appendix-e-entry-54
+          - doc-nicap-1964-ufo-evidence-section-viii-case-67
+      - value: '"State Police"'
+        refs:
+          - doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+    next_step: '"Lean: no pick; Section XI is the only read source that names State Police. Next: find the Commercial-News
+      or wire text."'
+  - id: cf-danville57-date
+    record: rpt-1957-11-06-danville-illinois-police-chase
+    field: observed.start
+    description: Date of the pursuit.
+    status: open
+    candidates:
+      - value: Nov 1957 (month only)
+        refs:
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+      - value: 6 Nov 1957
+        refs:
+          - doc-nicap-challenge-of-ufos-appendix-e-entry-54
+          - doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+      - value: Hammond Times item dated 7 Nov 1957 (publication date, not an event date)
+        refs:
+          - doc-nicap-challenge-of-ufos-appendix-e-entry-54
+    next_step: '"Lean: 6 Nov is NICAP only and second-hand. Next: find the first press item."'
+open_questions:
+  - id: oq-danville57-when
+    question: What night and hour did it happen, and which agency (city, county or state) were the officers from?
+    records: []
+  - id: oq-danville57-press
+    question: What did the Hammond Times of 7 Nov 1957 and the Commercial-News of 6-7 Nov carry, and was it a wire item with
+      a Danville dateline?
+    records:
+      - doc-hammondtimes-1957-11-07-danville-police-chase
+      - doc-commercialnews-1957-11-06-danville-police
+  - id: oq-danville57-chain
+    question: Do Menzel and Boyd (1963), NICAP (1964) and later catalogues each draw on the same press item, or on one another?
+    records: []
+  - id: oq-danville57-intcat
+    question: INTCAT is said to give two officers, a bright white light low in the sky turning amber to orange, and a Rodeghier
+      1981 (p. 12) source; secondary summaries differ on whether it also mentions a Blue Book file or a comment about a balloon.
+      The page was not read.
+    records:
+      - doc-intcat-1957-blog
+  - id: oq-danville57-bluebook
+    question: Is there a Blue Book file for it? None was found in the archive listing (the Paris, Illinois, entry of 5 Nov
+      is a different town with no shown link).
+    records: []
+  - id: oq-danville57-gross
+    question: 'Does Gross, UFOs: A History, for 6 Nov 1957 cover it (reportedly "two Illinois state policemen")? The volume
+      is image-only and was not read.'
+    records: []
+claims_ledger:
+  - claim: Police chased a UFO near Danville and could not notify headquarters because the radio went dead.
+    status_as_written: Listed by NICAP as an electromagnetic effect, from the Hammond Times of 7 Nov per Appendix E. No officer
+      account or technical check has been read.
+    refs:
+      - doc-nicap-challenge-of-ufos-appendix-e-entry-54
+      - doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+  - claim: The pursuit covered 15 miles.
+    status_as_written: In NICAP Section XI only; not in Appendix E.
+    refs:
+      - doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+narrative_drift:
+  - topic: What the officers did and the radio
+    earliest: 'Menzel and Boyd, 1963: police in squad cars pursued UFOs at Danville among other towns; no date, no radio detail'
+    later: 'NICAP Appendix E: 6 Nov 1957, police chased a UFO, radio dead (cites Hammond Times 7 Nov); NICAP 1964 Section
+      XI: State Police chased it 15 miles with radio failure; INTCAT (2012, not read): two officers and an amber-to-orange
+      light, per secondary summaries'
+    refs:
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+      - doc-nicap-challenge-of-ufos-appendix-e-entry-54
+      - doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+      - doc-intcat-1957-blog
+timeline:
+  - start: '1957-11-06'
+    when: 6 Nov 1957 (night not stated)
+    what: Police chase a UFO near Danville; radio goes dead, per NICAP.
+    records:
+      - rpt-1957-11-06-danville-illinois-police-chase
+    sources:
+      - ref: doc-nicap-challenge-of-ufos-appendix-e-entry-54
+        strength: secondary_only
+      - ref: doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+        strength: secondary_only
+  - start: '1957-11-07'
+    when: 7 Nov 1957
+    what: Hammond (Ind.) Times item, as cited by NICAP; not seen.
+    records:
+      - doc-hammondtimes-1957-11-07-danville-police-chase
+    sources:
+      - ref: doc-hammondtimes-1957-11-07-danville-police-chase
+        strength: located
+  - start: '1963'
+    when: '1963'
+    what: Menzel and Boyd list police squad-car pursuits at Danville, Elmwood Park and Hammond.
+    records:
+      - doc-menzel-boyd-1963-world-of-flying-saucers
+    sources:
+      - ref: doc-menzel-boyd-1963-world-of-flying-saucers
+        strength: secondary_only
+  - start: '1964'
+    when: '1964'
+    what: NICAP prints the Danville entry in The UFO Evidence (Sections VIII and XI).
+    records:
+      - doc-nicap-1964-ufo-evidence-section-viii-case-67
+      - doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+    sources:
+      - ref: doc-nicap-1964-ufo-evidence-section-xi-nov-1957
+        strength: secondary_only
