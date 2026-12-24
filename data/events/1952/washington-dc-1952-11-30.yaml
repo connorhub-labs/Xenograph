@@ -1,0 +1,226 @@
+id: evt-washington-dc-1952-11-30
+record_type: event
+event_kind: encounter
+title: Washington National Airport radar blips, 29-30 November 1952
+category: uap
+description: 'On the night of 29-30 November 1952 staff at the Washington National Airport air route traffic control center
+  reported numerous radar blips with sporadic appearances and disappearances, compared in the Air Force file with the July
+  1952 Washington radar reports. A pilot at 6,000 ft and the Andrews watch supervisor saw nothing at the position. Project
+  Blue Book left the case Unknown/Unidentified; a UFO-research chronology calls it unlike July and suggestive of anomalous
+  propagation. The sources are thin: one case file, a listing and a chronology entry; no press coverage was found.'
+period:
+  start: '1952-11-29'
+  end: '1952-11-30'
+region: Washington, D.C., and Andrews Air Force Base, Maryland
+write_up: docs/events/washington-dc-1952-11-30.md
+case_types:
+  - radar_visual
+duration:
+  as_written: Indefinite
+  source: doc-bb-1952-11-30-washington-radar-file-2253
+witnesses_summary:
+  - role: official
+    note: Civil Aeronautics Administration staff at the control center; the card says radar operators and the listing says
+      Military.
+    source: doc-bb-1952-11-30-washington-radar-file-2253
+objects_summary:
+  text: Numerous radar blips like normal planes except for sporadic appearance and disappearance; no visual sighting.
+  source: doc-bb-1952-11-30-washington-radar-file-2253
+explanation_families:
+  - id: left_unidentified
+    label: Left Unknown / Unidentified in the Air Force file
+  - id: radar_propagation
+    label: A radar propagation effect
+members:
+  reports:
+    - bluebook-1952-11-30-washington-d-c-2
+  documents:
+    - doc-bb-1952-11-30-washington-radar-file-2253
+    - doc-nicap-chronology-1952-11-30-washington
+    - doc-archiveorg-bb-1952-11-washington-dc-9169959
+    - doc-press-1952-12-washington-radar-blips-lead
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-16
+    - doc-patrickgross-2015-bluebook-unknowns-list
+  people:
+    - person:dewey-fournet
+  analyses:
+    - ana-bluebook-1952-11-30-washington-d-c-2-af-evaluation
+    - ana-nicap-chronology-1952-11-30-washington-propagation
+timeline:
+  - when: Jul 19-20 and 26-27, 1952
+    start: '1952-07-19'
+    what: Washington radar reports of July 1952, which the file's source compares with this case (see evt-washington-dc-1952-07).
+    sources:
+      - ref: doc-bb-1952-11-30-washington-radar-file-2253
+        strength: verified_primary
+  - when: Nov 29, 1952, night
+    start: '1952-11-29'
+    what: The first teletype says the same blips were seen at the same place and time the night before (the figures are unreadable);
+      NICAP prints the date as 29 November with question marks.
+    sources:
+      - ref: doc-bb-1952-11-30-washington-radar-file-2253
+        strength: verified_primary
+      - ref: doc-nicap-chronology-1952-11-30-washington
+        strength: secondary_only
+  - when: Nov 30, 1952
+    start: '1952-11-30'
+    what: A staff message to Blue Book is dated 30 November in its heading; it quotes a former senior controller and says
+      CAA staff sketched scope patterns to be forwarded.
+    sources:
+      - ref: doc-archiveorg-bb-1952-11-washington-dc-9169959
+        strength: located
+  - when: Nov 30, 1952, 12:30 a.m. EST
+    start: 1952-11-30T00:30-05:00
+    what: Time on the record card; numerous blips on the scope at the control center, some apparently over Andrews AFB.
+    records:
+      - bluebook-1952-11-30-washington-d-c-2
+    sources:
+      - ref: doc-bb-1952-11-30-washington-radar-file-2253
+        strength: verified_primary
+      - ref: doc-nicap-chronology-1952-11-30-washington
+        strength: secondary_only
+  - when: Undated
+    start: 1952-12
+    what: Blue Book evaluates the case Unknown on the card and worksheet and lists it as Unidentified; weather charts were
+      still awaited.
+    records:
+      - ana-bluebook-1952-11-30-washington-d-c-2-af-evaluation
+    sources:
+      - ref: doc-bb-1952-11-30-washington-radar-file-2253
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: Dec 1-2, 1952
+    start: '1952-12-01'
+    what: Date stamps on the two teletypes in the file; a handwritten note on the first says no action taken.
+    sources:
+      - ref: doc-bb-1952-11-30-washington-radar-file-2253
+        strength: verified_primary
+  - when: '2015'
+    start: '2015'
+    what: Patrick Gross's list of Blue Book unknowns includes file 2253.
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+conflicts:
+  - id: cf-wdc521130-observer
+    record: bluebook-1952-11-30-washington-d-c-2
+    field: witnesses.kind
+    description: 'Who made the report: the card says radar operators, the case listing says Military, the teletype names a
+      civilian specialist, NICAP says that specialist was not a radar operator or controller.'
+    status: open
+    candidates:
+      - value: radar operators
+        refs:
+          - doc-bb-1952-11-30-washington-radar-file-2253
+      - value: Military (listing)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+      - value: a CAA senior airways specialist, not an operator or controller (NICAP)
+        refs:
+          - doc-nicap-chronology-1952-11-30-washington
+    related_analyses: []
+    next_step: '"Lean: none. Next: read the unredacted teletype or the center''s own records."'
+  - id: cf-wdc521130-speed
+    record: bluebook-1952-11-30-washington-d-c-2
+    field: features.motion
+    description: How the targets moved.
+    status: open
+    candidates:
+      - value: speed and manoeuvres like normal planes, figures unreadable; worksheet marks a violent direction change
+        refs:
+          - doc-bb-1952-11-30-washington-radar-file-2253
+      - value: slow-moving, 90-100 mph (NICAP)
+        refs:
+          - doc-nicap-chronology-1952-11-30-washington
+    related_analyses:
+      - ana-nicap-chronology-1952-11-30-washington-propagation
+    next_step: '"Lean: none. Next: a sharper copy of the first teletype."'
+  - id: cf-wdc521130-prevnight
+    record: bluebook-1952-11-30-washington-d-c-2
+    field: observed.start
+    description: The date of the earlier night of blips.
+    status: open
+    candidates:
+      - value: '"last night", digits unreadable (teletype)'
+        refs:
+          - doc-bb-1952-11-30-washington-radar-file-2253
+      - value: Nov. 29, with question marks (NICAP)
+        refs:
+          - doc-nicap-chronology-1952-11-30-washington
+    related_analyses: []
+    next_step: '"Lean: minor. Next: the teletype group time on a clearer copy."'
+  - id: cf-wdc521130-july
+    record: bluebook-1952-11-30-washington-d-c-2
+    field: comparison with July 1952
+    description: Whether the case resembles the July 1952 Washington radar reports.
+    status: open
+    candidates:
+      - value: very similar to 19 and 26 July (file source)
+        refs:
+          - doc-bb-1952-11-30-washington-radar-file-2253
+      - value: 'not similar: no visual confirmation, no second radar, no scramble (NICAP chronology)'
+        refs:
+          - doc-nicap-chronology-1952-11-30-washington
+    related_analyses:
+      - ana-nicap-chronology-1952-11-30-washington-propagation
+      - ana-bluebook-1952-11-30-washington-d-c-2-af-evaluation
+    next_step: '"Lean: both are attributed, none chosen. Next: the weather charts and any later evaluation."'
+open_questions:
+  - id: oq-wdc521130-press
+    question: 'Did the Evening Star, Washington Post or New York Times report the blips on 1-3 December 1952? Next to check:
+      a newspaper archive search.'
+    records:
+      - doc-press-1952-12-washington-radar-blips-lead
+  - id: oq-wdc521130-sketches
+    question: Do the CAA scope sketches or the radiosonde and adiabatic charts survive? None is in the file.
+    records:
+      - doc-bb-1952-11-30-washington-radar-file-2253
+  - id: oq-wdc521130-archive
+    question: Which pages of the archive.org item belong to this case beyond the six frames of the file? Only matching passages
+      were found.
+    records:
+      - doc-archiveorg-bb-1952-11-washington-dc-9169959
+  - id: oq-wdc521130-nicap
+    question: Which of NICAP's listed sources gives the propagation remark and the 90-100 mph figure?
+    records:
+      - doc-nicap-chronology-1952-11-30-washington
+claims_ledger:
+  - claim: Numerous radar blips behaved like normal planes except for sporadic appearance and disappearance.
+    status_as_written: Stated on the record card and first teletype; the specialist's account is the only source for it.
+    refs:
+      - doc-bb-1952-11-30-washington-radar-file-2253
+  - claim: The blips were very similar to the July 1952 Washington radar sightings.
+    status_as_written: Written as the source's statement; NICAP's entry says the case was unlike July.
+    refs:
+      - doc-bb-1952-11-30-washington-radar-file-2253
+      - doc-nicap-chronology-1952-11-30-washington
+  - claim: The targets were slow, 90-100 mph.
+    status_as_written: Given by NICAP only; the file's figures are unreadable.
+    refs:
+      - doc-nicap-chronology-1952-11-30-washington
+narrative_drift:
+  - topic: Resemblance to July 1952
+    earliest: 'Teletypes and card, 30 Nov - 2 Dec 1952: very similar, identical with normal planes.'
+    later: 'NICAP chronology (undated): not similar to July; suggestive of anomalous propagation.'
+    refs:
+      - doc-bb-1952-11-30-washington-radar-file-2253
+      - doc-nicap-chronology-1952-11-30-washington
+  - topic: Evaluation
+    earliest: 'File: Unknown, weather charts awaited.'
+    later: 'Case listing: Unidentified; Gross list, 2015: among the unknowns.'
+    refs:
+      - doc-bb-1952-11-30-washington-radar-file-2253
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-patrickgross-2015-bluebook-unknowns-list
+  - topic: Who reported it and how fast
+    earliest: 'File: radar operators / staff; speeds like normal planes.'
+    later: 'NICAP: a civilian specialist, not an operator; slow, 90-100 mph.'
+    refs:
+      - doc-bb-1952-11-30-washington-radar-file-2253
+      - doc-nicap-chronology-1952-11-30-washington
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
