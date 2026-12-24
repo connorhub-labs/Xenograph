@@ -16,7 +16,7 @@ name: auto-release
 #   RELEASE_QUIET_MIN       a branch counts as finished this many minutes after its last commit (default 10)
 #   RELEASE_MAX_BRANCHES    branches per release; the rest go in the next one (default 40)
 #   RELEASE_SINCE           ignore branches whose last commit is older than this ISO date (old leftovers)
-#   RELEASE_PRECHECK_JOBS   parallel pre-check jobs (default 8, at most 20)
+#   RELEASE_PRECHECK_JOBS   parallel pre-check jobs (default 10, at most 20)
 #   RELEASE_REQUIRE_TRAILER "on": only branches whose last commit message has a "Release: ready" trailer
 #   RELEASE_KICK_ON_PUSH    "on": release-kick.yml starts a run once build/* pushes have gone quiet
 #
@@ -283,7 +283,6 @@ jobs:
         with:
           ref: ${{ needs.plan.outputs.base }}
           fetch-depth: 0
-          filter: blob:none
           sparse-checkout: .github/release
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:

@@ -45,7 +45,7 @@ class Settings:
     quiet_min: int = 10                   # RELEASE_QUIET_MIN: a branch counts as finished this long after its last commit
     max_branches: int = 40                # RELEASE_MAX_BRANCHES: per release; the rest wait for the next one
     since: datetime | None = None         # RELEASE_SINCE: ignore branches whose last commit is older (old leftovers)
-    precheck_jobs: int = 8                # RELEASE_PRECHECK_JOBS: parallel pre-check jobs
+    precheck_jobs: int = 10               # RELEASE_PRECHECK_JOBS: parallel pre-check jobs
     require_ready_trailer: bool = False   # RELEASE_REQUIRE_TRAILER: only tips whose message has "Release: ready"
 
 
@@ -119,7 +119,7 @@ def settings_from_env(env):
         quiet_min=max(0, _int(env.get("RELEASE_QUIET_MIN"), 10)),
         max_branches=max(1, _int(env.get("RELEASE_MAX_BRANCHES"), 40)),
         since=since,
-        precheck_jobs=min(20, max(1, _int(env.get("RELEASE_PRECHECK_JOBS"), 8))),
+        precheck_jobs=min(20, max(1, _int(env.get("RELEASE_PRECHECK_JOBS"), 10))),
         require_ready_trailer=str(env.get("RELEASE_REQUIRE_TRAILER", "")).strip().lower() == "on",
     )
 
