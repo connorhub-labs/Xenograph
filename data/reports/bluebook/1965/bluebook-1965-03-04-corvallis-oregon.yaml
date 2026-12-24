@@ -5,37 +5,54 @@ source_ref:
   document: doc-bb-1965-03-04-corvallis-file-9301
   pages: p. 1-11
   also:
-  - ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 125, March 1965 list, entry 6
-    note: Blue Book's case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 330
-    item: file 9301
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-53
-    item: file 9301
-    note: The case file is on this roll (file 9301); read through the archive.org copy.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 9301 Corvallis, Oregon
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1959-1965
+      pages: PDF p. 125, March 1965 list, entry 6
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 330
+      item: file 9301
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-53
+      item: file 9301
+      note: The case file is on this roll (file 9301); read through the archive.org copy.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 9301 Corvallis, Oregon
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1965-ufo-chronology
+      item: entry for 4 March 1965, Corvallis, Oregon (BBU 9301)
+      note: 'NICAP chronology entry: time 9:23 [6:30?] p.m., three yellow-orange spheres or lights rising from the ground,
+        oily spot next day.'
+      verification: verified_ocr
   note: Case file read on the page images and text layer (record card, write-up, teletype report, laboratory report).
 category: aerial
 observed:
   start:
     as_written: 4 March 65  05/0230Z
-    value: '1965-03-05T02:30:00Z'
-    precision: approx_quarter_hour
-    status: known
+    status: conflicting
     origin: source_text
     ref: doc-bb-1965-03-04-corvallis-file-9301
-    pages: p. 1, p. 4
-    verification: verified
-    note: That is 18:30 Pacific standard time on 4 March; the teletype says 'dusk' and clear twilight. The teletype's time
-      group is typed 350230Z, read as 050230Z.
+    candidates:
+      - as_written: 4 March 65  05/0230Z
+        value: '1965-03-05T02:30:00Z'
+        origin: source_text
+        ref: doc-bb-1965-03-04-corvallis-file-9301
+        pages: p. 1, p. 4
+        verification: verified
+        note: About 18:30 Pacific standard time; the teletype says dusk.
+      - as_written: 9:23 [6:30?] p.m.
+        value: 1965-03-04T21:23
+        origin: secondary
+        ref: doc-nicap-1965-ufo-chronology
+        pages: entry for 4 March 1965 (read on the web text)
+        verification: verified_ocr
+        note: NICAP chronology entry; the bracketed 6:30 is its own query. The Gross list (doc-patrickgross-2015-bluebook-unknowns-list)
+          also gives 9:23 p.m.
+    note: The case file gives about 18:30 Pacific standard time (dusk); later UFO-research lists give 9:23 p.m. Nothing is
+      picked (conflict cf-corv65-time).
   duration:
     as_written: Several Seconds
     status: known
@@ -60,7 +77,7 @@ witnesses:
     verification: verified
     note: A farmer aged 60 and a farmhand aged about 40 or more; both private persons.
   kind:
-  - civilian
+    - civilian
 summary: At dusk on 4 March 1965 two men driving slowly on a farm road south-east of Corvallis, Oregon, saw three yellow-orange
   lights, each about the size of a tennis ball, rise almost straight up from the ground one after another a few seconds apart
   to about 200 ft and vanish, without sound. Next day one of them found a dark oily spot in his field; a laboratory analysis
@@ -72,47 +89,47 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-23'
 details:
-- text: Observed from a private car driving slowly on a road, no optical aids; clear twilight weather, ceiling unlimited,
-    visibility 30 miles, no cloud; the teletype reports no unusual conditions.
-  origin: source_text
-  ref: doc-bb-1965-03-04-corvallis-file-9301
-  pages: p. 5, p. 6
-  verification: verified
-- text: Next day the observer found one dark spot, looking like oil, on his silt-covered field and kept a soil sample; no
-    other tracks or markings.
-  origin: source_text
-  ref: doc-bb-1965-03-04-corvallis-file-9301
-  pages: p. 1, p. 3, p. 5
-  verification: verified
-- text: The Air Force Materials Laboratory (report 65-13, 14 April 1965) extracted a dirt sample and found by infrared spectrum
-    a petroleum hydrocarbon base oil; no nitrates or sulphur are mentioned in the card's comment.
-  origin: source_text
-  ref: doc-bb-1965-03-04-corvallis-file-9301
-  pages: p. 1, p. 3, p. 10
-  verification: verified
-- text: The air defense sector's intelligence officer wrote that the sighting was alleged to have occurred within ten miles
-    of Adair AFS, that a passenger verified it, that no other report had been received, that meteorological and sector personnel
-    found no correlation with known air activity or natural phenomena, and that the reliability of the sighting could not
-    be verified.
-  origin: source_text
-  ref: doc-bb-1965-03-04-corvallis-file-9301
-  pages: p. 7
-  verification: verified
-- text: 'The Air Force write-up comments (attributed to the Air Force): the sighting is similar to a fireworks display but
-    no evidence was found that anyone was shooting flares or fireworks; ''there is no explanation for the alleged sighting
-    and the case is carried as unidentified''.'
-  as_written: carried as unidentified
-  origin: source_text
-  ref: doc-bb-1965-03-04-corvallis-file-9301
-  pages: p. 1, p. 3
-  verification: verified
-- text: The record card's physical-evidence box is changed by hand to yes.
-  origin: source_text
-  ref: doc-bb-1965-03-04-corvallis-file-9301
-  pages: p. 1
-  verification: verified
+  - text: Observed from a private car driving slowly on a road, no optical aids; clear twilight weather, ceiling unlimited,
+      visibility 30 miles, no cloud; the teletype reports no unusual conditions.
+    origin: source_text
+    ref: doc-bb-1965-03-04-corvallis-file-9301
+    pages: p. 5, p. 6
+    verification: verified
+  - text: Next day the observer found one dark spot, looking like oil, on his silt-covered field and kept a soil sample; no
+      other tracks or markings.
+    origin: source_text
+    ref: doc-bb-1965-03-04-corvallis-file-9301
+    pages: p. 1, p. 3, p. 5
+    verification: verified
+  - text: The Air Force Materials Laboratory (report 65-13, 14 April 1965) extracted a dirt sample and found by infrared spectrum
+      a petroleum hydrocarbon base oil; no nitrates or sulphur are mentioned in the card's comment.
+    origin: source_text
+    ref: doc-bb-1965-03-04-corvallis-file-9301
+    pages: p. 1, p. 3, p. 10
+    verification: verified
+  - text: The air defense sector's intelligence officer wrote that the sighting was alleged to have occurred within ten miles
+      of Adair AFS, that a passenger verified it, that no other report had been received, that meteorological and sector personnel
+      found no correlation with known air activity or natural phenomena, and that the reliability of the sighting could not
+      be verified.
+    origin: source_text
+    ref: doc-bb-1965-03-04-corvallis-file-9301
+    pages: p. 7
+    verification: verified
+  - text: 'The Air Force write-up comments (attributed to the Air Force): the sighting is similar to a fireworks display but
+      no evidence was found that anyone was shooting flares or fireworks; ''there is no explanation for the alleged sighting
+      and the case is carried as unidentified''.'
+    as_written: carried as unidentified
+    origin: source_text
+    ref: doc-bb-1965-03-04-corvallis-file-9301
+    pages: p. 1, p. 3
+    verification: verified
+  - text: The record card's physical-evidence box is changed by hand to yes.
+    origin: source_text
+    ref: doc-bb-1965-03-04-corvallis-file-9301
+    pages: p. 1
+    verification: verified
 features:
   object_count:
     as_written: Three
@@ -123,37 +140,37 @@ features:
     pages: p. 1, p. 5
     verification: verified
   shape:
-  - term: sphere
-    as_written: yellow balls, about the size of a tennis ball
-    detail: Round, like a roman candle's light, apparent tennis-ball size.
-    origin: source_text
-    ref: doc-bb-1965-03-04-corvallis-file-9301
-    pages: p. 3, p. 5
-    verification: verified
+    - term: sphere
+      as_written: yellow balls, about the size of a tennis ball
+      detail: Round, like a roman candle's light, apparent tennis-ball size.
+      origin: source_text
+      ref: doc-bb-1965-03-04-corvallis-file-9301
+      pages: p. 3, p. 5
+      verification: verified
   light:
-  - color: orange_yellow
-    as_written: yellow-orange
-    detail: Three lights similar to roman candles; the lights emitted light.
-    origin: source_text
-    ref: doc-bb-1965-03-04-corvallis-file-9301
-    pages: p. 1, p. 5
-    verification: verified
+    - color: orange_yellow
+      as_written: yellow-orange
+      detail: Three lights similar to roman candles; the lights emitted light.
+      origin: source_text
+      ref: doc-bb-1965-03-04-corvallis-file-9301
+      pages: p. 1, p. 5
+      verification: verified
   motion:
-  - term: ascending
-    as_written: rising from ground several seconds apart
-    detail: Almost straight up, very fast, to about 200 ft where each vanished 'as if something came between observer and
-      observed light'.
-    origin: source_text
-    ref: doc-bb-1965-03-04-corvallis-file-9301
-    pages: p. 1, p. 3, p. 6
-    verification: verified
+    - term: ascending
+      as_written: rising from ground several seconds apart
+      detail: Almost straight up, very fast, to about 200 ft where each vanished 'as if something came between observer and
+        observed light'.
+      origin: source_text
+      ref: doc-bb-1965-03-04-corvallis-file-9301
+      pages: p. 1, p. 3, p. 6
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: 'SOUND: NONE'
-    origin: source_text
-    ref: doc-bb-1965-03-04-corvallis-file-9301
-    pages: p. 5
-    verification: verified
+    - term: none_reported
+      as_written: 'SOUND: NONE'
+      origin: source_text
+      ref: doc-bb-1965-03-04-corvallis-file-9301
+      pages: p. 5
+      verification: verified
   altitude:
     as_written: altitude of about 200 ft
     value: about 200 ft
