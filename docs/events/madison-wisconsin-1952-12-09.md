@@ -10,7 +10,7 @@ Reports say what was reported. The Blue Book evaluation is an attributed analysi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 4 located, 2 verified_ocr, 2 secondary_only, 1 verified |
+| Documents | 9 | 4 located, 2 verified, 2 verified_ocr, 1 secondary_only |
 | People | 1 | 0 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

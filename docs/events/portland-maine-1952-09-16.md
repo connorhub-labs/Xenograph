@@ -10,7 +10,7 @@ Reports say what was reported. The refuelling hypothesis, the 801st Air Division
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 10 | 4 secondary_only, 2 verified_ocr, 2 located, 1 verified, 1 known_unlocated |
+| Documents | 10 | 3 secondary_only, 2 verified, 2 verified_ocr, 2 located, 1 known_unlocated |
 | People | 1 | 0 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
