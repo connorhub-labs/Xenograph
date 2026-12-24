@@ -103,4 +103,4 @@ The dates of the NICAP pages are not established; a 10 July 2010 email on the NI
 5. Why does one woman's statement differ (`oq-trenton-1952-woman`)?
 6. Has anyone outside the Air Force proposed an identification (`oq-trenton-1952-explanations`)?
 
-Moon, planets and aircraft traffic were not checked, and no context record was made.
+Moon, planets and plane traffic were not checked, and no context record was made.

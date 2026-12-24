@@ -69,6 +69,6 @@ The date of each NICAP page is not established; the Dover texts are later than t
 4. When did the last burst end (scan text unclear; teletype 2305)?
 5. Why does one woman's statement differ?
 6. Has anyone outside the Air Force proposed an identification? None was found.
-7. Moon, planets and aircraft traffic for the night were not checked.
+7. Moon, planets and plane traffic for the night were not checked.
 
 **Source mix.** Official: one case file and two case lists. Press: thin, one wire item second-hand. UFO-research: NICAP, Sparks, Berliner, Gross, Randle, all on the Dover account. Skeptic and academic: none found.
