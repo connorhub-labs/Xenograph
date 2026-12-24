@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 105 | 76 | 43 | 123 | 350 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 147 | 130 | 53 | 201 | **539** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -388,6 +388,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: A History, 1957 (August-September), supplemental notes* (`doc-gross-1957-aug-sept-supplemental-notes`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Upland, California, 5-6 September 1957: green flashes with red tails, air intelligence report](events/upland-california-1957.md) |  |
 | *UFOs: A History, 1957 (December)* (`doc-gross-ufos-a-history-1957-dec`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Coloured objects over Mexico City airport (Col Anahuac), 13 December 1957](events/col-anahuac-mexico-1957-12-13.md) |  |
 | *UFOs: A History, 1957 (November 3rd-5th)* (`doc-gross-ufos-a-history-1957-nov-3-5`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pointer only | Abilene, Texas, orange-red light near Dyess AFB, 3 November 1957 (`evt-abilene-texas-1957-11-03`) |  |
+| *UFOs: A History, 1957 (November 6th)* (`doc-gross-ufos-a-history-1957-nov-6`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pointer only | Boerne, Texas, orange-red object seen by a young girl, 6 November 1957 (`evt-boerne-texas-1957-11-06`) |  |
 | *UFOs: A History, 1957 (October-November, part 2), supplemental notes* (`doc-gross-1957-oct-nov-supplemental-notes-2`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Tehran, 23 October 1957: a high vapor trail seen by an Army attache's master sergeant](events/tehran-1957.md); [Tokyo Shimbun, 2 October 1957: a Soviet professor's statement on a flying disk, translated in an air intelligence report](events/japan-1957-10-02.md); [Peru, 28 October to 12 November 1957: an aqua sphere at Andahuaylas and a balloon-like object near Cajamarca (air attache report)](events/peru-1957-10-28.md); [Cajamarca, Peru, 26 October to 8 November 1957: a weather observer's theodolite readings of a gleaming object](events/peru-1957-11-08.md) |  |
 | *UFOs: A History. 1946: The Ghost Rockets* (`doc-gross-ufos-history-1946-ghost-rockets`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
 | *Zabludivshiesya vo vremeni (Lost in Time)* (`doc-gershtein-zabludivshiesya-vo-vremeni`) | Mikhail Gershtein | n.d. | Pages or parts checked | [Ogre (Ogra), Latvia, 26 July 1965: observers of noctilucent clouds report a group of spheres](events/ogre-1965.md) |  |
