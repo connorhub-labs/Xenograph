@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 107 | 76 | 44 | 136 | 366 |
+| [Books](#books) | 1 | 2 | 107 | 76 | 44 | 137 | 367 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 149 | 130 | 54 | 214 | **555** |
+| **All** | 2 | 6 | 149 | 130 | 54 | 215 | **556** |
 
 Not listed: 196 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -120,6 +120,7 @@ Not listed: 196 footage and recording documents (medium `recording`: sensor vide
 | *Philip J. Klass, UFOs Explained (Random House, 1974), discussion of the Lakenheath-Bentwaters case, pp. 214-215* (`doc-klass-1974-ufos-explained-lakenheath-pages`) | Philip Klass | 1974 | Known second-hand | [Lakenheath and Bentwaters, England, radar and visual reports, 13-14 August 1956](events/lakenheath-bentwaters-1956.md) |  |
 | *UFOs, Past, Present and Future* (`doc-emenegger-1974-ufos-past-present-future`) | Robert Emenegger | 1974 | Known second-hand | [Skylab crew observations, 1973](events/skylab-1973.md) |  |
 | *OVNI, dimension autre* (`doc-lob-gigi-1975-ovni-dimension-autre`) | Jacques Lob and Robert Gigi | 1975 | Not located | [Le Malmont, Draguignan: ball of light, glow and figures reported, 19 October 1973](events/draguignan-malmont-1973.md) |  |
+| *Phillips, Physical Traces Associated with UFO Sightings (1975), cases 589 and 590* (`doc-phillips-1975-physical-traces-cases-589-590`) | Ted Phillips | 1975 | Not located | Griffin, Georgia, claimed landing and soil sampling, 11 September 1973 (`evt-griffin-georgia-1973-09-11`) |  |
 | *Physical Traces Associated with UFO Sightings: A Preliminary Catalogue* (`doc-phillips-1975-physical-traces-catalogue`) | Ted Phillips | 1975 | Not located | [South Johnstone, Queensland: sugar-mill locomotive crew and a bright light, 5 November 1971](events/south-johnstone-1971-11-05.md) |  |
 | *Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study, chapter 3: The Condon Study* (`doc-mccarthy-dissertation-ch3-condon-study`)<br>Chapter of Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study (McCarthy, PhD dissertation, 1975) | Paul McCarthy | 1975 | Chapter read in full (not the whole dissertation) | [Condon Report and National Academy of Sciences review made public](events/condon-report-release-1969-01.md); [University of Colorado UFO study (Condon committee), 1966-1969](events/condon-study-1966-1969.md) |  |
 | *The Edge of Reality* (`doc-hynek-vallee-1975-edge-of-reality`) | J. Allen Hynek and Jacques Vallee | 1975 | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md); [Apollo 8 'bogie' story, 1968](events/apollo-8-1968.md); [Gemini 10 crew object reports, 1966](events/gemini-10-1966.md); [Gemini 7 'bogey' and particle reports, 1965](events/gemini-7-1965.md); [Mercury-Atlas 7 (Aurora 7) white particles and fireflies, 1962](events/mercury-atlas-7-1962.md); [Mercury-Atlas 8 (Sigma 7) particles, light and glow reports, 1962](events/mercury-atlas-8-1962.md); [Mercury-Atlas 9 (Faith 7) fireflies, reddish glow and beacon, 1963](events/mercury-atlas-9-1963.md); [Voskhod 1 'disc formation' story, 1964](events/voskhod-1-1964.md); [Voskhod 2 'object at reentry' story, 1965](events/voskhod-2-1965.md) |  |

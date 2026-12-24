@@ -1,23 +1,251 @@
 id: evt-griffin-georgia-1973-09-11
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Griffin, Georgia, claimed landing and soil sampling, 11 September 1973
 category: uap
 period:
-  start:
-    as_written: 11 Sept 1973 (date of the film)
-    value: '1973-09-11'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-wsb-1973-09-11-clanton-soil-test-newsfilm
-description: 'A WSB-TV newsfilm catalogue entry of 11 September 1973 shows a soil test in Griffin, Spalding County, Georgia,
-  at a spot where a man says a UFO landed. Not compiled yet: only the catalogue entry was seen, and no source read ties it
-  to the lights reported on the night of 9 September.'
+  start: '1973-09-10'
+  end: '1973-09-11'
+  note: The object was reported on the afternoon of 10 September (NICAP) or 9 September (one catalogue entry); WSB-TV filmed
+    the soil test on 11 September.
+description: A farmer reported that a bright golden object the size of an egg fell in smoke into his field, in the Orchard
+  Hill / Griffin area of Georgia, in September 1973. A University of Georgia soil chemist reached the site hours later and
+  found a hot, burned patch about a foot across; WSB-TV filmed him testing soil on 11 September. The record rests on a NICAP
+  newsletter item, a film catalogue entry and secondary retellings; no contemporary newspaper text and no official file was
+  read. The date and the place name differ between sources.
 referenced_by:
   - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
-members: {}
+members:
+  reports:
+    - rpt-1973-09-10-orchard-hill-golden-egg-in-field
+  documents:
+    - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+    - doc-ufo-investigator-1973-10-georgia-wave
+    - doc-intcat-1973-jan-sep
+    - doc-zanesville-times-recorder-1973-10-22-retrospective
+    - doc-dallas-morning-news-1973-09-17-egg-lays-to-much-evidence
+    - doc-san-francisco-examiner-1973-09-11-georgia-golden-object
+    - doc-tulsa-daily-world-1973-09-16-georgia-golden-object
+    - doc-griffin-daily-news-1973-09-11-to-15-golden-object
+    - doc-phillips-1975-physical-traces-cases-589-590
+  analyses:
+    - ana-anderson-1973-meteorite-or-space-debris
+    - ana-nicap-1973-golden-egg-unexplained
+  people:
+    - person:oscar-anderson-uga-griffin
+    - witness:griffin-1973-golden-egg-farmer
 record_meta:
   created: '2026-12-15'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+region: Georgia, United States
+write_up: docs/events/griffin-georgia-1973-09-11.md
+case_types:
+  - landing_trace
+duration:
+  as_written: not stated
+  source: rpt-1973-09-10-orchard-hill-golden-egg-in-field
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A farmer; not named here.
+    source: rpt-1973-09-10-orchard-hill-golden-egg-in-field
+objects_summary:
+  text: A bright golden egg-sized object reported falling in smoke, floating down with a spinning motion and later taking
+    off, leaving a hot burned patch about a foot across.
+  source: rpt-1973-09-10-orchard-hill-golden-egg-in-field
+explanation_families:
+  - id: meteorite_or_space_debris
+    label: Meteorite or space debris (soil chemist, as quoted)
+  - id: unexplained_open
+    label: Left open (NICAP)
+timeline:
+  - when: 'Monday afternoon, 10 September 1973 (INTCAT: 9 September)'
+    start: '1973-09-10'
+    what: A farmer reports a golden egg-sized object falling in smoke into his field, about 25 yards from his home; it seemed
+      to spin as it floated down and later take off.
+    records:
+      - rpt-1973-09-10-orchard-hill-golden-egg-in-field
+    sources:
+      - ref: doc-ufo-investigator-1973-10-georgia-wave
+        strength: verified_ocr_or_transcription
+      - ref: doc-intcat-1973-jan-sep
+        strength: secondary_only
+  - when: Hours later, same day
+    start: '1973-09-10'
+    what: After the farmer notifies a local radio station, the soil chemist arrives (a few hours later per NICAP; about two
+      and a half hours per a retrospective), finds the soil hot and a small patch of vegetation charred, and tests samples.
+    records:
+      - person:oscar-anderson-uga-griffin
+    sources:
+      - ref: doc-ufo-investigator-1973-10-georgia-wave
+        strength: verified_ocr_or_transcription
+      - ref: doc-zanesville-times-recorder-1973-10-22-retrospective
+        strength: located
+  - when: 11 September 1973
+    start: '1973-09-11'
+    what: WSB-TV (reporter Charles Harmon) films Dr. Anderson testing soil from where the farmer says the object landed (catalogue
+      entry only; film not viewed). INTCAT cites a San Francisco Examiner item of the same date (not read).
+    sources:
+      - ref: doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+        strength: located
+      - ref: doc-san-francisco-examiner-1973-09-11-georgia-golden-object
+        strength: located
+  - when: 14 September 1973
+    start: '1973-09-14'
+    what: NICAP reports that another Griffin-area farmer saw a golden object "as big as your head" drift down and shot at
+      it with a rifle (a separate report, not investigated by NICAP).
+    sources:
+      - ref: doc-ufo-investigator-1973-10-georgia-wave
+        strength: verified_ocr_or_transcription
+  - when: 16 to 17 September 1973
+    start: '1973-09-16'
+    what: Items are cited in the Tulsa Daily World (16 Sep) and the Dallas Morning News (17 Sep, "Egg Lays To Much Evidence");
+      neither was read.
+    sources:
+      - ref: doc-tulsa-daily-world-1973-09-16-georgia-golden-object
+        strength: located
+      - ref: doc-dallas-morning-news-1973-09-17-egg-lays-to-much-evidence
+        strength: located
+  - when: October 1973
+    start: '1973-10-01'
+    what: NICAP's UFO Investigator prints "Golden Egg Remains Unexplained", with the chemist's results, the later meteorite
+      or space-junk remark and the response of scientists NICAP consulted.
+    records:
+      - ana-anderson-1973-meteorite-or-space-debris
+      - ana-nicap-1973-golden-egg-unexplained
+    sources:
+      - ref: doc-ufo-investigator-1973-10-georgia-wave
+        strength: verified_ocr_or_transcription
+  - when: 22 October 1973 (retrospective)
+    start: '1973-10-22'
+    what: A Zanesville Times Recorder retrospective, as reprinted online, mentions the report with the surname spelt Clinton
+      and the soil near boiling point.
+    sources:
+      - ref: doc-zanesville-times-recorder-1973-10-22-retrospective
+        strength: located
+conflicts:
+  - id: cf-griffin-0911-date
+    record: rpt-1973-09-10-orchard-hill-golden-egg-in-field
+    field: observed.start
+    description: NICAP gives Monday afternoon, 10 September; an INTCAT Griffin entry gives 9 September while a second INTCAT
+      entry (Orchard Hill) gives the afternoon of 10 September. Whether the two INTCAT entries are one case is not settled.
+    status: open
+    candidates:
+      - value: 10 September 1973, afternoon
+        refs:
+          - doc-ufo-investigator-1973-10-georgia-wave
+      - value: 9 September 1973
+        refs:
+          - doc-intcat-1973-jan-sep
+    next_step: '"Lean: the 10 September date rests on the witness account read in NICAP. Next: read Griffin Daily News 11-15
+      Sep 1973 and Phillips 1975 cases 589 and 590."'
+  - id: cf-griffin-0911-place
+    record: rpt-1973-09-10-orchard-hill-golden-egg-in-field
+    field: location
+    description: The film catalogue and one INTCAT entry place the case at Griffin; NICAP places the field near Orchard Hill,
+      naming Griffin only for the chemist's station.
+    status: open
+    candidates:
+      - value: Griffin, Spalding County
+        refs:
+          - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+          - doc-intcat-1973-jan-sep
+      - value: near Orchard Hill
+        refs:
+          - doc-ufo-investigator-1973-10-georgia-wave
+    next_step: '"Lean: none; no source read says whether Orchard Hill lies in the Griffin area. Next: a Georgia gazetteer
+      or local paper."'
+  - id: cf-griffin-0911-witness-name
+    record: witness:griffin-1973-golden-egg-farmer
+    field: surname spelling
+    description: The film catalogue spells the contributor Clanton; a retrospective gives Clinton; INTCAT gives Clayton, Clanton
+      and Clinton. The NICAP item does not name him.
+    status: open
+    candidates:
+      - value: Clanton
+        refs:
+          - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+      - value: Clinton
+        refs:
+          - doc-zanesville-times-recorder-1973-10-22-retrospective
+      - value: Clayton / Clanton / Clinton
+        refs:
+          - doc-intcat-1973-jan-sep
+    next_step: '"Lean: none. Next: a contemporary paper. No name is recorded here."'
+open_questions:
+  - id: oq-griffin-0911-same-case
+    question: Are INTCAT's Griffin 9 September and Orchard Hill 10 September entries one case, and is the WSB film of the
+      same field?
+    records:
+      - rpt-1973-09-10-orchard-hill-golden-egg-in-field
+      - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+  - id: oq-griffin-0911-lab
+    question: What were the soil results in detail, and was any analysis published beyond the NICAP summary?
+    records:
+      - ana-anderson-1973-meteorite-or-space-debris
+  - id: oq-griffin-0911-hour
+    question: At what hour did the object fall, and what was the weather?
+    records:
+      - rpt-1973-09-10-orchard-hill-golden-egg-in-field
+  - id: oq-griffin-0911-film
+    question: What does the 2 min 5 s WSB clip show, and does it show the farmer?
+    records:
+      - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+  - id: oq-griffin-0911-columbus
+    question: Does the Columbus Dispatch item of 21 September concern the 19 September Griffin egg-shaped report, this case,
+      or another?
+    next_sources:
+      - doc-columbus-dispatch-1973-09-21-ufo-class-at-college
+  - id: oq-griffin-0911-unread
+    question: What do Phillips 1975, the Griffin Daily News, the wire services and the Atlanta papers say? None was read.
+    next_sources:
+      - doc-phillips-1975-physical-traces-cases-589-590
+      - doc-griffin-daily-news-1973-09-11-to-15-golden-object
+claims_ledger:
+  - claim: A bright golden egg-sized object fell in smoke into a farmer's field.
+    status_as_written: The farmer's account as printed by NICAP; no pieces were found.
+    independent_sources: One periodical read; the film catalogue and retrospective agree a UFO landing was claimed.
+    refs:
+      - doc-ufo-investigator-1973-10-georgia-wave
+      - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+      - rpt-1973-09-10-orchard-hill-golden-egg-in-field
+  - claim: A burned area about a foot across, still hot, was found hours later.
+    status_as_written: Reported by the chemist via NICAP; the retrospective says near boiling point.
+    refs:
+      - doc-ufo-investigator-1973-10-georgia-wave
+      - doc-zanesville-times-recorder-1973-10-22-retrospective
+  - claim: Soil tests showed high copper and chromium, no proof that an object landed, and no elements common to burning devices
+      and fuels.
+    status_as_written: The chemist's statement as reported by NICAP; no lab report read.
+    refs:
+      - doc-ufo-investigator-1973-10-georgia-wave
+  - claim: The object could have been a meteorite or space junk.
+    status_as_written: Attributed to the chemist; NICAP's consulted scientists called it not a strong possibility.
+    refs:
+      - ana-anderson-1973-meteorite-or-space-debris
+      - ana-nicap-1973-golden-egg-unexplained
+narrative_drift:
+  - topic: Date and place
+    earliest: 'WSB catalogue (11 Sep 1973): soil test at Griffin where "Clanton" says a UFO landed; INTCAT Griffin entry:
+      9 September.'
+    later: 'NICAP (Oct 1973): Monday afternoon, 10 September, near Orchard Hill. The 22 Oct retrospective gives no date or
+      place in the text read.'
+    refs:
+      - doc-wsb-1973-09-11-clanton-soil-test-newsfilm
+      - doc-ufo-investigator-1973-10-georgia-wave
+      - doc-intcat-1973-jan-sep
+      - doc-zanesville-times-recorder-1973-10-22-retrospective
+  - topic: Time before the chemist arrived
+    earliest: 'NICAP, October 1973: "a few hours".'
+    later: 'Zanesville retrospective: about two and a half hours; soil near boiling point. NICAP says only that it was hot
+      to the touch.'
+    refs:
+      - doc-ufo-investigator-1973-10-georgia-wave
+      - doc-zanesville-times-recorder-1973-10-22-retrospective
+  - topic: Explanation
+    earliest: 'NICAP: the chemist found no proof an object landed and could not rule out a fake.'
+    later: 'NICAP: he was later quoted on a meteorite or space-junk possibility, which consulted scientists doubted.'
+    refs:
+      - doc-ufo-investigator-1973-10-georgia-wave
