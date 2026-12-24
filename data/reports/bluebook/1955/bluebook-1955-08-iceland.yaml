@@ -23,6 +23,12 @@ source_ref:
     item: 3699 Iceland
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-ufocasebook-bluebook-unknowns-2-1955-iceland
+    note: Web list entry (11:45 a.m., a second lieutenant, no file number); cites no source.
+    verification: secondary_only
+  - ref: doc-nicap-ridge-1955-chronology
+    note: NICAP chronology page; same entry wording as the UFO Casebook list, so not independent. Read as text, not rechecked.
+    verification: secondary_only
   note: Case file read on the page images of an archive.org copy (page numbers below are scan pages).
 category: aerial
 observed:
@@ -30,12 +36,27 @@ observed:
     as_written: 11/1245Z (card); 11 1245Z (teletype)
     value: 1955-08-11T12:45Z
     precision: minute
-    status: known
+    status: conflicting
     origin: source_text
     ref: doc-bb-1955-08-11-iceland-file-3699
     pages: p. 1, p. 3
     verification: verified
-    note: Daytime sighting; the teletype says day.
+    note: Daytime sighting; the teletype says day. Two web lists give 11:45 a.m. (see cf-iceland-1955-time).
+    candidates:
+      - as_written: 11/1245Z (card); 11 1245Z (teletype)
+        value: 1955-08-11T12:45Z
+        origin: source_text
+        ref: doc-bb-1955-08-11-iceland-file-3699
+        pages: p. 1, p. 3
+        verification: verified
+      - as_written: 11:45 a.m.
+        origin: secondary
+        ref: doc-ufocasebook-bluebook-unknowns-2-1955-iceland
+        verification: secondary_only
+      - as_written: 11:45 a.m.
+        origin: secondary
+        ref: doc-nicap-ridge-1955-chronology
+        verification: secondary_only
   duration:
     as_written: THREE TO FOUR MIN
     value: 3-4 min
