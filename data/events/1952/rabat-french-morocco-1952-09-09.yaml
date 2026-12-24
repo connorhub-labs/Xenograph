@@ -1,0 +1,151 @@
+id: evt-rabat-french-morocco-1952-09-09
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Rabat, French Morocco, disc-shaped object with eight lights, 9 September 1952
+category: uap
+period:
+  start: '1952-09-09'
+  end: '1952-09-09'
+description: "A civilian employee of the U.S. Air Force's 5th Air Division headquarters at Rabat, French Morocco, reported that on the evening of 9 September 1952 he saw from his home, for about five seconds, a soundless disc-shaped object heading north-west and turning west to south-west. It showed eight evenly spaced white lights in an unbroken line and moved, he judged, at about twice the apparent speed of a T-33 jet trainer. French civil air control reported no known air activity. The 5th Air Division's intelligence directorate interviewed him the next morning and teletyped the report; Blue Book's case listing evaluates it as unidentified. The record rests on the Blue Book case file (read on page images, dark in places), its listing and one later NICAP chronology entry; no press report, skeptic comment or other explanation was found."
+members:
+  reports:
+    - bluebook-1952-09-09-rabat-french-morocco
+  documents:
+    - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-15
+    - doc-nicap-1952-chronology-rabat
+    - doc-patrickgross-2015-bluebook-unknowns-list
+  analyses:
+    - ana-bluebook-1952-09-09-rabat-french-morocco-af-evaluation
+write_up: docs/events/rabat-french-morocco-1952-09-09.md
+record_meta:
+  created: '2026-12-22'
+  created_by: xenograph (claude)
+region: Rabat, French Morocco
+case_types:
+  - lights
+duration:
+  as_written: 5 seconds
+  source: bluebook-1952-09-09-rabat-french-morocco
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A civilian employee of the Air Force at Headquarters, 5th Air Division; name blacked out on the report and not recorded here.
+    source: bluebook-1952-09-09-rabat-french-morocco
+objects_summary:
+  text: One disc-shaped, soundless object carrying eight evenly spaced white lights in an unbroken line, heading north-west and turning west to south-west.
+  source: bluebook-1952-09-09-rabat-french-morocco
+conflicts:
+  - id: cf-rabat52-time-window
+    record: bluebook-1952-09-09-rabat-french-morocco
+    field: observed.start
+    description: The case file gives the time of the sighting in Greenwich time in several ways, and the end of the window differs between the teletype and the report.
+    status: open
+    next_step: 'Lean: none. Next: a clearer copy of the teletype (scans n1-n2) and the local clock in force in French Morocco in September 1952 (oq-rabat52-clock).'
+    candidates:
+      - value: about 2100Z to 2110Z (report part II)
+        refs:
+          - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+      - value: between 2100 and about 2140Z (teletype; the second figure is blurred and read as 2140)
+        refs:
+          - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+      - value: GMT 2100 (record card)
+        refs:
+          - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+      - value: 9 p.m., zone not stated (NICAP chronology)
+        refs:
+          - doc-nicap-1952-chronology-rabat
+timeline:
+  - start: '1952-09'
+    when: Sep 1952 list, date not read
+    what: Blue Book's case listing evaluates the case as unidentified; the record card has Unknown ticked.
+    records:
+      - ana-bluebook-1952-09-09-rabat-french-morocco-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - start: '1952-09-09'
+    when: Undated compilation
+    what: The NICAP 1952 chronology lists the case under 9 Sept. 1952 with Blue Book unknown number 2062, citing Berliner (the Berliner list of unknowns).
+    records:
+      - doc-nicap-1952-chronology-rabat
+    sources:
+      - ref: doc-nicap-1952-chronology-rabat
+        strength: secondary_only
+  - start: '1952-09-09T21:00Z'
+    when: 9 Sep 1952, about 2100-2110Z
+    what: The source sees the object from his residence in Rabat for about five seconds. Local Moroccan time is not stated in the file.
+    records:
+      - bluebook-1952-09-09-rabat-french-morocco
+    sources:
+      - ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+        strength: verified_primary
+  - start: '1952-09-10'
+    when: 10 Sep 1952
+    what: The Air Intelligence Information Report is dated, and an Operational Immediate teletype from the 5th Air Division at Rabat goes out at about 1500Z.
+    records:
+      - bluebook-1952-09-09-rabat-french-morocco
+    sources:
+      - ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+        strength: verified_primary
+  - start: '1952-09-10T08:30'
+    when: 10 Sep 1952, 0830
+    what: The source is interviewed at Headquarters, 5th Air Division, by the Directorate of Intelligence (time zone not stated).
+    records:
+      - bluebook-1952-09-09-rabat-french-morocco
+    sources:
+      - ref: doc-bb-1952-09-09-rabat-french-morocco-file-2062
+        strength: verified_primary
+open_questions:
+  - id: oq-rabat52-clock
+    question: What clock was in force in French Morocco on 9 September 1952, and so what local time does 2100Z correspond to? No source read states local time.
+    records:
+      - bluebook-1952-09-09-rabat-french-morocco
+  - id: oq-rabat52-reasoning
+    question: Why did Blue Book list the case as unidentified? The scan holds no worksheet or evaluation sheet, the evaluation line of the report (read as F-6) and the sketches are dark, and the date of the evaluation was not read.
+    next_sources:
+      - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    records:
+      - ana-bluebook-1952-09-09-rabat-french-morocco-af-evaluation
+  - id: oq-rabat52-press
+    question: Did any newspaper (Stars and Stripes, or the Rabat and Casablanca French-language press) print the sighting? None was found.
+    records: []
+  - id: oq-rabat52-other
+    question: Were other people, in Rabat or elsewhere, reporting lights that evening? The file names only one source, and no other report was found.
+    records: []
+claims_ledger:
+  - claim: One person saw a disc-shaped object with eight white lights for about five seconds.
+    refs:
+      - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    status_as_written: The record card, teletype and report all give a single source, a civilian Air Force employee; Blue Book lists the case as unidentified.
+  - claim: The object moved at about twice the apparent speed of a T-33.
+    refs:
+      - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+      - doc-nicap-1952-chronology-rabat
+    status_as_written: The file gives the speed as the source's estimate; altitude was not determined; the NICAP chronology repeats the comparison.
+  - claim: French civil air control knew of no air activity in the area.
+    refs:
+      - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+    status_as_written: Stated on the teletype and report as information from French civil air control; the lines are partly legible.
+narrative_drift:
+  - topic: The lights
+    earliest: 'Case file, 10 Sep 1952: eight white lights evenly spaced in an unbroken line on a disc-shaped object, like lights seen in fog'
+    later: 'NICAP chronology (undated web page): a disc with lights along part of its circumference'
+    refs:
+      - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+      - doc-nicap-1952-chronology-rabat
+  - topic: The witness
+    earliest: 'Case file: a civilian employee of the Air Force at HQ 5th Air Division, with 3.5 years of auxiliary work on naval planes'
+    later: 'NICAP chronology: an Air Force intelligence civilian illustrator'
+    refs:
+      - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+      - doc-nicap-1952-chronology-rabat
+  - topic: Time
+    earliest: 'Case file: about 2100Z (report part II: 2100-2110Z)'
+    later: 'NICAP chronology: 9 p.m., zone not stated'
+    refs:
+      - doc-bb-1952-09-09-rabat-french-morocco-file-2062
+      - doc-nicap-1952-chronology-rabat
