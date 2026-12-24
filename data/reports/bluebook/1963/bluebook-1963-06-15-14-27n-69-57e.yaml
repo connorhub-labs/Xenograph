@@ -27,15 +27,29 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: 15/1539Z (card); At 151539Z (letter)
-    value: '1963-06-15T15:39:00Z'
-    precision: minute
-    status: known
-    origin: source_text
-    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
-    pages: p. 1, p. 3, p. 5
-    verification: verified
-    note: The sketch marks first sighting at 151539 GMT and the object gone at 151543 GMT.
+    as_written: 15/1539Z (card); At 151539Z (letter); 10:39 a.m. (later lists)
+    status: conflicting
+    candidates:
+    - value: '1963-06-15T15:39:00Z'
+      as_written: 15/1539Z
+      origin: source_text
+      ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+      pages: p. 1, p. 3, p. 5
+      verification: verified
+      note: GMT on the card, letter and sketch; the sketch marks first sighting 151539 and gone 151543.
+    - value: 10:39 a.m. (15 June 1963; zone not stated)
+      as_written: 10:39 a.m.
+      origin: secondary
+      ref: doc-gross-1963-bluebook-unknowns-page
+      pages: entry for 15 June 1963
+      verification: verified
+      note: Also in the NICAP chronology (doc-nicap-1963-ufo-chronology-thetis).
+    - value: 8:39 p.m. (search snippet only)
+      as_written: 8:39 p.m.
+      origin: secondary
+      ref: doc-mysterioustimes-2024-06-15-thetis-entry
+      verification: unverified
+      note: Page not opened.
   duration:
     as_written: 3-4 minutes
     value: 3-4 min
@@ -47,9 +61,22 @@ observed:
     verification: verified
 location:
   as_written: 14 27 N 69 57 E (Indian Ocean)
-  status: known
-  origin: source_text
-  ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+  status: conflicting
+  candidates:
+  - value: 14 27 N 69 57 E, Indian Ocean, vessel bound for Ras Tanura, Saudi Arabia
+    as_written: 14 27 N 69 57 E (Indian Ocean)
+    origin: source_text
+    ref: doc-bb-1963-06-15-14-27n-69-57e-file-8388
+    pages: p. 1, p. 3
+    verification: verified
+    note: The vessel's position at 1539 GMT.
+  - value: about 200 miles north of Venezuela (with the same coordinates)
+    as_written: 200 miles north of Venezuela (14 27 N, 69 57 E)
+    origin: secondary
+    ref: doc-gross-1963-bluebook-unknowns-page
+    pages: entry for 15 June 1963
+    verification: verified
+    note: The NICAP chronology has the same place wording.
   note: 'The position is the vessel''s; the letter is a merchant vessel master''s letter written on a third mate''s observation.
     Full wording on the page: 14 27 N 69 57 E (Indian Ocean); the vessel''s position at 1539 GMT, en route to Ras Tanura,
     Saudi Arabia Pages: p. 1, p. 3.'
