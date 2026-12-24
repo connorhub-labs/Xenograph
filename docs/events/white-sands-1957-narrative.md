@@ -55,6 +55,6 @@ NICAP's *The UFO Evidence* (1964, pp. 167-169) refers to the patrols and counts 
 - **The interview report.** Who wrote the unsigned report of pp. 3-5, and when (`oq-white-sands-interview-report`)?
 - **D193.** Is it identical to pages 20-25 of the folder, and is its distribution sheet (stamped 18 November 1957) in the folder copy (`oq-white-sands-d193-copy`)?
 - **The press statement.** Which patrol did it describe, and why "1 p.m." (`oq-white-sands-press-statement`)?
-- **Stokes.** Is the stalled-car claim near Orogrande on 4 November a separate event? The ATIC message of 10 November says a medical examination found no burns and that he admitted earlier radio fade-outs (`oq-white-sands-stokes`; stub `evt-white-sands-stokes-1957-11`).
+- **Stokes.** The stalled-car report near Orogrande on 4 November has its own record (`evt-white-sands-stokes-1957-11`), with a different witness and place. The ATIC message of 10 November says a medical examination found no burns and that he admitted earlier radio fade-outs (`oq-white-sands-stokes`).
 - **The count of 14.** Does NICAP's figure match Blue Book entries dated 3 November (`oq-white-sands-count-14`)?
 - **Unread sources.** Gross's chronology, NICAP's *UFO Investigator* (December 1957), the APRO Bulletin (November 1957), Randle (2021), Keyhoe (1960) and the three unlocated newspapers (`oq-white-sands-unread`).
