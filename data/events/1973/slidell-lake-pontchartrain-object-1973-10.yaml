@@ -1,23 +1,139 @@
 id: evt-slidell-lake-pontchartrain-object-1973-10
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Slidell, Louisiana, red-glowing object near Lake Pontchartrain, mid-October 1973
 category: uap
 period:
-  start:
-    as_written: (reported in a UPI item of 16 October 1973)
-    value: 1973-10
-    precision: month
-    status: known
-    origin: press
-    ref: doc-crescentnews-1973-10-16-ufo-attacks-cruiser
-description: 'A UPI item of 16 October 1973 says a man driving home near Slidell saw a red-glowing object, 15 to 20 feet across,
-  about 125 to 200 feet up, that faded over five or six minutes and seemed to rise from Lake Pontchartrain. Not compiled yet:
-  it is a single press item, and its date is not checked.'
+  start: '1973-10-15'
+  end: '1973-10-16'
+  note: 'Window only: the wire text says ''tonight'' (see cf-slidell-lake-date); nothing is picked.'
+description: A UPI item printed on 16 October 1973 reports that a man driving home near Slidell, Louisiana, across Lake Pontchartrain
+  from New Orleans, saw a red-glowing object. He was quoted giving its size as 15 or 20 feet across, with a streak about a
+  foot wide through the middle, and its height as about 125 to 200 feet; it gradually disappeared over five to six minutes
+  and looked as if it came out of the lake. He said it was too large for the moon and was not a balloon. The item gives no
+  time, road, direction, other witnesses or official response, and 'tonight' fixes the date only to 15 or 16 October. Two
+  printed versions were read (the full UPI text and a shorter Cincinnati Post paragraph); no official, UFO-research or skeptic
+  source was found.
 referenced_by:
   - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
-members: {}
+members:
+  reports:
+    - rpt-1973-10-15-slidell-lake-pontchartrain-red-glow
+  documents:
+    - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+    - doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+    - doc-slidell-daily-times-1973-10-16-lead
+    - doc-times-picayune-1973-10-16-lead
+    - doc-nicap-madar-1973-regional-data
+  people:
+    - person:lloyd-mercier-slidell-1973
 record_meta:
   created: '2026-12-15'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-24'
+region: Slidell, St. Tammany Parish, Louisiana, USA
+case_types:
+  - lights
+duration:
+  as_written: five to six minutes
+  approx_minutes: 5
+  source: rpt-1973-10-15-slidell-lake-pontchartrain-red-glow
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A man driving home, named in the press.
+    source: rpt-1973-10-15-slidell-lake-pontchartrain-red-glow
+objects_summary:
+  text: A red glow, said to be 15 to 20 feet across with a foot-wide streak through its middle, 125 to 200 feet up, fading
+    over five to six minutes.
+  source: rpt-1973-10-15-slidell-lake-pontchartrain-red-glow
+timeline:
+  - when: 15 or 16 Oct 1973 (uncertain), evening
+    start: '1973-10-15'
+    what: A man driving home near Slidell sees a red-glowing object for five to six minutes; the date is only 'tonight' in
+      the wire text.
+    records:
+      - rpt-1973-10-15-slidell-lake-pontchartrain-red-glow
+    sources:
+      - ref: doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+        strength: verified_ocr_or_transcription
+  - when: 16 Oct 1973
+    start: '1973-10-16'
+    what: UPI's item 'UFO Attacks Cruiser', with the Pine, Louisiana, deputies' account, is printed in the Crescent-News;
+      the Cincinnati Post carries a shorter Slidell paragraph on page 1.
+    sources:
+      - ref: doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+        strength: verified_ocr_or_transcription
+      - ref: doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-slidell-lake-date
+    record: rpt-1973-10-15-slidell-lake-pontchartrain-red-glow
+    field: observed.start
+    description: The wire text says only 'tonight'. Read with the Monday-night events in the same item it points to 15 October;
+      if it means the filing day it is 16 October. Nothing else dates it.
+    status: open
+    candidates:
+      - value: 15 Oct 1973 (inference)
+        refs:
+          - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+      - value: 16 Oct 1973
+        refs:
+          - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+    next_step: '"Lean: none. Next: the Slidell Daily Times or New Orleans papers of 16-17 October, or the wire copy with its
+      time stamp."'
+open_questions:
+  - id: oq-slidell-lake-date
+    question: 'Which night was it, and at what hour? Next: local newspapers of 16-17 Oct 1973.'
+    next_sources:
+      - doc-slidell-daily-times-1973-10-16-lead
+      - doc-times-picayune-1973-10-16-lead
+  - id: oq-slidell-lake-wire
+    question: 'Does the UPI original under another headline give a road, direction or dateline? Next: other printings of the
+      wire.'
+    next_sources:
+      - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+  - id: oq-slidell-lake-local
+    question: Did the Slidell Daily Times or the New Orleans papers cover it, and was there any follow-up or identification?
+    next_sources:
+      - doc-slidell-daily-times-1973-10-16-lead
+      - doc-times-picayune-1973-10-16-lead
+  - id: oq-slidell-lake-relation
+    question: Is it related to the Pine, Pascagoula or 8 October Slidell reports? Only closeness in time and place is known;
+      the wire merely groups items.
+    next_sources:
+      - doc-nicap-madar-1973-regional-data
+claims_ledger:
+  - claim: The object was about 15 or 20 feet across with a streak about a foot wide through the middle.
+    status_as_written: Witness's estimate as quoted by UPI; repeated in the Cincinnati Post paragraph
+    independent_sources: none
+    refs:
+      - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+      - doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+  - claim: It was roughly 125 to 200 feet up and faded over five to six minutes.
+    status_as_written: Witness's estimate; only the full UPI text carries it
+    independent_sources: none
+    refs:
+      - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+  - claim: It was too large to be the moon, and not a balloon.
+    status_as_written: Witness's own opinion
+    independent_sources: none
+    refs:
+      - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+  - claim: It appeared to come out of the water of Lake Pontchartrain.
+    status_as_written: Witness's impression
+    independent_sources: none
+    refs:
+      - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+      - doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+narrative_drift:
+  - topic: Detail carried in print
+    earliest: '16 Oct 1973 UPI text (Crescent-News): size, streak, height, duration, red glow, out of the water, not moon
+      or balloon'
+    later: '16 Oct 1973 Cincinnati Post paragraph: size, streak, red glow, out of the water; height, duration and the witness''s
+      opinion are left out'
+    refs:
+      - doc-crescentnews-1973-10-16-ufo-attacks-cruiser
+      - doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos
+write_up: docs/events/slidell-lake-pontchartrain-object-1973-10.md
