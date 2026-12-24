@@ -1,0 +1,153 @@
+id: evt-cochise-new-mexico-1955-01-01
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: "30 miles east of Cochise, New Mexico, 1 January 1955: metallic disc paralleling a B-25 type plane"
+category: uap
+region: "Cochise, New Mexico (as filed; no such New Mexico place found)"
+description: "A military pilot instructor flying a B-25 type plane told Blue Book he turned to his student and saw one large metallic disc, like two pie tins rim to rim and 120-130 ft across, that paralleled the plane for 5-7 minutes and disappeared. The file holds two cards only, both saying no report was in the file; Blue Book lists the case as unidentified and its listing marks it CASE MISSING. NICAP's casebook repeats the account. A secondary page relays Brad Sparks's view that the entry is really the 1 February 1955 sighting (file 3414). Sources are thin: no press of the time, skeptic or academic account was found."
+period:
+  start: '1955-01-01'
+  end: '1955-01-01'
+write_up: docs/events/cochise-new-mexico-1955-01-01.md
+case_types:
+  - aircrew
+duration:
+  as_written: 5-7 minutes
+  source: bluebook-1955-01-01-cochise-new-mexico
+witnesses_summary:
+  - role: pilot
+    count: 2
+    note: A pilot instructor and a student, as the cards describe them; the cards state no count and name no one.
+    source: bluebook-1955-01-01-cochise-new-mexico
+objects_summary:
+  text: One metallic disc-shaped object, like two pie tins rim to rim, 120-130 ft across by the pilot's estimate, paralleling the plane.
+  source: bluebook-1955-01-01-cochise-new-mexico
+explanation_families:
+  - id: same_sighting_as_feb_entry
+    label: Same sighting as the 1 February 1955 entry
+members:
+  reports:
+    - bluebook-1955-01-01-cochise-new-mexico
+  documents:
+    - doc-bb-1955-01-01-cochise-file-3382
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-22
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1955-casebook-cochise
+    - doc-thinkaboutit-2015-1955-january
+  analyses:
+    - ana-bluebook-1955-01-01-cochise-new-mexico-af-evaluation
+    - ana-sparks-cochise-1955-01-01-refiled-feb
+timeline:
+  - when: 1955 (undated)
+    start: '1955'
+    what: Blue Book's case listing enters the case as UNIDENTIFIED, observer Military, marked CASE MISSING.
+    records:
+      - ana-bluebook-1955-01-01-cochise-new-mexico-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 1 January 1955, 1344Z (0644 MST, computed)
+    start: '1955-01-01T13:44:00Z'
+    what: The instructor sees the disc from the plane about 30 miles east of Cochise, New Mexico, as filed.
+    records:
+      - bluebook-1955-01-01-cochise-new-mexico
+    sources:
+      - ref: doc-bb-1955-01-01-cochise-file-3382
+        strength: verified_primary
+  - when: '1976'
+    start: '1976'
+    what: NARA's microfilm index lists file 3382 in the Blue Book roll index.
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: 5 December 2015
+    start: '2015-12-05'
+    what: Both cards are uploaded to the Internet Archive as single-page items.
+    sources:
+      - ref: doc-bb-1955-01-01-cochise-file-3382
+        strength: verified_primary
+conflicts:
+  - id: cf-cochise-time
+    record: bluebook-1955-01-01-cochise-new-mexico
+    field: observed.start
+    status: open
+    description: "The record card gives 1344Z, the blurred index card reads 011355, and NICAP gives 6:44 a.m., which matches 1344Z less 7 hours. Local time is blank on both cards."
+    candidates:
+      - value: 1344Z
+        refs:
+          - doc-bb-1955-01-01-cochise-file-3382
+      - value: 1355Z
+        refs:
+          - doc-bb-1955-01-01-cochise-file-3382
+      - value: 6:44 a.m. local
+        refs:
+          - doc-nicap-1955-casebook-cochise
+    next_step: "Lean: the index card is the blurred copy and may be misread. Next: obtain a clearer scan of the index card."
+  - id: cf-cochise-identity
+    record: bluebook-1955-01-01-cochise-new-mexico
+    field: observed.start
+    status: open
+    description: "The Blue Book cards, its listing and NICAP place the sighting on 1 January 1955, 30 miles east of Cochise. A secondary page relays Brad Sparks's view that the date, time and location are wrong and the case is the 1 February 1955 sighting (file 3414: 20 miles east, 0255Z on 2 February, TB-25, three pilots, a red and white sphere). The descriptions and witness counts differ on their face."
+    candidates:
+      - value: 1 January 1955, 30 mi E of Cochise (cards, listing, NICAP)
+        refs:
+          - doc-bb-1955-01-01-cochise-file-3382
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-nicap-1955-casebook-cochise
+      - value: The 1 February 1955 sighting, file 3414 (Sparks, via secondary page)
+        refs:
+          - doc-thinkaboutit-2015-1955-january
+    related_analyses:
+      - ana-sparks-cochise-1955-01-01-refiled-feb
+      - ana-bluebook-1955-01-01-cochise-new-mexico-af-evaluation
+    next_step: "Lean: undecided; the view is relayed second-hand. Next: read Sparks directly and compare the file 3414 crew with this one."
+open_questions:
+  - id: oq-cochise-place
+    question: "Where was the sighting? No place called Cochise, New Mexico was found; Cochise is a community in Arizona, in a county that adjoins New Mexico. Does the text of file 3414 settle it?"
+    records:
+      - bluebook-1955-01-01-cochise-new-mexico
+  - id: oq-cochise-card-date
+    question: "Why does the UFOB index card form carry the date 13 Oct 54, before the sighting?"
+    records:
+      - bluebook-1955-01-01-cochise-new-mexico
+  - id: oq-cochise-same-event
+    question: "Does Sparks's catalog say what the secondary page attributes to it, and are the 1 January and 1 February entries one sighting?"
+    records:
+      - bluebook-1955-01-01-cochise-new-mexico
+  - id: oq-cochise-press
+    question: "Did any newspaper of 1-4 January 1955 report the sighting? None was found; this is not proof that none exists."
+    records:
+      - bluebook-1955-01-01-cochise-new-mexico
+  - id: oq-cochise-base
+    question: "Which base did the plane fly from? No source states it."
+    records:
+      - bluebook-1955-01-01-cochise-new-mexico
+claims_ledger:
+  - claim: "Blue Book evaluates the case as unidentified."
+    status_as_written: The record card has the Unknown box marked with UNIDENTIFIED typed; the listing gives UNIDENTIFIED.
+    refs:
+      - doc-bb-1955-01-01-cochise-file-3382
+      - doc-usaf-bb-case-listing-1947-1958
+  - claim: "The date, time and location are wrong and the case is the 1 February 1955 sighting."
+    status_as_written: Brad Sparks's catalog view, as relayed by a secondary web page; not read directly.
+    refs:
+      - doc-thinkaboutit-2015-1955-january
+narrative_drift:
+  - topic: What was reported
+    earliest: "Blue Book cards: one metallic disc, like two pie tins rim to rim, 120-130 ft, 5-7 minutes, paralleling the plane, edge then surface shown"
+    later: "NICAP casebook: instructor and student in a B-25, disc like two pie pans face to face, 6:44 a.m.; notes only a summary form was in the file"
+    refs:
+      - doc-bb-1955-01-01-cochise-file-3382
+      - doc-nicap-1955-casebook-cochise
+  - topic: Which sighting it is
+    earliest: "Blue Book cards and listing: 1 January 1955, 30 mi E of Cochise"
+    later: "Secondary page relaying Sparks: the entry is the 1 February 1955 sighting by the same pair"
+    refs:
+      - doc-bb-1955-01-01-cochise-file-3382
+      - doc-thinkaboutit-2015-1955-january
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)

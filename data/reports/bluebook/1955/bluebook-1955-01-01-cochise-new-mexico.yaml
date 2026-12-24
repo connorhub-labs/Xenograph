@@ -22,21 +22,43 @@ source_ref:
   - ref: doc-nara-t1206-roll-22
     item: file 3382
     note: The case file is on this roll (by the file number in the 1976 roll index); read through the archive.org copy.
+  - ref: doc-nicap-1955-casebook-cochise
+    note: NICAP casebook entry for this date (UFO-research side); it says only a summary form was in the file.
+    verification: verified_ocr
+  - ref: doc-thinkaboutit-2015-1955-january
+    note: Secondary page giving both card times and relaying Sparks's view that the entry is the 1 February 1955 sighting.
+    verification: secondary_only
   note: 'Case file read on the page images: two cards only (record card and UFOB index card) with the same summary; both say
     no report was in the file. The listing marks the entry CASE MISSING; the archive.org copy holds these two cards.'
 category: aerial
 observed:
   start:
-    as_written: GMT 01/1344Z
-    value: '1955-01-01T13:44:00Z'
-    precision: minute
-    status: known
-    origin: source_text
-    ref: doc-bb-1955-01-01-cochise-file-3382
-    pages: p. 1
-    verification: verified
-    note: Record card time group. The blurred index card reads 011355 Jan 55 (hard to read); local time is blank on both.
-      Under the listing the date is 1 January.
+    status: conflicting
+    note: "Record card 1344Z; index card reads 011355 (blurred); NICAP gives 6:44 a.m., which equals 1344Z less 7 hours (computed). Local time is blank on both cards."
+    candidates:
+      - as_written: GMT 01/1344Z
+        value: '1955-01-01T13:44:00Z'
+        precision: minute
+        origin: source_text
+        ref: doc-bb-1955-01-01-cochise-file-3382
+        pages: p. 1 (record card)
+        verification: verified
+      - as_written: 011355 Jan 55
+        value: '1955-01-01T13:55:00Z'
+        precision: minute
+        origin: source_text
+        ref: doc-bb-1955-01-01-cochise-file-3382
+        pages: p. 1 of second item (UFOB index card)
+        verification: verified
+        note: Blurred copy; hard to read.
+      - as_written: 6:44 a.m.
+        value: '1955-01-01T06:44:00-07:00'
+        precision: minute
+        origin: secondary
+        ref: doc-nicap-1955-casebook-cochise
+        pages: entry for 1 January 1955
+        verification: verified_ocr
+        note: Consistent with 1344Z; the time zone is the archive's computation, not stated in the entry.
   duration:
     as_written: 5-7 minutes
     value: 5-7 min
@@ -152,4 +174,4 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
-  updated: '2026-12-22'
+  updated: '2026-12-24'
