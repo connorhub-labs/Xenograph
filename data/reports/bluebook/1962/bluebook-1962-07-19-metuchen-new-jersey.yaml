@@ -22,6 +22,14 @@ source_ref:
     item: 8020 Metuchen, New Jersey
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
+  - ref: doc-nicap-1962-ufo-chronology
+    item: 19 July 1962 entry
+    note: NICAP digest; gives place Metuchen [Bayhead?] and 3-5 lights.
+    verification: verified
+  - ref: doc-nicap-1962-casebook
+    item: 19 July 1962 entry
+    note: NICAP digest; gives place Bayhead and four or five lights for 7-10 minutes.
+    verification: verified
   note: Case file read on the NARA page images (record card, forwarding letter and questionnaire read; the handwritten letter
     is largely illegible).
 category: aerial
@@ -48,11 +56,27 @@ observed:
     verification: verified
 location:
   as_written: at the beach (surf fishing); witness's home is Metuchen, N.J.
-  status: known
+  status: conflicting
   origin: source_text
-  ref: doc-bb-1962-07-19-metuchen-file-8020
   note: The questionnaire says the objects were sighted at the beach over the ocean; the card lists Metuchen. Cited at frame
     0370 of the case file.
+  candidates:
+  - value: Metuchen, N.J. (record card; witness home)
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0370
+    verification: verified
+  - value: At the beach over the ocean, no beach named (questionnaire)
+    origin: source_text
+    ref: doc-bb-1962-07-19-metuchen-file-8020
+    pages: frame 0370
+    verification: verified
+  - value: Metuchen [Bayhead?]
+    origin: secondary
+    ref: doc-nicap-1962-ufo-chronology
+  - value: Bayhead, New Jersey
+    origin: secondary
+    ref: doc-nicap-1962-casebook
 witnesses:
   count:
     value: 2
@@ -110,13 +134,25 @@ details:
 features:
   object_count:
     as_written: 4-5 (card); '4 or possibly more'
-    value: 4-5
-    precision: range
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1962-07-19-metuchen-file-8020
-    pages: frame 0361, frame 0369
-    verification: verified
+    candidates:
+    - value: 4-5
+      origin: source_text
+      ref: doc-bb-1962-07-19-metuchen-file-8020
+      pages: frame 0361
+      verification: verified
+    - value: 4 or possibly more
+      origin: source_text
+      ref: doc-bb-1962-07-19-metuchen-file-8020
+      pages: frame 0369
+      verification: verified
+    - value: 3-5
+      origin: secondary
+      ref: doc-nicap-1962-ufo-chronology
+    - value: 4 or 5
+      origin: secondary
+      ref: doc-nicap-1962-casebook
   shape:
   - term: point_light
     as_written: LIKE ANY STAR IN THE SKY
