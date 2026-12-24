@@ -1,22 +1,242 @@
 id: evt-alexandria-virginia-1952-07-23
 record_type: event
 event_kind: encounter
-record_status: stub
 title: West of Alexandria, Virginia, 23 July 1952 (red light, four observers)
 category: uap
 period:
   start: '1952-07-23'
+  end: '1952-07-23'
+  note: About 2100 "EST" as written on the report; the clock basis is not stated.
 region: About four miles west of Alexandria, Virginia
-description: 'An Air Intelligence Information Report records a police officer, two Air Force personnel and a civilian who
-  at about 9:00 p.m. watched a red light of no clear shape about four miles to the south-southwest; it seemed to hover for
-  about ten minutes and then left fast to the west, about 15 minutes in all. Not compiled: known only from the PURSUE catalog
-  description; the file has not been read here, and no press, UFO-research or skeptic account has been looked for.'
+description: Four people, a Fairfax County policeman, two Air Force personnel and a civilian, reported watching a red light
+  of no determinable shape from a position about four miles west of Alexandria, Virginia, on the evening of 23 July 1952.
+  It seemed to hover about four miles to the south-southwest for some ten minutes, then left toward the west at high speed;
+  they watched about 15 minutes in all, with no trail or sound. A Flight Service (MATS) intelligence officer wrote it up the
+  next day as Air Intelligence Information Report IR-434-52, noting that no altitude had been reported and calling the object
+  "more or less nebulous". Project Blue Book later listed the case (file 1555) as insufficient data. The only account read
+  is that report, released in the PURSUE series in December 2026; the Blue Book case file, press and UFO-research coverage
+  were not found.
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d224
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d224
+members:
+  reports:
+    - rpt-1952-07-23-alexandria-west-iir-434-52
+    - bluebook-1952-07-23-alexandria-virginia
+  documents:
+    - doc-pursue-dow-uap-d224
+    - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-12
+    - doc-nicap-1952-chronology-alexandria-0723-entry
+    - doc-thinkaboutitdocs-1952-07-22-25-page
+    - doc-newspapers-1952-07-24-25-washington-alexandria-light-lead
+  analyses:
+    - ana-usaf-flight-service-1952-07-24-nebulous-comment
+    - ana-bluebook-1952-07-23-alexandria-virginia-af-evaluation
+  people:
+    - person:frank-m-allen-flight-service-1952
+    - witness:alexandria-1952-07-23-patrolman
+    - witness:alexandria-1952-07-23-airman-1
+    - witness:alexandria-1952-07-23-airman-2
+    - witness:alexandria-1952-07-23-civilian-1
+  context:
+    - ctx-wx-1952-07-23-andrews-afb-2200
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+write_up: docs/events/alexandria-virginia-1952-07-23.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: observed 15 minutes; hovered about 10 minutes
+  source: rpt-1952-07-23-alexandria-west-iir-434-52
+witnesses_summary:
+  - role: police
+    count: 1
+    note: A county patrolman.
+    source: rpt-1952-07-23-alexandria-west-iir-434-52
+  - role: military
+    count: 2
+    note: Two Air Force personnel.
+    source: rpt-1952-07-23-alexandria-west-iir-434-52
+  - role: civilian
+    count: 1
+    source: rpt-1952-07-23-alexandria-west-iir-434-52
+objects_summary:
+  text: One red light of shape that could not be determined, hovering about four miles south-southwest of the observers for
+    about ten minutes, then leaving westward fast, with no trail, exhaust or sound reported.
+  source: rpt-1952-07-23-alexandria-west-iir-434-52
+explanation_families:
+  - id: insufficient_data
+    label: 'Air Force evaluation: insufficient data'
+  - id: nebulous_comment
+    label: 'Preparing officer: object more or less nebulous (inferred from no altitude)'
+timeline:
+  - when: 23 July 1952, time unclear
+    start: '1952-07-23'
+    what: The CAA Interstate Airways Communications Station at Washington sends the information by teletype to the Olmsted
+      Flight Service Center; the form gives the receipt group as 231737Z, which does not fit the evening (see oq-teletype-group).
+      Fairfax County Police Sub-Station 2 later gives further details by telephone.
+    sources:
+      - ref: doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+        strength: verified_primary
+  - when: 23 July 1952, about 2100 EST
+    start: 1952-07-23T21:00-05:00
+    what: Four people on the ground about four miles west of Alexandria see a red light about four miles to the south-southwest
+      (about 15 minutes of observation in all).
+    records:
+      - rpt-1952-07-23-alexandria-west-iir-434-52
+    sources:
+      - ref: doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+        strength: verified_primary
+  - when: 23 July 1952, about 2100 to 2110
+    start: 1952-07-23T21:00-05:00
+    what: The light hovers about ten minutes, then disappears toward the west at high speed, with no trail, exhaust or sound
+      reported.
+    records:
+      - rpt-1952-07-23-alexandria-west-iir-434-52
+    sources:
+      - ref: doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+        strength: verified_primary
+  - when: 23 July 1952, 2200 EST
+    start: 1952-07-23T22:00-05:00
+    what: 'Andrews AFB weather observation later quoted in the report: broken cloud at 22,000 feet, visibility 8 miles.'
+    records:
+      - ctx-wx-1952-07-23-andrews-afb-2200
+    sources:
+      - ref: doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+        strength: verified_primary
+  - when: 24 July 1952
+    start: '1952-07-24'
+    what: Lt Col Frank M. Allen, Flight Service intelligence officer, dates and signs IR-434-52, evaluation F-2, with a copy
+      to the Air Technical Intelligence Center.
+    records:
+      - ana-usaf-flight-service-1952-07-24-nebulous-comment
+    sources:
+      - ref: doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+        strength: verified_primary
+  - when: 24 July 1952, 0547Z
+    start: 1952-07-24T05:47Z
+    what: The Olmsted Flight Service Center submits teletype FLYOBRPT.
+    sources:
+      - ref: doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+        strength: verified_primary
+  - when: Undated
+    start: '1952-07-31'
+    what: Project Blue Book lists the case as file 1555 with the evaluation "INSUFFICIENT DATA" (the evaluation date is on
+      the record card, not read).
+    records:
+      - ana-bluebook-1952-07-23-alexandria-virginia-af-evaluation
+      - bluebook-1952-07-23-alexandria-virginia
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 31 July 1952, 8:59 a.m.
+    start: 1952-07-31T08:59
+    what: A Flight Service received stamp on the duplicate scan (the reading is slightly unclear).
+    sources:
+      - ref: doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+        strength: verified_primary
+  - when: 11 December 2026
+    start: '2026-12-11'
+    what: The report is released in the Department of War PURSUE release 9 as DOW-UAP-D224.
+    sources:
+      - ref: doc-pursue-dow-uap-d224
+        strength: located
+conflicts:
+  - id: cf-alexandria-location
+    record: rpt-1952-07-23-alexandria-west-iir-434-52
+    field: location
+    description: The report summary puts the object southwest of Alexandria; Part II puts the observers four miles west of
+      Alexandria and the object about four miles south-southwest of them. Probably a difference between the object and the
+      observers, but the form does not say.
+    status: open
+    candidates:
+      - value: Southwest of Alexandria (summary, page 1)
+        refs:
+          - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+      - value: Observers four miles west of Alexandria; object four miles SSW of them (Part II)
+        refs:
+          - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+    next_step: 'Lean: observer position versus object bearing, in one document. Next: the Blue Book case file (file 1555)
+      or the police telephone notes, if they survive.'
+  - id: cf-alexandria-duration
+    record: rpt-1952-07-23-alexandria-west-iir-434-52
+    field: observed.duration
+    description: The form gives 15 minutes of observation in item 1 and about 10 minutes of hovering in item 2 and the summary.
+    status: open
+    candidates:
+      - value: Observed 15 minutes (Part II item 1)
+        refs:
+          - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+      - value: Hovered about 10 minutes (summary and item 2)
+        refs:
+          - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+    next_step: 'Lean: 15 minutes in all, 10 of them hovering. Next: witness statements in the case file.'
+open_questions:
+  - id: oq-teletype-group
+    question: The form gives the teletype as received 231737Z July, which would be before the sighting if 2100 EST is meant;
+      is it a typing error (for example 240137Z)? Nothing here picks a reading.
+    records:
+      - rpt-1952-07-23-alexandria-west-iir-434-52
+    next_sources:
+      - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+  - id: oq-time-standard
+    question: Does "2100 EST" mean standing time or local daylight clock time? The PURSUE catalog says "local time".
+    records:
+      - rpt-1952-07-23-alexandria-west-iir-434-52
+    next_sources:
+      - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+  - id: oq-case-file-1555
+    question: 'What does Blue Book file 1555 (NARA T1206 roll 12) hold: the teletype, witness statements, or the reasoning
+      behind the insufficient data evaluation?'
+    records:
+      - bluebook-1952-07-23-alexandria-virginia
+    next_sources:
+      - doc-nara-t1206-roll-12
+  - id: oq-press
+    question: Did any Washington-area paper, or NICAP, APRO or a later author, carry this sighting? A NICAP chronology line
+      is reported but unread.
+    records:
+      - evt-alexandria-virginia-1952-07-23
+    next_sources:
+      - doc-nicap-1952-chronology-alexandria-0723-entry
+      - doc-newspapers-1952-07-24-25-washington-alexandria-light-lead
+  - id: oq-sky-context
+    question: What were the Moon, planets and satellites in the observers' sky that evening? Not computed here.
+    records:
+      - ctx-wx-1952-07-23-andrews-afb-2200
+claims_ledger:
+  - claim: Four people watched a red light about 15 minutes, hovering about 10 minutes, then leaving westward at high speed
+    status_as_written: Stated by the form from a teletype and telephone details; not seen directly by the preparing officer.
+    refs:
+      - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+  - claim: The object was "more or less nebulous"
+    status_as_written: The preparing officer's inference from the lack of a reported altitude.
+    refs:
+      - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+  - claim: The case has insufficient data for evaluation
+    status_as_written: Project Blue Book case listing, INSUFFICIENT DATA, file 1555.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: Where the observers and the object were
+    earliest: 'Form, 24 July 1952: summary says southwest of Alexandria; Part II says observers four miles west, object about
+      four miles south-southwest of them.'
+    later: 'Blue Book listing (undated): "Alexandria, Virginia". PURSUE catalog (December 2026): observers four miles west,
+      object four miles south-southwest.'
+    refs:
+      - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-pursue-dow-uap-d224
+  - topic: Who saw it
+    earliest: 'Form, 24 July 1952: a county policeman, two airmen and a civilian, each by role and name.'
+    later: 'Blue Book listing: a single named private observer. Catalog: a police officer, two Air Force personnel and a civilian.'
+    refs:
+      - doc-usaf-1952-07-24-aiir-ir-434-52-alexandria
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-pursue-dow-uap-d224
