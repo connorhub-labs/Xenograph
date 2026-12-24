@@ -3,7 +3,7 @@ record_type: report
 source: bluebook
 source_ref:
   document: doc-bb-1950-03-03-selfridge-case-file
-  pages: p. 1-3
+  pages: p. 1 (card); pp. 4, 7-9 (narrative and spot report)
   also:
   - ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 25, March 1950 list, entry 2
@@ -22,18 +22,28 @@ source_ref:
     item: 650 Selfridge AFB, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Case file read on the page images; see the case-file document for what each page holds.
+  note: Case file read on the page image (p. 1) and in OCR (pp. 2-9); see the case-file document for what each page holds.
 category: aerial
 observed:
   start:
-    as_written: 3 March 1950, 2305 EST
-    value: 1950-03-03T23:05-05:00
+    status: conflicting
+    as_written: about 2303-2305, 3 March 1950
     precision: approx_quarter_hour
-    status: known
     origin: source_text
     ref: doc-bb-1950-03-03-selfridge-case-file
-    pages: p. 1
-    verification: verified
+    candidates:
+    - value: 1950-03-03T23:05-05:00
+      as_written: 3 March 1950, 2305 EST
+      origin: source_text
+      ref: doc-bb-1950-03-03-selfridge-case-file
+      pages: p. 1
+      verification: verified
+    - value: 1950-03-03T23:03-05:00
+      as_written: approximately 2303 hours (spot report; narrative time garbled in OCR)
+      origin: source_text
+      ref: doc-bb-1950-03-03-selfridge-case-file
+      pages: p. 8
+      verification: verified_ocr
 location:
   as_written: Selfridge AFB, Mich.
   status: known
@@ -48,6 +58,7 @@ witnesses:
     ref: doc-bb-1950-03-03-selfridge-case-file
     pages: p. 1
     verification: verified
+    note: One watcher named in the narrative; he told no one until 9 March.
   kind:
   - pilot
   - military
@@ -74,20 +85,38 @@ features:
     ref: doc-bb-1950-03-03-selfridge-case-file
     pages: p. 1
     verification: verified
+  - color: yellow
+    as_written: the yellowish glow of a house window at night, slightly darker and more intense
+    origin: source_text
+    ref: doc-bb-1950-03-03-selfridge-case-file
+    pages: p. 4
+    verification: verified_ocr
   motion:
-  - term: erratic
-    as_written: Erratic (W to S to N)
-    detail: Descended vertically before fast horizontal flight; the card gives 4 minutes observed.
-    origin: source_text
-    ref: doc-bb-1950-03-03-selfridge-case-file
-    pages: p. 1
-    verification: verified
   - term: descending
-    as_written: Descended vertically before fast horizontal flight
+    as_written: descending vertically at a slow rate, then to about 5,000 ft
     origin: source_text
     ref: doc-bb-1950-03-03-selfridge-case-file
-    pages: p. 1
+    pages: p. 4
+    verification: verified_ocr
+  - term: hovering
+    as_written: hovering there for approximately one minute
+    origin: source_text
+    ref: doc-bb-1950-03-03-selfridge-case-file
+    pages: p. 4
+    verification: verified_ocr
+  - term: erratic
+    as_written: Erratic (W to S to N); west, south, then back north, estimated 50 miles each way, within four minutes
+    detail: The narrative calls the distances unreliable because size and brightness did not change.
+    origin: source_text
+    ref: doc-bb-1950-03-03-selfridge-case-file
+    pages: p. 1, p. 4
     verification: verified
+  - term: disappearing_reappearing_reported
+    as_written: then stopped and disappeared from view
+    origin: source_text
+    ref: doc-bb-1950-03-03-selfridge-case-file
+    pages: p. 4
+    verification: verified_ocr
   altitude:
     as_written: 5,000'
     value: 5,000 ft
@@ -98,28 +127,50 @@ features:
     verification: verified
     note: As written on the card; the basis is not given.
 details:
-- text: 'The card gives the source as an Air Force pilot, report number ''AF Letter'', date of report 3 April 1950, 4 minutes
-    observed, ground observation, and notes ''Filed: 9 March 1950 - Selfridge folder''. It is hand-stamped UNIDENTIFIED.'
+- text: The record card gives the source as an Air Force pilot, report number "AF Letter", date of report 3 April 1950 (the
+    date of the Continental Air Command letter), 4 minutes observed, ground observation, and the note "9 March 1950 - Selfridge
+    folder". It is hand-stamped UNIDENTIFIED.
   origin: source_text
   ref: doc-bb-1950-03-03-selfridge-case-file
   pages: p. 1
   verification: verified
-- text: Pages 2-3 are a letter about a separate radar sighting (see the document notes); no description of the light beyond
-    the card is in the file.
+- text: The narrative (dated 10 March 1950) says he was driving from the Officers' Club toward the main gate, saw the light
+    directly over the Post Exchange building, and stopped his car. A C-47 passed at about 3,000 ft on a heading of about 236
+    degrees just afterward and shrank and faded at about 8 miles, while the light went on heading 270. The light did not light
+    the ground.
   origin: source_text
   ref: doc-bb-1950-03-03-selfridge-case-file
-  pages: p. 2, p. 3
-  verification: verified
-summary: 'At 11:05 p.m. on 3 March 1950 an Air Force pilot on the ground at Selfridge Air Force Base, Michigan, watched one
-  white light for about 4 minutes: it flew erratically from west to south to north at about 5,000 ft and descended vertically
-  before moving off fast and horizontally. He compared it to a house window at night seen from 30 yards. The file holds only
-  the project card, stamped UNIDENTIFIED, plus a radar letter about a separate 9 March sighting.'
+  pages: p. 4
+  verification: verified_ocr
+- text: He says he had come from a stag party, had one glass of beer and was sober, and mentioned the sighting to no one until
+    the night of 9 March, when he watched odd returns on two radar scopes. He is 27, a rated pilot since October 1942 with
+    more than 2,900 hours, and had seven months as a radar controller.
+  origin: source_text
+  ref: doc-bb-1950-03-03-selfridge-case-file
+  pages: p. 4
+  verification: verified_ocr
+- text: 'The spot report of 10 March says the light first looked like a flare but its colour made that seem wrong, and gives
+    the north-south movement as roughly 50 to 100 miles in four minutes. Weather per the narrative: cloudless, moderately
+    bright moonlight, light haze.'
+  origin: source_text
+  ref: doc-bb-1950-03-03-selfridge-case-file
+  pages: p. 4, p. 8
+  verification: verified_ocr
+- text: The 9 March radar returns seen by the same officer are recorded separately.
+  origin: manual
+  ref: rpt-1950-03-09-selfridge-gci-radar
+summary: At about 11:03-11:05 p.m. on 3 March 1950 a first lieutenant, an Air Force pilot who also worked as a ground-controlled-intercept
+  radar controller, was driving from the Officers' Club at Selfridge Air Force Base, Michigan, when he saw one light descend
+  vertically over the base. He stopped his car and watched it come down to about 5,000 ft, stay about a minute, then move
+  west, south and back north, in four minutes by his wrist watch, before it vanished. He compared it to a house window seen
+  at night from 30 yards (white on the project card, yellowish in his narrative). A C-47 passed nearby. He told nobody until
+  9 March, when he watched odd returns on two radars; both accounts went up the chain together. The card is stamped UNIDENTIFIED.
 privacy:
   names_removed: true
-  note: No names appear on the card.
+  note: The file names two lieutenants as authors of the reports; this record does not say which of them saw the light.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
-  updated: '2026-12-21'
+  updated: '2026-12-24'
