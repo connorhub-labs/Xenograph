@@ -52,7 +52,7 @@ No skeptic or outside identification was found. The three analyses are not ranke
 | `doc-usaf-bb-case-listing-1947-1958` | July 1952 list, entry 21, Unidentified | verified_ocr |
 | `doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-12` | NARA microfilm index and roll | index entry; roll not read for this case |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | unknowns list, item 1572 | secondary_only |
-| `doc-nicap-1952-07-23-trenton-case-directory`, `doc-nicap-1952-07-23-trenton-rep-page`, `doc-nicap-1952-chronology-trenton-entry`, `doc-nicap-bluebook-unknowns-page` | NICAP pages (Dover account) | pages read; unknowns page located only |
+| `doc-nicap-1952-07-23-trenton-case-directory`, `doc-nicap-1952-07-23-trenton-rep-page`, `doc-nicap-1952-chronology-trenton-entry`, `doc-nicap-bluebook-unknowns-page-trenton-entry` | NICAP pages (Dover account) | pages read; unknowns page located only |
 | `doc-bb-maxwell-pbb12-1309-trenton-dover-paragraph` | microfilm page said to hold the Dover paragraph | located, not read |
 | `doc-gross-1952-ufos-history-july-21-31` | Gross, July 21-31, 1952 | verified_ocr |
 | `doc-tyrone-daily-herald-1952-07-23-flying-saucers-new-jersey` | wire item, 23 July | secondary_only |
