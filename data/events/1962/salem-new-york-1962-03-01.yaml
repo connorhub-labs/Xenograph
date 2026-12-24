@@ -1,0 +1,179 @@
+id: evt-salem-new-york-1962-03-01
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Salem (Hebron), New York, 1 March 1962
+category: uap
+period:
+  start: '1962-03-01'
+  end: '1962-03-01'
+  note: Evening of 1 March in New York; the Air Force card and message give the time in GMT as early on 2 March.
+description: "On the evening of 1 March 1962 a 66-year-old woman in Washington County, New York, about 2 miles west of Hebron or 13 miles north of Salem, watched one silent, rectangular, yellow-gold object with square corners cross the sky from south to north, level and steady, for 3-4 minutes until it passed behind trees and terrain. A radar squadron sent a message to Air Defense Command and other addressees, and Project Blue Book's record card suggests a light from a passing plane's window was possible, but with no confirmation lists the case as unidentified. A file-cover slip calls it the Case of the Gold Box. The record is thin: one five-page Air Force file, the Blue Book listing, and a one-line NICAP chronology entry. No press story, UFO-group report or skeptic discussion was found."
+members:
+  reports:
+    - bluebook-1962-03-01-salem-new-york
+  documents:
+    - doc-bb-1962-03-01-salem-file-7823
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-45
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-1962-ufo-chronology-salemnew19620301
+  people:
+    - witness:salem-ny-1962-housewife
+    - person:robert-friend
+  analyses:
+    - ana-bluebook-1962-03-01-salem-new-york-af-evaluation
+    - ana-bb-1962-03-01-salem-card-evaluation
+    - ana-bb-1962-03-01-salem-radar-squadron-message
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+conflicts:
+  - id: cf-salem-time
+    record: bluebook-1962-03-01-salem-new-york
+    field: observed.start
+    description: "The record card gives the sighting time as GMT 02/0335Z; the radar squadron's message gives 0355Z, 2 March 1962. NICAP's later chronology gives 10:35 p.m., which matches 0335Z. Both file values fall on the evening of 1 March in New York."
+    status: open
+    candidates:
+      - value: "GMT 02/0335Z (record card)"
+        refs: [doc-bb-1962-03-01-salem-file-7823]
+      - value: "0355Z, 2 Mar 62 (radar squadron message)"
+        refs: [doc-bb-1962-03-01-salem-file-7823]
+      - value: "10:35 p.m. (NICAP chronology; matches 0335Z)"
+        refs: [doc-nicap-1962-ufo-chronology-salemnew19620301]
+    related_analyses: [ana-bb-1962-03-01-salem-card-evaluation, ana-bb-1962-03-01-salem-radar-squadron-message]
+    next_step: "Lean: both fall on the evening of 1 March local; NICAP's 10:35 p.m. agrees with the card. Next: recheck the card's GMT line on the page image, where the text copy is garbled."
+  - id: cf-salem-size
+    record: bluebook-1962-03-01-salem-new-york
+    field: features.size
+    description: "The file gives the apparent size as 12-14 inches by 3-4 inches; NICAP's chronology gives 12-14 inches by 3-4 feet. Each is the witness's apparent size, not a measurement."
+    status: open
+    candidates:
+      - value: "12-14 inches by 3-4 inches (file)"
+        refs: [doc-bb-1962-03-01-salem-file-7823]
+      - value: "12-14 inches x 3-4 ft (NICAP chronology)"
+        refs: [doc-nicap-1962-ufo-chronology-salemnew19620301]
+    related_analyses: []
+    next_step: "Lean: the file is the earlier primary text; the later unit may be a transcription change or a different source. Next: find Berliner's source for the NICAP line."
+  - id: cf-salem-end-bearing
+    record: bluebook-1962-03-01-salem-new-york
+    field: features.motion
+    description: "The card gives the end of the object's path as north at about 45 degrees elevation; the message gives azimuth 090 (east). Both say it went behind trees and terrain."
+    status: open
+    candidates:
+      - value: "North at about 45 degrees elevation (record card)"
+        refs: [doc-bb-1962-03-01-salem-file-7823]
+      - value: "Azimuth 090 (radar squadron message)"
+        refs: [doc-bb-1962-03-01-salem-file-7823]
+    related_analyses: []
+    next_step: "Lean: the two entries may use different conventions. Next: recheck both lines on the page images."
+region: Hebron / Salem, Washington County, New York
+case_types:
+  - other
+duration:
+  as_written: 3-4 min
+  source: bluebook-1962-03-01-salem-new-york
+witnesses_summary:
+  - role: civilian
+    note: One woman, 66, a housewife; the message rates her reliability good. Not named.
+    source: bluebook-1962-03-01-salem-new-york
+objects_summary:
+  text: One silent, rectangular, yellow-gold object with square corners, apparent size about 12-14 by 3-4 inches (file), moving level and steady.
+  source: bluebook-1962-03-01-salem-new-york
+explanation_families:
+  - id: unidentified_in_file
+    label: Listed as unidentified (Blue Book listing and radar squadron message)
+  - id: plane_light_suggested
+    label: Light from a passing plane's window suggested as possible (Blue Book card)
+timeline:
+  - when: 1959-1965 listing
+    start: "1959"
+    what: Blue Book's case listing enters the case as unidentified; NARA's microfilm index carries the file number.
+    records:
+      - ana-bluebook-1962-03-01-salem-new-york-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1959-1965
+        strength: verified_ocr_or_transcription
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: Undated
+    start: "1962"
+    what: The record card is marked Unknown and comments that a plane's window light is possible but unconfirmed. A cover slip reads "Case of the Gold Box".
+    records:
+      - ana-bb-1962-03-01-salem-card-evaluation
+    sources:
+      - ref: doc-bb-1962-03-01-salem-file-7823
+        strength: verified_primary
+  - when: 1 Mar 1962, about 10:35 p.m. Eastern (0335Z, 2 Mar)
+    start: '1962-03-02T03:35:00Z'
+    what: The witness sees one gold-colored rectangular object cross the sky from south to north for 3-4 minutes. The card gives 0335Z and the message 0355Z.
+    records:
+      - bluebook-1962-03-01-salem-new-york
+    sources:
+      - ref: doc-bb-1962-03-01-salem-file-7823
+        strength: verified_primary
+      - ref: doc-nicap-1962-ufo-chronology-salemnew19620301
+        strength: secondary_only
+  - when: 6 Mar 1962
+    start: '1962-03-06'
+    what: The radar squadron's message carries an incoming-message stamp of 6 March 1962; it reports the account, weather and a preliminary analysis of no known cause. A handwritten note asks for one copy to go to Maj. Friend, as written.
+    records:
+      - ana-bb-1962-03-01-salem-radar-squadron-message
+    sources:
+      - ref: doc-bb-1962-03-01-salem-file-7823
+        strength: verified_primary
+  - when: 2006 (updated 2017)
+    start: '2006-04-27'
+    what: NICAP's 1962 chronology lists the case with 10:35 p.m. and a size in inches by feet; the earliest retelling found.
+    sources:
+      - ref: doc-nicap-1962-ufo-chronology-salemnew19620301
+        strength: secondary_only
+  - when: "2015"
+    start: '2015-01-01'
+    what: A list of Blue Book unknowns by Patrick Gross includes file 7823.
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+open_questions:
+  - id: oq-salem-press
+    question: Did any New York paper (Glens Falls, Granville, Troy, Schenectady, Albany) print the sighting in March 1962? None was found.
+  - id: oq-salem-berliner
+    question: What was Berliner's source for the NICAP entry, and why does it give feet where the file gives inches?
+  - id: oq-salem-goldbox
+    question: Who wrote the cover slip "Case of the Gold Box", and when?
+  - id: oq-salem-followup
+    question: Was there any follow-up, such as an ATIC letter or an air-traffic check, behind the plane-light comment on the card?
+claims_ledger:
+  - claim: One silent rectangular yellow-gold object crossed the sky for 3-4 minutes.
+    status_as_written: Witness account as relayed in the radar squadron message and card; one observer
+    refs:
+      - doc-bb-1962-03-01-salem-file-7823
+  - claim: Blue Book listed the case as unidentified.
+    status_as_written: UNIDENTIFIED (listing); Unknown box marked (card)
+    refs:
+      - ana-bluebook-1962-03-01-salem-new-york-af-evaluation
+      - doc-bb-1962-03-01-salem-file-7823
+  - claim: A passing plane's window light is possible.
+    status_as_written: Card comment, with the note that there was no confirmation
+    refs:
+      - ana-bb-1962-03-01-salem-card-evaluation
+narrative_drift:
+  - topic: Size
+    earliest: 'File (March 1962): 12-14 inches by 3-4 inches'
+    later: 'NICAP chronology (2006, updated 2017): 12-14 inches x 3-4 ft'
+    refs:
+      - doc-bb-1962-03-01-salem-file-7823
+      - doc-nicap-1962-ufo-chronology-salemnew19620301
+  - topic: Time
+    earliest: 'File: 0335Z (card) or 0355Z (message), 2 March'
+    later: 'NICAP chronology: 10:35 p.m.'
+    refs:
+      - doc-bb-1962-03-01-salem-file-7823
+      - doc-nicap-1962-ufo-chronology-salemnew19620301
+  - topic: Witness
+    earliest: 'File: a 66-year-old housewife, reliability good'
+    later: 'NICAP chronology: a 66-year-old witness; no change'
+    refs:
+      - doc-bb-1962-03-01-salem-file-7823
+      - doc-nicap-1962-ufo-chronology-salemnew19620301
