@@ -27,16 +27,25 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: 7 September 1955 at 1130Z. It was late afternoon.
-    value: 1955-09-07T11:30Z
-    precision: minute
-    status: known
-    origin: source_text
-    ref: doc-bb-1955-09-07-washington-file-3750
-    pages: p. 1, p. 4
-    verification: verified
-    note: The report says 1130Z and also late afternoon, which are not the same time of day in Washington; both are given
-      as written and not reconciled.
+    status: conflicting
+    candidates:
+    - value: 1955-09-07T11:30Z
+      as_written: 7 September 1955 at 1130Z
+      precision: minute
+      origin: source_text
+      ref: doc-bb-1955-09-07-washington-file-3750
+      pages: p. 1, p. 4
+      verification: verified
+      note: Time group on the record card and in the report text. 1130Z is about 7:30 am Washington daylight time.
+    - as_written: It was late afternoon.
+      value: late afternoon, 7 Sep 1955
+      precision: day
+      origin: source_text
+      ref: doc-bb-1955-09-07-washington-file-3750
+      pages: p. 4
+      verification: verified
+      note: The narrative's own wording; no clock time is given with it.
+    note: The same file gives 1130Z and late afternoon, which are not the same time of day in Washington; both are given as written and not reconciled.
   duration:
     as_written: about one (1) minute
     value: 1 min
