@@ -13,7 +13,7 @@ What was said is recorded as statements attributed to their speakers. The report
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 7 | 4 verified, 2 verified_ocr, 1 secondary_only |
+| Documents | 8 | 5 verified, 2 verified_ocr, 1 secondary_only |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
@@ -51,7 +51,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 7 | 6 verified, 1 verified_ocr |
+| Documents | 8 | 7 verified, 1 verified_ocr |
 | People | 3 | 3 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

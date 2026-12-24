@@ -12,7 +12,7 @@ Air Force radars in the Canal Zone followed two targets about 100 yards apart fo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 8 | 3 verified_ocr, 3 secondary_only, 1 verified, 1 located |
+| Documents | 9 | 3 verified_ocr, 3 secondary_only, 2 verified, 1 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 4 different authors |
 | Links | 0 |  |
