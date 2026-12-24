@@ -1,22 +1,191 @@
 id: evt-virginia-1952-07-27
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Virginia, 27 July 1952 (reddish-orange lights seen from a car)
+record_status: in_progress
+title: Hampton, Virginia, 27 July 1952 (reddish-orange lights seen from a car)
 category: uap
 period:
   start: '1952-07-27'
-region: Virginia (place within the state not given in the catalog)
-description: 'A Project Blue Book case file records a man driving with his wife, daughter and mother who saw several lit reddish-orange
-  objects in a group that kept the same direction, speed, size, colour and brightness and then vanished. The catalog gives
-  no place within Virginia. Not compiled: known only from the PURSUE catalog description; the file has not been read here,
-  and no press, UFO-research or skeptic account has been looked for.'
+  end: '1952-08-01'
+  note: 'Conflicting: 27 July in the PURSUE catalog, 1 August marked on the file and in the Blue Book listing (cf-hamp-date);
+    nothing is picked. Evening, about 9 P.M. Eastern standard time as the observer wrote it; the latest possible date is before
+    the Air Force letter of 27 Aug 1952.'
+region: Hampton, Virginia
+description: A man driving east at an intersection in Hampton, Virginia, with his wife, his mother and a 7-year-old child,
+  reported eight reddish-orange lights in two groups of four that crossed his windshield for 10 to 15 seconds, silent, with
+  no change in direction, speed, size, colour or brightness, and vanished behind trees and buildings at the horizon. His questionnaire
+  (PURSUE file DOW-UAP-D251, 9 pages) is the only account; the cover letter is dated 27 Aug 1952 and is annotated "Prob A/C"
+  with no reasons given. The date is 27 July in the PURSUE catalog and 1 August as marked on the file and in the Blue Book
+  case listing (file 1772, evaluated "Aircraft"), which may be the same case. No press, UFO-research or skeptic account was
+  found.
 referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d251
-members:
-  documents:
+  - col-pursue
   - doc-pursue-dow-uap-d251
+members:
+  reports:
+    - rpt-1952-07-27-hampton-virginia-car-lights
+    - bluebook-1952-08-01-hampton-virginia
+  documents:
+    - doc-pursue-dow-uap-d251
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-uapglobal-2026-12-hampton-1952-summary
+  analyses:
+    - ana-usaf-1952-hampton-prob-aircraft-annotation
+    - ana-bluebook-1952-08-01-hampton-virginia-af-evaluation
+  people:
+    - witness:hampton-va-1952-observer
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 10 to 15 seconds (marked certain)
+  source: rpt-1952-07-27-hampton-virginia-car-lights
+  note: The observer's questionnaire; no other account.
+witnesses_summary:
+  - role: civilian
+    count: 4
+    note: A driver, his wife, his mother and a young child; all said to have seen it.
+    source: rpt-1952-07-27-hampton-virginia-car-lights
+objects_summary:
+  text: Eight reddish-orange lights in two groups of four, silent, crossing the windshield downward to the north, unchanged,
+    then gone behind trees and buildings.
+  source: rpt-1952-07-27-hampton-virginia-car-lights
+explanation_families:
+  - id: aircraft
+    label: Aircraft
+    note: Air Force annotation and listing only.
+timeline:
+  - when: 27 Jul 1952 or 1 Aug 1952, about 21:00
+    start: '1952-07-27'
+    what: 'The lights are seen from the car in Hampton (date conflicting: cf-hamp-date).'
+    records:
+      - rpt-1952-07-27-hampton-virginia-car-lights
+    sources:
+      - ref: doc-pursue-dow-uap-d251
+        strength: verified_primary
+  - when: Day after the sighting (28 Jul or 2 Aug 1952)
+    start: '1952-07-28'
+    what: The observer says he reported it to an official the next day.
+    records:
+      - rpt-1952-07-27-hampton-virginia-car-lights
+    sources:
+      - ref: doc-pursue-dow-uap-d251
+        strength: verified_primary
+  - when: 1 Aug 1952
+    start: '1952-08-01'
+    what: '"1 Aug" is marked on the file; the Blue Book listing dates its Hampton entry (file 1772) 1 Aug 1952.'
+    records:
+      - bluebook-1952-08-01-hampton-virginia
+      - ana-bluebook-1952-08-01-hampton-virginia-af-evaluation
+    sources:
+      - ref: doc-pursue-dow-uap-d251
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 27 Aug 1952
+    start: '1952-08-27'
+    what: ATIC sends the observer a form letter and questionnaire.
+    sources:
+      - ref: doc-pursue-dow-uap-d251
+        strength: verified_primary
+  - when: Undated (after 27 Aug 1952)
+    start: '1952-08-27'
+    what: The questionnaire is returned; "Prob A/C" is written on the file.
+    records:
+      - ana-usaf-1952-hampton-prob-aircraft-annotation
+    sources:
+      - ref: doc-pursue-dow-uap-d251
+        strength: verified_primary
+  - when: 11 Dec 2026
+    start: '2026-12-11'
+    what: The file is released in PURSUE release 9.
+    sources:
+      - ref: doc-pursue-dow-uap-d251
+        strength: verified_primary
+conflicts:
+  - id: cf-hamp-date
+    record: rpt-1952-07-27-hampton-virginia-car-lights
+    field: observed.start
+    description: The PURSUE catalog dates the incident 27 July 1952; the file is marked "1 Aug" and the Blue Book listing
+      dates its Hampton entry 1 Aug 1952. The observer wrote that he did not remember the date.
+    status: open
+    candidates:
+      - value: '1952-07-27'
+        refs:
+          - doc-pursue-dow-uap-d251
+        note: PURSUE catalog
+      - value: '1952-08-01'
+        refs:
+          - doc-pursue-dow-uap-d251
+          - doc-usaf-bb-case-listing-1947-1958
+        note: file markings and Blue Book listing; meaning of the marking not shown
+    related_analyses:
+      - ana-bluebook-1952-08-01-hampton-virginia-af-evaluation
+    next_step: 'Lean: none; nothing picked. Next: the observer''s first letter and Blue Book file 1772 (not read).'
+  - id: cf-hamp-identity
+    record: bluebook-1952-08-01-hampton-virginia
+    field: identity of case
+    description: It is not shown whether Blue Book listing entry file 1772 (Hampton, 1 Aug 1952, "Aircraft") is the same case
+      as D251 (file number 4666.00 on its cover letter).
+    status: open
+    candidates:
+      - value: Same case
+        refs:
+          - doc-pursue-dow-uap-d251
+          - doc-usaf-bb-case-listing-1947-1958
+        note: Same town, one early-August Hampton entry; "Aircraft" and "Prob A/C" agree
+      - value: Separate cases
+        refs:
+          - doc-pursue-dow-uap-d251
+          - doc-usaf-bb-case-listing-1947-1958
+        note: The file numbers differ
+    related_analyses:
+      - ana-usaf-1952-hampton-prob-aircraft-annotation
+      - ana-bluebook-1952-08-01-hampton-virginia-af-evaluation
+    next_step: 'Lean: may be the same case. Next: open file 1772 on NARA T1206 roll 13.'
+open_questions:
+  - id: oq-date
+    question: Was the sighting on 27 July or 1 August 1952, and what does "1 Aug" on the file mean?
+    records:
+      - rpt-1952-07-27-hampton-virginia-car-lights
+  - id: oq-identity
+    question: Is Blue Book file 1772 the same case as D251?
+    records:
+      - bluebook-1952-08-01-hampton-virginia
+  - id: oq-annot
+    question: Who wrote "Prob A/C", when, and on what basis? The file gives no reason.
+    records:
+      - ana-usaf-1952-hampton-prob-aircraft-annotation
+  - id: oq-weather
+    question: What were the weather and air traffic at Hampton that evening? Only the observer's note of a thunder shower
+      is in the file.
+  - id: oq-press
+    question: Did Newport News or Norfolk papers of 28 Jul to 2 Aug 1952 print anything? None found.
+  - id: oq-langley
+    question: Any link to the 26-27 July Langley episode (evt-langley-virginia-1952-07-27)? None is shown in the file; none
+      is suggested.
+claims_ledger:
+  - claim: Eight reddish-orange lights crossed the sky for 10 to 15 seconds without change and vanished.
+    status_as_written: One questionnaire by the driver; three others said to have seen it.
+    independent_sources: One account; no press or second account found.
+    refs:
+      - rpt-1952-07-27-hampton-virginia-car-lights
+      - doc-pursue-dow-uap-d251
+  - claim: The lights were aircraft.
+    status_as_written: '"Prob A/C" on the file cover letter; "Aircraft" in the Blue Book listing; no reasons given in either.'
+    independent_sources: Official annotation only.
+    refs:
+      - ana-usaf-1952-hampton-prob-aircraft-annotation
+      - ana-bluebook-1952-08-01-hampton-virginia-af-evaluation
+narrative_drift:
+  - topic: Date
+    earliest: '1952 file: "1 Aug 52" written above an unremembered date; observer reported next day'
+    later: 'PURSUE catalog (2026): 27 July 1952'
+    refs:
+      - doc-pursue-dow-uap-d251
+      - doc-usaf-bb-case-listing-1947-1958
+    note: No retelling beyond the catalog and a secondary summary was found.
