@@ -5,47 +5,48 @@ source_ref:
   document: doc-bb-1954-03-02-pennsylvania-file-2923
   pages: frames 0790-0813 (card 0790, teletype 0791, letter 0795, report 0796-0799)
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 100, March 1954 list, entry 4
-    note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 109
-    item: file 2923
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-20
-    item: file 2923
-    note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
-      named in the main reference. File number read in NARA's margin and confirmed by counting case entries between two numbered
-      cases in the Gross list.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 2923 Pennsylvania
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Case file read on the NARA microfilm page images, roll 20 frames 0790-0813.
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 100, March 1954 list, entry 4
+      note: 'Blue Book''s case listing: date, place, observer category and evaluation.'
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 109
+      item: file 2923
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-20
+      item: file 2923
+      note: Roll on which the case file lies, by file number (roll table in the 1976 index); the file was read in the pages
+        named in the main reference. File number read in NARA's margin and confirmed by counting case entries between two
+        numbered cases in the Gross list.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 2923 Pennsylvania
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+  note: Case file read at full size on the NARA microfilm page images, roll 20 frames 0790-0813 (all 24 frames belong to this
+    case).
 category: aerial
 observed:
   start:
     as_written: 2 March 1954, local 2210, GMT 03/0300Z (card); 3 March 1954 at approximately 2210 (AF Form 112 Part I)
     status: conflicting
     candidates:
-    - value: 1954-03-02T22:10-05:00
-      as_written: 2 March 1954, Local 2210, GMT 03/0300Z
-      origin: source_text
-      ref: doc-bb-1954-03-02-pennsylvania-file-2923
-      pages: frame 0790, frame 0796
-      verification: verified
-      note: Card and the Part II report, para 2 ('On 2 March 1954, at about 2210 hours'). 0300Z on 3 March is 2200 Eastern
-        standard time.
-    - value: 1954-03-03T22:10-05:00
-      as_written: on 3 March 1954 at approximately 2210 hours
-      origin: source_text
-      ref: doc-bb-1954-03-02-pennsylvania-file-2923
-      pages: frame 0799
-      verification: verified
-      note: Part I summary (date of information 3 March 1954). The signed statements are dated 3 and 4 March 1954.
+      - value: 1954-03-02T22:10-05:00
+        as_written: 2 March 1954, Local 2210, GMT 03/0300Z
+        origin: source_text
+        ref: doc-bb-1954-03-02-pennsylvania-file-2923
+        pages: frame 0790, frame 0796
+        verification: verified
+        note: Card and the Part II report, para 2 ('On 2 March 1954, at about 2210 hours'). 0300Z on 3 March is 2200 Eastern
+          standard time.
+      - value: 1954-03-03T22:10-05:00
+        as_written: on 3 March 1954 at approximately 2210 hours
+        origin: source_text
+        ref: doc-bb-1954-03-02-pennsylvania-file-2923
+        pages: frame 0799
+        verification: verified
+        note: Part I summary (date of information 3 March 1954). The signed statements are dated 3 and 4 March 1954.
     note: The file gives both dates for the same evening's sighting. Nothing is picked.
   duration:
     as_written: 30 minutes
@@ -77,14 +78,15 @@ witnesses:
     verification: verified
     note: Covering letter; the Part I report lists eight statements. Names blacked out.
   kind:
-  - military
-  - civilian
-summary: On the evening of 2 March 1954 (the Part I report says 3 March), at about 2210, eight people at three places within
-  about twenty miles in south central Pennsylvania - a York observer, the Olmsted AFB control tower at Middletown and the
-  Harrisburg State Airport tower - saw three amber or reddish lights, in a line or in a triangle depending on the place, moving
-  slowly with no sound at an estimated 2,000-3,000 ft. Tower crews tried to photograph them and checked with neighbouring
-  control points, which had no aircraft reports. The card is marked Unidentified; the base intelligence office offered no
-  explanation.
+    - military
+    - civilian
+summary: 'On the evening of 2 March 1954 (the Part I report says 3 March), at about 2210, eight people at three places within
+  about twenty miles in south central Pennsylvania saw three amber, reddish or white lights, in a line or in a triangle depending
+  on the place, moving slowly with no sound. A York engineer put them at 2,000-3,000 ft and 80-100 mph; the Olmsted tower
+  operators put them at about 700-800 ft and about 20 mph. The tower crews tried a Videon camera, which failed, and haze over
+  the river ended the Olmsted and Harrisburg views. Control points checked had no aircraft reports. The card is marked Unidentified;
+  the base security officer offered no explanation. Per-place accounts: `bluebook-1954-03-02-pennsylvania-york`, `-olmsted-tower`,
+  `-harrisburg-tower` and `-alert-crew`.'
 privacy:
   names_removed: true
   note: Witness names are blacked out on the copy; private witnesses stay unnamed here.
@@ -95,42 +97,60 @@ record_meta:
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
   updated: '2026-12-22'
 details:
-- text: 'The card: ''Several objects observed from different points. Floating lights.'' with the comment ''Very similar to
-    Bismarck & others. Dr Hynek''s "Nocturnal Meandering Lights"; reliable witnesses, well documented.'' The conclusion box
-    is marked Other: UNIDENTIFIED.'
-  origin: source_text
-  ref: doc-bb-1954-03-02-pennsylvania-file-2923
-  pages: frame 0790
-  verification: verified
-  as_written: UNIDENTIFIED
-- text: A York observer (a research engineer, private) phoned the Olmsted tower about 2210; tower operators saw three lights
-    moving west toward Harrisburg, tried to photograph them with a Videon camera without success, and phoned the Harrisburg
-    State Airport tower, whose airway operations specialist and two colleagues saw three lights in a triangle on the south
-    horizon, about half a mile east of the Number 6 Beacon on the Buffalo Airway, for about three minutes through binoculars.
-  origin: source_text
-  ref: doc-bb-1954-03-02-pennsylvania-file-2923
-  pages: frame 0796, frame 0799
-  verification: verified
-- text: The Harrisburg crew asked the Harrisburg Filter Center and the Willow Grove Navy tower about aircraft and got negative
-    reports; a pilot 35 miles northwest of Harrisburg saw nothing unusual and New York Air Traffic Control knew of no aircraft
-    in the Harrisburg area.
-  origin: source_text
-  ref: doc-bb-1954-03-02-pennsylvania-file-2923
-  pages: frame 0796
-  verification: verified
-- text: 'The Part I report says weather was clear with fifteen miles'' visibility and ends: ''This office is unable to offer
-    any definite explanation of subject sightings.'''
-  origin: source_text
-  ref: doc-bb-1954-03-02-pennsylvania-file-2923
-  pages: frame 0799
-  verification: verified
-  as_written: unable to offer any definite explanation
-- text: The Inspector General, Middletown Air Materiel Area, sent the report to the Air Technical Intelligence Center on 22
-    March 1954, saying all witnesses named were considered reliable sources.
-  origin: source_text
-  ref: doc-bb-1954-03-02-pennsylvania-file-2923
-  pages: frame 0795
-  verification: verified
+  - text: 'The card: ''Several objects observed from different points. Floating lights.'' with the comment ''Very similar
+      to Bismarck & others. Dr Hynek''s "Nocturnal Meandering Lights"; reliable witnesses, well documented.'' The conclusion
+      box is marked Other: UNIDENTIFIED.'
+    origin: source_text
+    ref: doc-bb-1954-03-02-pennsylvania-file-2923
+    pages: frame 0790
+    verification: verified
+    as_written: UNIDENTIFIED
+  - text: A York observer (a research engineer, private) phoned the Olmsted tower about 2210; tower operators saw three lights
+      moving west toward Harrisburg, tried to photograph them with a Videon camera without success, and phoned the Harrisburg
+      State Airport tower, whose airway operations specialist and two colleagues saw three lights in a triangle on the south
+      horizon, about half a mile east of the Number 6 Beacon on the Buffalo Airway, for about three minutes through binoculars.
+    origin: source_text
+    ref: doc-bb-1954-03-02-pennsylvania-file-2923
+    pages: frame 0796, frame 0799
+    verification: verified
+  - text: The Harrisburg crew asked the Harrisburg Filter Center and the Willow Grove Navy tower about aircraft and got negative
+      reports; a pilot 35 miles northwest of Harrisburg saw nothing unusual and New York Air Traffic Control knew of no aircraft
+      in the Harrisburg area.
+    origin: source_text
+    ref: doc-bb-1954-03-02-pennsylvania-file-2923
+    pages: frame 0796
+    verification: verified
+  - text: 'The Part I report says weather was clear with fifteen miles'' visibility and ends: ''This office is unable to offer
+      any definite explanation of subject sightings.'''
+    origin: source_text
+    ref: doc-bb-1954-03-02-pennsylvania-file-2923
+    pages: frame 0799
+    verification: verified
+    as_written: unable to offer any definite explanation
+  - text: The Inspector General, Middletown Air Materiel Area, sent the report to the Air Technical Intelligence Center on
+      22 March 1954, saying all witnesses named were considered reliable sources.
+    origin: source_text
+    ref: doc-bb-1954-03-02-pennsylvania-file-2923
+    pages: frame 0795
+    verification: verified
+  - text: Weather at 2130 EST was clear with 15 miles visibility, 41 F, calm, 30.07 inches; at 2230 EST clear, 15 miles, 40
+      F. The two airmen and the Harrisburg crew say haze came over the river and the lights were lost in it.
+    origin: source_text
+    ref: doc-bb-1954-03-02-pennsylvania-file-2923
+    pages: frames 0797-0798, 0804, 0806-0807
+    verification: verified
+  - text: The York observer phoned the Olmsted tower about 2210; an Olmsted security officer phoned him about 0115 next morning.
+      The file says York Ground Observer Corps had no observer who saw the lights.
+    origin: source_text
+    ref: doc-bb-1954-03-02-pennsylvania-file-2923
+    pages: frames 0802, 0804
+    verification: verified
+  - text: Statements were taken on 3 March (the two tower airmen), 4 March (the Harrisburg staff and the alert crew) and 5
+      March 1954 (the York engineer); the Part I report dates its eight statements 5 March (1), 3 March (2) and 4 March (5).
+    origin: source_text
+    ref: doc-bb-1954-03-02-pennsylvania-file-2923
+    pages: frames 0799-0813
+    verification: verified
 features:
   object_count:
     as_written: '3'
@@ -143,44 +163,44 @@ features:
     note: Seen as three objects at York, as one object with three lights in line at Olmsted, and as three lights in a triangle
       at Harrisburg (teletype, frame 0791).
   shape:
-  - term: row_of_lights
-    as_written: three lights in line
-    detail: Triangular pattern as seen from the Harrisburg tower.
-    origin: source_text
-    ref: doc-bb-1954-03-02-pennsylvania-file-2923
-    pages: frame 0791
-    verification: verified
+    - term: row_of_lights
+      as_written: three lights in line
+      detail: Triangular pattern as seen from the Harrisburg tower.
+      origin: source_text
+      ref: doc-bb-1954-03-02-pennsylvania-file-2923
+      pages: frame 0791
+      verification: verified
   light:
-  - color: orange_yellow
-    as_written: amber in color
-    origin: source_text
-    ref: doc-bb-1954-03-02-pennsylvania-file-2923
-    pages: frame 0796
-    verification: verified
-    detail: The York observer; each object later appeared as two lights, brightest in the lead. The teletype says reddish
-      (frame 0791).
+    - color: orange_yellow
+      as_written: amber in color
+      origin: source_text
+      ref: doc-bb-1954-03-02-pennsylvania-file-2923
+      pages: frame 0796
+      verification: verified
+      detail: The York observer; each object later appeared as two lights, brightest in the lead. The teletype says reddish
+        (frame 0791).
   motion:
-  - term: slow_steady
-    as_written: moving very slowly to the West
-    detail: A York observer estimated 80-100 mph at 2,000-3,000 ft; the card gives the course as erratic; the teletype says
-      the lights reversed course (read at small size).
-    origin: source_text
-    ref: doc-bb-1954-03-02-pennsylvania-file-2923
-    pages: frame 0796
-    verification: verified
-  - term: formation
-    as_written: in line one after the other
-    origin: source_text
-    ref: doc-bb-1954-03-02-pennsylvania-file-2923
-    pages: frame 0791
-    verification: verified
+    - term: slow_steady
+      as_written: moving very slowly to the West
+      detail: A York observer estimated 80-100 mph at 2,000-3,000 ft; the card gives the course as erratic; the teletype says
+        the lights reversed course (read at small size).
+      origin: source_text
+      ref: doc-bb-1954-03-02-pennsylvania-file-2923
+      pages: frame 0796
+      verification: verified
+    - term: formation
+      as_written: in line one after the other
+      origin: source_text
+      ref: doc-bb-1954-03-02-pennsylvania-file-2923
+      pages: frame 0791
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: made no audible sound
-    origin: source_text
-    ref: doc-bb-1954-03-02-pennsylvania-file-2923
-    pages: frame 0796
-    verification: verified
+    - term: none_reported
+      as_written: made no audible sound
+      origin: source_text
+      ref: doc-bb-1954-03-02-pennsylvania-file-2923
+      pages: frame 0796
+      verification: verified
   size:
     as_written: PEA AT ARMS LENGTH
     value: apparent size of a pea at arm's length
