@@ -28,15 +28,29 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: 6 February 66 06/1145Z (card); 0545, 6 Feb 66 (information sheet and investigation)
-    value: '1966-02-06T05:45-06:00'
-    precision: approx_quarter_hour
-    status: known
-    origin: source_text
-    ref: doc-bb-casefile-1966-nederland
-    pages: p. 1, p. 2, p. 5
-    verification: verified
-    note: 1145Z is 5:45 a.m. Central Standard Time. The sighting was a Sunday morning, in darkness.
+    status: conflicting
+    candidates:
+    - as_written: 6 February 66 06/1145Z (card); 0545, 6 Feb 66 (information sheet and investigation)
+      value: '1966-02-06T05:45-06:00'
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-casefile-1966-nederland
+      pages: p. 1, p. 2, p. 5
+      verification: verified
+      note: 1145Z is 5:45 a.m. Central Standard Time. The sighting was a Sunday morning, in darkness.
+    - as_written: '5:45 [6:05?]'
+      value: '1966-02-06T05:45-06:00'
+      origin: secondary
+      ref: doc-nicap-1966-chronology
+      verification: secondary_only
+      note: NICAP chronology entry as a web summary reports it; the page itself was not read for this record.
+    - as_written: 6:05 a.m.
+      value: '1966-02-06T06:05-06:00'
+      origin: secondary
+      ref: doc-hynek-1972-ufo-experience
+      verification: secondary_only
+      note: Hynek's appendix table (CE I-3) as a web summary reports it; the book was not read for this record.
+    note: The Air Force file gives 5:45 in three places; the later lists differ (event conflict cf-nederland-time).
   duration:
     as_written: 5 - 10 Minutes
     value: 5-10 min
