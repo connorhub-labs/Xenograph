@@ -43,7 +43,7 @@ The observer, his wife and the other couple are private and unnamed; only the ob
 ## 4. Documents and how they were read
 
 - **Read on the page images** (`verified`): the case file (`doc-bb-1952-09-27-inyokern-california-file-2128`): record card, covering letter with handwritten "Unk", the interview transcript. Page 6, a faint sheet of eleven drawn circles marked "Encl (1)", is not confirmed as part of this case (`oq-inyokern52-page6`).
-- **Read as text**: the Blue Book case listing, PDF p. 74 (`doc-usaf-bb-case-listing-1947-1958`, `verified_ocr`); NICAP's 1952 chronology, the "BBU 2128" entry only (`doc-nicap-chronology-1952-inyokern`, `pages_checked`); Loren Gross, pp. 55-56 and note 209 (`doc-gross-ufos-a-history-1952-sept-oct`, `verified_ocr`, `pages_checked`); Patrick Gross's page (`doc-patrickgross-2015-bluebook-unknowns-list`, secondary).
+- **Read as text**: the Blue Book case listing, PDF p. 74 (`doc-usaf-bb-case-listing-1947-1958`, `verified_ocr`); NICAP's 1952 chronology, the "BBU 2128" entry only (`doc-nicap-chronology-1952-inyokern`, `pages_checked`); Loren Gross, pp. 55-56 and note 209 (`doc-gross-ufos-a-history-1952-sept-oct-inyokern`, `verified_ocr`, `pages_checked`); Patrick Gross's page (`doc-patrickgross-2015-bluebook-unknowns-list`, secondary).
 - **Index only**: NARA T1206 roll index and roll 15 (`doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-15`).
 - **Not obtained**: Berliner's list itself, the ufocasebook and betaufo entries, and any newspaper. Newspaper archives (Reno, Bishop, Los Angeles, 28 Sept to 7 Oct 1952) were not searched.
 
