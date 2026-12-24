@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 124 | 350 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 147 | 129 | 53 | 202 | **539** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -350,6 +350,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *Golden Daze* (`doc-doherty-golden-daze`) | Sean Doherty | n.d. | Not located | [Surfers Paradise, Queensland, 1969: a close-range sighting on a night street (told in 2020)](events/surfers-paradise-1969-close-range.md) |  |
 | *Hall and Connors, p. 44 (title to be confirmed; cited by a forum thread for this case)* (`doc-hall-connors-p44-south-brooksville`) | Richard Hall and Wendy Connors | n.d. | Not located | [Harborside (South Brooksville), Maine, 3 July 1947](events/harborside-maine-1947-07-03.md) |  |
 | *History of the United States (passage on Cotton Mather and a case of witchcraft in his parish)* (`doc-bancroft-history-united-states-mather-rule`)<br>Section of History of the United States (Bancroft) | George Bancroft | n.d. | Pages or parts checked | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
+| *Hynek, "UFO Rpt" pp. 78-80, as cited for the Chula Vista case (title not identified)* (`doc-hynek-pp-78-80-cited-for-chula-vista`) | J. Allen Hynek | n.d. | Not located | [Chula Vista, California, 27 November 1960](events/chula-vista-1960.md) |  |
 | *Intercept - But Don't Shoot (Intercettateli senza sparare)* (`doc-vesco-intercept-but-dont-shoot`) | Renato Vesco | n.d. | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
 | *James Paton, The Book of Ghosts, UFOs and the Unexplained (book; Guam F-86D account)* (`doc-paton-book-of-ghosts-ufos-unexplained`) | James Paton | n.d. | Not located | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md) |  |
 | *Journées d'études (CNES/GEPAN), 24-25 juin: résumés et textes des intervenants* (`doc-gepan-1985-06-journees-etudes`) | CNES, GEPAN (foreword by J.-J. Velasco) | n.d. | Pages or parts checked | [Air France flight 3532: crew sighting and radar track near Paris, 28 January 1994](events/air-france-3532-1994-01-28.md); [Rocket-stage re-entry seen across France, 5 November 1990](events/france-reentry-1990.md); [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
