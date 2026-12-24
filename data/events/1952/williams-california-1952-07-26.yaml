@@ -1,0 +1,187 @@
+id: evt-williams-california-1952-07-26
+record_type: event
+event_kind: encounter
+record_status: complete
+title: F-94 radar intercept of a light north-west of Williams, California, 26 July 1952
+category: uap
+region: North-west of Williams, California
+period:
+  start: '1952-07-26'
+  end: '1952-07-26'
+  note: About 0153-0200 PDT on the teletype page; other accounts give 0115 PDT or 5:15 p.m. PST (cf-williams-1952-time).
+description: "On 26 July 1952 an F-94 interceptor was vectored onto an object north-west of Williams, California. Page two of an Air Force teletype records three airborne-radar lock-ons, each held to about 5,000 yards where the object faded, and a pilot's description of a flashing blue-white and red light moving north at high speed. Later accounts that cite Ruppelt's book describe a large orange or yellowish-orange light that pulled away and slowed in turn. Project Blue Book lists the case as Unidentified and the file is reported missing. Sources are thin: one teletype page, listings and three web pages; no press, skeptic or academic discussion was found."
+write_up: docs/events/williams-california-1952-07-26.md
+case_types:
+- lights
+witnesses_summary:
+- role: military
+  note: "Ground observers of the 776th Aircraft Control and Warning Squadron at Point Arena (five named by rank only), one aerial observer of the 82nd Fighter Squadron and the F-94 crew are listed on the teletype page; counts per group are not stated for the crew."
+  source: doc-bb-1952-07-26-williams-california
+objects_summary:
+  text: One light, described as flashing blue-white and red moving north at high speed (teletype) or as large and yellowish-orange (book retellings), tracked by airborne and ground radar.
+  source: bluebook-1952-07-26-williams-california
+explanation_families:
+- id: bluebook_unidentified
+  label: 'Blue Book: unidentified'
+members:
+  reports:
+  - bluebook-1952-07-26-williams-california
+  documents:
+  - doc-bb-1952-07-26-williams-california
+  - doc-nicap-radcat-1952-07-26-williams
+  - doc-nicap-randle-2010-07-09-williams-note
+  - doc-project1947-ruppelt-papers-williams
+  - doc-ruppelt-1956-report-on-unidentified-flying-objects
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-nara-1976-t1206-roll-1-index
+  - doc-nara-t1206-roll-12
+  - doc-nara-t1206-roll-13
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  analyses:
+  - ana-bluebook-1952-07-26-williams-california-af-evaluation
+  - ana-ruppelt-1956-williams-california-unknown
+  people:
+  - person:edward-ruppelt
+  - person:kevin-randle
+  - person:brad-sparks
+timeline:
+  - when: "Undated, 1952"
+    start: "1952"
+    what: "Project Blue Book enters the case as Unidentified in its case listing; the case file is later reported missing."
+    records: [bluebook-1952-07-26-williams-california]
+    sources: [{ref: doc-usaf-bb-case-listing-1947-1958, strength: verified_ocr_or_transcription}]
+  - when: "26 July 1952, about 0115 PDT (Ruppelt papers extract)"
+    start: "1952-07-26T01:15"
+    what: "Ground control radar picks up a target and an F-94 is scrambled; the pilot sees a yellow-orange object with a tail underneath that moves unevenly and flashes red and blue; three airborne-radar locks break as the jet closes. Time and wording are from an undated extract attributed to Ruppelt's papers."
+    records: [bluebook-1952-07-26-williams-california]
+    sources: [{ref: doc-project1947-ruppelt-papers-williams, strength: secondary_only}]
+  - when: "26 July 1952, 0153-0200 PDT (teletype page two)"
+    start: "1952-07-26T01:53"
+    what: "An F-94 is vectored onto an object north-west of Williams, California; three airborne-radar lock-ons (first at about 22,000 yards, the second and third at about 16,000 yards) are each held to about 5,000 yards, where the object fades. The pilot describes a flashing blue-white and red light moving north at high speed. The jet is at 25,000 feet; weather clear with thin high scattered cloud. Ground observers of the 776th Aircraft Control and Warning Squadron (Point Arena) and one aerial observer are listed."
+    records: [bluebook-1952-07-26-williams-california]
+    sources: [{ref: doc-bb-1952-07-26-williams-california, strength: verified_primary}]
+  - when: "27 July 1952, time group 27/0547Z"
+    start: "1952-07-27"
+    what: "Page two of the teletype carries a 27 July time group."
+    records: [bluebook-1952-07-26-williams-california]
+    sources: [{ref: doc-bb-1952-07-26-williams-california, strength: verified_primary}]
+  - when: "1956"
+    start: "1956"
+    what: "Ruppelt's book, as cited by NICAP (pp. 222-223) and by Randle (p. 67 of another edition), tells of an F-94C chase of a large orange or yellowish-orange light and calls it an unknown. The book was not read; only these citations were."
+    records: [bluebook-1952-07-26-williams-california]
+    sources: [{ref: doc-nicap-randle-2010-07-09-williams-note, strength: secondary_only}]
+  - when: "Undated, c. 2010"
+    start: "2010"
+    what: "A NICAP/Project 1947 radar-catalogue entry lists the case at 5:15 p.m. PST, tagged \"BBU Missing\"; a note says Randle supplied the lead."
+    records: [bluebook-1952-07-26-williams-california]
+    sources: [{ref: doc-nicap-radcat-1952-07-26-williams, strength: secondary_only}]
+  - when: "9 July 2010"
+    start: "2010-07-09"
+    what: "Kevin Randle posts a retelling of the Ruppelt passage to the RADCAT list; it gives no time of day."
+    records: [bluebook-1952-07-26-williams-california]
+    sources: [{ref: doc-nicap-randle-2010-07-09-williams-note, strength: secondary_only}]
+conflicts:
+- id: cf-williams-1952-time
+  record: bluebook-1952-07-26-williams-california
+  field: observed.start
+  description: "Time of the intercept."
+  status: open
+  candidates:
+  - value: "0200 PDT first contact, 0153 PDT radar lock (teletype page two)"
+    refs:
+    - doc-bb-1952-07-26-williams-california
+  - value: "0115 PDT (extract attributed to Ruppelt's papers)"
+    refs:
+    - doc-project1947-ruppelt-papers-williams
+  - value: "5:15 p.m. PST (NICAP/Project 1947 radar catalogue; about 16 hours from the other times, possibly a transcription slip, not established)"
+    refs:
+    - doc-nicap-radcat-1952-07-26-williams
+  related_analyses: []
+  next_step: "Lean: the teletype page is the only contemporary primary and gives about 0153-0200 PDT. Next: find page one of the teletype, file 1638 or the Ruppelt papers PDF."
+- id: cf-williams-1952-appearance
+  record: bluebook-1952-07-26-williams-california
+  field: features.light
+  description: "How the light was described."
+  status: open
+  candidates:
+  - value: "flashing blue-white and red light moving north at high speed (teletype)"
+    refs:
+    - doc-bb-1952-07-26-williams-california
+  - value: "large yellowish-orange light (Randle's paraphrase of Ruppelt)"
+    refs:
+    - doc-nicap-randle-2010-07-09-williams-note
+  - value: "large orange-yellow object (NICAP/Project 1947 radar catalogue)"
+    refs:
+    - doc-nicap-radcat-1952-07-26-williams
+  - value: "yellow-orange object with a tail on its underside, jerky motion, flashing red and blue (Ruppelt papers extract)"
+    refs:
+    - doc-project1947-ruppelt-papers-williams
+  related_analyses: []
+  next_step: "Lean: the descriptions overlap on a coloured light with flashing red but differ on orange versus blue-white. Next: read the Ruppelt book passage and the pilot report if found."
+open_questions:
+- id: oq-williams-1952-same
+  question: "Do the teletype page (about 0153-0200 PDT, object moving north) and the Ruppelt-derived accounts (0115 PDT or 5:15 p.m., orange) describe the same occurrence? None of the web pages mention Point Arena, a direction or file 1638; the link rests on date, place, F-94 and three radar contacts."
+  records:
+  - bluebook-1952-07-26-williams-california
+- id: oq-williams-1952-file
+  question: "Where are Blue Book file 1638, page one of the teletype and the rest of the file? The unknowns list and NICAP call the case missing."
+  records:
+  - bluebook-1952-07-26-williams-california
+- id: oq-williams-1952-press
+  question: "Did any newspaper carry the intercept? None was found; no free newspaper archive was searched in full."
+  records:
+  - bluebook-1952-07-26-williams-california
+- id: oq-williams-1952-book
+  question: "What exactly does the Ruppelt book say, and on which pages? NICAP gives pp. 222-223, Randle gives p. 67 of another edition; the book was not read."
+  records:
+  - bluebook-1952-07-26-williams-california
+- id: oq-williams-1952-washington
+  question: "Is there any link to the Washington sightings of 26-27 July? No source states one; the book places it in the same week only."
+  records:
+  - bluebook-1952-07-26-williams-california
+- id: oq-williams-1952-reasoning
+  question: "Why was the case listed as Unidentified? The listing gives no reasoning and the file is not found."
+  records:
+  - bluebook-1952-07-26-williams-california
+claims_ledger:
+- claim: "An F-94 had three airborne-radar lock-ons on an object, each held to about 5,000 yards"
+  status_as_written: "Written on teletype page two; some range figures partly illegible."
+  refs:
+  - doc-bb-1952-07-26-williams-california
+- claim: "The object played tag with the F-94, pulling away then slowing"
+  status_as_written: "Given in NICAP's catalogue entry and Randle's retelling, both citing Ruppelt's book; the teletype page does not use this wording."
+  refs:
+  - doc-nicap-radcat-1952-07-26-williams
+  - doc-nicap-randle-2010-07-09-williams-note
+- claim: "The case is unexplained"
+  status_as_written: "Listed as Unidentified in the Blue Book case listing; Ruppelt is quoted calling it an unknown (second-hand)."
+  refs:
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-nicap-randle-2010-07-09-williams-note
+narrative_drift:
+- topic: "Colour"
+  earliest: "Flashing blue-white and red (teletype page two, 1952)."
+  later: "Large yellowish-orange (Randle's paraphrase of Ruppelt, 2010); orange-yellow (NICAP entry); yellow-orange with flashing red and blue (Ruppelt papers extract, undated)."
+  refs:
+  - doc-bb-1952-07-26-williams-california
+  - doc-nicap-randle-2010-07-09-williams-note
+  - doc-nicap-radcat-1952-07-26-williams
+  - doc-project1947-ruppelt-papers-williams
+- topic: "Time"
+  earliest: "0153 lock and 0200 first contact PDT (teletype)."
+  later: "0115 PDT (Ruppelt papers extract); 5:15 p.m. PST (NICAP entry); no time (Randle)."
+  refs:
+  - doc-bb-1952-07-26-williams-california
+  - doc-project1947-ruppelt-papers-williams
+  - doc-nicap-radcat-1952-07-26-williams
+- topic: "Chase wording"
+  earliest: "Three locks each held to about 5,000 yards, object fading (teletype)."
+  later: "\"Played tag\", pulling away near gunnery range and slowing (NICAP entry and Randle, 1956 book as cited); locks \"broke as closed in\" (Ruppelt papers extract)."
+  refs:
+  - doc-bb-1952-07-26-williams-california
+  - doc-nicap-radcat-1952-07-26-williams
+  - doc-nicap-randle-2010-07-09-williams-note
+  - doc-project1947-ruppelt-papers-williams
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
