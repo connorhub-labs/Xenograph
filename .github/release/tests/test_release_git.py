@@ -132,6 +132,8 @@ class ReleaseFlow(unittest.TestCase):
 
         cls.work = os.path.join(cls.tmp, "work")
         git(cls.tmp, "clone", "-q", origin, cls.work)
+        for k, v in (("user.name", "t"), ("user.email", "t@example.invalid")):   # runners have no git identity
+            git(cls.work, "config", k, v)
         cls.origin, cls.seed = origin, seed
         cls.env = {"RELEASE_HOLD": "held", "RELEASE_SINCE": "2026-12-01", "RELEASE_QUIET_MIN": "10",
                    "RELEASE_PRECHECK_JOBS": "3", "GITHUB_OUTPUT": "", "GITHUB_STEP_SUMMARY": ""}
