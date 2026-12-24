@@ -14,7 +14,7 @@ Two details differ inside the file. The report text puts the light at eleven o'c
 
 ## 2. The balloon
 
-The same report says a balloon was released at 1815 local by the meteorological section of the anti-aircraft battalion at the base. It was visible for about ten minutes, rose to 11,000 ft and drifted 11,300 yards; watchers saw no plane near it. This is 65 minutes after the reported sighting. The file does not explain the gap (`cf-johnson-balloon-timing`, `oq-johnson-balloon-time`).
+The same report says a balloon was released at 1815 local by the meteorological section of the AAA gun battalion at the base. It was visible for about ten minutes, rose to 11,000 ft and drifted 11,300 yards; watchers saw no plane near it. This is 65 minutes after the reported sighting. The file does not explain the gap (`cf-johnson-balloon-timing`, `oq-johnson-balloon-time`).
 
 ## 3. The wing and division evaluation
 
