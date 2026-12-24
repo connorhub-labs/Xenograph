@@ -1,0 +1,136 @@
+id: evt-bedford-ohio-1963-10-04
+record_type: event
+event_kind: encounter
+title: Bedford, Ohio, light seen by a boy aged 15 and a companion, 4 October 1963
+category: uap
+description: "On the afternoon of 4 October 1963 a boy aged 15 at Bedford, Ohio, and another person saw a bright object, reported as a truncated cone with an aqua haze, move in an arc and vanish within about 15-20 seconds, without sound. He wrote to the Air Force the same day. Project Blue Book's file first carried the case as insufficient data and then as Unidentified. The archive found no press coverage and no other explanation."
+period: {start: '1963-10-04', end: '1963-10-19'}
+region: Bedford, Ohio, United States
+write_up: docs/events/bedford-ohio-1963-10-04.md
+case_types: [lights]
+duration:
+  as_written: 15 seconds on the card and form; about 20 seconds in the witness's letter
+  approx_minutes: 0.25
+  source: bluebook-1963-10-04-bedford-ohio
+  note: The earliest document, the same-day letter, says about 20 s; the card and form say 15 s (cf-bedford63-duration).
+witnesses_summary:
+- role: civilian
+  count: 2
+  note: A boy aged 15 and a second person who was with him; the second is known only from the form.
+  source: bluebook-1963-10-04-bedford-ohio
+objects_summary:
+  text: One bright metallic light with a pulsating aqua haze, drawn as a truncated or inverted cone seen horizontally, that moved in an arc toward and away from the witness and disappeared; no sound.
+  source: bluebook-1963-10-04-bedford-ohio
+explanation_families:
+- id: bluebook_unidentified
+  label: Blue Book evaluation of Unidentified
+members:
+  reports: [bluebook-1963-10-04-bedford-ohio]
+  documents: ["doc-bb-1963-10-04-bedford-file-8581", "doc-usaf-bb-case-listing-1959-1965", "doc-nara-1976-t1206-roll-1-index", "doc-nara-t1206-roll-49", "doc-patrickgross-2015-bluebook-unknowns-list", "doc-nicap-ufo-casebook-1963", "doc-nicap-1963-chronology", "doc-nicap-bluebook-unknowns", "doc-nicap-bb-unknowns-pdf", "doc-perla-blue-book-unknowns-catalogue"]
+  people: ['witness:bedford-ohio-1963-10-04-a', 'witness:bedford-ohio-1963-10-04-b', 'person:don-berliner']
+  analyses: [ana-bluebook-1963-10-04-bedford-ohio-af-evaluation, ana-bluebook-1963-10-04-bedford-ohio-record-card]
+timeline:
+  - when: undated (Blue Book case listing 1959-1965)
+    start: "1959"
+    what: The listing enters the case as Unidentified.
+    records: [ana-bluebook-1963-10-04-bedford-ohio-af-evaluation]
+    sources: [{ref: doc-usaf-bb-case-listing-1959-1965, strength: verified_ocr_or_transcription}]
+  - when: undated, after the form
+    start: "1963"
+    what: The record card's evaluation is changed from insufficient data to Unidentified, with no stated reasoning.
+    records: [ana-bluebook-1963-10-04-bedford-ohio-record-card]
+    sources: [{ref: doc-bb-1963-10-04-bedford-file-8581, strength: verified_primary}]
+  - when: undated (NICAP chronology and casebook)
+    start: "1963"
+    what: NICAP entries give a short description of the case, the chronology under Berliner's credit and with the file number.
+    sources: [{ref: doc-nicap-1963-chronology, strength: secondary_only}, {ref: doc-nicap-ufo-casebook-1963, strength: secondary_only}]
+  - when: 4 October 1963, 3:32 p.m. EDT
+    start: '1963-10-04T15:32-04:00'
+    what: The boy and a second person see the light; he writes to the Air Force the same day.
+    records: [bluebook-1963-10-04-bedford-ohio, 'witness:bedford-ohio-1963-10-04-a']
+    sources: [{ref: doc-bb-1963-10-04-bedford-file-8581, strength: verified_primary}]
+  - when: 14 October 1963
+    start: '1963-10-14'
+    what: The Foreign Technology Division notes insufficient data and asks that Form 164 be sent.
+    sources: [{ref: doc-bb-1963-10-04-bedford-file-8581, strength: verified_primary}]
+  - when: 16 October 1963
+    start: '1963-10-16'
+    what: The Air Force Office of Information writes that it cannot tell what was sighted and encloses the form.
+    sources: [{ref: doc-bb-1963-10-04-bedford-file-8581, strength: verified_primary}]
+  - when: 19 October 1963
+    start: '1963-10-19'
+    what: The witness completes the form.
+    sources: [{ref: doc-bb-1963-10-04-bedford-file-8581, strength: verified_primary}]
+  - when: "2015"
+    start: "2015"
+    what: The Gross list of Blue Book unknowns includes file 8581.
+    sources: [{ref: doc-patrickgross-2015-bluebook-unknowns-list, strength: secondary_only}]
+conflicts:
+- id: cf-bedford63-duration
+  record: bluebook-1963-10-04-bedford-ohio
+  field: observed.duration
+  description: How long the object was seen.
+  status: open
+  candidates:
+  - {value: "15 seconds (card; form item)", refs: [doc-bb-1963-10-04-bedford-file-8581]}
+  - {value: "about 20 seconds (letter of 4 October)", refs: [doc-bb-1963-10-04-bedford-file-8581]}
+  next_step: "Lean: the letter is the earliest account; the card and form came later. Next: read the form's duration item on the original microfilm."
+- id: cf-bedford63-altitude
+  record: bluebook-1963-10-04-bedford-ohio
+  field: features.altitude
+  description: Estimated height of the object.
+  status: open
+  candidates:
+  - {value: "at least 32,000 ft (letter)", refs: [doc-bb-1963-10-04-bedford-file-8581]}
+  - {value: "22,000-25,000 ft (form item 21, faint digits)", refs: [doc-bb-1963-10-04-bedford-file-8581]}
+  next_step: "Lean: none; the form's digits are faint. Next: read them on the microfilm."
+- id: cf-bedford63-motion
+  record: bluebook-1963-10-04-bedford-ohio
+  field: features.motion
+  description: Whether the object moved.
+  status: open
+  candidates:
+  - {value: "stationary (card summary line)", refs: [doc-bb-1963-10-04-bedford-file-8581]}
+  - {value: "arc toward and then away, about 2,500 mph (card, letter, form)", refs: [doc-bb-1963-10-04-bedford-file-8581]}
+  next_step: "Lean: the card's own narrative and the letter describe movement. Next: none in the archive."
+- id: cf-bedford63-shape-wording
+  record: bluebook-1963-10-04-bedford-ohio
+  field: features.shape
+  description: How the shape is worded.
+  status: open
+  candidates:
+  - {value: "truncated or inverted cone (case file)", refs: [doc-bb-1963-10-04-bedford-file-8581]}
+  - {value: "oblong light with tapered ends, stationary (NICAP entries)", refs: [doc-nicap-ufo-casebook-1963, doc-nicap-1963-chronology, doc-nicap-bluebook-unknowns]}
+  next_step: "Lean: the case file is the primary source for the wording. Next: recheck the NICAP pages in raw form."
+open_questions:
+- id: oq-bedford63-time
+  question: "The card gives GMT 2032Z for 1532 local; that fits standard time, not daylight time (which would be 1932Z). Which was meant? Next to check: other cards of the same month."
+  records: [bluebook-1963-10-04-bedford-ohio]
+- id: oq-bedford63-second
+  question: Who was the second person with the witness, and did they give an account? The name is blacked out and the age is not stated.
+  records: ['witness:bedford-ohio-1963-10-04-b']
+- id: oq-bedford63-change
+  question: "Why was the evaluation changed to Unidentified? The file gives no reasoning. Next to check: Blue Book working files; CUFOS and Hynek papers."
+  records: [ana-bluebook-1963-10-04-bedford-ohio-record-card]
+- id: oq-bedford63-press
+  question: "Did local papers (Plain Dealer, Cleveland Press, Bedford Times-Register, 4-8 October 1963) report it? None was found. Next to check: Newspapers.com, GenealogyBank, Cleveland Public Library."
+- id: oq-bedford63-followup
+  question: Did Blue Book investigate beyond the letter and the form?
+  records: [doc-bb-1963-10-04-bedford-file-8581]
+claims_ledger:
+- claim: A bright truncated-cone-shaped object with an aqua haze moved in an arc and vanished.
+  status_as_written: A single teenage witness's letter and form, with a second person said to have seen it; no other account found.
+  refs: [doc-bb-1963-10-04-bedford-file-8581]
+- claim: Blue Book left the case unidentified.
+  status_as_written: UNIDENTIFIED on the card and in the case listing; the file gives no reasons.
+  refs: [doc-bb-1963-10-04-bedford-file-8581, doc-usaf-bb-case-listing-1959-1965]
+narrative_drift:
+- topic: Shape and motion
+  earliest: "Letter and card, October 1963: truncated or inverted cone, moving in an arc toward and away, 2,500 mph."
+  later: "NICAP entries (undated, later): an oblong light with tapered ends, stationary about 15 seconds."
+  refs: [doc-bb-1963-10-04-bedford-file-8581, doc-nicap-ufo-casebook-1963, doc-nicap-1963-chronology]
+- topic: Source of the account
+  earliest: "Case file, 1963 - the witness's own words."
+  later: "NICAP chronology credited to Berliner, and the Gross 2015 list: a case-listing entry with the file number, derived from the Blue Book listing."
+  refs: [doc-nicap-1963-chronology, doc-patrickgross-2015-bluebook-unknowns-list]
+record_meta: {created: '2026-12-23', created_by: xenograph (claude)}
