@@ -1,0 +1,45 @@
+id: ctx-astro-1955-09-04-bellingham
+record_type: context
+layer: astronomy
+about:
+- bluebook-1955-09-03-bellingham-washington
+site:
+  name: Bellingham, Washington (approximate position of the observer corps post)
+  lat: 48.75
+  lon: -122.5
+  uncertainty_mi: 5
+time_window:
+  start: 1955-09-04T05:30Z
+  end: 1955-09-04T05:45Z
+  timezone: UTC
+fact: At 0530Z on 4 September 1955 the seven bright stars of the Big Dipper stood about 21 to 33 degrees above the horizon,
+  between north-northwest and north-northeast (azimuth about 310 to 340 degrees), with Polaris about 49 degrees up. The Moon
+  was about 17 days past new by the mean cycle, roughly 95 percent lit (accuracy of the mean cycle about one day). The position
+  of the Moon, planets and the brighter stars was not computed. The file gives the light as northwest of the post and moving
+  across the front of the Big Dipper; this fact does not say what the light was.
+values:
+  dipper_alt_min_deg: 21
+  dipper_alt_max_deg: 33
+  dipper_az_min_deg: 310
+  dipper_az_max_deg: 340
+  polaris_alt_deg: 49
+  moon_age_days_mean: 16.8
+  moon_illuminated_fraction_approx: 0.95
+method: Hand calculation. Sidereal time from the standard formula; star positions from rounded J2000 coordinates moved to 1955
+  by approximate precession; no refraction. Moon age from the mean synodic month counted from a new moon at 2000-01-06 18:14 UT.
+inputs:
+- Observer 48.75 N, 122.5 W (set by hand)
+- 4 September 1955 05:30 UT (the date-time group on the record card)
+- Rounded J2000 coordinates of Dubhe, Merak, Phecda, Megrez, Alioth, Mizar, Alkaid and Polaris
+data_source:
+- name: Rounded published star coordinates and mean lunar cycle
+  license: public domain (standard astronomical constants)
+generated_by:
+  script: Hand calculation (script not in the repository)
+  script_status: not_in_repo
+  run_on: '2026-12-24'
+limitations: Hand calculation, not an ephemeris. Planet and Moon positions were not computed, so it cannot say whether a planet
+  or the Moon lay northwest of the post. The post's exact position is not stated in the file.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
