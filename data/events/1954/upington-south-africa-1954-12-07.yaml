@@ -3,11 +3,12 @@ record_type: event
 event_kind: encounter
 title: Weather officer's theodolite sighting, Upington, Cape Province, South Africa, 7 December 1954
 category: uap
-description: 'On 7 December 1954 the officer in charge of the Upington Meteorological Station, having released a balloon
-  for upper-wind measurement, picked up a white half-circular object with his theodolite and followed it for several minutes.
-  Two records exist: an ATIC record card (Cape Province, 7 minutes, W to E then N, ''UNIDENTIFIED'', no case on file) and
-  McDonald''s 1968 summary of a January 1955 press account (E to W, about four minutes, then accelerating away). The sources
-  are thin and differ on direction and duration.'
+description: 'On 7 December 1954 the officer in charge of the Upington Meteorological Station, having released a balloon for
+  upper-wind measurement, picked up a white half-circular object with his theodolite and followed it before it moved beyond
+  his reach. Four accounts exist: an ATIC record card (Cape Province, 7 minutes, W to E then N, ''UNIDENTIFIED'', no case
+  on file), McDonald''s 1968 summary of a January 1955 press account (east of the sun moving west, about three minutes, then
+  accelerating), NICAP''s 1964 passage (about a minute) and NICAP''s chronology (which repeats the card). The sources are
+  thin and differ on direction and duration.'
 period:
   start: '1954-12-07'
   end: '1968-07-29'
@@ -16,46 +17,69 @@ write_up: docs/events/upington-1954.md
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-case_types: [government_release]
+case_types:
+  - government_release
 duration:
   as_written: 7 minutes
   approx_minutes: 7
   source: doc-atic-1955-02-01-record-card-cape-province-1954-12-07
-  note: From the ATIC record card; McDonald's 1968 summary of a press account gives about four minutes (conflict
-    cf-upington54-duration).
+  note: From the ATIC card; McDonald's 1968 summary of a press account gives about four minutes and NICAP's 1964 passage about
+    one minute (conflict cf-upington54-duration).
 witnesses_summary:
-- role: official
-  count: 1
-  note: The officer in charge of a weather station, following the object with a theodolite.
-  source: rpt-1954-12-07-upington-theodolite
+  - role: official
+    count: 1
+    note: The officer in charge of a weather station, following the object with a theodolite.
+    source: rpt-1954-12-07-upington-theodolite
 objects_summary:
-  text: A white, dome-topped half-circle object moved slowly, turned and was followed by theodolite for several
-    minutes; one account says it then accelerated out of reach.
+  text: A white, dome-topped half-circle object moved slowly, turned and was followed by theodolite for several minutes; one
+    account says it then accelerated out of reach.
   source: rpt-1954-12-07-upington-theodolite
 explanation_families:
-- id: not_identified
-  label: Not identified
+  - id: not_identified
+    label: Not identified
 members:
   reports:
     - rpt-1954-12-07-upington-theodolite
+    - bluebook-1954-12-07-cape-province-south-africa
   documents:
     - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+    - doc-bb-1954-12-07-cape-province-file-3356
     - doc-natal-mercury-1955-01-28-upington-meteorological-officer
     - doc-hssa-1968-07-29-symposium
+    - doc-nicap-1964-the-ufo-evidence
+    - doc-nicap-1954-chronology
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-22
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-ap-1954-1955-upington-weather-officer-lead
+    - doc-sa-press-1954-12-1955-01-upington-leads
   people:
     - person:r-h-kleyweg
     - person:james-mcdonald
   analyses:
     - ana-atic-1955-upington-card
     - ana-mcdonald-1968-upington-case-28
+    - ana-bluebook-1954-12-07-cape-province-south-africa-af-evaluation
+    - ana-nicap-1964-upington-ufoe
 timeline:
   - when: Dec 7, 1954
     start: '1954-12-07'
-    what: Sighting while a balloon was being tracked; the card gives GMT group 07/11?5Z (a digit is unreadable).
+    what: Sighting while a balloon was being tracked. The Blue Book report reads the card's GMT group as 1115Z (1315 South
+      African time); NICAP's chronology says 1:15 p.m.
     records:
       - rpt-1954-12-07-upington-theodolite
+      - bluebook-1954-12-07-cape-province-south-africa
     sources:
       - ref: doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+        strength: verified_primary
+  - when: Jan 1955
+    start: '1955-01-01'
+    what: 'Blue Book file 3356 holds only the ATIC record card; it says no case is on file and gives ''Other: UNIDENTIFIED''.'
+    records:
+      - bluebook-1954-12-07-cape-province-south-africa
+    sources:
+      - ref: doc-bb-1954-12-07-cape-province-file-3356
         strength: verified_primary
   - when: Jan 28, 1955
     start: '1955-01-28'
@@ -71,6 +95,15 @@ timeline:
     sources:
       - ref: doc-atic-1955-02-01-record-card-cape-province-1954-12-07
         strength: verified_primary
+  - when: '1964'
+    start: '1964-01-01'
+    what: NICAP's The UFO Evidence (p. 123, Section X) has the officer tracking the object about a minute and quotes him as
+      saying it was no balloon, footnoting the Natal Mercury.
+    records:
+      - ana-nicap-1964-upington-ufoe
+    sources:
+      - ref: doc-nicap-1964-the-ufo-evidence
+        strength: secondary_only
   - when: Jul 29, 1968
     start: '1968-07-29'
     what: McDonald presents it as Case 28 to the House symposium.
@@ -79,6 +112,23 @@ timeline:
     sources:
       - ref: doc-hssa-1968-07-29-symposium
         strength: verified_primary
+  - when: '1976'
+    start: '1976-01-01'
+    what: NARA's microfilm index lists the case as file 3356 on roll 22 of T1206; Blue Book's own case listing marks it case
+      missing, Unidentified.
+    records:
+      - ana-bluebook-1954-12-07-cape-province-south-africa-af-evaluation
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: '2015'
+    start: '2015-01-01'
+    what: Patrick Gross's list of cases Blue Book left unexplained includes file 3356 (Cape Province, South Africa).
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
 conflicts:
   - id: cf-upington54-course
     record: rpt-1954-12-07-upington-theodolite
@@ -92,6 +142,10 @@ conflicts:
       - value: east of the sun moving slowly to the west, then accelerating (McDonald, from the press)
         refs:
           - doc-hssa-1968-07-29-symposium
+    related_analyses:
+      - ana-atic-1955-upington-card
+      - ana-mcdonald-1968-upington-case-28
+    next_step: '"Lean: the card and McDonald differ, and the card gives no sun position. Next: the press text and ATIC 211023A."'
   - id: cf-upington54-duration
     record: rpt-1954-12-07-upington-theodolite
     field: duration
@@ -104,6 +158,15 @@ conflicts:
       - value: about 3 minutes easily, then about 1 more minute before it was lost (McDonald)
         refs:
           - doc-hssa-1968-07-29-symposium
+      - value: about 1 minute, then too fast to track (NICAP, The UFO Evidence, 1964, p. 123)
+        refs:
+          - doc-nicap-1964-the-ufo-evidence
+    related_analyses:
+      - ana-atic-1955-upington-card
+      - ana-mcdonald-1968-upington-case-28
+      - ana-nicap-1964-upington-ufoe
+    next_step: '"Lean: three accounts, none preferred. Next: read the Natal Mercury of 28 Jan 1955 (the source NICAP cites)
+      and ATIC 211023A."'
   - id: cf-upington54-place
     record: rpt-1954-12-07-upington-theodolite
     field: location
@@ -118,8 +181,8 @@ conflicts:
           - doc-hssa-1968-07-29-symposium
 open_questions:
   - id: oq-upington54-press
-    question: 'What exactly did the Natal Mercury of 28 January 1955 say, and who else carried it? Next to check: South
-      African newspaper archives.'
+    question: 'What exactly did the Natal Mercury of 28 January 1955 say, and who else carried it? Next to check: South African
+      newspaper archives.'
     records:
       - doc-natal-mercury-1955-01-28-upington-meteorological-officer
   - id: oq-upington54-atic
@@ -128,14 +191,25 @@ open_questions:
     records:
       - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
   - id: oq-upington54-time
-    question: At what time was the object seen? The card's GMT group has an unreadable digit; no local time is given in
-      the sources read.
+    question: At what time was the object seen? The card's GMT group has an unreadable digit; no local time is given in the
+      sources read.
     records:
       - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
   - id: oq-upington54-station
     question: Do South African weather-service records of the station's pilot-balloon run for 7 December 1954 survive?
     records:
       - person:r-h-kleyweg
+  - id: oq-upington54-nicap-minute
+    question: Where did NICAP's one-minute figure come from? Its footnote is the Natal Mercury of 28 January 1955, which was
+      not seen; McDonald, citing the same paper, gives about three plus one minutes.
+    records:
+      - doc-nicap-1964-the-ufo-evidence
+      - doc-natal-mercury-1955-01-28-upington-meteorological-officer
+  - id: oq-upington54-ap
+    question: Did the Associated Press or other South African papers carry the story in December 1954 or January 1955?
+    records:
+      - doc-ap-1954-1955-upington-weather-officer-lead
+      - doc-sa-press-1954-12-1955-01-upington-leads
 claims_ledger:
   - claim: A weather officer tracked a white dome-topped object with a theodolite on 7 December 1954.
     status_as_written: Recorded on an ATIC card ('Civ -- Wea Officer'); McDonald names the observer and station.
@@ -151,18 +225,31 @@ claims_ledger:
     refs:
       - doc-hssa-1968-07-29-symposium
       - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+  - claim: The object was followed for about a minute.
+    status_as_written: NICAP 1964, p. 123, footnoting the Natal Mercury; the card says 7 minutes.
+    refs:
+      - doc-nicap-1964-the-ufo-evidence
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+  - claim: Blue Book evaluated the case Unidentified.
+    status_as_written: 'Entered on the ATIC card (''Other: UNIDENTIFIED'') and in Blue Book''s case listing, which marks the
+      case file missing.'
+    refs:
+      - doc-bb-1954-12-07-cape-province-file-3356
+      - doc-usaf-bb-case-listing-1947-1958
 narrative_drift:
   - topic: Direction
-    earliest: 'Press, January 1955 (as McDonald gives it): east of the sun, moving slowly west.'
-    later: 'ATIC card (report of 1 February 1955): moved slowly W to E, then turned N.'
+    earliest: 'ATIC card (report of 1 February 1955): moved slowly W to E, then turned N; NICAP''s chronology repeats it.'
+    later: 'McDonald 1968, citing the January 1955 press: east of the sun, moving slowly west. NICAP 1964 gives no direction.'
     refs:
       - doc-hssa-1968-07-29-symposium
       - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
   - topic: Duration
-    earliest: 'ATIC card: 7 minutes.'
-    later: 'McDonald 1968: about three minutes followed easily, then about one more.'
+    earliest: 'ATIC card, 1955: 7 minutes.'
+    later: 'NICAP 1964: about a minute, then too fast to track. McDonald 1968: about three minutes, then acceleration and
+      about one more minute.'
     refs:
       - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+      - doc-nicap-1964-the-ufo-evidence
       - doc-hssa-1968-07-29-symposium
   - topic: Place
     earliest: 'ATIC card: Cape Province.'
@@ -170,7 +257,14 @@ narrative_drift:
     refs:
       - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
       - doc-hssa-1968-07-29-symposium
+  - topic: Acceleration
+    earliest: 'Card (1955): not mentioned; the object only turned north.'
+    later: 'NICAP 1964 (too fast to track) and McDonald 1968 (began to accelerate): both draw on the press account.'
+    refs:
+      - doc-atic-1955-02-01-record-card-cape-province-1954-12-07
+      - doc-nicap-1964-the-ufo-evidence
+      - doc-hssa-1968-07-29-symposium
 record_meta:
   created: '2026-12-06'
-  updated: '2026-12-08'
+  updated: '2026-12-24'
   created_by: xenograph (claude)
