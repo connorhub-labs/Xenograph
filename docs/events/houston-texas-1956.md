@@ -1,0 +1,19 @@
+# Houston, Texas, 19 February 1956
+
+Write-up to follow.
+
+<!-- xenograph:counts evt-houston-texas-1956-02-19 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 1 | 1 Project Blue Book, 0 from other documents |
+| Documents | 13 | 4 verified, 3 secondary_only, 3 known_unlocated, 2 verified_ocr, 1 located |
+| People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
+| Analyses | 2 | 2 different authors |
+| Links | 0 |  |
+| Context facts | 0 |  |
+| Conflicts | 4 | 4 open |
+| Open questions | 5 |  |
+| Timeline entries | 8 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
+<!-- /xenograph:counts -->
