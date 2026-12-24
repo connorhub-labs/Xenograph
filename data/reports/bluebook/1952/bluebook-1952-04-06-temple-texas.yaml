@@ -23,8 +23,15 @@ source_ref:
     item: 1099 Temple, Texas
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Case file read on the page images (record card, status report extract, Air Intelligence Information Report parts
-    I and II). The observer's statement and drawing, listed as enclosures, are not in the scan.
+  - ref: doc-nicap-texas-sightings-chronology-temple-1952
+    note: 'NICAP Texas chronology entry for 6 April 1952: 50-75 grey-white discs change position within the formation; 2:59
+      p.m.; cites Berliner.'
+    verification: verified
+  - ref: doc-patrickgross-ufologie-bluebook-unexplained-1952
+    note: 'Web list of 1952 unknowns compiled from Berliner: 2:59 p.m., 50-75 discs tilting in unison every 12-15 s, 3.8 minutes.'
+    verification: secondary_only
+  note: Case file read on the page images (record card, status report extract, Air Intelligence Information Report parts I
+    and II). The observer's statement and drawing, listed as enclosures, are not in the scan.
 category: aerial
 observed:
   start:
@@ -36,18 +43,26 @@ observed:
     ref: doc-bb-1952-04-06-temple-texas-file-1099
     pages: p. 1, p. 2, p. 4
     verification: verified
-    note: The report gives 1459 local and 2059 GMT; central time is taken as the local zone. The record card text beside
-      the time block reads as in the file.
+    note: The report gives 1459 local and 2059 GMT; central time is taken as the local zone. The record card text beside the
+      time block reads as in the file.
   duration:
     as_written: '3 minutes and 30 seconds (card: 3 1/2 minutes)'
-    value: 210 s
-    precision: approx_minute
-    status: known
+    status: conflicting
     origin: source_text
     ref: doc-bb-1952-04-06-temple-texas-file-1099
-    pages: p. 1, p. 4
-    verification: verified
-    note: The status report extract gives a different, faint figure ("3-30 Min." as read).
+    candidates:
+    - as_written: '3 minutes and 30 seconds (card: 3 1/2 minutes)'
+      value: 210 s
+      origin: source_text
+      ref: doc-bb-1952-04-06-temple-texas-file-1099
+      pages: p. 1, p. 4
+      verification: verified
+    - as_written: 3.8 minute
+      value: 228 s
+      origin: secondary
+      ref: doc-patrickgross-ufologie-bluebook-unexplained-1952
+      verification: secondary_only
+    note: The status report extract gives a faint figure read as "3-30"; the web list of unknowns gives 3.8 minutes.
 location:
   as_written: Miller-Graughan AFB, Temple, Texas
   status: conflicting
@@ -167,18 +182,18 @@ details:
   ref: doc-bb-1952-04-06-temple-texas-file-1099
   pages: p. 1, p. 4
   verification: verified
-- text: 'The Air Intelligence Information Report is dated 7 April 1952, carries the evaluation "B-2", and was prepared by the
-    base intelligence office; the conclusion box on the record card is marked "Unknown".'
+- text: The Air Intelligence Information Report is dated 7 April 1952, carries the evaluation "B-2", and was prepared by the
+    base intelligence office; the conclusion box on the record card is marked "Unknown".
   as_written: B-2
   origin: source_text
   ref: doc-bb-1952-04-06-temple-texas-file-1099
   pages: p. 1, p. 3
   verification: verified
-summary: 'At 1459 local on 6 April 1952 one civilian observer at Miller-Graughan AFB, Temple, Texas, saw a group of 50 to
-  75 grayish-white, disc-like objects in a circular formation about the apparent size of the full moon, 30-40 degrees above
-  the north-north-western horizon, for about 3 minutes 30 seconds. At intervals of 12-15 seconds all tilted and flashed in
-  unison; the group thinned at the centre, rose a few degrees and faded. No sound, trail or exhaust was reported. A status
-  report extract places the same sighting at Fort Hood.'
+summary: At 1459 local on 6 April 1952 one civilian observer at Miller-Graughan AFB, Temple, Texas, saw a group of 50 to 75
+  grayish-white, disc-like objects in a circular formation about the apparent size of the full moon, 30-40 degrees above the
+  north-north-western horizon, for about 3 minutes 30 seconds. At intervals of 12-15 seconds all tilted and flashed in unison;
+  the group thinned at the centre, rose a few degrees and faded. No sound, trail or exhaust was reported. A status report
+  extract places the same sighting at Fort Hood.
 privacy:
   names_removed: true
   note: The observer's name is blacked out on the copy and left out here; he is a private person.
