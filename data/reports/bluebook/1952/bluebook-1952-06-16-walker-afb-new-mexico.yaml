@@ -1,102 +1,203 @@
-id: bluebook-1952-06-16-walker-afb-new-mexico
-record_type: report
-source: bluebook
+id: "bluebook-1952-06-16-walker-afb-new-mexico"
+record_type: "report"
+source: "bluebook"
 source_ref:
-  document: doc-bb-1952-06-16-walker-afb-file-1295
-  pages: frame 00858
+  document: "doc-bb-1952-06-16-walker-afb-file-1295"
+  pages: "frame 00858"
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 54
-    item: file 1295
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-10
-    item: file 1295
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). File number read in NARA's margin
-      and confirmed by counting case entries between two numbered cases in the Gross list. The case file was read on the roll's
-      page images (see the case-file document).
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1295 Walker AFB, New Mexico
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Only the Project 10073 record card (one page) belongs to this file in the scan; it is faint and the date, time group,
-    length of observation and course cannot be read. No description beyond the card's entries is available.
-category: aerial
+    - ref: "doc-nara-1976-t1206-roll-1-index"
+      pages: "PDF p. 54"
+      item: "file 1295"
+      note: "NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list."
+      verification: "verified_ocr"
+    - ref: "doc-nara-t1206-roll-10"
+      item: "file 1295"
+      note: "Case file on this microfilm roll, by file number (roll table in the 1976 index). File number read in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list. The case file was read on the roll's page images (see the case-file document)."
+    - ref: "doc-patrickgross-2015-bluebook-unknowns-list"
+      item: "1295 Walker AFB, New Mexico"
+      note: "Listed among the cases Blue Book left unexplained (cross-check)."
+      verification: "secondary_only"
+    - ref: "doc-bb-1952-06-16-walker-afb-maxw-pbb10-1334-1343"
+      pages: "pp. 1-4 (pp. 5-7 partly)"
+      note: "NICAP's copy of the base report, observer statement and teletype."
+      verification: "verified"
+    - ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+      pages: "case entry"
+      note: "UFO-research case page."
+      verification: "verified"
+    - ref: "doc-gross-1952-ufos-history-june-july-20"
+      pages: "printed p. 15 (\"Formation over Walker\"; index lists p. 14)"
+      note: "Loren Gross's account, citing a Colby report of 7 July 1952."
+      verification: "secondary_only"
+  note: "The record card (frame 00858) is faint; the fuller account comes from the base intelligence report, observer statement and teletype in a NICAP copy (read at low resolution) and from NICAP and Gross."
+category: "aerial"
 observed:
   start:
-    as_written: 16 (under the heading for June 1952)
-    value: '1952-06-16'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 44, June 1952 list, entry 12
-    verification: verified_ocr
-    note: The date line of the record card cannot be read; the date is the one in the case listing.
+    as_written: "2030 hours MST (base report); 8:30 p.m. (NICAP); 10:30 p.m. (Gross)"
+    status: "conflicting"
+    origin: "source_text"
+    ref: "doc-bb-1952-06-16-walker-afb-maxw-pbb10-1334-1343"
+    pages: "p. 1"
+    verification: "verified"
+    candidates:
+      - as_written: "2030 hours MST"
+        value: "1952-06-16T20:30-07:00"
+        origin: "source_text"
+        ref: "doc-bb-1952-06-16-walker-afb-maxw-pbb10-1334-1343"
+        pages: "p. 1"
+        verification: "verified"
+      - as_written: "8:30 p.m. (MST)"
+        value: "1952-06-16T20:30-07:00"
+        origin: "secondary"
+        ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+        pages: "case entry"
+        verification: "verified"
+      - as_written: "10:30 p.m."
+        value: "1952-06-16T22:30-07:00"
+        origin: "secondary"
+        ref: "doc-gross-1952-ufos-history-june-july-20"
+        pages: "printed p. 15"
+        verification: "secondary_only"
+    note: "The primary file and NICAP agree on 2030; Gross gives 10:30 p.m. Nothing is picked."
+  duration:
+    as_written: "about 30 seconds (NICAP); a short time (base report)"
+    status: "conflicting"
+    origin: "secondary"
+    ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+    pages: "case entry"
+    verification: "verified"
+    candidates:
+      - as_written: "30 secs"
+        value: "30 s"
+        origin: "secondary"
+        ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+        pages: "case entry"
+        verification: "verified"
+      - as_written: "viewed only a short time"
+        value: "short time"
+        origin: "source_text"
+        ref: "doc-bb-1952-06-16-walker-afb-maxw-pbb10-1334-1343"
+        pages: "p. 1"
+        verification: "verified"
+    note: "A low-resolution reading of page 5 may say less than a minute; not confirmed."
 location:
-  as_written: Walker AFB, New Mexico
-  status: known
-  origin: source_text
-  ref: doc-bb-1952-06-16-walker-afb-file-1295
-  note: The location line of the card reads Walker AFB, New Mexico, with some letters faint. Read on frame 00858 of the case-file
-    document.
+  as_written: "Walker AFB, New Mexico (sighted about one mile south of the base, objects heading northwest)"
+  status: "known"
+  origin: "source_text"
+  ref: "doc-bb-1952-06-16-walker-afb-maxw-pbb10-1334-1343"
+  note: "The location line of the card reads Walker AFB, New Mexico, with some letters faint. Read on frame 00858 of the case-file document."
 witnesses:
   count:
-    status: not_stated
-    note: The card gives a source and a number of objects, not a number of witnesses.
+    as_written: "one observer"
+    value: 1
+    status: "known"
+    origin: "source_text"
+    ref: "doc-bb-1952-06-16-walker-afb-maxw-pbb10-1334-1343"
+    pages: "p. 1"
+    verification: "verified"
+    note: "An Air Force staff sergeant (B-29 maintenance specialist, 6th Bomb Wing); see witness:walker-afb-1952-06-16-ssgt."
   kind:
-  - military
+    - "military"
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 44, June 1952 list, entry 12
-  verification: verified_ocr
-  as_written: Military
-- text: The card's source line is faint and reads as an Air Force non-commissioned officer (read as "S/Sgt, USAF"; uncertain).
-    The type-of-observation box shows ground-visual ticked. The comments box reads "Speed - 500-600 mph" (digits faint).
-  as_written: Speed - 500-600 mph
-  origin: source_text
-  ref: doc-bb-1952-06-16-walker-afb-file-1295
-  pages: frame 00858
-  verification: verified
-- text: In the conclusion box the Unknown line is marked with an X. A hand-drawn loop and arrow also point at the Balloon
-    lines of the box, with handwriting at the side that reads "What?! Balloon?" as read; the hand and the date of these marks
-    are not known.
-  as_written: What?! Balloon?
-  origin: source_text
-  ref: doc-bb-1952-06-16-walker-afb-file-1295
-  pages: frame 00858
-  verification: verified
-- text: Date, time group, length of observation and course on the card are illegible on the page image. The Blue Book summary
-    table of 15-22 June 1952 sightings (frame 00738, in another file) lists Walker AFB, New Mexico, observer Military, evaluation
-    UNIDENTIFIED.
-  origin: source_text
-  ref: doc-bb-1952-06-16-walker-afb-file-1295
-  pages: frames 00858, 00738
-  verification: verified
+  - text: "Observer column: Military."
+    origin: "extracted"
+    ref: "doc-usaf-bb-case-listing-1947-1958"
+    pages: "PDF p. 44, June 1952 list, entry 12"
+    verification: "verified_ocr"
+    as_written: "Military"
+  - text: "The card's source line is faint and reads as an Air Force non-commissioned officer (read as \"S/Sgt, USAF\"; uncertain). The type-of-observation box shows ground-visual ticked. The comments box reads \"Speed - 500-600 mph\" (digits faint)."
+    as_written: "Speed - 500-600 mph"
+    origin: "source_text"
+    ref: "doc-bb-1952-06-16-walker-afb-file-1295"
+    pages: "frame 00858"
+    verification: "verified"
+  - text: "In the conclusion box the Unknown line is marked with an X. A hand-drawn loop and arrow also point at the Balloon lines of the box, with handwriting at the side that reads \"What?! Balloon?\" as read; the hand and the date of these marks are not known."
+    as_written: "What?! Balloon?"
+    origin: "source_text"
+    ref: "doc-bb-1952-06-16-walker-afb-file-1295"
+    pages: "frame 00858"
+    verification: "verified"
+  - text: "Date, time group, length of observation and course on the card are illegible on the page image. The Blue Book summary table of 15-22 June 1952 sightings (frame 00738, in another file) lists Walker AFB, New Mexico, observer Military, evaluation UNIDENTIFIED."
+    origin: "source_text"
+    ref: "doc-bb-1952-06-16-walker-afb-file-1295"
+    pages: "frames 00858, 00738"
+    verification: "verified"
+  - text: "The base intelligence report (18 June 1952) puts the sighting at 2030 hours MST about one mile south of the base, in view a short time; the teletype to the Air Technical Intelligence Center gives altitude about 5,000 ft, speed 500-600 mph, a half-moon formation and the most easterly object veering east by about 10 degrees."
+    origin: "source_text"
+    ref: "doc-bb-1952-06-16-walker-afb-maxw-pbb10-1334-1343"
+    pages: "pp. 1, 4"
+    verification: "verified"
+  - text: "NICAP adds that the observer was walking between two buildings, first saw one object to the southeast resembling the shadow of a landing bomber, heard no engine noise, and saw the group vanish at about 1-2 miles."
+    origin: "secondary"
+    ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+    pages: "case entry"
+    verification: "verified"
+  - text: "Gross describes the objects as grayish and \"the size of a dime\"; this wording does not appear in the other sources read."
+    origin: "secondary"
+    ref: "doc-gross-1952-ufos-history-june-july-20"
+    pages: "printed p. 15"
+    verification: "secondary_only"
 features:
   object_count:
-    as_written: 5-6
-    value: 5-6
-    status: known
-    origin: source_text
-    ref: doc-bb-1952-06-16-walker-afb-file-1295
-    pages: frame 00858
-    verification: verified
-    note: Number of objects on the card; the digits are slightly faint.
-summary: A Blue Book record card for a case at Walker Air Force Base, New Mexico, dated 16 June 1952 by the case listing,
-  gives 5-6 objects seen from the ground by an Air Force source, a speed of 500-600 mph (digits faint), the Unknown box marked,
-  and hand-drawn marks and writing around the Balloon box. The date, time, duration and course cannot be read, and no report,
-  statement or teletype for the sighting is in the scan.
+    as_written: "5-6 (card); 5-7 (NICAP); about five (Gross)"
+    status: "conflicting"
+    origin: "source_text"
+    ref: "doc-bb-1952-06-16-walker-afb-file-1295"
+    pages: "frame 00858"
+    verification: "verified"
+    candidates:
+      - as_written: "5-6"
+        value: "5-6"
+        origin: "source_text"
+        ref: "doc-bb-1952-06-16-walker-afb-file-1295"
+        pages: "frame 00858"
+        verification: "verified"
+      - as_written: "5-7 silverish-grey round objects"
+        value: "5-7"
+        origin: "secondary"
+        ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+        pages: "case entry"
+        verification: "verified"
+      - as_written: "approximately five"
+        value: "5"
+        origin: "secondary"
+        ref: "doc-gross-1952-ufos-history-june-july-20"
+        pages: "printed p. 15"
+        verification: "secondary_only"
+  shape:
+    - term: "round"
+      as_written: "silverish-grey round objects (NICAP); grayish \"the size of a dime\" (Gross)"
+      origin: "secondary"
+      ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+      pages: "case entry"
+      verification: "verified"
+  motion:
+    - term: "formation"
+      as_written: "half-moon formation, heading northwest, most easterly object veered about 10 degrees east"
+      origin: "source_text"
+      ref: "doc-bb-1952-06-16-walker-afb-maxw-pbb10-1334-1343"
+      pages: "p. 4"
+      verification: "verified"
+    - term: "passing_over_observer_reported"
+      as_written: "passed overhead at an estimated 500-600 mph and about 5,000 ft"
+      origin: "secondary"
+      ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+      pages: "case entry"
+      verification: "verified"
+  sound:
+    - term: "none_reported"
+      as_written: "No engine or other noise"
+      origin: "secondary"
+      ref: "doc-nicap-1952-06-16-walker-afb-roswell-case-page"
+      pages: "case entry"
+      verification: "verified"
+summary: "At about 2030 hours MST on 16 June 1952, an Air Force staff sergeant (a B-29 maintenance specialist) at Walker AFB, Roswell, New Mexico, saw a group of five to seven grey, round objects in a half-moon formation cross the sky to the northwest at an estimated 500-600 mph and 5,000 ft, with no noise; the most easterly one veered east by about 10 degrees. The base intelligence report of 18 June, the teletype to the Air Technical Intelligence Center and the record card (Unknown box marked, margin note \"What?! Balloon?\") are the official side; NICAP and Gross retell it with differing times, counts and durations."
 privacy:
   names_removed: true
-  note: The card has no names; the source is unnamed.
+  note: "The card has no names; the source is unnamed."
 record_meta:
-  created: '2026-12-08'
-  created_by: xenograph (claude), bb-pilot
-  extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
-  updated: '2026-12-21'
+  created: "2026-12-08"
+  created_by: "xenograph (claude), bb-pilot"
+  extractor: "claude-haiku-5-5@2026-12-08"
+  derived_from: "tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21"
+  updated: "2026-12-24"
