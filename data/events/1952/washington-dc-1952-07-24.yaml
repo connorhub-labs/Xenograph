@@ -1,22 +1,106 @@
 id: evt-washington-dc-1952-07-24
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Washington, D.C., 24 July 1952 (orange light between the Capitol and the Washington Monument)
 category: uap
 period:
-  start: '1952-07-24'
+  start: 1952-07-24T22:00-04:00
+  end: 1952-07-24T22:00-04:00
 region: Washington, D.C. (between the Capitol and the Washington Monument)
-description: 'A Flying Object Report message records one observer who at about 10:00 p.m. saw an orange, disc-like ball between
-  the U.S. Capitol and the Washington Monument. The catalog description says nothing more. Not compiled: known only from the
-  PURSUE catalog description; the file has not been read here, and no press, UFO-research or skeptic account has been looked
-  for.'
-referenced_by:
-- col-pursue
-- doc-pursue-dow-uap-d239
+description: At about 10:00 p.m. Eastern Daylight Time on the night of 24 July 1952 one private observer in Washington, D.C.
+  reported an orange, disc-like ball between the U.S. Capitol and the Washington Monument. The only source found is a Flying
+  Object Report teletype that HQ USAF sent to the Air Technical Intelligence Center on 25 July 1952 (20:39 UTC); an Army staff
+  stamp is dated 26 July. It states no duration, motion, direction, count, weather, vantage point or radar, and ends "No further
+  details". The page is a scanned typed message read by OCR, garbled in places. Two Blue Book index lines dated 24 July 1952,
+  Washington, D.C. (files 1658 and 1659) may or may not be this report; their files were not opened. No press, UFO-research
+  or skeptic account was found, and no analysis of this report. The wave of radar-visual reports at Washington on 19-20 and
+  26-27 July 1952 is separate; the message does not mention radar or tie itself to those nights.
 members:
+  reports:
+    - rpt-1952-07-24-washington-capitol-monument-orange-ball
   documents:
-  - doc-pursue-dow-uap-d239
+    - doc-pursue-dow-uap-d239
+    - doc-nara-1976-t1206-roll-1-index
+  people:
+    - witness:dc-1952-07-24-observer-1
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+conflicts: []
+write_up: docs/events/washington-dc-1952-07-24.md
+case_types:
+  - lights
+duration:
+  as_written: not stated
+  source: rpt-1952-07-24-washington-capitol-monument-orange-ball
+witnesses_summary:
+  - role: civilian
+    note: One private observer; age and vantage point not stated.
+    source: rpt-1952-07-24-washington-capitol-monument-orange-ball
+objects_summary:
+  text: One orange, disc-like ball between the Capitol and the Washington Monument; no further details.
+  source: rpt-1952-07-24-washington-capitol-monument-orange-ball
+timeline:
+  - when: 24 July 1952, about 10:00 p.m. EDT
+    start: 1952-07-24T22:00-04:00
+    what: An observer reports an orange, disc-like ball between the Capitol and the Washington Monument (second-hand, through
+      the message).
+    records:
+      - rpt-1952-07-24-washington-capitol-monument-orange-ball
+    sources:
+      - ref: doc-pursue-dow-uap-d239
+        strength: verified_ocr_or_transcription
+  - when: 25 July 1952, 4:39 p.m. EDT (20:39 UTC)
+    start: 1952-07-25T16:39-04:00
+    what: HQ USAF sends the Flying Object Report to ATIC at Wright-Patterson AFB (DTG 252039Z JUL 52, routine priority).
+    records:
+      - rpt-1952-07-24-washington-capitol-monument-orange-ball
+    sources:
+      - ref: doc-pursue-dow-uap-d239
+        strength: verified_ocr_or_transcription
+  - when: 26 July 1952
+    start: '1952-07-26'
+    what: A Department of the Army staff communications office stamp on the copy is dated 26 July 1952.
+    records:
+      - rpt-1952-07-24-washington-capitol-monument-orange-ball
+    sources:
+      - ref: doc-pursue-dow-uap-d239
+        strength: verified_ocr_or_transcription
+open_questions:
+  - id: oq-dc24-bluebook
+    question: Is Blue Book file 1658 or 1659 (index lines dated 24 July 1952, Washington, D.C.) this report? Both are index-only
+      here; the case files were not opened, and nothing links them to the teletype. The Air Force evaluation of file 1659
+      is INSUFFICIENT DATA.
+    records:
+      - bluebook-1952-07-24-washington-d-c
+      - bluebook-1952-07-24-washington-d-c-2
+  - id: oq-dc24-path
+    question: How did the observer report, and what did ATIC do with the message? The page shows only the outgoing message
+      and routing stamps.
+    records:
+      - rpt-1952-07-24-washington-capitol-monument-orange-ball
+  - id: oq-dc24-press
+    question: Did a Washington paper of 25 or 26 July 1952 mention it? None was found; the Evening Star, Post, Times-Herald
+      and Daily News are untested leads.
+    records:
+      - rpt-1952-07-24-washington-capitol-monument-orange-ball
+  - id: oq-dc24-sky
+    question: What was in the sky? No weather or sky record was gathered. A rough calculation (unverified) puts the Moon at
+      about 2.8 days old, a thin crescent; planets were not checked.
+    records:
+      - rpt-1952-07-24-washington-capitol-monument-orange-ball
+claims_ledger:
+  - claim: An orange, disc-like ball was seen between the Capitol and the Washington Monument at about 22:00 on 24 July 1952.
+    status_as_written: Air Force Flying Object Report teletype, 25 July 1952; "No further details"
+    refs:
+      - doc-pursue-dow-uap-d239
+narrative_drift:
+  - topic: Wording of the report
+    earliest: Orange disc like ball between the Capitol and the Washington Monument, 2200 EDT, 24 July; no further details
+      (teletype, 25 July 1952)
+    later: Restated as an orange light, approximately 22:00 local time (PURSUE catalog description, December 2026); no other
+      retelling found
+    refs:
+      - doc-pursue-dow-uap-d239
