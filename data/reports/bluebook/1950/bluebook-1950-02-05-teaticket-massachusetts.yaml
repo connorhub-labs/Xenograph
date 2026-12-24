@@ -30,6 +30,22 @@ observed:
     ref: doc-bb-1950-02-05-teaticket-case-file
     pages: p. 1, p. 2
     verification: verified
+  duration:
+    status: conflicting
+    note: The forwarded story puts about ten minutes between first sight and the climb; NICAP gives 5 minutes.
+    candidates:
+    - value: about 10 minutes
+      as_written: about ten minutes after the first sighting they climbed
+      origin: source_text
+      ref: doc-bb-1950-02-05-teaticket-case-file
+      pages: p. 1, p. 2
+      verification: verified
+    - value: 5 minutes
+      as_written: 5 mins
+      origin: secondary
+      ref: doc-nicap-chronology-1950
+      pages: The 5 February 1950 Teaticket entry
+      verification: verified
 location:
   as_written: Teaticket, Mass. (the story says the Falmouth airport in Teaticket)
   status: known
@@ -55,6 +71,19 @@ witnesses:
       pages: p. 2
       verification: verified
       note: The word before 'at the airport' is faded; read as four.
+    - value: 4
+      as_written: 2 thin, illuminated cylinders ... a former Navy pilot, an Air Force lieutenant and 2 others
+      origin: secondary
+      ref: doc-nicap-chronology-1950
+      pages: The 5 February 1950 Teaticket entry
+      verification: verified
+    - value: 7
+      as_written: seven people in Teaticket
+      origin: secondary
+      ref: doc-boston-globe-2015-02-06-air-force-ufo-files-new-england
+      pages: The Teaticket passage
+      verification: verified
+      note: No source is given for the count.
   kind:
   - pilot
   - military
@@ -141,4 +170,4 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-21
-  updated: '2026-12-21'
+  updated: '2026-12-24'
