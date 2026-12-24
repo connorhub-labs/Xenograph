@@ -3,36 +3,48 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 24 November 1952 at Annandale, Virginia'
 about:
-- bluebook-1952-11-24-annandale-virginia
+  - bluebook-1952-11-24-annandale-virginia
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
   note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The case file's record card is too faint to
-  show its conclusions box, and the file holds no separate evaluation page.
+method: Blue Book's case evaluation as entered in its typed case listing. The case file's record card is too faint to show
+  its conclusions box, and the file holds no separate evaluation page.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
-- doc-bb-1952-11-24-annandale-file-2246
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-bb-1952-11-24-annandale-file-2246
+  - doc-nicap-1952-chronology-annandale-entry
+  - doc-gross-bluebook-unknowns-1952-page
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 78, November 1952 list, entry 22
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 78, November 1952 list, entry 22
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '2246'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '2246'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
+  - claim: The NICAP chronology and a later list built on Berliner's compilation carry this case as BBU 2246, a case in the
+      Blue Book files that the compilers count as unexplained.
+    evidence:
+      - ref: doc-nicap-1952-chronology-annandale-entry
+        verification: verified
+        pages: Annandale entry (24 Nov 1952)
+      - ref: doc-gross-bluebook-unknowns-1952-page
+        verification: secondary_only
+    bearing: supports
+    verification: verified
 limitations: The listing gives the evaluation without reasons and was read by a model from page images; the case file pages
   read (frames 0806-0818) contain no evaluation text.
 verification: verified_ocr

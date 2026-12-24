@@ -5,24 +5,31 @@ source_ref:
   document: doc-bb-1952-11-24-annandale-file-2246
   pages: p. 1-13
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 78, November 1952 list, entry 22
-    note: Blue Book's case listing, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 87
-    item: file 2246
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
-      two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-16
-    item: file 2246
-    note: The case file is on this roll (frames 0806-0818), matched by date, place and content; the case pages carry no file
-      number.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 2246 Annandle, Virginia
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 78, November 1952 list, entry 22
+      note: Blue Book's case listing, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 87
+      item: file 2246
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
+        two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-16
+      item: file 2246
+      note: The case file is on this roll (frames 0806-0818), matched by date, place and content; the case pages carry no
+        file number.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 2246 Annandle, Virginia
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1952-chronology-annandale-entry
+      note: 'NICAP chronology entry: 6:30 p.m., one witness, round glowing object, right angles, reversed course, 1 hour (credits
+        Berliner).'
+      verification: verified
+    - ref: doc-gross-bluebook-unknowns-1952-page
+      note: Same one-line summary; prints the witness with a military rank.
+      verification: secondary_only
   note: Case file read on the page images (very faint record card, two teletypes, a faint routing teletype, eight-page questionnaire
     and a summary-data sheet).
 category: aerial
@@ -36,9 +43,16 @@ observed:
     ref: doc-bb-1952-11-24-annandale-file-2246
     pages: p. 1, p. 3
     verification: verified
-    note: The observer's own questionnaire is dated 26 November 1952 (day and month labels crossed over by an arrow) and
-      gives 6:31 p.m. Eastern Standard Time; see the date note in the details. The last digit of the teletype's end time
-      is hard to read.
+    note: The observer's own questionnaire is dated 26 November 1952 (day and month labels crossed over by an arrow) and gives
+      6:31 p.m. Eastern Standard Time; see the date note in the details. The last digit of the teletype's end time is hard
+      to read.
+    attestations:
+      - value: 1952-11-24T18:30-05:00
+        as_written: 6:30 p.m.
+        origin: secondary
+        ref: doc-nicap-1952-chronology-annandale-entry
+        verification: verified
+        pages: Annandale entry (24 Nov 1952)
   duration:
     as_written: 1 hour (card); "ONE" hour, timed, certain (questionnaire)
     value: about 1 h
@@ -48,23 +62,50 @@ observed:
     ref: doc-bb-1952-11-24-annandale-file-2246
     pages: p. 1, p. 5
     verification: verified
+    attestations:
+      - as_written: 1 hr.
+        origin: secondary
+        ref: doc-nicap-1952-chronology-annandale-entry
+        verification: verified
+        pages: Annandale entry (24 Nov 1952)
 location:
   as_written: Annandale, Virginia (from the observer's front lawn after coming home from work)
   status: known
   origin: source_text
   ref: doc-bb-1952-11-24-annandale-file-2246
-  note: Teletype and questionnaire, p. 3 and p. 5 (verified on the page image). The card's location line is faint and only partly readable; the teletype and questionnaire name Annandale, Virginia.
+  note: Teletype and questionnaire, p. 3 and p. 5 (verified on the page image). The card's location line is faint and only
+    partly readable; the teletype and questionnaire name Annandale, Virginia.
 witnesses:
   count:
-    value: 2
-    status: known
+    status: conflicting
     origin: source_text
-    ref: doc-bb-1952-11-24-annandale-file-2246
-    pages: p. 2, p. 3, p. 11
-    verification: verified
-    note: The observer, an employee of an aviation publisher, and his wife, who made a short observation.
+    candidates:
+      - value: 2
+        origin: source_text
+        ref: doc-bb-1952-11-24-annandale-file-2246
+        note: The observer and his wife (pp. 2, 3, 11).
+        verification: verified
+        pages: p. 2, p. 3, p. 11
+      - value: 1
+        origin: secondary
+        ref: doc-nicap-1952-chronology-annandale-entry
+        note: NICAP entry names one witness.
+        verification: verified
+        pages: Annandale entry (24 Nov 1952)
   kind:
-  - civilian
+    - civilian
+  people:
+    - ref: witness:annandale-1952-11-24-observer
+      role: witness
+      origin: source_text
+      source: doc-bb-1952-11-24-annandale-file-2246
+      verification: verified
+    - ref: witness:annandale-1952-11-24-wife
+      role: witness
+      origin: source_text
+      source: doc-bb-1952-11-24-annandale-file-2246
+      verification: verified
+      note: Saw the object briefly.
 features:
   object_count:
     value: 1
@@ -74,41 +115,41 @@ features:
     pages: p. 1, p. 3
     verification: verified
   shape:
-  - term: round
-    as_written: round glowing object, size of a baseball
-    detail: The observer drew a circle with a thin line through it. He judged its apparent size at arm's length as that of
-      a baseball, and a real size of about 150 ft (digits partly struck out), with sharply outlined edges.
-    origin: source_text
-    ref: doc-bb-1952-11-24-annandale-file-2246
-    pages: p. 1, p. 3, p. 7, p. 8
-    verification: verified
+    - term: round
+      as_written: round glowing object, size of a baseball
+      detail: The observer drew a circle with a thin line through it. He judged its apparent size at arm's length as that
+        of a baseball, and a real size of about 150 ft (digits partly struck out), with sharply outlined edges.
+      origin: source_text
+      ref: doc-bb-1952-11-24-annandale-file-2246
+      pages: p. 1, p. 3, p. 7, p. 8
+      verification: verified
   light:
-  - color: white
-    as_written: bright white - white as a nova
-    detail: The observer adds that it was not a new star. Seen first with the naked eye, then with 9-power binoculars.
-    origin: source_text
-    ref: doc-bb-1952-11-24-annandale-file-2246
-    pages: p. 3, p. 7
-    verification: verified
+    - color: white
+      as_written: bright white - white as a nova
+      detail: The observer adds that it was not a new star. Seen first with the naked eye, then with 9-power binoculars.
+      origin: source_text
+      ref: doc-bb-1952-11-24-annandale-file-2246
+      pages: p. 3, p. 7
+      verification: verified
   motion:
-  - term: course_change_reported
-    as_written: shot off on right angle
-    detail: According to the teletype the path was repeated numerous times, with no manoeuvres other than right-angle and
-      180-degree turns, no trail and no aerodynamic features, speed estimated well over 1000 mph. The questionnaire says
-      the object came toward the house slowly and then moved at sharp right angles, with a speed of at least 5,000 mph
-      "when it streaked in angular movements"; it disappeared suddenly directly behind a bright planet, which the observer
-      thought was Jupiter or Saturn.
-    origin: source_text
-    ref: doc-bb-1952-11-24-annandale-file-2246
-    pages: p. 1, p. 3, p. 7, p. 8, p. 12
-    verification: verified
+    - term: course_change_reported
+      as_written: shot off on right angle
+      detail: According to the teletype the path was repeated numerous times, with no manoeuvres other than right-angle and
+        180-degree turns, no trail and no aerodynamic features, speed estimated well over 1000 mph. The questionnaire says
+        the object came toward the house slowly and then moved at sharp right angles, with a speed of at least 5,000 mph "when
+        it streaked in angular movements"; it disappeared suddenly directly behind a bright planet, which the observer thought
+        was Jupiter or Saturn.
+      origin: source_text
+      ref: doc-bb-1952-11-24-annandale-file-2246
+      pages: p. 1, p. 3, p. 7, p. 8, p. 12
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: No sound
-    origin: source_text
-    ref: doc-bb-1952-11-24-annandale-file-2246
-    pages: p. 7
-    verification: verified
+    - term: none_reported
+      as_written: No sound
+      origin: source_text
+      ref: doc-bb-1952-11-24-annandale-file-2246
+      pages: p. 7
+      verification: verified
   altitude:
     as_written: altitude estimated 50,000 feet (teletype); approx 10 miles (60,000 feet) (questionnaire)
     value: 50,000-60,000 ft (the observer's estimates)
@@ -120,46 +161,47 @@ features:
     verification: verified
     note: Estimates by the observer from the ground, not measurements.
 details:
-- text: 'Observer column of the case listing: a named private observer; name left out.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 78, November 1952 list, entry 22
-  verification: verified_ocr
-- text: 'Date and time conflict inside the file: the record card and the first teletype give 24 November 1952 about 1830 EST;
-    the observer''s questionnaire gives the sighting as 26 November 1952 at 6:31 p.m. and says he reported it to the Pentagon
-    on 26 November, although the teletypes are stamped 25 November. The questionnaire was completed on 8 December 1952,
-    "sent in late" because he was away on business, so the 26 November date may be a slip; the file does not resolve it.'
-  origin: source_text
-  ref: doc-bb-1952-11-24-annandale-file-2246
-  pages: p. 1, p. 3, p. 5, p. 11, p. 12
-  verification: verified
-- text: 'The observer''s questionnaire: clear sky, no wind, dry, cool; first time he had seen such an object; his wife was
-    with him and saw it. On what it might be: "something" possibly from outer space; asked what material he would make it
-    from, he guessed metallic construction. He gave his job as circulation promotion manager of an aviation publisher,
-    age 38, with Army training in telling plane types apart.'
-  origin: source_text
-  ref: doc-bb-1952-11-24-annandale-file-2246
-  pages: p. 8, p. 11, p. 12
-  verification: verified
-- text: The follow-up teletype (AFOIN-2A2 to the Air Technical Intelligence Center, "action" stamped) says the observer
-    was finally located and his wife also saw the object briefly, calls the alleged abrupt right-angle turn the most unusual
-    aspect so far, and strongly recommends sending two questionnaires at once, one for the wife; a handwritten note below
-    tells a staff member to send them out. Only the observer's questionnaire is in the file.
-  origin: source_text
-  ref: doc-bb-1952-11-24-annandale-file-2246
-  pages: p. 2
-  verification: verified
-- text: 'Air Force evaluation: the card''s conclusions box is too faint to read on the film and no evaluation page follows
-    it in the file; the case listing gives the evaluation as Unidentified.'
-  origin: source_text
-  ref: doc-bb-1952-11-24-annandale-file-2246
-  pages: p. 1
-  verification: verified
-summary: 'About 1830 on 24 November 1952 (the questionnaire says the 26th) a man and his wife at home in Annandale, Virginia,
-  saw a round glowing white object the size of a baseball at arm''s length. The teletype reports it as over 1000 mph at about
+  - text: 'Observer column of the case listing: a named private observer; name left out.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 78, November 1952 list, entry 22
+    verification: verified_ocr
+  - text: 'Date and time conflict inside the file: the record card and the first teletype give 24 November 1952 about 1830
+      EST; the observer''s questionnaire gives the sighting as 26 November 1952 at 6:31 p.m. and says he reported it to the
+      Pentagon on 26 November, although the teletypes are stamped 25 November. The questionnaire was completed on 8 December
+      1952, "sent in late" because he was away on business, so the 26 November date may be a slip; the file does not resolve
+      it.'
+    origin: source_text
+    ref: doc-bb-1952-11-24-annandale-file-2246
+    pages: p. 1, p. 3, p. 5, p. 11, p. 12
+    verification: verified
+  - text: 'The observer''s questionnaire: clear sky, no wind, dry, cool; first time he had seen such an object; his wife was
+      with him and saw it. On what it might be: "something" possibly from outer space; asked what material he would make it
+      from, he guessed metallic construction. He gave his job as circulation promotion manager of an aviation publisher, age
+      38, with Army training in telling plane types apart.'
+    origin: source_text
+    ref: doc-bb-1952-11-24-annandale-file-2246
+    pages: p. 8, p. 11, p. 12
+    verification: verified
+  - text: The follow-up teletype (AFOIN-2A2 to the Air Technical Intelligence Center, "action" stamped) says the observer
+      was finally located and his wife also saw the object briefly, calls the alleged abrupt right-angle turn the most unusual
+      aspect so far, and strongly recommends sending two questionnaires at once, one for the wife; a handwritten note below
+      tells a staff member to send them out. Only the observer's questionnaire is in the file.
+    origin: source_text
+    ref: doc-bb-1952-11-24-annandale-file-2246
+    pages: p. 2
+    verification: verified
+  - text: 'Air Force evaluation: the card''s conclusions box is too faint to read on the film and no evaluation page follows
+      it in the file; the case listing gives the evaluation as Unidentified.'
+    origin: source_text
+    ref: doc-bb-1952-11-24-annandale-file-2246
+    pages: p. 1
+    verification: verified
+summary: About 1830 on 24 November 1952 (the questionnaire says the 26th) a man and his wife at home in Annandale, Virginia,
+  saw a round glowing white object the size of a baseball at arm's length. The teletype reports it as over 1000 mph at about
   50,000 ft, headed north, then off at a right angle, turning back through 180 degrees and repeating the path for about an
-  hour, with no trail or sound; the questionnaire adds a speed of at least 5,000 mph and a disappearance behind a bright
-  planet. The record card''s evaluation cannot be read; the case listing says Unidentified.'
+  hour, with no trail or sound; the questionnaire adds a speed of at least 5,000 mph and a disappearance behind a bright planet.
+  The record card's evaluation cannot be read; the case listing says Unidentified.
 privacy:
   names_removed: true
   note: The observer's name is typed in the teletype text and blacked out elsewhere; his wife is named on the questionnaire.
@@ -167,6 +209,6 @@ privacy:
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-22'
+  updated: '2026-12-23'
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
