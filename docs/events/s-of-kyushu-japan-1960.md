@@ -12,7 +12,7 @@ At about 6:38 p.m. Japan time on 29 November 1960 two Air Force officers of the 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 4 located, 2 verified_ocr, 1 verified, 1 secondary_only, 1 ? |
+| Documents | 9 | 5 located, 2 verified_ocr, 1 verified, 1 secondary_only |
 | People | 3 | 0 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
