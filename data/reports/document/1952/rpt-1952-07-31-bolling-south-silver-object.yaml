@@ -1,0 +1,121 @@
+id: rpt-1952-07-31-bolling-south-silver-object
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d246
+  pages: 1-2
+  note: USAF message AFOIN 54777 (Flying Object Report) of 31 July 1952 and the Army staff copy DA IN 167530; read on the
+    text layer of the PURSUE PDF, which is noisy.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+      - value: 1952-07-31T18:40-04:00
+        as_written: 1840 EDT (day not stated in the message); catalog incident date 7/31/52
+        precision: approx_minute
+        origin: secondary
+        ref: doc-pursue-dow-uap-d246
+        pages: 1-2
+        note: The day is the catalog's and is also the message date.
+        verification: verified_ocr
+      - value: 1952-07-30T18:40-04:00
+        as_written: not stated; the message was sent 311244Z (08:44 EDT on 31 July), before 1840 EDT that day
+        precision: approx_minute
+        origin: computed
+        ref: doc-pursue-dow-uap-d246
+        pages: 1-2
+        note: 'Computed from the date-time group: 1840 EDT on 31 July would come after the message left, so 30 July or earlier.
+          Not a finding; the day is open.'
+        verification: verified_ocr
+    note: See cf-wdc52-0731-date.
+  duration:
+    as_written: about 2 minutes
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d246
+    pages: 1-2
+location:
+  as_written: about 2 miles south of Bolling AFB, Washington, D.C.
+  lat: 38.8
+  lon: -77.01
+  precision: locality
+  uncertainty_mi: 3
+  status: known
+  origin: manual
+  ref: doc-pursue-dow-uap-d246
+  note: Point set by hand about two miles south of the base.
+witnesses:
+  count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d246
+    pages: 1-2
+  kind:
+    - military
+  people:
+    - ref: anon:wdc-1952-07-31-af-captain
+      role: witness
+      origin: source_text
+      source: doc-pursue-dow-uap-d246
+      verification: verified_ocr
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d246
+    pages: 1-2
+  light:
+    - color: silver
+      as_written: silver-colored; 2 "incandescent head-lights"
+      detail: One object whose shape and size could not be determined, with two lights described as head-lights.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d246
+      pages: 1-2
+      attributed_to: anon:wdc-1952-07-31-af-captain
+      verification: verified_ocr
+  motion:
+    - term: stationary
+      as_written: appeared immobile
+      origin: source_text
+      ref: doc-pursue-dow-uap-d246
+      pages: 1-2
+      verification: verified_ocr
+  sound:
+    - term: none_reported
+      as_written: no audible sound
+      origin: source_text
+      ref: doc-pursue-dow-uap-d246
+      pages: 1-2
+      verification: verified_ocr
+sensors:
+  - kind: other
+    status: known
+    value: Naked eye and 50 mm binoculars
+    refs:
+      - ref: doc-pursue-dow-uap-d246
+        pages: 1-2
+details:
+  - text: The captain was watching a plane land at Bolling AFB when the object came into view; no trail was visible.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d246
+    pages: 1-2
+    attributed_to: anon:wdc-1952-07-31-af-captain
+    verification: verified_ocr
+  - text: Items 6 to 9 of the message are answered "Unknown" or "Negative"; the printed text read here does not give the questions,
+      so they are not interpreted.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d246
+    pages: '2'
+    verification: verified_ocr
+summary: An Air Force captain, watching a plane land at Bolling AFB at 1840 EDT, saw one silver-colored object with two lights,
+  apparently stationary and silent, for about two minutes by eye and with 50 mm binoculars, from a point about two miles south
+  of the base. The message that records it was sent on 31 July 1952 and gives no observation date.
+privacy:
+  names_removed: true
+  note: The observer and the releasing officer are left out; names are garbled in the text layer.
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
