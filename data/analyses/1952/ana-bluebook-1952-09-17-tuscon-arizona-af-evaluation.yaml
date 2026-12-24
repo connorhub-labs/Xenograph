@@ -3,7 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 17 September 1952 at Tuscon, Arizona'
 about:
-- bluebook-1952-09-17-tuscon-arizona
+  - bluebook-1952-09-17-tuscon-arizona
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -13,43 +13,43 @@ date:
 method: Blue Book's case evaluation as entered in its typed case listing and marked on the case file's record card and evaluation
   sheet. The file gives no written reasoning beyond a short handwritten comment.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-bb-1952-09-17-tucson-file-2105
-- doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-bb-1952-09-17-tucson-file-2105
+  - doc-patrickgross-2015-bluebook-unknowns-list
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 74, September 1952 list, entry 3
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 74, September 1952 list, entry 3
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: The record card has the Unknown conclusion marked, and the final-evaluation sheet has Unknown ticked and circled,
-    with source rated fair and report details rated poor.
-  evidence:
-  - ref: doc-bb-1952-09-17-tucson-file-2105
-    pages: n0, n16
+  - claim: The record card has the Unknown conclusion marked, and the final-evaluation sheet has Unknown ticked and circled,
+      with source rated fair and report details rated poor.
+    evidence:
+      - ref: doc-bb-1952-09-17-tucson-file-2105
+        pages: n0, n16
+        verification: verified
+    bearing: supports
     verification: verified
-  bearing: supports
-  verification: verified
-- claim: On the same sheet the Other box is also ticked, with a partly legible handwritten word (possibly "birds"), and a
-    handwritten comment (partly legible) raises the possibility of birds and compares the case with the 2 July Tremonton
-    sighting; the sheet's printed note says no local air activity was mentioned.
-  evidence:
-  - ref: doc-bb-1952-09-17-tucson-file-2105
-    pages: n16
+  - claim: On the same sheet the Other box is also ticked, with a partly legible handwritten word (possibly "birds"), and
+      a handwritten comment (partly legible) raises the possibility of birds and compares the case with the 2 July Tremonton
+      sighting; the sheet's printed note says no local air activity was mentioned.
+    evidence:
+      - ref: doc-bb-1952-09-17-tucson-file-2105
+        pages: n16
+        verification: verified
+    bearing: complicates
     verification: verified
-  bearing: complicates
-  verification: verified
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '2105'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '2105'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
 limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
 verification: verified_ocr
 record_meta:
@@ -57,3 +57,4 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+family: blue_book_unidentified

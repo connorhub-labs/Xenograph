@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 106 | 75 | 43 | 123 | 350 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 148 | 129 | 53 | 201 | **539** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -167,6 +167,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *The Life and Times of Cotton Mather* (`doc-silverman-1984-life-times-cotton-mather`) | Kenneth Silverman | 1984 | Pages or parts checked | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *Crashed Saucers: Evidence in Search of Proof* (`doc-moore-1985-mufon-crashed-saucers`) | William L. Moore | 1985 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md) |  |
 | *Kelly: More Than My Share of It All* (`doc-johnson-1985-kelly-more-than-my-share`) | Clarence L. Johnson | 1985 | Not located | [Agoura and Point Mugu, California, 16 December 1953 (Lockheed personnel sighting)](events/california-1953-12-16.md) |  |
+| *UFOs: A History, 1952: September-October (Loren E. Gross, 1986), entry for 17 September 1952 at Tucson, Arizona* (`doc-gross-1986-ufos-history-sep-oct-1952-tucson-entry`) | Loren E. Gross | 1986 | Pages or parts checked | [Tucson, Arizona, 17 September 1952 (a man and his wife report two groups of three flat, shiny objects below the Tucson Mountains skyline)](events/tucson-arizona-1952-09-17.md) |  |
 | *UFOs: A History, November-December 1952* (`doc-gross-1986-ufos-history-nov-dec-1952`) | Loren E. Gross | 1986 | Not located | [Odessa, Washington, 10 December 1952](events/odessa-washington-1952-12-10.md) |  |
 | *Above Top Secret: The Worldwide UFO Cover-Up (first London edition)* (`doc-good-1987-above-top-secret`) | Timothy Good | 1987 | Pointer only | [MJ-12 (the Majestic 12 documents)](topics/mj-12.md) |  |
 | *Melbourne Episode: Case Study of a Missing Pilot* (`doc-haines-1987-melbourne-episode`) | Richard F. Haines | 1987 | Not located | [Alaska Airlines flight 53 radar target west of McGrath, Alaska, 29 January 1987](events/alaska-airlines-53-mcgrath-1987.md); [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md); [O'Hare International Airport, Chicago, 7 November 2006](events/ohare-2006.md); [Frederick Valentich and Cessna VH-DSJ, Bass Strait, 21 October 1978](events/valentich-1978.md) |  |
