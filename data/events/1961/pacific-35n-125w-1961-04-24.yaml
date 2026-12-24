@@ -1,0 +1,239 @@
+id: evt-pacific-35n-125w-1961-04-24
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Reddish-white object seen from an early-warning plane over the Pacific, 24 April 1961
+category: uap
+region: Pacific Ocean, about 200 miles south-west of San Francisco (35 50 N 125 40 W)
+description: At about 1134 GMT (night) on 24 April 1961 the navigator and the aircraft commander of a U.S. Air Force RC-121D
+  early-warning plane at 11,000 ft, out of McClellan AFB, saw one round, reddish-white object about 30 degrees up while the
+  navigator took a star fix. They said it moved west to east and vanished at the horizon after eight minutes, and both said
+  it looked like the Echo I satellite. Blue Book's card records a Space Track check that found no satellite and lists the
+  case as unidentified. In 2021 a CENAP blog post, using the Echo orbital elements for 25 April 1961, argued that Echo I fits
+  the track and that the Space Track answer was mistaken. The sources are the case file (three pages), two list entries and
+  the blog post; no press report was found.
+period:
+  start: '1961-04-24'
+  end: '1961-04-24'
+  note: The sighting; the timeline runs to the 2021 reanalysis.
+write_up: docs/events/pacific-35n-125w-1961-04-24.md
+case_types:
+  - aircrew
+duration:
+  as_written: EIGHT MINUTES
+  approx_minutes: 8
+  source: doc-bb-1961-04-24-35-50n-125-40w-file-7359
+  note: Card and message.
+witnesses_summary:
+  - role: aircrew
+    count: 2
+    note: The navigator and the aircraft commander of an RC-121D early-warning plane.
+    source: bluebook-1961-04-24-35-50n-125-40w
+objects_summary:
+  text: One round, reddish-white object, pinhead size at arm's length, seen about 30 degrees up and moving west to east before
+    vanishing at the horizon; both observers said it resembled Echo I.
+  source: bluebook-1961-04-24-35-50n-125-40w
+explanation_families:
+  - id: not_identified
+    label: Listed unidentified by Blue Book
+  - id: satellite_echo_1
+    label: Echo I satellite (identification hypothesis)
+members:
+  reports:
+    - bluebook-1961-04-24-35-50n-125-40w
+  documents:
+    - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-42
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-patrickgross-bluebook-unknowns-1961-page
+    - doc-cenap-2021-05-17-project-blue-book-teil-68
+  people:
+    - witness:rc121d-navigator-1961-04-24
+    - witness:rc121d-commander-1961-04-24
+    - person:brad-sparks
+    - person:patrick-gross
+    - person:don-berliner
+  analyses:
+    - ana-bluebook-1961-04-24-35-50n-125-40w-af-evaluation
+    - ana-bluebook-1961-04-24-35-50n-125-40w-af-card-comment
+    - ana-cenap-2021-1961-04-24-echo-i-fit
+timeline:
+  - when: Date not read
+    start: "1961"
+    what: Blue Book asks Space Track, which reports no satellite; the card records the answer and the evaluation Unidentified,
+      to be altered if more information arrives.
+    records:
+      - ana-bluebook-1961-04-24-35-50n-125-40w-af-card-comment
+    sources:
+      - ref: doc-bb-1961-04-24-35-50n-125-40w-file-7359
+        strength: verified_primary
+  - when: 24 April 1961, 1134 GMT
+    start: 1961-04-24T11:34Z
+    what: The navigator, taking a north-star fix by sextant from an RC-121D at 11,000 ft near 35 50 N 125 40 W, sees a round
+      reddish-white object at about 30 degrees elevation; the aircraft commander also sees it.
+    records:
+      - bluebook-1961-04-24-35-50n-125-40w
+    sources:
+      - ref: doc-bb-1961-04-24-35-50n-125-40w-file-7359
+        strength: verified_primary
+  - when: 24 April 1961, about 1142 GMT
+    start: 1961-04-24T11:42Z
+    what: After eight minutes the object vanishes at the horizon, at about 050 degrees (card); the 1142Z end time is the CENAP
+      blog's arithmetic, not an entry in the file.
+    records:
+      - bluebook-1961-04-24-35-50n-125-40w
+    sources:
+      - ref: doc-bb-1961-04-24-35-50n-125-40w-file-7359
+        strength: verified_primary
+      - ref: doc-cenap-2021-05-17-project-blue-book-teil-68
+        strength: secondary_only
+  - when: 25 April 1961
+    start: '1961-04-25'
+    what: The early-warning wing sends its message about the sighting (page stamp); it says the object appeared to be in orbit.
+    sources:
+      - ref: doc-bb-1961-04-24-35-50n-125-40w-file-7359
+        strength: verified_primary
+  - when: January 1974
+    start: 1974-01
+    what: Don Berliner reads the Blue Book unknowns at Maxwell AFB and makes notes, including this case with witness names
+      (as Gross describes it).
+    sources:
+      - ref: doc-patrickgross-bluebook-unknowns-1961-page
+        strength: secondary_only
+  - when: 24 July 2004
+    start: '2004-07-24'
+    what: Patrick Gross's 1961 unexplained-cases page, last updated on this date, gives the case in one line as similar to
+      a satellite.
+    sources:
+      - ref: doc-patrickgross-bluebook-unknowns-1961-page
+        strength: secondary_only
+  - when: 17 May 2021
+    start: '2021-05-17'
+    what: A CENAP blog post (text credited to SUNlite 2/2021) runs the Echo elements for 25 April 1961 and proposes Echo I;
+      it recommends removing the case from the unknowns.
+    records:
+      - ana-cenap-2021-1961-04-24-echo-i-fit
+    sources:
+      - ref: doc-cenap-2021-05-17-project-blue-book-teil-68
+        strength: secondary_only
+conflicts:
+  - id: cf-pacific-1961-satellite-check
+    record: bluebook-1961-04-24-35-50n-125-40w
+    field: details
+    status: open
+    description: Whether a satellite was in the observers' sky. The card says Space Track found it was not a satellite and
+      that Echo was not visible; the CENAP blog says its own run of the Echo elements shows Echo on a matching track.
+    candidates:
+      - value: 'Space Track: no satellite; Echo not visible (record card)'
+        refs:
+          - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+      - value: Echo I passes over the region on a track close to the report (CENAP blog, own Heavensat run)
+        refs:
+          - doc-cenap-2021-05-17-project-blue-book-teil-68
+    related_analyses:
+      - ana-bluebook-1961-04-24-35-50n-125-40w-af-card-comment
+      - ana-cenap-2021-1961-04-24-echo-i-fit
+    next_step: '"Lean: neither side shows its orbit data in full. Next: find the Space Track reply or any Echo ephemeris for
+      24 April 1961 independent of the blog."'
+  - id: cf-pacific-1961-heading
+    record: bluebook-1961-04-24-35-50n-125-40w
+    field: details
+    status: open
+    description: 'The aircraft heading: 142 degrees true in the report record from the message, 140 degrees true in the CENAP
+      blog''s summary of the same message. The message copy is faint.'
+    candidates:
+      - value: 142 degrees true
+        refs:
+          - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+      - value: 140 degrees true
+        refs:
+          - doc-cenap-2021-05-17-project-blue-book-teil-68
+    next_step: '"Lean: probably a misread digit or rounding. Next: re-read the message page on the original film."'
+  - id: cf-pacific-1961-bearing
+    record: bluebook-1961-04-24-35-50n-125-40w
+    field: features.motion
+    status: open
+    description: How the first bearing is read. The file gives a relative bearing of 140 degrees (partly unreadable); Sparks's
+      summary (as quoted by CENAP) gives it as an azimuth of 140 (SE); the CENAP blog says a relative bearing on that heading
+      gives about 280 degrees.
+    candidates:
+      - value: 140 degrees relative bearing (message, digits partly unreadable)
+        refs:
+          - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+      - value: 140 degrees azimuth (SE) (Sparks, as quoted)
+        refs:
+          - doc-cenap-2021-05-17-project-blue-book-teil-68
+      - value: about 280 degrees azimuth (CENAP reading of the relative bearing)
+        refs:
+          - doc-cenap-2021-05-17-project-blue-book-teil-68
+    related_analyses:
+      - ana-cenap-2021-1961-04-24-echo-i-fit
+    next_step: '"Lean: the CENAP reading follows the message wording. Next: read the bearing digits on the message page."'
+open_questions:
+  - id: oq-pacific-1961-echo-track
+    question: Was Echo I above the horizon on the reported track at 1134Z, and was the Space Track negative an error? Only
+      the CENAP blog's own run bears on it.
+    records:
+      - bluebook-1961-04-24-35-50n-125-40w
+  - id: oq-pacific-1961-local-time
+    question: Which local time does the 3:34 a.m. in Gross and Sparks use? It matches 1134Z less eight hours (Pacific Standard);
+      Pacific Daylight Time was in use in April and would give 4:34 a.m. The file gives GMT only.
+    records:
+      - bluebook-1961-04-24-35-50n-125-40w
+  - id: oq-pacific-1961-bearing
+    question: What do the faint relative-bearing and horizon-bearing digits on the message say (050 or 060 degrees; 140 or
+      another bearing)?
+    records:
+      - bluebook-1961-04-24-35-50n-125-40w
+  - id: oq-pacific-1961-follow-up
+    question: Was the card evaluation ever altered after 1961, and when was the Space Track query made? The file pages read
+      give no date.
+    records:
+      - bluebook-1961-04-24-35-50n-125-40w
+  - id: oq-pacific-1961-press
+    question: Did any newspaper or UFO-group periodical (NICAP, APRO) print the sighting? None was located.
+    records:
+      - bluebook-1961-04-24-35-50n-125-40w
+claims_ledger:
+  - claim: Two aircrew saw a round reddish-white object for eight minutes from an RC-121D.
+    status_as_written: Card and wing message (primary); repeated in the Berliner and Gross list entries.
+    refs:
+      - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+      - doc-patrickgross-bluebook-unknowns-1961-page
+  - claim: Space Track found no satellite and Echo was not visible.
+    status_as_written: Record card; the CENAP blog disputes it from its own orbit run.
+    refs:
+      - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+      - doc-cenap-2021-05-17-project-blue-book-teil-68
+  - claim: Echo I matches the reported track.
+    status_as_written: One blog author's reanalysis (CENAP, 2021); not independently checked.
+    refs:
+      - doc-cenap-2021-05-17-project-blue-book-teil-68
+narrative_drift:
+  - topic: Evaluation and description
+    earliest: '1961: card lists the case Unidentified, to be altered if more information arrives; observers said it looked
+      like Echo I'
+    later: '1974-2004: list entry gives "similar to satellite" and no evaluation reasoning; 2021: CENAP blog says the case
+      is solved as Echo I and should leave the unknowns'
+    refs:
+      - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+      - doc-patrickgross-bluebook-unknowns-1961-page
+      - doc-cenap-2021-05-17-project-blue-book-teil-68
+  - topic: Time of day
+    earliest: '1961: 1134 GMT, night (card and message)'
+    later: '1974-2004: 3:34 a.m. (Sparks adds PST)'
+    refs:
+      - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+      - doc-patrickgross-bluebook-unknowns-1961-page
+      - doc-cenap-2021-05-17-project-blue-book-teil-68
+  - topic: Bearing
+    earliest: '1961: relative bearing 140 degrees (message, partly unreadable)'
+    later: 'Sparks (as quoted in 2021): azimuth 140 (SE); CENAP 2021: about 280 degrees azimuth'
+    refs:
+      - doc-bb-1961-04-24-35-50n-125-40w-file-7359
+      - doc-cenap-2021-05-17-project-blue-book-teil-68
+record_meta:
+  created: '2026-12-24'
+  created_by: xenograph (claude)
