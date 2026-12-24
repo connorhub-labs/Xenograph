@@ -8,7 +8,7 @@ This is a collection (`col-nsa-ufo-files`): the UFO documents the National Secur
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 5 | 282 files in the publisher's counts |
-| Documents | 55 | 30 verified_ocr, 16 located, 6 verified, 2 known_unlocated, 1 secondary_only |
+| Documents | 55 | 25 verified, 21 verified_ocr, 6 located, 2 known_unlocated, 1 secondary_only |
 | Events | 6 |  |
 | Analyses | 9 | 6 different authors |
 | People | 7 |  |

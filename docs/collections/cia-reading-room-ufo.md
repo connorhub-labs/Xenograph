@@ -8,7 +8,7 @@ This is a collection (`col-cia-reading-room-ufo`): the Central Intelligence Agen
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 3 | 1192 files in the publisher's counts |
-| Documents | 41 | 28 verified_ocr, 9 verified, 3 located, 1 secondary_only |
+| Documents | 41 | 25 verified_ocr, 12 verified, 3 located, 1 secondary_only |
 | Events | 3 |  |
 | Analyses | 11 | 9 different authors |
 | People | 12 |  |
@@ -93,7 +93,7 @@ The 236 listed items numbered 15235-15496. The CIA historian (Haines, 1997) give
 - Contacts with the Condon study at the University of Colorado, February-May 1967. (`doc-cia-1967-02-07-air-force-university-of-colorado-contract`, `doc-cia-1967-02-17-photo-analysis-lake-st-clair-photographs`, `doc-cia-1967-02-visit-of-dr-condon-to-npic-20-february`, `doc-cia-1967-05-08-condon-briefing`)
 - Internal assignment of the subject inside the Office of Scientific Intelligence, 1953-55. (`doc-cia-1953-12-17-current-status-of-ufob-project`, `doc-cia-undated-rescission-office-responsibilities-non-conventional-air-types`, `doc-cia-1954-06-14-intelligence-responsibilities-non-conventional-air-types`, `doc-cia-1955-08-08-responsibility-for-ufos`)
 
-- **Records listed (files and documents about the release):** 31 (26 verified_ocr, 3 located, 2 verified)
+- **Records listed (files and documents about the release):** 31 (23 verified_ocr, 5 verified, 3 located)
 - **Events with files in this release (1):** `evt-robertson-panel-1953-01`
 - **Where sources disagree:** `cf-ciarr-size`, `cf-ciarr-release-date`, `cf-ciarr-withheld`
 
