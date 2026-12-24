@@ -28,16 +28,31 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: GMT 16/0420 (card); 15 August 1954 (message)
-    value: '1954-08-16T04:20:00Z'
-    precision: approx_quarter_hour
-    status: known
-    origin: source_text
-    ref: doc-bb-1954-08-15-san-marcos-file-3166
-    pages: p. 1, p. 2
-    verification: verified
-    note: Card GMT, about 2320 local daylight-saving time on 15 August. The message gives a time that cannot be read on the
-      copy (it reads like 24 hundred hours).
+    status: conflicting
+    note: "The Air Force card gives GMT 16/0420, about 23:20 local daylight-saving time on 15 August. NICAP's catalogue gives 10:20 p.m. and NARCAP's catalogue 22:20; the two later lists are one hour earlier than the card's local equivalent. Nothing is picked."
+    candidates:
+    - as_written: GMT 16/0420 (card); 15 August 1954 (message)
+      value: '1954-08-16T04:20:00Z'
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-bb-1954-08-15-san-marcos-file-3166
+      pages: p. 1, p. 2
+      verification: verified
+      note: Card GMT, about 2320 local daylight-saving time. The message gives a time that cannot be read on the copy (it reads like 24 hundred hours).
+    - as_written: 10:20 p.m.
+      value: '1954-08-16T03:20:00Z'
+      precision: approx_minute
+      origin: secondary
+      ref: doc-nicap-1954-ufo-casebook-san-marcos
+      verification: secondary_only
+      note: "NICAP casebook (also its Texas list and chronology, crediting Berliner). Converted at UTC-5 as an assumed daylight-saving reading; the lists do not say which time zone."
+    - as_written: "22:20"
+      value: '1954-08-16T03:20:00Z'
+      precision: approx_minute
+      origin: secondary
+      ref: doc-narcap-tr4-pilot-catalog
+      verification: secondary_only
+      note: NARCAP catalogue row, same one-hour offset. Converted at UTC-5 as an assumed daylight-saving reading.
   duration:
     as_written: 5 Minutes
     status: known
