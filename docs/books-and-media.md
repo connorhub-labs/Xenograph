@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 123 | 349 |
+| [Books](#books) | 1 | 2 | 105 | 75 | 43 | 124 | 350 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 7 | 23 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 68 | 107 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 16 | 4 | 3 | 59 |
-| **All** | 2 | 6 | 147 | 129 | 53 | 201 | **538** |
+| **All** | 2 | 6 | 147 | 129 | 53 | 202 | **539** |
 
 Not listed: 195 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -369,6 +369,7 @@ Not listed: 195 footage and recording documents (medium `recording`: sensor vide
 | *The Challenge of UFOs (NICAP), Part III, chapter VII: Hess's own account of 20 May 1950* (`doc-nicap-challenge-of-ufos-ch7-hess`)<br>Chapter of The Challenge of UFOs (NICAP), Richard H. Hall, ed. | Seymour L. Hess (account); Richard H. Hall (editor, NICAP) | n.d. | Pages or parts checked | [Flagstaff, Arizona, 20 May 1950](events/flagstaff-arizona-1950-05-20.md) |  |
 | *The Roush Hearings (dissertation chapter on James E. McDonald)* (`doc-mccarthy-dissertation-ch4-roush-hearings`)<br>Chapter of Politicking and Paradigm Shifting: James E. McDonald and the UFO Case Study (McCarthy, PhD dissertation, 1975) | Paul McCarthy | n.d. | Pages or parts checked | [House Committee on Science and Astronautics Symposium on Unidentified Flying Objects, 29 July 1968](events/house-ufo-symposium-1968-07-29.md) |  |
 | *The Sun and Solar System Debris* (`doc-corliss-sun-and-solar-system-debris`) | William R. Corliss | n.d. | Not located | [Fireball with a reported loop over the northeastern United States, 18 February 1990](events/northeast-fireball-1990-02-18.md) |  |
+| *The UFO Evidence, Volume II, Section I (Don Berliner)* (`doc-berliner-ufo-evidence-ii-section-i`) | Don Berliner | n.d. | Not located | Dark oval with four lights over Keesler AFB, Mississippi, 4 April 1965 (`evt-keesler-afb-mississippi-1965-04-04`) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Damon, Texas, in 'Do Experienced Observers Still Report UFOs?')* (`doc-hall-ufo-evidence-vol2-damon`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Pascagoula entry)* (`doc-hall-ufo-evidence-vol2-pascagoula`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *Thomas M. Olsen, The Reference for Outstanding UFO Reports (UFO Information Retrieval Center, November 1966), section 3, pp. 68-69* (`doc-olsen-1966-reference-outstanding-ufo-reports`) | Thomas M. Olsen | n.d. | Not located | [Lincoln, Nebraska, 6 October 1959: a light that turned abruptly twice](events/lincoln-nebraska-1959-10-06.md) |  |
