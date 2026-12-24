@@ -1,34 +1,240 @@
 id: evt-atlantic-w72-2015-11
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
+write_up: docs/events/atlantic-w72-2015-11.md
 title: Warning area W-72 off Virginia, November 2015 to February 2016 (FAA SkyWatch reports)
 category: uap
 period:
   start: '2015-11-23'
   end: '2016-02-03'
 region: Atlantic Ocean, warning areas W-72, W-72A and W-72B off Virginia
-description: 'Four FAA SkyWatch Incident Reports from the Navy''s offshore warning area W-72: six small black basketball-sized
-  objects seen by two aircrews heading south near Mach 1 at 17,000 ft, the controlling facility having had similar accounts
-  for about ten days, with a possible radar detection and helmet-camera image (23 November 2015); basketball-sized objects
-  near Mach 1 at about 23,000 ft and later two or more slow silver objects (12 January 2016); a basketball-sized object at
-  an estimated Mach 1.1 seen on Virginia Capes radar, then eight to ten objects (21 January 2016); and several fast basketball-sized
-  objects at or below 21,000 ft, also on radar (3 February 2016). The later reports cite the earlier ones as a recurring issue.
-  The 2013-2015 W-72 reports are evt-virginia-beach-2014; these four fall after that record''s period. Not compiled: known
-  only from the PURSUE catalog descriptions; the files have not been read here, and no press, UFO-research or skeptic account
-  has been looked for.'
+description: 'Four FAA SkyWatch Incident Reports, released on 11 December 2026 in PURSUE release 9, relay accounts from the
+  Navy''s offshore warning area W-72 off Virginia: six small black basketball-sized objects seen by two aircrews heading south
+  near Mach 1 at 17,000 ft, the controlling facility having had similar accounts for about ten days (23 November 2015); a
+  basketball-sized object at FL230 and later two or more slow silver objects (12 January 2016); a basketball-sized object
+  at Mach 1.1 seen on Virginia Capes radar, then eight to ten objects (21 January 2016); and several fast objects at or below
+  FL210, also on radar (3 February 2016). The later files call it a re-occurring issue. All names are blacked out, no file
+  identifies the objects, and no press, UFO-research or skeptic account of these four files has been read. The earlier W-72
+  reports are evt-virginia-beach-2014.'
 referenced_by:
-- col-pursue
-- doc-pursue-faa-uap-d001
-- doc-pursue-faa-uap-d002
-- doc-pursue-faa-uap-d003
-- doc-pursue-faa-uap-d004
-members:
-  documents:
+  - col-pursue
   - doc-pursue-faa-uap-d001
   - doc-pursue-faa-uap-d002
   - doc-pursue-faa-uap-d003
   - doc-pursue-faa-uap-d004
+members:
+  reports: &id001
+    - rpt-2015-11-23-faa-w72-six-black-objects
+    - rpt-2016-01-12-faa-w72-fl230-object-and-silver-pair
+    - rpt-2016-01-21-faa-w72-mach-1-1-then-8-10-objects
+    - rpt-2016-02-03-faa-w72-multiple-fast-objects
+  analyses:
+    - ana-faa-skywatch-2015-2016-recurring-issue
+    - ana-xenograph-2026-w72-2015-2016-vs-2013-2014
+  documents: &id002
+    - doc-pursue-faa-uap-d001
+    - doc-pursue-faa-uap-d002
+    - doc-pursue-faa-uap-d003
+    - doc-pursue-faa-uap-d004
+  people:
+    - group:w72-2015-2016-aircrews-unnamed
+    - group:facsfac-vacapes-controllers-unnamed
 record_meta:
   created: '2026-12-21'
   created_by: xenograph (claude)
+  updated: '2026-12-24'
+case_types:
+  - aircrew
+  - radar_visual
+witnesses_summary:
+  - role: pilot
+    note: Aircrews and a pilot in command, relayed by controllers; names blacked out.
+    source: rpt-2015-11-23-faa-w72-six-black-objects
+  - role: official
+    note: Controllers at the facility printed as "Giant Killer" / VACAPES and FAA HQ DEN staff.
+    source: rpt-2015-11-23-faa-w72-six-black-objects
+objects_summary:
+  text: Small basketball-sized objects, black in the first report and silver in a later update, singly or in groups of up
+    to ten, reported moving at high speed at 14,000-23,000 ft; some also on radar.
+  source: rpt-2015-11-23-faa-w72-six-black-objects
+timeline:
+  - when: 23 Nov 2015
+    start: '2015-11-23'
+    what: Two aircrews in W-72 report six small black basketball-sized objects moving north to south at about Mach 1 at 17,000
+      ft; the facility says it has had similar reports for about ten days (file stamped 24 Nov 02:52).
+    records:
+      - rpt-2015-11-23-faa-w72-six-black-objects
+    sources:
+      - ref: doc-pursue-faa-uap-d001
+        strength: verified_ocr_or_transcription
+  - when: 23 Nov 2015, 2301
+    start: 2015-11-23T23:01
+    what: FAA HQ DEN asks the facility for more; further reports in W72 areas 1A/1B, 1C/D and 1A/2A are relayed, with a radar
+      sighting and alleged helmet-camera footage; NORAD, CONR and EADS are advised.
+    records:
+      - rpt-2015-11-23-faa-w72-six-black-objects
+    sources:
+      - ref: doc-pursue-faa-uap-d001
+        strength: verified_ocr_or_transcription
+  - when: 25 Nov 2015, 2152Z
+    start: 2015-11-25T21:52
+    what: A "similar event" in W72A/B is cited by the 12 January file only.
+    records:
+      - rpt-2016-01-12-faa-w72-fl230-object-and-silver-pair
+    sources:
+      - ref: doc-pursue-faa-uap-d002
+        strength: verified_ocr_or_transcription
+  - when: 12 Jan 2016
+    start: '2016-01-12'
+    what: An aircrew reports a basketball-sized object at FL230 due east; an update gives two or more silver objects at 15,000-16,000
+      ft moving slowly east (file stamped 23:23).
+    records:
+      - rpt-2016-01-12-faa-w72-fl230-object-and-silver-pair
+    sources:
+      - ref: doc-pursue-faa-uap-d002
+        strength: verified_ocr_or_transcription
+  - when: 21 Jan 2016
+    start: '2016-01-21'
+    what: An object at Mach 1.1 westbound at 14,000-17,000 ft is seen by an observer and on VACAPES radar; an update gives
+      8-10 objects at 17,000 ft to FL230 (file stamped 20:04).
+    records:
+      - rpt-2016-01-21-faa-w72-mach-1-1-then-8-10-objects
+    sources:
+      - ref: doc-pursue-faa-uap-d003
+        strength: verified_ocr_or_transcription
+  - when: 3 Feb 2016
+    start: '2016-02-03'
+    what: Multiple objects westbound at or below FL210 at an extremely high rate of speed, on VACAPES radar (file stamped
+      21:27).
+    records:
+      - rpt-2016-02-03-faa-w72-multiple-fast-objects
+    sources:
+      - ref: doc-pursue-faa-uap-d004
+        strength: verified_ocr_or_transcription
+  - when: 11 Dec 2026
+    start: '2026-12-11'
+    what: The four files are posted in PURSUE release 9, the first FAA contribution.
+    records: []
+    sources:
+      - ref: col-pursue
+        strength: located
+conflicts:
+  - id: cf-w72-first-report-date
+    record: rpt-2015-11-23-faa-w72-six-black-objects
+    field: observed.start
+    description: D001 is stamped 24 Nov 2015 02:52 but its text and D003/D004 give the sighting day as 23 Nov 2015; the time
+      base of the stamp is not stated (possibly UTC).
+    candidates:
+      - value: '2015-11-23'
+        refs:
+          - doc-pursue-faa-uap-d001
+          - doc-pursue-faa-uap-d003
+          - doc-pursue-faa-uap-d004
+        note: Date in the text and in later files.
+      - value: '2015-11-24'
+        refs:
+          - doc-pursue-faa-uap-d001
+        note: Header stamp of D001.
+    status: open
+    next_step: 'Lean: none. Next: an FAA SkyWatch format guide or the original facility log to fix the stamp time base.'
+  - id: cf-w72-d002-speed
+    record: rpt-2016-01-12-faa-w72-fl230-object-and-silver-pair
+    field: features.motion
+    description: D002 prints the speed of the FL230 objects as "Mach .1"; the PURSUE catalog summary says Mach 1.
+    candidates:
+      - value: Mach .1
+        refs:
+          - doc-pursue-faa-uap-d002
+        note: As printed in the file.
+      - value: Mach 1
+        refs:
+          - col-pursue
+        note: Catalog summary of D002 in the PURSUE release listing.
+    status: open
+    next_step: 'Lean: none. Next: recheck the printed figure on the page image; the catalog may have corrected a typo.'
+  - id: cf-w72-prior-event-date
+    record: rpt-2016-01-12-faa-w72-fl230-object-and-silver-pair
+    field: observed.start
+    description: D002 cites a similar event on 11/25/2015 at 2152z; D003 and D004 list only 11/23/2015 and 1/12/16 as earlier
+      reports.
+    candidates:
+      - value: 25 Nov 2015 event
+        refs:
+          - doc-pursue-faa-uap-d002
+        note: Only D002 mentions it.
+      - value: no separate 25 Nov event listed
+        refs:
+          - doc-pursue-faa-uap-d003
+          - doc-pursue-faa-uap-d004
+        note: Later files list 11/23/2015 and later dates only.
+    status: open
+    next_step: 'Lean: none. Next: facility logs for 23-25 November 2015.'
+open_questions:
+  - id: oq-w72-stamp-time-base
+    question: Are the header stamps Zulu or local time (D001 stamp is the day after its sighting date)?
+    records:
+      - rpt-2015-11-23-faa-w72-six-black-objects
+    next_sources:
+      - doc-pursue-faa-uap-d001
+  - id: oq-w72-25-nov-event
+    question: What was the 25 November 2015 2152Z event that D002 cites?
+    records:
+      - rpt-2016-01-12-faa-w72-fl230-object-and-silver-pair
+    next_sources:
+      - doc-pursue-faa-uap-d002
+  - id: oq-w72-redactions
+    question: Which planes, units and callsigns were involved (names, types and the D002 longitude are cut or blacked out)?
+    records: *id001
+    next_sources: *id002
+  - id: oq-w72-radar-camera
+    question: Were the VACAPES radar returns and the helmet-camera footage ever reviewed, and did the Navy or FAA follow up?
+    records:
+      - rpt-2015-11-23-faa-w72-six-black-objects
+      - rpt-2016-01-21-faa-w72-mach-1-1-then-8-10-objects
+    next_sources: *id002
+  - id: oq-w72-link-2013-2014
+    question: Do these reports relate to the 2013-2014 W-72 reports (same area and facility)? No file links them.
+    records:
+      - rpt-2015-11-23-faa-w72-six-black-objects
+    next_sources:
+      - evt-virginia-beach-2014
+  - id: oq-w72-other-faa-files
+    question: Do the other FAA SkyWatch files in the same release (D005-D012, not read here) bear on these four?
+    records: []
+    next_sources:
+      - col-pursue
+claims_ledger:
+  - claim: The facility had received similar reports for about ten days before 23 November 2015 and could not identify the
+      objects.
+    refs:
+      - doc-pursue-faa-uap-d001
+    status_as_written: Stated in D001 as relayed by the facility; no earlier report is in the release.
+  - claim: An aircrew captured a dark moving object on a helmet camera.
+    refs:
+      - doc-pursue-faa-uap-d001
+    status_as_written: D001 says "allegedly"; no footage is attached.
+  - claim: The objects were seen on radar at VACAPES.
+    refs:
+      - doc-pursue-faa-uap-d003
+      - doc-pursue-faa-uap-d004
+    status_as_written: Stated in D003 and D004; no radar data in the files.
+  - claim: The sightings are a re-occurring issue.
+    refs:
+      - doc-pursue-faa-uap-d003
+      - doc-pursue-faa-uap-d004
+    status_as_written: Wording of D003 and D004, which list the earlier dates.
+narrative_drift:
+  - topic: Speed on 12 January 2016
+    earliest: '"Mach .1", due east (D002 as printed, stamp 12 Jan 2016)'
+    later: Mach 1 (PURSUE catalog summary, 11 Dec 2026)
+    refs:
+      - doc-pursue-faa-uap-d002
+      - col-pursue
+  - topic: Date of the first report
+    earliest: Header stamp 24 Nov 2015 02:52 on D001
+    later: 11/23/2015 in D003 and D004 (Jan and Feb 2016)
+    refs:
+      - doc-pursue-faa-uap-d001
+      - doc-pursue-faa-uap-d003
+      - doc-pursue-faa-uap-d004
