@@ -3,7 +3,7 @@ record_type: analysis
 kind: other
 title: 'Project Blue Book evaluation in its case listing: 27 February 1953 at Shreveport, Louisiana'
 about:
-- bluebook-1953-02-27-shreveport-louisiana
+  - bluebook-1953-02-27-shreveport-louisiana
 author:
   type: organization
   name: U.S. Air Force, Project Blue Book
@@ -13,36 +13,36 @@ date:
 method: Blue Book's case evaluation as entered in its typed case listing, with the comment on the record card in the case
   file.
 evidence_docs:
-- doc-usaf-bb-case-listing-1947-1958
-- doc-patrickgross-2015-bluebook-unknowns-list
-- doc-bb-1953-02-27-shreveport-file-2453
+  - doc-usaf-bb-case-listing-1947-1958
+  - doc-patrickgross-2015-bluebook-unknowns-list
+  - doc-bb-1953-02-27-shreveport-file-2453
 evaluation_as_written: UNIDENTIFIED
 points:
-- claim: The record card gives the conclusion as Unidentified, adding that cluster balloons were a possibility, that the observer
-    appeared well qualified, that data to support a balloon cluster had not been investigated, and that the case was regarded
-    as unidentified.
-  as_written: Possibility of cluster balloons having caused this sighting. ... Case regarded as unidentified.
-  evidence:
-  - ref: doc-bb-1953-02-27-shreveport-file-2453
-    pages: n000
+  - claim: The record card gives the conclusion as Unidentified, adding that cluster balloons were a possibility, that the
+      observer appeared well qualified, that data to support a balloon cluster had not been investigated, and that the case
+      was regarded as unidentified.
+    as_written: Possibility of cluster balloons having caused this sighting. ... Case regarded as unidentified.
+    evidence:
+      - ref: doc-bb-1953-02-27-shreveport-file-2453
+        pages: n000
+        verification: verified
+    bearing: complicates
     verification: verified
-  bearing: complicates
-  verification: verified
-- claim: Blue Book's case listing evaluates this entry as unidentified.
-  as_written: UNIDENTIFIED
-  evidence:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 84, February 1953 list, entry 40
+  - claim: Blue Book's case listing evaluates this entry as unidentified.
+    as_written: UNIDENTIFIED
+    evidence:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 84, February 1953 list, entry 40
+        verification: verified_ocr
+    bearing: supports
     verification: verified_ocr
-  bearing: supports
-  verification: verified_ocr
-- claim: A later list of the cases Blue Book left unexplained includes this file.
-  evidence:
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: '2543'
+  - claim: A later list of the cases Blue Book left unexplained includes this file.
+    evidence:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        item: '2543'
+        verification: secondary_only
+    bearing: supports
     verification: secondary_only
-  bearing: supports
-  verification: secondary_only
 limitations: The listing gives the evaluation without reasons; the card comment is read on the page image (faint in places).
   The file holds no Form 112 or questionnaire.
 verification: verified_ocr
@@ -51,3 +51,4 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing
+family: not_identified
