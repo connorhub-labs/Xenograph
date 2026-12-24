@@ -1,0 +1,32 @@
+id: ctx-astro-1962-07-19-metuchen-moon
+record_type: context
+layer: astronomy
+about:
+- bluebook-1962-07-19-metuchen-new-jersey
+site:
+  name: New Jersey shore (the beach is not named in the file)
+  uncertainty_mi: 40
+time_window:
+  start: 1962-07-19T21:00-04:00
+  end: 1962-07-19T22:00-04:00
+  timezone: EDT (UTC-4)
+fact: 'The Moon was waning gibbous: full on 17 July 1962 (about 07:40 New York time per a published phase table) and third
+  quarter on 24 July. At 21:30 EDT on 19 July it was about two and a half days past full, which fits the questionnaire''s
+  "about a three-quarter moon" and its remark that the objects were seen about 40 minutes before moonrise.'
+values:
+  full_moon_1962_07_17: 07:40 New York time (published table)
+  third_quarter_1962_07_24: 00:18 New York time (published table)
+  mean_lunar_age_at_2130_edt_days: 17.5
+method: Phase dates read from a published New York phase table; lunar age is a rough mean-age calculation (computed). No moonrise
+  time was computed or sourced.
+inputs:
+- timeanddate.com New York moon phases 1962 (https://www.timeanddate.com/moon/phases/usa/new-york?year=1962)
+limitations: Low precision. Moonrise time and the Moon's position were not computed; the witness's own moonrise remark is
+  in the file, frame 0370.
+record_meta:
+  created: '2026-12-23'
+  created_by: xenograph (claude)
+generated_by:
+  script: none (phase dates read from a published table; lunar age by hand)
+  script_status: not_in_repo
+  run_on: '2026-12-23'
