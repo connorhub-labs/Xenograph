@@ -5,61 +5,82 @@ source_ref:
   document: doc-bb-1952-08-01-lancaster-california-file
   pages: scan n0, n1, n13-n18
   also:
-  - ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 63, August 1952 list, entry 1
-    note: Blue Book's case listing; no day printed, evaluation Unidentified.
-    verification: verified_ocr
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 72
-    item: file number not read
-    note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
-    verification: verified_ocr
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 63, August 1952 list, entry 1
+      note: Blue Book's case listing; no day printed, evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 72
+      item: file number not read
+      note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
+      verification: verified_ocr
   note: Case file read on the page images (record card, sheriff's report, Air Force report, Edwards AFB message and interview,
     teletype). The file dates the sighting 1 August 1952, which the listing does not.
 category: aerial
 observed:
   start:
-    as_written: 11:18PM to 11:43PM (sheriff's report, 1 Aug 1952); 2223PST on 1 August 1952 (IR-491-52); 02/0114 PST (record card)
+    as_written: 11:18PM to 11:43PM (sheriff's report, 1 Aug 1952); 2223PST on 1 August 1952 (IR-491-52); 02/0114 PST (record
+      card)
     status: conflicting
     precision: approx_quarter_hour
     origin: source_text
     candidates:
-    - value: 1952-08-01T23:18:00-07:00
-      as_written: 11:18PM to 11:43PM, 8-1-52
-      origin: source_text
-      ref: doc-bb-1952-08-01-lancaster-california-file
-      pages: n1
-      verification: verified
-    - value: 1952-08-01T22:23:00-08:00
-      as_written: 2223PST on 1 August 1952
-      origin: source_text
-      ref: doc-bb-1952-08-01-lancaster-california-file
-      pages: n13, n14
-      verification: verified
-    - value: 1952-08-02T01:14:00-08:00
-      as_written: 02/0114 PST (GMT 02/0614Z)
-      origin: source_text
-      ref: doc-bb-1952-08-01-lancaster-california-file
-      pages: n0
-      verification: verified
-    note: 'Three clock times for one sighting. The Edwards AFB message of 5 August gives the initial report as 1118 PDT (n15),
-      agreeing with the sheriff''s report; the Air Force report''s 2223 PST and the card''s 0114 PST differ from both.'
+      - value: 1952-08-01 23:18:00-07:00
+        as_written: 11:18PM to 11:43PM, 8-1-52
+        origin: source_text
+        ref: doc-bb-1952-08-01-lancaster-california-file
+        pages: n1
+        verification: verified
+      - value: 1952-08-01 22:23:00-08:00
+        as_written: 2223PST on 1 August 1952
+        origin: source_text
+        ref: doc-bb-1952-08-01-lancaster-california-file
+        pages: n13, n14
+        verification: verified
+      - value: 1952-08-02 01:14:00-08:00
+        as_written: 02/0114 PST (GMT 02/0614Z)
+        origin: source_text
+        ref: doc-bb-1952-08-01-lancaster-california-file
+        pages: n0
+        verification: verified
+      - value: '1952-08-02T01:14:00-08:00'
+        as_written: 1:14 a.m. (NICAP, Sparks entry)
+        origin: secondary
+        ref: doc-nicap-1952-08-01-lancaster
+        verification: verified
+      - value: '1952-08-01T22:23:00-08:00'
+        as_written: 10:23 p.m. PST (NICAP, Wilson entry)
+        origin: secondary
+        ref: doc-nicap-1952-08-01-lancaster
+        verification: verified
+      - value: '1952-08-02T01:14:00-08:00'
+        as_written: 1:14 a.m. (NICAP, Sparks entry)
+        origin: secondary
+        ref: doc-nicap-1952-08-01-lancaster
+        verification: verified
+      - value: '1952-08-01T22:23:00-08:00'
+        as_written: 10:23 p.m. PST (NICAP, Wilson entry)
+        origin: secondary
+        ref: doc-nicap-1952-08-01-lancaster
+        verification: verified
+    note: Three clock times for one sighting. The Edwards AFB message of 5 August gives the initial report as 1118 PDT (n15),
+      agreeing with the sheriff's report; the Air Force report's 2223 PST and the card's 0114 PST differ from both.
   duration:
     as_written: 5 min (record card); about 14 minutes for the second light (interview)
     status: conflicting
     origin: source_text
     candidates:
-    - value: 5 min
-      origin: source_text
-      ref: doc-bb-1952-08-01-lancaster-california-file
-      pages: n0
-      verification: verified
-    - value: about 25 min
-      as_written: 11:18PM to 11:43PM
-      origin: source_text
-      ref: doc-bb-1952-08-01-lancaster-california-file
-      pages: n1
-      verification: verified
+      - value: 5 min
+        origin: source_text
+        ref: doc-bb-1952-08-01-lancaster-california-file
+        pages: n0
+        verification: verified
+      - value: about 25 min
+        as_written: 11:18PM to 11:43PM
+        origin: source_text
+        ref: doc-bb-1952-08-01-lancaster-california-file
+        pages: n1
+        verification: verified
 location:
   as_written: Lancaster, Calif.; Leona Valley Road, 1 mile west of 90th St. W., Leona Valley (sheriff's report)
   status: known
@@ -67,7 +88,8 @@ location:
   ref: doc-bb-1952-08-01-lancaster-california-file
 witnesses:
   count:
-    as_written: two deputies, a couple at their location, a Fish and Game warden, a caller over the Lake Hughes area, and sheriff station personnel at Palmdale
+    as_written: two deputies, a couple at their location, a Fish and Game warden, a caller over the Lake Hughes area, and
+      sheriff station personnel at Palmdale
     value: 6
     precision: lower_bound
     status: known
@@ -75,11 +97,11 @@ witnesses:
     ref: doc-bb-1952-08-01-lancaster-california-file
     pages: n1, n14
     verification: verified
-    note: 'Lower bound: 2 deputies + 2 (the couple) + 1 warden + 1 caller; the Palmdale station personnel (a red light 25 miles
-      south) are a separate group of unstated number.'
+    note: 'Lower bound: 2 deputies + 2 (the couple) + 1 warden + 1 caller; the Palmdale station personnel (a red light 25
+      miles south) are a separate group of unstated number.'
   kind:
-  - official
-  - civilian
+    - official
+    - civilian
 features:
   object_count:
     value: 2
@@ -89,54 +111,54 @@ features:
     pages: n0, n1
     verification: verified
   shape:
-  - term: ellipsoid
-    as_written: elliptical in shape with hazy outlines
-    origin: source_text
-    ref: doc-bb-1952-08-01-lancaster-california-file
-    pages: n16
-    verification: verified
+    - term: ellipsoid
+      as_written: elliptical in shape with hazy outlines
+      origin: source_text
+      ref: doc-bb-1952-08-01-lancaster-california-file
+      pages: n16
+      verification: verified
   light:
-  - color: red
-    as_written: Two brilliant red lights (record card); a brilliant red light 25 miles south of Lancaster (Palmdale)
-    origin: source_text
-    ref: doc-bb-1952-08-01-lancaster-california-file
-    pages: n0, n14
-    verification: verified
-  - color: white
-    as_written: white-yellow lights
-    detail: The deputies' interview, taken the next day, gives the colour as white-yellow, not red.
-    origin: source_text
-    ref: doc-bb-1952-08-01-lancaster-california-file
-    pages: n16
-    verification: verified
+    - color: red
+      as_written: Two brilliant red lights (record card); a brilliant red light 25 miles south of Lancaster (Palmdale)
+      origin: source_text
+      ref: doc-bb-1952-08-01-lancaster-california-file
+      pages: n0, n14
+      verification: verified
+    - color: white
+      as_written: white-yellow lights
+      detail: The deputies' interview, taken the next day, gives the colour as white-yellow, not red.
+      origin: source_text
+      ref: doc-bb-1952-08-01-lancaster-california-file
+      pages: n16
+      verification: verified
   motion:
-  - term: stationary
-    as_written: remained stationary for approximately 10 minutes
-    origin: source_text
-    ref: doc-bb-1952-08-01-lancaster-california-file
-    pages: n1
-    verification: verified
-  - term: descending
-    as_written: descend toward the horizon in downward pendulum like motion
-    detail: The interview says one light descended slowly with a pendulous motion for about 14 minutes; the other moved east
-      (sheriff's report) or returned to its first position (interview) and then dimmed and disappeared.
-    origin: source_text
-    ref: doc-bb-1952-08-01-lancaster-california-file
-    pages: n1, n16
-    verification: verified
-  - term: rapid_departure
-    as_written: accelerating out of sight to the south
-    origin: source_text
-    ref: doc-bb-1952-08-01-lancaster-california-file
-    pages: n13, n14
-    verification: verified
+    - term: stationary
+      as_written: remained stationary for approximately 10 minutes
+      origin: source_text
+      ref: doc-bb-1952-08-01-lancaster-california-file
+      pages: n1
+      verification: verified
+    - term: descending
+      as_written: descend toward the horizon in downward pendulum like motion
+      detail: The interview says one light descended slowly with a pendulous motion for about 14 minutes; the other moved
+        east (sheriff's report) or returned to its first position (interview) and then dimmed and disappeared.
+      origin: source_text
+      ref: doc-bb-1952-08-01-lancaster-california-file
+      pages: n1, n16
+      verification: verified
+    - term: rapid_departure
+      as_written: accelerating out of sight to the south
+      origin: source_text
+      ref: doc-bb-1952-08-01-lancaster-california-file
+      pages: n13, n14
+      verification: verified
   sound:
-  - term: none_reported
-    as_written: No noise from the objects was discernable
-    origin: source_text
-    ref: doc-bb-1952-08-01-lancaster-california-file
-    pages: n16
-    verification: verified
+    - term: none_reported
+      as_written: No noise from the objects was discernable
+      origin: source_text
+      ref: doc-bb-1952-08-01-lancaster-california-file
+      pages: n16
+      verification: verified
   size:
     as_written: about that of a baseball
     value: apparent size of a baseball at arm's length
@@ -146,42 +168,41 @@ features:
     pages: n16
     verification: verified
     note: The words "at arm's length" are typed over and not legible; the comparison given is a baseball.
-summary: 'On the night of 1 August 1952 two Los Angeles County deputies on patrol on Leona Valley Road, with a couple at their
+summary: On the night of 1 August 1952 two Los Angeles County deputies on patrol on Leona Valley Road, with a couple at their
   location, saw two bright objects in the southern sky at the same height, first stationary, then dropping toward the western
   horizon; one moved east, turned south and vanished, the other stayed still about ten minutes and then sank in a pendulum-like
   motion. A Fish and Game warden and a caller near Lake Hughes reported the same, and sheriff station personnel at Palmdale
   saw a brilliant red light 25 miles south. The deputies, interviewed the next day, called the lights white-yellow, elliptical
-  and baseball-sized, with no noise. The record card is marked Unknown; the Air Force report (F-2) records no interception and
-  no radar sightings, and Edwards AFB could not match the time to any of its operations.'
+  and baseball-sized, with no noise. The record card is marked Unknown; the Air Force report (F-2) records no interception
+  and no radar sightings, and Edwards AFB could not match the time to any of its operations.
 privacy:
   names_removed: true
   note: Witnesses (deputies, warden, callers) are named or blacked out in the file; they are left unnamed here.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
-  updated: '2026-12-22'
+  updated: '2026-12-24'
   derived_from: tools/bluebook/generate.py from the case listing; enriched from the case file page images on 2026-12-22
 details:
-- text: 'Record card: Ground-Visual, civilians, 2 objects, 5 min; "Two brilliant red lights were observed by many sources in
-    area of Lancaster and Leona. Objects hovered for five minutes, then sped away." Conclusion box: Unknown.'
-  as_written: Unknown
-  origin: source_text
-  ref: doc-bb-1952-08-01-lancaster-california-file
-  pages: n0
-  verification: verified
-- text: 'Report IR-491-52 carries the evaluation F-2, says the Leona Valley object appeared 15 degrees above the horizon, dropped
-    to 5 degrees and vanished below it, that a Palmdale witness who had spent six years as a Navy pilot said the red light could
-    have been a plane but showed no normal identification lights, and that the air traffic was one Navion westbound at 2231
-    and one C-46 eastbound at 2236 over Palmdale. The preparing officer notes the witnesses were not interrogated.'
-  as_written: F-2
-  origin: source_text
-  ref: doc-bb-1952-08-01-lancaster-california-file
-  pages: n13, n14
-  verification: verified
-- text: The Edwards AFB message says it was not possible to match the report with any Edwards operation; the only one was an F-94C
-    that landed at 1115 PDT, three minutes before the initial sighting at 1118 PDT.
-  origin: source_text
-  ref: doc-bb-1952-08-01-lancaster-california-file
-  pages: n15
-  verification: verified
-
+  - text: 'Record card: Ground-Visual, civilians, 2 objects, 5 min; "Two brilliant red lights were observed by many sources
+      in area of Lancaster and Leona. Objects hovered for five minutes, then sped away." Conclusion box: Unknown.'
+    as_written: Unknown
+    origin: source_text
+    ref: doc-bb-1952-08-01-lancaster-california-file
+    pages: n0
+    verification: verified
+  - text: Report IR-491-52 carries the evaluation F-2, says the Leona Valley object appeared 15 degrees above the horizon,
+      dropped to 5 degrees and vanished below it, that a Palmdale witness who had spent six years as a Navy pilot said the
+      red light could have been a plane but showed no normal identification lights, and that the air traffic was one Navion
+      westbound at 2231 and one C-46 eastbound at 2236 over Palmdale. The preparing officer notes the witnesses were not interrogated.
+    as_written: F-2
+    origin: source_text
+    ref: doc-bb-1952-08-01-lancaster-california-file
+    pages: n13, n14
+    verification: verified
+  - text: The Edwards AFB message says it was not possible to match the report with any Edwards operation; the only one was
+      an F-94C that landed at 1115 PDT, three minutes before the initial sighting at 1118 PDT.
+    origin: source_text
+    ref: doc-bb-1952-08-01-lancaster-california-file
+    pages: n15
+    verification: verified
