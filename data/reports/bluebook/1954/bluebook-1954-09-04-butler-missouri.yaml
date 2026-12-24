@@ -27,8 +27,8 @@ observed:
     ref: doc-bb-1954-09-04-butler-missouri
     pages: p. 1, p. 7
     verification: verified
-    note: Given as Zulu time and described as night; 0900Z is about 0400 Central daylight time. The sources do not reconcile
-      this, and the teletype was sent at 1455Z.
+    note: Given as Zulu time and described as night; 0900Z is about 0400 Central daylight time. The NICAP chronology prints the time as 3 a.m. CST, which is the same instant at UTC-6;
+      the teletype was sent at 1455Z.
   duration:
     as_written: 1 1/2 minutes
     value: 90 s
@@ -93,13 +93,23 @@ details:
   verification: verified
 features:
   object_count:
-    as_written: 20 to 30 lights together or in formation
-    status: known
+    as_written: 20 to 30 lights together or in formation (case file); 23-33 lights (NICAP 1954 chronology)
+    status: conflicting
     origin: source_text
     ref: doc-bb-1954-09-04-butler-missouri
     pages: p. 1, p. 6
     verification: verified
-    value: 20-30
+    note: The case file says 20 to 30; the NICAP chronology gives 23-33 and a NICAP unknowns list says twenty-thirty. Nothing is picked; see cf-butler-light-count.
+    candidates:
+    - value: 20-30
+      origin: source_text
+      ref: doc-bb-1954-09-04-butler-missouri
+      pages: p. 1, p. 6
+      verification: verified
+    - value: 23-33
+      origin: secondary
+      ref: doc-nicap-1954-chronology
+      verification: secondary_only
   shape:
   - term: row_of_lights
     as_written: string of lights
