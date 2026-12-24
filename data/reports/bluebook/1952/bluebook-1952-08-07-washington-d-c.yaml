@@ -2,57 +2,126 @@ id: bluebook-1952-08-07-washington-d-c
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 65, August 1952 list, entry 7
+  document: doc-pursue-dow-uap-d231
+  pages: pp. 1-2 (message text); Blue Book file D259 pp. 1-3
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 74
-    item: file 1857
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-14
-    item: file 1857
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 65, August 1952 list, entry 7
+      note: Blue Book case listing (the original index entry).
+      verification: verified_ocr
+    - ref: doc-pursue-dow-uap-d259
+      pages: pp. 1-3
+      item: Blue Book case file (record card, show-through page, raw teletype)
+      note: Text of the PDF read from an archive copy; OCR garbled in places. Card check-boxes and handwriting not read on
+        the page image.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 74
+      item: file 1857
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in
+        NARA's margin by a model; not cross-checked, may be off by one entry.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-14
+      item: file 1857
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
+        in NARA's margin by a model; not cross-checked, may be off by one entry.
+  note: Index entry from the case listing, enriched from the Flying Object Report message and the Blue Book case file (PURSUE
+    release 9), read as OCR text of the PDFs.
+category: aerial
 observed:
   start:
-    as_written: 7 (under the heading for August 1952)
-    value: '1952-08-07'
-    precision: day
+    as_written: 1819 (EDT), 7 Aug 1952
+    value: 1952-08-07T18:19-04:00
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 65, August 1952 list, entry 7
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-pursue-dow-uap-d231
+    pages: p. 1, item 2
+    note: Item 2 of the message; the raw teletype in the case file gives the same time. The message was sent at 080043Z, 20:43
+      EDT on 7 August.
+  duration:
+    as_written: not stated
+    status: not_stated
+    note: The message gives no duration; the card summary says the object circled several times.
 location:
-  as_written: Washington, D. C.
+  as_written: northwest section of Washington, D.C., seen from the observer's residence
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 65, August 1952 list, entry 7).
+  origin: source_text
+  ref: doc-pursue-dow-uap-d231
+  note: The file gives a street address; it is not recorded here. Text of the PDF read from an archive copy; OCR garbled in
+    places.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d231
+    pages: p. 1, item 5
+    note: One observer; no other witnesses (item 5).
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 7 August 1952 at Washington, D. C., Blue Book file 1857.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - civilian
+summary: At about 6:19 p.m. EDT on 7 August 1952 a woman at her home in northwest Washington, D.C., saw an object she described
+  as almost a perfect circle and about the size of the moon. It moved a short distance toward her, made circles while seeming
+  to grow larger, and went into a cloud. The Air Force message gives no speed or altitude, one observer, and normal air traffic
+  in the area. Blue Book's case listing evaluates the entry as a plane; the reasoning, if any, was not found in the file text
+  read.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The message and card name the observer and give a street address; both are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from the case listing; enriched from the PURSUE message and case file on 2026-12-24
+  updated: '2026-12-24'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 65, August 1952 list, entry 7
-  verification: verified_ocr
+  - text: 'Message items 6 and 10: ceiling 3,000 ft scattered with 25,000 ft overcast, visibility 5 miles in haze; surface
+      wind from the east about 3 kt; normal air traffic in the Washington area. Digits of the upper winds are garbled in the
+      OCR.'
+    origin: source_text
+    ref: doc-pursue-dow-uap-d231
+    pages: p. 1
+  - text: Items 7 to 9 (interceptors, radar, other) read as none in the OCR; the file does not report radar or interceptor
+      action. The Blue Book record card summary says the object circled several times and disappeared into clouds.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d259
+    pages: p. 1, p. 3
+  - text: Distribution of the message was to the Army, Navy and Air Staff offices among others; the Department of the Army
+      copy is stamped received 8 Aug 52 and carries a Declassified stamp.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d231
+    pages: cover, p. 1
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d259
+    pages: p. 1
+    note: Per the record card; the message item 7 reads as OCR-garbled.
+  shape:
+    - term: not_stated
+      as_written: almost perfect circle
+      detail: Described as nearly circular in outline; the message does not say disc, sphere or other.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d231
+      pages: p. 1, item 1
+  motion:
+    - term: approaching_reported
+      as_written: moved a short distance toward the observer
+      origin: source_text
+      ref: doc-pursue-dow-uap-d231
+      pages: p. 1, item 1
+    - term: loop_reported
+      as_written: made circles
+      detail: Circular movements while seeming to increase in size; the card says it circled several times.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d231
+      pages: p. 1, item 1
+  size:
+    as_written: about the size of the moon
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d231
+    pages: p. 1, item 1
+    note: Apparent size; it seemed to increase.
