@@ -12,14 +12,14 @@ In 1975 a man and a woman known to the press only as "The Two" recruited followe
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 13 | 6 verified, 3 located, 3 secondary_only, 1 verified_ocr |
+| Documents | 14 | 7 verified, 3 located, 3 secondary_only, 1 verified_ocr |
 | People | 5 | 2 named (public role or publicly tied to the case), 1 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 1 | 1 open |
 | Open questions | 6 |  |
-| Timeline entries | 11 |  |
+| Timeline entries | 12 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -44,6 +44,7 @@ The Tucson mother and her adult son are recorded only as `witness:azstar-1975-tu
 - **Read on the page image, 1975 press** (Newspapers.com, retrieved 24 Dec 2026): `doc-oregonian-1975-10-06-waldport-6-vanish-after-meeting` (Oregonian, 6 Oct 1975, p. 1); and four items on page 12C of the Eugene Register-Guard, 7 Oct 1975: `doc-registerguard-1975-10-07-waldport-woman-tempted-to-go-stayed-with-son` (UPI), `doc-registerguard-1975-10-07-waldport-exodus-plans-revealed-in-july` (AP, with a UPI item from Fruita, Colo.), `doc-registerguard-1975-10-07-northern-california-also-has-converts-joining-space-crusade` (AP) and `doc-registerguard-1975-10-07-waldport-voice-from-venus-20-oregonians-feared-in-danger` (UPI, with a Portland item). They are the earliest print found, and give the date, venue, about 200 present, a clerk's cash booking, and counts of 15 to 20 gone.
 - **Read on the page image:** the Daily Star story (`doc-azdailystar-1975-11-16-joined-the-two`, `verified`).
 - **Read through the text layer (OCR):** the Emerald story (`doc-oregon-daily-emerald-1976-01-19-travel-by-ufos`, `verified_ocr`).
+- **Read on the page image, front page only:** a UPI item of 6 October 1975 in the Detroit Free Press (`doc-detroitfreepress-1975-10-06-portland-20-persons-vanish-after-ufo-speech`, `verified`, `pages_checked`; page 9A not seen), the earliest print item found: 20 missing people from the Newport, Oregon, area, a postcard, and a San Jose newspaper ad about a UFO talk. It names neither the group nor its leaders.
 - **Read as later web copies (`located`):** the group's "First Statement of Ti and Do" (`doc-first-statement-of-ti-and-do-1975`, dated March 1975 as printed) and its first public-meeting poster (`doc-first-public-meeting-poster-1975`). The originals were not seen.
 - **Second-hand (`secondary_only`):** Offbeat Oregon 2016 (`doc-offbeatoregon-2016-heavens-gate-ufo-cult`), Zeller 2014 (`doc-zeller-2014-heavens-gate`), and a 2015 reprint of a San Marcos, Texas, item of 4 December 1975 (`doc-hays-free-press-forty-years-ago-the-two`).
 - **Pointer only (`located`):** Balch and Taylor 1977 (`doc-balch-taylor-1977-seekers-and-saucers`); the article body was not read.
