@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 92 | 57 | 179 | 464 |
+| [Books](#books) | 1 | 4 | 131 | 92 | 57 | 180 | 465 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 8 | 24 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 70 | 109 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 17 | 4 | 4 | 61 |
-| **All** | 2 | 8 | 173 | 147 | 67 | 261 | **658** |
+| **All** | 2 | 8 | 173 | 147 | 67 | 262 | **659** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -190,6 +190,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *The Airship File: A Collection of Texts Concerning Phantom Airships and Other UFOs* (`doc-bullard-1982-airship-file`) | Thomas E. Bullard | 1982 | Pages or parts checked | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *UFOs and Outer Space Mysteries* (`doc-oberg-1982-ufos-and-outer-space-mysteries`) | James Oberg | 1982 | Known second-hand | [Tunguska event, Central Siberia, 30 June 1908](events/tunguska-1908.md) |  |
 | *MUFON 1983 UFO Symposium Proceedings (Richard F. Haines, aircrew sightings)* (`doc-haines-1983-mufon-symposium`) | Richard F. Haines | 1983 | Not located | [Odessa, Washington, 10 December 1952](events/odessa-washington-1952-12-10.md) |  |
+| *O Livro Branco dos Discos Voadores (Bulher and Pereira)* (`doc-bulher-pereira-1983-livro-branco-dos-discos-voadores`) | not stated | 1983 | Not located | La Baleia hospital, Belo Horizonte (Minas Gerais), 14 September 1967 (`evt-la-baleia-1967-09-14`) |  |
 | *UFO Contact at Pascagoula* (`doc-hickson-mendez-1983-ufo-contact-at-pascagoula`) | Charles Hickson and William Mendez | 1983 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *UFOs: A History, 1950 January-March (Farmington entries, pp. 56-65, 72)* (`doc-gross-1983-ufos-a-history-vol5-1950-jan-mar`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | 1983 | Pointer only | [Farmington, New Mexico, 17 March 1950](events/farmington-new-mexico-1950-03-17.md); [Stuttgart, Arkansas, 20 March 1950](events/stuttgart-arkansas-1950.md) |  |
 | *UFOs: The Case for Scientific Myopia* (`doc-seers-1983-case-for-scientific-myopia`) | Stanley Seers | 1983 | Not located | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
