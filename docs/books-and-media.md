@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 92 | 57 | 179 | 464 |
+| [Books](#books) | 1 | 4 | 131 | 92 | 58 | 179 | 465 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 8 | 24 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 70 | 109 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 17 | 4 | 4 | 61 |
-| **All** | 2 | 8 | 173 | 147 | 67 | 261 | **658** |
+| **All** | 2 | 8 | 173 | 147 | 68 | 261 | **659** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -168,6 +168,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *Stringfield 1978b, p. 145, as cited by INTCAT (pointer)* (`doc-stringfield-1978b-cited-by-intcat-p145`) | Stringfield (Leonard Stringfield; not confirmed) | 1978 | Known second-hand | [Cincinnati "bell jar" humanoid report](events/cincinnati-bell-jar-humanoid-1973-10-12.md) |  |
 | *The Walton Experience* (`doc-walton-1978-the-walton-experience`) | Travis Walton | 1978 | Not located | [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
 | *A Helicopter-UFO Encounter over Ohio* (`doc-zeidman-1979-helicopter-ufo-encounter-over-ohio`) | Jennie Zeidman | 1979 | Not located | [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md) |  |
+| *Figuet and Ruchon, OVNI: Premier dossier complet des rencontres rapprochées en France (1979), p. 68* (`doc-figuet-ruchon-1979-ovni-premier-dossier`) | Figuet and Ruchon | 1979 | Known second-hand | Marignane customs-officer report, France (`evt-marignane-customs-france-1952-10`) |  |
 | *OVNI : le premier dossier complet des rencontres rapprochées en France* (`doc-figuet-ruchon-1979-premier-dossier-rencontres`) | Michel Figuet | 1979 | Not located | [Le Malmont, Draguignan: ball of light, glow and figures reported, 19 October 1973](events/draguignan-malmont-1973.md) |  |
 | *The Kaikoura UFO controversy* (`doc-wood-1979-kaikoura-ufo-controversy`) | Rocky Wood (ed.) | 1979 | Pointer only | [Kaikoura lights, New Zealand](events/kaikoura-1978.md) |  |
 | *The UFO Handbook: A Guide to Investigating, Evaluating and Reporting UFO Sightings* (`doc-hendry-1979-ufo-handbook`) | Allan Hendry | 1979 | Pointer only | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md) |  |
