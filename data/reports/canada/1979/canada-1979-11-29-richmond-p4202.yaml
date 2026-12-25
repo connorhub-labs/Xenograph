@@ -8,15 +8,24 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: 79NOV29 0200 HRS PST (telex); 79-11-29 approx 0200 Hrs Pacific (memo of 79-12-03); time 0200 PST
-    value: '1979-11-29'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-25
-    ref: doc-lac-foia-part-15
-    pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
-    verification: verified
+    status: conflicting
+    as_written: 'Telex: "0800 HRS PST" (digits read on the page image); memo: "approx 0200 Hrs Pacific Standard Time"'
+    origin: source_text
+    precision: approx_hour
+    candidates:
+      - value: 1979-11-29T08:00-08:00
+        as_written: 79NOV29 0800 HRS PST ("at approximately" struck through)
+        origin: source_text
+        ref: doc-lac-foia-part-15
+        pages: running p. 4202
+        verification: verified
+      - value: 1979-11-29T02:00-08:00
+        as_written: approx. 0200 Hrs. Pacific Standard Time
+        origin: source_text
+        ref: doc-lac-foia-part-15
+        pages: running p. 4203
+        verification: verified
+    note: The two papers give different hours on the same date; nothing is picked.
 location:
   as_written: Richmond, northern part of the city, seen from the observer's home, BC
   status: known
@@ -34,7 +43,7 @@ witnesses:
     pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
     verification: verified
   kind:
-  - civilian
+    - civilian
 summary: 'Seen going west to east: shaped like an upside-down saucer, grey top, flat dull gold underside with a slightly protruding
   black centre, four evenly spaced lights near the rim and triangular vents. Top seemed to spin, bottom still; a loud humming
   noise.'
@@ -47,26 +56,27 @@ record_meta:
   extractor: claude-sonnet-5-5@2026-12-25
   derived_from: page images of the Canada FOIA scans (Internet Archive item CanadaUFO), one row per sighting
 details:
-- text: 'Paper: teletype from RCMP Richmond Detachment (telex) with detachment memo; NRC file N79/119; archive stamp RG 77
-    vol. 309.'
-  origin: extracted
-  ref: doc-lac-foia-part-15
-  pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
-  verification: verified
-- text: 'Time as written: 0200 PST.'
-  origin: extracted
-  ref: doc-lac-foia-part-15
-  pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
-  verification: verified
-- text: 'Duration as written: about 2 minutes, then it was disappearing east about half a minute after she returned.'
-  origin: extracted
-  ref: doc-lac-foia-part-15
-  pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
-  verification: verified
-- text: 'Local date: 1979-11-29 (Pacific time, not GMT). Clear night. The telex is p. 4202 and the memo p. 4203; they agree.
-    The witness went to fetch her parents and they apparently saw nothing; the memo says there was no other known observer
-    and that she said she had not been drinking. The telex time digits are faint; the memo gives 0200.'
-  origin: extracted
-  ref: doc-lac-foia-part-15
-  pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
-  verification: verified
+  - text: 'Paper: teletype from RCMP Richmond Detachment (telex) with detachment memo; NRC file N79/119; archive stamp RG
+      77 vol. 309.'
+    origin: extracted
+    ref: doc-lac-foia-part-15
+    pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
+    verification: verified
+  - text: 'Time as written: the telex (p. 4202) reads 0800 PST; the memo (p. 4203) reads approx. 0200 PST. The two are kept
+      as candidates.'
+    origin: extracted
+    ref: doc-lac-foia-part-15
+    pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
+    verification: verified
+  - text: 'Duration as written: about 2 minutes, then it was disappearing east about half a minute after she returned.'
+    origin: extracted
+    ref: doc-lac-foia-part-15
+    pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
+    verification: verified
+  - text: 'Local date: 1979-11-29 (Pacific time, not GMT). Clear night. The telex is p. 4202 and the memo p. 4203; the descriptions
+      agree. The witness went to fetch her parents and returned about half a minute later; the papers say there was no other
+      known observer, and do not say what her parents saw. The memo says she had not been drinking.'
+    origin: extracted
+    ref: doc-lac-foia-part-15
+    pages: running p. 4202-4203 (Part 15, PDF p. 2-3)
+    verification: verified
