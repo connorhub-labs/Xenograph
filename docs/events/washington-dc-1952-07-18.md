@@ -38,7 +38,9 @@ The mother said the sky was clear with stars visible and no lightning or cloud. 
 
 `doc-pursue-dow-uap-d234` ("Flying Object Report, Washington, D.C., 1952", four PDF pages): routing cover, a blank sheet with the Army G-2 received stamp (18 July, 13:56), and the two message pages. Read on the page image (cover, p. 3) and in OCR text (all pages). An archive copy was consulted. The message went from HQ USAF AFOIN (action officer `person:maj-w-r-ostrom-usaf`) to ATIC, with Air Defense Command as information addressee.
 
-Not found or not read: any Blue Book case card, contemporary press, and mentions in the standard books.
+Not found or not read: any Blue Book case card, press on this observation, and mentions in the standard books.
+
+Press of the same night: an Associated Press item in the Bismarck Tribune of 19 July 1952, p. 2 (`doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs`, Newspapers.com, read on the page image), reports a different observation: a radio engineer at a Washington-suburb transmitter saw six or seven orange discs in single file at about 2 a.m. Friday. It differs from this report in time, witness and number of objects, and no source read links the two. It is held as the stub `evt-washington-suburbs-dc-1952-07-18-orange-discs`.
 
 ## 4. Analyses
 
