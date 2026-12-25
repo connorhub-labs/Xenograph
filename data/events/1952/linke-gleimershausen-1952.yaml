@@ -1,24 +1,384 @@
 id: evt-linke-gleimershausen-1952
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Oskar Linke's account of a landing at Gleimershausen, spring 1952
+record_status: in_progress
+title: Oskar Linke's account of a disc and two figures near Hasselbach (Gleimershausen), 1950 or 1952
 category: other
 period:
-  start:
-    as_written: spring 1952
-    value: '1952'
-    precision: year
-    status: known
-    origin: secondary
-    ref: doc-iur-1992-11-braenne-spitsbergen-legend
-    pages: '20'
-    verification: verified_ocr
-description: An account associated with Oskar Linke, mentioned by Liljegren in his 1992 postscript as turning up weeks after
-  the Spitsbergen story, and by Gross (p. 32 onward). Not compiled yet; nothing beyond the mentions has been checked.
+  start: '1950-06-17'
+  end: '1952-07-09'
+  note: The span runs from the earliest date any source gives for the sighting (17 June 1950, per a researcher summary) to
+    the Greek article of 9 July 1952, the latest of the earliest press dates. The sighting date itself is in dispute (cf-linke-date);
+    the Greek article gives none.
+description: A former mayor from Gleimershausen in the Soviet zone told the press in July 1952 that he and his daughter saw
+  two figures beside a disc near Hasselbach. The sources disagree on when it happened (17 June 1950, spring 1952, March 1952)
+  and on details of size, departure and witnesses. The CIA holds only a translation of a Greek newspaper article, and Blue
+  Book has an index line listed as not a case.
 referenced_by:
   - evt-spitsbergen-1952
-members: {}
+members:
+  reports:
+    - rpt-1952-07-hasselbach-linke
+    - bluebook-1952-03-hasselbach-saxonia
+  documents:
+    - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+    - doc-nacht-depesche-1952-linke-account
+    - doc-sundaygraphic-1952-07-06-terry-flying-saucers-east-germany
+    - doc-sundaygraphic-1952-07-edwards-flying-donut
+    - doc-lefigaro-1952-07-07-linke-account
+    - doc-mufon-1980-11-bloecher-linke-investigation
+    - doc-cenap-1985-10-10-report-116-linke
+    - doc-cenap-online-linke-film-interview
+    - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+    - doc-randle-2016-12-25-oskar-linke-update
+    - doc-noufors-ufo-with-occupants-former-mayor-hasselbach
+    - doc-iur-1992-11-braenne-spitsbergen-legend
+    - doc-leslie-adamski-1953-flying-saucers-have-landed
+    - doc-wilkins-1954-flying-saucers-on-the-attack
+    - doc-edwards-1966-flying-saucers-serious-business
+    - doc-hynek-1977-hynek-ufo-report
+  people:
+    - person:oskar-linke
+    - witness:linke-daughter
+    - witness:hasselbach-local-man
+    - witness:hasselbach-sawmill-watchman
+  analyses:
+    - ana-linke-1952-soviet-device-reading
+    - ana-hynek-1977-linke-cia-unidentified
+    - ana-bloecher-1980-unexplained
+    - ana-cenap-1985-story-origin
+    - ana-randle-2016-index-line-only
+    - ana-liljegren-1992-urban-legend
 record_meta:
   created: '2026-12-11'
   created_by: xenograph (claude)
+case_types:
+  - close_encounter
+  - landing_trace
+  - government_release
+duration:
+  as_written: not stated in the CIA translation
+  source: doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+  note: No source read gives a length of time.
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A former mayor and a daughter; later accounts add local people who saw the aftermath.
+    source: rpt-1952-07-hasselbach-linke
+objects_summary:
+  text: A disc 13-15 m across with two rows of holes and a black conical tower, two figures in shiny clothing beside it; it
+    glowed, hummed, rotated and rose in flames.
+  source: rpt-1952-07-hasselbach-linke
+explanation_families:
+  - id: soviet_device
+    label: 'Narrator''s own reading: a new Soviet machine'
+  - id: not_identified
+    label: Listed among unexplained reports
+  - id: press_origin
+    label: Account traced to press or later storytelling
+timeline:
+  - when: 17 Jun 1950 (per Bloecher; disputed)
+    start: '1950-06-17'
+    what: Date given for the sighting in the sworn statement, as summarised in a researcher account.
+    records:
+      - rpt-1952-07-hasselbach-linke
+    sources:
+      - ref: doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+        strength: secondary_only
+  - when: 20 Apr 1951
+    start: '1951-04-20'
+    what: Linke is said to have reached West Berlin from the Soviet zone.
+    records:
+      - person:oskar-linke
+    sources:
+      - ref: doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+        strength: secondary_only
+  - when: 1 Jul 1952
+    start: '1952-07-01'
+    what: Date given for a sworn statement before a notary.
+    records:
+      - rpt-1952-07-hasselbach-linke
+    sources:
+      - ref: doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+        strength: secondary_only
+  - when: 6 Jul 1952
+    start: '1952-07-06'
+    what: Sunday Graphic (London) runs the first major press account, per MUFON.
+    records: []
+    sources:
+      - ref: doc-sundaygraphic-1952-07-06-terry-flying-saucers-east-germany
+        strength: secondary_only
+  - when: 7 Jul 1952
+    start: '1952-07-07'
+    what: Le Figaro (Paris), p. 7, carries an item listed as the Linke close encounter.
+    records: []
+    sources:
+      - ref: doc-lefigaro-1952-07-07-linke-account
+        strength: secondary_only
+  - when: 9 Jul 1952
+    start: '1952-07-09'
+    what: I Kathimerini (Athens) prints the account under a Berlin dateline.
+    records:
+      - rpt-1952-07-hasselbach-linke
+    sources:
+      - ref: doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+        strength: verified_ocr_or_transcription
+  - when: Jul-Aug 1952
+    start: '1952-08-15'
+    what: Nacht-Depesche (West Berlin) prints the account with a drawing; dated early July or 15 August in different summaries.
+    records: []
+    sources:
+      - ref: doc-nacht-depesche-1952-linke-account
+        strength: secondary_only
+  - when: 22-23 Aug 1952
+    start: '1952-08-22'
+    what: The CIA distributes its translation of the Greek article.
+    records: []
+    sources:
+      - ref: doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+        strength: verified_ocr_or_transcription
+  - when: 1953-1966
+    start: '1953'
+    what: The account appears in books (Leslie 1953, Wilkins 1954, F. Edwards 1966); only the book records are listed here,
+      none was read.
+    records: []
+    sources:
+      - ref: doc-leslie-adamski-1953-flying-saucers-have-landed
+        strength: secondary_only
+      - ref: doc-wilkins-1954-flying-saucers-on-the-attack
+        strength: secondary_only
+      - ref: doc-edwards-1966-flying-saucers-serious-business
+        strength: secondary_only
+  - when: 16 Nov 1978
+    start: '1978-11-16'
+    what: The CIA translation is released under a records request.
+    records: []
+    sources:
+      - ref: doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+        strength: verified_ocr_or_transcription
+  - when: Nov 1980
+    start: 1980-11
+    what: Bloecher publishes his investigation in the MUFON UFO Journal.
+    records: []
+    sources:
+      - ref: doc-mufon-1980-11-bloecher-linke-investigation
+        strength: secondary_only
+  - when: 10 Oct 1985
+    start: '1985-10-10'
+    what: CENAP Report 116 reviews the case and reports the daughter declines to say more.
+    records: []
+    sources:
+      - ref: doc-cenap-1985-10-10-report-116-linke
+        strength: secondary_only
+  - when: Nov-Dec 1992
+    start: 1992-11
+    what: Liljegren mentions Linke in a postscript on Spitsbergen as turning up weeks after that story.
+    records: []
+    sources:
+      - ref: doc-iur-1992-11-braenne-spitsbergen-legend
+        strength: verified_ocr_or_transcription
+  - when: 25 Oct 2014
+    start: '2014-10-25'
+    what: A blog compiles the earlier accounts.
+    records: []
+    sources:
+      - ref: doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+        strength: verified_ocr_or_transcription
+  - when: 25 Dec 2016
+    start: '2016-12-25'
+    what: Randle reports Blue Book holds an index line only (March 1952 list).
+    records:
+      - bluebook-1952-03-hasselbach-saxonia
+    sources:
+      - ref: doc-randle-2016-12-25-oskar-linke-update
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-linke-date
+    record: rpt-1952-07-hasselbach-linke
+    field: observed.start
+    status: open
+    description: Sources give different dates for the sighting; the earliest press text gives none.
+    candidates:
+      - value: 17 June 1950 (sworn statement per MUFON)
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+      - value: 17 July 1950 (blog caption)
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+      - value: 9 July 1952 (as Randle reports Hynek; the date of the Greek article)
+        refs:
+          - doc-randle-2016-12-25-oskar-linke-update
+          - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - value: spring 1952
+        refs:
+          - doc-iur-1992-11-braenne-spitsbergen-legend
+      - value: March 1952 (Blue Book index)
+        refs:
+          - bluebook-1952-03-hasselbach-saxonia
+    next_step: Read the MUFON article and the original 1952 papers.
+  - id: cf-linke-age
+    record: rpt-1952-07-hasselbach-linke
+    field: witnesses
+    status: open
+    description: The daughter is given different ages.
+    candidates:
+      - value: '11'
+        refs:
+          - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+      - value: '13'
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+      - value: 14 (a caption)
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+    next_step: Read the MUFON article and the Nacht-Depesche.
+  - id: cf-linke-direction
+    record: rpt-1952-07-hasselbach-linke
+    field: features.motion
+    status: open
+    description: Where the object went.
+    candidates:
+      - value: toward Stockheim
+        refs:
+          - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - value: toward Hildburghausen (Nacht-Depesche, via a blog)
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+    next_step: Find the Nacht-Depesche text.
+  - id: cf-linke-size
+    record: rpt-1952-07-hasselbach-linke
+    field: features.size
+    status: open
+    description: Size of the object.
+    candidates:
+      - value: 13-15 m across
+        refs:
+          - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - value: about 15 m by 2.5 m high
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+      - value: 40-50 ft by 8 ft
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+    next_step: Find the MUFON and Nacht-Depesche texts.
+  - id: cf-linke-witnesses
+    record: rpt-1952-07-hasselbach-linke
+    field: witnesses
+    status: open
+    description: Who else is said to have been a witness.
+    candidates:
+      - value: a shepherd (Nacht-Depesche, via a blog)
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+      - value: a local man and a sawmill watchman (MUFON, via a blog)
+        refs:
+          - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+    next_step: Find the MUFON text.
+  - id: cf-linke-cia-report
+    record: rpt-1952-07-hasselbach-linke
+    field: source_ref
+    status: open
+    description: Accounts say the report 'went to the CIA' or was a CIA report listed as unidentified; the CIA holds a translation
+      of a Greek paper, and Blue Book an index line.
+    candidates:
+      - value: went to the CIA (Liljegren)
+        refs:
+          - doc-iur-1992-11-braenne-spitsbergen-legend
+      - value: a CIA report, Blue Book unidentified (as Randle reports Hynek)
+        refs:
+          - doc-randle-2016-12-25-oskar-linke-update
+      - value: a translated Greek article; an index line, not a case
+        refs:
+          - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+          - bluebook-1952-03-hasselbach-saxonia
+    next_step: Find the Hynek page and any Blue Book file.
+  - id: cf-linke-background
+    record: rpt-1952-07-hasselbach-linke
+    field: people
+    status: open
+    description: Descriptions of the narrator.
+    candidates:
+      - value: former mayor of Gleimershausen
+        refs:
+          - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - value: former Wehrmacht major
+        refs:
+          - doc-noufors-ufo-with-occupants-former-mayor-hasselbach
+    next_step: Read the NOUFORS page and the 1952 press.
+  - id: cf-linke-cia-copies
+    record: rpt-1952-07-hasselbach-linke
+    field: source_ref
+    status: open
+    description: Transcriptions of the CIA translation differ.
+    candidates:
+      - value: number 00-W-23682, age 48, distributed 22 Aug 1952
+        refs:
+          - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - value: number 00-V-23682, age 46, distributed 23 Aug 1952
+        refs:
+          - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+    next_step: Open the scan.
+open_questions:
+  - id: oq-linke-date
+    question: When did the sighting happen (1950 or 1952), and why does Blue Book list it under March 1952?
+  - id: oq-linke-originals
+    question: What do the original Kathimerini, Nacht-Depesche, Sunday Graphic and Le Figaro texts say?
+  - id: oq-linke-german-press
+    question: Is there earlier German-language press, or the sworn statement itself, and where is it held?
+  - id: oq-linke-hynek
+    question: Which Hynek book and page is quoted, and what does it say?
+  - id: oq-linke-daughter
+    question: What has the daughter said later, and when?
+  - id: oq-linke-gross
+    question: Does the Gross passage cited as p. 32 onward in the stub concern this account?
+claims_ledger:
+  - claim: Two figures and a disc were seen near Hasselbach by the narrator and his daughter.
+    independent_sources: one narrator; the girl is said to have called out
+    refs:
+      - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+    status_as_written: Reported in a Greek paper and a CIA translation; the CIA text adds no finding
+  - claim: West Berlin intelligence officers were checking the sworn statement.
+    independent_sources: '1'
+    refs:
+      - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+    status_as_written: Stated in the translation; no result known
+  - claim: The report went to the CIA / was a CIA report listed as unidentified.
+    independent_sources: later retellings
+    refs:
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-randle-2016-12-25-oskar-linke-update
+    status_as_written: Liljegren and, as Randle reports, Hynek; Randle finds an index line only
+  - claim: The case belongs among the unexplained reports.
+    independent_sources: 1 (Bloecher, via a blog)
+    refs:
+      - doc-mufon-1980-11-bloecher-linke-investigation
+    status_as_written: Quoted in a 2014 blog
+narrative_drift:
+  - topic: Date of the sighting
+    earliest: The July 1952 Greek text gives no date for the sighting.
+    later: 1950 (MUFON 1980), spring 1952 (Liljegren 1992), March 1952 (Blue Book index).
+    refs:
+      - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-randle-2016-12-25-oskar-linke-update
+  - topic: The daughter's age
+    earliest: 11 in the CIA translation (July 1952).
+    later: 13 in the Nacht-Depesche and 14 in a blog caption.
+    refs:
+      - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - doc-shardsofmagonia-2014-10-25-former-mayor-close-encounter
+  - topic: Official standing
+    earliest: A CIA translation of a foreign article, unevaluated.
+    later: '''Went to the CIA'' (1992); a CIA report listed as unidentified (as Randle reports Hynek).'
+    refs:
+      - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-randle-2016-12-25-oskar-linke-update
+  - topic: The narrator
+    earliest: Former mayor (1952).
+    later: Former Wehrmacht major (NOUFORS page).
+    refs:
+      - doc-cia-1952-08-22-kathimerini-flying-saucers-east-germany
+      - doc-noufors-ufo-with-occupants-former-mayor-hasselbach
