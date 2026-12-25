@@ -15,14 +15,14 @@ The best-known radar-visual case of the 1952 wave: on the nights of 19-20 and 26
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 40 | 15 verified, 11 verified_ocr, 8 located, 3 secondary_only, 3 sought |
+| Documents | 42 | 17 verified, 11 verified_ocr, 8 located, 3 secondary_only, 3 sought |
 | People | 24 | 21 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 16 | 16 open |
 | Open questions | 9 |  |
-| Timeline entries | 43 |  |
+| Timeline entries | 46 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -52,6 +52,7 @@ Named: officials and aircrew in their role, as the sources name them: CAA contro
 ## 4. Documents and how they were read
 
 - **Read on the image:** CAA Technical Development Report No. 180 (`doc-caa-1953-05-tdr-180-unidentified-targets`: summary, Table I, conclusions); Ritchey's INS column (`doc-palladium-item-1952-07-29-ritchey-radar-spotted-12`); the AP story in the Boston Evening Globe of 28 July (`doc-boston-globe-1952-07-28-jets-hunt-saucers`, partly blurred); McDonald's Case 38 in the printed 1968 symposium (`doc-hssa-1968-07-29-symposium`, p. 71).
+- **Newspaper pages read on the image (added later):** the AP story in the Columbia (Mo.) Daily Tribune of 28 July, p. 7 (`doc-columbia-daily-tribune-1952-07-28-p7-ap-capitol-radar-washington`; it gives the Air Force start time as 8:08 p.m. EST, which equals Ritchey's 21:08 EDT) and the Evening Star of 29 July, p. A-3 (`doc-evening-star-1952-07-29-p-a3-unidentified-objects-again-radar-airport`; a third, fainter run of blips on 29 July from 2:30 to 6 a.m., pilot reports for the Saturday night, and the account of the jets leaving New Castle late).
 - **Read from OCR text** (`verified_ocr`): the Evening Star of 20 and 22 July (Library of Congress text; page images not opened); the press-conference minutes and the 30 July Star, already in the archive.
 - **Read from web texts:** Ruppelt's chapter 12; the Condon Report's Section III ch. 5 (Thayer) and Appendix L (Crow); McDonald 1969; NICAP; the 2001 Washington City Paper and 2002 Washington Post retrospectives.
 - **Compiler, read in part (OCR text):** Loren Gross's two 1952 volumes (pp. 69-84 and 21-31), which quote Blue Book items (a CAA Washington Center report, Andrews statements, a Tenth Air Force interview with Pierman) not seen here; Keyhoe's True article of December 1952 (read later in full from a web transcription).

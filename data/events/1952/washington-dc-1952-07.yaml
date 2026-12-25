@@ -97,6 +97,8 @@ members:
     - doc-keyhoe-1952-12-true-what-radar-tells-us
     - doc-dod-1952-07-29-samford-press-conference-minutes
     - doc-evening-star-1952-07-30-pentagon-says-saucers
+    - doc-columbia-daily-tribune-1952-07-28-p7-ap-capitol-radar-washington
+    - doc-evening-star-1952-07-29-p-a3-unidentified-objects-again-radar-airport
     - doc-afoin-1952-08-01-public-release-sensitive-subject
     - doc-pursue-59-64634-711-5612-7-2852
     - doc-pursue-cia-uap-d027
@@ -424,6 +426,14 @@ timeline:
     sources:
       - ref: doc-boston-globe-1952-07-28-jets-hunt-saucers
         strength: verified_primary
+  - when: 28 Jul (as printed in the Columbia Daily Tribune)
+    start: '1952-07-28'
+    what: 'AP, as printed in a Missouri daily: the Air Force puts the start at 8:08 p.m. (EST) Saturday, about 10 miles east
+      of Mount Vernon; jets reach the scope about 10:25 p.m., two leave at 12:40 a.m. and two others stay to 1:20 a.m.;
+      the pilot''s speed estimate of over 600 mph is set against 38 to 90 mph at Andrews.'
+    sources:
+      - ref: doc-columbia-daily-tribune-1952-07-28-p7-ap-capitol-radar-washington
+        strength: verified_primary
   - when: 28 Jul
     start: '1952-07-28'
     what: Samford tells the State Department the subject is still an enigma.
@@ -432,11 +442,28 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: 29 Jul
     start: '1952-07-29'
+    what: 'Evening Star: the jets for the weekend night left New Castle nearly two hours after the first sighting because the
+      reports went to a flight centre at Middletown, Pa., not the Pentagon command post; an Air Force statement says only
+      a small per cent of reports from reliable sources stay unexplained and the rest could be misinterpretations, "a mild
+      form of hysteria" or weather.'
+    sources:
+      - ref: doc-evening-star-1952-07-29-p-a3-unidentified-objects-again-radar-airport
+        strength: verified_primary
+  - when: 29 Jul
+    start: '1952-07-29'
     what: INS prints Ritchey's account of the second night ('Radar Spotted 12 Objects').
     records:
       - ana-ritchey-1952-no-conventional-match
     sources:
       - ref: doc-palladium-item-1952-07-29-ritchey-radar-spotted-12
+        strength: verified_primary
+  - when: 29 Jul, 02:30-06:00
+    start: 1952-07-29T02:30-04:00
+    what: 'A third, fainter run of one to 12 radar blips over the Herndon and Andrews area, reported by the CAA the same
+      day; an Eastern Air Lines pilot sent to look about 3 a.m. sees nothing unusual, the CAA does not alert the Air Force,
+      and no jets are sent (Evening Star, 29 July). Time zone not stated; recorded as local daylight time.'
+    sources:
+      - ref: doc-evening-star-1952-07-29-p-a3-unidentified-objects-again-radar-airport
         strength: verified_primary
   - when: 29 Jul, morning
     start: 1952-07-29T10:00-04:00
@@ -576,6 +603,10 @@ conflicts:
       - value: 21:00 Eastern Standard Time, four to 12 (Air Force via AP)
         refs:
           - doc-boston-globe-1952-07-28-jets-hunt-saucers
+      - value: 8:08 p.m. (EST), four to 12, about 10 miles east of Mount Vernon (Air Force via AP, Columbia Daily Tribune
+          28 Jul; equals 21:08 EDT, and the Boston Globe copy is blurred at this line)
+        refs:
+          - doc-columbia-daily-tribune-1952-07-28-p7-ap-capitol-radar-washington
       - value: 21:08 EDT, 12 from the north-west (Ritchey, INS; repeated by NICAP)
         refs:
           - doc-palladium-item-1952-07-29-ritchey-radar-spotted-12
@@ -609,6 +640,11 @@ conflicts:
       - value: 26-27 July was the first time jets were sent (AP, 28 Jul)
         refs:
           - doc-boston-globe-1952-07-28-jets-hunt-saucers
+          - doc-columbia-daily-tribune-1952-07-28-p7-ap-capitol-radar-washington
+      - value: the CAA alerted the Air Force "last Saturday night" and jets were sent that night; none the week before
+          (Evening Star, 29 Jul, which also says the second-night jets left New Castle nearly two hours after the first sighting)
+        refs:
+          - doc-evening-star-1952-07-29-p-a3-unidentified-objects-again-radar-airport
     next_step: 'Lean: the 1952 statements may mean no intercept was ordered rather than no aircraft came. Next: Blue
       Book items, the Andrews tower log and the New Castle squadron records.'
   - id: cf-wdc52-pierman-time
