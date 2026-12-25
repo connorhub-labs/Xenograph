@@ -3,7 +3,52 @@
 This is a collection (`col-australia-naa-ufo-files`): the Australian Commonwealth government's files on "flying saucers", unidentified flying objects and "unusual aerial sightings" (UAS) held by the National Archives of Australia (NAA), with a few held elsewhere, read here from the public copies on UFOScans.com (also mirrored by The Black Vault). Being in the collection is not a finding about a file. Remarks by officials in the files, such as an investigator's "could have been a falling star", are kept as attributed analyses, never as the record's verdict. Narrative: [australia-naa-ufo-files-narrative.md](australia-naa-ufo-files-narrative.md). Ingest method: source datasheet `australia-naa` (`data/sources/australia-naa.yaml`).
 
 <!-- xenograph:counts col-australia-naa-ufo-files -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Releases | 3 | 199 files in the publisher's counts |
+| Documents | 175 | 107 located, 48 verified, 15 verified_ocr, 3 secondary_only, 2 sought |
+| Events | 15 |  |
+| Analyses | 0 | 0 different authors |
+| Conflicts | 2 | 2 open |
+| Open questions | 3 |  |
+| Timeline entries | 15 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
+
+<!-- xenograph:releases col-australia-naa-ufo-files -->
+### NAA-RS: Digitised items on NAA RecordSearch
+
+The originals are NAA items; many were digitised at researchers' request (Basterfield and Paul Dean paid for most A9755 files in 2012-2016). RecordSearch refused automated access on 2026-12-25, so which items it shows was not checked here.
+
+- **Records listed (files and documents about the release):** 1 (1 verified)
+- **Events with files in this release (1):** `evt-cloverdale-kalamunda-radar-1969-05-23`
+
+### BV-2020: Isaac Koi's searchable PDFs, folder on The Black Vault, 2020-05-31 (80 files in the publisher's count)
+
+80 PDFs plus the index, dated 31 May 2020 (two added 8 July 2021); same file names as on UFOScans, with a Black Vault cover page added.
+
+- **Records listed (files and documents about the release):** 2 (2 verified)
+
+### UFOSCANS-2026: UFOScans.com "Australian UFO Files", 2026-12-25 (119 files in the publisher's count)
+
+202 item pages (most files appear twice, as an underscore-named PDF and a "File ..." PDF) for 119 distinct files and 15,022 PDF pages; the date is when it was surveyed, the site index is dated 10 April 2026. This is the copy the batches read; page numbers in reports are its PDF pages.
+
+- The head-office file 580/1/1 runs in 35 parts from 1953 to 1974 (7,147 pages); a minute of 7 May 1982 reclassified all its folios UNCLASSIFIED (Part 1, PDF p. 3). (`doc-naa-a703-580-1-1-pt1`)
+- The 1983 Amberley base file holds the Orderly Officer report forms used for telephone reports, and a monthly count of investigations sent to Operational Command in August 1983. (`doc-naa-a9755-15`)
+
+- **Records listed (files and documents about the release):** 120 (107 located, 8 verified, 3 verified_ocr, 2 secondary_only)
+- **Events with files in this release (12):** `evt-nowra-australia-1954-09`, `evt-boianai-new-guinea-1959-06-26`, `evt-willow-grove-victoria-1963-02-15`, `evt-vaucluse-beach-1965-07-19`, `evt-mount-mackay-1965-11-29`, `evt-machans-beach-1966-01-13`, `evt-tully-reed-nest-1966`, `evt-westall-victoria-1966`, `evt-bungawalbyn-flattened-crop-1969`, `evt-nsw-north-coast-nests-1969`, `evt-roleystone-photograph-1969-07-05`, `evt-valentich-bass-strait-1978-10-21`
+
+### Further releases
+
+Status: unknown (checked 2026-12-25). Researchers have asked the NAA and Defence to open and digitise further files (Basterfield); whether UFOScans or The Black Vault will add more is not known.
+
+- **How a new release is caught:** Check the UFOScans category and The Black Vault folder for new files, and RecordSearch by hand, a few times a year.
+- **Sources:** `doc-basterfield-undated-unusual-aerial-sightings`
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
+<!-- /xenograph:releases -->
 
 ## 1. What is in it
 
@@ -57,7 +102,7 @@ Files that already had a record in the archive before this collection (they belo
 | `doc-naa-a705-159-2-304` | A705, 159/2/304 | 3332403 | 1953 | 7 | Brief for a 1953 parliamentary question | none | https://www.ufoscans.com/a705-159-2-304-3332403/ |
 | `doc-naa-a9755-1` | A9755, 1 | 3532667 | 1984-1986 | 149 | Policy papers and a copy of the 1984 Project Hessdalen (Norway) technical report sent to the RAAF | under 5% (estimate) | https://www.ufoscans.com/file-a9755-1-3532667/ |
 | `doc-naa-a9755-2` | A9755, 2 | 3533398 | 1967-1983 | 30 | Arrangements for satellite and balloon predictions used to check reports | under 10% (estimate) | https://www.ufoscans.com/a9755-2-3533398/ |
-| `doc-naa-a9755-4` | A9755, 4 | 3533427 | 1978-1989 | 237 | Base-level file of sighting reports (includes October 1978) | about 80% (estimate) | https://www.ufoscans.com/a9755-4-3533427/ |
+| `doc-naa-a9755-4-raaf-sighting-reports` | A9755, 4 | 3533427 | 1978-1989 | 237 | Base-level file of sighting reports (includes October 1978) | about 80% (estimate) | https://www.ufoscans.com/a9755-4-3533427/ |
 | `doc-naa-a9755-6` | A9755, 6 | 3533436 | 1984-1986 | 40 | Base-level file: minute papers and sighting reports | about 80% (estimate) | https://www.ufoscans.com/a9755-6-3533436/ |
 | `doc-naa-a9755-7` | A9755, 7 | 3533439 | 1990-1994 | 31 | Base-level file: sighting reports and replies | about 80% (estimate) | https://www.ufoscans.com/file-a9755-7-3533439/ |
 | `doc-naa-a9755-8` | A9755, 8 | 3533443 | 1983 | 99 | Investigation of radar contacts near Sydney, June-July 1983 (one case) | one case | https://www.ufoscans.com/a9755-8-3533443/ |
@@ -133,4 +178,31 @@ Files that already had a record in the archive before this collection (they belo
 | `doc-naa-b638-m116-783-1047-part2` | B638, M116/783/1047 Part 2 | 10499636 | 1978-1988 | 140 | Accident investigation file (one event) | one event | https://www.ufoscans.com/file-b638-m116-783-1047-part-2-10499636/ |
 | `doc-awm-awm288-r723-1-1` | AWM288, R723/1/1 | - | 1966 | 2 | One 1966 memo on an enquiry (held by the Australian War Memorial, not the NAA) | one case | https://www.ufoscans.com/file-awm288-r723-1-1-1/ |
 
-In all: 119 files and 15,022 PDF pages on UFOScans. The core is the Department of Air head-office file 580/1/1 (series A703, 35 parts, 1953-1974, 7,147 pages), its policy file 554/1/30 (3 parts), and the RAAF base-level files closed in 1994 and lodged as series A9755.
+In all: 119 files and 15,022 PDF pages on UFOScans. The core is the Department of Air head-office file 580/1/1 (series A703, 35 parts, 1953-1974, 7,147 pages), its policy file 554/1/30 (3 parts), and the RAAF base-level files closed in 1994 and lodged as series A9755. A few files are named after UFOs but are about something else (the June 1953 air defence exercise "Operation Flying Saucer", an annular-wing design study, a 1974 press photograph); they are listed so the set is complete, but are not worth reading in batches. Counts from other sources differ (`cf-australia-files-count`): Basterfield's searches of 2003-2008 found records of 151 files, and Koi's index lists 108 digitised files and 14,157 pages.
+
+## 2. Events in the archive that draw on these files
+
+| Event | Papers in the files |
+|---|---|
+| `evt-nowra-australia-1954-09` | Navy files MP926/1 3079/101/1 (`doc-naa-mp926-1-3079-101-1-goulburn-saucers`) and SP338/3 13/4/10 (`doc-naa-sp338-3-13-4-10-unidentified-objects`) |
+| `evt-boianai-new-guinea-1959-06-26` | A703 554/1/30 Part 1 (`doc-naa-a703-554-1-30-pt1`; Gill's report, the RAAF interview and the Department's letters), A452 1969/4393 (`doc-naa-a452-1969-4393`) and MT1131/1 A31/1/133 |
+| `evt-willow-grove-victoria-1963-02-15` | A703 580/1/1 Part 4, pp. 373-390 as cited by Basterfield (`doc-naa-a703-580-1-1-pt4`, not yet read on the copy) |
+| `evt-vaucluse-beach-1965-07-19`, `evt-mount-mackay-1965-11-29`, `evt-tully-reed-nest-1966` | A703 580/1/1 Part 5 (`doc-naa-a703-580-1-1-pt5`) and the Townsville file J63 5/40/AIR Part 1 (`doc-naa-j63-5-40-air-pt1`) |
+| `evt-machans-beach-1966-01-13` | J63 5/40/AIR Part 1 |
+| `evt-westall-victoria-1966` | A703 554/1/30 Part 1 and the April 1966 RAAF files sought (`doc-naa-raaf-ufo-files-april-1966`) |
+| `evt-bungawalbyn-flattened-crop-1969`, `evt-nsw-north-coast-nests-1969` | A703 580/1/1 Part 11 (`doc-naa-a703-580-1-1-pt11`) |
+| `evt-cloverdale-kalamunda-radar-1969-05-23` | A703 580/1/1 Part 11 (record `doc-naa-a703-580-1-1-part-11-sought`, a second record of the same file) |
+| `evt-sydney-golf-course-mark-1969`, `evt-east-lakes-golf-course-marks-1969`, `evt-roleystone-photograph-1969-07-05` | A703 580/1/1 Part 12 (`doc-naa-a703-580-1-1-pt12`) |
+| `evt-valentich-bass-strait-1978-10-21` | A4703 1978/1205, B1497 V116/783/1047, B638 M116/783/1047 Parts 1-2 and A9755 4 |
+
+Two of these files have two records each (A703 580/1/1 Part 11: `doc-naa-a703-580-1-1-pt11` and `doc-naa-a703-580-1-1-part-11-sought`), and several event documents (A703 580/1/1 Parts 4 and 12, A9755 4) are marked secondary-only or located; they were left as they are because they belong to those events.
+
+## 3. Reading method
+
+Batches of about 50 PDF pages of one file are read on the page images; the OCR text layer of the copies is a guide only, since it fails on handwriting, teletypes and faded carbon copies. One light report is made per distinct sighting; a covering letter, the report form, a provost or police report, a telex and the reply about the same sighting make one report citing all their pages. Each report's ID carries the ISO date, a place slug, the file's NAA barcode and the first PDF page of its papers (`australia-1958-03-25-oatley-b645649-p007`), with a letter added when two sightings would get the same ID; files without a barcode use a file key instead (`ka9755-3`). Names, addresses and telephone numbers of private people are never copied; minors are never named. Official remarks and identifications become attributed analyses (`ana-australia-...`). Page numbers are those of the UFOScans PDFs; the Black Vault copies are one page higher. The source datasheet `australia-naa` summarises the method.
+
+The trial read A703 580/1/1 Part 1, PDF pp. 1-44 (November 1957 to September 1958; 10 sightings) and A9755 15, PDF pp. 1-35 (July to December 1983; 11 sightings).
+
+## 4. Source mix
+
+Official: the files themselves and an NAA article (`doc-naa-2018-02-28-flying-saucers-fact-or-fiction`). UFO-research side: Keith Basterfield's survey of the government's records (`doc-basterfield-undated-unusual-aerial-sightings`), Isaac Koi's index (`doc-koi-2020-naa-ufo-file-index`) and the copies on UFOScans and The Black Vault; Bill Chalker's book *The OZ Files* (1996) is held as a pointer (`doc-chalker-1996-oz-files-sea-fury`) and his 1982-1983 study of the files is in A9755 22, not yet read. Press: none yet (the files hold press cuttings). Skeptic and academic: none recorded yet. The press, skeptic and academic sides are missing.
