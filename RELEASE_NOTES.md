@@ -1,10 +1,12 @@
-# v0.207.0
+# v0.208.0
 
-4 build branches merged. New write-ups: 1.
+4 build branches merged. No new worked events.
 
-- **`e-media-n19`.** Record files: 17 added, 0 changed. Commits: Media batch n19: 17 Blue Book record cards for 1960-1962 events.
-- **`e-media-n20`.** Record files: 20 added, 0 changed. Commits: Media batch n20: Blue Book record cards for 19 events, link for the Minot email file.
-- **`npfoldc34`.** New write-up: Columbia, Mississippi, civil defense radar, October 1973 (`evt-columbia-mississippi-radar-1973-10`): 1 report, 8 documents, 1 person, 0 analyses, 0 conflicts (0 open), 4 open questions. Record files: 7 added, 9 changed. Commits: Fold in four newspaper pages: Columbia MS radar, Auburn AL, Tennessee/Kentucky wave, Petrozavodsk.
-- **`e-media-n21`.** Record files: 22 added, 0 changed. Commits: Add 21 pictures for media batch n21 (Blue Book case-file pages).
+- **`e-media-n22`.** Record files: 18 added, 0 changed. Commits: Add Blue Book record cards and photographs for media batch n22 (17 events).
+- **`e-media-n24`.** Record files: 16 added, 0 changed. Commits: Media batch n24: FAA SkyWatch and Navy hazard report pages, AARO hearing slide, hearing and PA meeting links.
+- **`npfoldc35`.** Record files: 14 added, 11 changed. Commits: Fold in newspaper pages: Portage, Gulfport, Pirassununga, Pine, Waldport/The Two; four stubs.
+- **`e-media-n23`.** Record files: 19 added, 0 changed. Commits: Media batch n23: Blue Book record cards for 18 events and the NARA Galesburg-Moline film.
+
+Fold-in citation check (taken from the merged changes): `npfoldc35`: all 10 added or changed document records are cited by at least one other record under `data/`.
 
 These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
