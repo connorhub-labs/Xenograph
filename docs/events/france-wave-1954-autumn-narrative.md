@@ -18,7 +18,7 @@ Press reaction, as quoted by Gross (`ana-french-press-1954-quarouble-hallucinati
 
 Gross's catalogue and Michel's alignments name Bayonne to Vichy on 24 September, Challes-les-Eaux on 26 September (cited by Vallée, p. 248, via Gross; `doc-vallee-1966-challenge-to-science`), Bourg on 2 October, Saint-Savinien and Chalette on 7 October, and cases at Bourg-en-Bresse, Isles-sur-Suippe, Calais, Paris, Toulouse and Fontaine-de-Vaucluse in October. Their pages were not opened, so no detail is given here.
 
-France-Soir of 17 October (`doc-francesoir-1954-10-17-dossier`) reviewed earlier saucer reports and placed the Marignane customs-officer report on 26-27 October 1952. A widely cited date of 27 September 1954 is, per Gross, wrong (`cf-france54-marignane-date`). The case is therefore not counted in the wave and has its own stub, `evt-marignane-customs-france-1952-10`.
+France-Soir of 17 October (`doc-francesoir-1954-10-17-dossier`) reviewed earlier saucer reports and placed the Marignane customs-officer report on 26-27 October 1952. A widely cited date of 27 September 1954 is, per Gross, wrong (`cf-france54-marignane-date`). The case is therefore not counted in the wave and has its own record, `evt-marignane-customs-france-1952-10` ([account](marignane-customs-france-1952-10-narrative.md)).
 
 ## 4. The straight-line argument
 
