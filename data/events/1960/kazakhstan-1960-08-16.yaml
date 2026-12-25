@@ -1,24 +1,297 @@
 id: evt-kazakhstan-1960-08-16
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Luminous body over a geophysical camp, Kazakhstan, 16 August 1960'
+title: Luminous body over a geophysical camp, Kazakhstan, 16 August 1960
 category: uap
 period:
-  start:
-    as_written: 'Aug. 16, 1960, about 11 p.m. local time'
-    value: '1960-08-16'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-theregister-1968-03-04-russian-scientist-credence
-    pages: 'D1'
-    verification: verified
-description: 'Feliks Zigel reports that eight scientific workers of a Leningrad geophysical expedition watched a bright lens-shaped body cross the sky behind mountains, its visible diameter one and a half times the Moon''s. Not compiled yet.'
+  start: '1960-08-16'
+  end: '1960-08-16'
+description: Eight members of a Leningrad geophysical expedition reportedly watched a lens-shaped luminous body, about 1.5
+  times the Moon's diameter, pass north to south behind mountains at about 11 p.m. on 16 August 1960. Zigel published it in
+  1968; no 1960 document has been found, and later retellings differ on the count, colour, movement and place.
 referenced_by:
   - doc-theregister-1968-03-04-russian-scientist-credence
   - doc-zigel-1968-02-soviet-life-ufos
-members: {}
+members:
+  reports:
+    - rpt-1960-08-16-kazakhstan-geophysical-camp
+  documents:
+    - doc-zigel-1968-02-soviet-life-ufos
+    - doc-theregister-1968-03-04-russian-scientist-credence
+    - doc-skylook-1968-02-zigel-reprint
+    - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+    - doc-sochevanov-2013-07-09-dobrye-dela
+    - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+  people:
+    - person:feliks-zigel
+    - person:n-n-sochevanov
+    - group:kazakhstan-1960-camp-observers
+    - person:donald-menzel
+  analyses:
+    - ana-zigel-1968-kazakhstan-camp-unexplained
 record_meta:
   created: '2026-12-11'
   created_by: xenograph (claude)
+  updated: '2026-12-25'
+region: Geophysical camp, Kazakh SSR (near Koktal)
+write_up: docs/events/kazakhstan-1960-08-16.md
+case_types:
+  - lights
+duration:
+  as_written: a few seconds before the first disappearance; 10-15 seconds after reappearing (Russian collection)
+  source: rpt-1960-08-16-kazakhstan-geophysical-camp
+witnesses_summary:
+  - role: scientist
+    count: 8
+    note: Members of a geophysical expedition; the count differs between sources.
+    source: rpt-1960-08-16-kazakhstan-geophysical-camp
+objects_summary:
+  text: A lens-shaped luminous body, brighter in the centre, about 1.5 Moon diameters across, crossing a mountain slope north
+    to south, passing behind a ridge and moving southeast.
+  source: rpt-1960-08-16-kazakhstan-geophysical-camp
+explanation_families:
+  - id: not_identified
+    label: Presented by Zigel as unidentified
+timeline:
+  - when: 16 August 1960, about 11 p.m.
+    start: 1960-08-16T23:00
+    what: The observation at the camp.
+    sources:
+      - ref: doc-zigel-1968-02-soviet-life-ufos
+        strength: secondary_only
+    records:
+      - rpt-1960-08-16-kazakhstan-geophysical-camp
+  - when: February 1968
+    start: 1968-02
+    what: Zigel's Soviet Life article gives the account as the first of four.
+    sources:
+      - ref: doc-zigel-1968-02-soviet-life-ufos
+        strength: verified_primary
+    records:
+      - ana-zigel-1968-kazakhstan-camp-unexplained
+  - when: February 1968
+    start: 1968-02
+    what: His Russian-language collection gives it as report no. 4 with named observers and more detail.
+    sources:
+      - ref: doc-zigel-1968-nablyudeniya-nlo-v-sssr
+        strength: located
+  - when: February-March 1968
+    start: 1968-02
+    what: MUFON Skylook reprints the article.
+    sources:
+      - ref: doc-skylook-1968-02-zigel-reprint
+        strength: verified_ocr_or_transcription
+  - when: 4 March 1968
+    start: '1968-03-04'
+    what: A U.S. newspaper prints a World Book Science Service adaptation.
+    sources:
+      - ref: doc-theregister-1968-03-04-russian-scientist-credence
+        strength: verified_primary
+  - when: 9 July 2013
+    start: '2013-07-09'
+    what: Sochevanov publishes a first-person account with a hover and a different direction.
+    sources:
+      - ref: doc-sochevanov-2013-07-09-dobrye-dela
+        strength: located
+  - when: 6 March 2016
+    start: '2016-03-06'
+    what: A web catalogue lists it as an orange disc twice the Moon's size.
+    sources:
+      - ref: doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+        strength: located
+conflicts:
+  - id: cf-kaz-witness-count
+    record: rpt-1960-08-16-kazakhstan-geophysical-camp
+    field: witnesses.count
+    description: How many observers.
+    status: open
+    candidates:
+      - value: eight scientific workers
+        refs:
+          - doc-zigel-1968-02-soviet-life-ufos
+          - doc-theregister-1968-03-04-russian-scientist-credence
+          - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+      - value: four named plus 3-4 trainees
+        refs:
+          - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - value: five geologists
+        refs:
+          - doc-sochevanov-2013-07-09-dobrye-dela
+    next_step: '"Lean: none; no primary document read. Next: find the observers'' signed act or a 1960 expedition report."'
+  - id: cf-kaz-colour
+    record: rpt-1960-08-16-kazakhstan-geophysical-camp
+    field: features.light
+    description: Colour.
+    status: open
+    candidates:
+      - value: none stated
+        refs:
+          - doc-zigel-1968-02-soviet-life-ufos
+      - value: yellowish and white (two observers)
+        refs:
+          - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - value: yellow
+        refs:
+          - doc-sochevanov-2013-07-09-dobrye-dela
+      - value: orange
+        refs:
+          - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+    next_step: '"Lean: none; no primary document read. Next: find the observers'' signed act or a 1960 expedition report."'
+  - id: cf-kaz-motion
+    record: rpt-1960-08-16-kazakhstan-geophysical-camp
+    field: features.motion
+    description: Movement and duration.
+    status: open
+    candidates:
+      - value: north to south, behind a ridge, then southeast at constant speed; seconds
+        refs:
+          - doc-zigel-1968-02-soviet-life-ufos
+          - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - value: west to east, hover of 2-3 minutes, 90-degree turn, then north to south
+        refs:
+          - doc-sochevanov-2013-07-09-dobrye-dela
+      - value: 12 seconds
+        refs:
+          - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+    next_step: '"Lean: none; no primary document read. Next: find the observers'' signed act or a 1960 expedition report."'
+  - id: cf-kaz-size
+    record: rpt-1960-08-16-kazakhstan-geophysical-camp
+    field: features.size
+    description: Apparent size.
+    status: open
+    candidates:
+      - value: 1.5 x Moon
+        refs:
+          - doc-zigel-1968-02-soviet-life-ufos
+          - doc-theregister-1968-03-04-russian-scientist-credence
+      - value: 1.2-1.5 x Moon
+        refs:
+          - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - value: about the Moon
+        refs:
+          - doc-sochevanov-2013-07-09-dobrye-dela
+      - value: about 2 x Moon
+        refs:
+          - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+    next_step: '"Lean: none; no primary document read. Next: find the observers'' signed act or a 1960 expedition report."'
+  - id: cf-kaz-place
+    record: rpt-1960-08-16-kazakhstan-geophysical-camp
+    field: location
+    description: Where.
+    status: open
+    candidates:
+      - value: near Koktal, about 11 miles
+        refs:
+          - doc-zigel-1968-02-soviet-life-ufos
+      - value: Barakhudzir valley, 18 km north of Koktal
+        refs:
+          - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - value: Kyrgyzstan
+        refs:
+          - doc-sochevanov-2013-07-09-dobrye-dela
+      - value: Koktal, Taraz
+        refs:
+          - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+    next_step: '"Lean: none; no primary document read. Next: find the observers'' signed act or a 1960 expedition report."'
+  - id: cf-kaz-shape
+    record: rpt-1960-08-16-kazakhstan-geophysical-camp
+    field: features.shape
+    description: Form.
+    status: open
+    candidates:
+      - value: lens-shaped
+        refs:
+          - doc-zigel-1968-02-soviet-life-ufos
+          - doc-theregister-1968-03-04-russian-scientist-credence
+      - value: luminous body
+        refs:
+          - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - value: oval
+        refs:
+          - doc-sochevanov-2013-07-09-dobrye-dela
+      - value: disc
+        refs:
+          - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+    next_step: '"Lean: none; no primary document read. Next: find the observers'' signed act or a 1960 expedition report."'
+open_questions:
+  - id: oq-kaz-name
+    question: What is the printed name and degree of the camp chief in the magazine, and the exact miles figure? The copy
+      read is faint.
+    records:
+      - rpt-1960-08-16-kazakhstan-geophysical-camp
+  - id: oq-kaz-17aug
+    question: A Russian web page appears to date a Kazakhstan or Central Asia sighting from Zigel's materials to 17 August
+      1960; is it this case? (not read)
+    records:
+      - rpt-1960-08-16-kazakhstan-geophysical-camp
+  - id: oq-kaz-neighbour
+    question: Zigel's report no. 3 (mid-August 1960, Kuybyshev, a glowing disc) is a different case; why does the catalogue
+      place this one at "Taraz"?
+    records:
+      - rpt-1960-08-16-kazakhstan-geophysical-camp
+  - id: oq-kaz-2013
+    question: Is the 2013 account the same observation? The author says the signed act went to Zigel, but gives a hover and
+      Kyrgyzstan.
+    records:
+      - rpt-1960-08-16-kazakhstan-geophysical-camp
+  - id: oq-kaz-institute
+    question: Which Leningrad institute sent the expedition? None is named in the sources read.
+    records:
+      - rpt-1960-08-16-kazakhstan-geophysical-camp
+  - id: oq-kaz-act
+    question: Where is the original signed act or expedition report?
+    records:
+      - rpt-1960-08-16-kazakhstan-geophysical-camp
+  - id: oq-kaz-menzel
+    question: No analysis of this case by Menzel or other skeptics was found; Zigel's reply to optical readings is general.
+    records:
+      - rpt-1960-08-16-kazakhstan-geophysical-camp
+claims_ledger:
+  - claim: Eight scientific workers saw a lens-shaped body of 1.5 Moon diameters.
+    status_as_written: Zigel, 1968, relaying the camp chief; later versions give other counts.
+    refs:
+      - doc-zigel-1968-02-soviet-life-ufos
+      - doc-theregister-1968-03-04-russian-scientist-credence
+      - doc-skylook-1968-02-zigel-reprint
+  - claim: It kept constant speed and height on an arc before vanishing behind mountains.
+    status_as_written: Zigel, 1968 and Russian collection; the 2013 account describes a hover.
+    refs:
+      - doc-zigel-1968-02-soviet-life-ufos
+      - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - doc-sochevanov-2013-07-09-dobrye-dela
+narrative_drift:
+  - topic: Witnesses
+    earliest: '1968 magazine: eight scientific workers'
+    later: 'Russian collection: four named plus trainees; 2013: five geologists'
+    refs:
+      - doc-zigel-1968-02-soviet-life-ufos
+      - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - doc-sochevanov-2013-07-09-dobrye-dela
+  - topic: Colour
+    earliest: '1968 magazine: none stated'
+    later: Yellowish/white (1968 Russian), yellow (2013), orange (2016)
+    refs:
+      - doc-zigel-1968-02-soviet-life-ufos
+      - doc-zigel-1968-nablyudeniya-nlo-v-sssr
+      - doc-sochevanov-2013-07-09-dobrye-dela
+      - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+  - topic: Movement
+    earliest: '1968: north to south, behind a ridge, then southeast, constant speed'
+    later: '2013: west to east, hover 2-3 minutes, turn; 2016: 12 seconds'
+    refs:
+      - doc-zigel-1968-02-soviet-life-ufos
+      - doc-sochevanov-2013-07-09-dobrye-dela
+      - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+  - topic: Size
+    earliest: '1968: 1.5 times the Moon'
+    later: '2016: twice the Moon'
+    refs:
+      - doc-zigel-1968-02-soviet-life-ufos
+      - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings
+  - topic: Place
+    earliest: '1968: near Koktal'
+    later: '2013: Kyrgyzstan; 2016: "Koktal, Taraz"'
+    refs:
+      - doc-zigel-1968-02-soviet-life-ufos
+      - doc-sochevanov-2013-07-09-dobrye-dela
+      - doc-thinkaboutitdocs-2016-1960-august-ufo-sightings

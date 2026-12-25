@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 92 | 57 | 179 | 464 |
+| [Books](#books) | 1 | 4 | 131 | 93 | 57 | 179 | 465 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 8 | 24 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 70 | 109 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 17 | 4 | 4 | 61 |
-| **All** | 2 | 8 | 173 | 147 | 67 | 261 | **658** |
+| **All** | 2 | 8 | 173 | 148 | 67 | 261 | **659** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -123,6 +123,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *UFOs? Yes! Where the Condon Committee Went Wrong* (`doc-saunders-harkins-1968-ufos-yes`) | David R. Saunders and R. Roger Harkins | 1968 | Pages or parts checked | [University of Colorado UFO study (Condon committee), 1966-1969](events/condon-study-1966-1969.md); [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md); [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); The Colorado (Condon) study was set up to reach a negative conclusion (`clm-condon-study-predetermined`) |  |
 | *UFOs—Identified* (`doc-klass-1968-ufos-identified`) | Philip J. Klass | 1968 | Not located | [Admiralty Bay, Antarctica, 16 March 1961](events/admiralty-bay-antarctica-1961.md); [Exeter, New Hampshire, 3 September 1965](events/exeter-1965.md) |  |
 | *Warnings from Flying Friends (Arthur Shuttlewood)* (`doc-shuttlewood-1968-warnings-from-flying-friends`) | Arthur Shuttlewood | 1968 | Known second-hand | [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md) |  |
+| *Zigel, Наблюдения НЛО в СССР (Observations of UFOs in the USSR), issues 1-3* (`doc-zigel-1968-nablyudeniya-nlo-v-sssr`) | Feliks Zigel | 1968 | Pointer only | Luminous body over a geophysical camp, Kazakhstan, 16 August 1960 (`evt-kazakhstan-1960-08-16`) |  |
 | *Dean Acheson, Present at the Creation (1969), passage on the 6 December 1950 radar report* (`doc-acheson-1969-present-at-the-creation`) | Dean Acheson | 1969 | Known second-hand | [Northeastern U.S. air-defense alert, 6 December 1950](events/air-defense-alert-1950-12-06.md) |  |
 | *Passport to Magonia, pp. 87-89 (the Irwin case)* (`doc-vallee-1969-magonia-irwin-87-89`) | Jacques Vallee | 1969 | Known second-hand | [Cedar City, Utah, 28 February 1959: soldier found unconscious (the Gerry Irwin case)](events/cedar-city-utah-1959-02-28.md) |  |
 | *Scientific Study of Unidentified Flying Objects (Condon Report), Odessa passage* (`doc-condon-1969-scientific-study-of-ufos`) | University of Colorado UFO project (Condon committee) | 1969 | Not located | [Beaver County, Pennsylvania, photographs (8 August 1965)](events/beaver-county-pennsylvania-photograph.md); [Coast Guard cutter Sebago radar contact, Gulf of Mexico](events/coast-guard-sebago-gulf-of-mexico-1957-11-05.md); [Donnybrook, North Dakota: domed disc over a reservoir reported by a Border Patrol employee, 19 August 1966](events/donnybrook-nd-1966.md); [Odessa, Washington, 10 December 1952](events/odessa-washington-1952-12-10.md) |  |
