@@ -1,20 +1,158 @@
-id: evt-mediterranean-sea-undated-d054
-record_type: event
-event_kind: encounter
-record_status: stub
-title: 'Mediterranean Sea, date not given (mission report D054: triangular, metallic UAP)'
-category: uap
+id: "evt-mediterranean-sea-undated-d054"
+record_type: "event"
+event_kind: "encounter"
+record_status: "in_progress"
+write_up: "docs/events/mediterranean-sea-undated-d054.md"
+title: "Mediterranean Sea, date not given (mission report D054: triangular, metallic UAP)"
+category: "uap"
 period:
-  start:
-    status: not_stated
-    note: The catalog gives incident date N/A.
-description: 'A mission report in the 2026 PURSUE release; the catalog says: "triangular and metallic UAP", altitude estimated
-  at 24,989 feet, speed 168 knots (193mph). Place: Mediterranean Sea. A different event from the 25 January 2024 report. Not
-  compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: "2026-05-08"
+  end: "2026-05-08"
+  note: "The incident date is not stated (catalog: N/A). Both dates are the release day, the latest the report could have been made public; the schema needs a date here. This is not the date of the sighting."
+description: "A U.S. military mission report released in PURSUE release 1 (8 May 2026) records that, during a return to base at 1319Z on an undated occasion, an observer (identity redacted) saw one UAP described as triangular and metallic while transiting over 363453N 0255943E, at 24,989 feet MSL and 168 knots. The readable text does not say whether those figures are the UAP's or the plane's. The catalog says all wording is the reporter's subjective interpretation. Sources are thin: the report is seven pages, only the last readable as text, and no UFO-research or skeptic account and no official disposition was found."
 referenced_by:
-  - col-pursue
-  - doc-pursue-dow-uap-d054
-members: {}
+  - "col-pursue"
+  - "doc-pursue-dow-uap-d054"
+members:
+  reports:
+    - "rpt-undated-mediterranean-d054-triangular-metallic"
+  documents:
+    - "doc-pursue-dow-uap-d054"
+    - "doc-pursue-catalog-2026"
+    - "doc-disclosurearchives-2026-05-12-d54"
+    - "doc-declassifiedtoday-2026-08-21-dow-triangular-uap"
+    - "doc-ibtimes-2026-08-01-secret-noforn-triangular-ufo"
+    - "doc-pursueufotracker-d054"
+  people:
+    - "witness:mediterranean-d054-observer"
+  analyses:
+    - "ana-dow-2026-mediterranean-sea-d054-catalog"
+    - "ana-pursueufotracker-2026-d054-unresolved"
 record_meta:
-  created: '2026-12-15'
-  created_by: xenograph (claude)
+  created: "2026-12-15"
+  created_by: "xenograph (claude)"
+  updated: "2026-12-25"
+region: "Mediterranean Sea (catalog); coordinates in the south Aegean on our reading"
+case_types:
+  - "aircrew"
+  - "government_release"
+witnesses_summary:
+  - role: "military"
+    note: "One U.S. military operator (identity redacted) reported the UAP."
+    source: "rpt-undated-mediterranean-d054-triangular-metallic"
+objects_summary:
+  text: "One object described as triangular and metallic, with an altitude of 24,989 feet and a speed of 168 knots (whose, not stated)"
+  source: "rpt-undated-mediterranean-d054-triangular-metallic"
+timeline:
+  - when: "8 May 2026"
+    start: "2026-05-08"
+    what: "PURSUE release 1 publishes the file; the catalog gives incident date N/A. The report itself (page 7) has the observer, during return to base at 1319Z on an undated occasion, reporting one triangular, metallic UAP while transiting over 363453N 0255943E, 24,989 feet MSL, 168 knots."
+    records:
+      - "rpt-undated-mediterranean-d054-triangular-metallic"
+      - "ana-dow-2026-mediterranean-sea-d054-catalog"
+    sources:
+      - ref: "doc-pursue-dow-uap-d054"
+        strength: "verified_primary"
+      - ref: "doc-pursue-catalog-2026"
+        strength: "verified_primary"
+  - when: "12 May 2026"
+    start: "2026-05-12"
+    what: "Disclosure Archives lists the file, with a map pin that does not match the coordinates."
+    sources:
+      - ref: "doc-disclosurearchives-2026-05-12-d54"
+        strength: "located"
+  - when: "1 August 2026"
+    start: "2026-08-01"
+    what: "IBTimes UK reports the file, placing it between Greece and Turkey and noting the redacted date."
+    sources:
+      - ref: "doc-ibtimes-2026-08-01-secret-noforn-triangular-ufo"
+        strength: "located"
+  - when: "21 August 2026"
+    start: "2026-08-21"
+    what: "Declassified Today reports the file and stresses the subjective wording."
+    sources:
+      - ref: "doc-declassifiedtoday-2026-08-21-dow-triangular-uap"
+        strength: "located"
+conflicts:
+  - id: "cf-d054-location"
+    record: "rpt-undated-mediterranean-d054-triangular-metallic"
+    field: "location"
+    description: "Where the observation took place; sources give four different places."
+    status: "open"
+    candidates:
+      - value: "Mediterranean Sea (catalog)"
+        refs:
+          - "doc-pursue-catalog-2026"
+      - value: "363453N 0255943E (report text; our reading, south Aegean north of Crete)"
+        refs:
+          - "doc-pursue-dow-uap-d054"
+      - value: "map pin 35N 18E (aggregator)"
+        refs:
+          - "doc-disclosurearchives-2026-05-12-d54"
+      - value: "between Greece and Turkey (press gloss)"
+        refs:
+          - "doc-ibtimes-2026-08-01-secret-noforn-triangular-ufo"
+    related_analyses:
+      - "ana-dow-2026-mediterranean-sea-d054-catalog"
+    next_step: "Lean: the report's own coordinates are best sourced. Next: view pages 1-6 as images for grid references or place names."
+open_questions:
+  - id: "oq-d054-date"
+    question: "When did it happen? Pages 1-6 may hold the date; their page images were not viewed. A search summary gave a July 2024 date for the file, unconfirmed and not recorded as a value."
+    records:
+      - "rpt-undated-mediterranean-d054-triangular-metallic"
+  - id: "oq-d054-whose"
+    question: "Are the altitude and speed the UAP's or the observer's plane's? The readable text is silent; the catalog says the reporter estimated them for the UAP."
+    records:
+      - "rpt-undated-mediterranean-d054-triangular-metallic"
+  - id: "oq-d054-unit"
+    question: "Which unit, plane and mission? Not in the readable text; nothing links this flight to the D025 or D035 files."
+    records:
+      - "rpt-undated-mediterranean-d054-triangular-metallic"
+  - id: "oq-d054-video"
+    question: "Is there any video or imagery? None is listed in the catalog or by the secondary pages."
+    records:
+      - "rpt-undated-mediterranean-d054-triangular-metallic"
+  - id: "oq-d054-aaro"
+    question: "Has AARO or any official body assessed the report? No disposition was found."
+    records:
+      - "rpt-undated-mediterranean-d054-triangular-metallic"
+  - id: "oq-d054-coords"
+    question: "Are the coordinates degrees-minutes-seconds? Our reading (36 34 53 N, 25 59 43 E) is computed, not stated in the file."
+    records:
+      - "rpt-undated-mediterranean-d054-triangular-metallic"
+claims_ledger:
+  - claim: "One triangular, metallic UAP at 24,989 feet and 168 knots during a return to base."
+    status_as_written: "Official mission report; reporter's subjective wording, per the catalog"
+    refs:
+      - "doc-pursue-dow-uap-d054"
+      - "doc-pursue-catalog-2026"
+  - claim: "The event was in the eastern Mediterranean between Greece and Turkey, with a heavily redacted date."
+    status_as_written: "Press gloss (IBTimes UK); not in the readable report; secondary only"
+    refs:
+      - "doc-ibtimes-2026-08-01-secret-noforn-triangular-ufo"
+  - claim: "The file is \"unresolved\", scored 53 out of 100."
+    status_as_written: "The tracker's own label; not an official disposition"
+    refs:
+      - "doc-pursueufotracker-d054"
+narrative_drift:
+  - topic: "Place"
+    earliest: "Coordinates 363453N 0255943E in the report text; \"Mediterranean Sea\" in the catalog (8 May 2026)"
+    later: "Map pin 35N 18E (Disclosure Archives, 12 May 2026); \"between Greece and Turkey\" (IBTimes UK, 1 August 2026)"
+    refs:
+      - "doc-pursue-dow-uap-d054"
+      - "doc-pursue-catalog-2026"
+      - "doc-disclosurearchives-2026-05-12-d54"
+      - "doc-ibtimes-2026-08-01-secret-noforn-triangular-ufo"
+  - topic: "Date"
+    earliest: "Incident date N/A (catalog, 8 May 2026); only 1319Z in the report text"
+    later: "Date \"heavily redacted\" (IBTimes UK, 1 August 2026); mission date 2026-05-08 (tracker, equal to the release date, apparently an error)"
+    refs:
+      - "doc-pursue-catalog-2026"
+      - "doc-ibtimes-2026-08-01-secret-noforn-triangular-ufo"
+      - "doc-pursueufotracker-d054"
+  - topic: "Status"
+    earliest: "No judgment (catalog)"
+    later: "\"unresolved\", 53 out of 100 (tracker, undated)"
+    refs:
+      - "doc-pursue-catalog-2026"
+      - "doc-pursueufotracker-d054"
