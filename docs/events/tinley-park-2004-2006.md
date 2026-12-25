@@ -4,7 +4,7 @@
 
 Three red lights in a triangle were reported over Tinley Park, a southwest suburb of Chicago, on the night of 21 August 2004: silent, hovering for about 20 minutes by the account of one named witness (up to 30 by NBC Chicago). A larger sighting of three lights in a triangle, seen from several nearby suburbs, is dated 31 October 2004. Lynne Kitei's 2010 afterword to her Phoenix Lights book also lists 1 October 2005 and 31 October 2006, for which no other source has been found. Camcorder footage went to Illinois MUFON and was shown in a History Channel *UFO Hunters* episode of October or November 2008. As a local news feature relays it, the programme's team sent flares up on balloons and said the result looked different. Illinois MUFON's state director says the 2004 sightings were not a "hoax".
 
-**This is a short write-up on thin sources.** Everything below rests on two local news features and a web article, none read line by line (they are recorded as `located`), plus Kitei's mention. The 2004 newspaper coverage, the television episode, the footage and the witness database entries have not been seen. Treat every detail as unverified.
+**Thin sources, partly improved.** Two stories in the local newspaper The Star (17 October and 11 November 2004) have now been read on the page images; they are the earliest print coverage found. The rest rests on two later news features and a web article, none read line by line (recorded as `located`), plus Kitei's mention. The television episode, the footage and the witness database entries have not been seen. Treat the `located` details as unverified.
 
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/2004/tinley-park-illinois-2004-2006.yaml`, `evt-tinley-park-illinois-2004-2006`). Where the two disagree, the records win. Times are US Central Daylight Time (UTC-5). The event was a stub referenced by Kitei's 2010 edition (`doc-kitei-2010-phoenix-lights-revised`) and keeps that reference.
 
@@ -12,14 +12,14 @@ Three red lights in a triangle were reported over Tinley Park, a southwest subur
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 8 | 3 located, 3 known_unlocated, 1 sought, 1 verified |
-| People | 5 | 5 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Documents | 10 | 3 located, 3 known_unlocated, 3 verified, 1 sought |
+| People | 9 | 6 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
+| Analyses | 3 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
+| Conflicts | 3 | 3 open |
 | Open questions | 3 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -55,6 +55,13 @@ Named in the press in connection with the case: Bill Dooley (`person:bill-dooley
 | `doc-suntimes-2004-tinley-park-lights` | Chicago Sun-Times story that NBC credits | known_unlocated | newspaper-archive lead |
 | `doc-nuforc-tinley-park-2004-2005-reports` | NUFORC database entries | sought | report numbers seen, entries not opened |
 | `doc-kitei-2010-phoenix-lights-revised` | book afterword | see its own record | only source of the 2005 and 2006 dates |
+
+### Newspaper pages read (Newspapers.com, page images)
+
+- `doc-southtownstar-2004-10-17-tinley-park-weird-lights-attract-ufo-researchers` (The Star, Sunday 17 Oct 2004, page 1; `verified`, front-page part only, the A4 continuation not seen): UFO-network investigators are interviewing witnesses; more than a dozen reports to NUFORC for 21 August from Tinley Park, Orland Park and Matteson; one Chicago witness who calls himself a skeptic saw **four** red lights around 10 p.m. outside a restaurant on Oak Park Avenue. This differs from the three lights of the later web articles (`cf-tinley-park-light-count`).
+- `doc-southtownstar-2004-11-11-tinley-park-halloween-more-lights` (The Star, Thursday 11 Nov 2004, page A5; `verified`): three deep-red lights on Halloween night seen from Tinley Park and Frankfort, still at first, then a triangle and several shape changes over half an hour to 45 minutes; the police chief and the FAA had no explanation, and the chief assumed an experimental plane or something on the ground; Sam Maranto (Mutual UFO Network) says one huge, thin object at about 17,000 feet, matching August, and not weather balloons or blimps. Recorded on `rpt-2004-10-31-tinley-park-triangle-lights` and as `ana-maranto-2004-11-halloween-one-large-object`. The witnesses are pseudonymous; the police chief is named in his role.
+
+The Sun-Times lead (`doc-suntimes-2004-tinley-park-lights`) stays `known_unlocated`.
 
 ## 5. Analyses
 

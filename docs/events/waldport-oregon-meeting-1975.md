@@ -12,14 +12,14 @@ A public meeting was held on Sunday 14 September 1975 at 2 p.m. in the Fir Room 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 12 | 5 secondary_only, 5 located, 1 verified_ocr, 1 known_unlocated |
+| Documents | 13 | 5 secondary_only, 5 located, 1 verified_ocr, 1 known_unlocated, 1 verified |
 | People | 3 | 2 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 5 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -41,6 +41,7 @@ Marshall Applewhite and Bonnie Nettles (`person:marshall-applewhite`, `person:bo
 
 - **Read as OCR text:** the Emerald interview (`verified_ocr`).
 - **Read as page images, in part:** Balch and Taylor 1977 (`doc-balch-taylor-1977-seekers-and-saucers`), pages 839-46 and 857-59 only, cited as such on `ana-balch-taylor-1977-oregon-meeting`; pages 847-56 were not seen.
+- **Read on the page image, front page only:** UPI in the Detroit Free Press, 6 October 1975 (`doc-detroitfreepress-1975-10-06-portland-20-persons-vanish-after-ufo-speech`): police information of 5 October on 20 missing people from the Newport area and a postcard; no meeting, group or town named on page 1. It is the earliest print item found and is on `cf-waldport-number-left`.
 - **Second-hand (`secondary_only`):** Offbeat Oregon 2016, Wikipedia's Waldport article (`doc-wikipedia-waldport-oregon`), Nestucca Spit Press 2017 (`doc-nestuccaspitpress-2017-waldport-heavens-gate`), Oregon Coast Beach Connection 2025 (`doc-oregoncoast-beachconnection-2025-waldport-anniversary`), Oregon Coast Today 2025 (`doc-oregoncoasttoday-2025-waldport-reckons`).
 - **Located or not found, unread:** the group's poster as an undated web copy (`doc-first-public-meeting-poster-1975`); Portland Oregonian, 5-9 October 1975 (`doc-oregonian-1975-10-05-heavens-gate-coverage`); Baltimore Sun, 30 March 1997 (`doc-baltimore-sun-1997-03-30-cult-leader-seduced-20`); Lincoln Chronicle, 11 September 2025 (`doc-lincoln-chronicle-2025-09-11-three-who-attended`); LA Weekly, 21 March 2007 (`doc-bearman-2007-laweekly-heavens-gate-sequel`).
 

@@ -42,6 +42,10 @@ Linked, not duplicated: `rpt-1973-10-16-greenfield-police-chase` and `rpt-1973-1
 
 The front page of the local Highland County paper (page image read) adds `doc-greenfielddailytimes-1973-10-17-strange-light-seen-by-several-local-people` (the Greenfield sighting from about 7:30 p.m., young people's account, the patrolman's chase south of town; continued on page 10, not read) and `doc-ap-1973-10-17-ross-county-women-see-strange-objects` (an AP roundup and a short item on the governor's sighting). They are folded into `rpt-1973-10-16-greenfield-police-chase`, `rpt-1973-10-16-chillicothe-motorist-three-lights` and `rpt-1973-10-15-gilligan-ann-arbor`.
 
+## Page re-read: Cincinnati Post, 17 October 1973, page 1
+
+The front page of the Cincinnati Post (Newspapers.com image 763911598, already recorded as `doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk`) was read again on the image and matches the record; it was reused, not duplicated. It also carries the UPI items already cited elsewhere (`doc-upi-1973-10-17-silver-creatures-xenia`, `doc-upi-1973-10-17-ufos-reported-during-viet-war`), Moscow and Pittsburgh items, and the Gulfport cab-driver item, which dates it "yesterday" in a 17 October paper (the question in `cf-gulfport-date`). No new document, report or conflict resulted.
+
 ## Conflicts
 
 - `cf-swohio1973-chillicothe-car` (open): "forced off a road" (Post) against "stopped the car and ran for help" (AP in the Greenfield paper).

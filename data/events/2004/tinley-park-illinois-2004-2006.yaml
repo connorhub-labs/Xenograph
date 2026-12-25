@@ -14,8 +14,8 @@ description: 'Three red lights in a triangle were reported over Tinley Park, Ill
   the southwest suburbs on 31 October 2004. Lynne Kitei''s 2010 afterword also lists 1 October 2005 and 31 October 2006, for
   which no other source has been found. Camcorder footage went to Illinois MUFON and was shown in a History Channel UFO Hunters
   episode, whose team tried flares on balloons and said the result looked different; Illinois MUFON''s Sam Maranto says the
-  2004 sightings were not a "hoax". The sources are thin: two local news features and a web article, summarised rather than
-  read in full, plus Kitei''s mention; the episode, the footage and the original 2004 newspaper coverage have not been seen.
+  2004 sightings were not a "hoax". The Star (17 October and 11 November 2004) is the earliest print coverage read: it says four lights for one 21 August witness and gives the Halloween accounts, with a police chief and a MUFON investigator quoted.
+  The other sources are thin: two later news features and a web article, summarised rather than read in full, plus Kitei''s mention; the episode and the footage have not been seen.
   Not the same event as the 4 August 1965 Tinley Park report.'
 referenced_by:
   - doc-kitei-2010-phoenix-lights-revised
@@ -32,13 +32,20 @@ members:
     - doc-nuforc-tinley-park-2004-2005-reports
     - doc-japcon-2004-tinley-park-camcorder-footage
     - doc-kitei-2010-phoenix-lights-revised
+    - doc-southtownstar-2004-10-17-tinley-park-weird-lights-attract-ufo-researchers
+    - doc-southtownstar-2004-11-11-tinley-park-halloween-more-lights
   people:
+    - person:mike-oconnell-tinley-park-police
+    - witness:tinley-park-2004-08-21-chicago-resident
+    - witness:tinley-park-2004-halloween-frankfort-man
+    - witness:tinley-park-2004-halloween-resident
     - person:bill-dooley
     - person:tj-japcon
     - person:bob-peterson
     - person:sam-maranto
     - person:lynne-kitei
   analyses:
+    - ana-maranto-2004-11-halloween-one-large-object
     - ana-maranto-2019-09-tinley-park-not-a-hoax
     - ana-ufohunters-2008-balloon-flare-test
 record_meta:
@@ -79,12 +86,25 @@ timeline:
       2008).
     when: 21 Aug 2004, about 22:00
   - records:
-      - rpt-2004-10-31-tinley-park-triangle-lights
+      - rpt-2004-08-21-tinley-park-three-red-lights
     sources:
+      - ref: doc-southtownstar-2004-10-17-tinley-park-weird-lights-attract-ufo-researchers
+        strength: verified_primary
+    start: '2004-10-17'
+    what: The Star's front page says UFO-network investigators are interviewing witnesses to the 21 August lights and that more than
+      a dozen people reported them to NUFORC; one witness says four red lights.
+    when: 17 Oct 2004
+  - records:
+      - rpt-2004-10-31-tinley-park-triangle-lights
+      - ana-maranto-2004-11-halloween-one-large-object
+    sources:
+      - ref: doc-southtownstar-2004-11-11-tinley-park-halloween-more-lights
+        strength: verified_primary
       - ref: doc-patch-2019-09-23-ufo-expert-tinley-park-not-hoax
         strength: located
     start: '2004-10-31'
-    what: Second, larger sighting of three lights in a triangle across the southwest suburbs (Patch 2019).
+    what: Second sighting of three red lights, held still, then in a triangle and changing shape for half an hour to 45 minutes,
+      from Tinley Park and Frankfort (The Star, 11 Nov 2004); Patch 2019 calls it a mass sighting across the southwest suburbs.
     when: 31 Oct 2004
   - records: []
     sources:
@@ -163,6 +183,21 @@ conflicts:
         value: up to 30 minutes (NBC Chicago)
     related_analyses: []
     next_step: 'Lean: none. Next: the 2004 newspaper coverage and the NUFORC reports.'
+  - id: cf-tinley-park-light-count
+    field: observed.features.light
+    record: rpt-2004-08-21-tinley-park-three-red-lights
+    description: How many red lights were seen on 21 August 2004.
+    status: open
+    candidates:
+      - refs:
+          - doc-southtownstar-2004-10-17-tinley-park-weird-lights-attract-ufo-researchers
+        value: Four red lights, outside a Tinley Park restaurant around 10 p.m. (The Star, 17 Oct 2004, one witness)
+      - refs:
+          - doc-patch-2011-06-09-tinley-park-lights-mystery
+          - doc-nbcchicago-2008-10-28-tinley-park-lights
+        value: Three red lights in a triangle (Patch 2011, NBC Chicago 2008)
+    related_analyses: []
+    next_step: 'Lean: none. Next: the NUFORC entries for 21 August 2004 and the continuation on page A4 of the 17 Oct 2004 Star.'
 open_questions:
   - id: oq-tinley-park-2005-2006-dates
     question: What happened on 1 October 2005 and 31 October 2006, the dates Kitei lists? No other source has been found.
@@ -179,12 +214,21 @@ open_questions:
     next_sources:
       - doc-history-2008-10-29-ufo-hunters-invasion-illinois
   - id: oq-tinley-park-2004-press
-    question: What did the Chicago Sun-Times and other 2004 papers print about the sightings?
+    question: What did the Chicago Sun-Times and other 2004 papers print about the sightings? The Star's two stories of 17 October and 11 November are now read (the A4 continuation of the first is not).
     records:
       - doc-suntimes-2004-tinley-park-lights
     next_sources:
       - doc-suntimes-2004-tinley-park-lights
 claims_ledger:
+  - claim: The Halloween 2004 lights were one very large, thin object at about 17,000 feet, the same as in August.
+    refs:
+      - doc-southtownstar-2004-11-11-tinley-park-halloween-more-lights
+    status_as_written: Sam Maranto (Mutual UFO Network) in The Star, 11 Nov 2004, from witness testimony and video not seen
+      here; he says he does not know what it was.
+  - claim: The police chief assumed the Halloween lights most likely came from an experimental plane or something on the ground.
+    refs:
+      - doc-southtownstar-2004-11-11-tinley-park-halloween-more-lights
+    status_as_written: The chief's own assumption as quoted; the Federal Aviation Administration is said to have no explanation.
   - claim: Three red lights hung in a triangle over Tinley Park on 21 August 2004.
     refs:
       - doc-patch-2011-06-09-tinley-park-lights-mystery
@@ -205,6 +249,19 @@ claims_ledger:
       - doc-patch-2019-09-23-ufo-expert-tinley-park-not-hoax
     status_as_written: Maranto (Illinois MUFON); a statement of opinion with no evidence cited in the summary.
 narrative_drift:
+  - topic: Number of lights on 21 August 2004
+    earliest: four red lights (The Star, 17 Oct 2004, one witness)
+    later: three red lights in a triangle (NBC Chicago 2008, Patch 2011)
+    refs:
+      - doc-southtownstar-2004-10-17-tinley-park-weird-lights-attract-ufo-researchers
+      - doc-nbcchicago-2008-10-28-tinley-park-lights
+      - doc-patch-2011-06-09-tinley-park-lights-mystery
+  - topic: Account of the 31 October 2004 sighting
+    earliest: three red lights, a triangle and shape changes over half an hour to 45 minutes, from Tinley Park and Frankfort (The Star, 11 Nov 2004)
+    later: a mass sighting of three lights in a triangle across many suburbs (Patch 2019)
+    refs:
+      - doc-southtownstar-2004-11-11-tinley-park-halloween-more-lights
+      - doc-patch-2019-09-23-ufo-expert-tinley-park-not-hoax
   - topic: Date of the UFO Hunters episode
     earliest: 29 October 2008 (History.com list)
     later: 2 November 2008 (Kitei 2010)
