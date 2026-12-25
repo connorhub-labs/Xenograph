@@ -34,8 +34,8 @@ claims and collections that hold or cite it.
 | [Books](#books) | 1 | 4 | 131 | 92 | 57 | 179 | 464 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 8 | 24 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 70 | 109 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 17 | 4 | 4 | 61 |
-| **All** | 2 | 8 | 173 | 147 | 67 | 261 | **658** |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 18 | 4 | 4 | 62 |
+| **All** | 2 | 8 | 173 | 148 | 67 | 261 | **659** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -677,6 +677,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *Lex Fridman Podcast #122: David Fravor (auto-transcript)* (`doc-lexfridman-2020-122-fravor`)<br>Episode of Lex Fridman Podcast | Lex Fridman | 2020 | Podcast | Pages or parts checked | [Nimitz carrier group 'Tic Tac' encounter, 14 November 2004](events/nimitz-tic-tac-2004.md) |  |
 | *Skeptoid episode 753: Japan Air Lines Flight 1628* (`doc-skeptoid-2020-11-10-episode-753`)<br>Episode of Skeptoid | Brian Dunning | 2020 | Podcast | Pages or parts checked | [Japan Air Lines flight 1628 over Alaska, 17 November 1986](events/jal1628-1986.md); [Japan Air Lines flight 628 (Capt. Terauchi) over northern Alaska, 11 January 1987](events/jal628-1987.md) |  |
 | *Skeptoid episode 760: The 1994 Ruwa Zimbabwe Alien Encounter* (`doc-skeptoid-2020-12-29-episode-760`)<br>Episode of Skeptoid | Brian Dunning | 2020 | Podcast | Pages or parts checked | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
+| *Video complementario a los informes* (`doc-faa-2020-ciae-video-complementario`) | Fuerza Aérea Argentina (YouTube channel) | 2020 | Online video | Pointer only | [Informes de resolución de casos (Argentine Air Force, CEFAE 2015-2018 and Centro de Identificación Aeroespacial 2019-2025)](collections/argentina-ciae-cefae-cases.md) |  |
 | *Inside the FBI: UFOs (podcast)* (`doc-fbi-2021-10-29-inside-the-fbi-ufos`)<br>Episode of Inside the FBI (podcast) | Federal Bureau of Investigation | 2021 | Podcast | Pointer only | [FBI Vault: UFO-related files](collections/fbi-vault-ufo.md) |  |
 | *Jeremy Corbell interview with Chad Underwood ('Extraordinary Beliefs', 28 July 2021)* (`doc-corbell-2021-07-28-underwood`) | Jeremy Corbell | 2021 | Online video | Not located | [Nimitz carrier group 'Tic Tac' encounter, 14 November 2004](events/nimitz-tic-tac-2004.md) |  |
 | *The schoolkids who said they saw 'aliens'* (`doc-bbc-2021-07-10-schoolkids-saw-aliens`) | BBC News | 2021 | Online video | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
