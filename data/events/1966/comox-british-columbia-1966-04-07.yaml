@@ -1,0 +1,139 @@
+id: evt-comox-bc-1966-04-07
+record_type: event
+event_kind: encounter
+title: Comox, British Columbia, 6/7 April 1966
+category: uap
+period:
+  start: '1966-04-06'
+  end: '1966-04-07'
+description: Two white lights of variable intensity were seen from the Comox control tower for about six minutes on the evening
+  of 6 April 1966 (0505Z, 7 April). A teletype from the Rescue Co-ordination Centre in Vancouver says they were plotted on
+  radar, came close together and moved apart. The archive holds this one two-page teletype from Canada's government UFO files
+  and nothing else on the case.
+region: Comox, British Columbia
+write_up: docs/events/comox-british-columbia-1966-04-07.md
+case_types:
+  - lights
+  - radar_visual
+duration:
+  as_written: 6 min
+  source: canada-1966-04-07-comox-p0057
+witnesses_summary:
+  - role: official
+    note: Control tower staff; the number of observers is not stated.
+    source: canada-1966-04-07-comox-p0057
+objects_summary:
+  text: Two white lights of variable intensity, roundish, close together then apart; also reported plotted on radar.
+  source: canada-1966-04-07-comox-p0057
+members:
+  reports:
+    - canada-1966-04-07-comox-p0057
+  documents:
+    - doc-lac-foia-part-01
+    - doc-rutkowski-2021-11-missing-telegram
+  people:
+    - person:peter-millman
+timeline:
+  - when: 6 Apr 1966, about 2105 PST (0505Z, 7 Apr)
+    start: 1966-04-07T05:05Z
+    what: Two white lights are seen from the Comox control tower for 6 minutes; a radar plot is reported. Local time computed
+      from the GMT group.
+    records:
+      - canada-1966-04-07-comox-p0057
+    sources:
+      - ref: doc-lac-foia-part-01
+        strength: verified_primary
+  - when: 7 Apr 1966, 0645Z
+    start: 1966-04-07T06:45Z
+    what: The Rescue Co-ordination Centre Vancouver files a priority teletype; a received stamp reads 07 33.
+    records:
+      - canada-1966-04-07-comox-p0057
+    sources:
+      - ref: doc-lac-foia-part-01
+        strength: verified_primary
+  - when: 12 Apr 1966
+    start: '1966-04-12'
+    what: A second stamp "APR 12 '66" appears on the copy; its meaning is not stated.
+    records:
+      - canada-1966-04-07-comox-p0057
+    sources:
+      - ref: doc-lac-foia-part-01
+        strength: verified_primary
+  - when: Nov 2021
+    start: 2021-11
+    what: A blog post by Rutkowski mentions the case (known from a search summary only).
+    records: []
+    sources:
+      - ref: doc-rutkowski-2021-11-missing-telegram
+        strength: secondary_only
+conflicts:
+  - id: cf-comox66-date
+    record: canada-1966-04-07-comox-p0057
+    field: observed.start
+    description: 'Date of the observation: 7 April (the message''s GMT group 070505Z, and the report''s file name) or 6 April
+      (2105 Pacific standard time, computed; the 2021 blog summary gives 6 April, 9:05 pm Pacific). Both are the same instant
+      in two time zones.'
+    status: open
+    candidates:
+      - value: 7 April, 0505Z (as written)
+        refs:
+          - doc-lac-foia-part-01
+      - value: 6 April, 9:05 pm Pacific (computed; blog summary)
+        refs:
+          - doc-lac-foia-part-01
+          - doc-rutkowski-2021-11-missing-telegram
+    related_analyses: []
+    next_step: 'Lean: one instant in two zones; the local date is 6 April. Next: no further source needed unless a press item
+      gives its own date.'
+open_questions:
+  - id: oq-comox66-press
+    question: Did Comox, Vancouver or Victoria newspapers report it?
+    records:
+      - canada-1966-04-07-comox-p0057
+    next_sources: []
+  - id: oq-comox66-radar
+    question: Who plotted the radar return, with what set, and what did it show?
+    records:
+      - canada-1966-04-07-comox-p0057
+    next_sources:
+      - doc-lac-foia-part-01
+  - id: oq-comox66-k
+    question: What does the position entry (item K, "5 59 10 DEGREES HORIZONTAL 190 DEGREES FROM COMOX TACAN AND RATCON")
+      mean? The leading figures are unclear.
+    records:
+      - canada-1966-04-07-comox-p0057
+    next_sources:
+      - doc-lac-foia-part-01
+  - id: oq-comox66-reply
+    question: Did the NRC meteor centre or the University of British Columbia astronomer reply? No reply is on these pages.
+    records:
+      - canada-1966-04-07-comox-p0057
+    next_sources:
+      - doc-lac-foia-part-01
+  - id: oq-comox66-observers
+    question: How many people saw the lights?
+    records:
+      - canada-1966-04-07-comox-p0057
+    next_sources:
+      - doc-lac-foia-part-01
+  - id: oq-comox66-blog
+    question: Is the 2021 blog post retrievable, and what exactly does it say?
+    records: []
+    next_sources:
+      - doc-rutkowski-2021-11-missing-telegram
+claims_ledger:
+  - claim: The two lights were plotted on radar
+    status_as_written: 'One teletype item (L): "plotted on radar", no speed, "erratic flight". No radar record or operator
+      account is in the file.'
+    refs:
+      - doc-lac-foia-part-01
+narrative_drift:
+  - topic: Date and time
+    earliest: 0505Z 7 April 1966 on the teletype (GMT).
+    later: 6 April, 9:05 pm Pacific in a 2021 blog summary (a time-zone restatement; the blog is known second-hand only).
+    refs:
+      - doc-lac-foia-part-01
+      - doc-rutkowski-2021-11-missing-telegram
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
