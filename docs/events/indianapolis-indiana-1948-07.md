@@ -8,19 +8,19 @@ Reports say what was reported. The astronomer's note, the Air Materiel Command o
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 2 Project Blue Book, 0 from other documents |
-| Documents | 13 | 6 verified, 4 secondary_only, 2 verified_ocr, 1 located |
+| Documents | 14 | 7 verified, 4 secondary_only, 2 verified_ocr, 1 located |
 | People | 1 | 1 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 7 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 5 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix.** Official: strong (two Air Force case files read page by page, Blue Book's case listing, the NARA index, the 1949 Grudge report). Press: none found; no 1948 newspaper coverage was located free, and Indianapolis papers of 30 July to 4 August 1948 are an open lead. UFO research: Berliner/NICAP and Gross unknowns lists, a Gross case page and two undated forum posts, all read second-hand (`secondary_only`); the Gross notes and Sparks catalogue entries were not read. Skeptic: none found. Academic: none. The record is therefore almost entirely the Air Force's own paper, and the UFO-research side is thin and derivative.
+**Source mix.** Official: strong (two Air Force case files read page by page, Blue Book's case listing, the NARA index, the 1949 Grudge report). Press: none on the sightings (one Indianapolis News page of 29 July was read and carries only an unrelated spotlight item); no 1948 newspaper coverage was located free, and Indianapolis papers of 30 July to 4 August 1948 are an open lead. UFO research: Berliner/NICAP and Gross unknowns lists, a Gross case page and two undated forum posts, all read second-hand (`secondary_only`); the Gross notes and Sparks catalogue entries were not read. Skeptic: none found. Academic: none. The record is therefore almost entirely the Air Force's own paper, and the UFO-research side is thin and derivative.
 
 ## 1. Scope and time
 
@@ -42,6 +42,7 @@ All times are as the case files give them; no time zone is stated, and none is a
 **Listed, not re-read for this record:** `doc-atic-1955-05-05-special-report-14` (p. 78 is known only through the Gross page), `doc-amc-1949-08-project-grudge-report` (read through the case-file copies of its pages), `doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-03`, `doc-sparks-2026-bluebook-unknowns-catalog` (cases 106 and 107 were not read).
 
 The case files name the observers and give a home address; this record leaves them out. The lieutenant who investigated and the commanding colonel who signed the covering letter are identified here by role only.
+**Press page read:** `doc-indianapolis-news-1948-07-29-p10-aurora-flying-saucer-scare-spotlight` (verified, page image): an Aurora, Indiana item of 29 July on a night spotlight beam near Lawrenceburg that some took for flying saucers. It does not mention either Indianapolis sighting; stub `evt-lawrenceburg-indiana-1948-07-29`.
 
 ## 4. Analyses
 
