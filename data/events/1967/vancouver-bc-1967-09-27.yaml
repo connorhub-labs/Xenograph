@@ -1,0 +1,149 @@
+id: evt-vancouver-bc-1967-09-27
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Vancouver, British Columbia, 27-28 September 1967
+category: uap
+region: Vancouver, British Columbia, Canada (English Bay, Burrard Bridge and Stanley Park)
+description: Two civilian groups told the Canadian armed forces by telephone of lights over Vancouver at about 2200 local
+  time on 27 September 1967 (0500Z on 28 September). One group, in a car, described a white light that turned red over English
+  Bay, with a similar red light dropping from it. The other, at home, described a flashing red light over Stanley Park that
+  turned white, shed two white parts and arced down. Rescue Co-ordination Centre Vancouver teletyped both accounts to Canadian
+  Forces Headquarters; the teletype adds that Vancouver Area Control Centre had several telephone calls with similar reports.
+  A handwritten note on the file says DOps 4 contacted the Centre and was told there was no radar contact. Nothing beyond
+  the government file (five pages in Part 17 of the Canada FOIA set) has been found.
+period:
+  start: '1967-09-27'
+  end: '1967-09-27'
+  note: Times in the file are in Z (0500Z on 28 September), which is about 2200 PDT on 27 September (computed, UTC-7). The
+    two existing report records carry the Z date 1967-09-28.
+write_up: docs/events/vancouver-bc-1967-09-27.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: 45 minutes (first teletype); 45 secs (second teletype)
+  source: canada-1967-09-28-vancouver-p4827
+  note: The two teletypes give different lengths for the same stated time; the second figure is item G of the second teletype.
+witnesses_summary:
+  - role: civilian
+    count: 6
+    note: Four people in a car (first report) and two at home (second report), as the teletypes state; not named here.
+    source: canada-1967-09-28-vancouver-p4827
+objects_summary:
+  text: 'First report: a white light like a navigation light that turned red, with a second red light dropping from it. Second
+    report: a flashing red light that turned white, shed two white parts, then arced down.'
+  source: canada-1967-09-28-vancouver-p4827
+members:
+  reports:
+    - canada-1967-09-28-vancouver-p4827
+    - canada-1967-09-28-vancouver-p4829
+  analyses:
+    - ana-canada-1967-09-28-vancouver-p4827
+    - ana-canada-1967-09-28-vancouver-p4829
+  documents:
+    - doc-lac-foia-part-17
+timeline:
+  - when: About 2200 PDT, 27 September 1967 (0500Z 28 September)
+    start: 1967-09-27T22:00-07:00
+    what: Both groups give 0500Z as the time of their observation (item A of each teletype). Local time is computed from that.
+    records:
+      - canada-1967-09-28-vancouver-p4827
+      - canada-1967-09-28-vancouver-p4829
+    sources:
+      - ref: doc-lac-foia-part-17
+        strength: verified_primary
+  - when: 28 September 1967
+    start: '1967-09-28'
+    what: Canadian Forces HQ Operations Centre stamps the teletypes (one received stamp reads 07:41). A handwritten note proposes
+      asking Vancouver air traffic control about radar contact at the times noted.
+    records:
+      - ana-canada-1967-09-28-vancouver-p4827
+    sources:
+      - ref: doc-lac-foia-part-17
+        strength: verified_primary
+  - when: 28 September 1967, 0645Z and 0650Z
+    start: 1967-09-28T06:45Z
+    what: Rescue Co-ordination Centre Vancouver sends two PRIORITY teletypes to Canadian Forces Headquarters (message times
+      280645Z and 280650Z).
+    records:
+      - canada-1967-09-28-vancouver-p4827
+      - canada-1967-09-28-vancouver-p4829
+    sources:
+      - ref: doc-lac-foia-part-17
+        strength: verified_primary
+  - when: 28 September 1967, 2130Z
+    start: 1967-09-28T21:30Z
+    what: A handwritten note says DOps 4 contacted RCC Vancouver at 2130Z and records "no radar contact with UFO's". Another
+      note on the second teletype reads "For files - no further action contemplated" (dated 28 Sep).
+    records:
+      - ana-canada-1967-09-28-vancouver-p4827
+      - ana-canada-1967-09-28-vancouver-p4829
+    sources:
+      - ref: doc-lac-foia-part-17
+        strength: verified_primary
+  - when: 2 October 1967 and October 1967
+    start: '1967-10-02'
+    what: Canadian Forces HQ (D Ops) writes to each observer that the report has been passed to the office for evaluation.
+      The first letter is dated 2 October; the day on the second is not clearly legible.
+    sources:
+      - ref: doc-lac-foia-part-17
+        strength: verified_primary
+conflicts:
+  - id: cf-vancouver-same-sighting
+    record: canada-1967-09-28-vancouver-p4827
+    field: observed
+    status: open
+    description: Both teletypes give 0500Z, but one describes a white light turning red seen from a car (toward UBC, about
+      30 degrees up) and the other a flashing red light turning white over Stanley Park moving west (about 45 degrees up).
+      The colour change runs in opposite orders. The file treats them as two reports; the pages do not say whether one or
+      two lights were seen.
+    candidates:
+      - value: White light turning red, similar red light drops from it (car party)
+        refs:
+          - doc-lac-foia-part-17
+      - value: Flashing red light turning white, two white parts fall (home couple)
+        refs:
+          - doc-lac-foia-part-17
+    next_step: '"Lean: treat as two accounts, not merged. Next: look for press or telephone-log material on the other calls."'
+  - id: cf-vancouver-duration
+    record: canada-1967-09-28-vancouver-p4829
+    field: observed.duration
+    status: open
+    description: Item G gives 45 minutes in the first teletype and 45 secs in the second. Either may be a slip in the teletype,
+      or the observers may have timed different things.
+    candidates:
+      - value: 45 minutes
+        refs:
+          - doc-lac-foia-part-17
+      - value: 45 secs
+        refs:
+          - doc-lac-foia-part-17
+    next_step: '"Lean: report both. Next: a clearer copy of the original messages."'
+open_questions:
+  - id: oq-vancouver-calls
+    question: The first teletype says Vancouver ACC had several phone calls with similar reports. Are those calls logged anywhere,
+      and what did they describe?
+    records:
+      - canada-1967-09-28-vancouver-p4827
+  - id: oq-vancouver-radar
+    question: What radar coverage and which times did RCC Vancouver check when it said there was no radar contact?
+    records:
+      - canada-1967-09-28-vancouver-p4827
+  - id: oq-vancouver-press
+    question: Did Vancouver newspapers of 28-29 September 1967 carry the reports?
+    records:
+      - canada-1967-09-28-vancouver-p4827
+      - canada-1967-09-28-vancouver-p4829
+  - id: oq-vancouver-letter
+    question: What is the day on the second acknowledgement letter (p. 4830)?
+    records:
+      - canada-1967-09-28-vancouver-p4829
+claims_ledger:
+  - claim: No radar contact with the lights.
+    status_as_written: A handwritten note on the file records the answer from RCC Vancouver; no radar record is in the file.
+    refs:
+      - doc-lac-foia-part-17
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude, Sonnet 5.5)
