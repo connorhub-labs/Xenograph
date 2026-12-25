@@ -24,7 +24,8 @@ Years and kinds of paper outside the trial pages come from a thumbnail survey of
 | Releases | 2 | 5 files in the publisher's counts |
 | Documents | 11 | 8 verified, 2 known_unlocated, 1 located |
 | Events | 0 |  |
-| Analyses | 0 | 0 different authors |
+| Analyses | 11 | 11 different authors |
+| Reports | 53 |  |
 | Conflicts | 1 | 1 open |
 | Open questions | 2 |  |
 | Timeline entries | 7 |  |
