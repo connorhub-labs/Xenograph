@@ -1,25 +1,170 @@
 id: evt-heligoland-1954
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Sir! story of a disc and seven bodies on Heligoland, 1954
 category: other
 period:
-  start:
-    as_written: September 1954
-    value: 1954-09
-    precision: month
-    status: known
-    origin: secondary
-    ref: doc-iur-1992-11-braenne-spitsbergen-legend
-    pages: 17-18
-    verification: verified_ocr
-description: A story printed in the men's magazine Sir! (Sept 1954, E. W. Grenfell) that moved the Spitsbergen disc to Heligoland,
-  with seven bodies and a "Dr. Hans Larsen Løberg". Verdens Gang found no such scientist in Oslo. Not compiled yet; known
-  only through Brænne.
+  start: 1954-09
+  end: '1954-12-19'
+  note: Dates of the press story and its relays (Sir! September 1954; Verdens Gang 19 December 1954; Brænne pp. 16-18, not
+    re-checked against the page text), not of any occurrence. No event on Heligoland is documented.
+description: A story printed in the US men's magazine Sir! in September 1954 (byline E. W. Grenfell) that places a disc on
+  Heligoland, with seven bodies and a scientist named in the story as Dr. Hans Larsen Løberg. Verdens Gang relayed it on 19
+  December 1954 by way of a Uruguayan and a Brazilian paper and said it could not find the scientist in Oslo. The archive
+  knows all of this through one article by Ole Jonny Brænne (International UFO Reporter 17:6, 1992); no original item has
+  been seen. No physical event, witness or official file on Heligoland was found. The record documents a printed story and
+  its relays, not an occurrence.
 referenced_by:
   - evt-spitsbergen-1952
-members: {}
+members:
+  analyses:
+    - ana-braenne-1992-press-fiction
+  documents:
+    - doc-iur-1992-11-braenne-spitsbergen-legend
+    - doc-sir-1954-09-grenfell-heligoland
+    - doc-verdens-gang-1954-12-19-loberg
 record_meta:
   created: '2026-12-11'
   created_by: xenograph (claude)
+  updated: '2026-12-25'
+write_up: docs/events/heligoland-1954.md
+region: Heligoland (as printed); circulated in the United States, Uruguay, Brazil and Norway
+case_types:
+  - other
+objects_summary:
+  source: doc-iur-1992-11-braenne-spitsbergen-legend
+  text: A disc of about 91 feet across with push-button controls and a magnetic "beam-gun", and seven burned bodies of about
+    the same height, as Sir! printed it (as relayed by Brænne); no witness account.
+explanation_families:
+  - id: press_origin
+    label: A press story with no event behind it, or denied by officials
+timeline:
+  - when: June-August 1952
+    start: 1952-06
+    what: 'Context: the Spitsbergen press story of a recovered unmanned disc, with no bodies, is printed in Germany and elsewhere
+      (see evt-spitsbergen-1952).'
+    sources:
+      - ref: doc-iur-1992-11-braenne-spitsbergen-legend
+        strength: verified_ocr_or_transcription
+  - when: September 1954
+    start: 1954-09
+    what: 'Sir! prints "First Report on the Captured Flying Saucer!" (E. W. Grenfell). As Brænne reports it: a retired Norwegian
+      scientist, Dr. Hans Larsen Løberg, gave preliminary findings in Oslo; the disc came down on Heligoland; seven burned
+      bodies of about 25-30 years and similar height; a disc about 91 feet across; push-button controls; a magnetic "beam-gun".
+      Brænne found it the earliest Heligoland mention he located.'
+    sources:
+      - ref: doc-iur-1992-11-braenne-spitsbergen-legend
+        strength: verified_ocr_or_transcription
+      - ref: doc-sir-1954-09-grenfell-heligoland
+        strength: secondary_only
+  - when: Shortly before 19 December 1954
+    start: 1954-12
+    what: El Nacional (Montevideo) prints the story, then a Brazilian paper, which says it "sounds fantastic" (as Verdens
+      Gang printed it). Neither item was seen; the dates are not known.
+    sources:
+      - ref: doc-iur-1992-11-braenne-spitsbergen-legend
+        strength: verified_ocr_or_transcription
+      - ref: doc-verdens-gang-1954-12-19-loberg
+        strength: secondary_only
+  - when: 19 December 1954
+    start: '1954-12-19'
+    what: Verdens Gang relays the story, says the object bore no "Russian writing" (unlike the 1952 Spitsbergen story), and
+      says those asked in Oslo did not know the name Løberg.
+    sources:
+      - ref: doc-iur-1992-11-braenne-spitsbergen-legend
+        strength: verified_ocr_or_transcription
+      - ref: doc-verdens-gang-1954-12-19-loberg
+        strength: secondary_only
+  - when: 1986-87
+    start: '1986'
+    what: 'Context: Steinman and Stevens pair seven bodies with the Spitsbergen story (see evt-spitsbergen-1952); Brænne criticises
+      the merging.'
+    sources:
+      - ref: doc-iur-1992-11-braenne-spitsbergen-legend
+        strength: verified_ocr_or_transcription
+  - when: November-December 1992
+    start: 1992-11
+    what: Brænne, International UFO Reporter 17:6, treats the Heligoland version as a separate story from Spitsbergen and
+      could not find the El Nacional item through his South American contacts.
+    sources:
+      - ref: doc-iur-1992-11-braenne-spitsbergen-legend
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-heligoland-place
+    record: evt-heligoland-1954
+    field: objects_summary
+    description: 'Where the disc came down: Spitsbergen, with no bodies (1952 press), or Heligoland, with seven bodies (Sir!,
+      1954). Brænne treats them as two stories that were later mixed.'
+    status: open
+    candidates:
+      - refs:
+          - doc-iur-1992-11-braenne-spitsbergen-legend
+        value: Spitsbergen version (1952) and Heligoland version (1954), both as Brænne prints them
+      - refs:
+          - doc-sir-1954-09-grenfell-heligoland
+        value: Heligoland, seven bodies (Sir!, Sept 1954, via Brænne)
+    related_analyses:
+      - ana-braenne-1992-press-fiction
+    next_step: 'Lean: Brænne reads these as separate stories later merged. Next: read the original Sir! issue and the El Nacional
+      item.'
+open_questions:
+  - id: oq-sir-original
+    question: What does the original Sir! text of September 1954 say, and who was E. W. Grenfell?
+    next_sources:
+      - doc-sir-1954-09-grenfell-heligoland
+  - id: oq-el-nacional
+    question: What did El Nacional (Montevideo) and the Brazilian paper print, and on what dates?
+    next_sources:
+      - doc-verdens-gang-1954-12-19-loberg
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+  - id: oq-vg-text
+    question: What does the Verdens Gang text of 19 December 1954 say, read at the National Library of Norway?
+    next_sources:
+      - doc-verdens-gang-1954-12-19-loberg
+  - id: oq-steinman-source
+    question: Does Steinman (1986) or Steinman and Stevens (1987) name a source for pairing seven bodies with Spitsbergen?
+    next_sources:
+      - doc-steinman-stevens-1987-ufo-crash-at-aztec
+  - id: oq-braenne-pages
+    question: Which pages of the Brænne article carry the Sir! and Verdens Gang passages? Two readings gave 16-17 and 17-18
+      (Sir!) and 15-16 and 16-17 (Verdens Gang).
+    next_sources:
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+claims_ledger:
+  - claim: A disc came down on Heligoland, a former German U-boat base, and seven burned bodies of similar height were found.
+    refs:
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-sir-1954-09-grenfell-heligoland
+    status_as_written: Printed in Sir! (Sept 1954) as Brænne reports it; no other source, witness or official file found.
+  - claim: A retired Norwegian scientist, Dr. Hans Larsen Løberg, gave preliminary findings in Oslo.
+    refs:
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-verdens-gang-1954-12-19-loberg
+    status_as_written: Verdens Gang wrote that those asked in Oslo did not know the name; Brænne could not trace him either.
+  - claim: The disc was about 91 feet across, with push-button controls and a magnetic "beam-gun".
+    refs:
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-sir-1954-09-grenfell-heligoland
+    status_as_written: As Brænne reports the Sir! text; he writes that the beam-gun, heavy water and bodies were not in earlier
+      Spitsbergen sources.
+narrative_drift:
+  - topic: Place
+    earliest: '1952: Spitsbergen, six Norwegian jets, no bodies.'
+    later: 'Sept 1954 Sir!: Heligoland.'
+    refs:
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-sir-1954-09-grenfell-heligoland
+  - topic: Bodies
+    earliest: '1952: none.'
+    later: 'Sept 1954 Sir!: seven burned bodies; 1986-87 Steinman and Stevens: seven bodies tied to Spitsbergen.'
+    refs:
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-sir-1954-09-grenfell-heligoland
+      - doc-steinman-stevens-1987-ufo-crash-at-aztec
+  - topic: Russian writing
+    earliest: '1952: Russian symbols on the object.'
+    later: '19 Dec 1954 Verdens Gang: no "Russian writing".'
+    refs:
+      - doc-iur-1992-11-braenne-spitsbergen-legend
+      - doc-verdens-gang-1954-12-19-loberg
