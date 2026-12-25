@@ -14,8 +14,9 @@ description: 'On 6 February 1969 a fruit seller near a tractor-drivers'' school 
   window. The case sheet (ARX.0.0.33) adds in handwriting a paralysing light and fully covered occupants. The second SIOANI
   bulletin, as summarized by Schramm (2016), has two occupants about 1.40 m tall coming out while two stay inside, and an
   attempt to speak in a deep voice. A web post known only from a search summary (not read) gives a different framing: grapes,
-  a 19-year-old, two beings of about 1.5 m, police and a hospital, and an Air Force visit. No press report, UFO-research periodical
-  or skeptic account has been found; the sources are the Air Force file and one secondary summary.'
+  a 19-year-old, two beings of about 1.5 m, police and a hospital, and an Air Force visit. One Reuters item of 15 February 1969 (Toledo Blade) says the fruit
+  vendor told newsmen he had been misquoted and the beings were little red men, not green; the earlier press report is not found. No UFO-research periodical
+  or skeptic account has been found; the sources are the Air Force file, one secondary summary and that wire item.'
 referenced_by:
   - top-sioani
   - doc-sioani-1969-02-06-pirassununga-ci-023
@@ -30,6 +31,7 @@ members:
     - doc-arx-0280
     - doc-schramm-2016-fab-objetos-aereos
     - doc-suenaga-patreon-pirassununga-1969
+    - doc-blade-1969-02-15-pirassununga-vendor-reviews-spacemens-hue
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
@@ -78,6 +80,14 @@ timeline:
       - ref: doc-sioani-1969-02-06-pirassununga-ci-023
         strength: verified_primary
       - ref: doc-fab-1969-sioani-boletim-arx-0059
+        strength: verified_primary
+  - when: 14-15 Feb 1969
+    start: '1969-02-14'
+    what: A Reuters item from Sao Paulo, printed in the Toledo Blade on 15 February, says a fruit vendor reported to have seen little green men leave a landed flying saucer near Pirassununga told newsmen on Friday the 14th that he was misquoted and the beings were little red men.
+    records:
+      - rpt-1969-02-06-pirassununga-sioani-ci-023
+    sources:
+      - ref: doc-blade-1969-02-15-pirassununga-vendor-reviews-spacemens-hue
         strength: verified_primary
   - when: '2016'
     start: '2016'
@@ -132,6 +142,22 @@ conflicts:
           - doc-suenaga-patreon-pirassununga-1969
         value: Pinheiros district; Air Force school visit (unchecked summary)
     next_step: 'Next: read the post.'
+  - id: cf-pirassununga-being-colour
+    record: rpt-1969-02-06-pirassununga-sioani-ci-023
+    field: summary
+    description: The SIOANI sheet and bulletin say the occupants were fully covered (a handwritten line) and give no colour. A Reuters item of 15 February 1969 says an earlier press report had them green and that the vendor, now saying he was misquoted, called them little red men. The Reuters text does not date the sighting or tie the vendor to the sheet.
+    status: open
+    candidates:
+      - value: fully covered occupants, no colour given
+        refs:
+          - doc-sioani-1969-02-06-pirassununga-ci-023
+      - value: little green men (earlier press report, as the Reuters item describes it; not seen)
+        refs:
+          - doc-blade-1969-02-15-pirassununga-vendor-reviews-spacemens-hue
+      - value: little red men (the vendor, as quoted on 14 Feb)
+        refs:
+          - doc-blade-1969-02-15-pirassununga-vendor-reviews-spacemens-hue
+    next_step: Find the earlier Brazilian or wire report of 7 to 13 February 1969.
 open_questions:
   - id: oq-pirassununga-time
     question: Does "8,15p" on the form mean 08:15 or 20:15? The archive reads it as 08:15; the web summary says morning.
@@ -142,7 +168,7 @@ open_questions:
     records:
       - rpt-1969-02-06-pirassununga-sioani-ci-023
   - id: oq-pirassununga-press
-    question: Did a São Paulo daily or a Pirassununga paper report the case in February 1969?
+    question: A Reuters item in the Toledo Blade of 15 February 1969 shows the press had covered a Pirassununga landing story by 14 February, but the first report is not found. Which São Paulo daily or Pirassununga paper carried it, and is the vendor the SIOANI witness?
     records:
       - rpt-1969-02-06-pirassununga-sioani-ci-023
   - id: oq-pirassununga-31may

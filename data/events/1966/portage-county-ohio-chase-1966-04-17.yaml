@@ -24,6 +24,7 @@ members:
   documents:
     - doc-record-courier-1966-04-18-saucer-86-miles
     - doc-record-courier-1966-04-18-ufo-probe-unit
+    - doc-record-courier-1966-04-18-p6-portage-county-chase-continued
     - doc-quad-city-times-1966-04-18-a-flying-saucer-chase
     - doc-record-courier-1966-04-19-saucer-skeptics
     - doc-record-courier-1966-04-19-investigator-genuine
@@ -88,6 +89,14 @@ timeline:
     sources:
       - ref: doc-record-courier-1966-04-19-saucer-skeptics
         strength: verified_primary
+  - when: Apr 17, 1966 (Sunday, as told on 18 April)
+    start: '1966-04-17'
+    what: The deputy is interviewed by the Record-Courier and, per the page 6 continuation, questioned by a Pittsburgh district NICAP investigator; he says he was a sceptic until now, describes a humming sound, a stream of light behind the object and an antenna-like projection, and says he saw no cockpit or windows.
+    records:
+      - rpt-1966-04-17-portage-county-deputies-chase
+    sources:
+      - ref: doc-record-courier-1966-04-18-p6-portage-county-chase-continued
+        strength: verified_primary
   - when: Apr 18, 1966
     start: '1966-04-18'
     what: Local and AP front pages; Project Blue Book's chief says he has not reached the deputies and is trying to reach the Mantua chief; a sidebar compares the object with the Beaver Falls picture.
@@ -95,6 +104,8 @@ timeline:
       - ref: doc-record-courier-1966-04-18-ufo-probe-unit
         strength: verified_primary
       - ref: doc-record-courier-1966-04-18-saucer-86-miles
+        strength: verified_primary
+      - ref: doc-record-courier-1966-04-18-p6-portage-county-chase-continued
         strength: verified_primary
   - when: Apr 19, 1966
     start: '1966-04-19'
@@ -156,15 +167,30 @@ conflicts:
       - value: negative being sent to the Air Force; release awaited Air Force view
         refs:
           - doc-quad-city-times-1966-04-18-a-flying-saucer-chase
+      - value: personnel at Wright-Patterson Air Force Base asked the chief not to let the picture be published until their UFO investigators had seen it on Monday (page 6 continuation)
+        refs:
+          - doc-record-courier-1966-04-18-p6-portage-county-chase-continued
+  - id: cf-camera-model
+    record: rpt-1966-04-17-mantua-police-chief-photograph
+    field: the camera used for the Mantua chief's picture
+    status: open
+    description: Page 6 of 18 April says a Brownie Stargazer camera; the 19 April caption says a Brownie Starflex. One may be a misprint.
+    candidates:
+      - value: Brownie Stargazer
+        refs:
+          - doc-record-courier-1966-04-18-p6-portage-county-chase-continued
+      - value: Brownie Starflex
+        refs:
+          - doc-record-courier-1966-04-19-saucer-skeptics
 open_questions:
   - id: oq-portage-bluebook
     question: Does Blue Book hold a file for the Ravenna / Mantua entry of 17 April 1966, and does it include the deputies' statements or the chief's negative? Only the listing line was seen.
     records:
       - bluebook-1966-04-17-ravenna-mantua-ohio
   - id: oq-portage-page6
-    question: What do the page 6 continuation of the lead story and the 'mystery auto' piece of 19 April say? Not read.
+    question: Page 6 of 18 April is now read. What does the 'mystery auto' piece of 19 April say? Not read.
     records:
-      - doc-record-courier-1966-04-18-saucer-86-miles
+      - doc-record-courier-1966-04-18-p6-portage-county-chase-continued
   - id: oq-portage-ufo-research
     question: What did NICAP and other UFO-research groups conclude? No NICAP, APRO, later UFO-research or skeptic account was found.
     records:
@@ -183,12 +209,22 @@ claims_ledger:
     status_as_written: Stated by the local paper; two officers named there.
     refs:
       - doc-record-courier-1966-04-18-saucer-86-miles
+  - claim: The object was guided by something or someone and was very manoeuvrable.
+    status_as_written: The deputy's inference as printed on page 6 of the 18 April local paper; he says he saw no cockpit or windows. Not in the AP story read.
+    refs:
+      - doc-record-courier-1966-04-18-p6-portage-county-chase-continued
   - claim: The object resembled the 1965 Beaver Falls photograph.
     status_as_written: Deputy said so after being shown a reproduction by a Beaver Falls newsman.
     refs:
       - doc-record-courier-1966-04-18-saucer-86-miles
       - doc-record-courier-1966-04-19-investigator-genuine
 narrative_drift:
+  - topic: what the deputy infers about the object
+    earliest: '1966-04-18, local page 6: no doubt it was guided by something or someone; sceptic until now; antenna-like projection; trailing stream of light; steady hum'
+    later: '1966-04-18, AP: hum like a transformer; resembles a flashlight head (no guidance claim in the text read)'
+    refs:
+      - doc-record-courier-1966-04-18-p6-portage-county-chase-continued
+      - doc-quad-city-times-1966-04-18-a-flying-saucer-chase
   - topic: what the object resembled
     earliest: '1966-04-18: A saucer-shaped disc (local); like the head of a flashlight and two table saucers put together (AP)'
     later: '1966-04-19: Compared with the Beaver Falls picture, with a trailing light'
