@@ -4,7 +4,7 @@ At about 2215 PDST on 24 July 1952, thirteen men of the 1501st Maintenance Squad
 
 Reports say what was reported. The Blue Book "Unidentified" listing and the observers' own comparisons (not a plane's light, flare, star or planet) are attributed analyses, not facts about the evening.
 
-**Source mix:** official: one primary file (the Blue Book case file, six frames) plus two listings; press: none found; UFO-research and proponent: two NICAP web pages and a later unknowns list; skeptic: none found; academic: none. The record is thin and this write-up is short for that reason.
+**Source mix:** official: one primary file (the Blue Book case file, six frames) plus two listings; press: none on this sighting (a San Francisco Chronicle page of 27 July 1952 was read; it covers East Bay sightings of the evening of 26 July, see `evt-east-bay-california-1952-07-26`); UFO-research and proponent: two NICAP web pages and a later unknowns list; skeptic: none found; academic: none. The record is thin and this write-up is short for that reason.
 
 <!-- xenograph:counts evt-travis-afb-california-1952-07-24 -->
 | Kind | Count | Breakdown |
