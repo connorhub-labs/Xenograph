@@ -10,7 +10,7 @@ Reports say what was reported. No source in the archive offers an identification
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 2 Project Blue Book, 1 from other documents |
-| Documents | 4 | 3 verified_ocr, 1 located |
+| Documents | 5 | 3 verified_ocr, 1 located, 1 verified |
 | People | 2 | 1 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 1. `oq-lang0725-ampm`: a.m. or p.m.? The transcript gives no a.m./p.m.; the bright, cloudless sky it describes points to midday only by inference.
 2. `oq-lang0725-bluebook`: are Blue Book files 1610 and 1660 this case, and what did Blue Book conclude?
-3. `oq-lang0725-press`: was there local press or radio coverage, and which did the witness mean? None found.
+3. `oq-lang0725-press`: was there local press or radio coverage, and which did the witness mean? None found. An Evening Star editorial of 25 July (p. A-12, `doc-evening-star-1952-07-25-pa12-multiplying-saucers-editorial`, read on the page image) discusses saucer reports in general and does not mention this sighting.
 4. `oq-lang0725-atic`: what did ATIC do with its copy?
 5. `oq-lang0725-place`: which street and traffic circle? The sketch image was not viewed.
 
