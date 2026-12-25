@@ -1,27 +1,192 @@
 id: evt-pontal-sao-paulo-1954-11-04
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Pontal, São Paulo landing report, 4 November 1954
 category: uap
 period:
-  start:
-    as_written: November 4, 1954
-    value: '1954-11-04'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-apro-1957-07-bulletin-we-have-visitors
-    pages: '9'
-    verification: verified_ocr
-description: 'Incident 5 of Olavo Fontes''s 1957 APRO Bulletin article: near a river at Pontal, São Paulo state, a labourer
-  is said to have reported an object landing and three small figures collecting samples. Not compiled; only the start of the
-  item was seen in a page summary.'
+  start: '1954-11-04'
+  end: '1954-11-04'
+  note: Night of 4 November 1954 as given in the 1957 article; no time of night stated.
+description: On the night of 4 November 1954 a labourer fishing near the Pardo river at Pontal, São Paulo state, is said to
+  have seen a glowing, silvery object come down wobbling and hover about six feet above the ground close to him. Three small
+  figures, about three feet tall, dark brown, in white clothes and tight skullcaps, left it through a side opening, gathered
+  grass, herbs and leaves, and filled a metal tube with river water; the object then left vertically and silently. The man
+  was paralysed with fear. The earliest account found is Olavo Fontes's article in the APRO Bulletin of July 1957, about two
+  and a half years later; later UFO-research books repeat it with variations. No contemporary press report, official file
+  or skeptic analysis has been found, so this is a short write-up resting on one account.
 referenced_by:
   - doc-apro-1957-07-bulletin-we-have-visitors
 members:
+  reports:
+    - pontal-1954-11-04-fisherman-landing-report
   documents:
     - doc-apro-1957-07-bulletin-we-have-visitors
+    - doc-apro-1957-07-fontes-incident-5-pontal
+    - doc-patrickgross-urecat-000066-pontal
+    - doc-fontes-ufo-report-from-brazil-1
+    - doc-lorenzen-1967-flying-saucer-occupants
+    - doc-vallee-1969-magonia-327
+    - doc-lorenzen-1962-great-flying-saucer-book
+    - doc-hall-1988-uninvited-guests
+  people:
+    - witness:pontal-1954-fisherman
+    - person:olavo-fontes
+    - person:coral-lorenzen
+    - person:jacques-vallee
+    - person:gordon-creighton
+    - person:richard-hall
 record_meta:
   created: '2026-12-16'
   created_by: xenograph (claude)
+region: Pontal, São Paulo state, Brazil
+case_types:
+  - close_encounter
+duration:
+  as_written: not stated
+  source: pontal-1954-11-04-fisherman-landing-report
+  note: No duration given in the article.
+witnesses_summary:
+  - role: civilian
+    note: One local labourer; residents who heard him are reported to have spoken to the press.
+    source: pontal-1954-11-04-fisherman-landing-report
+objects_summary:
+  text: A glowing silvery body like two washbowls placed together, about 10-15 feet across, hovering six feet up; three figures
+    about 3 feet tall in white with skullcaps.
+  source: pontal-1954-11-04-fisherman-landing-report
+timeline:
+  - when: Nov-Dec 1954
+    start: 1954-11
+    what: Fontes says five more reports of the same kind were recorded in Brazil in this period; none is identified in the
+      article.
+    records: []
+    sources:
+      - ref: doc-apro-1957-07-fontes-incident-5-pontal
+        strength: verified_ocr_or_transcription
+  - when: 4 Nov 1954, night
+    start: '1954-11-04'
+    what: A labourer fishing near the Pardo river at Pontal reports an object landing and three small figures collecting plants
+      and water, per Fontes (1957).
+    records:
+      - pontal-1954-11-04-fisherman-landing-report
+    sources:
+      - ref: doc-apro-1957-07-fontes-incident-5-pontal
+        strength: verified_ocr_or_transcription
+  - when: Jul 1957
+    start: 1957-07
+    what: Fontes publishes the account as Incident 5 of "We Have Visitors" in the APRO Bulletin (pp. 9-10), the earliest print
+      found.
+    records:
+      - pontal-1954-11-04-fisherman-landing-report
+    sources:
+      - ref: doc-apro-1957-07-fontes-incident-5-pontal
+        strength: verified_ocr_or_transcription
+  - when: 1962-1969
+    start: '1962'
+    what: Lorenzen (1962/66, 1966, 1967), Vallée and Creighton (1966; Passport to Magonia, 1969) and Binder (1967) repeat
+      the case, per the catalogue entry (books not seen).
+    records: []
+    sources:
+      - ref: doc-patrickgross-urecat-000066-pontal
+        strength: secondary_only
+  - when: '1988'
+    start: '1988'
+    what: Hall lists the case in Uninvited Guests (p. 60), per the catalogue entry; Rosales lists it c. 2001.
+    records: []
+    sources:
+      - ref: doc-patrickgross-urecat-000066-pontal
+        strength: secondary_only
+conflicts:
+  - id: cf-pontal-skin-colour
+    record: pontal-1954-11-04-fisherman-landing-report
+    field: details
+    description: 'Skin colour of the figures: dark brown in Fontes (1957); the catalogue entry says other sources give "black"
+      or "completely dark".'
+    status: open
+    candidates:
+      - value: dark brown
+        refs:
+          - doc-apro-1957-07-fontes-incident-5-pontal
+      - value: black / completely dark
+        refs:
+          - doc-patrickgross-urecat-000066-pontal
+    related_analyses: []
+    next_step: '"Lean: later versions simplify \"dark brown\". Next: read the Lorenzen, Vallée and Creighton texts."'
+  - id: cf-pontal-opening
+    record: pontal-1954-11-04-fisherman-landing-report
+    field: details
+    description: 'Form of the side opening: "a window" in Fontes (1957); a sliding door in Ferguson (1972), per the catalogue
+      entry.'
+    status: open
+    candidates:
+      - value: a window at the side
+        refs:
+          - doc-apro-1957-07-fontes-incident-5-pontal
+      - value: sliding door
+        refs:
+          - doc-patrickgross-urecat-000066-pontal
+    related_analyses: []
+    next_step: '"Lean: Ferguson paraphrases. Next: read Ferguson p. 196."'
+  - id: cf-pontal-press
+    record: pontal-1954-11-04-fisherman-landing-report
+    field: details
+    description: 'Press coverage: Fontes (1957) says residents told the press what the man said; the catalogue entry says
+      Fontes states local newspapers did not publish the story (from a Fontes text not seen by us).'
+    status: open
+    candidates:
+      - value: residents told the press
+        refs:
+          - doc-apro-1957-07-fontes-incident-5-pontal
+      - value: newspapers did not publish it
+        refs:
+          - doc-patrickgross-urecat-000066-pontal
+          - doc-fontes-ufo-report-from-brazil-1
+    related_analyses: []
+    next_step: '"Lean: the two may mean a statement to reporters versus a printed story. Next: read the Fontes text and search
+      Brazilian papers of November 1954."'
+open_questions:
+  - id: oq-pontal-press
+    question: Did any Brazilian newspaper print the story in November 1954? None found; Fontes is cited as saying none did.
+  - id: oq-pontal-source
+    question: How did Fontes learn of the case, and did he or anyone else interview the witness?
+  - id: oq-pontal-lorenzen-visibility
+    question: A retelling reportedly says the witness could barely see the figures for lack of light; the article does not
+      say this and the book was not seen.
+  - id: oq-pontal-time
+    question: At what hour of the night, and at which stretch of the river?
+claims_ledger:
+  - claim: A labourer saw an object land and three small figures collect samples.
+    status_as_written: Single account in Fontes (1957); no independent record; Fontes says he includes it because of its resemblance
+      to other occupant stories, which he does not count as evidence.
+    refs:
+      - doc-apro-1957-07-fontes-incident-5-pontal
+  - claim: Residents said the witness was not drunk and had not heard of flying saucers.
+    status_as_written: Reported by Fontes as what residents told the press; no press item found.
+    refs:
+      - doc-apro-1957-07-fontes-incident-5-pontal
+narrative_drift:
+  - topic: Size of the object
+    earliest: About 10 to 15 feet (Fontes, 1957).
+    later: About 4.5 m (Ferguson, 1972, per the catalogue entry); the catalogue converts to 3-5 m. 15 feet is about 4.6 m,
+      so these may agree.
+    refs:
+      - doc-apro-1957-07-fontes-incident-5-pontal
+      - doc-patrickgross-urecat-000066-pontal
+  - topic: Skin colour
+    earliest: Dark brown (Fontes, 1957).
+    later: '"Black" or "completely dark" in other versions, per the catalogue entry.'
+    refs:
+      - doc-apro-1957-07-fontes-incident-5-pontal
+      - doc-patrickgross-urecat-000066-pontal
+  - topic: Side opening
+    earliest: '"What seemed to be a window" (Fontes, 1957).'
+    later: A sliding door (Ferguson, 1972).
+    refs:
+      - doc-apro-1957-07-fontes-incident-5-pontal
+      - doc-patrickgross-urecat-000066-pontal
+  - topic: Added detail
+    earliest: No boots or eye description in Fontes (1957).
+    later: The catalogue entry lists boots and large black eyes; which book first added them is not known.
+    refs:
+      - doc-apro-1957-07-fontes-incident-5-pontal
+      - doc-patrickgross-urecat-000066-pontal
