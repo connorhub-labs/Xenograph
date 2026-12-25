@@ -6,8 +6,9 @@ description: About 2100 Pacific time on 30 July 1949 the Portland control tower 
   one white light hovering just south of the Columbia River near the Bonneville power lines. It stayed about 30 minutes, seemed
   to drop two flares and left to the east. An airline captain turned 180 degrees at an indicated 210 mph to intercept it and
   said it pulled away; a flight instructor at Troutdale, tower operators and four other airline pilots also saw it. The record
-  card gives it as comparable to a helicopter; Project Blue Book marked it Unidentified. The only source read in full is the
-  Blue Book case file; no press coverage or critical analysis was found.
+  card gives it as comparable to a helicopter; Project Blue Book marked it Unidentified. The Blue Book case file is the only full account; two 1949 press pieces
+  (an AP story of 2 August and a Reno editorial paragraph of 3 August) say the lights may have been fireworks set off by mountain
+  climbers.
 period:
   start: 1949-07-30T21:00-08:00
   end: 1949-07-30T21:30-08:00
@@ -38,6 +39,8 @@ explanation_families:
     label: A helicopter or other known plane
   - id: not_identified
     label: Object not identified
+  - id: other_light_source
+    label: Fireworks or flares set off by climbers on Mt. Hood
 members:
   reports:
     - bluebook-1949-07-30-mt-hood-oregon
@@ -52,6 +55,8 @@ members:
     - doc-gross-bluebook-unknowns-1949
     - doc-uforeleases-hs1-416511228-flying-discs-1949
     - doc-randle-project-blue-book-exposed-mthood19490730
+    - doc-stcloudtimes-1949-08-02-p2-portland-or-oregon-flying-saucer-story-proven-false
+    - doc-renogazette-1949-08-03-p6-portland-or-mysterious-lights-alarm-portland
   people:
     - witness:mt-hood-1949-airline-captain
     - witness:mt-hood-1949-tower-operator-1
@@ -61,6 +66,7 @@ members:
     - ana-bluebook-1949-07-30-mt-hood-oregon-af-evaluation
     - ana-mt-hood-1949-helicopter-impression
     - ana-mt-hood-1949-b29-only-known-plane
+    - ana-mt-hood-1949-press-climbers-fireworks
 timeline:
   - records:
       - bluebook-1949-07-30-mt-hood-oregon
@@ -109,6 +115,25 @@ timeline:
     start: '1949-08-01'
     what: McChord Flight Service Center report on the sighting.
     when: 1 Aug 1949
+  - records:
+      - ana-mt-hood-1949-press-climbers-fireworks
+    sources:
+      - ref: doc-stcloudtimes-1949-08-02-p2-portland-or-oregon-flying-saucer-story-proven-false
+        strength: verified_primary
+    start: '1949-08-02'
+    what: An Associated Press story from Portland, printed in a Minnesota paper under a headline calling the saucer story
+      proven false, says the lights may have been fireworks and flares set off by Mt. Hood climbers, and that the Air Force asked
+      the pilots not to talk (p. 2).
+    when: 2 Aug 1949
+  - records:
+      - ana-mt-hood-1949-press-climbers-fireworks
+    sources:
+      - ref: doc-renogazette-1949-08-03-p6-portland-or-mysterious-lights-alarm-portland
+        strength: verified_primary
+    start: '1949-08-03'
+    what: An unsigned Reno Evening Gazette editorial paragraph repeats that the Portland lights were climbers' fireworks and
+      that the air force kept to its usual secrecy (p. 6).
+    when: 3 Aug 1949
   - records:
       - bluebook-1949-07-30-mt-hood-oregon
     sources:
@@ -171,6 +196,27 @@ conflicts:
       - ana-bluebook-1949-07-30-mt-hood-oregon-af-evaluation
     next_step: '"Lean: none. Next: the airline captain''s own statement, if it survives, and Portland press of 31 Jul-1 Aug
       1949."'
+  - id: cf-mt-hood-flares-source
+    record: bluebook-1949-07-30-mt-hood-oregon
+    field: details
+    description: 'Source of the flares and lights: the tower said the object dropped two white flares (case file), while the
+      press says the lights may have been 15 flares, a rocket and light bombs set off by Mt. Hood climbers. The press also
+      gives two pilots, one tower operator and 15 minutes with the airport closed, against the file''s 30 minutes, two operators,
+      an instructor and five airline pilots.'
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-1949-07-30-mt-hood-incident-416
+        value: an object seemed to drop two white flares, hovering about 30 minutes (pp. 3, 6, 9)
+      - refs:
+          - doc-stcloudtimes-1949-08-02-p2-portland-or-oregon-flying-saucer-story-proven-false
+          - doc-renogazette-1949-08-03-p6-portland-or-mysterious-lights-alarm-portland
+        value: lights and flares may have been climbers' fireworks (15 flares, a rocket, light bombs)
+    related_analyses:
+      - ana-mt-hood-1949-press-climbers-fireworks
+      - ana-bluebook-1949-07-30-mt-hood-oregon-af-evaluation
+    next_step: '"Lean: none. Next: the Portland papers of 31 July-1 August 1949 and any Air Force or climbers'' record of the
+      timing."'
   - id: cf-mt-hood-altitude
     record: bluebook-1949-07-30-mt-hood-oregon
     field: features.altitude
@@ -195,9 +241,18 @@ open_questions:
     next_sources:
       - doc-nicap-1949-07-30-mt-hood
   - id: oq-mt-hood-first-print
-    question: Where did the case first reach print? No press coverage was found; the Oregonian and Oregon Journal of 31 July-1
-      August 1949 and the wire services are unchecked leads.
+    question: Where did the case first reach print? The earliest print found is an AP story of 2 August 1949 (a Minnesota
+      paper); the Oregonian and Oregon Journal of 31 July-1 August 1949 and the first wire story are unchecked leads.
     records:
+      - bluebook-1949-07-30-mt-hood-oregon
+      - ana-mt-hood-1949-press-climbers-fireworks
+    next_sources:
+      - doc-stcloudtimes-1949-08-02-p2-portland-or-oregon-flying-saucer-story-proven-false
+  - id: oq-mt-hood-climbers-timing
+    question: Did the Mt. Hood climbers' flares match the lights in time and place (the file puts them east of Portland near
+      Troutdale and Stevenson, 2100-2130P), and why does the Air Force letter of 9 August not mention them?
+    records:
+      - ana-mt-hood-1949-press-climbers-fireworks
       - bluebook-1949-07-30-mt-hood-oregon
   - id: oq-mt-hood-helicopter-check
     question: Was any helicopter or other plane flying near Portland at 2100P? The file records only the B-29 check.
@@ -224,6 +279,12 @@ claims_ledger:
       - doc-bb-1949-07-30-mt-hood-incident-416
     status_as_written: A tower operator's impression and the wording of the record card; the airline captain's pursuit report
       does not fit it, and the file names no helicopter.
+  - claim: The lights were fireworks set off by Mt. Hood climbers.
+    refs:
+      - doc-stcloudtimes-1949-08-02-p2-portland-or-oregon-flying-saucer-story-proven-false
+      - doc-renogazette-1949-08-03-p6-portland-or-mysterious-lights-alarm-portland
+    status_as_written: 'AP: the lights "may have been" the climbers'' fireworks, from the climb chairman''s account; the Gazette
+      states it more flatly as its own comment. No check against the pilots'' accounts is reported.'
 narrative_drift:
   - topic: How the case is listed
     earliest: 'Case file, Aug 1949: a McChord report and a division letter with two red lights and one white light, hovering
@@ -233,6 +294,15 @@ narrative_drift:
       - doc-bb-1949-07-30-mt-hood-incident-416
       - doc-nicap-1949-chronology-mthood19490730
       - doc-gross-bluebook-unknowns-1949
+  - topic: What the lights were
+    earliest: 'AP, 2 Aug 1949: two pilots and a tower operator saw red lights and flares east of the airport for about 15 minutes;
+      they may have been climbers'' fireworks; the Air Force asked the pilots not to talk.'
+    later: 'Reno Evening Gazette, 3 Aug 1949: stated as settled in an editorial paragraph (climbers touched off fireworks).
+      Case file, 1-9 Aug 1949: a 30-minute hover, a pursuit, a B-29 check and no mention of climbers.'
+    refs:
+      - doc-stcloudtimes-1949-08-02-p2-portland-or-oregon-flying-saucer-story-proven-false
+      - doc-renogazette-1949-08-03-p6-portland-or-mysterious-lights-alarm-portland
+      - doc-bb-1949-07-30-mt-hood-incident-416
   - topic: Witness names
     earliest: 'Case file: names and addresses blacked out on the microfilm copy.'
     later: 'Gross: names were copied by a researcher at Maxwell AFB in 1974 and appear in later listings.'
