@@ -1,12 +1,12 @@
-# v0.208.0
+# v0.209.0
 
 4 build branches merged. No new worked events.
 
-- **`e-media-n22`.** Record files: 18 added, 0 changed. Commits: Add Blue Book record cards and photographs for media batch n22 (17 events).
-- **`e-media-n24`.** Record files: 16 added, 0 changed. Commits: Media batch n24: FAA SkyWatch and Navy hazard report pages, AARO hearing slide, hearing and PA meeting links.
-- **`npfoldc35`.** Record files: 14 added, 11 changed. Commits: Fold in newspaper pages: Portage, Gulfport, Pirassununga, Pine, Waldport/The Two; four stubs.
-- **`e-media-n23`.** Record files: 19 added, 0 changed. Commits: Media batch n23: Blue Book record cards for 18 events and the NARA Galesburg-Moline film.
+- **`npfoldc36`.** Record files: 10 added, 5 changed. Commits: Fold in eight newspaper pages: Great Falls 1975, Phoenix flare 2000, Kitei 2004-2006, Mexico IR video 2004.
+- **`e-us-cia-join2`.** Record files: 1 added, 47 changed. Commits: Join CIA reading-room batches into col-cia-reading-room-ufo. From the branch's release note: The CIA reading-room collection now lists 221 recorded items, with grouped accounts of what the papers contain and what remains unread or blacked out.
+- **`e-relfix1224t`.** Record files: 8 added, 5 changed. Commits: Fold in four newspaper pages (Tinley Park 2004, Waldport/The Two 1975).
+- **`e-ca-p0051`.** Record files: 47 added, 0 changed. Commits: Canada files: light reports from running pages 51-100 (43 reports, 4 analyses).
 
-Fold-in citation check (taken from the merged changes): `npfoldc35`: all 10 added or changed document records are cited by at least one other record under `data/`.
+Fold-in citation check (taken from the merged changes): `npfoldc36`: all 8 added or changed document records are cited by at least one other record under `data/`. `e-us-cia-join2`: all 37 added or changed document records are cited by at least one other record under `data/`. `e-relfix1224t`: all 3 added or changed document records are cited by at least one other record under `data/`.
 
 These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
