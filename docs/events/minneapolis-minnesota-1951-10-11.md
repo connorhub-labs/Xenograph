@@ -10,7 +10,7 @@ Reports say what was reported. The Air Force evaluation and McDonald's presentat
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 2 Project Blue Book, 2 from other documents |
-| Documents | 11 | 4 verified, 2 located, 2 secondary_only, 2 verified_ocr, 1 known_unlocated |
+| Documents | 12 | 5 verified, 2 located, 2 secondary_only, 2 verified_ocr, 1 known_unlocated |
 | People | 4 | 2 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 4 | 3 different authors |
 | Links | 0 |  |
@@ -75,6 +75,8 @@ All four are open.
 
 See the record: the card on its images, the Grudge fact list, the 133rd Fighter Interceptor Wing link and the plane type, press coverage, one case or two, and any skeptic identification. Not searched in full: Ruppelt's book, Loren Gross's 1951 history, the NICAP page.
 
-## 7. Newspaper leads (none located)
+## 7. Newspaper leads
 
-Minneapolis Star and Morning Tribune, 11-12 October 1951; St. Paul Pioneer Press; AP and UP wire stories on General Mills balloon men; the Minnesota Digital Newspaper Hub. All known_unlocated.
+Page 12 of the Minneapolis Morning Tribune of 12 October 1951 was read on the page image (`doc-startribune-1951-10-12-ap-no-its-not-minneapolis`). It has no account of the sighting; its only related item is a short AP Washington piece about Air Force remarks on giant stratosphere balloons, naming no place or witness. It is context at most, not coverage of this case.
+
+Still not located: other pages of the Minneapolis Star and Morning Tribune, 11-13 October 1951; St. Paul Pioneer Press; AP and UP wire stories on General Mills balloon men; the Minnesota Digital Newspaper Hub. All known_unlocated.
