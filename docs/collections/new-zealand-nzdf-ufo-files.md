@@ -12,7 +12,7 @@ This is a collection (`col-new-zealand-nzdf-ufo-files`): the New Zealand Defence
 | Reports | 31 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
