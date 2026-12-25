@@ -6,7 +6,7 @@ This is a collection (`col-canada-government-ufo-files`): the Canadian federal g
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 3 | 30 files in the publisher's counts |
-| Documents | 55 | 29 located, 20 verified, 5 verified_ocr, 1 known_unlocated |
+| Documents | 55 | 28 located, 21 verified, 5 verified_ocr, 1 known_unlocated |
 | Events | 5 | 1 stubs, 4 compiled |
 | Analyses | 8 | 8 different authors |
 | Reports | 56 |  |
