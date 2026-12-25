@@ -5,25 +5,27 @@ This is a collection (`col-spain-air-force-ufo-files`): the UFO case files of th
 <!-- xenograph:counts col-spain-air-force-ufo-files -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Releases | 2 | 164 files in the publisher's counts |
-| Documents | 116 | 112 located, 4 verified |
+| Releases | 3 | 167 files in the publisher's counts |
+| Documents | 116 | 102 located, 14 verified |
 | Events | 0 |  |
-| Analyses | 0 | 0 different authors |
-| Conflicts | 3 | 3 open |
+| Analyses | 15 | 8 different authors |
+| Reports | 23 |  |
+| Conflicts | 4 | 4 open |
 | Open questions | 3 |  |
-| Timeline entries | 6 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 <!-- xenograph:releases col-spain-air-force-ufo-files -->
-### EA-1992-1999: Declassification by the Air Force, 1992-1999, 1992-01 (84 files in the publisher's count)
+### EA-1992-1999: Declassification by the Air Force, 1992-1999, 1992-09-25 (84 files in the publisher's count)
 
-File count as given by the civilian adviser (82 case files, four of them "bis", and two files of lists and rules). The declassification stamps on the files read so far carry dates from November 1992 to November 1995 ("Escrito JEMA" or "EMA/DOP" with a number). The order of release is in a 2017 spreadsheet in the BVD, not read here.
+File count as given by the civilian adviser (82 case files, four of them "bis", and two files of lists and rules). The adviser's 2017 spreadsheet lists 80 declassification orders of the Chief of Air Staff (JEMA) from 25 September 1992 (San Javier 1962, Montanchez 1967, Villa Cisneros 1968) to 21 April 1999 (the lists file), with "bis" supplements, prepared by two MOA intelligence officers in turn; total 1,953 pages and 122 cases. Stamps on the files read carry "Escrito JEMA" or "EMA/DOP" with a number and date.
 
-- The rules file ("NORMATIVA OVNI DEL EA", 1968-1985) and the 1991-1992 list of files are part of the release. (`doc-ea-exp-normativa`, `doc-ea-exp-listado`)
+- The rules file ("NORMATIVA OVNI DEL EA") was declassified on 11 December 1996 and the lists file on 21 April 1999, the last order. (`doc-ballester-olmos-2017-expedientes-ovni-desclasificados-bvd`)
+- A first MOA list of 13 March 1992 counted 62 files; the rest were found during the search for lost cases. (`doc-ballester-olmos-2017-expedientes-ovni-desclasificados-bvd`)
 
-- **Records listed (files and documents about the release):** 4 (3 located, 1 verified)
+- **Records listed (files and documents about the release):** 4 (2 verified, 2 located)
 
 ### BVD-2016: Online publication in the Biblioteca Virtual de Defensa (22 September 2016), 2016-09-22 (80 files in the publisher's count)
 
@@ -31,13 +33,19 @@ Count as given by the civilian adviser in October 2016; the BVD title index read
 
 - Each case file opens with the MOA intelligence section's declassification summary, which gives the office's own identification of the sighting. (`doc-ea-exp-680517`, `doc-ea-exp-6809vr`)
 
-- **Records listed (files and documents about the release):** 84 (82 located, 2 verified)
+- **Records listed (files and documents about the release):** 84 (73 located, 11 verified)
+
+### BVD-2017-2018: Corrections and additions in the BVD (2017 to January 2018), 2018-01 (3 files in the publisher's count)
+
+By the adviser's addendum of December 2017: missing pages were restored, the missing case file was added as BVD number 81, the rules file as number 83 and the 18-page lists file as number 84 (online from mid-January 2018). Which BVD record holds file 81 was not established here.
+
+- **Records listed (files and documents about the release):** 3 (2 located, 1 verified)
 
 ### Further releases
 
 Status: ended (checked 2026-12-25). The adviser describes the process as closed in 1999; a 2024 press report (not read) says the Ministry answered a transparency request by pointing to the BVD as holding all the information.
 
-- **How a new release is caught:** Check the BVD microsite once it is out of maintenance for added files (for example GRUCEMAC NOV92 or a PDF for EVA-21, 1992).
+- **How a new release is caught:** Check the BVD microsite once it is out of maintenance for added files and for the record of BVD number 81.
 - **Sources:** `doc-ballester-olmos-2016-10-13-expedientes-online`, `doc-elconfidencialdigital-2024-11-17-ejercito-aire-no-desclasificar`
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -148,4 +156,4 @@ Files are read on the page images, in batches of about 50 PDF pages; the PDF's O
 
 ## 4. Source mix
 
-Official: the files themselves and the BVD catalogue (read in Internet Archive captures). UFO-research and proponent side: the civilian adviser's 2016 article (read through a summary) and his blog; his 1993, 1997 and 1999 papers and his 2017 BVD paper were not read (account needed or site in maintenance). Press: two 2022-2024 articles on transparency requests, not read (the site refused access); contemporary press on the cases is not recorded yet. Skeptic: the adviser writes as a researcher who explains most cases conventionally; no separate skeptic study of the collection found yet. Academic: none found. A secondary web compilation (`doc-brokenufo-2026-03-25-desclasificacion-ovni-ejercito-del-aire`) is used only as a pointer. The press, proponent and academic sides are thin.
+Official: the files themselves and the BVD catalogue (read in Internet Archive captures). UFO-research and proponent side: the civilian adviser's 2016 article (read through a summary) and his blog; his 2017 BVD paper with the release-order spreadsheet (read in full); his 1993, 1997 and 1999 papers were not read (account needed). Press: two 2022-2024 articles on transparency requests, not read (the site refused access); contemporary press on the cases is not recorded yet. Skeptic: the adviser writes as a researcher who explains most cases conventionally; no separate skeptic study of the collection found yet. Academic: none found. A secondary web compilation (`doc-brokenufo-2026-03-25-desclasificacion-ovni-ejercito-del-aire`) is used only as a pointer. The press, proponent and academic sides are thin.
