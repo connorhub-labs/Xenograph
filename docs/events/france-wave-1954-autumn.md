@@ -40,7 +40,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## Related records
 
-Stubs: `evt-quarouble-france-1954-09-10`, `evt-marignane-customs-france-1952-10`. Blue Book index entries dated in the period (not tied to the wave by the listing): `bluebook-1954-08-30-paris-france`, `bluebook-1954-09-07-france`, `bluebook-1954-09-07-france-2`, `bluebook-1954-09-30-lyon-france`, `bluebook-1954-10-france`. See also `evt-rouen-france-1954-03`.
+Stubs: `evt-quarouble-france-1954-09-10`. Compiled separately: [Marignane customs-officer report, October 1952](marignane-customs-france-1952-10.md) (`evt-marignane-customs-france-1952-10`). Blue Book index entries dated in the period (not tied to the wave by the listing): `bluebook-1954-08-30-paris-france`, `bluebook-1954-09-07-france`, `bluebook-1954-09-07-france-2`, `bluebook-1954-09-30-lyon-france`, `bluebook-1954-10-france`. See also `evt-rouen-france-1954-03`.
 
 ## Not read
 

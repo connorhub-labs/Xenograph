@@ -1,16 +1,202 @@
 id: evt-marignane-customs-france-1952-10
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Marignane customs-officer report, France, October 1952
 category: uap
 period:
-  start: 1952-10
-description: A report by a customs officer near Marignane, placed on 26-27 October 1952 by France-Soir (17 October 1954);
-  a widely cited 27 September 1954 date is said by Gross to be wrong. Not compiled yet.
+  start: '1952-10-26'
+  end: '1952-10-27'
+description: 'A customs officer on duty at Marignane airfield, near Marseille, reported that an object came down onto a runway
+  and left sparks on the night of 26-27 October 1952 (France-Soir, 17 October 1954); a 1977 retelling gives a cigar shape
+  instead. Sources are thin: two newspaper pieces, a 1954 aside, and a fabrication remark in a 1979 catalogue relayed by Gross.
+  A widely cited 27 September 1954 date is said by Gross to be wrong. The archive has no official record of it.'
 referenced_by:
   - evt-france-wave-1954-autumn
-members: {}
+members:
+  reports:
+    - rpt-1952-10-27-marignane-customs-officer
+  documents:
+    - doc-francesoir-1954-10-17-dossier
+    - doc-leprovencal-1954-01-08-customs-aside
+    - doc-leprovencal-1977-08-27-marignane
+    - doc-patrickgross-1954-01-04-marignane-page
+    - doc-figuet-ruchon-1979-ovni-premier-dossier
+    - doc-bourgogne-republicaine-1954-02-04
+    - doc-patrickgross-1954-french-flap-catalogue
+  analyses:
+    - ana-figuet-ruchon-1979-marignane
+  people:
+    - person:gabriel-gachignard
 record_meta:
   created: '2026-12-15'
   created_by: xenograph (claude)
+region: France
+write_up: docs/events/marignane-customs-france-1952-10.md
+explanation_families:
+  - id: invented_report
+    label: Report said to have been invented (relayed remark)
+timeline:
+  - when: Night of Oct 26-27, 1952, about 2 a.m.
+    start: 1952-10-27T02:00
+    what: 'Marignane airfield: the customs officer reports an object landing on a runway, sparks and a fast departure toward
+      the Étang de Berre (as told in 1954).'
+    records:
+      - rpt-1952-10-27-marignane-customs-officer
+    sources:
+      - ref: doc-francesoir-1954-10-17-dossier
+        strength: secondary_only
+  - when: Jan 4, 1954
+    start: '1954-01-04'
+    what: A separate Marignane airfield report (a fireman) is made; the Gross page for it cites the customs report, and it
+      is not the same case.
+    sources:
+      - ref: doc-patrickgross-1954-01-04-marignane-page
+        strength: located
+      - ref: doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings
+        strength: located
+  - when: Jan 8, 1954
+    start: '1954-01-08'
+    what: Le Provençal mentions a customs officer who, two years earlier, saw a saucer land and leave; no name or detail.
+    sources:
+      - ref: doc-leprovencal-1954-01-08-customs-aside
+        strength: located
+  - when: Feb 4, 1954
+    start: '1954-02-04'
+    what: La Bourgogne républicaine, as quoted by Gross, groups the customs officer with the fireman as hallucinated.
+    sources:
+      - ref: doc-bourgogne-republicaine-1954-02-04
+        strength: secondary_only
+      - ref: doc-patrickgross-1954-01-04-marignane-page
+        strength: secondary_only
+  - when: Oct 17, 1954
+    start: '1954-10-17'
+    what: 'France-Soir p. 7 prints the account: named witness, rugby-ball object with four lit portholes, sparks, burn traces;
+      earliest print found, two years after.'
+    records:
+      - rpt-1952-10-27-marignane-customs-officer
+    sources:
+      - ref: doc-francesoir-1954-10-17-dossier
+        strength: secondary_only
+  - when: Aug 27, 1977
+    start: '1977-08-27'
+    what: Le Provençal retells the case with a cigar about 6 m by 1 m that landed for about two minutes.
+    sources:
+      - ref: doc-leprovencal-1977-08-27-marignane
+        strength: located
+  - when: '1979'
+    start: '1979'
+    what: Figuet and Ruchon (p. 68) say a counter-investigation is said to have found the report invented, without details.
+    records:
+      - ana-figuet-ruchon-1979-marignane
+    sources:
+      - ref: doc-figuet-ruchon-1979-ovni-premier-dossier
+        strength: secondary_only
+conflicts:
+  - id: cf-marignane-date
+    record: evt-marignane-customs-france-1952-10
+    field: date of the report
+    description: When the Marignane customs-officer report took place.
+    status: open
+    candidates:
+      - value: night of 26-27 October 1952, about 2 a.m. (France-Soir, 17 October 1954)
+        refs:
+          - doc-francesoir-1954-10-17-dossier
+      - value: 27 October 1952 (Le Provençal 1977; Loren Gross, via Gross)
+        refs:
+          - doc-leprovencal-1977-08-27-marignane
+          - doc-patrickgross-1954-01-04-marignane-page
+      - value: 27 September 1954 (widely cited; Gross says wrong; no source found)
+        refs:
+          - doc-patrickgross-1954-french-flap-catalogue
+    next_step: Find 1952 local press (Le Provençal, La Marseillaise) and the origin of the September 1954 date. See also cf-france54-marignane-date
+      on the wave record.
+  - id: cf-marignane-shape
+    record: evt-marignane-customs-france-1952-10
+    field: shape and behaviour
+    description: How the object is described.
+    status: open
+    candidates:
+      - value: rugby-ball shape, four lit portholes, landed on a runway, sparks from its tip (France-Soir 1954)
+        refs:
+          - doc-francesoir-1954-10-17-dossier
+      - value: cigar about 6 m long and 1 m high, on the ground about two minutes, sparks (Le Provençal 1977)
+        refs:
+          - doc-leprovencal-1977-08-27-marignane
+  - id: cf-marignane-outcome
+    record: evt-marignane-customs-france-1952-10
+    field: what was found
+    description: Whether anything was established afterward.
+    status: open
+    candidates:
+      - value: traces of burns found at the site (France-Soir 1954)
+        refs:
+          - doc-francesoir-1954-10-17-dossier
+      - value: a counter-investigation is said to have found it invented; no details (Figuet and Ruchon 1979, relayed)
+        refs:
+          - doc-figuet-ruchon-1979-ovni-premier-dossier
+          - doc-patrickgross-1954-01-04-marignane-page
+open_questions:
+  - id: oq-marignane-date-origin
+    question: Where does the 27 September 1954 date come from? Not found in any source read. A guess, unsourced, is confusion
+      with other late-September 1954 French reports.
+    records:
+      - doc-patrickgross-1954-01-04-marignane-page
+  - id: oq-marignane-1952-press
+    question: Did local papers (Le Provençal, La Marseillaise, Le Méridional) print the report in October-November 1952? None
+      was checked.
+    records:
+      - doc-francesoir-1954-10-17-dossier
+  - id: oq-marignane-counter
+    question: Who ran the counter-investigation Figuet and Ruchon mention, and what did it find?
+    records:
+      - doc-figuet-ruchon-1979-ovni-premier-dossier
+  - id: oq-marignane-catalogues
+    question: Do the catalogue entries listed by Gross (Francat 800, Vallée 1978, Rogerson 1974, Lumières dans la Nuit 1985-86)
+      hold more? None was opened; nor is it known which Loren Gross volume gives 27 October 1952.
+    records:
+      - doc-patrickgross-1954-01-04-marignane-page
+  - id: oq-marignane-original
+    question: Do the transcriptions of France-Soir and Le Provençal match the printed pages? Only Gross transcriptions were
+      read.
+    records:
+      - doc-francesoir-1954-10-17-dossier
+      - doc-leprovencal-1977-08-27-marignane
+claims_ledger:
+  - claim: A customs officer saw an object land on a Marignane runway and leave sparks in October 1952.
+    status_as_written: Single-witness account, printed two years later; not believed according to that article.
+    refs:
+      - doc-francesoir-1954-10-17-dossier
+  - claim: Burn traces were found at the site.
+    status_as_written: Stated in the 1954 article; no source for it given in the transcription.
+    refs:
+      - doc-francesoir-1954-10-17-dossier
+  - claim: A counter-investigation found the report invented.
+    status_as_written: '"It is said", without details; the catalogue authors had no information on it.'
+    refs:
+      - doc-figuet-ruchon-1979-ovni-premier-dossier
+      - doc-patrickgross-1954-01-04-marignane-page
+  - claim: The report is dated 27 September 1954.
+    status_as_written: Widely cited per Gross, who says it is wrong; no source found.
+    refs:
+      - doc-patrickgross-1954-french-flap-catalogue
+narrative_drift:
+  - topic: Date
+    earliest: 'France-Soir, 17 October 1954: night of 26-27 October 1952, about 2 a.m.'
+    later: 'Le Provençal, 1977: 27 October 1952; a later widely cited 27 September 1954.'
+    refs:
+      - doc-francesoir-1954-10-17-dossier
+      - doc-leprovencal-1977-08-27-marignane
+      - doc-patrickgross-1954-french-flap-catalogue
+  - topic: Object
+    earliest: 'France-Soir, 1954: rugby-ball shape with four lit portholes, sparks from the tip.'
+    later: 'Le Provençal, 1977: a cigar about 6 m by 1 m, on the ground about two minutes.'
+    refs:
+      - doc-francesoir-1954-10-17-dossier
+      - doc-leprovencal-1977-08-27-marignane
+  - topic: Standing of the report
+    earliest: '1954: witness not believed; burn traces found.'
+    later: '1979: said to have been found invented by a counter-investigation.'
+    refs:
+      - doc-francesoir-1954-10-17-dossier
+      - doc-figuet-ruchon-1979-ovni-premier-dossier
