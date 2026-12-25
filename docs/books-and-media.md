@@ -34,8 +34,8 @@ claims and collections that hold or cite it.
 | [Books](#books) | 1 | 4 | 131 | 92 | 57 | 179 | 464 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 8 | 24 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 70 | 109 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 17 | 4 | 4 | 61 |
-| **All** | 2 | 8 | 173 | 147 | 67 | 261 | **658** |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 17 | 5 | 4 | 62 |
+| **All** | 2 | 8 | 173 | 147 | 68 | 261 | **659** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -715,6 +715,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *Washington talks UFO's at UAP Disclosure Forum* (`doc-hill-2026-06-25-forum-livestream`) | The Hill | 2026 | Online video | Pages or parts checked | [Disclosure Forum 2026, Kennedy Caucus Room, Washington, 25 June 2026](events/disclosure-forum-2026-06-25.md) |  |
 | *Joe Rogan Experience #1315 - Bob Lazar & Jeremy Corbell* (`doc-jre-2019-06-20-episode-1315`)<br>Episode of The Joe Rogan Experience | The Joe Rogan Experience | n.d. | Podcast | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); The 2017 search of Lazar's business as an attempt to seize element 115 (`clm-lazar-2017-search-element-115`); Element 115 as the fuel of the discs Lazar describes (`clm-lazar-element-115`); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Skeptoid episode 124 (Brian Dunning): the Betty and Barney Hill case* (`doc-skeptoid-124-hill-dunning`)<br>Episode of Skeptoid | Brian Dunning | n.d. | Podcast | Pointer only | [North Concord AFS, Vermont, radar return, 19 September 1961](events/north-concord-vermont-1961.md) |  |
+| *The Trans Canada Highway Incident (UFO Talker, season 3, episode 10)* (`doc-podcast-ufo-talker-s3e10-trans-canada-highway-incident`) | UFO Talker (podcast) | n.d. | Podcast | Known second-hand | [Springhill district, Nova Scotia, 15 August 1968: a family on the Trans-Canada Highway reports five to seven lit objects (RCMP file)](events/springhill-1968.md) |  |
 | *UFOs After Project Blue Book* (`doc-podcastufo-ufos-after-project-blue-book`) | podcastufo.com (author not stated) | n.d. | Podcast | Known second-hand | [Richmond, Virginia, police sighting, 5 December 1969](events/richmond-virginia-1969-12-05.md) |  |
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:media -->
