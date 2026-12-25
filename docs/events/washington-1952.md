@@ -15,13 +15,13 @@ The best-known radar-visual case of the 1952 wave: on the nights of 19-20 and 26
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 40 | 15 verified, 11 verified_ocr, 8 located, 3 secondary_only, 3 sought |
+| Documents | 43 | 18 verified, 11 verified_ocr, 8 located, 3 secondary_only, 3 sought |
 | People | 24 | 21 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 16 | 16 open |
-| Open questions | 9 |  |
+| Open questions | 10 |  |
 | Timeline entries | 43 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -124,6 +124,8 @@ No computed context records yet. Crow's Appendix L (an analysis here) gives the 
 ### Newspapers.com page images, read in part (verified, `pages_checked`)
 
 `doc-leader-tribune-marion-1952-07-22-p2-flying-saucers-capital-airliner-objects` (continued wire story; page one not seen) and `doc-marshall-news-messenger-1952-07-22-p11-air-force-opens-probe-saucers-over-capital` (AP, Rutledge). Both are 22 July wire copy: they put the eight first-night radar images at about 100-130 mph (the Marion text says Air Force radar, the AP text the CAA center's scope; `cf-wdc52-n1-radar-speed-holder`), and the Marion text already has Pierman's objects moving up and down and seeming to hang motionless.
+
+Three pages of 24 July were added: `doc-gaffney-ledger-1952-07-24-p3-radar-picks-up-flying-saucers-outside-capital` (a delayed wire reprint of the first-night story: eight images on the CAA center's scope, seven objects for Capital 807, 100-130 mph), `doc-free-lance-star-1952-07-24-p8-saucer-over-capital` (an unsigned editorial; it says the objects were not on Air Force radar or the spotting corps, the one place read that does, and floats weather balloons as one possibility) and `doc-philadelphia-inquirer-1952-07-24-p28-saucer-stories-fly-on-6th-year-no-answers` (the continued part of a survey story; the CAA's three radar operators and 100-130 mph). Each is `pages_checked`.
 
 ### OCR or transcription only (verified_ocr)
 

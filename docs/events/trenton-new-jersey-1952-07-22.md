@@ -10,13 +10,13 @@ A second description sits under the same place and file number. NICAP's director
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 14 | 4 verified, 3 verified_ocr, 3 located, 2 secondary_only, 2 known_unlocated |
+| Documents | 15 | 5 verified, 3 verified_ocr, 3 located, 2 secondary_only, 2 known_unlocated |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 6 | 6 open |
-| Open questions | 6 |  |
+| Open questions | 7 |  |
 | Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -57,6 +57,7 @@ No skeptic or outside identification was found. The three analyses are not ranke
 | `doc-gross-1952-ufos-history-july-21-31` | Gross, July 21-31, 1952 | verified_ocr |
 | `doc-tyrone-daily-herald-1952-07-23-flying-saucers-new-jersey` | wire item, 23 July | secondary_only |
 | `doc-newark-star-ledger-1952-07-26-trenton-philadelphia` | 24 July reports (via Gross) | known_unlocated |
+| `doc-philadelphia-inquirer-1952-07-24-p28-saucer-stories-fly-on-6th-year-no-answers` | continued survey story, 24 July; Trenton residents' reports at 10:43 and 11:15 p.m. (night on page one, not seen) | verified, pages checked (Newspapers.com) |
 | `doc-randle-2001-invasion-washington` | Randle, p. 64 (via NICAP) | known_unlocated |
 
 Facts about the six civilians rest on one case file. The Dover account rests only on secondary texts.
