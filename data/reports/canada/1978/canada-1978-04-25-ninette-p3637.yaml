@@ -2,40 +2,58 @@ id: canada-1978-04-25-ninette-p3637
 record_type: report
 source: canada
 source_ref:
-  document: doc-lac-foia-part-13
-  pages: running p. 3637-3644 (Part 13, PDF p. 37-44)
-  note: 'Light record: one row read from the page images; the OCR text was used as a guide only.'
+  document: doc-lac-ninette-1978-rcmp-nrc-file
+  pages: running pp. 3637-3644 (Part 13, PDF pp. 37-44)
+  note: Light record read from the page images; the OCR text was a guide only. Part of doc-lac-foia-part-13.
 category: aerial
 observed:
   start:
-    as_written: 'approx 12:15 AM 25 APR 78, Central Standard Time (RCMP report: approx 0010 hrs); time about 12:10 to 12:15
-      a.m. CST'
-    value: '1978-04-25'
-    precision: day
+    as_written: 'telex: "12:15 AM 25 APR 78" CST (handwritten 18:15 above); RCMP report: approx 0010 hrs; statement: left
+      a friend''s house about 12:10 am'
+    status: conflicting
+    precision: approx_quarter_hour
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running pp. 3637-3644 (Part 13, PDF pp. 37-44)
+    verification: verified
+    candidates:
+      - value: 1978-04-25T00:15-06:00
+        as_written: approx. 12:15 AM 25 APR 78, Central Standard Time (telex)
+        origin: source_text
+        ref: doc-lac-ninette-1978-rcmp-nrc-file
+        pages: running p. 3637
+        verification: verified
+      - value: 1978-04-25T00:10-06:00
+        as_written: approx. 0010 hrs (RCMP report; also about when the statement says he left)
+        origin: source_text
+        ref: doc-lac-ninette-1978-rcmp-nrc-file
+        pages: running pp. 3639, 3641
+        verification: verified
+  duration:
+    as_written: est. 3-10 minutes (telex)
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-25
-    ref: doc-lac-foia-part-13
-    pages: running p. 3637-3644 (Part 13, PDF p. 37-44)
+    precision: approx_minute
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running p. 3637
     verification: verified
 location:
-  as_written: Ninette, on provincial highway 18 about 1 to 3 km north of the village, MB
+  as_written: 'Ninette, Manitoba: provincial highway 18 and the valley east of it, about 1 to 3 km north of the village'
   status: known
   precision: locality
-  origin: extracted
-  ref: doc-lac-foia-part-13
-  note: Read from the page image (running p. 3637-3644 (Part 13, PDF p. 37-44)).
+  origin: source_text
+  ref: doc-lac-ninette-1978-rcmp-nrc-file
+  note: Read from running pp. 3637-3644. Distances differ between the papers; see event conflict cf-ninette-crossing.
 witnesses:
   count:
     value: 1
     status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-25
-    ref: doc-lac-foia-part-13
-    pages: running p. 3637-3644 (Part 13, PDF p. 37-44)
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running pp. 3637-3644 (Part 13, PDF pp. 37-44)
     verification: verified
   kind:
-  - civilian
+    - civilian
 summary: A man driving home saw one very bright, glowing orange egg-shaped or circular object high and apparently stationary
   due north, then 5 more like it appear and line up east-west, equally spaced. Later all six moved slowly east over the valley
   rim, went down behind trees "like a helicopter landing", then rose and vanished one at a time. He says a short high-pitched
@@ -49,28 +67,92 @@ record_meta:
   extractor: claude-sonnet-5-5@2026-12-25
   derived_from: page images of the Canada FOIA scans (Internet Archive item CanadaUFO), one row per sighting
 details:
-- text: 'Paper: teletype from RCMP Killarney Detachment (telex relayed via Brandon to NRC Meteor Centre; later RCMP report
-    and statement); NRC file N78/96; archive stamp RG 77 vol. 309.'
-  origin: extracted
-  ref: doc-lac-foia-part-13
-  pages: running p. 3637-3644 (Part 13, PDF p. 37-44)
-  verification: verified
-- text: 'Time as written: about 12:10 to 12:15 a.m. CST.'
-  origin: extracted
-  ref: doc-lac-foia-part-13
-  pages: running p. 3637-3644 (Part 13, PDF p. 37-44)
-  verification: verified
-- text: 'Duration as written: 3 to 10 minutes.'
-  origin: extracted
-  ref: doc-lac-foia-part-13
-  pages: running p. 3637-3644 (Part 13, PDF p. 37-44)
-  verification: verified
-- text: The constable was told at 0930 the same day, took the statement that evening and visited neighbours, who had seen
-    or heard nothing. He wrote that the witness seemed convinced and he found no reason to doubt him, but could offer no explanation;
-    he noted that CFB Shilo lies about 25 to 30 km north. p. 3637 is the telex, p. 3638 a file card, pp. 3639-3640 the RCMP
-    report (two copies), pp. 3641-3642 and 3643-3644 the statement (two copies of each page). The telex text reads 12:15 AM;
-    a handwritten "18:15 25 Apr" is added above it and does not agree with the RCMP time of 0010. The witness said he d
-  origin: extracted
-  ref: doc-lac-foia-part-13
-  pages: running p. 3637-3644 (Part 13, PDF p. 37-44)
-  verification: verified
+  - text: 'Paper: telex K78-11 from the RCMP Killarney Detachment to the NRC Meteor Centre, Ottawa, via Brandon (headed 26
+      April; NRC file N78/96); the constable''s report of 12 May 1978; the driver''s statement taken 25 April, 1955-2050 hrs.'
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running pp. 3637-3644
+    verification: verified
+  - text: The telex reads 12:15 AM; a handwritten "18:15 25 Apr" is added above it with no stated meaning.
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running p. 3637
+    verification: verified
+  - text: The driver phoned the detachment about 0930 on 25 April. The constable collected him about 1900, patrolled to the
+      area about 3 km north of the village and took the statement. About 2100 they called on a resident 4 km north and east,
+      who had seen or heard nothing strange the night before; on 26 April about 2110 a couple 2 km farther east, up until
+      about 0200, had seen or heard nothing peculiar.
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running p. 3639
+    verification: verified
+  - text: The constable wrote on 12 May that no further information had come in, that the driver seemed convinced he saw something
+      out of the ordinary, that he found no reason to doubt him and could offer no explanation, and that CFB Shilo lies about
+      25 to 30 km north, so the lights may have originated there.
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running p. 3639
+    verification: verified
+  - text: In the statement the driver said the weather was good with a clear sky and many stars, that he was scared, had not
+      been drinking or on medication, and that he believes in flying saucers. He tried to stop a southbound car with its flashers
+      on; it did not stop.
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running pp. 3641-3643
+    verification: verified
+  - text: pp. 3640 and 3644 are repeat copies of pp. 3639 and 3643. The statement says he slept from Sunday afternoon to Monday
+      morning; 25 April 1978 was a Tuesday (computed), so that does not fit the night before.
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running pp. 3640, 3643-3644
+    verification: verified
+features:
+  object_count:
+    value: 6
+    status: known
+    origin: source_text
+    ref: doc-lac-ninette-1978-rcmp-nrc-file
+    pages: running pp. 3637, 3641
+    verification: verified
+  shape:
+    - term: egg
+      origin: source_text
+      ref: doc-lac-ninette-1978-rcmp-nrc-file
+      verification: verified
+      pages: running pp. 3637, 3641
+      detail: 'telex: circular or egg-shaped, no protuberances; statement: egg-shaped'
+  light:
+    - color: orange
+      count: 6
+      origin: source_text
+      ref: doc-lac-ninette-1978-rcmp-nrc-file
+      verification: verified
+      pages: running pp. 3637, 3643
+      as_written: extremely bright, glowing orange
+      detail: no other colour
+  motion:
+    - term: stationary
+      origin: source_text
+      ref: doc-lac-ninette-1978-rcmp-nrc-file
+      verification: verified
+      pages: running pp. 3637, 3641
+      detail: first one, then five more joined it in an east-west line
+    - term: descending
+      origin: source_text
+      ref: doc-lac-ninette-1978-rcmp-nrc-file
+      verification: verified
+      pages: running pp. 3637, 3641
+      detail: went down behind trees at the valley rim, "like a helicopter landing"
+    - term: ascending
+      origin: source_text
+      ref: doc-lac-ninette-1978-rcmp-nrc-file
+      verification: verified
+      pages: running pp. 3637, 3641
+      detail: rose from the same place and vanished
+  sound:
+    - term: whistle
+      origin: source_text
+      ref: doc-lac-ninette-1978-rcmp-nrc-file
+      verification: verified
+      pages: running p. 3643
+      detail: a high-pitched, short whistle as they appeared and disappeared (statement only)
