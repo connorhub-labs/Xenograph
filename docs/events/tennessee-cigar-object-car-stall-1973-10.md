@@ -10,7 +10,7 @@ An Associated Press roundup printed on 17 October 1973 says a woman in Tennessee
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 4 | 2 located, 1 verified, 1 secondary_only |
+| Documents | 5 | 2 verified, 2 located, 1 secondary_only |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
@@ -22,7 +22,7 @@ An Associated Press roundup printed on 17 October 1973 says a woman in Tennessee
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix.** Official: none found. Press: one wire item (AP, 17 Oct 1973), read as a page image. UFO-research and proponent: none found (the NICAP 1973 chronology was only partly read; no Tennessee October entry in the part read matches). Skeptic: none found. Academic: none. Every side except the press is missing, not merely thin.
+**Source mix.** Official: none found. Press: one wire item (AP, 17 Oct 1973), read as a page image in two prints (Hamilton, Ohio and Glasgow, Kentucky). UFO-research and proponent: none found (the NICAP 1973 chronology was only partly read; no Tennessee October entry in the part read matches). Skeptic: none found. Academic: none. Every side except the press is missing, not merely thin.
 
 ## 1. Scope
 
@@ -39,6 +39,7 @@ The October 1973 date in the event period is an inference from the surrounding w
 ## 3. Documents
 
 - `doc-ap-1973-10-17-ufos-another-civilization-checking-us-out`: AP, Journal-News (Hamilton, Ohio), p. 1; verified (page image read). The only support.
+- `doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread`: the same AP roundup, Glasgow Daily Times (Kentucky), p. 1; verified (page image read). The sentence is word for word the same and adds no town or date, so it is a second print of one wire item, not a second source. The page also carries two other AP items on Tuesday night reports (Middle Tennessee, and Hart and Hardin counties in Kentucky); they are separate events, held as stubs (`evt-middle-tennessee-reports-1973-10-16`, `evt-hart-hardin-kentucky-1973-10-16`).
 - Leads, not cited as support: `doc-nicap-1973-chronology-tennessee-october-entries` (five October Tennessee entries read, none a cigar-shaped object with a stalled car; the rest of the page unread), `doc-intcat-1973-oct-dec` (catalogue excerpts only: a Lebanon, Tennessee item of 18 October with a cigar-shaped object seen by a male security guard, and a Giles County item of 31 October; neither confirmed as this event), `doc-nashville-scene-great-ufo-wave-1973-middle-tennessee` (search snippets only: a silver cigar-shaped object in The Tennessean in early October, no stalled car seen).
 
 ## 4. Conflicts

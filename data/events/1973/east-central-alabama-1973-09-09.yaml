@@ -11,7 +11,7 @@ period:
 description: 'UPI said on 10 September 1973 that unidentified flying objects were also reported in five east-central Alabama
   cities early on Sunday 9 September, during nearly two weeks of reports across Georgia, Alabama, Tennessee and Florida. The
   one detailed account is an Auburn officer''s: something the size of an airplane, red and white, then green, then white,
-  that flew away. The five cities are not named. The record rests on one wire item as printed on one newspaper page; no Alabama
+  that flew away. The five cities are not named. The record rests on one UPI wire item, read as printed on two newspaper pages (Atlanta and Worcester); no Alabama
   paper, police record, research-group file or Alabama-specific explanation has been read.'
 referenced_by:
   - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
@@ -20,6 +20,7 @@ members:
     - rpt-1973-09-09-auburn-officer-airplane-sized-light
   documents:
     - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+    - doc-evening-gazette-worcester-1973-09-10-ufos-reported-in-southeast-states
   people:
     - person:keith-broach-auburn
   analyses:
@@ -27,7 +28,7 @@ members:
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
-  updated: '2026-12-15'
+  updated: '2026-12-24'
 write_up: docs/events/east-central-alabama-1973-09-09.md
 region: Alabama, United States
 case_types:
@@ -70,6 +71,12 @@ timeline:
     what: In Georgia, a Spalding County deputy and a Griffin resident report lights and a cup-and-saucer shape (a separate
       event in the archive, evt-griffin-georgia-1973-09-09).
     sources: *id001
+  - when: 10 September 1973 (second print)
+    start: '1973-09-10'
+    what: The Evening Gazette of Worcester, Massachusetts, prints a shorter version of the same UPI item on p. 3 under "UFOs Are Reported In Southeast States"; the Alabama paragraph and the Auburn officer's account are the same, and the Fernbank astronomer's space-debris remark is not in this print.
+    sources:
+      - ref: doc-evening-gazette-worcester-1973-09-10-ufos-reported-in-southeast-states
+        strength: verified_primary
   - when: 10 September 1973
     start: '1973-09-10'
     what: UPI item from Griffin, Georgia, 'Another UFO Seen In Spalding Skies', printed in the Atlanta Journal (p. 2-A); it
@@ -108,6 +115,7 @@ claims_ledger:
     status_as_written: Given by UPI as his statement; not seen in any other source read.
     refs:
       - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+      - doc-evening-gazette-worcester-1973-09-10-ufos-reported-in-southeast-states
       - rpt-1973-09-09-auburn-officer-airplane-sized-light
   - claim: The wider wave may be satellites and falling space debris.
     status_as_written: A Fernbank astronomer's suggestion, reported as the only explanation offered; made before 9 September,
@@ -116,6 +124,12 @@ claims_ledger:
       - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
       - ana-buice-1973-georgia-space-debris
 narrative_drift:
+  - topic: Explanation carried with the item
+    earliest: 'UPI as printed in the Atlanta Journal, 10 Sep 1973: the Alabama paragraph sits in an item that ends with the Fernbank astronomer''s space-debris remark.'
+    later: 'UPI as printed in the Evening Gazette, Worcester, 10 Sep 1973: the same Alabama paragraph with no explanation of any kind; the remark was cut in the shorter print.'
+    refs:
+      - doc-upi-1973-09-10-another-ufo-seen-in-spalding-skies
+      - doc-evening-gazette-worcester-1973-09-10-ufos-reported-in-southeast-states
   - topic: Colour sequence
     earliest: 'UPI, 10 Sep 1973: appeared red and white, changed to green, then to white, before flying away.'
     later: The archive's own stub text of 10 December 2026 shortened this to 'red and white to green and white'; the page

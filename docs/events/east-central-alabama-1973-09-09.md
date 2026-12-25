@@ -1,19 +1,19 @@
 # East-central Alabama, reports from five cities, early 9 September 1973
 
-An encounter (`evt-auburn-alabama-1973-09-09`): a wire item says unidentified flying objects were reported in five east-central Alabama cities early on Sunday 9 September 1973, and gives one detailed account, from an Auburn officer. Narrative: [east-central-alabama-1973-09-09-narrative.md](east-central-alabama-1973-09-09-narrative.md). The record is `in_progress` and **thin**: it rests on one UPI paragraph as printed on one newspaper page.
+An encounter (`evt-auburn-alabama-1973-09-09`): a wire item says unidentified flying objects were reported in five east-central Alabama cities early on Sunday 9 September 1973, and gives one detailed account, from an Auburn officer. Narrative: [east-central-alabama-1973-09-09-narrative.md](east-central-alabama-1973-09-09-narrative.md). The record is `in_progress` and **thin**: it rests on one UPI paragraph as printed on two newspaper pages.
 
 <!-- xenograph:counts evt-auburn-alabama-1973-09-09 -->
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 1 | 1 verified |
+| Documents | 2 | 2 verified |
 | People | 1 | 1 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 0 |  |
 | Open questions | 5 |  |
-| Timeline entries | 4 |  |
+| Timeline entries | 5 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -31,7 +31,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 2. Sources
 
-**Source mix:** official: none / press: one wire item on one page (the Columbus Ledger-Enquirer page of 9 September that was read has no Alabama text) / UFO-research and proponent: none read; later compilations and a 1974 periodical are known only as pointers seen second-hand / skeptic: none for Alabama; the only explanation in the item is the Georgia astronomer's (`ana-buice-1973-georgia-space-debris`) / academic: none.
+**Source mix:** official: none / press: one UPI wire item read on two newspaper pages (Atlanta Journal, and a shorter print in the Evening Gazette of Worcester, Massachusetts, `doc-evening-gazette-worcester-1973-09-10-ufos-reported-in-southeast-states`, p. 3, which has the same Alabama paragraph and no explanation) (the Columbus Ledger-Enquirer page of 9 September that was read has no Alabama text) / UFO-research and proponent: none read; later compilations and a 1974 periodical are known only as pointers seen second-hand / skeptic: none for Alabama; the only explanation in the item is the Georgia astronomer's (`ana-buice-1973-georgia-space-debris`) / academic: none.
 
 **Thin or missing:** the five cities, the hour, the officer's department, any Alabama newspaper, any police record, any research-group file.
 

@@ -39,6 +39,8 @@ members:
     - doc-kansan-uutiset-1977-09-21-helsinki
     - doc-timesca-2026-05-25-sary-shagan
     - doc-oberg-1994-04-soviet-saucers
+    - doc-seattle-pi-1977-09-26-the-ufo-gap-petrozavodsk
+    - doc-coldwater-daily-reporter-1977-09-30-soviet-ufo-story-petrozavodsk
   people:
     - person:gindilis
     - person:platov
@@ -61,6 +63,7 @@ members:
     - ana-dmitriyev-petrozavodsk-chemiluminescence
     - ana-ziegel-petrozavodsk-against-aurora
     - ana-gindilis-1977-petrozavodsk-preliminary
+    - ana-oberg-1977-09-petrozavodsk-booster-venting
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
@@ -116,6 +119,26 @@ timeline:
     sources:
       - ref: doc-kansan-uutiset-1977-09-21-helsinki
         strength: secondary_only
+  - when: Thursday 22 September 1977
+    start: '1977-09-22'
+    what: Tass issues its report of a huge star over Petrozavodsk that spread like a jellyfish, stopped and hovered, and sent out thin rays (as quoted by a Seattle editorial of 26 September).
+    sources:
+      - ref: doc-seattle-pi-1977-09-26-the-ufo-gap-petrozavodsk
+        strength: verified_primary
+  - when: 26 September 1977
+    start: '1977-09-26'
+    what: The Seattle Post-Intelligencer prints an unsigned editorial, "The UFO Gap", quoting the Tass text.
+    sources:
+      - ref: doc-seattle-pi-1977-09-26-the-ufo-gap-petrozavodsk
+        strength: verified_primary
+  - when: 29-30 September 1977
+    start: '1977-09-29'
+    what: UPI from Chicago carries the Center for UFO Studies view (Oberg, Hendry) that a rocket booster venting exhaust, linked to a Cosmos 955 launch from Plesetsk, probably caused the light; printed on 30 September.
+    records:
+      - ana-oberg-1977-09-petrozavodsk-booster-venting
+    sources:
+      - ref: doc-coldwater-daily-reporter-1977-09-30-soviet-ufo-story-petrozavodsk
+        strength: verified_primary
   - when: 8 October 1977
     start: '1977-10-08'
     what: Krasnoye Znamya and Science News carry items, per a secondary page.
@@ -159,6 +182,18 @@ timeline:
       - ref: doc-timesca-2026-05-25-sary-shagan
         strength: verified_primary
 conflicts:
+  - id: cf-petrozavodsk-duration
+    record: rpt-1977-09-20-petrozavodsk-jellyfish
+    field: observed
+    description: How long the display lasted.
+    status: open
+    candidates:
+      - value: 10 to 15 minutes, about five of them hovering (encyclopedia page)
+        refs:
+          - doc-wikipedia-petrozavodsk-phenomenon
+      - value: Bright for about 20 minutes (UPI, 30 September 1977)
+        refs:
+          - doc-coldwater-daily-reporter-1977-09-30-soviet-ufo-story-petrozavodsk
   - id: cf-petrozavodsk-time
     record: rpt-1977-09-20-petrozavodsk-jellyfish
     field: observed
@@ -234,9 +269,11 @@ open_questions:
     records:
       - doc-wikipedia-petrozavodsk-phenomenon
   - id: oq-petrozavodsk-press-west
-    question: What did Western wires and papers print on 21-22 September 1977?
+    question: What did Western wires and papers print on 21-22 September 1977? Two later prints were read (a Seattle editorial of 26 September quoting Tass, and a UPI item of 30 September carrying the Center for UFO Studies view); the first wire stories are still to be found.
     records:
       - doc-wikipedia-petrozavodsk-phenomenon
+      - doc-seattle-pi-1977-09-26-the-ufo-gap-petrozavodsk
+      - doc-coldwater-daily-reporter-1977-09-30-soviet-ufo-story-petrozavodsk
 claims_ledger:
   - claim: The display was the engine flare of Kosmos-955 launched from Plesetsk.
     status_as_written: Platov, Oberg and Teerikorpi favour it; Gindilis and Ziegel raise objections.
@@ -248,14 +285,21 @@ claims_ledger:
     refs:
       - doc-wikipedia-petrozavodsk-phenomenon
 narrative_drift:
+  - topic: Wording of the Tass description
+    earliest: 'Tass, 22 Sep 1977, as quoted in a Seattle editorial: a huge star flashed out, moved slowly towards Petrozavodsk, spread over it like a jellyfish, stopped and hovered, sent thin rays like a downpour of rain.'
+    later: 'Encyclopedia pages: a star-like light, then a jellyfish form with rays, then a semicircle toward Lake Onega; the semicircle stage does not appear in the quoted Tass text.'
+    refs:
+      - doc-seattle-pi-1977-09-26-the-ufo-gap-petrozavodsk
+      - doc-wikipedia-petrozavodsk-phenomenon
   - topic: Number of reports
     earliest: 85 reports counted by 30 December 1978 (per the encyclopedia page).
     later: About 500 reports (Vokrug Sveta, snippet).
     refs:
       - doc-wikipedia-petrozavodsk-phenomenon
   - topic: Status of the explanation
-    earliest: 'Oberg, 1981: a launch from Plesetsk.'
+    earliest: 'UPI, 30 September 1977 (earliest found in print): a Center for UFO Studies researcher, James Oberg, says a rocket booster venting exhaust probably caused it, and Cosmos 955 went up from Plesetsk at about the time. Oberg, 1981: a launch from Plesetsk.'
     later: '2026: often linked to Kosmos 955, with Russian writers calling it unexplained.'
     refs:
+      - doc-coldwater-daily-reporter-1977-09-30-soviet-ufo-story-petrozavodsk
       - doc-oberg-1994-04-soviet-saucers
       - doc-timesca-2026-05-25-sary-shagan
