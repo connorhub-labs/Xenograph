@@ -39,6 +39,7 @@ The observer is a private person, recorded as `witness:mclean-gardens-1952-07-23
 
 - **Read on the page images:** `doc-pursue-dow-uap-d237`, three pages: the Army cover (24 Jul 52), the reverse with the G-2 message-centre receipt stamp, and the Air Force clear message of 23 Jul 52. The shared document record keeps its own status; the reading is noted on this event's citations.
 - **Read as index text:** `doc-nara-1976-t1206-roll-1-index` (Blue Book Washington-area list).
+- **Press page checked, nothing on this case:** the front page of the Columbia Daily Tribune (Missouri), 24 July 1952, read on the page image (`doc-columbia-daily-tribune-1952-07-24-p1-central-ohio-jets-weather-balloon`). It carries no McLean Gardens item. Its one saucer story is an Associated Press piece on jets chasing an object over central Ohio on the night of 23 July, which says an Air Force transport flying from Washington to Dayton spotted the object; that is a separate stub, `evt-central-ohio-1952-07-23`.
 - **Not read:** Blue Book file 1656 (`doc-nara-t1206-roll-12`).
 
 ## 4. Conflicts
