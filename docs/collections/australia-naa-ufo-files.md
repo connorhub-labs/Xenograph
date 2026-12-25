@@ -6,7 +6,7 @@ This is a collection (`col-australia-naa-ufo-files`): the Australian Commonwealt
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 3 | 199 files in the publisher's counts |
-| Documents | 175 | 107 located, 48 verified, 15 verified_ocr, 3 secondary_only, 2 sought |
+| Documents | 175 | 107 located, 48 verified, 15 verified_ocr, 2 secondary_only, 2 sought, 1 known_unlocated |
 | Events | 15 |  |
 | Analyses | 0 | 0 different authors |
 | Conflicts | 2 | 2 open |
@@ -205,4 +205,4 @@ The trial read A703 580/1/1 Part 1, PDF pp. 1-44 (November 1957 to September 195
 
 ## 4. Source mix
 
-Official: the files themselves and an NAA article (`doc-naa-2018-02-28-flying-saucers-fact-or-fiction`). UFO-research side: Keith Basterfield's survey of the government's records (`doc-basterfield-undated-unusual-aerial-sightings`), Isaac Koi's index (`doc-koi-2020-naa-ufo-file-index`) and the copies on UFOScans and The Black Vault; Bill Chalker's book *The OZ Files* (1996) is held as a pointer (`doc-chalker-1996-oz-files-sea-fury`) and his 1982-1983 study of the files is in A9755 22, not yet read. Press: none yet (the files hold press cuttings). Skeptic and academic: none recorded yet. The press, skeptic and academic sides are missing.
+Official: the files themselves and an NAA article (`doc-naa-2018-02-28-flying-saucers-fact-or-fiction`). UFO-research side: Keith Basterfield's survey of the government's records (`doc-basterfield-undated-unusual-aerial-sightings`), Isaac Koi's index (`doc-koi-2020-naa-ufo-file-index`) and the copies on UFOScans and The Black Vault; Bill Chalker's book *The OZ Files* (1996) is held as a pointer (`doc-chalker-1996-oz-files`, not located) and his 1982-1983 study of the files is in A9755 22, not yet read. Press: none yet (the files hold press cuttings). Skeptic and academic: none recorded yet. The press, skeptic and academic sides are missing.
