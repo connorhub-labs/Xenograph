@@ -1,22 +1,152 @@
 id: evt-lisbon-airliner-1976-09-19
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Airliner near Lisbon and a lit object, 19 September 1976'
 category: uap
+region: Lisbon, Portugal
 period:
-  start:
-    as_written: 'some 45 minutes after the UFO left the Iranian sky'
-    value: '1976-09-19'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-eveningherald-1977-03-21-its-after-me-cries-pilot
-description: 'A Boeing 707 leaving Lisbon was reported to have nearly struck a brightly lit object, on the night of the Tehran events. Not compiled yet: these details come only from the records that mention it.'
+  start: '1976-09-19'
+  end: '1976-09-19'
+  note: Night of 18-19 September 1976 as retold; no clock time in any source seen. The stub's own wording was 'some 45 minutes after the UFO left the Iranian sky'.
+description: 'Retellings of the Tehran case of 18-19 September 1976 add that an airliner leaving Lisbon nearly struck a brightly lit object, put at about 45 minutes after the Tehran object left Iranian skies. The earliest source read is a Dublin newspaper of March 1977; later retellings name the airline TAP or KLM. No primary record (crew, flight, air traffic control) was found, and the sources give no clock time.'
 referenced_by:
   - doc-eveningherald-1977-03-21-its-after-me-cries-pilot
   - evt-tehran-iran-1976-09
-members: {}
+write_up: docs/events/lisbon-airliner-1976-09-19.md
+case_types:
+  - aircrew
+  - lights
+witnesses_summary:
+  - role: aircrew
+    note: Crew of an airliner leaving Lisbon, unnamed; airline given differently by different retellings.
+    source: rpt-1976-09-19-lisbon-airliner-retellings
+objects_summary:
+  text: A brightly lit object that the airliner nearly struck, per a 1977 press retelling.
+  source: rpt-1976-09-19-lisbon-airliner-retellings
+members:
+  reports:
+    - rpt-1976-09-19-lisbon-airliner-retellings
+  documents:
+    - doc-eveningherald-1977-03-21-its-after-me-cries-pilot
+    - doc-noufors-parviz-jafari
+    - doc-nationalenquirer-1976-11-30-tehran-ufo
+    - doc-pratt-1976-12-22-enquirer-tehran
+    - doc-mufon-1976-iran-part-1
+    - doc-revistaufo-undated-aliens-em-portugal
+    - doc-wikipedia-1976-tehran-ufo-incident
+    - doc-molczan-2012-10-05-moroccan-ufo-re-entry
+timeline:
+  - when: 19 Sep 1976, night
+    start: '1976-09-19'
+    what: An airliner leaving Lisbon is said to have nearly struck a brightly lit object, as retold in 1977; no clock time in any source seen.
+    records:
+      - rpt-1976-09-19-lisbon-airliner-retellings
+    sources:
+      - ref: doc-eveningherald-1977-03-21-its-after-me-cries-pilot
+        strength: verified_ocr_or_transcription
+  - when: 30 Nov 1976
+    start: '1976-11-30'
+    what: A National Enquirer issue is said, by a search summary, to name the airline as TAP. Not read.
+    sources:
+      - ref: doc-nationalenquirer-1976-11-30-tehran-ufo
+        strength: located
+  - when: 22 Dec 1976
+    start: '1976-12-22'
+    what: A National Enquirer piece by Bob Pratt on the Tehran case; its scan was not readable and no Lisbon content is taken from it.
+    sources:
+      - ref: doc-pratt-1976-12-22-enquirer-tehran
+        strength: located
+  - when: 21 Mar 1977
+    start: '1977-03-21'
+    what: The Evening Herald (Dublin) prints the Lisbon item, with no airline named.
+    sources:
+      - ref: doc-eveningherald-1977-03-21-its-after-me-cries-pilot
+        strength: verified_ocr_or_transcription
+  - when: '1994'
+    start: '1994'
+    what: A television episode, as summarised on a NOUFORS page, has KLM and Egyptian pilots reporting a light over Lisbon and the Mediterranean.
+    sources:
+      - ref: doc-noufors-parviz-jafari
+        strength: secondary_only
+conflicts:
+  - id: cf-lisbon-airline
+    record: rpt-1976-09-19-lisbon-airliner-retellings
+    field: airline
+    description: The airline of the Lisbon airliner differs between retellings.
+    status: open
+    candidates:
+      - value: not named (a Boeing 707 out of Lisbon)
+        refs:
+          - doc-eveningherald-1977-03-21-its-after-me-cries-pilot
+      - value: TAP (said by a search summary of the Enquirer and by the Revista UFO article)
+        refs:
+          - doc-nationalenquirer-1976-11-30-tehran-ufo
+          - doc-revistaufo-undated-aliens-em-portugal
+      - value: KLM (NOUFORS summary of the 1994 episode; encyclopedia entry)
+        refs:
+          - doc-noufors-parviz-jafari
+          - doc-wikipedia-1976-tehran-ufo-incident
+    next_step: "Lean: none. Next: read the Enquirer issue of 30 Nov 1976 and any Portuguese press of 19-20 September 1976."
+  - id: cf-lisbon-timing
+    record: rpt-1976-09-19-lisbon-airliner-retellings
+    field: timing
+    description: Retellings tie the Lisbon event to the Tehran object in different ways; no source gives a clock time.
+    status: open
+    candidates:
+      - value: some 45 minutes after the Tehran object left Iranian skies
+        refs:
+          - doc-eveningherald-1977-03-21-its-after-me-cries-pilot
+          - doc-nationalenquirer-1976-11-30-tehran-ufo
+      - value: about six minutes after takeoff (no reference to Tehran)
+        refs:
+          - doc-revistaufo-undated-aliens-em-portugal
+      - value: after an Egyptian pilot's report, by about 25 minutes (encyclopedia entry)
+        refs:
+          - doc-wikipedia-1976-tehran-ufo-incident
+    next_step: "Lean: none. Next: find a clock time in a Portuguese or airline record."
+open_questions:
+  - id: oq-lisbon-same-event
+    question: Is the Revista UFO account of a TAP airliner and about 110 passengers the same occurrence as the Lisbon item in the Tehran retellings, or a separate Portuguese case later joined to it? No source seen says.
+  - id: oq-lisbon-primary
+    question: 'Is there any primary record (crew report, TAP or KLM file, air traffic control, Portuguese Air Force)? Next places to look: Portuguese archives; 1976 Portuguese press.'
+  - id: oq-lisbon-enquirer
+    question: 'What do the Enquirer issues of 30 Nov and 22 Dec 1976 say about Lisbon? Next places to look: newspaper archives; an OCR of the CUFOS scan.'
+  - id: oq-lisbon-reentry
+    question: The 2012 re-entry analysis of the Moroccan reports does not address Lisbon; did anyone compare it with this report?
+claims_ledger:
+  - claim: An airliner leaving Lisbon nearly struck a brightly lit object on the night of the Tehran events.
+    status_as_written: Stated in a 1977 press retelling with no source given
+    independent_sources: 'none shown; one chain of retellings'
+    refs:
+      - doc-eveningherald-1977-03-21-its-after-me-cries-pilot
+  - claim: The airliner was a TAP plane.
+    status_as_written: Said by search summaries of two sources not read in full
+    refs:
+      - doc-nationalenquirer-1976-11-30-tehran-ufo
+      - doc-revistaufo-undated-aliens-em-portugal
+  - claim: The crew was a KLM crew.
+    status_as_written: Given in a secondary summary of a 1994 episode and an encyclopedia entry
+    refs:
+      - doc-noufors-parviz-jafari
+      - doc-wikipedia-1976-tehran-ufo-incident
+narrative_drift:
+  - topic: Airline
+    earliest: '1977 (Evening Herald): a Boeing 707, no airline named. A 1976 Enquirer issue is said to name TAP.'
+    later: '1994 episode and later encyclopedia text: a KLM crew, with passengers.'
+    refs:
+      - doc-eveningherald-1977-03-21-its-after-me-cries-pilot
+      - doc-nationalenquirer-1976-11-30-tehran-ufo
+      - doc-noufors-parviz-jafari
+      - doc-wikipedia-1976-tehran-ufo-incident
+  - topic: Timing
+    earliest: '1977: about 45 minutes after the Tehran object left.'
+    later: 'Encyclopedia entry: after an Egyptian pilot, about 25 minutes; Revista UFO: six minutes after takeoff.'
+    refs:
+      - doc-eveningherald-1977-03-21-its-after-me-cries-pilot
+      - doc-wikipedia-1976-tehran-ufo-incident
+      - doc-revistaufo-undated-aliens-em-portugal
 record_meta:
-  created: '2026-12-10'
+  created: "2026-12-10"
   created_by: xenograph (claude)
+  updated: "2026-12-25"
