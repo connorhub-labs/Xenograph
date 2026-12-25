@@ -1,28 +1,43 @@
 id: ana-canada-1968-07-02-st-jovite-p0350
 record_type: analysis
 kind: identification_hypothesis
-title: Remark on the St-Jovite report of 1968-07-02 (P.M. Millman, NRC (signed reply letters of 1 Aug 68))
+title: 'P. M. Millman (NRC), reply letter of 1 Aug 1968: the St-Jovite light was "undoubtedly a satellite"'
 about:
-- canada-1968-07-02-st-jovite-p0350
+  - canada-1968-07-02-st-jovite-p0350
+  - evt-st-jovite-quebec-1968-07-02
 author:
   type: person
-  name: P.M. Millman, NRC (signed reply letters of 1 Aug 68)
-date:
-  status: not_stated
-method: A remark written on or about the report in the file, recorded as it stands; its basis, where given, is on the cited
-  page.
+  ref: person:peter-millman
+date: '1968-08-01'
+method: Reply letter to the writers (forwarded to the NRC from the Department of Defence), given as general remarks on satellite
+  motion and his own observation; no named satellite and no calculation appears on the pages.
 evidence_docs:
-- doc-lac-foia-part-02
+  - doc-lac-foia-p0350-st-jovite-file
 points:
-- claim: 'As written in the file: "undoubtedly a satellite"'
-  evidence:
-  - ref: doc-lac-foia-part-02
-    pages: running p. 350-360 (Part 02, PDF p. 50-60)
+  - claim: States that the light was "undoubtedly a satellite".
+    evidence: &id001
+      - ref: doc-lac-foia-p0350-st-jovite-file
+        pages: pp. 350-351
+        verification: verified
+    bearing: supports
     verification: verified
-  bearing: neutral
-  verification: verified
-  as_written: undoubtedly a satellite
-limitations: Read from the page image; the writer's reasoning is seldom given and handwriting can be misread.
+    as_written: undoubtedly a satellite
+  - claim: Says many satellites are in the sky, some moving much faster than others and some with very irregular motion, which
+      he describes as partly an optical effect.
+    evidence: *id001
+    bearing: supports
+    verification: verified
+  - claim: Says he himself saw five satellites in forty minutes "the other night", with varied speeds and motion.
+    evidence: *id001
+    bearing: supports
+    verification: verified
+  - claim: Names no satellite and gives no pass time for 1:30-2:00 a.m. on 2 July 1968, so the reply does not say which object
+      was meant; the writers describe stops and a vertical departure, which the reply does not address point by point.
+    evidence: *id001
+    bearing: complicates
+    verification: verified
+limitations: Read from the page image; the English copy carries handwritten edits. The reply is general; no calculation is
+  shown.
 verification: verified
 record_meta:
   created: '2026-12-25'
@@ -30,3 +45,4 @@ record_meta:
   extractor: claude-sonnet-5-5@2026-12-25
   derived_from: page images of the Canada FOIA scans (Internet Archive item CanadaUFO), one row per sighting
 evaluation_as_written: undoubtedly a satellite
+family: satellite
