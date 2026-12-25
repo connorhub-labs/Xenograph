@@ -57,6 +57,7 @@ members:
     - doc-randle-project-blue-book-exposed-mthood19490730
     - doc-stcloudtimes-1949-08-02-p2-portland-or-oregon-flying-saucer-story-proven-false
     - doc-renogazette-1949-08-03-p6-portland-or-mysterious-lights-alarm-portland
+    - doc-oregonian-1949-08-02-p14-portland-or-seeing-things-at-night
   people:
     - witness:mt-hood-1949-airline-captain
     - witness:mt-hood-1949-tower-operator-1
@@ -67,6 +68,7 @@ members:
     - ana-mt-hood-1949-helicopter-impression
     - ana-mt-hood-1949-b29-only-known-plane
     - ana-mt-hood-1949-press-climbers-fireworks
+    - ana-mt-hood-1949-oregonian-student-pilot
 timeline:
   - records:
       - bluebook-1949-07-30-mt-hood-oregon
@@ -124,6 +126,16 @@ timeline:
     what: An Associated Press story from Portland, printed in a Minnesota paper under a headline calling the saucer story
       proven false, says the lights may have been fireworks and flares set off by Mt. Hood climbers, and that the Air Force asked
       the pilots not to talk (p. 2).
+    when: 2 Aug 1949
+  - records:
+      - ana-mt-hood-1949-oregonian-student-pilot
+    sources:
+      - ref: doc-oregonian-1949-08-02-p14-portland-or-seeing-things-at-night
+        strength: verified_primary
+    start: '1949-08-02'
+    what: An unsigned Oregonian editorial on the lights seen a few nights earlier (details match the 30 July case) mentions
+      two red lights, an airliner at 220 mph passed at speed, and a Vancouver observer who saw the object move very slowly;
+      it quotes air force officers that it was no military plane and suggests a student pilot on a night flight (p. 14).
     when: 2 Aug 1949
   - records:
       - ana-mt-hood-1949-press-climbers-fireworks
@@ -232,6 +244,25 @@ conflicts:
     related_analyses:
       - ana-bluebook-1949-07-30-mt-hood-oregon-af-evaluation
     next_step: '"Lean: none. Next: the witness statements the file refers to, which are not in the copy read."'
+  - id: cf-mt-hood-press-motion
+    record: bluebook-1949-07-30-mt-hood-oregon
+    field: features.motion
+    description: 'Speed and lights as the Oregonian editorial of 2 August has them (an airliner at 220 mph passed at high speed
+      by an object showing two red lights; a Vancouver observer saw it move very slowly) against the case file (a 30-minute
+      hover, two red lights and one white, the captain''s indicated 210 mph). The editorial gives no source and does not date
+      the sighting.'
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-1949-07-30-mt-hood-incident-416
+        value: hovering about 30 minutes; two red lights and one white; captain's indicated 210 mph in the turn (pp. 3, 6, 9)
+      - refs:
+          - doc-oregonian-1949-08-02-p14-portland-or-seeing-things-at-night
+        value: airliner at 220 mph passed at high speed by the object; a Vancouver observer says it moved very slowly; two red
+          lights (p. 14)
+    related_analyses:
+      - ana-mt-hood-1949-oregonian-student-pilot
+    next_step: '"Lean: none. Next: the Portland papers of 31 July-1 August 1949 for the first accounts and the Vancouver observer."'
 open_questions:
   - id: oq-mt-hood-nicap-report
     question: What does the Wilson and Schroeder report linked from NICAP's case page say, and does it add witness accounts
@@ -248,6 +279,7 @@ open_questions:
       - ana-mt-hood-1949-press-climbers-fireworks
     next_sources:
       - doc-stcloudtimes-1949-08-02-p2-portland-or-oregon-flying-saucer-story-proven-false
+      - doc-oregonian-1949-08-02-p14-portland-or-seeing-things-at-night
   - id: oq-mt-hood-climbers-timing
     question: Did the Mt. Hood climbers' flares match the lights in time and place (the file puts them east of Portland near
       Troutdale and Stevenson, 2100-2130P), and why does the Air Force letter of 9 August not mention them?
@@ -285,7 +317,20 @@ claims_ledger:
       - doc-renogazette-1949-08-03-p6-portland-or-mysterious-lights-alarm-portland
     status_as_written: 'AP: the lights "may have been" the climbers'' fireworks, from the climb chairman''s account; the Gazette
       states it more flatly as its own comment. No check against the pilots'' accounts is reported.'
+  - claim: The lights were a student pilot on a night flight (or another ordinary plane with faulty lighting).
+    refs:
+      - doc-oregonian-1949-08-02-p14-portland-or-seeing-things-at-night
+    status_as_written: 'Oregonian editorial, 2 Aug 1949: offered as the likelier surmise against a saucer or a foreign plane;
+      no pilot or flight school is named and nothing was checked.'
 narrative_drift:
+  - topic: Who saw it and how it moved
+    earliest: 'Oregonian editorial, 2 Aug 1949 (details only): two red lights, an airliner at 220 mph passed at speed, a Vancouver
+      observer who saw it move very slowly; air force officers say no military plane.'
+    later: 'Case file, 1-9 Aug 1949: two red lights and one white, a hover of about 30 minutes, the captain at an indicated
+      210 mph, tower and instructor witnesses, a B-29 check; no Vancouver observer.'
+    refs:
+      - doc-oregonian-1949-08-02-p14-portland-or-seeing-things-at-night
+      - doc-bb-1949-07-30-mt-hood-incident-416
   - topic: How the case is listed
     earliest: 'Case file, Aug 1949: a McChord report and a division letter with two red lights and one white light, hovering
       about 30 minutes, tower and airline witnesses.'
