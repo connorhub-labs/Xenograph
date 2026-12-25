@@ -12,7 +12,7 @@ Reports say what was reported. The launch, aurora and chemiluminescence readings
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 18 | 10 known_unlocated, 4 secondary_only, 3 verified, 1 verified_ocr |
+| Documents | 19 | 10 known_unlocated, 4 secondary_only, 4 verified, 1 verified_ocr |
 | People | 13 | 9 named (public role or publicly tied to the case), 4 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 7 different authors |
 | Links | 0 |  |

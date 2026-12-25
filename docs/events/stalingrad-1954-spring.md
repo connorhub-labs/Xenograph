@@ -8,7 +8,7 @@ A CIA information report, stamped as distributed on about 2 August 1956, says th
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
-| Documents | 4 | 2 verified_ocr, 1 verified, 1 located |
+| Documents | 5 | 2 verified, 2 verified_ocr, 1 located |
 | People | 2 | 0 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

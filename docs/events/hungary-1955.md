@@ -10,7 +10,7 @@ A CIA information report distributed on 17 April 1956 passes on a letter that a 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 11 | 11 verified |
+| Documents | 12 | 12 verified |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |

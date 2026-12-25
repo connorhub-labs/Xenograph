@@ -6,7 +6,7 @@ This record is a proceeding (`evt-robertson-panel-1953-01`, type `closed_briefin
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 12 | 7 verified_ocr, 3 verified, 1 known_unlocated, 1 located |
+| Documents | 34 | 23 verified, 9 verified_ocr, 1 known_unlocated, 1 located |
 | People | 15 | 15 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
