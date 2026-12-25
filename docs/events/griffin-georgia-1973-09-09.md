@@ -10,7 +10,7 @@ The record status is `in_progress`, not complete.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 3 | 1 verified, 1 located, 1 known_unlocated |
+| Documents | 4 | 2 verified, 1 located, 1 known_unlocated |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
