@@ -10,7 +10,7 @@ A CIA information report distributed on 1 April 1957 passes on what an unnamed s
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 8 | 7 verified, 1 known_unlocated |
+| Documents | 9 | 8 verified, 1 known_unlocated |
 | People | 2 | 0 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |

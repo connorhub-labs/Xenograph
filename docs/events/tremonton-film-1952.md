@@ -15,7 +15,7 @@ Late on the morning of Wednesday 2 July 1952, about seven miles from Tremonton, 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 31 | 15 verified, 11 verified_ocr, 3 secondary_only, 2 located |
+| Documents | 34 | 18 verified, 11 verified_ocr, 3 secondary_only, 2 located |
 | People | 26 | 25 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 23 | 19 different authors |
 | Links | 0 |  |

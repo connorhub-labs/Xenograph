@@ -10,7 +10,7 @@ CIA-UAP-D022 in the Department of War's PURSUE release 05 holds CIA memoranda of
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 9 | 4 verified_ocr, 2 secondary_only, 2 known_unlocated, 1 sought |
+| Documents | 10 | 4 verified_ocr, 2 secondary_only, 2 known_unlocated, 1 sought, 1 verified |
 | People | 5 | 3 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

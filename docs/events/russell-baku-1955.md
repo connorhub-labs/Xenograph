@@ -10,7 +10,7 @@ On the evening of 4 October 1955, from a train some way south of Baku, Senator R
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 13 | 11 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 22 | 20 verified, 1 verified_ocr, 1 known_unlocated |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 7 different authors |
 | Links | 0 |  |
