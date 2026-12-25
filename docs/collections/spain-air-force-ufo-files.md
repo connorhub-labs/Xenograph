@@ -3,9 +3,44 @@
 This is a collection (`col-spain-air-force-ufo-files`): the UFO case files of the Spanish Air Force (Ejército del Aire), declassified between 1992 and 1999 and published as scans in the Ministry of Defence's Biblioteca Virtual de Defensa (BVD) in 2016. Being in the collection is not a finding about a file. The identifications written by Air Force offices, such as the 1990s intelligence summaries that open each file, are kept as attributed analyses, never as the record's verdict. Narrative: [spain-air-force-ufo-files-narrative.md](spain-air-force-ufo-files-narrative.md). Ingest method: source datasheet `spain` (`data/sources/spain.yaml`).
 
 <!-- xenograph:counts col-spain-air-force-ufo-files -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Releases | 2 | 164 files in the publisher's counts |
+| Documents | 116 | 112 located, 4 verified |
+| Events | 0 |  |
+| Analyses | 0 | 0 different authors |
+| Conflicts | 3 | 3 open |
+| Open questions | 3 |  |
+| Timeline entries | 6 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 <!-- xenograph:releases col-spain-air-force-ufo-files -->
+### EA-1992-1999: Declassification by the Air Force, 1992-1999, 1992-01 (84 files in the publisher's count)
+
+File count as given by the civilian adviser (82 case files, four of them "bis", and two files of lists and rules). The declassification stamps on the files read so far carry dates from November 1992 to November 1995 ("Escrito JEMA" or "EMA/DOP" with a number). The order of release is in a 2017 spreadsheet in the BVD, not read here.
+
+- The rules file ("NORMATIVA OVNI DEL EA", 1968-1985) and the 1991-1992 list of files are part of the release. (`doc-ea-exp-normativa`, `doc-ea-exp-listado`)
+
+- **Records listed (files and documents about the release):** 4 (3 located, 1 verified)
+
+### BVD-2016: Online publication in the Biblioteca Virtual de Defensa (22 September 2016), 2016-09-22 (80 files in the publisher's count)
+
+Count as given by the civilian adviser in October 2016; the BVD title index read in captures lists 85 items, including non-file items. One file (GRUCEMAC NOV92) is missing and file 32 (EVA-21 Canarias) has no PDF, by his account.
+
+- Each case file opens with the MOA intelligence section's declassification summary, which gives the office's own identification of the sighting. (`doc-ea-exp-680517`, `doc-ea-exp-6809vr`)
+
+- **Records listed (files and documents about the release):** 84 (82 located, 2 verified)
+
+### Further releases
+
+Status: ended (checked 2026-12-25). The adviser describes the process as closed in 1999; a 2024 press report (not read) says the Ministry answered a transparency request by pointing to the BVD as holding all the information.
+
+- **How a new release is caught:** Check the BVD microsite once it is out of maintenance for added files (for example GRUCEMAC NOV92 or a PDF for EVA-21, 1992).
+- **Sources:** `doc-ballester-olmos-2016-10-13-expedientes-online`, `doc-elconfidencialdigital-2024-11-17-ejercito-aire-no-desclasificar`
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:releases -->
 
 ## 1. What is in it
@@ -102,3 +137,15 @@ How the columns were filled: file key = the signatura, lower-cased (a few keys w
 | 680313 | title index only | Villa Cisneros : 13 de Marzo de 1968 | 1968 | ? | ? | none | not seen | ? |
 | 681112 | title index only | Constantina (Sevilla) : 12 de Noviembre de 1968 | 1968 | ? | ? | none | not seen | ? |
 | 920320 | title index only | EVA-21, Canarias : 20 de Marzo de 1992 | 1991-1992 | ? | ? | none | not seen | ? |
+
+## 2. Events in the archive that draw on these files
+
+None yet. The archive's Spanish records so far come from other collections: U.S. Air Force Project Blue Book reports from Spain (1950-1968), CIA reading-room documents on sightings in Spain in 1952-1954, and the Strait of Gibraltar light of 19 September 1976 (`evt-strait-of-gibraltar-1976-09-19`), which is not among these files. When an event is compiled from a file in this collection, add it to `members.events`.
+
+## 3. Reading method
+
+Files are read on the page images, in batches of about 50 PDF pages; the PDF's OCR text layer is a guide only, since it fails on stamps, handwriting and teletype. PDF page 1 of every file is the library's cover sheet, so the scans start at PDF page 2, and the order of pages inside a file is not always the order of the papers (in file 681104 it runs backwards). One light report is made per distinct sighting; the MOA summary, the original reports and the transcripts about the same sighting make one report citing all their PDF pages. Report IDs are `spain-<ISO date>-<place>-e<file key>-p<first PDF page>` (a letter is added when two sightings start on the same page), so batches never clash. Names of private people are never copied; minors are never named. The MOA summaries, regional commanders' conclusions, press notes and other official remarks become attributed analyses (`ana-spain-...`). Files of more than 75 pages have part records (`doc-ea-exp-<key>-pNNN`), and a batch marks only the document records of what it read. The source datasheet `spain` summarises the method.
+
+## 4. Source mix
+
+Official: the files themselves and the BVD catalogue (read in Internet Archive captures). UFO-research and proponent side: the civilian adviser's 2016 article (read through a summary) and his blog; his 1993, 1997 and 1999 papers and his 2017 BVD paper were not read (account needed or site in maintenance). Press: two 2022-2024 articles on transparency requests, not read (the site refused access); contemporary press on the cases is not recorded yet. Skeptic: the adviser writes as a researcher who explains most cases conventionally; no separate skeptic study of the collection found yet. Academic: none found. A secondary web compilation (`doc-brokenufo-2026-03-25-desclasificacion-ovni-ejercito-del-aire`) is used only as a pointer. The press, proponent and academic sides are thin.
