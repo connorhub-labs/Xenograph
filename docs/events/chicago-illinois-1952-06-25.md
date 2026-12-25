@@ -4,20 +4,20 @@ On the evening of 25 June 1952 two private observers in Chicago, a woman and a m
 
 The sources are thin: one two-page official form, a NICAP page derived from it, and an undated web retelling that was read only second-hand. This write-up says only what they support. It is a different case from the 23 June 1952 Chicago report (`bluebook-1952-06-23-chicago-illinois`, file 1333) and from `evt-catalina-island-1952-06-25`, which shares the date and film roll.
 
-**Source mix.** Official: one report form and Blue Book listing entries. Press: none found. UFO-research and proponent: a NICAP page (2006) and a web retelling. Skeptic: none found. Academic: none.
+**Source mix.** Official: one report form and Blue Book listing entries. Press: one wire item (Hammond Times, 26 June 1952). UFO-research and proponent: a NICAP page (2006) and a web retelling. Skeptic: none found. Academic: none.
 
 <!-- xenograph:counts evt-chicago-illinois-1952-06-25 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 8 | 3 located, 2 verified, 2 verified_ocr, 1 secondary_only |
+| Reports | 2 | 1 Project Blue Book, 1 from other documents |
+| Documents | 9 | 3 verified, 3 located, 2 verified_ocr, 1 secondary_only |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
+| Conflicts | 3 | 3 open |
 | Open questions | 9 |  |
-| Timeline entries | 9 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -41,6 +41,7 @@ All times are Central Daylight Saving Time as written on the form. The sighting 
 | `doc-nicap-chicago-1952-06-25-bbu-1344` | NICAP page | verified | read in full; derived from the file; names the observers (not repeated here) |
 | `doc-thinkaboutitdocs-chicago-1952-06-25` | web retelling | located | read second-hand; undated |
 | `doc-bluebookarchive-maxw-pbb11-109-chicago-1952-06-25` | scan page | located | not opened |
+| `doc-hammondtimes-1952-06-26-chicago-sees-flying-saucer` | newspaper item (INS) | verified | read on the page image; one woman, very high, wobbly, zig-zag, shimmering red, vanished south-west; no time given |
 
 ## 4. Analyses
 
@@ -57,4 +58,4 @@ Nine are listed in the event record (`oq-chicago-*`): the officer's name and rol
 
 ## 7. Leads not yet followed
 
-Chicago Tribune, Daily News, Sun-Times and Herald-American, 26 to 27 June 1952 (newspaper archives, login needed); NARA T1206 roll 10 frame 1194; Bluebook Archive page MAXW-PBB11-109.
+The Hammond item (`chicago-1952-06-25-hammondtimes-woman-red-zigzag`) differs from the file in colour and motion (`cf-chicago-press-description`); whether the woman is one of the two observers is not stated. Chicago Tribune, Daily News, Sun-Times and Herald-American, 26 to 27 June 1952 (newspaper archives, login needed); NARA T1206 roll 10 frame 1194; Bluebook Archive page MAXW-PBB11-109.
