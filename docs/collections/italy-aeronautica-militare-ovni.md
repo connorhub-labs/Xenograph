@@ -1,6 +1,9 @@
 # Italy's Air Force OVNI files (Aeronautica Militare, Reparto Generale Sicurezza)
 
-This is a collection (`col-italy-aeronautica-militare-ovni`): the case lists of unidentified flying objects ("Oggetti Volanti Non Identificati", O.V.N.I.) that the Italian Air Force publishes on its website, 1972 to 2026. Being in the collection is not a finding about a case. The remark the Air Force prints under each case ("RISCONTRI"), whether it says the case was catalogued as an OVNI or names a likely cause, is kept as an attributed analysis, never as the record's verdict. Ingest method: source datasheet `italy` (`data/sources/italy.yaml`).
+This is a collection (`col-italy-aeronautica-militare-ovni`): the case lists of unidentified flying objects ("Oggetti Volanti Non Identificati", O.V.N.I.) that the Italian Air Force publishes on its website, 1972 to 2026. Being in the collection is not a finding about a case. The remark the Air Force prints under each case ("RISCONTRI"), whether it says the case was catalogued as an OVNI or names a likely cause, is kept as an attributed analysis, never as the record's verdict. Ingest method: source datasheet `italy` (`data/sources/italy.yaml`). Narrative: [italy-aeronautica-militare-ovni-narrative.md](italy-aeronautica-militare-ovni-narrative.md).
+
+<!-- xenograph:counts col-italy-aeronautica-militare-ovni -->
+<!-- /xenograph:counts -->
 
 ## 1. What is in it
 
@@ -43,3 +46,20 @@ The Air Force's OVNI page links 31 PDFs and a reporting form, all under `https:/
 | Reporting form (`doc-am-ovni-modulo`) | `2022/11/ModuloUFO.pdf` | form in use 2015 on | 5 | 0 | "Relazione su avvistamento di oggetto volante non identificato", to be handed to the Carabinieri | 0% |
 
 Total: about 501 cases (208 + 112 + 181 in the yearly lists), against "445+" in an earlier count.
+
+## 2. Releases
+
+<!-- xenograph:releases col-italy-aeronautica-militare-ovni -->
+<!-- /xenograph:releases -->
+
+## 3. Events in the archive that draw on these files
+
+None yet. The Italian events already in the archive are all older than the first case in these files (August 1972): `evt-magenta-1933`, `evt-mestre-venice-1936`, `evt-italy-1950-03-28` (stub), `evt-italy-1952-08-27`, `evt-florence-1954` and `evt-milan-italy-1957-06-12`. The archive file's case of 6 November 1990 (airline crews on the Ancona-Bolzano route, "oggetti sferici") falls the day after the evening of 5 November 1990 discussed in `evt-raf-tornado-netherlands-1990-11-05`, whose open questions mention Italy; it has not been compared with that event.
+
+## 4. Reading method
+
+Batches of about 40 cases are read on the page images; the PDF text layer is used only to help spell names and numbers, and in the 2010-2013 lists it also holds hidden text of other cases, so the image always wins. One light report is made per case; a case printed in two files (the two versions of the 2008 and 2026 lists) makes one report citing both. Each report's ID carries the ISO date, a place slug, a file key and the PDF page (`italy-1972-08-16-cervia-a72-p002`), with a letter added for a second case on the same page. The remark under each case ("RISCONTRI") becomes an attributed analysis of the Air Force (`ana-italy-...`): kind `other` when it says the case was catalogued as an OVNI, `identification_hypothesis` when it names a likely cause. The tables name no private person. The source datasheet `italy` summarises the method.
+
+## 5. Source mix
+
+Official: the Air Force's page, its 31 PDFs and an earlier HTML list. UFO-research and proponent: one article of the Centro Ufologico Nazionale (`doc-cun-barone-ufo-autorita-italia`) and a private scan of 1980s Air Force papers (`doc-archiveorg-2024-04-09-dossier-ufo-am`); the work of other Italian groups (CISU, its journals) on these lists is not yet recorded. Press: none yet (the May 2023 release and the yearly lists were reported in the Italian press, not searched here). Skeptic and academic: none found yet. The press, skeptic and academic sides are missing, and the research side is thin.

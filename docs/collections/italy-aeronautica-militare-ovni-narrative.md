@@ -1,0 +1,41 @@
+# Italy's Air Force OVNI files: narrative
+
+## Summary
+
+Since the late 1970s the Italian Air Force (Aeronautica Militare) has been the government body that receives reports of unidentified flying objects, which it calls O.V.N.I. ("Oggetti Volanti Non Identificati"). By its own account the task came from Prime Minister Giulio Andreotti after the 1978 wave of sightings (`doc-am-ovni-web-page`); a UFO-research article dates it to a 1979 Defence Staff directive to the Air Staff's 2nd Department, the office later renamed Reparto Generale Sicurezza (`doc-cun-barone-ufo-autorita-italia`). Reports reach it on a form handed to the Carabinieri (`doc-am-ovni-modulo`). The Air Force has published its cases as yearly lists since at least 2002, as PDFs from 2014, and in May 2023 added two archive files covering 1972-2000. About 501 cases are now online, each a single table of place, date, time, shape, colour, speed, direction, height, weather, who reported and a short remark. This account follows the sources in order, with record IDs, and gives no verdict.
+
+## 1. How the Air Force came to collect reports
+
+The Air Force's OVNI page opens with its own short history: after the wave of OVNI sightings in 1978, the then Prime Minister Giulio Andreotti designated the Air Force as the institutional body to collect, verify and monitor reports, and the work is now done by the Reparto Generale Sicurezza (RGS) of the Air Staff (`doc-am-ovni-web-page`; the English page of January 2023, `doc-am-2023-01-12-ovni-page-en`, says the same).
+
+An article by Luigi Barone of the Centro Ufologico Nazionale (CUN), a UFO-research group, gives a longer and partly different history (`doc-cun-barone-ufo-autorita-italia`). In its account, questions about UFOs reached Parliament from 1950; a 1965 letter written for the US Air Force named the Italian Air Force, with the Carabinieri, as the body dealing with the subject and its intelligence service SIOS as the office concerned; in 1977 and 1978 the Air Force sent the CUN dossiers of military sightings for study; and during the 1978-1979 wave a deputy's questions pushed the government to act. The article says that on 15 January 1979 the Defence Minister's cabinet told the CUN's secretary that an official study commission was being considered, and that later in 1979 a directive of the Defence Staff gave the Air Staff's 2nd Department the task of collecting and coordinating reports through the SIOS, with a technical commission at the Ispettorato Telecomunicazioni e Assistenza al Volo (ITAV) to analyse the best-documented cases. The two accounts differ on who gave the task and when (`cf-italy-ovni-assignment`).
+
+The same article counts about 557 sightings in Italy in 1978, about 650 including January and February 1979. The Air Force's archive file holds 69 cases for 1978 (`doc-am-ovni-statistiche-1972-1990`); the gap may come from counting different things, all reports against those the Air Force catalogued (`cf-italy-ovni-1978-count`).
+
+## 2. The first releases: letters, booklets and web pages
+
+Before the internet the Air Force's data went out piecemeal. A scan posted to the Internet Archive in 2024 holds a 1985 letter from the Defence Minister's cabinet answering a citizen: only a collection for September 1978 to February 1979 could be supplied for now, and the competent offices were updating it (`doc-archiveorg-2024-04-09-dossier-ufo-am`, read in its OCR text only). The scan also holds typed monthly lists of the early 1980s under a cover of the Air Staff's 2nd Department, in the same columns the published tables still use. The CUN article describes a 1991 booklet of the 2nd Department, "Oggetti Volanti Non Identificati (O.V.N.I.) - Rilevazioni statistiche (1979-1990)", with later editions running to 1996 (`doc-sma-1991-ovni-rilevazioni-statistiche-1979-1990`, not located).
+
+The earliest online list found is the 2001 list on the RGS pages of the Air Force site, captured by the Wayback Machine on 30 December 2002 (`doc-am-2002-rgs-ovni-2001-list`). It gives each case's place, date, time, shape, colour, speed, direction, height, weather and who reported it, month by month, without a remark. Pages for the 2002 to 2005 lists were captured from 2003 to 2005 (listed, not read here).
+
+## 3. The yearly PDF lists, 2001-2026
+
+The PDFs of the 2001-2013 lists now online were made between 13 and 19 March 2014, by their metadata (`doc-am-ovni-2001` to `doc-am-ovni-2013`). From then on each year's list was added, usually early in the following year, up to the 2025 list made in January 2026 and a 2026 list updated in June and October 2026 (`doc-am-ovni-2026`). Each starts with a title page and a month-by-month count, then one table per case with a remark headed "RISCONTRI". The usual remark in 2001-2016 says that data gathered from the Air Force's offices could not link the event to known flights, sounding balloons or natural phenomena; from 2018 the remark adds that the event was therefore catalogued as an OVNI, and some name a possible cause while doing so, such as the re-entry of a Soyuz rocket stage in March 2018 (`doc-am-ovni-2018`). The 2017 list records no report at all (`doc-am-ovni-2017`). A revised 2008 list posted in October 2024 adds a page of two witness photographs (`doc-am-ovni-2008`).
+
+The yearly counts are small: 12 cases in 2001, 27 in 2010, none in 2017, between 2 and 12 a year since. The Air Force's page explains the procedure behind them: the form goes to the nearest Carabinieri station, the Air Force starts a technical inquiry for a link with human activity or natural phenomena, involving other bodies where needed, for flight and national safety, and the episode is published once the checks are done, classed as an OVNI sighting if no technical or natural explanation was found (`doc-am-ovni-web-page`).
+
+## 4. The archive files of May 2023
+
+In January 2023 the English page said the RGS was reorganising the data on events before 2001 for future publication (`doc-am-2023-01-12-ovni-page-en`). Two archive files and two statistics sheets followed, all made on 11 May 2023: 208 cases for 1972-1990 (`doc-am-ovni-archivio-1972-1990`) and 112 for 1991-2000 (`doc-am-ovni-archivio-1991-2000`), with counts by year and region (`doc-am-ovni-statistiche-1972-1990`, `doc-am-ovni-statistiche-1991-2000`). The 1972-1990 file shows the 1978 wave (69 cases) and a second peak in 1980 (32). Reporters include Air Force, Navy and Army personnel, Carabinieri, airline crews such as an Alitalia crew on the Fiumicino-Palermo route in December 1972, and private citizens. Most remarks say that, on review of the archive data, the event was catalogued as an OVNI; a few say that the inquiries made at the time allowed the Air Force to conclude, with reasonable certainty, that the light was a bright star or another known cause. The files start in August 1972, years before the assignment both accounts describe (`oq-italy-ovni-before-1978`), and they do not say why cases with a found cause were kept while the page describes OVNI as the class for unexplained ones (`oq-italy-ovni-selection`).
+
+## 5. What the files are and are not
+
+The published tables are summaries the Air Force compiled from its own files. The papers behind them, the forms, Carabinieri reports and radar and flight checks, are not published (`oq-italy-ovni-papers`). The tables name no private person. They are born-digital and readable; in the 2010-2013 lists the PDF text layer also carries hidden text of other cases under the visible tables, so only the page image can be trusted. The Air Force site did not answer from outside Italy when this collection was set up; the Wayback Machine holds the same files.
+
+## 6. Still open
+
+- Who gave the Air Force the task, and when (`cf-italy-ovni-assignment`); how many reports the 1978 wave produced (`cf-italy-ovni-1978-count`).
+- Which reports reached the lists, and how many were left out (`oq-italy-ovni-selection`).
+- Where the papers behind each case are kept (`oq-italy-ovni-papers`).
+- Where the 1972-1977 cases come from (`oq-italy-ovni-before-1978`).
+- The 1991 statistics booklet and its later editions (`doc-sma-1991-ovni-rilevazioni-statistiche-1979-1990`) have not been found.
