@@ -4,13 +4,13 @@ On the evening of 13 June 1952 a civilian employee of the Olmsted AFB flight ope
 
 Reports say what was reported. The Blue Book listing "unidentified" and the 1968 reviewer's suggestions (insufficient information, a descending balloon, doubt about the witness) are attributed analyses, not facts about the evening. This is a short write-up: the sources are thin.
 
-**Source mix.** Official: the case file (six frames, read on the page images) and the Blue Book case listing. Press: none found. UFO-research side: thin and derivative (a NICAP chronology, a Berliner list and Patrick Gross's list, which repeat the file's basics). Skeptic side: only the 1968 review page inside the case file. Academic: none.
+**Source mix.** Official: the case file (six frames, read on the page images) and the Blue Book case listing. Press: none found about this case (one 24 June 1952 Associated Press item datelined Middletown covers a different report, at Jersey Shore, Pa.). UFO-research side: thin and derivative (a NICAP chronology, a Berliner list and Patrick Gross's list, which repeat the file's basics). Skeptic side: only the 1968 review page inside the case file. Academic: none.
 
 <!-- xenograph:counts evt-middletown-pennsylvania-1952-06-13 -->
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 8 | 3 secondary_only, 2 verified, 2 verified_ocr, 1 located |
+| Documents | 9 | 3 verified, 3 secondary_only, 2 verified_ocr, 1 located |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
@@ -73,3 +73,5 @@ Eight: `oq-mid52-time`, `-reporting-date`, `-evaluation`, `-memo`, `-press`, `-s
 ## 9. Source register
 
 Verified: the case file, the case listing, the NARA index (as above). Secondary only: the NICAP chronology, the two Gross pages, the Berliner list. Leads, not read: the commercial case-list page, the NICAP unknowns page, the Fund for UFO Research index, Rodeghier's book on Blue Book, and Harrisburg and Middletown newspapers of 14 June to early July 1952.
+
+**Newspaper page checked.** `doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa` (Newark Star-Ledger, page 1, 24 June 1952; read on the page image, verified). The Associated Press item, datelined Middletown, quotes an Olmsted AFB officer on saucer reports from Jersey Shore, Pa., about 19 June; it does not mention the 13 June observation, so it does not fill `oq-mid52-press`. The Jersey Shore reports are a separate stub, `evt-jersey-shore-pennsylvania-1952-06-19`.
