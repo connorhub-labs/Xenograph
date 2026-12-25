@@ -33,9 +33,9 @@ claims and collections that hold or cite it.
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 1 | 4 | 131 | 92 | 57 | 179 | 464 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 8 | 24 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 70 | 109 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 71 | 110 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 17 | 4 | 4 | 61 |
-| **All** | 2 | 8 | 173 | 147 | 67 | 261 | **658** |
+| **All** | 2 | 8 | 173 | 147 | 67 | 262 | **659** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -550,6 +550,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *CBS Reports: UFO - Friend, Foe or Fantasy?* (`doc-cbs-1966-05-10-ufo-friend-foe-fantasy`)<br>Episode of CBS Reports | CBS News | 1966 | Television | Pointer only | [Dexter-Hillsdale, Michigan](events/dexter-hillsdale-1966.md) |  |
 | *GTV-9 evening news item on the Westall sighting, April 1966* (`doc-gtv9-1966-04-06-news-westall`) | GTV-9 (Nine Network), Melbourne | 1966 | Television | Not located | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Object in the Woods (WHJB radio documentary)* (`doc-whjb-1966-object-in-the-woods`) | John Murphy (WHJB, Greensburg) | 1966 | Radio | Not located | [Kecksburg, Pennsylvania, and the Great Lakes fireball, 9 December 1965](events/kecksburg-1965.md) |  |
+| *C-FRY radio broadcast about the light, 28 April 1969* (`doc-cfry-1969-04-28-ufo-light-broadcast-lead`) | not stated | 1969 | Radio | Not located | Portage la Prairie, Manitoba, 27 April 1969 (`evt-portage-la-prairie-1969-04-27`) |  |
 | *Channel 7 UFO documentary with Roger Climpson (about 1972; title as given second-hand)* (`doc-climpson-1972-ufos-fact-or-fiction`) | Roger Climpson | 1972 | Television | Not located | [Greenacre, Sydney, 25 April 1969: object with figures seen from a taxi](events/greenacre-sydney-1969-04-25.md) |  |
 | *CBS Evening News report on UFO sightings, 17 October 1973* (`doc-cbs-1973-10-17-cronkite-ufo-report`) | CBS News | 1973 | Television | Pointer only | [Ohio Governor John Gilligan's UFO sighting](events/gilligan-ohio-governor-1973-10.md) |  |
 | *UFOs Discussed by Spaulding and Zackle of Ground Saucer Watch (Today Show)* (`doc-rtvr-1979-01-24-today-show-gsw`) | Radio TV Reports, Inc. | 1979 | Television | Pages or parts checked | [Ground Saucer Watch FOIA lawsuit against the CIA, 1977-1981](events/gsw-v-cia-foia-1977.md) |  |
