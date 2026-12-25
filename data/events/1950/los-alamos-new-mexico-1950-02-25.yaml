@@ -11,7 +11,7 @@ description: On the afternoon of 25 February 1950, inspectors of the Atomic Ener
   reported one silver, flashing object that came out of cloud heading toward the ground, moved with a fluttering motion at
   speeds from very slow to very fast, and faded from view after 3 seconds to 2 minutes. The account reached the Office of
   Special Investigations at Kirtland Air Force Base on 27 February; the Blue Book card is stamped UNIDENTIFIED. The sources
-  are one four-page Air Force file, case listings and two NICAP compilations. No contemporary press page and no skeptic or
+  are one four-page Air Force file, case listings and two NICAP compilations. One Albuquerque Tribune page of 28 February 1950 reports two Los Alamos reports that weekend, one put down to burning paper. No skeptic or
   proponent analysis was found.
 region: Los Alamos County, New Mexico
 members:
@@ -27,6 +27,7 @@ members:
     - doc-patrickgross-2015-bluebook-unknowns-list
     - doc-nicap-1950-chronology-los-alamos-0225-entry
     - doc-nicap-new-mexico-sightings-catalog
+    - doc-albuquerquetribune-1950-02-28-saucers-reported-over-los-alamos
   people:
     - group:los-alamos-1950-02-25-aess-inspectors
     - anon:los-alamos-1950-aess-chief-inspector
@@ -82,6 +83,12 @@ timeline:
     what: The Chief Inspector, AESS Los Alamos, passes the account to the Kirtland district OSI office.
     sources:
       - ref: doc-bb-1950-02-25-los-alamos-case-file
+        strength: verified_primary
+  - when: 28 February 1950
+    start: '1950-02-28'
+    what: The Albuquerque Tribune prints that two reports of apparent saucers reached AEC officials at Los Alamos the weekend before (Friday and Saturday); the Los Alamos information director says one was a piece of burning paper and the other unexplained. Kirtland officials decline to comment on the investigation.
+    sources:
+      - ref: doc-albuquerquetribune-1950-02-28-saucers-reported-over-los-alamos
         strength: verified_primary
   - when: 7 March 1950
     start: '1950-03-07'
@@ -164,6 +171,19 @@ conflicts:
         refs:
           - doc-bb-1950-02-25-los-alamos-case-file
     next_step: '"Lean: report all. Next: reread file p. 2 and p. 4 on the images."'
+  - id: cf-los-alamos-1950-press-count
+    record: bluebook-1950-02-25-los-alamos-new-mexico
+    field: observed.count
+    status: open
+    description: The Air Force file describes one observation on 25 February (a Saturday); the Albuquerque Tribune of 28 February says two reports, one on Friday and one on Saturday, and that one was burning paper.
+    candidates:
+      - value: one observation, Saturday 25 February (Air Force file)
+        refs:
+          - doc-bb-1950-02-25-los-alamos-case-file
+      - value: two reports, Friday and Saturday, one ascribed to burning paper (press quoting the Los Alamos information director)
+        refs:
+          - doc-albuquerquetribune-1950-02-28-saucers-reported-over-los-alamos
+    next_step: "Lean: none picked. The article gives no time or description, so it cannot be matched to the file's silver flashing object. Next: other New Mexico papers of 26 February to 1 March."
 open_questions:
   - id: oq-los-alamos-1950-status
     question: Is the investigation closed (data page, p. 4) or continuing, as the cover letter was reported to say (p. 2)?
@@ -181,8 +201,7 @@ open_questions:
     question: Who is Berliner, the credit on NICAP's chronology entry, and what did that source say?
     records: []
   - id: oq-los-alamos-1950-press
-    question: Did the Santa Fe, Albuquerque or Los Alamos papers print anything between 26 February and 10 March 1950? No
-      page was read.
+    question: Did the Santa Fe or Los Alamos papers print anything between 26 February and 10 March 1950? One Albuquerque Tribune page (28 February) was read; other papers and the Friday report are not found.
     records: []
 claims_ledger:
   - claim: AESS inspectors at Los Alamos saw one silver, flashing object on 25 February 1950.
@@ -199,6 +218,10 @@ claims_ledger:
     refs:
       - ana-bluebook-1950-02-25-los-alamos-new-mexico-af-evaluation
       - doc-bb-1950-02-25-los-alamos-case-file
+  - claim: One of two Los Alamos saucer reports that weekend was a piece of burning paper carried aloft by heat; the other is unexplained.
+    status_as_written: Attributed in the Albuquerque Tribune, 28 February 1950, to the Los Alamos director of information, who said the office learned of it indirectly; no description given; not matched to the Air Force file.
+    refs:
+      - doc-albuquerquetribune-1950-02-28-saucers-reported-over-los-alamos
 narrative_drift:
   - topic: Time
     earliest: 1545 to 1555, card 1555 (OSI report, 1950)

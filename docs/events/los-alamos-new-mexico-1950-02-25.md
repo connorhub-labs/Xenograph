@@ -4,7 +4,7 @@ Record: `evt-los-alamos-new-mexico-1950-02-25` (new; no stub existed). Narrative
 
 On the afternoon of 25 February 1950 inspectors of the Atomic Energy Security Service (AESS) at Los Alamos, New Mexico, reported one silver, flashing object that came out of cloud heading toward the ground. It fluttered, moved at speeds the report gives as very slow to very fast, and faded after 3 seconds to 2 minutes. The Chief Inspector passed the account to the Office of Special Investigations (OSI) at Kirtland Air Force Base on 27 February (`doc-bb-1950-02-25-los-alamos-case-file`). The Blue Book card is stamped UNIDENTIFIED (`ana-bluebook-1950-02-25-los-alamos-new-mexico-af-evaluation`).
 
-**Source mix.** Official: one four-page Air Force file (read on page images) plus Blue Book listings and indexes. Press: none found; no newspaper page was read. UFO-research: two NICAP compilations (a chronology line and a New Mexico catalogue), both second-hand. Skeptic: none found. Academic: none found. Every side other than the official file is thin or missing, so this is a short write-up.
+**Source mix.** Official: one four-page Air Force file (read on page images) plus Blue Book listings and indexes. Press: one Albuquerque Tribune front-page article of 28 February 1950 (`doc-albuquerquetribune-1950-02-28-saucers-reported-over-los-alamos`, read on the page image): two reports that weekend (Friday and Saturday), one put down to burning paper by the Los Alamos information director, the other unexplained; no times or descriptions, so it is not matched to the file (`cf-los-alamos-1950-press-count`). UFO-research: two NICAP compilations (a chronology line and a New Mexico catalogue), both second-hand. Skeptic: none found. Academic: none found. Every side other than the official file is thin or missing, so this is a short write-up.
 
 Reports say what was reported. The card's UNIDENTIFIED stamp is an attributed Air Force evaluation, not a fact about the object, and the file as read gives no reasoning for it. The archive adds no verdict.
 
@@ -12,14 +12,14 @@ Reports say what was reported. The card's UNIDENTIFIED stamp is an attributed Ai
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 7 | 3 verified, 2 verified_ocr, 1 located, 1 secondary_only |
+| Documents | 8 | 4 verified, 2 verified_ocr, 1 located, 1 secondary_only |
 | People | 3 | 0 named (public role or publicly tied to the case), 1 groups, 2 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 3 | 3 open |
+| Conflicts | 4 | 4 open |
 | Open questions | 5 |  |
-| Timeline entries | 7 |  |
+| Timeline entries | 8 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -48,4 +48,4 @@ Five are recorded: `oq-los-alamos-1950-status` (data page CLOSED against a cover
 
 ## 4. Limits
 
-No source links this case to any other Los Alamos series, and this write-up does not. The NICAP pages summarise the case and name no source for their figures. Nothing here has been checked against a contemporary newspaper.
+No source links this case to any other Los Alamos series, and this write-up does not. The NICAP pages summarise the case and name no source for their figures. Only one contemporary newspaper page has been read (see the source mix); it gives no detail that can be checked against the file.
