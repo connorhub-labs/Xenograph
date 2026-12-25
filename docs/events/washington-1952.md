@@ -15,14 +15,14 @@ The best-known radar-visual case of the 1952 wave: on the nights of 19-20 and 26
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 43 | 18 verified, 11 verified_ocr, 8 located, 3 secondary_only, 3 sought |
+| Documents | 45 | 20 verified, 11 verified_ocr, 8 located, 3 secondary_only, 3 sought |
 | People | 24 | 21 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 16 | 16 open |
 | Open questions | 10 |  |
-| Timeline entries | 43 |  |
+| Timeline entries | 46 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
