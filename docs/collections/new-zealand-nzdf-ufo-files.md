@@ -8,8 +8,8 @@ This is a collection (`col-new-zealand-nzdf-ufo-files`): the New Zealand Defence
 | Releases | 3 | 24 files in the publisher's counts |
 | Documents | 20 | 12 verified, 4 verified_ocr, 3 located, 1 secondary_only |
 | Events | 1 |  |
-| Analyses | 10 | 9 different authors |
-| Reports | 28 |  |
+| Analyses | 11 | 10 different authors |
+| Reports | 31 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
 | Timeline entries | 13 |  |
@@ -84,7 +84,7 @@ Other New Zealand events in the archive (`evt-new-plymouth-new-zealand-1963-05-1
 
 ## 3. Reading method
 
-Batches of about 50 leaves are read on the page images; archive.org's OCR text is a finding aid only, since it fails on handwriting, teletypes and faint copies. One light report is made per distinct sighting; a letter, the station's signal, a minute and a press cutting about the same sighting make one report citing all their leaves. Each report's ID is `nzdf-<ISO date>-<place>-<file key>-l<leaf>` with the lowest leaf of its papers (for example `nzdf-1969-07-21-blenheim-a39v2-l0160`). Civilian group magazines and press cuttings that retell sightings reported elsewhere are not made into reports unless they are the file's only paper on the sighting, and then the report says so. Names, addresses and telephone numbers of private people are never copied; minors are never named. Official remarks become attributed analyses (`ana-nzdf-...`). The source datasheet `nzdf` summarises the method.
+Batches of about 50 leaves are read on the page images; archive.org's OCR text is a finding aid only, since it fails on handwriting, teletypes and faint copies. One light report is made per distinct sighting; a letter, the station's signal, a minute and a press cutting about the same sighting make one report citing all their leaves. Each report's ID is `nzdf-<ISO date>-<place>-<file key>-l<leaf>` with the lowest leaf of its papers (for example `nzdf-1969-07-21-blenheim-a39v2-l0160`). Civilian group magazines and press cuttings that retell sightings reported elsewhere are not made into reports unless they are the file's only paper on the sighting, and then the report says so. Names, addresses and telephone numbers of private people are never copied; minors are never named. Official remarks become attributed analyses (`ana-nzdf-...`). The source datasheet `nzdf` summarises the method. A trial read 82 leaves from two periods (AIR 39/3/3 vol. 1 leaves 410-445, September 1952 to February 1953, mostly press cuttings forwarded by External Affairs and Air Department notes; vol. 2 leaves 151-196, 1966-1970, mostly policy correspondence) and made 31 reports; a second check against the images found no error in dates, places or witness counts, two wrong numbers in details and three missed sightings, all corrected. Tables that list many sightings (the Air Department's list of press reports, the Civilian Saucer Investigation census of January 1953, leaves 411-415 and 438) are not split into reports; they are cited where a report exists.
 
 ## 4. Source mix
 
