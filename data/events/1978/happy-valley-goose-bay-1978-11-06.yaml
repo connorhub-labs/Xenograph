@@ -1,0 +1,303 @@
+id: evt-goose-bay-happy-valley-1978-11-06
+record_type: event
+event_kind: encounter
+title: Happy Valley-Goose Bay, Labrador, flashing lights followed by a car, 6 November 1978
+category: uap
+region: Happy Valley-Goose Bay, Labrador (Corte Real road, Centennial Centre, Spruce Park)
+period:
+  start: '1978-11-06'
+  end: '1978-12-04'
+  note: The night itself is 6 November 1978; the file runs to the RCMP report of 4 December 1978.
+description: 'At about 0140 (the telex) or a quarter to two (two statements) on 6 November 1978, four people riding in a car
+  at Happy Valley-Goose Bay, Labrador, saw lights they followed along the Corte Real road towards the Centennial Centre. Their
+  accounts say the object stopped when the car stopped, flashed its lights in time with the car headlights, came towards the
+  car, switched off all but one blue light, and left towards Spruce Park after about ten minutes, with no sound. The RCMP
+  detachment sent a priority telex to the National Research Council, then took four signed statements (14 and 20 November)
+  and reported on 4 December that the four were of unknown reliability, that patrol members had not seen the object, and that
+  others in the district had reported stationary lights in the Clarenville area. The statements differ on shape, the arrangement
+  of the lights, the height and the route. The telex adds that a plane was in the area. Only the official file has been found:
+  no press item, UFO-research or skeptic treatment of this case has been located.'
+write_up: docs/events/happy-valley-goose-bay-1978-11-06.md
+case_types:
+  - lights
+members:
+  reports:
+    - canada-1978-11-06-happy-valley-goose-bay-p3915
+  documents:
+    - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+    - doc-rcmp-1978-12-04-baskin-report-goose-bay
+    - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+    - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
+    - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+    - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+    - doc-lac-foia-part-14
+  analyses:
+    - ana-rcmp-1978-12-04-baskin-goose-bay
+  people:
+    - person:baskin-rcmp-goose-bay
+    - witness:goosebay-1978-driver
+    - witness:goosebay-1978-b
+    - witness:goosebay-1978-c
+    - witness:goosebay-1978-d
+timeline:
+  - when: first part of the night, 5-6 November 1978
+    start: '1978-11-05'
+    what: The group says it had been looking for UFOs earlier in the night and saw none (statement D, p. 3920).
+    sources:
+      - ref: doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+        strength: verified_primary
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+  - when: 6 November 1978
+    start: '1978-11-06'
+    what: The RCMP detachment sends priority telex GB565 to the National Research Council, Ottawa (NRC file N78/210), with
+      the Labrador sub-division as information addressee (p. 3915).
+    sources:
+      - ref: doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+        strength: verified_primary
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+  - when: about 0140, 6 November 1978
+    start: '1978-11-06T01:40:00-04:00'
+    what: Four people in a car on the Corte Real road see lights, follow them towards the Centennial Centre, exchange flashes
+      with the object, watch it come closer, then leave towards Spruce Park, over about ten minutes (telex; statements A-D).
+    sources:
+      - ref: doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+        strength: verified_primary
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+  - when: 14 November 1978
+    start: '1978-11-14'
+    what: Statements A, B and C are taken by Cst. Baskin (times written 1959, 2018 and 1905 hrs).
+    sources:
+      - ref: doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+        strength: verified_primary
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+  - when: 20 November 1978
+    start: '1978-11-20'
+    what: Statement D is taken (2104 hrs).
+    sources:
+      - ref: doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+        strength: verified_primary
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+  - when: 4 December 1978
+    start: '1978-12-04'
+    what: RCMP report Det. 78/2336 forwards the four statements, comments on reliability and on the Clarenville publicity,
+      and takes no further action unless requested (p. 3916).
+    sources:
+      - ref: doc-rcmp-1978-12-04-baskin-report-goose-bay
+        strength: verified_primary
+    records:
+      - ana-rcmp-1978-12-04-baskin-goose-bay
+conflicts:
+  - id: cf-gb78-time
+    record: canada-1978-11-06-happy-valley-goose-bay-p3915
+    field: observed.start
+    description: Time of the encounter.
+    status: open
+    candidates:
+      - value: approx. 0140 Atlantic time (telex)
+        refs:
+          - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - value: about quarter to two (statement A)
+        refs:
+          - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - value: about quarter to two (statement C)
+        refs:
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - value: about twenty to two (statement D)
+        refs:
+          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+    next_step: '"Lean: the statements bracket 0140-0145, a five-minute spread in written estimates. Next: no clock record
+      of the night is known."'
+  - id: cf-gb78-shape
+    record: canada-1978-11-06-happy-valley-goose-bay-p3915
+    field: features.shape
+    description: Shape of the object.
+    status: open
+    candidates:
+      - value: shaped like a saucer (telex)
+        refs:
+          - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - value: '"a plate on a plate" (statement B)'
+        refs:
+          - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
+      - value: round or sphere-like (statement C)
+        refs:
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - value: round (statement D)
+        refs:
+          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+      - value: no shape given (statement A)
+        refs:
+          - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+    next_step: '"Lean: the statements do not fix a single shape. Next: none."'
+  - id: cf-gb78-lights
+    record: canada-1978-11-06-happy-valley-goose-bay-p3915
+    field: features.lights
+    description: Arrangement of the lights.
+    status: open
+    candidates:
+      - value: red light on top, two flashing blue lights on the bottom, string of yellowish lights around (statement A)
+        refs:
+          - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - value: two blue on the bottom, red on top, dirty white lights around (statement B)
+        refs:
+          - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
+      - value: only two lights on while flashing; colours hard for the author to make out (statement C)
+        refs:
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - value: red light on the bottom, yellow lights around the sides, blue lights in an unknown place (statement D)
+        refs:
+          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+      - value: two flashing blue lights, yellowish string around, a plane also in the area (telex; no red light mentioned)
+        refs:
+          - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+    next_step: '"Lean: red is on top in A and B, on the bottom in D. Next: none."'
+  - id: cf-gb78-height
+    record: canada-1978-11-06-happy-valley-goose-bay-p3915
+    field: features.motion
+    description: Height and distance at the closest approach.
+    status: open
+    candidates:
+      - value: approx. 200 to 300 yards up (telex)
+        refs:
+          - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - value: from about 500 ft down to about 200 ft, roughly 1000 yards away (statement A)
+        refs:
+          - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - value: about 200 yards up when stopped ahead of the car (statement C)
+        refs:
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+    next_step: '"Lean: units and the quantity measured differ. Next: none."'
+  - id: cf-gb78-route
+    record: canada-1978-11-06-happy-valley-goose-bay-p3915
+    field: location
+    description: Road followed.
+    status: open
+    candidates:
+      - value: Corte Real road by the church, then Centennial Centre, then Spruce Park (statements A, B, C)
+        refs:
+          - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - value: followed "up the Transmitter Road" (statement D)
+        refs:
+          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+    next_step: '"Lean: a map of the town roads in 1978 would show whether these are one route. Next: none held."'
+  - id: cf-gb78-plane
+    record: canada-1978-11-06-happy-valley-goose-bay-p3915
+    field: details
+    description: Whether a plane was involved.
+    status: open
+    candidates:
+      - value: a plane in the area; the witnesses saw it and a UFO as well (telex)
+        refs:
+          - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - value: saw a plane going towards the Base before the object (statement A)
+        refs:
+          - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - value: quite sure not a plane (statement B)
+        refs:
+          - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
+      - value: not a plane (statement C)
+        refs:
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - value: certain not a plane or helicopter (statement D)
+        refs:
+          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+    next_step: '"Lean: the statements do not say the plane and the object were the same. Next: none."'
+open_questions:
+  - id: oq-gb78-zone
+    question: Does 0140 Atlantic time (telex) match the "quarter to two" and "twenty to two" in the statements, and was the
+      telex time an estimate?
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+    next_sources:
+      - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+  - id: oq-gb78-plane
+    question: Which lights, if any, belonged to the plane the telex mentions?
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+    next_sources:
+      - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+  - id: oq-gb78-clarenville
+    question: Which Clarenville reports does the RCMP report mean, and is its remark on stars and stationary lights meant
+      to apply to this case? The report does not say.
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+    next_sources:
+      - doc-rcmp-1978-12-04-baskin-report-goose-bay
+  - id: oq-gb78-press
+    question: Was the case in local press or radio? None has been found; no newspaper archive was searched.
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+  - id: oq-gb78-nrc
+    question: Did the National Research Council reply or add comment? None is in pages 3915-3920.
+    records:
+      - canada-1978-11-06-happy-valley-goose-bay-p3915
+    next_sources:
+      - doc-lac-foia-part-14
+claims_ledger:
+  - claim: A light stopped when the car stopped and flashed in time with the car headlights
+    status_as_written: Telex and statements A, B and C; one witness (D) says it blinked as the car did.
+    refs:
+      - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
+      - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+  - claim: It was not a plane
+    status_as_written: Statements B, C and D; A knows it was not a plane because no noise; the telex says a plane was in the
+      area as well.
+    refs:
+      - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
+      - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+      - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+  - claim: The four were of unknown reliability and the patrol did not see the object
+    status_as_written: RCMP report of 4 December 1978, attributed to Cst. Baskin.
+    refs:
+      - doc-rcmp-1978-12-04-baskin-report-goose-bay
+narrative_drift:
+  - topic: Time
+    earliest: About 0140 (telex, 6 November).
+    later: About quarter to two (A, C); twenty to two (D), 14-20 November.
+    refs:
+      - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+  - topic: Shape
+    earliest: Saucer (telex).
+    later: Plate on a plate (B); round or sphere-like (C); round (D).
+    refs:
+      - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
+      - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+  - topic: Height
+    earliest: 200 to 300 yards up (telex).
+    later: 500 ft down to 200 ft (A); 200 yards (C).
+    refs:
+      - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+  - topic: Red light
+    earliest: Not mentioned (telex).
+    later: On top (A, B); on the bottom (D).
+    refs:
+      - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
+      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
+explanation_families:
+  - id: not_identified
+    label: No identification offered in the file
