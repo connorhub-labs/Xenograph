@@ -1,0 +1,28 @@
+id: italy
+record_type: source
+name: Italian Air Force OVNI case lists (Aeronautica Militare, Reparto Generale Sicurezza; published on aeronautica.difesa.it)
+url: https://www.aeronautica.difesa.it/ovni/
+license: not_stated (Italian government publication; the page states no licence for the files)
+storage_mode: pointer
+collection:
+  method: The Air Force publishes its OVNI cases as born-digital PDF tables, one table per case, in two archive files
+    (1972-1990, 1991-2000, published May 2023) and yearly lists (2001-2026). They are read in batches of about 40 cases,
+    on the page images, with the PDF text layer as a guide only (in the 2010-2013 lists it also holds hidden text of
+    other cases). One light report is made per case; a case printed in two files makes one report citing both. Report
+    IDs hold the ISO date, a place slug, a file key and the PDF page (italy-1972-08-16-cervia-a72-p002), so batches
+    never clash. The remark printed under each case ("RISCONTRI") becomes an attributed analysis of the Air Force,
+    never the record's verdict. Collection col-italy-aeronautica-militare-ovni.
+  coverage_geo: Italy (with a few cases on airline routes over Italian airspace and at sea)
+  note: The published tables are summaries the Air Force compiled from its files; the papers behind them (forms,
+    Carabinieri reports, messages) are not published. The tables name no private person; witnesses are given by
+    group only (private citizens, Air Force personnel, an airline crew).
+known_biases:
+  - The lists hold only the cases the Air Force chose to catalogue and publish; for 1978 the archive file has 69 cases,
+    while a UFO-research group counted about 557 sightings that year (doc-cun-barone-ufo-autorita-italia).
+  - Each case is a one-line summary in fixed columns; durations, numbers of witnesses and drawings are seldom given.
+  - The 1972-2000 cases were compiled for publication in 2023 from archive data; their remarks are worded in 2023
+    ("sulla base della disamina dei dati in archivio").
+datasheet_status: pending
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude), Italy collection setup
