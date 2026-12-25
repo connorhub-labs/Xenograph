@@ -1,0 +1,106 @@
+id: evt-sydney-coxheath-nova-scotia-1965-11
+record_type: event
+event_kind: encounter
+title: Sydney and Coxheath Mountain, Nova Scotia, November 1965
+description: "On the evening of 18 November 1965 a light was reported toward Coxheath Mountain near Sydney, Nova Scotia, in rain and overcast. A teletype from RCAF Station Sydney says at least 40 people at several places saw it, while station personnel who looked saw nothing unusual. On 21 November a very bright round white light was reported to the west over the same area for about 20 minutes in a clear sky; the station's height finder was used in search mode and no radar return was seen. Both teletypes went to Canadian Forces headquarters with a copy to Saint Mary's University, Halifax, and the file carries National Research Council routing notes. The papers give no evaluation. No press, UFO-research or skeptic account has been found."
+period:
+  start: 1965-11-18T18:30-04:00
+  end: 1965-11-21T19:10-04:00
+  note: Two evenings. Times in the file are Z (UTC); local Atlantic Standard Time (UTC-4) is computed.
+category: uap
+region: Sydney and Coxheath Mountain, Cape Breton, Nova Scotia, Canada
+write_up: docs/events/sydney-coxheath-nova-scotia-1965-11.md
+case_types: [lights, multiple_witness_wave, government_release]
+duration:
+  as_written: 2230Z to 2300Z (18 Nov); approx 20 mins (21 Nov)
+  source: canada-1965-11-18-sydney-p0005
+  note: The 18 November window is the time span given in the teletype; the 21 November figure is the light's stated duration (it disappeared at 2310Z).
+witnesses_summary:
+- role: civilian
+  count: 40
+  note: At least 40 people at places including a street corner in Sydney, a radio station, Sydney Mines, North Sydney and the Coxheath area (18 Nov); a civilian at a radio station saw the light first on 21 Nov.
+  source: canada-1965-11-18-sydney-p0005
+- role: official
+  note: "RCAF Station Sydney personnel: at least two confirmed the light on 21 Nov; on 18 Nov station personnel looked and saw nothing unusual."
+  source: canada-1965-11-21-coxheath-mountain-p0003
+objects_summary:
+  text: A light brighter than a star, reddish yellow and changing through white, green, blue and red, slow moving, with two oblong points (18 Nov); a very bright round white light with no trail (21 Nov).
+  source: canada-1965-11-18-sydney-p0005
+members:
+  reports: [canada-1965-11-18-sydney-p0005, canada-1965-11-21-coxheath-mountain-p0003]
+  documents: [doc-lac-foia-part-01, doc-cape-breton-post-1965-11-sydney-lead, doc-chronicle-herald-1965-11-sydney-lead, doc-smu-archives-burke-gaffney-ufo-file-5]
+  people: [person:michael-burke-gaffney, group:sydney-1965-11-18-witnesses, witness:sydney-1965-11-21-first-observer]
+timeline:
+  - when: "18 Nov, 2230-2300Z (about 6:30-7:00 p.m. local, computed)"
+    start: "1965-11-18T18:30-04:00"
+    what: "A light is seen toward Coxheath Mountain from the CJCB radio station and from other places, by at least 40 people per the teletype; overcast and rain."
+    records: [canada-1965-11-18-sydney-p0005]
+    sources:
+      - ref: doc-lac-foia-part-01
+        strength: verified_primary
+  - when: "19 Nov, about 1620Z"
+    start: "1965-11-19T12:20-04:00"
+    what: "RCAF Station Sydney sends a priority teletype to the Canadian Forces operations centre, copied to Saint Mary's University, Halifax (for Rev. Burke-Gaffney); the file carries handwritten NRC routing notes."
+    records: [canada-1965-11-18-sydney-p0005]
+    sources:
+      - ref: doc-lac-foia-part-01
+        strength: verified_primary
+  - when: "21 Nov, 2250-2310Z (about 6:50-7:10 p.m. local, computed)"
+    start: "1965-11-21T18:50-04:00"
+    what: "A very bright white round light is seen to the west over Coxheath Mountain for about 20 minutes, first by a civilian, then by at least two station personnel; the height finder is in search mode and no radar return is seen."
+    records: [canada-1965-11-21-coxheath-mountain-p0003]
+    sources:
+      - ref: doc-lac-foia-part-01
+        strength: verified_primary
+  - when: "22 Nov"
+    start: "1965-11-22"
+    what: "RCAF Station Sydney sends a second teletype on the 21 November light, with the same addressees."
+    records: [canada-1965-11-21-coxheath-mountain-p0003]
+    sources:
+      - ref: doc-lac-foia-part-01
+        strength: verified_primary
+conflicts:
+  - id: cf-sydney-1118-observers
+    record: canada-1965-11-18-sydney-p0005
+    field: witnesses.count
+    description: The teletype says at least 40 people at many places saw the light on 18 November, and also that station personnel who looked in the general area saw nothing unusual. Both statements are on the same page.
+    status: open
+    candidates:
+      - value: at least 40 people saw the light (p. 5)
+        refs: [doc-lac-foia-part-01]
+      - value: station personnel looked and saw nothing unusual (p. 5)
+        refs: [doc-lac-foia-part-01]
+    next_step: "Lean: report both as written. Next: a local newspaper item or the Burke-Gaffney file."
+open_questions:
+  - id: oq-sydney-press
+    question: "What did the Cape Breton Post and the Chronicle-Herald print about the two evenings?"
+    next_sources: [doc-cape-breton-post-1965-11-sydney-lead]
+  - id: oq-sydney-burke-gaffney
+    question: "What does Burke-Gaffney's own file on these reports hold, and did he reply?"
+    next_sources: [doc-smu-archives-burke-gaffney-ufo-file-5]
+  - id: oq-sydney-radio-station
+    question: "Is the radio station of the 21 November message the one named on 18 November (CJCB)? The 21 November teletype does not name it."
+    next_sources: [doc-lac-foia-part-01]
+  - id: oq-sydney-two-points
+    question: "What did the 'two oblong points' of the 18 November light look like?"
+    next_sources: [doc-lac-foia-part-01]
+  - id: oq-sydney-nrc-followup
+    question: "Did the National Research Council or the RCAF follow up? The pages show routing notes only."
+    next_sources: [doc-lac-foia-part-01]
+  - id: oq-sydney-no-view
+    question: "Why did station personnel who looked on 18 November see nothing unusual?"
+    next_sources: [doc-lac-foia-part-01]
+  - id: oq-sydney-radar-18th
+    question: "Was radar checked on 18 November? The teletype does not say."
+    next_sources: [doc-lac-foia-part-01]
+claims_ledger:
+  - claim: At least 40 people saw a light near Coxheath Mountain on 18 November 1965.
+    status_as_written: The RCAF Station Sydney teletype says so and lists places; station personnel who looked saw nothing unusual. No second source has been found.
+    refs: [doc-lac-foia-part-01]
+  - claim: No radar return was seen on 21 November.
+    status_as_written: The teletype says the height finder was used in search mode and the search radar was constantly monitored, with no pick-up observed.
+    refs: [doc-lac-foia-part-01]
+narrative_drift: []
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
