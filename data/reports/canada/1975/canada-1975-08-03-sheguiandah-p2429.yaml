@@ -26,15 +26,22 @@ location:
   note: Read from the page image (running p. 2429 (Part 09, PDF p. 29)).
 witnesses:
   count:
-    value: 5
-    status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-25
-    ref: doc-lac-foia-part-09
-    pages: running p. 2429 (Part 09, PDF p. 29)
-    verification: verified
+    status: conflicting
+    as_written: observer plus four others (file); four witnesses (2025 post)
+    candidates:
+      - value: 5
+        as_written: one named observer and four named others
+        origin: extracted
+        ref: doc-lac-foia-part-09
+        pages: running p. 2429 (Part 09, PDF p. 29)
+        verification: verified
+      - value: 4
+        as_written: four witnesses
+        origin: secondary
+        ref: doc-rutkowski-2025-07-01-summer-of-ufos
+        verification: secondary_only
   kind:
-  - civilian
+    - civilian
 summary: An oval object about the size of two cars with flashing red, orange and yellow lights was reported to land on the
   bay, hover, and move away in the early morning. Three were seen on the Wednesday night.
 privacy:
@@ -46,24 +53,24 @@ record_meta:
   extractor: claude-sonnet-5-5@2026-12-25
   derived_from: page images of the Canada FOIA scans (Internet Archive item CanadaUFO), one row per sighting
 details:
-- text: 'Paper: teletype from CFS Falconbridge; NRC file N75/110; archive stamp RG 77 vol. 308.'
-  origin: extracted
-  ref: doc-lac-foia-part-09
-  pages: running p. 2429 (Part 09, PDF p. 29)
-  verification: verified
-- text: 'Time as written: 2200 HRS LOCAL.'
-  origin: extracted
-  ref: doc-lac-foia-part-09
-  pages: running p. 2429 (Part 09, PDF p. 29)
-  verification: verified
-- text: 'Duration as written: 2300 hrs to early morning on each day.'
-  origin: extracted
-  ref: doc-lac-foia-part-09
-  pages: running p. 2429 (Part 09, PDF p. 29)
-  verification: verified
-- text: Series of sightings on 3 to 7 Aug; obs_date is the first. Observer plus four others at the same place. Sky clear.
-    Other Sheguiandah reports follow at pp. 2430 and 2434-2437.
-  origin: extracted
-  ref: doc-lac-foia-part-09
-  pages: running p. 2429 (Part 09, PDF p. 29)
-  verification: verified
+  - text: 'Paper: teletype from CFS Falconbridge; NRC file N75/110; archive stamp RG 77 vol. 308.'
+    origin: extracted
+    ref: doc-lac-foia-part-09
+    pages: running p. 2429 (Part 09, PDF p. 29)
+    verification: verified
+  - text: 'Time as written: 2200 HRS LOCAL.'
+    origin: extracted
+    ref: doc-lac-foia-part-09
+    pages: running p. 2429 (Part 09, PDF p. 29)
+    verification: verified
+  - text: 'Duration as written: 2300 hrs to early morning on each day.'
+    origin: extracted
+    ref: doc-lac-foia-part-09
+    pages: running p. 2429 (Part 09, PDF p. 29)
+    verification: verified
+  - text: Series of sightings on 3 to 7 Aug; obs_date is the first. Observer plus four others at the same place. Sky clear.
+      Other Sheguiandah reports follow at pp. 2430 and 2434-2437.
+    origin: extracted
+    ref: doc-lac-foia-part-09
+    pages: running p. 2429 (Part 09, PDF p. 29)
+    verification: verified
