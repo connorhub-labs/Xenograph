@@ -1,23 +1,126 @@
 id: evt-ussr-crescents-1967-09-04
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: 'Crescent reports in the USSR, 4 September 1967'
 category: uap
 period:
-  start:
-    as_written: 'Sept. 4'
-    value: '1967-09-04'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-orlandosentinel-1968-01-18-ufo-crosses-fences
-    pages: '6-A'
-    verification: verified
-description: 'Zigel, quoted in the American press, lists this date among 1967 days with crescent-shaped sightings. No place or witnesses given. Not compiled yet.'
+  start: '1967-09-04'
+  end: '1967-09-04'
+  note: Date as given in the Orlando Sentinel list (p. 6-A, verified).
+region: USSR (places not given)
+description: "A date in a list: Feliks Zigel, quoted in a US newspaper in January 1968, names 4 September 1967 among the days of the year with crescent-shaped objects seen in the USSR, and a Soviet Weekly list reproduced in Flying Saucer Review gives the same date. No place, time, witness or duration is given in any source read. James Oberg's own date list and his launch table omit the date, and no source ties it to a launch or re-entry. Sources are thin, so this record states only what the lists say."
 referenced_by:
   - doc-orlandosentinel-1968-01-18-ufo-crosses-fences
-members: {}
+write_up: docs/events/ussr-crescents-1967-09-04.md
+case_types:
+  - lights
+objects_summary:
+  text: Crescent-shaped objects, date only; nothing else is described for this day.
+  source: rpt-1967-09-04-ussr-crescent-list
+members:
+  reports:
+    - rpt-1967-09-04-ussr-crescent-list
+  documents:
+    - doc-orlandosentinel-1968-01-18-ufo-crosses-fences
+    - doc-fsr-1968-05-06-soviet-weekly-crescents-via-oberg
+    - doc-oberg-2016-12-soviet-crescents-solved-slides
+    - doc-oberg-1982-great-soviet-ufo-coverup
+  people:
+    - person:feliks-zigel
+    - person:james-oberg
+timeline:
+  - when: 4 Sep 1967
+    start: '1967-09-04'
+    what: Crescent-shaped objects are reported on this date according to later lists; no time or place is given.
+    records:
+      - rpt-1967-09-04-ussr-crescent-list
+    sources:
+      - ref: doc-orlandosentinel-1968-01-18-ufo-crosses-fences
+        strength: verified_primary
+      - ref: doc-fsr-1968-05-06-soviet-weekly-crescents-via-oberg
+        strength: secondary_only
+  - when: 22 Dec 1967
+    start: '1967-12-22'
+    what: Time runs a piece on the Soviet crescent wave; it gives no date for 4 September.
+    sources:
+      - ref: doc-time-1967-12-22-communists-sickles-in-the-sky
+        strength: secondary_only
+  - when: 5 Jan 1968
+    start: '1968-01-05'
+    what: The Washington Post summary of the Soviet study speaks only of "July, September and October".
+    sources:
+      - ref: doc-washingtonpost-1968-01-05-soviet-ufo-study
+        strength: secondary_only
+  - when: 18 Jan 1968
+    start: '1968-01-18'
+    what: The Orlando Sentinel prints Zigel's list of crescent days, including 4 September.
+    sources:
+      - ref: doc-orlandosentinel-1968-01-18-ufo-crosses-fences
+        strength: verified_primary
+  - when: 10 Feb 1968
+    start: '1968-02-10'
+    what: Soviet Weekly prints a list with "September 4", as quoted later by Flying Saucer Review.
+    sources:
+      - ref: doc-fsr-1968-05-06-soviet-weekly-crescents-via-oberg
+        strength: secondary_only
+  - when: May-Jun 1968
+    start: '1968-05'
+    what: Flying Saucer Review, p. 28, reproduces the Soviet Weekly extract.
+    sources:
+      - ref: doc-fsr-1968-05-06-soviet-weekly-crescents-via-oberg
+        strength: secondary_only
+  - when: Dec 2016
+    start: 2016-12
+    what: Oberg's slide deck lists his crescent dates and a launch table; neither has 4 September.
+    sources:
+      - ref: doc-oberg-2016-12-soviet-crescents-solved-slides
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-ussr0904-in-set
+    record: rpt-1967-09-04-ussr-crescent-list
+    field: observed
+    description: Whether 4 September belongs to the 1967 crescent set.
+    status: open
+    candidates:
+      - value: Listed as a crescent day (Zigel via Orlando Sentinel, 18 Jan 1968)
+        refs:
+          - doc-orlandosentinel-1968-01-18-ufo-crosses-fences
+      - value: Listed as "September 4" (Soviet Weekly via Flying Saucer Review, as seen on Oberg's slide)
+        refs:
+          - doc-fsr-1968-05-06-soviet-weekly-crescents-via-oberg
+      - value: Not in Oberg's own date list (17 May, 17 and 31 July, 8 Aug, 19 and 22 Sept, 18 and 28 Oct)
+        refs:
+          - doc-oberg-2016-12-soviet-crescents-solved-slides
+    next_step: Find the Soviet Weekly issue, Zigel's casebooks and the Gindilis study table.
+open_questions:
+  - id: oq-ussr0904-where
+    question: Where, when and by whom was anything seen on 4 September 1967? No source read says.
+  - id: oq-ussr0904-origin
+    question: Does the date come from the Soviet statistical data or from Zigel's own file? Not checked.
+  - id: oq-ussr0904-lists
+    question: Why do the press lists include the date when Oberg's lists omit it?
+  - id: oq-ussr0904-launch
+    question: Was there any launch or re-entry on 4 September 1967? None was found, and Oberg's table lists none, but that is an unverified negative.
+claims_ledger:
+  - claim: Crescent-shaped objects were seen on 4 September 1967.
+    status_as_written: Listed by Zigel as quoted by Dick Young, and in the Soviet Weekly list; no detail
+    refs:
+      - doc-orlandosentinel-1968-01-18-ufo-crosses-fences
+      - doc-fsr-1968-05-06-soviet-weekly-crescents-via-oberg
+  - claim: Reports for the date came from the Kislovodsk mountain station, the Kazan observatory and private individuals.
+    status_as_written: Soviet Weekly list for July, September and October together; not tied to this date
+    refs:
+      - doc-fsr-1968-05-06-soviet-weekly-crescents-via-oberg
+narrative_drift:
+  - topic: Presence of 4 September in the crescent lists
+    earliest: 'Orlando Sentinel, 18 Jan 1968: "Sept. 4" among Zigel''s days'
+    later: 'Oberg, Dec 2016: the date is absent from his list and launch table'
+    refs:
+      - doc-orlandosentinel-1968-01-18-ufo-crosses-fences
+      - doc-fsr-1968-05-06-soviet-weekly-crescents-via-oberg
+      - doc-oberg-2016-12-soviet-crescents-solved-slides
 record_meta:
   created: '2026-12-11'
   created_by: xenograph (claude)
+  updated: '2026-12-25'
