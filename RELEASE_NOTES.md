@@ -1,10 +1,12 @@
-# v0.215.0
+# v0.216.0
 
-2 build branches merged. No new worked events.
+4 build branches merged. No new worked events.
 
-- **`npfoldc41r`.** Record files: 5 added, 3 changed. Commits: Fold in newspaper pages from npread41: Bristol, Albuquerque Tribune, Newcastle; two stubs.
-- **`e-relfix1225b`.** Record files: 3 added, 5 changed. Commits: Fold in Columbia Daily Tribune 24 Jul 1952 p1; stub for central Ohio jet chase 23 Jul 1952; Fold in Times Herald 24 Jul 1952 p25 and Evening Star 25 Jul 1952 p A-12 (Washington wave press); Tidy after merging npfoldc60r and npfoldc72; fold Columbus jet-chase stub into central Ohio. From the branch's release note: Adds 1952 newspaper pages on the 23 July central Ohio jet chase (Evening Sun, Plain Speaker, Columbia Daily Tribune, Circleville Herald) and on the Washington radar days (Times Herald, Evening Star, Gaffney Ledger, Free Lance-Star, Philadelphia Inquirer).
+- **`e-ca-p0301`.** Record files: 34 added, 1 changed. Commits: Canada files: running pages 301-350 (32 light reports, 2 analyses).
+- **`e-ca-p0901`.** Record files: 28 added, 1 changed. Commits: Canada files: read running pages 901-950 (Part 04), 20 light reports, 8 analyses.
+- **`e-ca-p1801`.** Record files: 36 added, 1 changed. Commits: Canada files: read running pp. 1801-1860 (Part 07), 28 light reports, 8 remarks.
+- **`e-ca-p1201`.** Record files: 40 added, 1 changed. Commits: Canada files: read running pages 1201-1259 (Part 05): 29 reports, 11 analyses.
 
-Fold-in citation check (taken from the merged changes): `npfoldc41r`: all 3 added or changed document records are cited by at least one other record under `data/`. `e-relfix1225b`: all 3 added or changed document records are cited by at least one other record under `data/`.
+Fold-in citation check (taken from the merged changes): `e-ca-p0301`: all 1 added or changed document records are cited by at least one other record under `data/`. `e-ca-p0901`: all 1 added or changed document records are cited by at least one other record under `data/`. `e-ca-p1801`: all 1 added or changed document records are cited by at least one other record under `data/`. `e-ca-p1201`: all 1 added or changed document records are cited by at least one other record under `data/`.
 
 These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
