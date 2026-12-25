@@ -31,7 +31,9 @@ explanation_families:
 members:
   reports:
     - bluebook-1952-06-25-chicago-illinois
+    - chicago-1952-06-25-hammondtimes-woman-red-zigzag
   documents:
+    - doc-hammondtimes-1952-06-26-chicago-sees-flying-saucer
     - doc-bb-1952-06-25-chicago-illinois-file-1344
     - doc-usaf-bb-case-listing-1947-1958
     - doc-nara-1976-t1206-roll-1-index
@@ -43,6 +45,14 @@ members:
   analyses:
     - ana-bluebook-1952-06-25-chicago-illinois-af-evaluation
 timeline:
+  - when: "25 Jun 1952, evening (time not given)"
+    start: "1952-06-25"
+    what: "A woman reports a very high, wobbly, zig-zagging, shimmering red object over Chicago that vanishes to the south-west (wire item printed next day)."
+    records:
+      - chicago-1952-06-25-hammondtimes-woman-red-zigzag
+    sources:
+      - ref: doc-hammondtimes-1952-06-26-chicago-sees-flying-saucer
+        strength: verified_primary
   - when: "25 Jun 1952, 2030 CDST"
     start: "1952-06-25T20:30-05:00"
     what: "Observer A begins watching an egg-shaped yellowish-white light that circles slowly; two jet planes and two airliners heading north are seen below it at a time not stated."
@@ -150,6 +160,19 @@ conflicts:
         refs:
           - doc-thinkaboutitdocs-chicago-1952-06-25
     next_step: "Lean: none; the 2139 figure rests on an unchecked retelling. Next: read frame 1194 of NARA roll 10."
+  - id: cf-chicago-press-description
+    record: chicago-1952-06-25-hammondtimes-woman-red-zigzag
+    field: features
+    status: open
+    description: "How the light looked and moved."
+    candidates:
+      - value: "Bright yellowish-white egg-shaped light with an occasional red tail light, slow large circle seven times, no sound (Air Force report)"
+        refs:
+          - doc-bb-1952-06-25-chicago-illinois-file-1344
+      - value: "Very high, wobbly, zig-zag course, shimmering red as if lit from inside, vanished to the south-west (one woman, wire item of 26 June 1952)"
+        refs:
+          - doc-hammondtimes-1952-06-26-chicago-sees-flying-saucer
+    next_step: "Lean: none; the item gives no time and may describe a different observer or a different sighting the same evening. Next: find the original wire text and a Chicago paper of 26 June."
 open_questions:
   - id: oq-chicago-officer
     question: "Who was the wing intelligence officer who prepared the report, and what was the role? The pages read give no name; the web retelling names a captain, unchecked."
@@ -168,7 +191,7 @@ open_questions:
     records:
       - bluebook-1952-06-25-chicago-illinois
   - id: oq-chicago-press
-    question: "Did any Chicago paper print it? No contemporary press has been found; Tribune, Daily News, Sun-Times and Herald-American of 26 to 27 June 1952 are untested leads."
+    question: "Did any Chicago paper print it? One International News Service item (Hammond Times, 26 June 1952) reports a woman's sighting over Chicago that evening, in different terms; Tribune, Daily News, Sun-Times and Herald-American of 26 to 27 June 1952 are untested leads."
     records:
       - bluebook-1952-06-25-chicago-illinois
   - id: oq-chicago-july
@@ -208,7 +231,17 @@ claims_ledger:
     refs:
       - doc-thinkaboutitdocs-chicago-1952-06-25
     status_as_written: "Only in the web retelling, read second-hand; not in the file pages read."
+  - claim: "A woman saw a very high, wobbly, zig-zagging, shimmering red object over Chicago that vanished to the south-west."
+    refs:
+      - doc-hammondtimes-1952-06-26-chicago-sees-flying-saucer
+    status_as_written: "Wire item printed the next day; no link to the Air Force report is stated."
 narrative_drift:
+  - topic: "Colour and motion"
+    earliest: "Shimmering red, wobbly, zig-zag, vanishing south-west (INS item, 26 Jun 1952)"
+    later: "Yellowish-white egg shape with an occasional red tail light, slow large circles (report dated 22 Jul 1952)"
+    refs:
+      - doc-hammondtimes-1952-06-26-chicago-sees-flying-saucer
+      - doc-bb-1952-06-25-chicago-illinois-file-1344
   - topic: "Time and length"
     earliest: "2030 to 2200 and 2120 to 2130 CDST (report dated 22 Jul 1952)"
     later: "8:30 p.m. (Berliner summary on the NICAP page, 2006); 2139 CDST and about 10 minutes (web retelling, undated)"
