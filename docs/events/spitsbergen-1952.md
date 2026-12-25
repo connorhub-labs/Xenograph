@@ -28,7 +28,7 @@ Related stories that sources mix into this one have their own records:
 
 - `evt-spitsbergen-1947` (stub): the 1946-1947 strand, where Vallee, citing Dorothy Kilgallen, and John Lear, speaking of Doolittle, place a recovery on Spitsbergen five years earlier.
 - `evt-heligoland-1954` (stub): the Sir! story of September 1954, with a disc and seven bodies on Heligoland.
-- `evt-linke-gleimershausen-1952` (stub): Oskar Linke's account from East Germany, spring 1952, which Liljegren places beside the Spitsbergen story.
+- `evt-linke-gleimershausen-1952`: Oskar Linke's account from East Germany (dated variously 1950 and 1952), which Liljegren places beside the Spitsbergen story.
 
 The event belongs to the topic `top-crash-retrievals`, and the claim `clm-crash-retrieval-tradition` relies on it.
 
