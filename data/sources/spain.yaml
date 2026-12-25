@@ -1,0 +1,33 @@
+id: spain
+record_type: source
+name: Spanish Air Force UFO files ("Expedientes OVNI", declassified 1992-1999; scans in the Biblioteca Virtual de Defensa)
+url: https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/micrositios/inicio.do
+license: The BVD catalogue marks the scans with the Public Domain Mark ("PDM"); a later secondary account says CC BY 4.0.
+  Records hold pointers and own-words summaries only.
+storage_mode: pointer
+collection:
+  method: The case files ("expedientes") are read on the page images, file by file, in batches of about 50 PDF pages; the
+    PDF's OCR text layer is a guide only. One light report is made per distinct sighting in a file; several papers about
+    the same sighting (the 1990s intelligence summary, a regional command's report, a pilot's statement, a radio
+    transcript) make one report citing all their PDF pages. Report IDs are spain-<ISO date>-<place>-e<file key>-p<first
+    PDF page>, so batches never clash. The Air Operations Command's declassification summaries, regional commanders'
+    conclusions and press notes become attributed analyses, never the record's verdict. Files of more than 75 pages are
+    split into part documents (doc-ea-exp-<key>-pNNN) so that each batch marks only what it read. Collection
+    col-spain-air-force-ufo-files.
+  coverage_geo: Spain, including the Canary and Balearic Islands, the Spanish Sahara (to 1975), Spanish airspace and
+    nearby sea areas
+  note: Each file opens with a declassification summary written by the intelligence section of the Mando Operativo Aereo
+    (1992-1996), then an index and copies of the original papers (letters between commands, pilots' and witnesses'
+    statements, questionnaires, radio transcripts, radar plots, press notes, cuttings, photographs). A report says what a
+    paper reports, not what happened. Names of private people appear in some papers (others are blanked in the scans) and
+    are never copied.
+known_biases:
+  - The files hold only the cases the Air Force kept and later released; by the compiler's own estimate (Ballester Olmos,
+    2016) more than 200 Air Force cases he knows of are not among them.
+  - Each file starts with a summary written 15-30 years after the events for declassification; its identifications are
+    one office's reading, often written with knowledge of later explanations.
+  - Times are sometimes local and sometimes GMT (Z); the papers do not always say which.
+datasheet_status: pending
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude), Spanish Air Force files setup
