@@ -6,9 +6,10 @@ This is a collection (`col-new-zealand-nzdf-ufo-files`): the New Zealand Defence
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 3 | 24 files in the publisher's counts |
-| Documents | 20 | 11 verified, 5 verified_ocr, 3 located, 1 secondary_only |
+| Documents | 20 | 12 verified, 4 verified_ocr, 3 located, 1 secondary_only |
 | Events | 1 |  |
-| Analyses | 2 | 2 different authors |
+| Analyses | 10 | 9 different authors |
+| Reports | 28 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
 | Timeline entries | 13 |  |
@@ -27,9 +28,9 @@ The NZDF released fifteen volumes: twelve on 22 December 2010 and three on 30 Ma
 | `doc-nzdf-2010-air-39-3-3-vol3` | 119 | AIR 39/3/3 vol. 3, "Reports of UFO's" | 1979-1980 | Archives NZ / 2050 | Public Relations replies on Kaikoura, minutes on lights over Palmerston North (1979), an officer's statement; many faint leaves | about a fifth |
 | `doc-nzdf-2010-air-39-3-3-vol4` | 185 | AIR 39/3/3 vol. 4, "Reports of UFO's" | 1981-1984 | Archives NZ / 2054 | Waikawa Bay (1980) correspondence with the Secretary of Defence and the DSIR, Christchurch Airport (January 1982) papers and cuttings, Ombudsman correspondence | about a quarter |
 | `doc-nzdf-2010-air-39-3-3a-vol1` | 248 | AIR 39/3/3A vol. 1, parts 1-2, "Reports on UFO's and Ethnology" | 1979-1984 | Archives NZ / 2043 | Letters from and to one Christchurch correspondent (cover sheet) | few or none (not sampled on images) |
-| `doc-nzdf-2010-air-244-10-1-vol1` | 225 | AIR 244/10/1 vol. 1, "Reports of UFO's" | 1959-1983 | Archives NZ / 2040 | Intelligence file: Blenheim (Moreland) 1959 papers, UFO committee papers (1970-1972), Kaikoura report and signals, Ashburton space debris (1972), Pacific station signals; about 20 withheld-document notices | about 30% |
+| `doc-nzdf-2010-air-244-10-1-vol1` | 225 | AIR 244/10/1 vol. 1, "Reports of UFO's" | 1959-1983 | Archives NZ / 2040 | Intelligence file: Blenheim 1959 papers, UFO committee papers (1970-1972), Kaikoura report and signals, Ashburton space debris (1972), Pacific station signals; about 20 withheld-document notices | about 30% |
 | `doc-nzdf-2010-air-1080-6-897-vol1` | 206 | AIR 1080/6/897 vol. 1, "Investigations of Unidentified & Radar Sightings East Coast South Island - December 1978" | 1978-1981 | HQ NZDF / 2051 | The Kaikoura file: RNZAF interviews and report, DSIR and other technical reports, the NZ UFO Studies Centre's report | all one event (already used by `evt-kaikoura-new-zealand-1978-12`) |
-| `doc-nzdf-2010-air-1630-2-vol1` | 133 | AIR 1630/2 vol. 1, "Reports of UFO's and Ethnology" | 1984-1989 | Archives NZ / 2059 | Ombudsman and Ministry correspondence on releasing the Moreland and Kaikoura reports, requests, letters from one correspondent | under a tenth |
+| `doc-nzdf-2010-air-1630-2-vol1` | 133 | AIR 1630/2 vol. 1, "Reports of UFO's and Ethnology" | 1984-1989 | Archives NZ / 2059 | Ombudsman and Ministry correspondence on releasing the Blenheim (1959) and Kaikoura reports, requests, letters from one correspondent | under a tenth |
 | `doc-nzdf-2010-air-1630-2-vol2` | 153 | 1630/2 vol. 2, "Reports of UFO's and Ethnology" | 1990-2009 | HQ NZDF / 2080 | Air Staff replies to inventors and enquirers, ministerials, school requests, Australian UAS policy, letters from one correspondent, some reports | about 15% |
 | `doc-nzdf-2011-air-1630-2-vol3` | not online | AIR 1630/2 vol. 3 | 2009- | not seen | not seen | not known |
 | `doc-nzdf-2011-nzdf-1461-4-2-vol1`, `-vol2` | not online | NZDF 1461/4/2 vols. 1-2 | not seen | not seen | not seen | not known |
@@ -45,7 +46,7 @@ Twelve volumes of Air Force files covering 1952-2009, more than 2,000 pages, rel
 - A 1972 Service Intelligence minute describes a standing UFO committee (Service Intelligence, the DSIR, the Meteorological Service, the Carter Observatory and Civil Aviation) whose last recorded meeting was on 29 January 1970. (`doc-nzdf-2010-air-244-10-1-vol1`)
 - The Kaikoura file AIR 1080/6/897 holds the RNZAF report of January 1979 and the DSIR and other technical reports on the December 1978 sightings. (`doc-nzdf-2010-air-1080-6-897-vol1`)
 
-- **Records listed (files and documents about the release):** 9 (5 verified_ocr, 4 verified)
+- **Records listed (files and documents about the release):** 9 (5 verified, 4 verified_ocr)
 - **Events with files in this release (1):** `evt-kaikoura-new-zealand-1978-12`
 - **Coverage:** `doc-press-2010-12-22-defence-lifts-lid-kiwi-x-files`, `doc-press-2010-12-23-secret-ufo-files-revealed`, `doc-nzherald-2010-12-22-files-shine-light`, `doc-abc-2010-12-22-nz-military-releases-ufo-files`
 
