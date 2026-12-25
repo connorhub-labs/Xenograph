@@ -42,7 +42,7 @@ The sighting is two days before the Washington, D.C. radar and visual reports of
 
 ## 7. Source mix
 
-Official: the case file and the listing. Press: none found. UFO-research and proponent: NICAP's page and chronology entry and the 2015 list, all repeating the Blue Book entry. Skeptic: none found, apart from the Air Force card's own remark. Academic: a South Dakota History article (`doc-sdhistory-12-1-usaf-ufo-great-plains`) that may cover the case was seen only as a search snippet and not read. The press, UFO-research and skeptic sides are thin or missing because they were not reached, not because they are known not to exist.
+Official: the case file and the listing. Press: one local paragraph (`doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported`). UFO-research and proponent: NICAP's page and chronology entry and the 2015 list, all repeating the Blue Book entry. Skeptic: none found, apart from the Air Force card's own remark. Academic: a South Dakota History article (`doc-sdhistory-12-1-usaf-ufo-great-plains`) that may cover the case was seen only as a search snippet and not read. The press, UFO-research and skeptic sides are thin or missing because they were not reached, not because they are known not to exist.
 
 ## 8. What changed between the first report and retellings
 
@@ -55,11 +55,15 @@ Official: the case file and the listing. Press: none found. UFO-research and pro
 
 No retelling that adds, drops or changes a detail was found.
 
+### The press version
+
+The Rapid City Journal of Sunday 20 July 1952 (page 3, `doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported`; Newspapers.com image 351269377, read on the page image) printed a wire roundup headed "More Flying Saucers Reported—Call Journal", with a boxed notice that the paper had opened a flying-saucer department and wanted callers' sightings. Its Rapid City paragraph says two flights of unexplained objects were seen east of town about 10 p.m. by "a local couple", who said they flew in two V formations at six or seven times a jet fighter's speed. It gives no date, names, unit, object count, altitude or duration, and does not say where the paper got it. Against the Air Force report: the place, the hour (about 10 p.m., in line with the 2200 line rather than the card's 2100) and the two V formations agree; the witnesses ("a local couple" against a master sergeant and a young woman) and the speed wording ("six or seven times" against "many times") differ (`cf-press-witnesses`, `cf-press-speed`). The same roundup reports an airline crew over Colorado early on 18 July (stub `evt-denver-colorado-1952-07-18`), an observer in Washington, D.C., at 2 a.m. Friday, and an Air Force spokesman's statement that 15 percent of about 1,000 reports had no explanation; those are statements and reports in the paper, not findings about this case.
+
 ## 9. Still open
 
 - Is the 9 July 1952 Rapid City AFB entry this case, a date variant, or another sighting? (`oq-rapidcity52-9july`)
 - Is the file number 1481 or 1479? (`oq-rapidcity52-filenumber`)
-- Did the Rapid City Journal or the wire services carry it on 18-19 July 1952? (`oq-rapidcity52-press`)
+- The Rapid City Journal printed one paragraph on 20 July 1952; did it or the wire services carry an earlier or fuller account on 18-19 July, and what was its source? (`oq-rapidcity52-press`)
 - Does the South Dakota History article discuss it? (`oq-rapidcity52-sdhistory`)
 - Who wrote the card remark, and when? (`oq-rapidcity52-ducks`)
 - Do Ruppelt, Keyhoe or Gross mention it? (`oq-rapidcity52-books`)
