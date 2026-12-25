@@ -1,17 +1,79 @@
 id: evt-salisbury-rhodesia-1951-05-24
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Salisbury, Southern Rhodesia, 24 May 1951
 category: uap
+region: Southern Rhodesia
 period:
   start: '1951-05-24'
-description: The Outspan of 1 January 1954 lists a saucer sighting over Salisbury, Southern Rhodesia, on 24 May 1951, among
-  earlier Rhodesian reports. It gives no detail. Not compiled.
+  end: '1951-05-24'
+description: "The Outspan of 1 January 1954 lists a saucer sighting over Salisbury, Southern Rhodesia, dated 24 May 1951, among earlier Rhodesian reports. The article gives no time, witnesses, description or source for it, and no 1951 source was found. The date and place rest on that one later list."
+write_up: docs/events/salisbury-rhodesia-1951-05-24.md
+explanation_families:
+  - id: not_identified
+    label: Not identified
 referenced_by:
   - evt-southern-africa-reports-1950-1953
   - doc-outspan-1954-01-01-marais-are-we-being-watched
-members: {}
+members:
+  reports:
+    - rpt-1951-05-24-salisbury-rhodesia-listed-sighting
+  documents:
+    - doc-outspan-1954-01-01-marais-are-we-being-watched
+timeline:
+  - when: 24 May 1951
+    start: '1951-05-24'
+    what: A later magazine list gives this date for a saucer sighting over Salisbury, with no detail.
+    records:
+      - rpt-1951-05-24-salisbury-rhodesia-listed-sighting
+    sources:
+      - ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+        strength: verified_ocr_or_transcription
+  - when: 1 January 1954
+    start: '1954-01-01'
+    what: The Outspan prints the list that names the Salisbury sighting, about two and a half years later.
+    sources:
+      - ref: doc-outspan-1954-01-01-marais-are-we-being-watched
+        strength: verified_ocr_or_transcription
+open_questions:
+  - id: oq-salisbury-1951-source
+    question: "Which source did the magazine writer use for the 1951 Salisbury date (a newspaper, an air force record, a group's list)? The article does not say."
+    records:
+      - rpt-1951-05-24-salisbury-rhodesia-listed-sighting
+    next_sources:
+      - doc-outspan-1954-01-01-marais-are-we-being-watched
+  - id: oq-salisbury-1951-detail
+    question: "What was seen, at what time and by whom? None of this is stated in the one source."
+    records:
+      - rpt-1951-05-24-salisbury-rhodesia-listed-sighting
+    next_sources:
+      - doc-outspan-1954-01-01-marais-are-we-being-watched
+  - id: oq-salisbury-1951-press
+    question: "Did the Rhodesia Herald or the Bulawayo Chronicle of 24 to 26 May 1951 carry a report? No copy was found online."
+    records:
+      - rpt-1951-05-24-salisbury-rhodesia-listed-sighting
+    next_sources:
+      - doc-outspan-1954-01-01-marais-are-we-being-watched
+  - id: oq-salisbury-1951-date
+    question: "Is 24 May 1951 the day of the sighting or the day it was reported?"
+    records:
+      - rpt-1951-05-24-salisbury-rhodesia-listed-sighting
+    next_sources:
+      - doc-outspan-1954-01-01-marais-are-we-being-watched
+conflicts: []
+claims_ledger:
+  - claim: A saucer was seen over Salisbury on 24 May 1951
+    status_as_written: "Listed by one magazine article written about two and a half years later; no 1951 source, official file or research chronology entry was read."
+    refs:
+      - doc-outspan-1954-01-01-marais-are-we-being-watched
+narrative_drift:
+  - topic: The Salisbury sighting of 24 May 1951
+    earliest: "First found in print in The Outspan, 1 January 1954, as one dated entry in a list. No 1951 print was found."
+    later: No later retelling was read.
+    refs:
+      - doc-outspan-1954-01-01-marais-are-we-being-watched
 record_meta:
   created: '2026-12-16'
   created_by: xenograph (claude)
+  updated: '2026-12-25'
