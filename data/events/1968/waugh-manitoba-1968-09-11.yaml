@@ -1,0 +1,154 @@
+id: evt-waugh-manitoba-1968
+record_type: event
+event_kind: encounter
+record_status: complete
+title: 'Waugh, Manitoba, 11 September 1968: a fast bright white round light seen by four waterworks employees on a railway track car in daylight'
+category: uap
+region: Waugh, Manitoba, Canada
+write_up: docs/events/waugh-manitoba-1968-09-11.md
+period:
+  start: '1968-09-11'
+  end: '1968-09-19'
+description: "On the evening of 11 September 1968, in daylight, four employees of the Greater Winnipeg Waterworks District riding a railway track car between East Braintree and Indian Bay reported a very bright round white light, which they put at 18 to 20 inches across, 4 to 5 miles away to the south-west. By their account it moved very fast in a horizontal line from south to west and was lost behind trees after about a minute, with no sound heard and no trail. One of them telephoned the RCMP at 10 p.m.; two members of the Falcon Beach Detachment took a joint statement on 12 September, the report was dated 13 September, and a telex went to the National Research Council Meteor Centre the same day. The writing constable said he could reach no satisfactory explanation and that the men seemed responsible and had not been drinking. The sources are the three-page RCMP file and one row in a Manitoba research group's table; no press, skeptic or other research treatment was found."
+case_types:
+  - lights
+duration:
+  as_written: about one minute
+  source: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+witnesses_summary:
+  - role: civilian
+    count: 4
+    note: Four employees of a waterworks district working at Waugh; names, occupations and addresses blacked out or left out here.
+    source: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+objects_summary:
+  text: One very bright, round, white light, estimated 18 to 20 inches across, moving very fast in a horizontal line from south to west above the tree tops; no sound heard from the track car, no trail, no colour change.
+  source: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+explanation_families:
+  - id: no_explanation_reached
+    label: 'Reporting constable: no satisfactory explanation reached'
+members:
+  reports:
+    - canada-1968-09-11-waugh-p7332
+  documents:
+    - doc-lac-foia-part-25
+    - doc-rcmp-1968-09-13-waugh-falcon-beach-report
+    - doc-rcmp-1968-09-13-waugh-telex-nrc-meteor-centre
+    - doc-ufologyresearch-manitoba-survey-data-table
+    - doc-canadianuforeport-m-files-manitoba-2015
+  people:
+    - group:waugh-1968-09-11-waterworks-employees
+    - person:stright-rcmp-falcon-beach-1968
+    - person:granger-rcmp-falcon-beach-1968
+    - person:mahoney-rcmp-cib-1968
+  analyses:
+    - ana-canada-1968-09-11-waugh-p7332
+timeline:
+  - when: "11 September 1968, about 7:25 p.m. CST (telex: 7:30 p.m.)"
+    start: "1968-09-11T19:25:00-06:00"
+    what: "Four men on a railway track car near \"Mile 91\" see a bright round white light to the south-west, in daylight, for about one minute. The report gives 7:25 p.m., the telex 7:30 p.m. (cf-waugh-1968-start-time)."
+    sources:
+      - ref: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+        strength: verified_primary
+      - ref: doc-rcmp-1968-09-13-waugh-telex-nrc-meteor-centre
+        strength: verified_primary
+  - when: "11 September 1968, 10:00 p.m."
+    start: "1968-09-11T22:00:00-06:00"
+    what: "A man at Waugh telephones the RCMP to say four men saw a bright round light moving fast across the sky."
+    sources:
+      - ref: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+        strength: verified_primary
+  - when: "12 September 1968, 6:45 p.m."
+    start: "1968-09-12T18:45:00-06:00"
+    what: "A corporal and the constable interview the four men and take a joint statement; all say they saw the same thing."
+    sources:
+      - ref: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+        strength: verified_primary
+  - when: "13 September 1968"
+    start: "1968-09-13"
+    what: "The detachment report is dated; D Division sends a priority telex to the NRC Meteor Centre, Ottawa, logged 15:45, saying a report will follow."
+    sources:
+      - ref: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+        strength: verified_primary
+      - ref: doc-rcmp-1968-09-13-waugh-telex-nrc-meteor-centre
+        strength: verified_primary
+  - when: "17 September 1968"
+    start: "1968-09-17"
+    what: "The report is stamped received at Winnipeg Sub-Division."
+    sources:
+      - ref: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+        strength: verified_primary
+  - when: "19 September 1968"
+    start: "1968-09-19"
+    what: "The report is forwarded to the Commissioner, signed for the Officer in charge, C.I.B."
+    sources:
+      - ref: doc-rcmp-1968-09-13-waugh-falcon-beach-report
+        strength: verified_primary
+conflicts:
+  - id: cf-waugh-1968-start-time
+    record: canada-1968-09-11-waugh-p7332
+    field: observed.start
+    description: Clock time of the sighting. The detachment report gives 7:25 p.m. CST and the telex 7:30 p.m. CST; the Manitoba survey table gives 19:30.
+    status: open
+    candidates:
+      - value: 7:25 p.m. CST
+        refs:
+          - doc-rcmp-1968-09-13-waugh-falcon-beach-report
+      - value: 7:30 p.m. CST
+        refs:
+          - doc-rcmp-1968-09-13-waugh-telex-nrc-meteor-centre
+          - doc-ufologyresearch-manitoba-survey-data-table
+    next_step: "Lean: report both and pick neither; the table row may rest on the telex. Next: the later report the telex promised, and the NRC case file N68/121."
+open_questions:
+  - id: oq-waugh-1968-nrc
+    question: Did the NRC Meteor Centre reply or open a case file (the survey table cites "NRC Case N68/121")? Pages 7332-7334 show only the telex to it.
+    records:
+      - canada-1968-09-11-waugh-p7332
+  - id: oq-waugh-1968-codes
+    question: What do the survey table's codes (type, strangeness, reliability, evaluation) mean? The extract does not define them.
+    records:
+      - canada-1968-09-11-waugh-p7332
+  - id: oq-waugh-1968-press
+    question: Did Winnipeg or local papers cover it in September 1968? None was found; the Winnipeg dailies are a lead only.
+    records:
+      - canada-1968-09-11-waugh-p7332
+  - id: oq-waugh-1968-tower
+    question: Was the look-out tower reflection the first witness thought of ever checked? Only the witnesses' statement mentions it.
+    records:
+      - canada-1968-09-11-waugh-p7332
+claims_ledger:
+  - claim: Four men on a track car saw a very bright round white light move fast from south to west for about a minute.
+    status_as_written: A joint statement of the four, taken the day after; the report says all saw exactly the same thing.
+    refs:
+      - doc-rcmp-1968-09-13-waugh-falcon-beach-report
+  - claim: The light was 18 to 20 inches across at 4 to 5 miles.
+    status_as_written: The witnesses' own estimate; the 10 p.m. call gave about 20 inches.
+    refs:
+      - doc-rcmp-1968-09-13-waugh-falcon-beach-report
+      - doc-rcmp-1968-09-13-waugh-telex-nrc-meteor-centre
+  - claim: The constable could reach no satisfactory explanation and the men had not been drinking.
+    status_as_written: The writing constable's remark in the report; the men denied drinking when asked.
+    refs:
+      - doc-rcmp-1968-09-13-waugh-falcon-beach-report
+narrative_drift:
+  - topic: Size
+    earliest: 'Telephone call, 11 Sep 1968: about 20 inches in diameter'
+    later: 'Statement, summary and telex: 18 to 20 inches'
+    refs:
+      - doc-rcmp-1968-09-13-waugh-falcon-beach-report
+      - doc-rcmp-1968-09-13-waugh-telex-nrc-meteor-centre
+  - topic: Time
+    earliest: 'Detachment report (13 Sep 1968): 7:25 p.m. CST'
+    later: 'Telex (13 Sep 1968): 7:30 p.m. CST; survey table (undated): 19:30'
+    refs:
+      - doc-rcmp-1968-09-13-waugh-falcon-beach-report
+      - doc-rcmp-1968-09-13-waugh-telex-nrc-meteor-centre
+      - doc-ufologyresearch-manitoba-survey-data-table
+  - topic: What the table keeps
+    earliest: 'File: four men, track car, tower reflection, drinking question, constable remark'
+    later: 'Survey table: 60 seconds, four witnesses, round white light, going south-west; drops the rest and adds the NRC case number'
+    refs:
+      - doc-rcmp-1968-09-13-waugh-falcon-beach-report
+      - doc-ufologyresearch-manitoba-survey-data-table
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude, Sonnet 5.5)
