@@ -8,7 +8,8 @@ This is a collection (`col-italy-aeronautica-militare-ovni`): the case lists of 
 | Releases | 4 | 33 files in the publisher's counts |
 | Documents | 39 | 37 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 0 |  |
-| Analyses | 0 | 0 different authors |
+| Analyses | 42 | 1 different authors |
+| Reports | 42 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 3 |  |
 | Timeline entries | 10 |  |
@@ -110,6 +111,8 @@ None yet. The Italian events already in the archive are all older than the first
 ## 4. Reading method
 
 Batches of about 40 cases are read on the page images; the PDF text layer is used only to help spell names and numbers, and in the 2010-2013 lists it also holds hidden text of other cases, so the image always wins. One light report is made per case; a case printed in two files (the two versions of the 2008 and 2026 lists) makes one report citing both. Each report's ID carries the ISO date, a place slug, a file key and the PDF page (`italy-1972-08-16-cervia-a72-p002`), with a letter added for a second case on the same page. The remark under each case ("RISCONTRI") becomes an attributed analysis of the Air Force (`ana-italy-...`): kind `other` when it says the case was catalogued as an OVNI, `identification_hypothesis` when it names a likely cause. The tables name no private person. The source datasheet `italy` summarises the method.
+
+A trial read 47 pages from two periods: the archive file's 1972-1977 cases (PDF pp. 1-27, 21 cases) and the whole 2001 and 2008 lists (21 cases), making 42 reports and 42 remark analyses. A second check of every case against the page images found no error in dates, places, numbers of witnesses or the numbers in the summaries, and four smaller faults (a misprinted word not copied as printed, a height called "not given" that the card calls "imprecisata", and two unclear Italian phrases given a definite meaning), all corrected.
 
 ## 5. Source mix
 
