@@ -22,7 +22,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## Sources and source mix
 
-Official: thin (`doc-usaf-1952-07-22-aiir-52-3-baltimore`, the read copy of `doc-pursue-dow-uap-d218`, text read on page 1; the Blue Book list entry `bluebook-1952-07-21-baltimore-maryland`, index only). Press: none found (`doc-baltimore-papers-1952-07-22-lead`, a lead only). UFO-research: one chronology line (`doc-nicap-1952-chronology-baltimore-entry`, secondary, derived from Blue Book). Skeptic and academic: none found.
+Official: thin (`doc-usaf-1952-07-22-aiir-52-3-baltimore`, the read copy of `doc-pursue-dow-uap-d218`, text read on page 1; the Blue Book list entry `bluebook-1952-07-21-baltimore-maryland`, index only). Press: none found (`doc-baltimore-papers-1952-07-22-lead`, a lead only); page 2 of The Evening Sun of 24 July 1952 was read on the page image and carries no item on this sighting, only an Associated Press story on a jet chase over central Ohio, now a stub (`doc-eveningsun-baltimore-1952-07-24-p2-jets-fail-overtake-mysterious-object`, `evt-central-ohio-1952-07-23`). UFO-research: one chronology line (`doc-nicap-1952-chronology-baltimore-entry`, secondary, derived from Blue Book). Skeptic and academic: none found.
 
 ## Conflicts
 
