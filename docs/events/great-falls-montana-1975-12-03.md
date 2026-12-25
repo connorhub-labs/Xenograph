@@ -11,15 +11,15 @@ On Wednesday night, 3 December 1975, a Malmstrom missile crew at a site north of
 <!-- xenograph:counts evt-great-falls-montana-1975-12-03 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 8 | 4 verified, 2 located, 1 secondary_only, 1 known_unlocated |
-| People | 5 | 0 named (public role or publicly tied to the case), 5 groups, 0 pseudonymous individuals |
-| Analyses | 4 | 3 different authors |
+| Reports | 4 | 0 Project Blue Book, 4 from other documents |
+| Documents | 9 | 5 verified, 2 located, 1 secondary_only, 1 known_unlocated |
+| People | 6 | 1 named (public role or publicly tied to the case), 5 groups, 0 pseudonymous individuals |
+| Analyses | 5 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 2 | aviation 1, weather 1 |
 | Conflicts | 3 | 3 open |
 | Open questions | 5 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -85,3 +85,8 @@ Five: what Malmstrom said on 4 December (`oq-great-falls-1975-malmstrom-4dec`); 
 ## 9. What is not here
 
 No official file (Air Force, FBI or sheriff's) was read, no second newspaper, no UFO-group periodical of the time and no skeptic comment. The Tribune is the only contemporary source; everything else comes later and cites nothing.
+
+
+## 10. Added: the Tribune of 4 December 1975 (p. 17)
+
+A second Tribune page, read on the page image (`doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls`), treats 2 and 3 December as two nights in a row of chases by sheriff's personnel in Cascade, Teton, Pondera and Chouteau counties (Tuesday east of a Dutton-Conrad line, Wednesday west of it as far as Choteau). It adds a Tuesday report set (`rpt-1975-12-02-dutton-vaughn-teton-cascade-lights`: a Dutton man's object over his car about 9 p.m., a flashing white light near Vaughn, a helicopter without lights hovering south of Dutton), the sheriff's view that commercial helicopters might account for the reports (`ana-krsul-1975-great-falls-commercial-helicopters`), and a Malmstrom statement that none of its helicopters flew Tuesday night while its radar followed one object about seven miles out that dropped low. That differs from the 5 December story's "did not show on radar" (`cf-great-falls-1975-malmstrom-position`), and it shows the 2 December night as a separate night in print, narrowing `cf-great-falls-1975-date`. The source mix is still one newspaper, now two issues; the official and skeptic sides remain missing.

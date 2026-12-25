@@ -12,14 +12,14 @@ Between 10 October 2001 and 30 August 2006 the photographer and author Lynne Kit
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 6 | 4 located, 1 verified, 1 verified_ocr |
+| Documents | 9 | 4 verified, 4 located, 1 verified_ocr |
 | People | 1 | 1 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 1 | 1 open |
-| Open questions | 4 |  |
-| Timeline entries | 9 |  |
+| Open questions | 5 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -74,3 +74,8 @@ Two ledger entries (same-phenomenon view; 2002 photo matches 13 March 1997) and 
 ## 9. Related
 
 Her comparisons, which are sibling records and not part of this event: `evt-tinley-park-illinois-2004-2006`, `evt-ohare-chicago-2006-11-07`, `evt-van-buren-arkansas-2007-01-09`, `evt-stephenville-texas-2008-01-08`. Same-vantage reports from 1997 and 1998: `rpt-1997-01-22-paradise-valley-three-lights`, `rpt-1997-01-23-paradise-valley-formation`, `rpt-1997-03-04-paradise-valley-telescope`, `rpt-1997-03-10-paradise-valley-crossing-lights`, `rpt-1997-03-13-estrella-lights-2200`, `rpt-1998-01-12-13-estrella-arrays-kitei`. The parent open question is `oq-phoenix-kitei-photo-dates` on `evt-phoenix-lights-1997`.
+
+
+## Added: three press pages, 2004 and 2006
+
+Read on the page image: a Scottsdale profile and Q and A of 8 March 2004 (`doc-scottsdalerepublic-2004-03-08-ferraresi-shining-a-light-on-ufo-sightings-paradise-valley`, p. S3), an Arizona Republic story of 10 March 2006 on her updated film (`doc-azrepublic-2006-03-10-balazs-phoenix-lights-incident-still-debated-paradise-valley`, p. B12) and a Tucson Citizen preview of 4 May 2006 (`doc-tucsoncitizen-2006-05-04-graham-light-fare-kitei-tucson`, p. 5). All three report her own account. The 2006 Republic says her film includes new footage from summer 2005 of large amber-coloured orbs, which fits the 2005 entries in her list but gives no date. The 2004 profile names only the 1995 and January 1997 formations and has her say the lights might be over the Valley now; it does not mention the October 2001, September 2002 or September 2003 entries (`oq-kitei-2004-silence`). No outside witness appears.
