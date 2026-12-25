@@ -27,8 +27,8 @@ members:
     - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
     - doc-rcmp-1978-12-04-baskin-report-goose-bay
     - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+    - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
     - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
-    - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
     - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
     - doc-lac-foia-part-14
   analyses:
@@ -106,7 +106,7 @@ conflicts:
           - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
       - value: about quarter to two (statement C)
         refs:
-          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
       - value: about twenty to two (statement D)
         refs:
           - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
@@ -123,10 +123,10 @@ conflicts:
           - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
       - value: '"a plate on a plate" (statement B)'
         refs:
-          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+          - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
       - value: round or sphere-like (statement C)
         refs:
-          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
       - value: round (statement D)
         refs:
           - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
@@ -145,10 +145,10 @@ conflicts:
           - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
       - value: two blue on the bottom, red on top, dirty white lights around (statement B)
         refs:
-          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+          - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
       - value: only two lights on while flashing; colours hard for the author to make out (statement C)
         refs:
-          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
       - value: red light on the bottom, yellow lights around the sides, blue lights in an unknown place (statement D)
         refs:
           - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
@@ -170,7 +170,7 @@ conflicts:
           - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
       - value: about 200 yards up when stopped ahead of the car (statement C)
         refs:
-          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
     next_step: '"Lean: units and the quantity measured differ. Next: none."'
   - id: cf-gb78-route
     record: canada-1978-11-06-happy-valley-goose-bay-p3915
@@ -199,10 +199,10 @@ conflicts:
           - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
       - value: quite sure not a plane (statement B)
         refs:
-          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+          - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
       - value: not a plane (statement C)
         refs:
-          - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+          - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
       - value: certain not a plane or helicopter (statement D)
         refs:
           - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
@@ -247,16 +247,16 @@ claims_ledger:
     refs:
       - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
       - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
       - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
-      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
       - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
   - claim: It was not a plane
     status_as_written: Statements B, C and D; A knows it was not a plane because no noise; the telex says a plane was in the
       area as well.
     refs:
       - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
+      - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
       - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
-      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
       - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
       - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
   - claim: The four were of unknown reliability and the patrol did not see the object
@@ -270,15 +270,15 @@ narrative_drift:
     refs:
       - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
       - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
-      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+      - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
       - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
   - topic: Shape
     earliest: Saucer (telex).
     later: Plate on a plate (B); round or sphere-like (C); round (D).
     refs:
       - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
+      - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
       - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
-      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
       - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
   - topic: Height
     earliest: 200 to 300 yards up (telex).
@@ -286,14 +286,14 @@ narrative_drift:
     refs:
       - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
       - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
-      - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
+      - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
   - topic: Red light
     earliest: Not mentioned (telex).
     later: On top (A, B); on the bottom (D).
     refs:
       - doc-nrc-1978-11-06-rcmp-telex-gb565-goose-bay
       - doc-rcmp-1978-11-14-statement-a-goose-bay-driver
-      - doc-rcmp-1978-11-14-statement-c-goose-bay-passenger
+      - doc-rcmp-1978-11-14-statement-b-goose-bay-passenger
       - doc-rcmp-1978-11-20-statement-d-goose-bay-passenger
 record_meta:
   created: '2026-12-25'
