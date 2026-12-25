@@ -8,7 +8,8 @@ This is a collection (`col-australia-naa-ufo-files`): the Australian Commonwealt
 | Releases | 3 | 199 files in the publisher's counts |
 | Documents | 175 | 107 located, 48 verified, 15 verified_ocr, 2 secondary_only, 2 sought, 1 known_unlocated |
 | Events | 15 |  |
-| Analyses | 0 | 0 different authors |
+| Analyses | 8 | 8 different authors |
+| Reports | 21 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 3 |  |
 | Timeline entries | 15 |  |
