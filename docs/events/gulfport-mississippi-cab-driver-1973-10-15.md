@@ -8,14 +8,14 @@ Associated Press and UPI roundups printed on 17 October 1973 say a cab driver to
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 8 | 5 verified, 2 located, 1 verified_ocr |
+| Documents | 10 | 7 verified, 2 located, 1 verified_ocr |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 6 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

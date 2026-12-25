@@ -10,19 +10,19 @@ On 6 February 1969 a fruit seller near a tractor-drivers' school at Pirassununga
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 5 | 3 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 6 | 4 verified, 1 verified_ocr, 1 known_unlocated |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 3 | 3 open |
+| Conflicts | 4 | 4 open |
 | Open questions | 5 |  |
-| Timeline entries | 4 |  |
+| Timeline entries | 5 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix.** Official: the SIOANI case sheet, the second SIOANI bulletin (PDF p. 24) and its reprint in the dossier ARX.0.0.280. Press: **none found**. UFO research and proponent: one web post, known only from a search summary and not read. Skeptic: **none found**. Academic: Schramm (2016), a secondary summary of the bulletin. The press and skeptic sides are missing, and the proponent side rests on an unread item.
+**Source mix.** Official: the SIOANI case sheet, the second SIOANI bulletin (PDF p. 24) and its reprint in the dossier ARX.0.0.280. Press: one short 1969 Reuters item (Toledo Blade), no Brazilian press report found. UFO research and proponent: one web post, known only from a search summary and not read. Skeptic: **none found**. Academic: Schramm (2016), a secondary summary of the bulletin. The Brazilian press and skeptic sides are missing, and the proponent side rests on an unread item.
 
 ## 1. Scope
 
@@ -50,12 +50,13 @@ The witness is a private individual, described only by role. The sheet names him
 | `doc-arx-0280` | Arquivo Nacional dossier ARX.0.0.280 | verified OCR |
 | `doc-schramm-2016-fab-objetos-aereos` | thesis, secondary | secondary only |
 | `doc-suenaga-patreon-pirassununga-1969` | creator-support page | known_unlocated: a search summary only; a direct fetch was refused |
+| `doc-blade-1969-02-15-pirassununga-vendor-reviews-spacemens-hue` | The Blade (Toledo), 15 Feb 1969, p. 4 (Newspapers.com image 1209853946) | verified, a six-line Reuters item, read on the page image: the vendor says he was misquoted and the beings were little red men |
 
 The handwritten addition is known in summary only; its exact text is not in the records.
 
 ## 5. Conflicts
 
-Three open conflicts, all on the report record:
+Four open conflicts, all on the report record (the fourth, `cf-pirassununga-being-colour`, is the Reuters item's green-versus-red wording against the sheet's covered occupants):
 
 - `cf-pirassununga-case-number`: sheet CI-023 (a number also used on ARX.0.0.25) against bulletin and dossier CI-028 (case XXVII); Schramm cites the bulletin as ARX.0.0.60, the archive record as ARX.0.0.59.
 - `cf-pirassununga-goods-height`: a fruit seller and figures about 1.40 m (sheet, Schramm) against a grape seller and beings about 1.5 m (web post summary, unchecked).

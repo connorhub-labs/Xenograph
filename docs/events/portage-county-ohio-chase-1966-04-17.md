@@ -8,14 +8,14 @@ Early on Sunday 17 April 1966 a Portage County, Ohio, deputy sheriff and a posse
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 6 | 6 verified |
+| Documents | 7 | 7 verified |
 | People | 4 | 4 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 4 |  |
-| Timeline entries | 5 |  |
+| Timeline entries | 6 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -32,8 +32,9 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 | Document | Paper, date, page | Note |
 |---|---|---|
-| `doc-record-courier-1966-04-18-saucer-86-miles` | Record-Courier, 18 Apr 1966, p. 1 | lead story, map, photo caption, Beaver Falls sidebar; continuation on p. 6 not read |
+| `doc-record-courier-1966-04-18-saucer-86-miles` | Record-Courier, 18 Apr 1966, p. 1 | lead story, map, photo caption, Beaver Falls sidebar; the p. 6 continuation is its own record below |
 | `doc-record-courier-1966-04-18-ufo-probe-unit` | Record-Courier, 18 Apr 1966, p. 1 | Maj. Quintanilla's comments |
+| `doc-record-courier-1966-04-18-p6-portage-county-chase-continued` | Record-Courier, 18 Apr 1966, p. 6 | continuation of the lead story, read on the page image: the deputy's further description and inferences, the Mantua chief's picture (Wright-Patterson asked him to hold it), a Pittsburgh NICAP investigator's Sunday interview |
 | `doc-quad-city-times-1966-04-18-a-flying-saucer-chase` | Times-Democrat (Davenport), 18 Apr 1966, p. 1 | AP story |
 | `doc-record-courier-1966-04-19-saucer-skeptics` | Record-Courier, 19 Apr 1966, p. 1 | street survey (residents not named); caption on the chief's photograph |
 | `doc-record-courier-1966-04-19-investigator-genuine` | Record-Courier, 19 Apr 1966, p. 1 | a NICAP investigator's opinion; the deputy's media round |
@@ -56,8 +57,8 @@ The deputy compared the object with the 1965 Beaver Falls photograph (`evt-beave
 
 ## 5. Open
 
-Page 6 of the 18 April issue and the "mystery auto" piece of 19 April; Blue Book's file; NICAP's later finding; the chief's photograph itself.
+The "mystery auto" piece of 19 April; Blue Book's file; NICAP's later finding; the chief's photograph itself.
 
 ## 6. Newspaper leads
 
-Record-Courier, 18 April 1966, p. 6 (image 1388586233, saved but not read); Youngstown Vindicator and Cleveland Plain Dealer, 18-20 April 1966; Pittsburgh papers (Conway, Freedom, East Palestine police statements).
+Youngstown Vindicator and Cleveland Plain Dealer, 18-20 April 1966; Pittsburgh papers (Conway, Freedom, East Palestine police statements).

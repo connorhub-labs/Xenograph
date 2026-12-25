@@ -14,7 +14,7 @@ A UPI wire story datelined Pine, Louisiana, and printed on 16 October 1973 says 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 11 | 7 verified, 3 known_unlocated, 1 secondary_only |
+| Documents | 12 | 8 verified, 3 known_unlocated, 1 secondary_only |
 | People | 6 | 4 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
@@ -45,6 +45,7 @@ The Bogalusa account names a deputy, Jerry Brumfield (`person:brumfield-jerry-wa
 
 - **Read as transcriptions of the press page** (`verified_ocr`-level reading; the clipping images were not seen): `doc-upi-1973-10-16-ufo-attacks-cruiser` (Crescent-News, 16 Oct), `doc-cincinnati-post-1973-10-16-ohio-countryside-swarms-with-ufos` (16 Oct, p. 1), `doc-upi-1973-10-17-ufo-sightings-information-mounting` (17 Oct roundup).
 - **Read on the page image** (Newspapers.com, retrieved 16 Dec 2026): `doc-daily-news-bogalusa-1973-10-16-3-deputies-sight-ufo-near-pine` (Bogalusa Daily News, front page, 16 Oct). This local account names three deputies and describes one silent pale-orange object that moved like a pendulum, so it is kept as a second report (`rpt-1973-10-15-pine-louisiana-deputies-pendulum`); `cf-pine1973-account` records how it differs from the UPI story. Two AP items on the same page, on Hammond and Golden Meadow (`doc-daily-news-bogalusa-1973-10-16-ap-hammond-golden-meadow`) and on the Mississippi cases (`doc-daily-news-bogalusa-1973-10-16-ap-federal-probe-asked-mississippi`), gave three stubs: `evt-hammond-louisiana-flashing-lights-1973-10-15`, `evt-golden-meadow-louisiana-flood-lights-1973-10-14` and `evt-meridian-mississippi-blimp-like-object-1973-10`.
+- **Read on the page image** (Newspapers.com, retrieved 24 Dec 2026): `doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo` (Alexandria Daily Town Talk, 16 Oct 1973, section B p. 14), a further printing of the UPI chase story under a different headline; it adds no new names or times, repeats the Pascagoula comparison, and sits beside AP stories on Pascagoula and a Gulf Coast roundup (two new stubs: `evt-north-biloxi-mississippi-white-light-1973-10-15` and `evt-coast-guard-seabago-radar-and-visual-report-1957`).
 - **Read as a catalogue or chronology entry** (secondary): `doc-intcat-1973-oct-dec` (`secondary_only`); the Pine entry of `doc-nicap-1973-chronology-full-report`.
 - **Not read** (`located` / `known_unlocated`): `doc-sfexaminer-1973-10-16-upi-pine-deputies-chase`, `doc-ufo-investigator-1973-11-pine-item`, `doc-ufo-register-5-1-case-714-pine`.
 

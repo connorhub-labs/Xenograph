@@ -35,6 +35,11 @@ members:
     - doc-lincoln-chronicle-2025-09-11-three-who-attended
     - doc-bearman-2007-laweekly-heavens-gate-sequel
     - doc-first-public-meeting-poster-1975
+    - doc-oregonian-1975-10-06-waldport-6-vanish-after-meeting
+    - doc-registerguard-1975-10-07-waldport-woman-tempted-to-go-stayed-with-son
+    - doc-registerguard-1975-10-07-waldport-exodus-plans-revealed-in-july
+    - doc-registerguard-1975-10-07-northern-california-also-has-converts-joining-space-crusade
+    - doc-registerguard-1975-10-07-waldport-voice-from-venus-20-oregonians-feared-in-danger
   reports:
     - rpt-1975-09-14-waldport-meeting
     - rpt-1976-01-19-eugene-followers-account
@@ -105,14 +110,42 @@ timeline:
         strength: secondary_only
       - ref: doc-nestuccaspitpress-2017-waldport-heavens-gate
         strength: secondary_only
+  - start: '1975-09-16'
+    when: Tue 16 Sep 1975
+    what: A second meeting is held in Eugene; a woman who attended says the two leaders did not (Register-Guard, 7 Oct).
+    records:
+      - doc-registerguard-1975-10-07-waldport-woman-tempted-to-go-stayed-with-son
+    sources:
+      - ref: doc-registerguard-1975-10-07-waldport-woman-tempted-to-go-stayed-with-son
+        strength: verified_primary
   - start: 1975-10
     when: 5-9 Oct 1975
-    what: Portland Oregonian coverage, cited by the 2016 column; not found or read.
+    what: Portland Oregonian coverage, cited by the 2016 column; the 5 October piece is not found, the 6 October front page is read (above).
     records:
       - doc-oregonian-1975-10-05-heavens-gate-coverage
     sources:
       - ref: doc-oregonian-1975-10-05-heavens-gate-coverage
         strength: located
+  - start: '1975-10-06'
+    when: Mon 6 Oct 1975
+    what: The Oregonian's front page reports at least six people, and per Lincoln County's chief criminal deputy 15 to 20, gone after the 14 September meeting at the Bay Haven Inn, with a campus poster and the San Jose advertisement.
+    records:
+      - doc-oregonian-1975-10-06-waldport-6-vanish-after-meeting
+    sources:
+      - ref: doc-oregonian-1975-10-06-waldport-6-vanish-after-meeting
+        strength: verified_primary
+  - start: '1975-10-07'
+    when: Tue 7 Oct 1975
+    what: The Register-Guard fills a page (12C) with UPI and AP stories including a follower's friend who stayed, the July AP release, converts in Northern California, and a woman's report of a message from a being on Venus.
+    records:
+      - doc-registerguard-1975-10-07-waldport-woman-tempted-to-go-stayed-with-son
+    sources:
+      - ref: doc-registerguard-1975-10-07-waldport-woman-tempted-to-go-stayed-with-son
+        strength: verified_primary
+      - ref: doc-registerguard-1975-10-07-waldport-exodus-plans-revealed-in-july
+        strength: verified_primary
+      - ref: doc-registerguard-1975-10-07-northern-california-also-has-converts-joining-space-crusade
+        strength: verified_primary
   - start: '1976-01-19'
     when: 19 Jan 1976
     what: Oregon Daily Emerald prints an interview in which two followers say about 20 left Waldport the previous autumn
@@ -182,6 +215,9 @@ conflicts:
       - value: About 150 (Oregon Coast Beach Connection 2025)
         refs:
           - doc-oregoncoast-beachconnection-2025-waldport-anniversary
+      - value: About 200, mostly "hippie types" (Oregonian, 6 Oct 1975, earliest print found)
+        refs:
+          - doc-oregonian-1975-10-06-waldport-6-vanish-after-meeting
     related_analyses: []
     next_step: '"Lean: the 200 figure appears first and in three places, but they may share one source. Next: the Oregonian
       of 5-9 Oct 1975 and the county papers."'
@@ -203,6 +239,11 @@ conflicts:
       - value: 23 (Nestucca Spit Press 2017)
         refs:
           - doc-nestuccaspitpress-2017-waldport-heavens-gate
+      - value: 15 to 20 believed gone (Lincoln County chief criminal deputy, Oregonian 6 Oct 1975; Register-Guard 7 Oct), with at least six identified to police and the paper; about 20 (AP, Newport authorities, 7 Oct)
+        refs:
+          - doc-oregonian-1975-10-06-waldport-6-vanish-after-meeting
+          - doc-registerguard-1975-10-07-waldport-woman-tempted-to-go-stayed-with-son
+          - doc-registerguard-1975-10-07-waldport-exodus-plans-revealed-in-july
       - value: Over 30 disappeared from Oregon, about 35 joined (Balch and Taylor 1977, wider count)
         refs:
           - doc-balch-taylor-1977-seekers-and-saucers
@@ -210,9 +251,22 @@ conflicts:
       - ana-balch-taylor-1977-oregon-meeting
     next_step: '"Lean: the 1976 interview is the earliest source and says about 20; the others may count different groups
       or dates. Next: the Oregonian of Oct 1975 and Balch and Taylor pp. 847-56."'
+  - id: cf-waldport-inn-name
+    record: rpt-1975-09-14-waldport-meeting
+    field: name of the venue
+    description: The 6 October Oregonian prints Bay Haven Inn (twice) and the 7 October Register-Guard prints Bayshore Inn (as does the poster copy and later retellings); the motel clerk is named differently in the two papers. One may be a misprint.
+    status: open
+    candidates:
+      - value: Bay Haven Inn
+        refs:
+          - doc-oregonian-1975-10-06-waldport-6-vanish-after-meeting
+      - value: Bayshore Inn
+        refs:
+          - doc-registerguard-1975-10-07-waldport-woman-tempted-to-go-stayed-with-son
+          - doc-offbeatoregon-2016-heavens-gate-ufo-cult
 open_questions:
   - id: oq-waldport-oregonian
-    question: What do the Oregonian items of 5-9 October 1975 give for the meeting date, venue, numbers and any police role?
+    question: The Oregonian front page of 6 October 1975 is read and confirms the date, a venue, about 200 present and the 15 to 20 gone; what do its page B8 continuation and the 5 to 9 October items give for police role and numbers?
     next_sources:
       - doc-oregonian-1975-10-05-heavens-gate-coverage
   - id: oq-waldport-date-source
