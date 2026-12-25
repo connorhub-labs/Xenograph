@@ -9,14 +9,34 @@ category: aerial
 observed:
   start:
     as_written: 1 NOV 77 and 2 NOV 77 (telex of 3 NOV 77); RCMP report of 7 NOV 77; time 6 a.m. and 6 p.m. (telex)
-    value: '1977-11-01'
+    status: conflicting
     precision: day
-    status: known
     origin: extracted
     extractor: claude-sonnet-5-5@2026-12-25
     ref: doc-lac-foia-part-12
     pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
     verification: verified
+    candidates:
+      - as_written: 1 Nov 6 a.m. and 2 Nov 6 p.m., 6 hours together
+        value: '1977-11-01'
+        origin: source_text
+        ref: doc-lac-foia-1977-acadieville-telex-p3325
+        verification: verified
+      - as_written: night of 1 Nov (2 hours); 2 Nov about 6:00 a.m. (6 hours); 3 Nov about 8:00 a.m.
+        value: '1977-11-01'
+        origin: source_text
+        ref: doc-lac-foia-1977-acadieville-rcmp-report-p3326
+        verification: verified
+      - as_written: 1 Nov (2 hours); 2 Nov around 6:00 p.m. (6 hours); 3 Nov
+        value: '1977-11-01'
+        origin: source_text
+        ref: doc-lac-foia-1977-acadieville-statements-p3330
+        verification: verified
+      - as_written: 1 Nov 1000Z; 2 Nov 2200Z to 0400Z 3 Nov
+        value: '1977-11-01'
+        origin: source_text
+        ref: doc-lac-foia-1977-acadieville-chatham-msg-p3339
+        verification: verified
 location:
   as_written: Acadieville, south-east of the village, Kent County, NB
   status: known
@@ -35,7 +55,7 @@ witnesses:
     pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
     verification: verified
   kind:
-  - civilian
+    - civilian
 summary: A round or oval luminous object low in a clear sky, white turning red and back to white, later oval with a ring around
   it that seemed to rotate. On the third occasion a round luminous object toward the south seemed to drop to the ground. The
   observer watched through a small telescope and said he made out figures "kind of human".
@@ -48,41 +68,44 @@ record_meta:
   extractor: claude-sonnet-5-5@2026-12-25
   derived_from: page images of the Canada FOIA scans (Internet Archive item CanadaUFO), one row per sighting
 sensors:
-- kind: photo
-  status: known
-  detail: A photograph is mentioned; it is not necessarily in the file.
-  refs:
-  - ref: doc-lac-foia-part-12
+  - kind: photo
+    status: known
+    detail: A photograph is mentioned; it is not necessarily in the file.
+    refs:
+      - ref: doc-lac-foia-part-12
+        pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
+        verification: verified
+details:
+  - text: 'Paper: teletype from RCMP Rogersville Detachment (J Division, Moncton Sub-division); NRC file N77/127; archive
+      stamp RG 77 vol. 308.'
+    origin: extracted
+    ref: doc-lac-foia-part-12
     pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
     verification: verified
-details:
-- text: 'Paper: teletype from RCMP Rogersville Detachment (J Division, Moncton Sub-division); NRC file N77/127; archive stamp
-    RG 77 vol. 308.'
-  origin: extracted
-  ref: doc-lac-foia-part-12
-  pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
-  verification: verified
-- text: 'Time as written: 6 a.m. and 6 p.m. (telex).'
-  origin: extracted
-  ref: doc-lac-foia-part-12
-  pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
-  verification: verified
-- text: 'Duration as written: 2 hours on the first date, 6 hours on the second (statement); telex gives 6 hours for both together.'
-  origin: extracted
-  ref: doc-lac-foia-part-12
-  pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
-  verification: verified
-- text: 'Dates and times differ between papers: the telex says 6 a.m. on 1 Nov and 6 p.m. on 2 Nov; the RCMP report says the
-    night of 1 Nov, about 6 a.m. on 2 Nov (6 hours) and about 8 a.m. on 3 Nov; the observer''s own statement says 1 Nov (2
-    hours) and about 6 p.m. on 2 Nov (6 hours) plus 3 Nov. Nothing is picked here. The report describes the light as bright
-    red with yellow stripes, at about 2,000 feet at first and very low on the last occasion. Telex says no one else saw it,
-    but the report attaches statements of three other men: a priest who looked through the scope saw a roundish reddish star-like '
-  origin: extracted
-  ref: doc-lac-foia-part-12
-  pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
-  verification: verified
-- text: 'Legibility of the copy: fair; unreadable parts are said to be unreadable rather than guessed.'
-  origin: extracted
-  ref: doc-lac-foia-part-12
-  pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
-  verification: verified
+  - text: 'Time as written: 6 a.m. and 6 p.m. (telex).'
+    origin: extracted
+    ref: doc-lac-foia-part-12
+    pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
+    verification: verified
+  - text: 'Duration as written: 2 hours on the first date, 6 hours on the second (statement); telex gives 6 hours for both
+      together.'
+    origin: extracted
+    ref: doc-lac-foia-part-12
+    pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
+    verification: verified
+  - text: 'Dates and times differ between papers: the telex says 6 a.m. on 1 Nov and 6 p.m. on 2 Nov; the RCMP report says
+      the night of 1 Nov, about 6 a.m. on 2 Nov (6 hours) and about 8 a.m. on 3 Nov; the observer''s own statement says 1
+      Nov (2 hours) and about 6 p.m. on 2 Nov (6 hours) plus 3 Nov. Nothing is picked here. The report describes the light
+      as bright red with yellow stripes, at about 2,000 feet at first and very low on the last occasion. The telex says no
+      one else saw it, but the report attaches statements of three other people: a priest who looked through the scope and
+      saw a roundish, reddish, star-like point that flickered; a teenager who saw an object going up and down; and the teenager''s
+      father, who saw a red object bigger than a star toward Moncton.'
+    origin: extracted
+    ref: doc-lac-foia-part-12
+    pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
+    verification: verified
+  - text: 'Legibility of the copy: fair; unreadable parts are said to be unreadable rather than guessed.'
+    origin: extracted
+    ref: doc-lac-foia-part-12
+    pages: running p. 3325-3337,3339 (Part 12, PDF p. 25-37,39)
+    verification: verified
