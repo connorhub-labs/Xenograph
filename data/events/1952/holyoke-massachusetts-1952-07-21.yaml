@@ -7,10 +7,11 @@ category: uap
 period:
   start: 1952-07-22T00:00-04:00
   end: 1952-07-22T23:00-04:00
-description: "Three housewives sitting in a yard at Holyoke, Massachusetts, told an Air Force Office of Special Investigations district that, shortly after midnight on the night of 21-22 July 1952, they saw for an instant a round orange-yellow light, about tea-cup size at arm's length, flash downward from west to north-west and vanish behind buildings, with no sound. One of them reported a similar flash about 2300 on 22 July. The OSI report of 31 July records the interviews, weather at a nearby base and a Tuesday-night fireworks display at Mountain Park, which its synopsis says could account for the sighting. Blue Book's case listing evaluates the case UNIDENTIFIED and NICAP lists it as an unknown. The sources are thin: one four-page file and later lists; no press account, skeptic treatment or further UFO-research investigation was found. This is not the October 1955 Holyoke case."
+description: "Three housewives sitting in a yard at Holyoke, Massachusetts, told an Air Force Office of Special Investigations district that, shortly after midnight on the night of 21-22 July 1952, they saw for an instant a round orange-yellow light, about tea-cup size at arm's length, flash downward from west to north-west and vanish behind buildings, with no sound. One of them reported a similar flash about 2300 on 22 July. The OSI report of 31 July records the interviews, weather at a nearby base and a Tuesday-night fireworks display at Mountain Park, which its synopsis says could account for the sighting. Blue Book's case listing evaluates the case UNIDENTIFIED and NICAP lists it as an unknown. The sources are thin: one four-page file, later lists and one short local press item (22 July) from a woman who saw a disc of light near midnight; no skeptic treatment or further UFO-research investigation was found. This is not the October 1955 Holyoke case."
 members:
   reports:
     - bluebook-1952-07-21-holyoke-massachusetts
+    - rpt-1952-07-21-holyoke-press-porch-woman-disc
   analyses:
     - ana-bluebook-1952-07-21-holyoke-massachusetts-af-evaluation
     - ana-osi-1952-07-31-holyoke-fireworks-synopsis
@@ -25,6 +26,10 @@ members:
     - doc-nicap-1952-chronology
     - doc-nicap-1952-chronology-holyoke-entry
     - doc-holyoke-transcript-telegram-1952-07-22-lead
+    - doc-transcript-telegram-holyoke-1952-07-22-p8-flying-disc-main-st-woman
+    - doc-transcript-telegram-holyoke-1952-07-22-p8-ap-saucers-radar-screen
+  people:
+    - witness:holyoke-1952-07-21-press-porch-woman
 record_meta:
   created: '2026-12-24'
   created_by: xenograph (claude)
@@ -71,6 +76,14 @@ timeline:
         strength: secondary_only
       - ref: doc-patrickgross-2015-bluebook-unknowns-list
         strength: secondary_only
+  - when: "22 July 1952 (paper of that date)"
+    start: "1952-07-22"
+    what: "The Holyoke Transcript-Telegram prints a short item on page 8: a Holyoke woman, alone on her front porch about midnight, saw a disc of bright light go very fast and quite high toward the Elmwood hill, silent, and was sure it was not a jet. Beside it runs an Associated Press story on radar and visual sightings at Washington."
+    records:
+      - rpt-1952-07-21-holyoke-press-porch-woman-disc
+    sources:
+      - ref: doc-transcript-telegram-holyoke-1952-07-22-p8-flying-disc-main-st-woman
+        strength: verified_primary
   - when: "21-22 July 1952, 2300-2400 (heading) or shortly after 2400 (narrative)"
     start: "1952-07-22T00:00-04:00"
     what: "Three women in a yard at the north end of an apartment building see a brief round orange-yellow flash go downward from west to north-west behind buildings; no sound."
@@ -163,11 +176,29 @@ conflicts:
         refs:
           - doc-usaf-bb-case-listing-1947-1958
     next_step: "Lean: none. Next: find a clearer copy of the record card."
+  - id: cf-holyoke-press-vs-osi
+    record: rpt-1952-07-21-holyoke-press-porch-woman-disc
+    field: features.motion
+    description: "The local paper's item (one woman, alone on a porch, a disc of bright light travelling very fast and quite high toward a hill, said not to be a jet) differs from the OSI file (three women in a yard, a brief round flash falling from west to north-west behind buildings). Whether they saw the same thing, and whether the porch witness is one of the three women, is not stated by either source. Both are kept."
+    status: open
+    candidates:
+      - value: "travelling light, very fast and quite high, over a tree toward a hill; one woman on a porch (press, 22 July)"
+        refs:
+          - doc-transcript-telegram-holyoke-1952-07-22-p8-flying-disc-main-st-woman
+      - value: "brief flash falling from west to north-west behind buildings; three women in a yard (OSI file)"
+        refs:
+          - doc-bb-1952-07-21-holyoke-file-1524
+    next_step: "None needed; report both. The file's witness names are blacked out, so no match can be made."
 open_questions:
   - id: oq-holyoke-press
-    question: "Did the Holyoke Transcript-Telegram, the Springfield Union or Republican, or wire services report the flash or the fireworks on 22 to 25 July 1952? No newspaper page was found."
+    question: "Beyond the one Transcript-Telegram item of 22 July (page 8), did the Springfield Union or Republican, or wire services, report the flash or the fireworks on 22 to 25 July 1952? None has been found; the 23 to 25 July Transcript-Telegram issues were not checked."
     records:
       - doc-holyoke-transcript-telegram-1952-07-22-lead
+      - doc-transcript-telegram-holyoke-1952-07-22-p8-flying-disc-main-st-woman
+  - id: oq-holyoke-press-witness
+    question: "Was the woman who told the paper of a disc at about midnight one of the three interviewed by OSI, or a fourth witness? The paper says she was alone and was looking for others; the file's names are not available."
+    records:
+      - rpt-1952-07-21-holyoke-press-porch-woman-disc
   - id: oq-holyoke-first-night
     question: "Did the OSI reasoning mean to cover the first sighting, just after midnight on a Monday night, or only the 22 July recurrence at about 2300? The report does not say, and whether the park held any display on 21 July is not stated."
     records:
@@ -188,6 +219,10 @@ open_questions:
     question: "Has any skeptic or proponent author written on the case? None was found; the only fireworks explanation is the OSI's own."
     records: []
 claims_ledger:
+  - claim: "A Holyoke woman saw a disc of bright light travel very fast and quite high near midnight and was sure it was not a jet."
+    status_as_written: "Local newspaper item of 22 July 1952, her own account as quoted by the paper; one witness, no official comment"
+    refs:
+      - doc-transcript-telegram-holyoke-1952-07-22-p8-flying-disc-main-st-woman
   - claim: "Three women saw a brief orange-yellow flash in the sky at Holyoke shortly after midnight on 22 July 1952."
     status_as_written: "OSI spot report, interviews of 24 July; witness statements taken by agents"
     refs:
@@ -206,6 +241,12 @@ claims_ledger:
       - doc-nicap-berliner-bluebook-unknowns-list
       - doc-patrickgross-2015-bluebook-unknowns-list
 narrative_drift:
+  - topic: "Object and motion"
+    earliest: "Local press, 22 July 1952: a disc of bright light travelling very fast and quite high toward a hill, no noise, not a jet"
+    later: "OSI file, interviews of 24 July: a brief round orange-yellow flash falling west to north-west behind buildings, no sound, not a plane as the women knew planes"
+    refs:
+      - doc-transcript-telegram-holyoke-1952-07-22-p8-flying-disc-main-st-woman
+      - doc-bb-1952-07-21-holyoke-file-1524
   - topic: "Witnesses"
     earliest: "Three women interviewed (OSI report, July 1952)"
     later: "One named woman (Berliner list, undated); three women again (NICAP chronology, undated)"
