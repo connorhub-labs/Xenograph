@@ -8,22 +8,36 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: 09/2/2023
-    value: '2023-02-09'
-    precision: day
-    status: known
+    as_written: 09/2/2023 (case title) / 05/2/2023 (index)
+    status: conflicting
     origin: extracted
     extractor: claude-opus-5-5@2026-12-25
     ref: doc-ciae-informe-2023
     pages: PDF pp. 35-38 (printed pp. 34-37)
     verification: verified
+    candidates:
+    - value: '2023-02-09'
+      as_written: 09/2/2023 (case title)
+      precision: day
+      origin: extracted
+      ref: doc-ciae-informe-2023
+      pages: PDF pp. 35-38 (printed pp. 34-37)
+      verification: verified
+    - value: '2023-02-05'
+      as_written: 05/2/2023 (index)
+      precision: day
+      origin: extracted
+      ref: doc-ciae-informe-2023
+      pages: PDF pp. 35-38 (printed pp. 34-37)
+      verification: verified
+    note: The case gives two dates (for example title and text); neither is picked. The report ID uses the first.
 location:
   as_written: Villa Yacanto - Prov. de Córdoba
   status: known
   precision: locality
   origin: extracted
   ref: doc-ciae-informe-2023
-  note: As printed in the case title or text (PDF pp. 35-38 (printed pp. 34-37)); witness names left out.
+  note: As printed in the case title or text, PDF pp. 35-38 (printed pp. 34-37); witness names left out.
 witnesses:
   count:
     value: 1

@@ -8,7 +8,8 @@ This is a collection (`col-argentina-ciae-cefae-cases`): the eleven annual "Info
 | Releases | 11 | 11 files in the publisher's counts |
 | Documents | 21 | 18 verified, 2 located, 1 secondary_only |
 | Events | 3 | 2 stubs, 1 compiled |
-| Analyses | 4 | 4 different authors |
+| Analyses | 46 | 6 different authors |
+| Reports | 42 |  |
 | People | 1 |  |
 | Conflicts | 1 | 1 open |
 | Open questions | 3 |  |
@@ -139,7 +140,7 @@ The El Sauce (Mendoza) case of 1968 is also Argentine but is not discussed in th
 
 ## 3. Reading method
 
-Batches of about 50 PDF pages are read case by case on the page images, with the PDF's own text layer as a guide. One light report per distinct sighting, in `data/reports/argentina-ciae/<yyyy>/`, with an ID made of the date, the place and a key of the report year and the PDF page where the case starts (`ciae-2015-12-15-mar-del-plata-r2016p005`). The office's conclusion becomes an analysis `ana-<report id>` authored by CEFAE or CIAE, with the conclusion's wording quoted. Witnesses are never named, although most cases are titled with the witness's name; the reports say this was done with consent, but the archive keeps private people unnamed. The source datasheet `argentina-ciae` summarises the method.
+Batches of about 50 PDF pages are read case by case on the page images, with the PDF's own text layer as a guide. One light report per distinct sighting, in `data/reports/argentina-ciae/<yyyy>/`, with an ID made of the date, the place and a key of the report year and the PDF page where the case starts (`ciae-2015-12-15-mar-del-plata-r2016p005`). The office's conclusion becomes an analysis `ana-<report id>` authored by CEFAE or CIAE, with the conclusion's wording quoted. Witnesses are never named, although most cases are titled with the witness's name; the reports say this was done with consent, but the archive keeps private people unnamed. The source datasheet `argentina-ciae` summarises the method. A trial read 74 PDF pages from two periods (2016 report, PDF pp. 5-38; 2023 report, pp. 6-45) and made 42 reports; a second reading against the page images found 5 errors in about 600 checked facts (2 of them in wording or the seen flag, 3 dates given differently in the index), all corrected.
 
 ## 4. Source mix
 
