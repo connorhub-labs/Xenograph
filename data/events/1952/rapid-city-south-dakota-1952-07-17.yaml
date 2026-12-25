@@ -11,8 +11,8 @@ description: 'On the night of 17 July 1952 a master sergeant of the 28th Strateg
   V formations. By the Air Force intelligence report the discs flew straight and level eastward, silently, at 12,000-15,000
   ft and at many times a jet''s speed, in about 5-6 seconds. The report puts the time at 2200 MST; the record card''s local
   line reads 2100. Project Blue Book''s case listing evaluates the case UNIDENTIFIED; a remark on the card says similar reports
-  ''have turned out to be ducks''. The sources are thin: the case file, two listings and a NICAP web page that repeats it.
-  No press report, witness account, skeptic comment or retelling was found.'
+  ''have turned out to be ducks''. The sources are thin: the case file, two listings, a NICAP web page that repeats it and one newspaper paragraph.
+  One local press paragraph (Rapid City Journal, 20 July 1952) was found; no witness account, skeptic comment or later retelling was.'
 members:
   reports:
     - bluebook-1952-07-17-rapid-city-south-dakota
@@ -25,6 +25,7 @@ members:
     - doc-nicap-rapidcity-1952-07-17
     - doc-nicap-1952-chronology-rapid-city-entry
     - doc-sdhistory-12-1-usaf-ufo-great-plains
+    - doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported
   analyses:
     - ana-bluebook-1952-07-17-rapid-city-south-dakota-af-evaluation
     - ana-bluebook-1952-07-17-rapid-city-south-dakota-card-ducks-remark
@@ -75,6 +76,16 @@ timeline:
       - bluebook-1952-07-17-rapid-city-south-dakota
     sources:
       - ref: doc-bb-1952-07-17-rapid-city-afb-ir-73-52
+        strength: verified_primary
+  - start: '1952-07-20'
+    when: 20 Jul 1952
+    what: The Rapid City Journal prints, on page 3, a wire roundup of saucer reports with one paragraph on Rapid City (two flights
+      of objects east of town about 10 p.m., seen by a local couple, two V formations, six or seven times a jet fighter's speed). It
+      gives no date for the sighting and no names.
+    records:
+      - bluebook-1952-07-17-rapid-city-south-dakota
+    sources:
+      - ref: doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported
         strength: verified_primary
   - start: '1952-08-02'
     when: 2 Aug 1952
@@ -150,6 +161,32 @@ conflicts:
       - value: 'one: an airman (card source line)'
         refs:
           - doc-bb-1952-07-17-rapid-city-afb-ir-73-52
+  - id: cf-press-witnesses
+    record: bluebook-1952-07-17-rapid-city-south-dakota
+    field: who saw it
+    status: open
+    description: The Journal calls the witnesses "a local couple"; the intelligence report names a master sergeant of the Rapid City
+      base and a young woman with him, and the card lists one airman. The press gives no date, unit or relationship.
+    candidates:
+      - value: a local couple (press, 20 Jul 1952)
+        refs:
+          - doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported
+      - value: a master sergeant and a young woman who verifies (report text)
+        refs:
+          - doc-bb-1952-07-17-rapid-city-afb-ir-73-52
+  - id: cf-press-speed
+    record: bluebook-1952-07-17-rapid-city-south-dakota
+    field: speed
+    status: open
+    description: The press puts the speed at "six or seven times" a jet fighter's; the intelligence report says "many times" a jet
+      aircraft's. The press gives no altitude or object count.
+    candidates:
+      - value: six or seven times a jet fighter's speed (press)
+        refs:
+          - doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported
+      - value: many times the speed of a jet aircraft (report)
+        refs:
+          - doc-bb-1952-07-17-rapid-city-afb-ir-73-52
 open_questions:
   - id: oq-rapidcity52-9july
     question: Is the separate 9 July 1952 Rapid City AFB entry the same case, a date variant, or another sighting?
@@ -162,8 +199,13 @@ open_questions:
     records:
       - bluebook-1952-07-17-rapid-city-south-dakota
   - id: oq-rapidcity52-press
-    question: Did the Rapid City Journal or the wire services carry the sighting on 18-19 July 1952? None has been found.
-    records: []
+    question: The Rapid City Journal carried one paragraph on 20 July 1952 (page 3, wire roundup). Did it, the Journal's own news
+      pages, or the wire services carry a fuller or earlier account on 18-19 July, and how did the paper learn of the sighting
+      (the roundup does not say)? Other issues were not seen.
+    records:
+      - bluebook-1952-07-17-rapid-city-south-dakota
+    next_sources:
+      - doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported
   - id: oq-rapidcity52-sdhistory
     question: Does the South Dakota History article discuss this case? It has not been read.
     records: []
@@ -190,13 +232,23 @@ claims_ledger:
       - doc-usaf-bb-case-listing-1947-1958
       - doc-patrickgross-2015-bluebook-unknowns-list
     status_as_written: The listing gives the word without reasons; the card's conclusion boxes cannot be read.
+  - claim: Two flights of unexplained objects in two V formations were seen east of Rapid City about 10 p.m. by a local couple, at six or seven times a jet fighter's speed.
+    refs:
+      - doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported
+    status_as_written: Printed in a wire roundup on 20 July 1952 with no date for the sighting, no names and no source named for this paragraph.
   - claim: NICAP lists the case as BBU 1479.
     refs:
       - doc-nicap-rapidcity-1952-07-17
       - doc-nicap-1952-chronology-rapid-city-entry
     status_as_written: A listing that repeats the Blue Book file; no source of its own and no explanation.
 narrative_drift:
-  - topic: Detail set
+  - topic: First press version
+    earliest: '20 Jul 1952 (Rapid City Journal, p. 3): two flights of objects east of town about 10 p.m., a local couple, two V formations, six or seven times a jet fighter''s speed'
+    later: The 18 July intelligence report has 12-14 discs, a military witness, 5-6 seconds and 12,000-15,000 ft; the paper omits the count, duration, altitude and the witness''s military role and gives a number for the speed. The report is the earlier document, the press the earlier public version found.
+    refs:
+      - doc-rapidcityjournal-1952-07-20-rapid-city-more-flying-saucers-reported
+      - doc-bb-1952-07-17-rapid-city-afb-ir-73-52
+  - topic: Detail set (Air Force and NICAP texts)
     earliest: '18 Jul 1952 (IR-73-52): 12-14 orange discs, two V formations, 5-6 seconds, 12,000-15,000 ft, two witnesses'
     later: 2006 NICAP page and the 1952 chronology entry give the same details; the 2015 Gross list gives only date, place
       and number. No retelling that adds or changes anything was found.
