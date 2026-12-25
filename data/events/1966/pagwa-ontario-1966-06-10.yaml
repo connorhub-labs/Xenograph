@@ -1,0 +1,116 @@
+id: evt-pagwa-ontario-1966-06-10
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Pagwa, Ontario, 10 June 1966
+category: uap
+period:
+  start: '1966-06-10'
+  end: '1966-06-10'
+  note: Date as written in the teletype (10 JUN, start 0445 Z); the local evening of 9 June is possible (cf-pagwa66-local-date).
+description: A priority teletype from RCAF Station Pagwa, Ontario, in the NRC fireball-report format, gives a report by four
+  RCAF personnel of two reddish round objects one mile west of the station, about three times as bright as stars, fluctuating
+  in intensity, with no trail, in the sky 15 to 20 minutes and moving east to south-east. A photograph with a 35 mm camera
+  and telephoto lens is mentioned. The only source found is the two-page message in the Canadian government files; no press,
+  UFO-research or skeptic comment was found, and the file holds no conclusion by any recipient.
+case_types:
+  - lights
+  - photo_film
+duration:
+  as_written: 15 to 20 minutes (objects in the sky)
+  approx_minutes: 17
+  source: canada-1966-06-10-pagwa-p0071
+  note: Item H of the message; the two objects were detected three to four minutes apart.
+witnesses_summary:
+  - role: military
+    count: 4
+    note: Four RCAF personnel at the station (three airmen of leading rank and a corporal); names on the page are left out.
+    source: canada-1966-06-10-pagwa-p0071
+objects_summary:
+  text: Two round reddish objects, not much larger than a star, about three times as bright as stars, fluctuating in intensity,
+    no trail, 10 to 40 degrees up, moving east to south-east on the same path, detected three to four minutes apart.
+  source: canada-1966-06-10-pagwa-p0071
+region: Ontario, Canada
+members:
+  reports:
+    - canada-1966-06-10-pagwa-p0071
+  documents:
+    - doc-pagwa-1966-06-10-rcaf-teletype
+    - doc-lac-foia-part-01
+write_up: docs/events/pagwa-ontario-1966-06-10.md
+timeline:
+  - when: 10 Jun 1966, 0445 Z (item A, 100445)
+    start: 1966-06-10T04:45Z
+    what: Start of the observation as written in the message; local time is 2345 on 9 June in eastern standard time or 0045
+      on 10 June in daylight time (computed).
+    records:
+      - canada-1966-06-10-pagwa-p0071
+    sources:
+      - ref: doc-pagwa-1966-06-10-rcaf-teletype
+        strength: verified_primary
+  - when: 10 Jun 1966, date-time group 101430Z
+    start: 1966-06-10T14:30Z
+    what: Message date-time group as read from the image (reading fair); a hand-written receipt note reads 'Jun 10 1516 66'
+      (1516 uncertain). The group is not claimed to be the transmission time.
+    records:
+      - canada-1966-06-10-pagwa-p0071
+    sources:
+      - ref: doc-pagwa-1966-06-10-rcaf-teletype
+        strength: verified_primary
+conflicts:
+  - id: cf-pagwa66-local-date
+    record: canada-1966-06-10-pagwa-p0071
+    field: observed.start (local date)
+    description: The message gives the start as 100445, 10th at 0445 Z. In eastern standard time that is 2345 on 9 June, in
+      daylight time 0045 on 10 June; the message does not say which applied locally.
+    status: open
+    candidates:
+      - value: 10 June, 0445 Z (as written)
+        refs:
+          - doc-pagwa-1966-06-10-rcaf-teletype
+      - value: evening of 9 June, 2345 local standard time (computed)
+        refs:
+          - doc-pagwa-1966-06-10-rcaf-teletype
+    next_step: 'Lean: no side can be chosen from the message. Next: a station log or Ontario press of 10-11 June 1966.'
+open_questions:
+  - id: oq-pagwa66-photo
+    question: What did the telephoto photograph show, who took it, and does it survive? The message states it was taken but
+      the file holds no picture or later note.
+    records:
+      - canada-1966-06-10-pagwa-p0071
+    next_sources:
+      - doc-pagwa-1966-06-10-rcaf-teletype
+  - id: oq-pagwa66-form
+    question: The message uses the NRC fireball-report format. What did the NRC Meteor Centre or the Royal Astronomical Society
+      of Canada make of it? The file shows no reply.
+    records:
+      - canada-1966-06-10-pagwa-p0071
+    next_sources:
+      - doc-pagwa-1966-06-10-rcaf-teletype
+  - id: oq-pagwa66-item-j
+    question: Item J reads 'nil very high' as written; whether it gives sound and height is not established.
+    records:
+      - canada-1966-06-10-pagwa-p0071
+    next_sources:
+      - doc-pagwa-1966-06-10-rcaf-teletype
+  - id: oq-pagwa66-radar
+    question: The station was a radar station in this period, but the message does not mention radar. Were the objects seen
+      on any set?
+    records:
+      - canada-1966-06-10-pagwa-p0071
+    next_sources: []
+  - id: oq-pagwa66-press
+    question: Did Ontario or national press of 10-11 June 1966, or later UFO-group or skeptic writing, mention the report?
+      None was found; newspaper archives were not searched.
+    records:
+      - canada-1966-06-10-pagwa-p0071
+    next_sources: []
+claims_ledger:
+  - claim: A photograph of the objects was taken with a 35 mm camera and telephoto lens
+    status_as_written: Stated in item L of the message; no picture or follow-up is in the file, so this rests on the message
+      alone.
+    refs:
+      - doc-pagwa-1966-06-10-rcaf-teletype
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
