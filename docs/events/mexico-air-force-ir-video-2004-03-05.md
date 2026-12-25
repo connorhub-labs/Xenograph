@@ -10,14 +10,14 @@ Reports say what was reported. The ball-lightning, flare and "not conventional" 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 12 | 4 verified, 3 verified_ocr, 2 located, 2 known_unlocated, 1 secondary_only |
+| Documents | 14 | 6 verified, 3 verified_ocr, 2 located, 2 known_unlocated, 1 secondary_only |
 | People | 10 | 10 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 6 | 6 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 7 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -87,3 +87,8 @@ All six are open. Nothing is picked between candidates.
 - **Privacy.** Only officials in role and people publicly tied to the case are named. Crew spellings come from press and may differ in other sources.
 - **The 2023 hearing.** The footage is cited from `evt-mexico-2003-09-12`, which lists this event in its related events; what was said there is Maussan's account as reported by `doc-mvs-2023-09-13-audiencia-fani`.
 - **Newspaper leads.** No newspaper page images were saved for this event; La Jornada (13 May 2004) and Der Spiegel (13 May 2004) are the main print leads.
+
+
+## Added: the AP story as printed on 13 May 2004
+
+Read on the page image in two papers: Salisbury Post, p. 6A (`doc-salisburypost-2004-05-13-ap-ufos-filmed-over-mexico-campeche`) and Toronto Star, p. A13, bylined to an AP reporter (`doc-torontostar-2004-05-13-castillo-mexican-video-shows-ufos-campeche`). The two carry the same figures (11 objects, more than 11,480 ft, three on radar), Maussan's claim of Tuesday and the defence secretary's quoted reply. They differ on how far from the plane a crew member said the objects circled: "at least two miles" against "at least three kilometres" (`cf-encircling-distance`, probably a unit conversion). The 11,480 ft figure joins CBS in `cf-altitude`, against AP's later "about 11,000".

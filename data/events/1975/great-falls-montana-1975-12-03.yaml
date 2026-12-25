@@ -51,8 +51,10 @@ members:
     - rpt-1975-12-03-great-falls-missile-crew
     - rpt-1975-12-03-great-falls-deputies-reporter
     - rpt-1975-12-02-malmstrom-juliet-site-helicopter
+    - rpt-1975-12-02-dutton-vaughn-teton-cascade-lights
   documents:
     - doc-greatfallstribune-1975-12-05-beam-phantom-aircraft
+    - doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls
     - doc-fawcett-greenwood-1984-clear-intent
     - doc-nicap-2007-clear-intent-malmstrom
     - doc-reynolds-2024-treasure-state-lifestyles-unusual-suspects
@@ -61,6 +63,7 @@ members:
     - doc-nicap-1975-chronology
     - doc-ufocasebook-sac-weapons-areas-1975
   people:
+    - person:krsul-cascade-sheriff
     - group:great-falls-1975-12-03-missile-crew
     - group:great-falls-1975-12-03-cascade-deputies
     - group:great-falls-1975-12-malmstrom-officials
@@ -71,6 +74,7 @@ members:
     - ana-pilots-1975-great-falls-wind-limit
     - ana-authorities-1975-great-falls-ordinary-lights
     - ana-fawcett-greenwood-1984-great-falls-helicopters
+    - ana-krsul-1975-great-falls-commercial-helicopters
   context:
     - ctx-wx-1975-12-03-great-falls-wind
     - ctx-air-1975-12-03-great-falls-airport-traffic
@@ -86,6 +90,18 @@ timeline:
         strength: secondary_only
       - ref: doc-fawcett-greenwood-1984-clear-intent
         strength: verified_ocr_or_transcription
+  - when: 2 Dec 1975 (Tuesday), from about 9 p.m.
+    start: 1975-12-02T21:00-07:00
+    what: A Dutton man tells Teton County authorities he saw an object fly over his car; motorists and residents between Great
+      Falls and Brady report moving lights or objects without lights, and deputies and a Dutton official report a flashing
+      white light near Vaughn and a hovering helicopter without lights south of Dutton. Malmstrom says its helicopters were
+      not flying and its radar followed one object about seven miles out that dropped low (Tribune, 4 Dec, p. 17).
+    records:
+      - rpt-1975-12-02-dutton-vaughn-teton-cascade-lights
+      - ana-krsul-1975-great-falls-commercial-helicopters
+    sources:
+      - ref: doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls
+        strength: verified_primary
   - when: 3 Dec 1975, ~8 p.m.
     start: 1975-12-03T20:00-07:00
     what: A Malmstrom missile crew north of Great Falls near the Bootlegger Trail reports a bright white light hovering over
@@ -136,6 +152,15 @@ timeline:
         strength: verified_primary
       - ref: doc-fawcett-greenwood-1984-clear-intent
         strength: verified_ocr_or_transcription
+  - when: 4 Dec 1975 (Thursday morning)
+    start: '1975-12-04'
+    what: The Tribune prints a story on p. 17 that treats Tuesday and Wednesday as a second night in a row of chases by sheriff's
+      personnel in four counties, and gives the sheriff's commercial-helicopter view and Malmstrom's radar and helicopter statement.
+    records:
+      - doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls
+    sources:
+      - ref: doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls
+        strength: verified_primary
   - when: 5 Dec 1975
     start: '1975-12-05'
     what: The Great Falls Tribune prints the story on p. 8.
@@ -177,6 +202,11 @@ conflicts:
         refs:
           - doc-fawcett-greenwood-1984-clear-intent
           - doc-reynolds-2024-treasure-state-lifestyles-unusual-suspects
+      - value: Malmstrom officials said none of the base helicopters flew Tuesday night and that Air Force radar picked up one
+          object about seven miles from the base, which dropped too low to follow (Tribune, 4 Dec, p. 17). This differs from the
+          5 Dec story's "did not show on radar", which reports the 4 Dec Malmstrom statement for Wednesday night.
+        refs:
+          - doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls
     related_analyses:
       - ana-officials-1975-great-falls-private-helicopter
       - ana-fawcett-greenwood-1984-great-falls-helicopters
@@ -190,6 +220,10 @@ conflicts:
       - value: 'Wednesday night 3 December: crew about 8 p.m., deputies 9-11 p.m. (Tribune)'
         refs:
           - doc-greatfallstribune-1975-12-05-beam-phantom-aircraft
+      - value: 'Tuesday night 2 December and Wednesday night 3 December: two nights in a row of chases in four counties, Tuesday
+          east of the Dutton-Conrad line, Wednesday west of it as far as Choteau (Tribune, 4 Dec, p. 17)'
+        refs:
+          - doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls
       - value: 'Evening of 2 December: Juliet-site report 8:47 p.m., two reports 9:31 p.m. (Clear Intent text and NICAP copy);
           December list also gives 3 and 4 December'
         refs:
@@ -223,11 +257,12 @@ open_questions:
       - doc-wolverton-1976-summary-report-ufo-helicopters-mutilations
       - doc-greatfallstribune-1975-12-05-beam-phantom-aircraft
   - id: oq-great-falls-1975-nights
-    question: Were 2 December and 3 December separate nights or one merged account, and did the Tribune print an earlier story
-      on 4 December?
+    question: The Tribune of 4 December (p. 17) treats 2 and 3 December as two separate nights; did the Tribune also report the
+      Tuesday night itself on 3 December, and where do the missile-crew items in Clear Intent fall?
     next_sources:
       - doc-wolverton-1976-summary-report-ufo-helicopters-mutilations
       - doc-nicap-1975-chronology
+      - doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls
   - id: oq-great-falls-1975-same-objects
     question: Did the crew, the deputies and the reporter see the same objects? The Tribune does not link them.
     next_sources:
@@ -276,6 +311,13 @@ narrative_drift:
       - doc-greatfallstribune-1975-12-05-beam-phantom-aircraft
       - doc-fawcett-greenwood-1984-clear-intent
       - doc-reynolds-2024-treasure-state-lifestyles-unusual-suspects
+  - topic: Radar and base helicopters
+    earliest: Malmstrom said none of its helicopters flew Tuesday night and its radar followed one object about seven miles out that dropped low (Tribune, 4 Dec 1975)
+    later: Nothing on radar (Tribune, 5 Dec 1975); Malmstrom verified unidentified helicopters (1984)
+    refs:
+      - doc-greatfallstribune-1975-12-04-sheriff-officers-chase-phantom-aircraft-great-falls
+      - doc-greatfallstribune-1975-12-05-beam-phantom-aircraft
+      - doc-fawcett-greenwood-1984-clear-intent
   - topic: Date and length
     earliest: Wednesday night 3 December, crew about 8 p.m., deputies four hours (Tribune)
     later: 2 December from 8:47 p.m. (1984); a chase of 2 hours 40 minutes on 3 December (2024)
@@ -287,4 +329,4 @@ narrative_drift:
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude)
-  updated: '2026-12-15'
+  updated: '2026-12-24'

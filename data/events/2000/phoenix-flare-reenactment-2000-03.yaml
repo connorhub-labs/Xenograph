@@ -30,7 +30,7 @@ explanation_families:
   - id: flares_not_like_1997
     label: Flares that did not look like the 1997 lights
 members:
-  documents: [doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa, doc-hamilton-2003-05-17-message-to-kitei, doc-azrepublic-2000-03-07-sky-lights-to-be-flares, doc-ngb-2003-foia-reply-snowbird]
+  documents: [doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa, doc-hamilton-2003-05-17-message-to-kitei, doc-azrepublic-2000-03-07-sky-lights-to-be-flares, doc-ngb-2003-foia-reply-snowbird, doc-azrepublic-2000-03-13-ruelas-truth-is-out-there-phoenix-flare-reenactment, doc-azrepublic-2000-03-14-letters-more-flares-good-timing]
   analyses: [ana-kitei-2004-2017-not-flares, ana-kitei-2010-10pm-lights-not-flares, ana-barwood-1997-07-reenactment]
   people: ['person:lynne-kitei', 'person:bill-hamilton']
 timeline:
@@ -54,6 +54,16 @@ timeline:
     what: "The runs are cancelled after the third day (Kitei 2010 only). No reason or order has been found."
     records: []
     sources: [{ref: doc-kitei-2010-phoenix-lights-revised, strength: secondary_only}]
+  - when: "2000-03-13"
+    start: "2000-03-13"
+    what: "On the third anniversary a Republic columnist (Ruelas) writes that he is giving up on the debate and hopes the \"alien spacecraft\" return; the column refers to the 1997 flares, not to a 2000 drop (Republic, 13 Mar, Section B front)."
+    records: []
+    sources: [{ref: doc-azrepublic-2000-03-13-ruelas-truth-is-out-there-phoenix-flare-reenactment, strength: verified_primary}]
+  - when: "2000-03-14"
+    start: "2000-03-14"
+    what: "A reader's letter in the Republic (p. B6) looks forward to watching an exercise of parachute-borne night-training flares that it says is scheduled between that day and Thursday 16 March, and links the timing to a court order in a UFO lawsuit."
+    records: []
+    sources: [{ref: doc-azrepublic-2000-03-14-letters-more-flares-good-timing, strength: verified_primary}]
   - when: "2003-05-17"
     start: "2003-05-17"
     what: "Hamilton's message to Kitei describes the run seen on 8 March 2000; Kitei prints it in Appendix A of the revised book."
@@ -82,6 +92,17 @@ conflicts:
         refs: [doc-hamilton-2003-05-17-message-to-kitei, doc-kitei-2010-phoenix-lights-revised]
       - value: three Guard pilots tried on 8 March 2000 and failed (Kitei 2017)
         refs: [doc-phoenixmag-2017-kitei-qa]
+  - id: cf-phoenix-reenactment-republic-letter-dates
+    record: evt-phoenix-flare-reenactment-2000-03
+    field: period
+    description: "When the flare exercise ran. A reader's letter printed on 14 March says a parachute-flare night exercise is scheduled between that day and Thursday 16 March; Kitei and Hamilton place the drop on 7-10 March, with 8 March as the run seen."
+    status: open
+    candidates:
+      - value: "exercise scheduled from Tuesday 14 March to Thursday 16 March (a reader's letter, Republic, 14 Mar 2000, p. B6; the letter is not an official notice)"
+        refs: [doc-azrepublic-2000-03-14-letters-more-flares-good-timing]
+      - value: "announced about 7 March, run seen 8 March, cancelled after the third day (Kitei 2010, Hamilton 2003, Kitei 2017)"
+        refs: [doc-kitei-2010-phoenix-lights-revised, doc-hamilton-2003-05-17-message-to-kitei, doc-phoenixmag-2017-kitei-qa]
+    next_step: The Republic's own news stories of 7-16 March 2000 and a Guard release would show the dates.
 open_questions:
   - id: oq-reenactment-dates-units
     question: Which nights, which units and how many planes flew in March 2000, and who ordered the runs cancelled and why?
@@ -102,6 +123,10 @@ claims_ledger:
     refs: [doc-kitei-2010-phoenix-lights-revised]
     status_as_written: Kitei 2010 only; no other source found.
 narrative_drift:
+  - topic: Dates of the 2000 flare exercise
+    earliest: A reader's letter in the Republic of 14 March 2000 puts a parachute-flare night exercise between 14 and 16 March
+    later: Kitei (2010, 2017) and Hamilton (2003) place the drop and the attempt on 7-10 March, with 8 March the run seen
+    refs: [doc-azrepublic-2000-03-14-letters-more-flares-good-timing, doc-kitei-2010-phoenix-lights-revised, doc-phoenixmag-2017-kitei-qa, doc-hamilton-2003-05-17-message-to-kitei]
   - topic: The March 2000 flare re-enactment
     earliest: three Snowbird units, a two-week programme cut short after the third day (book, 2010)
     later: three Air National Guard pilots on 8 March 2000, which she says failed (2017)

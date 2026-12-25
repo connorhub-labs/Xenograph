@@ -12,14 +12,14 @@ In March 2000, three years after the Phoenix lights of 13 March 1997, a programm
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 5 | 2 verified, 2 known_unlocated, 1 sought |
+| Documents | 7 | 4 verified, 2 known_unlocated, 1 sought |
 | People | 2 | 2 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 1 | 1 open |
+| Conflicts | 2 | 2 open |
 | Open questions | 4 |  |
-| Timeline entries | 7 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -58,3 +58,8 @@ The 1997 event record holds the related `cf-phoenix-reenactment-2000` (who flew 
 ## 6. Leads not yet read
 
 Arizona Republic 7-10 March 2000; Tucson Citizen, Arizona Daily Star, East Valley Tribune and Mesa Tribune, March 2000; UFO Updates list archive, March 2000; MUFON UFO Journal, April-May 2000; an Arizona Air National Guard public-affairs release.
+
+
+## 7. Added: two Arizona Republic pages, 13 and 14 March 2000
+
+Both were read on the page image. A staff column of 13 March (`doc-azrepublic-2000-03-13-ruelas-truth-is-out-there-phoenix-flare-reenactment`, Section B front) is a columnist's opinion on the third anniversary; it speaks of the 1997 flares and does not report a 2000 drop. A reader's letter of 14 March (`doc-azrepublic-2000-03-14-letters-more-flares-good-timing`, p. B6) says a parachute-flare night exercise is scheduled between that day and Thursday 16 March and links its timing to a court order in a UFO lawsuit. That is a reader's statement, not a notice, but it puts the exercise later than the 7-10 March dates in Kitei and Hamilton (`cf-phoenix-reenactment-republic-letter-dates`). The Republic's 7 March news story is still unread.
