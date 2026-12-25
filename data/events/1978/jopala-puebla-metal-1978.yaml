@@ -1,25 +1,159 @@
 id: evt-jopala-puebla-metal-1978
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Jopala, near Puebla, Mexico, metal residue after an aerial sighting, about 1978
 category: uap
 period:
-  start:
-    as_written: Circa 1978
-    value: '1978'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-vallee-1998-physical-analyses-ten-cases
-    verification: verified_ocr
-    pages: '368'
-description: 'Local investigators told Vallee in November 1978 of an aerial sighting in the mountains near Puebla followed
-  by the fall and recovery of a metallic residue, reported as iron with silicon and traces of manganese, chromium and carbon.
-  Not compiled: known here only from case 10 of the 1998 paper.'
+  start: '1977'
+  end: '1978'
+  note: 'A range wide enough for both dates given: circa 1978 (1998 paper, the year Vallee was told) and 29 July 1977 (a later
+    web article). Nothing is picked; see cf-jopala-date.'
+description: 'A metallic residue was reported to have fallen after an aerial phenomenon in the mountains near Jopala, Puebla,
+  Mexico. Local investigators told Jacques Vallee of it in November 1978, and his 1998 paper dates it "circa 1978" and lists
+  iron with silicon, manganese, chromium and carbon. A later web article dates the fall to 29 July 1977, names a local finder,
+  13 reporters'' expeditions and an unnamed laboratory, and mentions a Soviet re-entry of that date. Sources are thin: no
+  contemporary press, official file or named analyst was found, and the two accounts may or may not describe the same event.'
 referenced_by:
   - doc-vallee-1998-physical-analyses-ten-cases
-members: {}
+members:
+  reports:
+    - rpt-1978-jopala-metal-residue-fall
+  documents:
+    - doc-vallee-1998-physical-analyses-ten-cases
+    - doc-mexicounexplained-puebla-ufo-crash-1977
+    - doc-project1947-kbcat-fragment-analyses
+    - doc-marcianitosverdes-2018-uap-fragments-3
+    - doc-eluniversalpuebla-puebla-1977-ovni
+    - doc-marcianitosverdes-2024-caida-ovni-puebla
+    - doc-vallee-1990-confrontations
+    - doc-meditaciones-2014-el-ovni-de-puebla
+  people:
+    - person:jacques-vallee
+    - witness:jopala-fragment-finder
+  analyses:
+    - ana-vallee-1998-jopala-slag-like-iron
+    - ana-mexicounexplained-cosmos-929-mention
 record_meta:
   created: '2026-12-11'
   created_by: xenograph (claude)
+  updated: '2026-12-25'
+region: Jopala, near Puebla, Mexico
+write_up: docs/events/jopala-puebla-metal-1978.md
+case_types:
+  - landing_trace
+explanation_families:
+  - id: space_or_plane_debris
+    label: Debris from space or from a plane
+  - id: unidentified_origin
+    label: Origin not identified
+timeline:
+  - when: 1977-1978
+    start: '1977'
+    what: The web article says three reporters made 13 expeditions to the area; dates are not given.
+    sources:
+      - ref: doc-mexicounexplained-puebla-ufo-crash-1977
+        strength: secondary_only
+  - when: '1977-07-29'
+    start: '1977-07-29'
+    what: A web article dates a reported fall of metal near Jopala to this day; it also mentions a Soviet Cosmos 929 stage
+      re-entering on it.
+    records:
+      - rpt-1978-jopala-metal-residue-fall
+    sources:
+      - ref: doc-mexicounexplained-puebla-ufo-crash-1977
+        strength: secondary_only
+  - when: 1978-11
+    start: 1978-11
+    what: Vallee is in Mexico, where local investigators tell him of the sighting and the residue.
+    sources:
+      - ref: doc-vallee-1998-physical-analyses-ten-cases
+        strength: secondary_only
+  - when: '1998'
+    start: '1998'
+    what: The Journal of Scientific Exploration paper publishes the case as case 10 with a composition table.
+    sources:
+      - ref: doc-vallee-1998-physical-analyses-ten-cases
+        strength: secondary_only
+  - when: 2018-12
+    start: 2018-12
+    what: A Spanish-language catalogue repeats the paper, with magnesium for manganese.
+    sources:
+      - ref: doc-marcianitosverdes-2018-uap-fragments-3
+        strength: secondary_only
+conflicts:
+  - id: cf-jopala-date
+    record: rpt-1978-jopala-metal-residue-fall
+    field: observed.start
+    description: When the fall happened.
+    status: open
+    candidates:
+      - refs:
+          - doc-vallee-1998-physical-analyses-ten-cases
+        value: circa 1978 (paper; Vallee was told in November 1978)
+      - refs:
+          - doc-mexicounexplained-puebla-ufo-crash-1977
+        value: 29 July 1977 (web article; repeated by a catalogue from a blog)
+    related_analyses:
+      - ana-mexicounexplained-cosmos-929-mention
+    next_step: 'Lean: the paper gives when it was told, not necessarily when it fell. Next: find the 1977 Mexican press and
+      the JSE page.'
+open_questions:
+  - id: oq-jopala-same-event
+    question: Are the 1977 web account and the report Vallee heard in 1978 the same event? The article does not mention Vallee
+      and the paper gives no 1977 date.
+    next_sources:
+      - doc-vallee-1990-confrontations
+      - doc-eluniversalpuebla-puebla-1977-ovni
+  - id: oq-jopala-analyst
+    question: Who analysed the sample, and where? Neither the paper nor the article names a laboratory or analyst.
+    next_sources:
+      - doc-vallee-1990-confrontations
+  - id: oq-jopala-press
+    question: What did Mexican newspapers of 1977 print, and what did the reporters' series say?
+    next_sources:
+      - doc-eluniversalpuebla-puebla-1977-ovni
+      - doc-marcianitosverdes-2024-caida-ovni-puebla
+      - doc-meditaciones-2014-el-ovni-de-puebla
+  - id: oq-jopala-wording
+    question: The case 10 wording and page numbers were read in a web copy and not checked against the journal PDF.
+    next_sources:
+      - doc-vallee-1998-physical-analyses-ten-cases
+claims_ledger:
+  - claim: A metallic residue fell after an aerial phenomenon near Puebla and was recovered.
+    refs:
+      - doc-vallee-1998-physical-analyses-ten-cases
+      - doc-mexicounexplained-puebla-ufo-crash-1977
+    status_as_written: Told to Vallee by local investigators in 1978 (paper); a web article adds a local finder and 13 expeditions.
+      No contemporary source read.
+  - claim: The residue was iron with silicon, manganese, chromium and carbon.
+    refs:
+      - doc-vallee-1998-physical-analyses-ten-cases
+      - doc-mexicounexplained-puebla-ufo-crash-1977
+    status_as_written: Tabulated in the 1998 paper without analyst or laboratory; the web article says an unnamed laboratory
+      found a steel-silicon-chromium alloy.
+  - claim: The fall was Soviet rocket debris.
+    refs:
+      - doc-mexicounexplained-puebla-ufo-crash-1977
+    status_as_written: Mentioned in the web article through the Cosmos 929 re-entry of 29 July 1977; no orbit or ground-track
+      data given.
+narrative_drift:
+  - topic: Date
+    earliest: Circa 1978 (1998 paper)
+    later: 29 July 1977 (undated web article; a catalogue notes it from a blog)
+    refs:
+      - doc-vallee-1998-physical-analyses-ten-cases
+      - doc-mexicounexplained-puebla-ufo-crash-1977
+      - doc-project1947-kbcat-fragment-analyses
+  - topic: The 0.8 per cent element
+    earliest: Manganese (1998 paper)
+    later: Magnesium (2018 catalogue)
+    refs:
+      - doc-vallee-1998-physical-analyses-ten-cases
+      - doc-marcianitosverdes-2018-uap-fragments-3
+  - topic: Detail of the account
+    earliest: A sighting and recovered residue, nothing more (1998)
+    later: A named finder, 13 expeditions and a laboratory result (web article)
+    refs:
+      - doc-vallee-1998-physical-analyses-ten-cases
+      - doc-mexicounexplained-puebla-ufo-crash-1977
