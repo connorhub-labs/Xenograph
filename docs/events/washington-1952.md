@@ -128,6 +128,10 @@ No computed context records yet. Crow's Appendix L (an analysis here) gives the 
 
 Three pages of 24 July were added: `doc-gaffney-ledger-1952-07-24-p3-radar-picks-up-flying-saucers-outside-capital` (a delayed wire reprint of the first-night story: eight images on the CAA center's scope, seven objects for Capital 807, 100-130 mph), `doc-free-lance-star-1952-07-24-p8-saucer-over-capital` (an unsigned editorial; it says the objects were not on Air Force radar or the spotting corps, the one place read that does, and floats weather balloons as one possibility) and `doc-philadelphia-inquirer-1952-07-24-p28-saucer-stories-fly-on-6th-year-no-answers` (the continued part of a survey story; the CAA's three radar operators and 100-130 mph). Each is `pages_checked`.
 
+### Newspapers.com page images, one item each (verified, `pages_checked`)
+
+`doc-times-herald-1952-07-24-p25-washington-af-no-evidence-sky-saucers` (Times Herald, 24 July, p. 25: a Pentagon spokesman's account of the radar night: seven to 10 objects over Andrews field, no interceptors sent because the Air Force screen showed nothing, about 25 per cent of reports unexplained; adds a candidate to `cf-wdc52-n1-target-count` and `cf-wdc52-andrews-radar`) and `doc-evening-star-1952-07-25-pa12-multiplying-saucers-editorial` (Evening Star editorial, 25 July, p. A-12: opinion on the growing number of reports, with Air Force percentages and a mention of radar tracks in the Washington area; no sighting details). Both were read on the page image.
+
 ### OCR or transcription only (verified_ocr)
 
 `doc-evening-star-1952-07-22-af-ponders-calling-scientists`, `doc-evening-star-1952-07-22-pett-ap-man-sights-object`, `doc-evening-star-1952-07-20-menzel-home-test`, `doc-dod-1952-07-29-samford-press-conference-minutes`, `doc-evening-star-1952-07-30-pentagon-says-saucers`, `doc-pursue-cia-uap-d027`, `doc-pursue-59-64634-711-5612-7-2852`, `doc-cia-1953-02-16-durant-report-robertson-panel`.

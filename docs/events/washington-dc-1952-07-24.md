@@ -10,7 +10,7 @@ Reports say what was reported. Nothing here says what the light was.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 2 | 1 located, 1 verified_ocr |
+| Documents | 3 | 1 located, 1 verified_ocr, 1 verified |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
@@ -45,7 +45,7 @@ None: there is one source. The PURSUE catalog's "approximately 22:00 local" agre
 
 - `oq-dc24-bluebook`: two Blue Book index lines dated 24 July 1952, Washington, D.C. (`bluebook-1952-07-24-washington-d-c`, file 1658, and `bluebook-1952-07-24-washington-d-c-2`, file 1659; from `doc-nara-1976-t1206-roll-1-index`) may or may not be this report. The Air Force evaluation of file 1659 is "INSUFFICIENT DATA" (`ana-bluebook-1952-07-24-washington-d-c-2-af-evaluation`); that is an attributed analysis of file 1659 and is not tied here to this message. The case files were not opened.
 - `oq-dc24-path`: how the observer reported, and what ATIC did with the message.
-- `oq-dc24-press`: whether a Washington paper of 25 or 26 July 1952 mentioned it. Leads: Evening Star, Washington Post, Times-Herald, Daily News.
+- `oq-dc24-press`: whether a Washington paper of 25 or 26 July 1952 mentioned it. A Times Herald story of 24 July (p. 25, `doc-times-herald-1952-07-24-p25-washington-af-no-evidence-sky-saucers`, read on the page image) is Air Force comment on the 19-20 July radar night, printed before the sighting, and does not mention it. Leads still open: later issues of the Evening Star, Washington Post, Times-Herald, Daily News.
 - `oq-dc24-sky`: no weather or sky record was gathered; an unverified rough calculation puts the Moon at about 2.8 days old, a thin crescent. Planets were not checked.
 
 ## 6. Narrative drift
