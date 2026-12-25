@@ -2,7 +2,7 @@
 
 On 28 March 1950 a master sergeant of the U.S. Air Attache's office, standing on the roof of the embassy in Santiago, saw one white object move from south to north at high speed. By his estimate it crossed about 30 degrees of sky in 5 to 10 seconds, and it was gone when he came back with a telephoto camera (`bluebook-1950-03-28-santiago-chile`). The attache's report of 30 March adds that crowds downtown were watching the sky that day, lists earlier Chilean reports, and says the sergeant took a stationary silver object on 29 March for Venus. The director of the University of Chile observatory told the press the sights were Venus. Blue Book's record form evaluates the 28 March sighting as UNIDENTIFIED. Record: `evt-santiago-chile-1950-03-28` (new; no stub existed, and `evt-santiago-chile-1965` is a different case). Narrative: [santiago-chile-1950-narrative.md](santiago-chile-1950-narrative.md).
 
-The sources are thin. The only primary text read is the Blue Book case file (three pages, held twice on the scan). No Chilean or U.S. newspaper text was read.
+The sources are thin. The only primary text read is the Blue Book case file (three pages, held twice on the scan). No Chilean or U.S. newspaper text was read; one Australian wire item (`doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy`, read on the page image) lists Santiago among places with undetailed "similar reports" on 29 March, beside five Italian reports (stub `evt-italy-1950-03-28`).
 
 Reports say what was reported. The Venus statements and the Blue Book evaluation are attributed analyses with different scopes, not facts about the sighting.
 
@@ -10,14 +10,14 @@ Reports say what was reported. The Venus statements and the Blue Book evaluation
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 11 | 4 secondary_only, 3 known_unlocated, 2 verified_ocr, 1 verified, 1 located |
+| Documents | 12 | 4 secondary_only, 3 known_unlocated, 2 verified, 2 verified_ocr, 1 located |
 | People | 3 | 3 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 3 |  |
-| Timeline entries | 9 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -59,4 +59,4 @@ None responds to another, and none is ranked. The two Venus analyses carry point
 
 ## 6. Source mix
 
-Official: the Blue Book file and attache report (read). Press: none read; leads only. UFO research and proponent: NICAP's chronology and the Gross unknowns list, both thin lists; no APRO, CUFOS, MUFON or investigator report found. Skeptic: only the observatory director's Venus statement and the attache office's own Venus conclusion for 29 March. Academic: one article, snippet level.
+Official: the Blue Book file and attache report (read). Press: one Australian wire item of 30 March 1950 read (Santiago named without detail, with an Air Force spokesman's statement on saucers); no Chilean or U.S. paper read; leads only. UFO research and proponent: NICAP's chronology and the Gross unknowns list, both thin lists; no APRO, CUFOS, MUFON or investigator report found. Skeptic: only the observatory director's Venus statement and the attache office's own Venus conclusion for 29 March. Academic: one article, snippet level.
