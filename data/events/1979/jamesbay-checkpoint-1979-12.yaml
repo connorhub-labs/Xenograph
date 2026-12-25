@@ -1,0 +1,107 @@
+id: evt-jamesbay-checkpoint-1979
+record_type: event
+event_kind: encounter
+record_status: complete
+title: James Bay road checkpoint, Quebec, 15-16 December 1979
+category: uap
+description: "A one-page teletype in the National Research Council of Canada's UFO file, received at the Meteor Centre in Ottawa on 16 December 1979, reports an object about 20 inches across that observers say seemed to hit the corner of a house at a checkpoint on the Matagami to LG2 road, near Matagami, Quebec. The sky was obscured by snow; shape and colour were not observed, and no marks were found. In the guard house the lights dimmed and came back, radios would not transmit to the other sites, and an approaching security car lost its transceiver. The page names no witness, gives no explanation and carries no official comment. The time group has no zone letter, so the date is 15 or 16 December (cf-date-zone). Nothing else about the case was found: no press, RCMP, UFO-research or skeptic account was located, although several archives could not be searched. This record is short for that reason."
+period:
+  start: '1979-12-15'
+  end: '1979-12-16'
+  note: The time group on the teletype has no zone letter (cf-date-zone).
+region: James Bay road checkpoint, km 6 on the Matagami to LG2 road, Quebec
+write_up: docs/events/jamesbay-checkpoint-1979.md
+case_types:
+  - lights
+  - physiological_effects
+  - government_release
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: "Guard-house staff, at least two (\"observers\"); roles not further stated, so this role is a placeholder."
+    source: canada-1979-12-16-james-bay-road-checkpoint-p4226
+objects_summary:
+  text: Object about 20 in. across, seemed to hit the corner of a house; shape and colour not observed (sky obscured by snow).
+  source: canada-1979-12-16-james-bay-road-checkpoint-p4226
+members:
+  reports:
+    - canada-1979-12-16-james-bay-road-checkpoint-p4226
+  documents:
+    - doc-lac-foia-part-15
+  people:
+    - group:jamesbay-checkpoint-guard-staff
+timeline:
+  - when: 15 or 16 Dec 1979 (zone not given; 0355 as written)
+    start: '1979-12-16'
+    what: "Observers see an object that seemed to hit the corner of a house; no marks found. Reported on the same occasion, the guard-house lights dimmed and returned, radios would not transmit to the other sites, and an approaching security car lost its transceiver."
+    records:
+      - canada-1979-12-16-james-bay-road-checkpoint-p4226
+    sources:
+      - ref: doc-lac-foia-part-15
+        strength: verified_primary
+  - when: 16 Dec 1979
+    start: '1979-12-16'
+    what: "Message group 160430 (station CYNMYF) addressed to the Meteor Center, NRC Ottawa, as received via the Department of Transport teletype; filed as N79/132 (filing date unknown)."
+    records:
+      - canada-1979-12-16-james-bay-road-checkpoint-p4226
+    sources:
+      - ref: doc-lac-foia-part-15
+        strength: verified_primary
+conflicts:
+  - id: cf-date-zone
+    record: canada-1979-12-16-james-bay-road-checkpoint-p4226
+    field: observed.start
+    description: "The form line A reads 160355 with no zone letter, so the time is either 03:55 local on 16 December or, if Zulu, about 22:55 EST on 15 December."
+    candidates:
+      - value: "16 Dec 1979, 03:55 local"
+        refs:
+          - doc-lac-foia-part-15
+      - value: "15 Dec 1979, about 22:55 EST (if the group is Zulu)"
+        refs:
+          - doc-lac-foia-part-15
+    status: open
+    next_step: "Lean: none; nothing is picked. Next: find a press item or RCMP/NRC follow-up giving the local hour."
+open_questions:
+  - id: oq-jamesbay-zone
+    question: "Is the time on the teletype local or Zulu, and so which night was it?"
+    records:
+      - canada-1979-12-16-james-bay-road-checkpoint-p4226
+    next_sources:
+      - doc-lac-foia-part-15
+  - id: oq-jamesbay-observers
+    question: "How many observers were there, what were their roles, and is \"the house\" the guard house?"
+    records:
+      - canada-1979-12-16-james-bay-road-checkpoint-p4226
+    next_sources:
+      - doc-lac-foia-part-15
+  - id: oq-jamesbay-followup
+    question: "Did the DOT, NRC or RCMP follow up? Pages 4225 and 4227 of the set are unrelated cases."
+    records:
+      - canada-1979-12-16-james-bay-road-checkpoint-p4226
+    next_sources:
+      - doc-lac-foia-part-15
+  - id: oq-jamesbay-press
+    question: "Did Quebec or Canadian press, or a UFO group, cover the case? Press archives were not reachable."
+    records:
+      - canada-1979-12-16-james-bay-road-checkpoint-p4226
+    next_sources:
+      - doc-lac-foia-part-15
+  - id: oq-jamesbay-cause
+    question: "What caused the light and radio effects? The file is silent, and the page gives size but no shape or colour although the sky was obscured."
+    records:
+      - canada-1979-12-16-james-bay-road-checkpoint-p4226
+    next_sources:
+      - doc-lac-foia-part-15
+claims_ledger:
+  - claim: An object about 20 in. across seemed to hit the corner of a house; no marks were found.
+    refs:
+      - doc-lac-foia-part-15
+    status_as_written: Stated by the observers as relayed in the message; no check recorded.
+  - claim: Guard-house lights dimmed, radios would not transmit and a security car lost its transceiver.
+    refs:
+      - doc-lac-foia-part-15
+    status_as_written: Stated in the message; no check recorded.
+narrative_drift: []
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
