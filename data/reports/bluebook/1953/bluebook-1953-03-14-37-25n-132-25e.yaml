@@ -19,7 +19,8 @@ source_ref:
     item: 2496 37' 25' N 132' 25' E (Sea of Japan)
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Light record from Blue Book's own case listing (index only), with a description from NICAP and Gross pages that connect
+    to it only through the file number in the NICAP chronology. The case file itself was not opened.
 category: not_stated
 observed:
   start:
@@ -45,12 +46,20 @@ location:
   geocoder: tools/bluebook/generate.py (degrees-minutes conversion)
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 10
+    status: known
+    origin: secondary
+    ref: doc-nicap-bluebook-unknowns-part4-1953-03-14-hiroshima-p2v
+    verification: secondary_only
+    as_written: ten crew members
+    note: Count from the NICAP compilation, not from the case papers.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 14 March 1953 at 37.25N 132.25E (Sea of Japan), Blue
-  Book file 2496. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: Blue Book's case listing has a case dated 14 March 1953 at 37.25N 132.25E (Sea of Japan), file 2496, military observers
+  with air-intercept radar. The listing gives no description. A NICAP compilation (and a copy of it) describes, for 14 March
+  1953 north of Hiroshima, groups of coloured lights seen from a Navy patrol plane by ten crew and on airborne radar; a NICAP
+  chronology gives file number 2496 for that entry. The case file itself was not found; the Air Force evaluation is kept as
+  a separate analysis.
 privacy:
   names_removed: false
 record_meta:
@@ -58,6 +67,7 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-26'
 details:
 - text: 'Observer column: Military Air & Air Intercept (RADAR).'
   origin: extracted
@@ -65,6 +75,21 @@ details:
   pages: PDF p. 86, March 1953 list, entry 9
   verification: verified_ocr
   as_written: Military Air & Air Intercept (RADAR)
+- text: 'NICAP compilation: groups of 5 to 10 coloured lights, 90 to 100 in all, moved slowly aft off the left side of a Navy
+    P2V-5 patrol plane; seen by eye and on airborne radar for 5 minutes; reported time 11:45 p.m., north of Hiroshima.'
+  origin: secondary
+  ref: doc-nicap-bluebook-unknowns-part4-1953-03-14-hiroshima-p2v
+  verification: secondary_only
+  as_written: north of Hiroshima, Japan. 11:45 p.m.
+- text: 'NICAP chronology: file BBU 2496; an unidentified target tracked at 7 miles on the airborne APS-20 radar, from 45
+    to 250 degrees relative bearing.'
+  origin: secondary
+  ref: doc-nicap-chronology-1953-03-14-hiroshima-p2v-entry
+  verification: secondary_only
+- text: The listing's observer column reads air-intercept radar; the NICAP entries describe a Navy patrol plane. No source
+    read reconciles the two wordings.
+  origin: manual
+  ref: doc-nicap-chronology-1953-03-14-hiroshima-p2v-entry
 sensors:
 - kind: radar
   status: known
@@ -73,3 +98,9 @@ sensors:
   - ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 86, March 1953 list, entry 9
     verification: verified_ocr
+- kind: radar
+  status: known
+  detail: Airborne APS-20 radar on a Navy P2V-5, target at 7 miles (NICAP chronology).
+  refs:
+  - ref: doc-nicap-chronology-1953-03-14-hiroshima-p2v-entry
+    verification: secondary_only

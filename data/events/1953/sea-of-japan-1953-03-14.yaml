@@ -1,0 +1,154 @@
+id: evt-sea-of-japan-p2v-1953-03-14
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: 'Sea of Japan, north of Hiroshima, 14 March 1953: lights and radar target from a Navy patrol plane (Blue Book file
+  2496)'
+category: uap
+region: Sea of Japan, north-west of Honshu
+description: 'Blue Book''s case listing has an entry for 14 March 1953 at 37.25N 132.25E in the Sea of Japan (file 2496),
+  rated unidentified, with military observers and air-intercept radar. NICAP and Berliner list a case for the same date north
+  of Hiroshima: at 11:45 p.m., groups of coloured lights, 90 to 100 in all, moved slowly aft off the left side of a Navy P2V-5
+  patrol plane and were seen by ten crew by eye and on airborne radar for about five minutes. A NICAP chronology links that
+  entry to file 2496. The case file was not found, so every detail rests on the listing and on secondary compilations.'
+period:
+  start: '1953-03-14'
+  end: '1953-03-14'
+write_up: docs/events/sea-of-japan-1953-03-14.md
+case_types:
+  - radar_visual
+  - government_release
+duration:
+  as_written: 5 minutes
+  source: bluebook-1953-03-14-37-25n-132-25e
+witnesses_summary:
+  - role: military
+    count: 10
+    note: Crew of a Navy patrol plane, per the NICAP compilation.
+    source: bluebook-1953-03-14-37-25n-132-25e
+objects_summary:
+  text: Groups of 5 to 10 coloured lights, 90 to 100 in all, moving slowly aft off the left side of the plane, with a radar
+    target at 7 miles (NICAP).
+  source: bluebook-1953-03-14-37-25n-132-25e
+explanation_families:
+  - id: listed_unexplained
+    label: Listed among cases left unexplained
+members:
+  reports:
+    - bluebook-1953-03-14-37-25n-132-25e
+  documents:
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-17
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-unknowns-list-web
+    - doc-nicap-bluebook-unknowns-part4-1953-03-14-hiroshima-p2v
+    - doc-nicap-chronology-1953-03-14-hiroshima-p2v-entry
+    - doc-patrickgross-bluebook-unknowns-1953-1953-03-14-hiroshima-entry
+    - doc-project1947-sparks-1953-04-14-p2v-sea-of-japan
+    - doc-bb-case-file-2496-nara-597821
+  analyses:
+    - ana-bluebook-1953-03-14-37-25n-132-25e-af-evaluation
+    - ana-nicap-1953-03-14-p2v-lights
+timeline:
+  - when: 1953 (date not read)
+    start: "1953"
+    what: Blue Book's case listing enters the case as unidentified at 37.25N 132.25E (Sea of Japan), file 2496.
+    records:
+      - ana-bluebook-1953-03-14-37-25n-132-25e-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 14 March 1953, about 11:45 p.m. (time zone not stated)
+    start: '1953-03-14'
+    what: Lights and a radar target are reported from a Navy P2V-5 patrol plane north of Hiroshima (NICAP compilation).
+    records:
+      - bluebook-1953-03-14-37-25n-132-25e
+    sources:
+      - ref: doc-nicap-bluebook-unknowns-part4-1953-03-14-hiroshima-p2v
+        strength: secondary_only
+      - ref: doc-nicap-chronology-1953-03-14-hiroshima-p2v-entry
+        strength: secondary_only
+  - when: January 1974
+    start: 1974-01
+    what: Berliner's compilation of Blue Book unknowns is made at Maxwell Air Force Base (per the Gross page).
+    records:
+      - ana-nicap-1953-03-14-p2v-lights
+    sources:
+      - ref: doc-patrickgross-bluebook-unknowns-1953-1953-03-14-hiroshima-entry
+        strength: secondary_only
+conflicts:
+  - id: cf-sea-of-japan-place
+    record: bluebook-1953-03-14-37-25n-132-25e
+    field: location
+    status: open
+    description: The Blue Book listing gives 37.25N 132.25E in the Sea of Japan; NICAP, Berliner and Gross say north of Hiroshima.
+      Both may describe the same sea area, but the wording differs and the coordinates are not in the NICAP entries.
+    candidates:
+      - value: 37.25N 132.25E (Sea of Japan)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+      - value: North of Hiroshima, Japan
+        refs:
+          - doc-nicap-bluebook-unknowns-part4-1953-03-14-hiroshima-p2v
+          - doc-nicap-chronology-1953-03-14-hiroshima-p2v-entry
+          - doc-patrickgross-bluebook-unknowns-1953-1953-03-14-hiroshima-entry
+    next_step: 'Lean: same case. Next: read the case file card for the position.'
+  - id: cf-sea-of-japan-file-link
+    record: bluebook-1953-03-14-37-25n-132-25e
+    field: description
+    status: open
+    description: The tie between file 2496 and the patrol-plane lights rests on one NICAP chronology line (BBU 2496). The
+      index line gives no description, and its observer wording (air-intercept radar) differs from a patrol-plane crew.
+    candidates:
+      - value: File 2496 is the patrol-plane case (NICAP chronology)
+        refs:
+          - doc-nicap-chronology-1953-03-14-hiroshima-p2v-entry
+      - value: Index line gives observers as military air and air-intercept radar, no description
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+    next_step: 'Lean: the NICAP link stands. Next: find the case card for 14 March 1953.'
+open_questions:
+  - id: oq-sea-of-japan-file
+    question: Where is the Blue Book case file for 2496, and what does it say?
+    records:
+      - bluebook-1953-03-14-37-25n-132-25e
+  - id: oq-sea-of-japan-time
+    question: Was 11:45 p.m. local Japan time or another zone, and so which date does the case belong to in the listing?
+    records:
+      - bluebook-1953-03-14-37-25n-132-25e
+  - id: oq-sea-of-japan-unit
+    question: Which Navy patrol squadron and plane were involved, and what altitude and course did they have?
+    records:
+      - bluebook-1953-03-14-37-25n-132-25e
+  - id: oq-sea-of-japan-apr
+    question: How does the Navy P2V incident of 14 April 1953 over the Sea of Japan, which Sparks cross-refers to 14 March
+      1953, relate to this case?
+    records:
+      - bluebook-1953-03-14-37-25n-132-25e
+  - id: oq-sea-of-japan-intercept
+    question: Why does the listing say air-intercept radar when the NICAP entries describe a patrol plane?
+    records:
+      - bluebook-1953-03-14-37-25n-132-25e
+claims_ledger:
+  - claim: Groups of coloured lights, 90 to 100 in all, moved aft off the left side of a Navy patrol plane and were seen by
+      eye and on radar for about 5 minutes.
+    status_as_written: A one-paragraph entry in the NICAP and Berliner compilation of Blue Book unknowns, repeated by Gross;
+      the case file was not read.
+    refs:
+      - doc-nicap-bluebook-unknowns-part4-1953-03-14-hiroshima-p2v
+      - doc-patrickgross-bluebook-unknowns-1953-1953-03-14-hiroshima-entry
+  - claim: Blue Book rated the case unidentified.
+    status_as_written: UNIDENTIFIED in the case listing; reasons not read.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: Place
+    earliest: 'Blue Book listing: 37.25N 132.25E (Sea of Japan)'
+    later: 'NICAP, Berliner, Gross: north of Hiroshima, Japan'
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-bluebook-unknowns-part4-1953-03-14-hiroshima-p2v
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude, Sonnet 5.5)
