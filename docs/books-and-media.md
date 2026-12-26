@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 137 | 100 | 64 | 198 | 507 |
+| [Books](#books) | 3 | 5 | 137 | 100 | 64 | 199 | 508 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 72 | 111 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 21 | 7 | 4 | 68 |
-| **All** | 4 | 9 | 179 | 159 | 78 | 282 | **711** |
+| **All** | 4 | 9 | 179 | 159 | 78 | 283 | **712** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -129,6 +129,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Problems of Journalism: Proceedings of the American Society of Newspaper Editors, 1967 (panel "The UFOs: What Goes on Here?", 22 April 1967)* (`doc-asne-1967-problems-of-journalism`) | American Society of Newspaper Editors | 1967 | Not located | [American Society of Newspaper Editors UFO panel, 22 April 1967](events/asne-ufo-panel-1967-04-22.md); [Willow Grove, Pennsylvania, 21 May 1966: a pilot and passenger see a domed disc](events/willow-grove-pennsylvania-1966-05-21.md) |  |
 | *Report on the UFO Wave of 1947* (`doc-bloecher-1967-report-on-the-ufo-wave-of-1947`) | Ted Bloecher | 1967 | Pages or parts checked | [Kenneth Arnold's sighting near Mount Rainier, Washington, 24 June 1947](events/arnold-mount-rainier-1947.md); [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md); [Fort Sumner, New Mexico, 10 July 1947 (La Paz family)](events/fort-sumner-new-mexico-1947-07-10.md); [Harborside (South Brooksville), Maine, 3 July 1947](events/harborside-maine-1947-07-03.md); [Portland, Oregon, 4 July 1947](events/portland-oregon-1947-07-04.md); [Richmond, Virginia, April 1947: a silvery object crossing a pibal theodolite field](events/richmond-virginia-1947-04.md) |  |
 | *Uninvited Visitors: A Biologist Looks at UFO's* (`doc-sanderson-1967-uninvited-visitors`) | Ivan T. Sanderson | 1967 | Pages or parts checked | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
+| *Rutkowski, Canadian UFO survey and history (lead)* (`doc-rutkowski-canadian-ufo-survey-lead`) | not stated | 1968 | Not located | [Peace River and McLennan, Alberta, inverted-saucer-shaped object low over the old highway, 20 November 1968 (Canadian government file)](events/peace-river-mclennan-1968.md) |  |
 | *Science & Mechanics editors, The Official Guide to UFOs, Ace Books, 1968, pp. 31-32* (`doc-science-mechanics-1968-official-guide-to-ufos`) | Science & Mechanics (editors) | 1968 | Not located | [Washington, D.C., 13 December 1961](events/washington-d-c-1961-12-13.md) |  |
 | *UFOs? Yes! Where the Condon Committee Went Wrong* (`doc-saunders-harkins-1968-ufos-yes`) | David R. Saunders and R. Roger Harkins | 1968 | Pages or parts checked | [University of Colorado UFO study (Condon committee), 1966-1969](events/condon-study-1966-1969.md); [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md); [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); The Colorado (Condon) study was set up to reach a negative conclusion (`clm-condon-study-predetermined`) |  |
 | *UFOs—Identified* (`doc-klass-1968-ufos-identified`) | Philip J. Klass | 1968 | Not located | [Admiralty Bay, Antarctica, 16 March 1961](events/admiralty-bay-antarctica-1961.md); [Exeter, New Hampshire, 3 September 1965](events/exeter-1965.md) |  |
