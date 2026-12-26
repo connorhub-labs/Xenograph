@@ -80,7 +80,7 @@ No context records. The Air Force report places the encounter in the afternoon i
 | `cf-kearney-flash-distance` | half a mile (report) vs a quarter of a mile (Menzel and Boyd) | open |
 | `cf-kearney-hospital-stay` | committed 6 Nov (report) vs admitted night of 7 Nov and about 12-13 days (booklet) vs released 22 Nov (blog) vs a few days (Clark) | open |
 | `cf-kearney-crew-origin` | not named on 5-6 Nov vs Saturn (Menzel and Boyd; Clark) vs Venus in some tellings (unchecked) | open |
-| `cf-kearney-object-description` | ship on stilts, 100 ft (report) vs blimp-like (UP) vs silvery (Menzel and Boyd) | open |
+| `cf-kearney-object-description` | an object on stilts, 100 ft (report) vs blimp-like (UP) vs silvery (Menzel and Boyd) | open |
 | `cf-kearney-oil` | matched his car's oil, result pending (UP, report) vs tested the same brand (Menzel and Boyd) vs two empty cans (Clark) | open |
 | `cf-kearney-official-outcome` | "deserved further study" (7 Nov) vs hallucination (13 Nov) vs "Other (HOAX)" (listing) | open |
 | `cf-kearney-interview-length` | psychiatrists' interview three hours (Part One) vs two hours (Part Two) | open |
