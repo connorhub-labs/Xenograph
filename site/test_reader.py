@@ -61,6 +61,8 @@ def test_sentences():
     assert BS.plain_sentences(s) == "Lt. Col. J. Allen Hynek of the U.S. Air Force came at 8 p.m. on 3 May. He left."
     assert BS.plain_sentences("See `doc-a` here. Debris was found on the ranch.") == "Debris was found on the ranch."
     assert BS.plain_sentences("No press account was found. Lights were seen.") == "Lights were seen."
+    assert BS.split_sentences('The form says "No action taken." The shape is round.') == \
+        ['The form says "No action taken."', "The shape is round."]
     long = "A long sentence about lights. " * 30
     out = BS.plain_sentences(long, 100)
     assert out.endswith(".") and len(out) <= 100

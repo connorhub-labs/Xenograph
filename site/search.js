@@ -78,7 +78,11 @@
           var d = editDistance(w, c, max);
           if (d < bestD) { bestD = d; best = c; }       /* the list is most frequent first: ties keep the commoner */
         }
-        if (best) { changed = true; return best; }
+        if (best) {
+          changed = true;
+          var orig = norm(q).split(/\s+/)[toks.indexOf(t)] || "";     /* keep the reader's capital: Roswell */
+          return /^[A-Z]/.test(orig) ? best.charAt(0).toUpperCase() + best.slice(1) : best;
+        }
         return t;
       });
       return changed ? out.join(" ") : null;

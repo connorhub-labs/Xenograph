@@ -318,7 +318,8 @@ _ABBREV = {"mr", "mrs", "ms", "dr", "st", "mt", "ft", "lt", "col", "gen", "capt"
            "i.e", "a.m", "p.m", "u.s", "u.k", "u.n", "u.s.a", "u.s.s.r", "jan", "feb", "mar", "apr", "jun", "jul", "aug",
            "sep", "sept", "oct", "nov", "dec", "adm", "cmdr", "cdr", "gov", "sen", "rep", "hon", "lieut", "brig", "inc",
            "co", "corp", "ltd", "dept", "est", "al", "ave", "rd", "sq", "mi", "km", "ibid", "cf", "op", "id"}
-_SENT_END = re.compile(r'(?<=[.!?])["”’)\]]?\s+(?=["“‘(]?[A-Z0-9])')
+# a closing quotation mark or bracket stays with its sentence (so quoted source wording keeps both marks)
+_SENT_END = re.compile(r'(?:(?<=[.!?])|(?<=[.!?]["”’)\]]))\s+(?=["“‘(]?[A-Z0-9])')
 # record codes and file names, which never belong in reader prose
 REC_CODE = re.compile(r"`[^`]*`|\b(?:doc|rpt|ana|evt|ctx|lnk|col|clm|top|pic|cf|oq|src|bluebook)-[a-z0-9][a-z0-9._-]*\b|"
                       r"\b(?:person|witness|group|anon):[\w.-]+|\b[\w./-]+\.(?:md|ya?ml|json|pdf)\b", re.I)
