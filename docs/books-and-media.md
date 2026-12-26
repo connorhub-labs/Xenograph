@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 95 | 62 | 188 | 481 |
+| [Books](#books) | 1 | 4 | 131 | 96 | 62 | 188 | 482 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 71 | 110 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 19 | 5 | 4 | 64 |
-| **All** | 2 | 8 | 173 | 152 | 74 | 271 | **680** |
+| **All** | 2 | 8 | 173 | 153 | 74 | 271 | **681** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -227,6 +227,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *Loren E. Gross, UFOs: A History, 1953 January-March (The Fifth Horseman of the Apocalypse)* (`doc-gross-ufos-a-history-1953-jan-mar`) | Loren E. Gross | 1988 | Pages or parts checked | [Albany, Georgia (Turner AFB), 28 January 1953: a jet pilot, a tower and radar reports](events/albany-georgia-1953.md); [Point Mugu, California, 28 January 1953: a white disc overtakes a jet, seen from a boat](events/point-mugu-california-1953.md); [Sonoma, California, 10 January 1953: a small silvery object that turned, stopped and climbed, seen by two men](events/sonoma-california-1953-01-10.md) |  |
 | *UFO Abductions: A Dangerous Game* (`doc-klass-1988-ufo-abductions-a-dangerous-game`) | Philip J. Klass | 1988 | Pages or parts checked | [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md) |  |
 | *UFOs: A History, 1953 January-February (Loren E. Gross), index entries for Craig, Montana* (`doc-gross-1953-ufos-history-jan-feb`) | Loren E. Gross | 1988 | Pointer only | [Craig, Montana, 1 January 1953 (three people on Highway 91 report a silver saucer-shaped object)](events/craig-montana-1953-01-01.md) |  |
+| *UFOs: A History, 1953 March-July (Loren E. Gross), index entries possibly touching Verdun/Montreal* (`doc-gross-1953-ufos-history-mar-july`) | Loren E. Gross | 1988 | Pointer only | [Verdun, Quebec, three silver discs, 10 June 1953 (Canadian government file)](events/verdun-quebec-1953-06-10.md) |  |
 | *UFOs: A History, Volume III: 1947* (`doc-gross-1988-ufos-history-1947`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | 1988 | Pages or parts checked | [Kenneth Arnold's sighting near Mount Rainier, Washington, 24 June 1947](events/arnold-mount-rainier-1947.md) |  |
 | *Uninvited Guests (Richard Hall, 1988)* (`doc-hall-1988-uninvited-guests`) | Richard Hall | 1988 | Known second-hand | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md); Pontal, São Paulo landing report, 4 November 1954 (`evt-pontal-sao-paulo-1954-11-04`) |  |
 | *Above Top Secret: The Worldwide UFO Cover-Up* (`doc-good-1989-above-top-secret`) | Timothy Good | 1989 | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md) |  |
