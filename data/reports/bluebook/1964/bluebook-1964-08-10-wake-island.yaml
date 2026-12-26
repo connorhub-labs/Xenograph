@@ -19,33 +19,64 @@ source_ref:
     item: 9031 Wake Island
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  - ref: doc-nicap-1964-chronology-wake-island-entry
+    item: 10 Aug 1964, Wake Island (BBU 9031)
+    note: 'UFO-research chronology entry: time, crew, behaviour of the light.'
+    pages: Wake Island entry
+    verification: verified
+  - ref: doc-patrickgross-1964-bluebook-unknowns-wake-island-entry
+    item: Aug. 10, 1964, Wake Island, 5:16 a.m.
+    note: 'List entry: same account, with a duration of about 2 minutes.'
+    pages: Wake Island entry
+    verification: verified
+  note: Blue Book's own case listing (index only) gives date, place, observer category and evaluation. The description comes
+    from two UFO-research lists (NICAP chronology, Patrick Gross list). The case file itself was searched for in NARA zip
+    5 and not found.
+category: aerial
 observed:
   start:
-    as_written: 10 (under the heading for August 1964)
-    value: '1964-08-10'
-    precision: day
+    as_written: 5:16 a.m.
+    value: '1964-08-10T05:16:00+12:00'
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 111, August 1964 list, entry 34
-    verification: verified_ocr
+    origin: secondary
+    ref: doc-nicap-1964-chronology-wake-island-entry
+    pages: Wake Island entry
+    verification: verified
+    note: Date from the Blue Book listing (10 August). Time zone not stated in the sources; Wake Island local time is UTC+12
+      (computed), so 05:16 local is 17:16 UTC on 9 August 1964.
+  duration:
+    as_written: 2 minutes
+    value: 2 min
+    precision: approx
+    status: known
+    origin: secondary
+    ref: doc-patrickgross-1964-bluebook-unknowns-wake-island-entry
+    pages: Wake Island entry
+    verification: verified
+    note: Given by the Gross list only; the NICAP entry gives no duration.
 location:
   as_written: Wake Island
   status: known
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 111, August 1964 list, entry 34).
+  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 111, August 1964 list, entry 34). The lists place
+    the crew in a parked C-124 at the airfield; the light approached the runway.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: the plane commander and the navigator
+    value: 2
+    status: known
+    origin: secondary
+    ref: doc-nicap-1964-chronology-wake-island-entry
+    pages: Wake Island entry
+    verification: verified
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 10 August 1964 at Wake Island, Blue Book file 9031.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: At 5:16 a.m. on 10 August 1964 (Blue Book listing date) the plane commander and the navigator of a parked Air
+  Force C-124 transport at Wake Island saw one reddish blinking light approach the runway, stop and make several reversals,
+  for about 2 minutes by one list. The account comes from two UFO-research lists; the Blue Book case file was not found. Blue
+  Book's listing evaluates the case as unidentified (kept as a separate analysis).
 privacy:
   names_removed: false
 record_meta:
@@ -53,6 +84,7 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-26'
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -60,3 +92,50 @@ details:
   pages: PDF p. 111, August 1964 list, entry 34
   verification: verified_ocr
   as_written: Military
+- text: The two crew are the plane commander (a captain) and the navigator (a first lieutenant); they were in a parked
+    Air Force C-124. Both lists give their names; the names are not repeated here.
+  origin: secondary
+  ref: doc-patrickgross-1964-bluebook-unknowns-wake-island-entry
+  pages: Wake Island entry
+  verification: verified
+- text: The NICAP entry credits Hall's The UFO Evidence (Section I) and Berliner for the account; neither was read.
+  origin: secondary
+  ref: doc-nicap-1964-chronology-wake-island-entry
+  pages: Wake Island entry
+  verification: verified
+features:
+  object_count:
+    as_written: a light
+    value: 1
+    status: known
+    origin: secondary
+    ref: doc-nicap-1964-chronology-wake-island-entry
+    pages: Wake Island entry
+    verification: verified
+  light:
+  - color: red
+    behavior: flashing
+    as_written: reddish, blinking
+    origin: secondary
+    ref: doc-nicap-1964-chronology-wake-island-entry
+    pages: Wake Island entry
+    verification: verified
+  motion:
+  - term: approaching_reported
+    as_written: approached the runway
+    origin: secondary
+    ref: doc-nicap-1964-chronology-wake-island-entry
+    pages: Wake Island entry
+    verification: verified
+  - term: stationary
+    as_written: stopped
+    origin: secondary
+    ref: doc-nicap-1964-chronology-wake-island-entry
+    pages: Wake Island entry
+    verification: verified
+  - term: reversal_reported
+    as_written: made several reverses
+    origin: secondary
+    ref: doc-nicap-1964-chronology-wake-island-entry
+    pages: Wake Island entry
+    verification: verified
