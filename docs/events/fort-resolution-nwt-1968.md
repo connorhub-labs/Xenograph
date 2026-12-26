@@ -11,7 +11,7 @@ In the small hours of 16 July 1968 five residents of the settlement of Fort Reso
 <!-- xenograph:counts evt-fort-resolution-nwt-1968 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 0 Project Blue Book, 3 from other documents |
+| Reports | 2 | 0 Project Blue Book, 2 from other documents |
 | Documents | 8 | 6 verified, 2 located |
 | People | 6 | 1 named (public role or publicly tied to the case), 0 groups, 5 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The case is running pages 305-317 of the Part 02 scan of Canada's government UFO files (`doc-lac-foia-part-02`): the Yellowknife teletype on pp. 305-306, the NRC cover on p. 307, drawings and map on pp. 308-312, the RCMP first report on pp. 313-316 and the Fort Resolution teletype on p. 317. Pages 304 and 318 belong to other cases. The existing light report `canada-1968-07-16-fort-resolution-p0307` is the primary member; its details text was corrected to four drawings (pp. 308-311) and one map (p. 312). The Yellowknife reports `canada-1968-07-16-yellowknife-p0305` and `canada-1968-07-16-yellowknife-p7335` (a later copy in Part 25, not read for this event) are members as the same night, relation not established. Edmonton and Huallen reports of the same date were not read and are not members.
+The case is running pages 305-317 of the Part 02 scan of Canada's government UFO files (`doc-lac-foia-part-02`): the Yellowknife teletype on pp. 305-306, the NRC cover on p. 307, drawings and map on pp. 308-312, the RCMP first report on pp. 313-316 and the Fort Resolution teletype on p. 317. Pages 304 and 318 belong to other cases. The existing light report `canada-1968-07-16-fort-resolution-p0307` is the primary member; its details text was corrected to four drawings (pp. 308-311) and one map (p. 312). The Yellowknife report `canada-1968-07-16-yellowknife-p0305` (which now also holds a later copy in Part 25, not read for this event) is a member as the same night, relation not established. Edmonton and Huallen reports of the same date were not read and are not members.
 
 ## 2. Reports
 
@@ -34,7 +34,7 @@ The case is running pages 305-317 of the Part 02 scan of Canada's government UFO
 |---|---|---|
 | `canada-1968-07-16-fort-resolution-p0307` | Five accounts of one bright light with sparks and a trail; man alone, woman alone, three young people together | `doc-fort-resolution-1968-rcmp-first-report` (pp. 313-316), `doc-fort-resolution-1968-teletype-fs511` (p. 317), `doc-fort-resolution-1968-drawings` (pp. 308-312) |
 | `canada-1968-07-16-yellowknife-p0305` | Two observers, 12:20 AM, single object south to north in seven seconds, appearing to disintegrate, double vapour trail for fifty minutes | `doc-fort-resolution-1968-yellowknife-teletype-fs509` (pp. 305-306) |
-| `canada-1968-07-16-yellowknife-p7335` | A later copy of the Yellowknife message in Part 25 | not read for this event |
+| (second copy within `canada-1968-07-16-yellowknife-p0305`) | A later copy of the Yellowknife message in Part 25 | not read for this event |
 
 ## 3. People
 

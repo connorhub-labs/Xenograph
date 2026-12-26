@@ -11,7 +11,7 @@ On the afternoon of 8 December 1968, residents of the settlement of Fort Norman,
 <!-- xenograph:counts evt-fort-norman-nwt-1968-12 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 6 | 0 Project Blue Book, 6 from other documents |
+| Reports | 5 | 0 Project Blue Book, 5 from other documents |
 | Documents | 7 | 5 verified, 2 located |
 | People | 2 | 0 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 5 different authors |
@@ -26,13 +26,13 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The case is running pages 7651-7656 of Part 26 of Canada's government UFO files (`doc-lac-foia-part-26`): the corporal's report on pp. 7651-7654, its forwarding notes on p. 7655 and teletype WA637 on p. 7656. The pages on either side belong to other cases. The teletype is a second copy of the text already on Part 02 pp. 505-506 (`canada-1968-12-08-fort-norman-p0505`). The period is 8-11 December, as the report is headed. Fort Norman reports of February 1968 and February 1977 are separate events and not members.
+The case is running pages 7651-7656 of Part 26 of Canada's government UFO files (`doc-lac-foia-part-26`): the corporal's report on pp. 7651-7654, its forwarding notes on p. 7655 and teletype WA637 on p. 7656. The pages on either side belong to other cases. The teletype is a second copy of the text already on Part 02 pp. 505-506, whose light report is now folded into `canada-1968-12-08-fort-norman-p7651` as a second copy. The period is 8-11 December, as the report is headed. Fort Norman reports of February 1968 and February 1977 are separate events and not members.
 
 ## 2. Reports
 
 | Report | What it says | Main source |
 |---|---|---|
-| `canada-1968-12-08-fort-norman-p0505` | The teletype: one round object, red, yellowish red, green and white, 4:30-4:40 PM MST, seen by children and others | `doc-fortnorman-1968-rcmp-teletype-wa637` (p. 7656), Part 02 pp. 505-506 |
+| (second copy within `canada-1968-12-08-fort-norman-p7651`) | The teletype: one round object, red, yellowish red, green and white, 4:30-4:40 PM MST, seen by children and others | `doc-fortnorman-1968-rcmp-teletype-wa637` (p. 7656), Part 02 pp. 505-506 |
 | `canada-1968-12-08-fort-norman-p7651` | The corporal's account of 8 December and the interviews of 9-10 December | `doc-fortnorman-1968-rcmp-report-68-400-15` (pp. 7651-7655) |
 | `canada-1968-12-09-fort-norman-p7651` | The 9 December watch by the corporal and a constable, 4:05-5:02 PM | same |
 | `canada-1968-12-11-fort-norman-p0752c` | Later report (Part 03): ten star-sized objects on 11 December, 5-8 PM. Its date is an observation date, unlike the 11 December of the RCMP report, which is the date the report was written | Part 03 pp. 752-753 |
