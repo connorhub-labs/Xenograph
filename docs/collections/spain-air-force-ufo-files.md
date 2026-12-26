@@ -6,7 +6,7 @@ This is a collection (`col-spain-air-force-ufo-files`): the UFO case files of th
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 3 | 167 files in the publisher's counts |
-| Documents | 116 | 93 located, 23 verified |
+| Documents | 116 | 89 located, 27 verified |
 | Events | 0 |  |
 | Analyses | 15 | 8 different authors |
 | Reports | 23 |  |
@@ -33,7 +33,7 @@ Count as given by the civilian adviser in October 2016; the BVD title index read
 
 - Each case file opens with the MOA intelligence section's declassification summary, which gives the office's own identification of the sighting. (`doc-ea-exp-680517`, `doc-ea-exp-6809vr`)
 
-- **Records listed (files and documents about the release):** 84 (64 located, 20 verified)
+- **Records listed (files and documents about the release):** 84 (60 located, 24 verified)
 
 ### BVD-2017-2018: Corrections and additions in the BVD (2017 to January 2018), 2018-01 (3 files in the publisher's count)
 
