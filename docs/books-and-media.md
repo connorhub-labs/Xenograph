@@ -34,8 +34,8 @@ claims and collections that hold or cite it.
 | [Books](#books) | 3 | 5 | 139 | 102 | 65 | 208 | 522 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 73 | 112 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 22 | 7 | 5 | 70 |
-| **All** | 4 | 9 | 181 | 162 | 79 | 294 | **729** |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
+| **All** | 4 | 9 | 182 | 162 | 79 | 294 | **730** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -744,6 +744,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Jeremy Corbell interview with Chad Underwood ('Extraordinary Beliefs', 28 July 2021)* (`doc-corbell-2021-07-28-underwood`) | Jeremy Corbell | 2021 | Online video | Not located | [Nimitz carrier group 'Tic Tac' encounter, 14 November 2004](events/nimitz-tic-tac-2004.md) |  |
 | *The schoolkids who said they saw 'aliens'* (`doc-bbc-2021-07-10-schoolkids-saw-aliens`) | BBC News | 2021 | Online video | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Skeptoid #820: The Maury Island Incident* (`doc-skeptoid-820-maury-island`) | Brian Dunning | 2022 | Podcast | Pages or parts checked | [Maury Island, Washington, 21 June 1947](events/maury-island-1947-06-21.md) |  |
+| *Arkivpodden - Dokumenten berättar, avsnitt 33 - Spökraketer (transcript of the episode)* (`doc-se-ra-2023-04-27-arkivpodden-33-spokraketer`)<br>Episode of Arkivpodden - Dokumenten berättar | Swedish National Archives (Riksarkivet) | 2023 | Podcast | Pages or parts checked | - |  |
 | *Jeff Nuccetelli; Vandenberg UFO (That UFO Podcast)* (`doc-thatufopodcast-2023-12-06-nuccetelli`)<br>Episode of That UFO Podcast | Andy (That UFO Podcast host) | 2023 | Podcast | Pages or parts checked | [Red square object reported at Vandenberg Air Force Base, California, 14 October 2003](events/vandenberg-2003.md) |  |
 | *Vandenberg “Red Square” Witness Speaks for First Time - with Jeff Nuccetelli \| Merged EP0119* (`doc-merged-2023-11-07-ep119-nuccetelli`)<br>Episode of Merged (podcast) | Ryan Graves | 2023 | Podcast | Episode transcript read in full (not the whole series) | [Disclosure Forum 2026, Kennedy Caucus Room, Washington, 25 June 2026](events/disclosure-forum-2026-06-25.md); [House Oversight declassification task force hearing on UAP transparency and whistleblowers, 9 September 2025](events/hearing-2025-09-09.md); [Red square object reported at Vandenberg Air Force Base, California, 14 October 2003](events/vandenberg-2003.md); [Triangular object and pulsing light reported at and near Vandenberg Air Force Base, 2005](events/vandenberg-2005.md); [Object tracked by an MQ-9 off Yemen and struck by a Hellfire, 30 October 2024 (video shown in Congress)](events/yemen-mq9-hellfire-2024-10-30.md) |  |
 | *"UFO Sunset" online video on the Homer, New York report, 21 April 2024* (`doc-ufosunset-2024-04-21-homer-video`) | not stated | 2024 | Online video | Not located | [Homer, New York, 11 April 1964](events/homer-new-york-1964.md) |  |
