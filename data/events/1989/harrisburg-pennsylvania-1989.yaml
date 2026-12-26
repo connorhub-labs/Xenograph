@@ -1,24 +1,218 @@
 id: evt-harrisburg-pennsylvania-1989
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Harrisburg, Pennsylvania police officer's report, 1988-89
+record_status: in_progress
+title: Dauphin County (Harrisburg area) officer's encounter, 4 December 1988
 category: uap
 period:
-  start:
-    as_written: an alleged UFO encounter by a Harrisburg, Pennsylvania, policeman
-    value: '1989'
-    precision: year
-    status: known
-    origin: secondary
-    ref: doc-si-1991-young-kecksburg-incident
-description: 'A Harrisburg police officer''s encounter listed in a Pennsylvania research group''s annual release
-  of January 1989; local amateur astronomers found he had been looking at Venus (Young 1991). Not compiled yet:
-  these details come only from the records that mention it.'
+  start: '1988-12-04'
+  end: '1988-12-04'
+  note: Encounter 4 Dec 1988; the release was printed 9 Jan 1989 and the later accounts run to 1991.
+description: A law-enforcement officer on his way to work before dawn on 4 December 1988 reported a brilliant light and a
+  large silver oval object over a four-lane road in Dauphin County, Pennsylvania, with eye and skin effects afterwards. The
+  case reaches the archive through a Pennsylvania research group's January 1989 release, a NICAP chronology line and a skeptic's
+  1991 article that reports an astronomical identification. The witness is not named in any source read; the sources are thin
+  and the official side is missing.
 referenced_by:
   - evt-kecksburg-pennsylvania-1965-12-09
   - doc-si-1991-young-kecksburg-incident
-members: {}
+members:
+  reports:
+    - rpt-1988-12-04-harrisburg-dauphin-county-officer
+  documents:
+    - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+    - doc-ufo-newsclipping-service-1989-02-no-235
+    - doc-nicap-chronology-1988-12-04-harrisburg
+    - doc-si-1991-young-kecksburg-incident
+    - doc-young-1989-harrisburg-ufo-incident-venus-ms
+    - doc-harrisburg-patriot-news-1988-12-lead
+    - doc-mufon-ufo-journal-1989-harrisburg-lead
+  analyses:
+    - ana-pasu-1989-harrisburg-unexplained
+    - ana-young-1991-harrisburg-venus
+  people:
+    - witness:harrisburg-1988-law-enforcement-officer
+    - person:stan-gordon
+    - person:robert-r-young
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-26'
+region: Dauphin County, Pennsylvania
+write_up: docs/events/harrisburg-pennsylvania-1989.md
+case_types:
+  - physiological_effects
+  - close_encounter
+  - landing_trace
+witnesses_summary:
+  - role: police
+    count: 1
+    note: One law-enforcement officer on his way to his facility; agency not named.
+    source: rpt-1988-12-04-harrisburg-dauphin-county-officer
+objects_summary:
+  text: A highly polished silver elongated oval, reported as about 75 feet long and about 150 feet up, humming, lighting the
+    car; it moved left and right, shot upward, stopped and left.
+  source: rpt-1988-12-04-harrisburg-dauphin-county-officer
+explanation_families:
+  - id: listed_unexplained
+    label: Listed among cases that remain unexplained, residue under study
+  - id: astronomical_identification
+    label: Venus, with the residue a common fertilizer
+timeline:
+  - when: undated
+    start: '1988-12-04'
+    what: NICAP's 1988 chronology lists a Harrisburg entry for 4 December citing "UFO Evidence II".
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+    sources:
+      - ref: doc-nicap-chronology-1988-12-04-harrisburg
+        strength: secondary_only
+  - when: Dec 4, 1988, ~05:25
+    start: 1988-12-04T05:25
+    what: The officer, on the way to his facility, reports the brilliant light and the oval object.
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+    sources:
+      - ref: doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+        strength: verified_ocr_or_transcription
+  - when: 1989 (dates not given)
+    start: '1989'
+    what: 'Per Young: a PASU investigator speaks of severe burns and eye injury; a MUFON state director gives an abductee
+      version, which the witness publicly denies; local amateur astronomers find Venus; the witness refuses an examination;
+      a laboratory result is a common fertilizer.'
+    records:
+      - ana-young-1991-harrisburg-venus
+    sources:
+      - ref: doc-si-1991-young-kecksburg-incident
+        strength: verified_ocr_or_transcription
+  - when: '1989'
+    start: '1989'
+    what: Young writes an unpublished manuscript on the incident.
+    records:
+      - ana-young-1991-harrisburg-venus
+    sources:
+      - ref: doc-young-1989-harrisburg-ufo-incident-venus-ms
+        strength: located
+  - when: Jan 9, 1989
+    start: '1989-01-09'
+    what: Latrobe Bulletin prints PASU's annual release with the 4 December entry.
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+      - ana-pasu-1989-harrisburg-unexplained
+    sources:
+      - ref: doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+        strength: verified_ocr_or_transcription
+  - when: Spring 1991
+    start: '1991'
+    what: Young's Skeptical Inquirer article mentions the Harrisburg item (pp. 283-284).
+    records:
+      - ana-young-1991-harrisburg-venus
+    sources:
+      - ref: doc-si-1991-young-kecksburg-incident
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-harrisburg89-witness-role
+    record: rpt-1988-12-04-harrisburg-dauphin-county-officer
+    field: witnesses.kind
+    description: The release calls the witness a law-enforcement officer on his way to "his facility"; Young calls him a Harrisburg
+      policeman. No source names the agency.
+    candidates:
+      - refs:
+          - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+        value: a law enforcement officer, going to his facility (Dauphin County)
+      - refs:
+          - doc-si-1991-young-kecksburg-incident
+        value: a Harrisburg, Pennsylvania, policeman
+    status: open
+    related_analyses:
+      - ana-pasu-1989-harrisburg-unexplained
+      - ana-young-1991-harrisburg-venus
+    next_step: 'Lean: the two are compatible (Harrisburg is in Dauphin County) but unproven. Next: find the Harrisburg press
+      coverage of December 1988 or the MUFON Journal item.'
+open_questions:
+  - id: oq-harrisburg89-venus
+    question: Was Venus above the horizon, and where, at about 05:25 on 4 December 1988 at Harrisburg, and how would it account
+      for a 75-foot object at 150 feet? Not computed here.
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+      - ana-young-1991-harrisburg-venus
+    next_sources:
+      - doc-young-1989-harrisburg-ufo-incident-venus-ms
+  - id: oq-harrisburg89-residue
+    question: 'What was the laboratory result for the residue: "being conducted" in the release, a common fertilizer in Young;
+      which laboratory?'
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+    next_sources:
+      - doc-young-1989-harrisburg-ufo-incident-venus-ms
+  - id: oq-harrisburg89-press
+    question: What did the Harrisburg papers and the MUFON UFO Journal print about the case in 1988-89, including the abductee
+      version and the witness's denial?
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+    next_sources:
+      - doc-harrisburg-patriot-news-1988-12-lead
+      - doc-mufon-ufo-journal-1989-harrisburg-lead
+  - id: oq-harrisburg89-injuries
+    question: The release lists a sunburn-like effect and eye irritation; Young quotes a PASU investigator as saying severe
+      burns and a severe eye injury. When and where was the stronger wording said?
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+    next_sources:
+      - doc-si-1991-young-kecksburg-incident
+  - id: oq-harrisburg89-nicap
+    question: Is the NICAP entry the same case? It gives no time or witness and cites "UFO Evidence II".
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+    next_sources:
+      - doc-nicap-chronology-1988-12-04-harrisburg
+claims_ledger:
+  - claim: The object was a 75-foot silver oval about 150 feet up.
+    refs:
+      - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+    status_as_written: Stated in the PASU release; single source, witness account only.
+  - claim: The witness suffered sunburn-like effects and eye irritation (release); severe burns and a severe eye injury (Young
+      quoting a PASU investigator).
+    refs:
+      - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+      - doc-si-1991-young-kecksburg-incident
+    status_as_written: Wording differs between the two; no medical record is cited in either.
+  - claim: A powder-like residue was on the car; later a common fertilizer.
+    refs:
+      - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+      - doc-si-1991-young-kecksburg-incident
+    status_as_written: 'Release: under laboratory study. Young: fertilizer. Laboratory not named.'
+  - claim: The witness had been looking at Venus.
+    refs:
+      - doc-si-1991-young-kecksburg-incident
+    status_as_written: Young attributes it to local amateur astronomers; their method is not given.
+  - claim: The case became a "returning UFO abductee" account, publicly denied by the witness.
+    refs:
+      - doc-si-1991-young-kecksburg-incident
+    status_as_written: Young, about a MUFON state director; no other source read.
+narrative_drift:
+  - topic: Injuries
+    earliest: Sunburn-like effect, severe eye irritation, headache, neck pain (PASU release, 9 Jan 1989)
+    later: '"Severe burns" and a "severe eye injury" (PASU investigator, as quoted by Young 1991)'
+    refs:
+      - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+      - doc-si-1991-young-kecksburg-incident
+  - topic: Witness
+    earliest: A law-enforcement officer (release)
+    later: A Harrisburg policeman (Young); a "returning UFO abductee" per a MUFON state director (Young)
+    refs:
+      - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+      - doc-si-1991-young-kecksburg-incident
+  - topic: Residue
+    earliest: Powder-like substance, studies being conducted (release)
+    later: '"Strange" and "unusual" per Gordon, then a common fertilizer (Young)'
+    refs:
+      - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+      - doc-si-1991-young-kecksburg-incident
+  - topic: Object
+    earliest: 75-foot silver oval at 150 feet (release)
+    later: Silvery oval, erratic, silvery-white trail on departure (NICAP); the planet Venus (Young)
+    refs:
+      - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+      - doc-nicap-chronology-1988-12-04-harrisburg
+      - doc-si-1991-young-kecksburg-incident

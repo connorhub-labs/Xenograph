@@ -1,36 +1,44 @@
-# Harrisburg, Pennsylvania police officer's report, 1988-89: narrative
+# Dauphin County (Harrisburg area) officer's encounter, 4 December 1988: narrative
 
-**Summary.** A Harrisburg police officer's report of something seen in the sky appears in a Pennsylvania research group's annual release of January 1989. Robert R. Young, writing in the Skeptical Inquirer in spring 1991 (`doc-si-1991-young-kecksburg-incident`), says local amateur astronomers found the officer had been looking at Venus. The archive has no other source. The account below is therefore short and says what is not known.
+**Summary.** On 4 December 1988, at about 5:25 a.m., a law-enforcement officer on his way to work reported a very bright light ahead on a four-lane road in Dauphin County, Pennsylvania, and then a highly polished silver oval object about 150 feet up. A Pennsylvania research group, the Pennsylvania Association for the Study of the Unexplained (PASU), listed the case among those it called unexplained in its annual release, printed in the Latrobe Bulletin on 9 January 1989 (`doc-latrobe-bulletin-1989-01-09-pasu-1988-reports`). NICAP's 1988 chronology carries a matching line (`doc-nicap-chronology-1988-12-04-harrisburg`). In Skeptical Inquirer in spring 1991, Robert R. Young of the Astronomical Society of Harrisburg wrote that local amateur astronomers found the witness had been looking at Venus and that a residue was a common fertilizer (`doc-si-1991-young-kecksburg-incident`, pp. 283-284). The witness is unnamed in all of it, no official agency statement was found, and the account rests on a few secondary sources.
 
-## 1. Where the item appears
+**Source mix.** Official: none. Press: one (Latrobe Bulletin printing the PASU release). UFO-research and proponent: PASU release, NICAP chronology. Skeptic: one (Young 1991, citing his unseen 1989 manuscript). Academic: none.
 
-The item is recorded as `evt-harrisburg-pennsylvania-1989`, a stub. It is mentioned from the Kecksburg record (`evt-kecksburg-pennsylvania-1965-12-09`) and from Young's article on Kecksburg. Young was education chair of the Astronomical Society of Harrisburg in 1991 (`person.robert-r-young`). His article, pp. 281-285, mainly reviews the 1965 newspaper accounts of the Kecksburg fireball after an Unsolved Mysteries segment of 19 September 1990, and traces the "acorn" retelling to two local men in 1989-90. The record of the article does not say how the Harrisburg item fits into that argument, and the archive has not read the passage.
+## 1. The report
 
-## 2. What was reported
+The release, read in OCR text of the UFO Newsclipping Service no. 235 (`doc-ufo-newsclipping-service-1989-02-no-235`), calls the case a "classic UFO encounter" from Dauphin County in eastern Pennsylvania (`rpt-1988-12-04-harrisburg-dauphin-county-officer`). It says the officer was heading to his facility at 5:25 a.m. and noticed a brilliant glow ahead. On a four-lane road the light was so bright he could hardly see; he swerved and ended up blocking two lanes. The release puts an object about 150 ft above, about 75 ft long, highly polished and silver, an elongated oval, humming, lighting the inside of the car and the surroundings. It moved left and right, shot straight up, stopped again and went out of sight.
 
-Per the stub description, which rests on Young: an alleged UFO encounter by a Harrisburg policeman was listed in the annual release of a Pennsylvania research group in January 1989. The wording "alleged UFO encounter" is Young's as recorded in the stub, not an archive finding. Nothing about what the officer saw (shape, colour, motion, duration, direction), when or where he saw it, or how he reported it is known from any source read. The officer is unnamed; the archive refers to him only as a Harrisburg police officer.
+Afterwards, per the release, his eyes hurt badly and he felt ill; he had a sunburn-like effect on the face, severe eye irritation, headache and neck pain. The car paint looked dull and an unusual powder-like substance was on the exterior; laboratory studies were "being conducted". These details are the witness's account as relayed by PASU; no medical or police record is cited. The numbers were read in OCR, not on a page image.
 
-## 3. The Venus finding
+NICAP's chronology entry for 4 December 1988, Harrisburg, says a silvery oval object hovered with brilliant illumination and physiological effects, manoeuvred erratically and left a silvery-white trail, and cites "UFO Evidence II, Section V". It gives no time or officer. That it is the same case is inferred from date, place and effects (`oq-harrisburg89-nicap`).
 
-The same mention says local amateur astronomers found he had been looking at Venus. This is an identification hypothesis made by those astronomers, relayed by a member of their society. Who the astronomers were, what they examined, and whether the officer or the research group answered it are not known. No analysis record exists yet, and no sky-position check for Venus has been made, because no date is available.
+## 2. PASU's listing
+
+The release (`ana-pasu-1989-harrisburg-unexplained`) says 1988 brought an unprecedented number of reports in the state, from 26 counties, and Stan Gordon, PASU's director of operations (`person:stan-gordon`), says many remain unexplained. The 4 December case is one dated highlight. This is PASU's characterisation, not a finding.
+
+## 3. Young's account
+
+Young (`person:robert-r-young`) writes that PASU issues an annual January release to Pennsylvania newspapers and that the 1989 one featured an alleged encounter by a Harrisburg policeman. By his account, a PASU investigator later said the man had suffered "severe burns" and a "severe eye injury"; MUFON's state director turned it into a "returning UFO abductee" case, which the witness publicly denied; local amateur astronomers found he had been looking at Venus; he refused a physician's examination; a PASU investigator lost film of the injuries; and a substance Gordon had tested and called "strange" proved to be a common fertilizer (`ana-young-1991-harrisburg-venus`). Young cites his own unpublished 1989 manuscript (`doc-young-1989-harrisburg-ufo-incident-venus-ms`, not located) and characterises PASU as issuing press releases more than doing research; that is his view. He does not name the astronomers, the agency or the date, or say how Venus accounts for the object's size, the humming, the residue, the injuries or the dulled paint. Whether Venus was above the horizon at 5:25 a.m. has not been computed (`oq-harrisburg89-venus`).
+
+The two analyses point in opposite directions and carry equal weight. Young's responds to PASU's with `disagrees`. No verdict is given.
 
 ## 4. What changed between sources
 
-| Detail | Earliest found | Later |
-|---|---|---|
-| Year | research group's annual release, January 1989 (as relayed by Young) | stub title "1988-89"; the encounter may be earlier than the release |
-| What was seen | not stated in any source read | Venus (astronomers, per Young, 1991) |
+| Detail | PASU release, 9 Jan 1989 | Later | Record |
+|---|---|---|---|
+| Injuries | sunburn-like face, severe eye irritation, headache, neck pain | "severe burns", "severe eye injury" (PASU investigator, in Young) | `oq-harrisburg89-injuries` |
+| Witness | a law-enforcement officer going to "his facility" | a Harrisburg policeman (Young); a "returning UFO abductee" (MUFON director, in Young) | `cf-harrisburg89-witness-role` |
+| Residue | powder-like, studies being conducted | "strange" (Gordon), then a common fertilizer (Young) | `oq-harrisburg89-residue` |
+| Object | 75-ft silver oval at 150 ft | silvery oval, erratic, trail (NICAP); Venus (Young) | `oq-harrisburg89-venus` |
 
-There is only one source, so there is no drift to tabulate beyond this.
+## 5. Conflicts
 
-## 5. Source mix
-
-Official: none. Press: none found. UFO-research and proponent: none read (the release is known only second-hand). Skeptic: one (Young 1991). Academic: none.
+`cf-harrisburg89-witness-role` is open: the sources differ on the witness's description and none names the agency. The identification disagreement is held as two analyses, not a value conflict.
 
 ## 6. Still open
 
-- Young's exact wording, and the date, place and description the item carries.
-- The identity of the research group and a copy of its January 1989 release.
-- Press coverage in Harrisburg, 1988-89.
-- Venus's position and brightness on the date, once known.
-- The item's role in Young's Kecksburg article.
+- Agency, facility, road and the officer's own account.
+- The astronomers and their calculation; where Young's manuscript is held.
+- Harrisburg newspaper coverage of December 1988 (`doc-harrisburg-patriot-news-1988-12-lead`) and the MUFON UFO Journal (`doc-mufon-ufo-journal-1989-harrisburg-lead`).
+- The laboratory and its result; the original Latrobe Bulletin page numbers.
+- Venus's position at the time.
