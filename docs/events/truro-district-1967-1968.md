@@ -9,7 +9,7 @@ Four sightings in the Truro area of Colchester County reached the National Resea
 <!-- xenograph:counts evt-truro-district-1967-1968 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 8 | 0 Project Blue Book, 8 from other documents |
+| Reports | 6 | 0 Project Blue Book, 6 from other documents |
 | Documents | 10 | 5 verified, 4 located, 1 known_unlocated |
 | People | 13 | 8 named (public role or publicly tied to the case), 0 groups, 5 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |

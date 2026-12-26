@@ -6,7 +6,7 @@ On the evening of 11 March 1972 several neighbours in south-west Calgary watched
 
 Narrative: [calgary-alberta-1972-03-11-narrative.md](calgary-alberta-1972-03-11-narrative.md).
 
-**Source mix.** Official: the RCMP papers in the Canada files (pp. 8421-8429 of Part 29, read on the page images; the same papers sit earlier in the set at Part 06, pp. 1513-1519, `canada-1972-03-11-calgary-p1513`, not read for this record), with the planetarium technician heard only through the constable. Press, UFO-research and proponent, skeptic and academic sides: none found. Every side but the official one is missing.
+**Source mix.** Official: the RCMP papers in the Canada files (pp. 8421-8429 of Part 29, read on the page images; the same papers sit earlier in the set at Part 06, pp. 1513-1519, not read for this record; its light report is now folded into `canada-1972-03-11-calgary-p8421` as a second copy), with the planetarium technician heard only through the constable. Press, UFO-research and proponent, skeptic and academic sides: none found. Every side but the official one is missing.
 
 **Conflicts (10, all open).** Start time (`cf-calgary-1972-start`), duration (`cf-calgary-1972-duration`), time of the tower call (`cf-calgary-1972-tower-time`), height (`cf-calgary-1972-altitude`), movement (`cf-calgary-1972-movement`), colour (`cf-calgary-1972-colour`), glasses used (`cf-calgary-1972-optics`), how it ended and whether a plane was involved (`cf-calgary-1972-ending`), direction (`cf-calgary-1972-direction`), and whether the witnesses themselves took it for Venus (`cf-calgary-1972-identity`).
 
@@ -15,7 +15,7 @@ Narrative: [calgary-alberta-1972-03-11-narrative.md](calgary-alberta-1972-03-11-
 <!-- xenograph:counts evt-calgary-alberta-1972-03-11 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 2 | 0 Project Blue Book, 2 from other documents |
+| Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 6 | 6 verified |
 | People | 9 | 5 named (public role or publicly tied to the case), 0 groups, 4 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
