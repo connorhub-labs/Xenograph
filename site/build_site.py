@@ -324,7 +324,7 @@ REC_CODE = re.compile(r"`[^`]*`|\b(?:doc|rpt|ana|evt|ctx|lnk|col|clm|top|pic|cf|
                       r"\b(?:person|witness|group|anon):[\w.-]+|\b[\w./-]+\.(?:md|ya?ml|json|pdf)\b", re.I)
 # sentences about the archive's own sourcing rather than about the event ('The record rests on the Blue Book file',
 # 'Sources are thin: ...', 'No press account was found.')
-ARCHIVE_TALK = re.compile(r"\b(?:the|this) (?:record|archive|entry)\b(?! card)|\bthe archive\b|\bsources? (?:are|is|were|"
+ARCHIVE_TALK = re.compile(r"\b(?:the|this) (?:record|archive|entry)\b(?! card)|\bthe archive\b|\brecords? of this\b|\bsources? (?:are|is|were|"
                           r"was) (?:thin|few|limited|sparse)|\b(?:no|neither|nor|none)\b[^.;]*\b(?:was|were|has been|have "
                           r"been|is|are) (?:yet )?(?:found|located|read|consulted|checked)\b|\bnot (?:yet )?(?:read|"
                           r"located|found|consulted|opened)\b|\b(?:rests|rest|relies|rely) (?:only |mainly |entirely )?on\b|"
@@ -971,8 +971,12 @@ class Site(BR.BrowsePages):
             for a in ana:
                 r = self.by_id[a][1]
                 ev_as = r.get("evaluation_as_written") if self.verdict_of(r) else None
+                title = " ".join(str(r.get("title") or "").split())
+                head, sep, rest = title.partition(": ")
+                if sep and rest and len(head) <= 70:      # 'Carpenter: the particles ...': the who is shown already
+                    title = rest[:1].upper() + rest[1:]
                 text = verdict_label("", ev_as).partition(": ")[2] if ev_as else \
-                    plain_sentences(r.get("title"), 200, skip_archive_talk=False)
+                    plain_sentences(title, 200, skip_archive_talk=False)
                 if not text:
                     continue
                 said.append({"text": text, "holders": [], "more": 0, "date": human_date(r.get("date")),

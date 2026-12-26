@@ -538,6 +538,9 @@ class BrowsePages:
                       {"label": "unidentified, Air Force count", "value": f"{o['unidentified']:,}", "small": None},
                       {"label": "full cases from this year", "value": f"{len(full):,}", "small": None}]
         note = []
+        if o["reported"] and s["cases"] > o["reported"]:
+            note.append(f"The Air Force's case listing has more entries for {y} than its yearly count, so the share "
+                        "is above 100%: the two do not count the same thing.")
         if s["notcase"]:
             note.append(f"The listing also has {plural(s['notcase'], 'line')} of “additional reported sightings "
                         "(not cases)”; they are in the table, marked “Not a case”, and not in the counts.")
