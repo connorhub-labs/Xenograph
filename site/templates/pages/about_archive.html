@@ -1,5 +1,6 @@
-{# "About the archive": only what the repository itself states (README, AGENTS.md, CONTRIBUTING.md, DESIGN.md,
-   LICENSE, DATA_LICENSE). Who runs the archive and how to contact it are not stated there, so they are not here. #}
+{# "About the archive": what the repository states (README, AGENTS.md, CONTRIBUTING.md, DESIGN.md, LICENSE, DATA_LICENSE),
+   plus a Contact section with two ways to reach the archive: the contact e-mail address and the repository's Issues page
+   (the Issues URL is built from the repository URL). Who runs the archive is not said here; add that wording by hand if wanted. #}
 {% extends "base.html" %}
 {% block body %}
 <p class="eyebrow">About</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>About the archive</h1><p class="lead">{{ lead }}</p>
@@ -20,8 +21,13 @@
 <li>A correction is made as a change to the record, proposed in the repository; <a href="{{ py.gh_blob('CONTRIBUTING.md') }}">the contributing guide</a> says how.</li>
 <li>A record keeps its ID for good: a correction changes the record, never the ID, so citations keep working.</li>
 <li>Someone who disagrees with an explanation adds a new one that answers it; nobody edits another person's explanation.</li>
-<li>Requests to remove personal details go to the repository as an issue marked <q>privacy</q>. The personal details are removed, and the removal is noted without repeating them.</li>
+<li>Requests to remove personal details go to <a href="{{ repo_url }}/issues">the repository's Issues page</a> as an issue marked <q>privacy</q>. The personal details are removed, and the removal is noted without repeating them.</li>
 <li>Each public version of the archive is a numbered release; this site shows release {{ release }}.</li>
+</ul></section>
+<section class="block" id="contact" aria-labelledby="contact-h"><h2 id="contact-h">Contact</h2>
+<ul class="plain-list">
+<li>By e-mail: <a href="mailto:contact@xenograph.org">contact@xenograph.org</a>.</li>
+<li>For corrections: <a href="{{ repo_url }}/issues">the repository's Issues page</a>, where a correction can be reported and followed.</li>
 </ul></section>
 <section class="block" id="licences" aria-labelledby="licences-h"><h2 id="licences-h">Licences</h2>
 <dl class="kv">

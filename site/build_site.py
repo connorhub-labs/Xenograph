@@ -1853,7 +1853,7 @@ class Site(BR.BrowsePages):
                   ld={"@context": "https://schema.org", "@type": "AboutPage", "name": "Method", "description": lead,
                       "url": self.base + "/about/"})
         # "About the archive": what the repository itself says about the archive, its corrections and licences.
-        # Not in the menu yet (site_config.yaml nav); who runs it and a contact line are not stated in the repository.
+        # Linked from the footer (site_config.yaml) and the Method page, not the main menu; who runs it is not said.
         lead = "What the archive is, how its records are made and corrected, and the licences it uses."
         self.page("/about/archive/", "About the archive", lead, "", crumbs=[("Home", "/"), ("About the archive", None)],
                   sidebar=self.ai_box(), template="pages/about_archive.html", page_ctx=dict(lead=lead),
