@@ -1,75 +1,30 @@
-# v0.220.0
+# v0.221.0
 
-69 build branches merged. New write-ups: 6.
+24 build branches merged. No new worked events.
 
-- **`e-ca-p1051`.** Record files: 29 added, 0 changed. Commits: Canada files: read running pages 1051-1100 (18 reports, 11 analyses).
-- **`e-ca-p1101`.** Record files: 35 added, 0 changed. Commits: Canada files: read running pages 1101-1150 (Part 04), 26 reports and 9 analyses.
-- **`e-ca-p1401`.** Record files: 29 added, 0 changed. Commits: Canada files: read running pages 1401-1450 (Part 05), 19 reports and 10 analyses.
-- **`e-ca-p1251`.** Record files: 16 added, 0 changed. Commits: Canada files: reports from running pages 1251-1300 (Part 05).
-- **`e-ca-p2351`.** Record files: 34 added, 0 changed. Commits: Canada files: read running pages 2351-2400 (25 reports, 9 analyses).
-- **`e-ca-p1551`.** Record files: 45 added, 0 changed. Commits: Canada files pp. 1551-1600: 36 light reports, 9 analyses (Part 06, N72/036-070).
-- **`e-setup-newzealand`.** New write-up: New Zealand Defence Force UFO files (2010-2011 release) (`docs/collections/new-zealand-nzdf-ufo-files.md`). Record files: 61 added, 0 changed. Commits: New Zealand NZDF UFO files: survey, source datasheet, volume documents, collection and write-ups; NZDF files trial: 28 light reports and 8 attributed remarks from AIR 39/3/3 vols 1-2 (generated from rows); NZDF files trial: second check against the page images, corrections and three missed sightings (31 reports); NZDF collection: reading rules for lists and magazines, trial stats; NZDF collection: April 1968 interdepartmental meeting in timeline and narrative.
-- **`e-ca-p2001`.** Record files: 43 added, 0 changed. Commits: Canada files: reports and analyses for running pages 2001-2050 (Part 07).
-- **`e-ca-p2451`.** Record files: 28 added, 0 changed. Commits: Canada files: read running pages 2451-2500 (Part 09), 20 reports, 8 analyses.
-- **`e-ca-p1951`.** Record files: 41 added, 0 changed. Commits: Canada files: reports and remarks for running pages 1951-2000 (Part 07).
-- **`e-ca-p2201`.** Record files: 41 added, 0 changed. Commits: Canada files: read running pages 2201-2250 (31 reports, 10 analyses).
-- **`e-ca-p1601`.** Record files: 44 added, 0 changed. Commits: Canada files: reports for running pages 1601-1650 (Part 06).
-- **`e-ca-p2551`.** Record files: 29 added, 0 changed. Commits: Canada files: read running pages 2551-2600 (23 reports, 6 analyses).
-- **`e-ca-p2501`.** Record files: 25 added, 0 changed. Commits: Canada files: read running pages 2501-2552 (Part 09): 20 light reports, 5 analyses.
-- **`e-ca-p2301`.** Record files: 40 added, 0 changed. Commits: Canada files: read running pages 2301-2350 (Part 08), 29 reports and 11 analyses.
-- **`e-ca-p2701`.** Record files: 18 added, 0 changed. Commits: Canada files: reports and analyses from running pages 2701-2750 (Part 10).
-- **`e-ca-p2601`.** Record files: 26 added, 0 changed. Commits: Canada files: reports and remarks from running pages 2601-2651 (Part 09).
-- **`e-ca-p2651`.** Record files: 24 added, 0 changed. Commits: Canada files: read running pages 2651-2700 (16 reports, 8 analyses).
-- **`e-ca-p1901`.** Record files: 36 added, 0 changed. Commits: Canada files: read running pages 1901-1950 (Part 07), 29 light reports and 7 analyses.
-- **`e-ca-p3351`.** Record files: 19 added, 0 changed. Commits: Canada files: reports read from running pages 3351-3400 (Part 12).
-- **`e-ca-p2851`.** Record files: 22 added, 0 changed. Commits: Canada files: reports and analyses from running pages 2851-2900 (Part 10).
-- **`e-ca-p3651`.** Record files: 22 added, 0 changed. Commits: Canada files: reports from running pages 3651-3700 (Part 13).
-- **`e-ca-p2951`.** Record files: 26 added, 0 changed. Commits: Canada files: read running pages 2951-3000 (Part 10): 21 reports, 5 analyses.
-- **`e-ca-p1851`.** Record files: 35 added, 0 changed. Commits: Canada files: reports from running pages 1851-1900 (Part 07).
-- **`e-ca-p3551`.** Record files: 20 added, 0 changed. Commits: Canada files: read running pages 3551-3600 (16 reports, 4 analyses).
-- **`e-ca-p3451`.** Record files: 15 added, 0 changed. Commits: Canada files: reports and analyses from running pages 3451-3500 (Part 12).
-- **`e-ca-p2801`.** Record files: 22 added, 0 changed. Commits: Canada files: read running pages 2801-2850 (18 reports, 4 analyses).
-- **`e-ca-p3251`.** Record files: 25 added, 0 changed. Commits: Canada files: reports from running pages 3251-3300 (Part 11).
-- **`e-ca-p3101`.** Record files: 32 added, 0 changed. Commits: Canada files: reports and analyses for running pages 3101-3150 (Part 11).
-- **`e-ca-p3051`.** Record files: 39 added, 0 changed. Commits: Canada files: reports and analyses from running pages 3051-3103 (Part 11).
-- **`e-ca-p3151`.** Record files: 14 added, 0 changed. Commits: Canada files: read running pages 3151-3200 (Part 11): 12 reports, 2 analyses.
-- **`e-ca-p3201`.** Record files: 20 added, 0 changed. Commits: Canada files: reports and analyses from running pages 3201-3250 (Part 11).
-- **`e-ca-p2901`.** Record files: 17 added, 0 changed. Commits: Canada files: read running pages 2901-2950 (Part 10), 14 reports and 3 analyses.
-- **`e-ca-p3401`.** Record files: 20 added, 0 changed. Commits: Canada files: reports from running pages 3401-3450 (Part 12).
-- **`e-ca-p3501`.** Record files: 31 added, 0 changed. Commits: Canada files: read running pages 3501-3550 (24 reports, 7 analyses).
-- **`e-ca-p5001`.** Record files: 7 added, 0 changed. Commits: Canada files: reports from running pages 5001-5027 (Part 17).
-- **`e-ca-p4951`.** Record files: 17 added, 0 changed. Commits: Canada files: read running pages 4951-5000 (Part 17), 13 reports and 4 analyses.
-- **`e-ca-p3951`.** Record files: 34 added, 0 changed. Commits: Canada files: read running pages 3951-4000 (Part 14), 25 reports and 9 analyses.
-- **`e-ca-p3701`.** Record files: 30 added, 0 changed. Commits: Canada files: read running pages 3701-3750 (23 reports, 7 analyses).
-- **`e-ca-p4101`.** Record files: 44 added, 0 changed. Commits: Canada files: read running pages 4101-4150 (29 reports, 15 analyses).
-- **`e-ca-p4301`.** Record files: 28 added, 0 changed. Commits: Canada files: reports and analyses for running pages 4301-4350 (18 reports, 10 analyses).
-- **`e-ca-p4001`.** Record files: 37 added, 0 changed. Commits: Canada files: reports and remarks from running pages 4001-4050 (Part 14).
-- **`e-ca-p6051`.** Record files: 6 added, 0 changed. Commits: Canada files p. 6051-6100: 3 reports, 3 analyses (Alexis Creek 1962-11-02, Clearwater 1962-12-02, Senneterre).
-- **`e-ca-p4901`.** Record files: 18 added, 0 changed. Commits: Canada files: read running pages 4901-4950 (14 reports, 4 analyses).
-- **`e-ca-p6151`.** Record files: 13 added, 0 changed. Commits: Canada files: read running pages 6151-6200 (7 reports, 6 analyses).
-- **`e-ca-p4451`.** Record files: 38 added, 0 changed. Commits: Canada files: read running pages 4451-4500 (Part 15): 27 reports, 11 analyses.
-- **`e-ca-p4151`.** Record files: 45 added, 0 changed. Commits: Canada files: read running pages 4151-4200 (30 reports, 15 analyses).
-- **`e-ca-p6101`.** Record files: 14 added, 0 changed. Commits: Canada files p. 6101-6150: 7 light reports and 7 remarks (Part 21).
-- **`e-ca-p4251`.** Record files: 24 added, 0 changed. Commits: Canada files: reports from running pages 4251-4300 (Part 15), January 1980 telexes.
-- **`e-ca-p4851`.** Record files: 6 added, 0 changed. Commits: Canada files: reports from running pages 4851-4900 (Part 17).
-- **`e-ca-p7351`.** Record files: 8 added, 0 changed. Commits: Canada files: reports for running pages 7351-7400 (Part 25).
-- **`e-ca-p2151`.** Record files: 35 added, 0 changed. Commits: Canada files: read running pages 2151-2200 (Part 08), 24 reports and 11 analyses.
-- **`e-ca-p3851`.** Record files: 29 added, 0 changed. Commits: Canada files: reports and analyses from running pages 3851-3900 (Part 13).
-- **`e-ca-p7201`.** Record files: 12 added, 0 changed. Commits: Canada files: read running pages 7201-7258 (6 reports, 6 analyses).
-- **`e-cw-ottawa19780425b`.** New write-up: Ottawa RAPCON radar return, 25 April 1978 (`evt-ottawa-radar-1978-04-25`): 1 report, 2 documents, 1 person, 0 analyses, 0 conflicts (0 open), 4 open questions. Record files: 3 added, 0 changed. Commits: Add Ottawa RAPCON radar return event, 25 April 1978 (records); Ottawa RAPCON radar return 1978: write-ups.
-- **`e-ca-p6251`.** Record files: 13 added, 0 changed. Commits: Canada files: reports from running pages 6251-6300 (Part 21).
-- **`e-ca-p4401`.** Record files: 29 added, 0 changed. Commits: Canada files: read running pages 4401-4450 (Part 15), 23 reports and 6 analyses.
-- **`e-cw-maplecreek19791228b`.** New write-up: Maple Creek and Gull Lake, Saskatchewan, 28-29 December 1979 (`evt-maple-creek-gull-lake-1979`): 1 report, 1 document, 5 people, 0 analyses, 2 conflicts (2 open), 5 open questions. Record files: 6 added, 1 changed. Commits: Add Maple Creek and Gull Lake 1979 event records, officials, report correction; Add Maple Creek and Gull Lake 1979 write-up and narrative.
-- **`e-ca-p7451`.** Record files: 22 added, 0 changed. Commits: Canada files: read running pages 7451-7500 (11 reports, 11 analyses).
-- **`e-ca-p7251`.** Record files: 6 added, 0 changed. Commits: Canada files p. 7251-7300: 3 reports, 3 analyses (foil find 1960, Agassiz letter 1960, forest-fire debris 1958-59).
-- **`e-cw-selkirk1975b`.** New write-up: Selkirk, Manitoba, 26-27 July and 5 August 1975 (`evt-selkirk-manitoba-1975`): 2 reports, 8 documents, 10 people, 4 analyses, 11 conflicts (11 open), 5 open questions. Record files: 19 added, 0 changed. Commits: Add Selkirk, Manitoba 1975 event records (documents, people, analyses); Add Selkirk, Manitoba 1975 event write-up and narrative.
-- **`e-ca-p7401`.** Record files: 24 added, 0 changed. Commits: Canada files: read running pages 7401-7450 (13 reports, 11 analyses).
-- **`e-cw-barium19701005b`.** New write-up: Barium rocket release seen over eastern Canada, 5 October 1970 (`evt-barium-release-eastern-canada-1970`): 4 reports, 9 documents, 6 people, 3 analyses, 2 conflicts (2 open), 6 open questions. Record files: 17 added, 0 changed. Commits: Add barium release event, 5 Oct 1970, with documents, analyses and people; Add write-ups for barium release event, 5 Oct 1970.
-- **`e-cw-madoc197605b`.** New write-up: Madoc and Tudor Township, Ontario, ground holes, May 1976 (`evt-madoc-tudor-township-1976-05-02`): 0 reports, 10 documents, 6 people, 2 analyses, 7 conflicts (7 open), 8 open questions. Record files: 17 added, 0 changed. Commits: Madoc and Tudor Township ground holes, May 1976: event, documents, people, analyses; Madoc and Tudor Township holes, May 1976: write-up and narrative.
-- **`e-ca-p6201`.** Record files: 16 added, 0 changed. Commits: Canada files: read running pages 6201-6250 (Part 21), 9 reports and 7 analyses.
-- **`e-ca-p3801`.** Record files: 29 added, 0 changed. Commits: Canada files: read running pages 3801-3850 (Part 13), 21 light reports and 8 analyses.
-- **`e-ca-p4351`.** Record files: 32 added, 0 changed. Commits: Canada files: read running pages 4351-4402 (Part 15), 25 reports, 7 analyses.
-- **`e-ca-p3751`.** Record files: 32 added, 0 changed. Commits: Canada files: read running pages 3751-3800 (Part 13), 25 reports and 7 analyses.
-- **`e-ca-p4051`.** Record files: 25 added, 0 changed. Commits: Canada files: reports from running pages 4051-4100 (22 reports, 3 analyses).
+- **`e-relfix1225c`.** Record files: 168 added, 24 changed. Commits: Check Part 07 canada reports against page images: correct Moosonee, Hodgson, Nipawin; Canada Parts 10-11: correct numbers in four reports after checking against page images (first 29 records); Check Part 08 canada reports against page images: Red Deer, St-Leonard, Cape Tormentine notes; Check Part 09 reports and fix p3634 against page images; Canada Parts 11-12: correct wording in two reports after checking against page images (records 30-50); Fix YAML quoting in Nipawin note; Canada files: reports from running pages 751-803 (Part 03); Canada files: reports and analyses from running pages 651-706 (Part 03) (and 5 more commits).
+- **`e-ca-p4551`.** Record files: 28 added, 0 changed. Commits: Canada files: reports from running pages 4551-4600 (Part 16, Aug-Oct 1980).
+- **`e-ar-b14`.** Record files: 44 added, 0 changed. Commits: Argentina CIAE 2023 report, PDF pp. 46-95 (cases 22-43): 22 light reports and analyses.
+- **`e-ca-p5601`.** Record files: 3 added, 0 changed. Commits: Canada files: reports from running pages 5601-5650 (Amaranth 1981, Shelburne 1958).
+- **`e-it-01b`.** Record files: 78 added, 0 changed. Commits: Italy OVNI files: a72 PDF pp. 29-67, 39 cases of 1978 (batch IT-01).
+- **`e-ar-b02`.** Record files: 34 added, 0 changed. Commits: Argentina CEFAe 2017 report, PDF pp. 4-45 and 50-51: 17 light reports and analyses (cases 1-16 and 18).
+- **`e-it-05b`.** Record files: 72 added, 0 changed. Commits: Italy OVNI files, batch IT-05: a72 PDF pp. 187-227 (36 cards, 1986-1990).
+- **`e-ca-p5851`.** Record files: 9 added, 0 changed. Commits: Canada files, running pages 5851-5900: 7 reports, 2 analyses (Part 20).
+- **`e-ca-p6451`.** Record files: 5 added, 0 changed. Commits: Canada files pp. 6451-6500: Hecla Island 1954, Iberville 1953, Frankford 1953 (3 reports, 2 analyses).
+- **`e-ca-p5651`.** Record files: 7 added, 0 changed. Commits: Canada files pp. 5651-5700 (Part 19): seven light reports, 1960-1962.
+- **`e-ca-p5751`.** Record files: 14 added, 0 changed. Commits: Canada files: reports and analyses from running pages 5751-5800 (Part 20).
+- **`e-ca-p5451`.** Record files: 23 added, 0 changed. Commits: Canada files: reports for running pages 5451-5500 (Part 19, 1981 Aug-Sep).
+- **`e-ca-p5551`.** Record files: 14 added, 0 changed. Commits: Canada files: read running pages 5551-5604 (Part 19), 13 light reports and 1 remark.
+- **`e-ca-p4751`.** Record files: 18 added, 0 changed. Commits: Canada files: read running pages 4751-4800 (Part 16): 14 light reports, 4 analyses.
+- **`e-ca-p5901`.** Record files: 12 added, 0 changed. Commits: Canada files: reports from running pages 5901-5953 (Part 20).
+- **`e-ca-p4651`.** Record files: 16 added, 0 changed. Commits: Canada files: reports from running pages 4651-4700 (Part 16): Shoal Lake/Indian Bay 1967, Selkirk 1967, Gustafson Lake 1980 and 9 more.
+- **`e-ca-p5501`.** Record files: 41 added, 0 changed. Commits: Canada files, Part 19 running pp. 5501-5550: 34 light reports and 7 remarks from NRC files N81/98-N81/131.
+- **`e-ca-p6551`.** Record files: 2 added, 0 changed. Commits: Canada files: read running pages 6551-6600 (Part 22): Foster QC object fall, 3 Aug 1965.
+- **`e-ca-p4701`.** Record files: 22 added, 0 changed. Commits: Canada files: reports and remarks from running pages 4701-4750 (Part 16).
+- **`e-ca-p5951`.** Record files: 7 added, 0 changed. Commits: Canada files, running pages 5951-6000: five light reports (Yukon, Baker Lake, Inuvik x2, Allenby) and two remarks.
+- **`e-ca-p5801`.** Record files: 13 added, 0 changed. Commits: Canada files running pages 5801-5850: 10 light reports, 3 analyses.
+- **`e-ca-p6401`.** Record files: 12 added, 0 changed. Commits: Canada files: read running pages 6401-6450 (Part 22): 9 reports, 3 analyses.
+- **`e-ca-p6351`.** Record files: 8 added, 0 changed. Commits: Canada files running pages 6351-6400: Gimli 1954, Cape Whittle find 1958, Haliburton 1958, Halifax letter 1954 (4 reports, 4 analyses).
+- **`e-ca-p4601`.** Record files: 49 added, 0 changed. Commits: Canada files: read running pages 4601-4655 (Part 16): 40 light reports, 9 remark analyses.
 
 These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
