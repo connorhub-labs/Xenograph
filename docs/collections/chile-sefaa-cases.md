@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 102 located, 8 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 96 located, 14 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -50,7 +50,7 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 2 case files, 6 pages; case N° 781-792; report dates 2018.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2018-03: Casos Marzo 2018, 2020-01-01 (9 files in the publisher's count)
 
@@ -68,31 +68,31 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 7 case files, 13 pages; case N° 806-824; report dates 2018.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2018-07: Casos Julio 2018, 2020-01-01 (6 files in the publisher's count)
 
 6 case files, 12 pages; case N° 788-840; report dates 2018.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2018-08: Casos Agosto 2018, 2020-01-01 (5 files in the publisher's count)
 
 5 case files, 7 pages; case N° 835-851; report dates 2018.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2018-09: Casos Septiembre 2018, 2020-01-01 (3 files in the publisher's count)
 
 3 case files, 5 pages; case N° 847-854; report dates 2018.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2018-10: Casos Octubre 2018, 2020-01-01 (19 files in the publisher's count)
 
 19 case files, 28 pages; case N° 795-879; report dates 2018.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2018-11: Casos Noviembre 2018, 2020-01-01 (6 files in the publisher's count)
 
