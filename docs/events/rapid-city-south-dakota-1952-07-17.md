@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The sighting of 17 July 1952, the wing's report of 18 July, and the transmittal to the Air Technical Intelligence Center on 2 August. Two later listings (NICAP 2006, a 2015 list of Blue Book unknowns) are members because they list this one case. The separate index entry for Rapid City AFB on 9 July 1952 is not merged (`cf-date-variant`). The 20 July roundup that mentions this sighting also reports an airline crew over Colorado (stub `evt-denver-colorado-1952-07-18`) and a Washington, D.C., observer at 2 a.m. on Friday 18 July (not merged with `evt-washington-dc-1952-07-18`, which records a different party at 0045). The Washington, D.C. reports of 19-20 and 26-27 July 1952 (`evt-washington-dc-1952-07`) are context only.
+The sighting of 17 July 1952, the wing's report of 18 July, and the transmittal to the Air Technical Intelligence Center on 2 August. Two later listings (NICAP 2006, a 2015 list of Blue Book unknowns) are members because they list this one case. The separate index entry for Rapid City AFB on 9 July 1952 is not merged (`cf-date-variant`). The 20 July roundup that mentions this sighting also reports an airline crew over Colorado (`evt-denver-colorado-1952-07-18`, a separate record) and a Washington, D.C., observer at 2 a.m. on Friday 18 July (not merged with `evt-washington-dc-1952-07-18`, which records a different party at 0045). The Washington, D.C. reports of 19-20 and 26-27 July 1952 (`evt-washington-dc-1952-07`) are context only.
 
 ## 2. Report
 
