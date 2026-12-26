@@ -21,11 +21,11 @@ summary: 'The Argentine Air Force''s published case resolutions for sightings se
   publishing a yearly report in December 2015, and on 4 April 2019 it was restructured as the Centro de Identificación
   Aeroespacial (CIAE), with resolving the public''s cases kept as a secondary task. Almost every case is a photograph
   or video the witness sent, shown with the office''s analysis and a conclusion naming a known cause (insects and birds,
-  lens flares, stars and planets, satellites, aircraft, drones, balloons); the office reports every analysed case as
-  resolved, from 2022 marked type A (explained) or B (probably explained) on the French GEIPAN model. A few sections
+  lens flares, stars and planets, satellites, planes, drones, balloons); the office reports every analysed case as
+  resolved (one 2015 case without a photo is called not resolved), each conclusion marked type A (explained) or B (probably explained) on the French GEIPAN model in the reports read from 2019 on. A few sections
   study historic cases on the office''s own initiative: Campo de Mayo 1972, Bariloche 1995 (2018, recategorized 2025),
-  Aguadilla, Puerto Rico, 2013 (2017, 2025), a Mexican photograph of 2000 and 1991 metal fragments. Light reports are
-  made from the reports in 50-page batches (data/reports/argentina-ciae/).'
+  Aguadilla, Puerto Rico, 2013 (2017, 2025), a Mexican photograph of 2000 and 1991 metal fragments. The archive holds 447 light
+  reports, one per sighting, with one analysis each for the office''s conclusion (data/reports/argentina-ciae/).'
 write_up: docs/collections/argentina-ciae-cefae-cases.md
 releases:
   - id: R2015
@@ -1121,6 +1121,10 @@ stats:
   cases_2025_not_accepted: 11
   trial_pages_read: 74
   trial_reports: 42
+  reports_in_archive: 447
+  pdf_pages_read: 1024
+  pdf_pages_unread: 161
+  reports_in_archive_by_report_year: '2015: 10; 2016: 40; 2017: 18; 2018: 21; 2019: 24; 2020: 76; 2021: 44; 2022: 68; 2023: 82; 2024: 36; 2025: 28'
   note: Page counts from the PDFs; case counts from each report's closing statistics (2015 from its index), which
     include the historic studies in some years (doc-ciae-informe-2016 ... doc-ciae-informe-2025). The 2025 count leaves
     out the three recategorized historic cases.
@@ -1258,6 +1262,21 @@ open_questions:
     next_sources:
       - doc-ciae-informe-2024
       - doc-ciae-informe-2025
+  - id: oq-argentina-ciae-unread-pages
+    question: What is on the 161 PDF pages of the eleven reports that no record cites, chiefly the historic studies
+      (2017 pp. 52-74; 2018 pp. 49-80, with the Bariloche study; 2021 pp. 88-108, the laboratory study of 1991
+      fragments; 2025 pp. 105-166, the recategorized historic cases) and the cover pages?
+    next_sources:
+      - doc-ciae-informe-2017
+      - doc-ciae-informe-2018
+      - doc-ciae-informe-2021
+      - doc-ciae-informe-2025
+  - id: oq-argentina-ciae-typing-start
+    question: Do the CIAE reports type conclusions A or B from the 2019 report, as the analyses record, or only from the
+      2022 report, as the collection summary said before this check?
+    next_sources:
+      - doc-ciae-informe-2019
+      - doc-ciae-informe-2022
 claims_ledger:
   - claim: Every case the office analysed has a known cause.
     status_as_written: The office's own closing statistics each year (100% resolved); from 2022 some conclusions are
