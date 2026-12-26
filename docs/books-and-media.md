@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 95 | 62 | 188 | 481 |
+| [Books](#books) | 1 | 4 | 131 | 95 | 63 | 188 | 482 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 71 | 110 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 19 | 5 | 4 | 64 |
-| **All** | 2 | 8 | 173 | 152 | 74 | 271 | **680** |
+| **All** | 2 | 8 | 173 | 152 | 75 | 271 | **681** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -424,6 +424,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *Flying Saucers From Beyond the Earth: A UFO Researcher's Odyssey* (`doc-lore-flying-saucers-from-beyond-the-earth`) | Gordon Lore | n.d. | Known second-hand | [South Hill, Virginia, 21 April 1967](events/south-hill-virginia-1967.md) |  |
 | *FUFOR Index and Berliner's list of UFO cases (entry, if any, for Roseville, Michigan, 27 April 1952)* (`doc-fufor-index-berliner-1952`) | Fund for UFO Research (FUFOR); Berliner | n.d. | Not located | [Silver round and cigar-shaped objects over a back yard in Roseville, Michigan, 27 April 1952](events/roseville-michigan-1952.md) |  |
 | *G. K. Kolchin, NLO: fakty i dokumenty (Russian text, section on March 1990)* (`doc-kolchin-nlo-fakty-i-dokumenty`) | G. K. Kolchin | n.d. | Not located | [Pereslavl-Zalessky region air-defence reports, 21 March 1990](events/pereslavl-zalessky-1990-03-21.md) |  |
+| *Geobibliography of Anomalies (EGBA), pp. 511 and 514* (`doc-eberhart-geobibliography-of-anomalies`) | George Eberhart | n.d. | Known second-hand | Hart and Hardin counties, Kentucky, glowing objects, 16 October 1973 (`evt-hart-hardin-kentucky-1973-10-16`) |  |
 | *George Mitrovic, New Brunswick Monsters, Humanoids and UFOs* (`doc-mitrovic-new-brunswick-monsters-humanoids-ufos`) | George Mitrovic | n.d. | Not located | [Acadieville, New Brunswick, 1-3 November 1977: an observer reports a red light through a small telescope](events/acadieville-1977-11.md) |  |
 | *Golden Daze* (`doc-doherty-golden-daze`) | Sean Doherty | n.d. | Not located | [Surfers Paradise, Queensland, 1969: a close-range sighting on a night street (told in 2020)](events/surfers-paradise-1969-close-range.md) |  |
 | *Gross, "UFOs: A History, 1952: August (Supplemental Notes)"* (`doc-gross-1952-aug-supplemental-notes-lancastercaliforni195208`) | Gross, Loren E. (author) | n.d. | Pointer only | [Two lights seen from Leona Valley, near Lancaster, California, 1 August 1952](events/lancaster-california-1952-08-01.md) |  |
