@@ -1,0 +1,121 @@
+id: rpt-1964-12-19-patuxent-river-radar-trackings
+record_type: report
+source: document
+source_ref:
+  document: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+  pages: '1'
+  also:
+    - ref: doc-cia-1965-01-handwritten-notes-patuxent-radar-and-nicap-inquiry
+      pages: pp. 1-2
+      note: Handwritten copy of the same text.
+    - ref: doc-nicap-1965-ufo-investigator-v3n1-new-sightings-put-af-on-spot
+      pages: pp. 2-4 (Patuxent paragraph)
+      verification: verified
+category: aerial
+observed:
+  start:
+    as_written: between 3:15 and 3:30 p.m. (CIA typed note); 1530 local (NICAP form); 3:30 EST (NICAP newsletter); "3:30 a.m."
+      / 0330 midwatch (NICAP case pages)
+    status: conflicting
+    origin: source_text
+    candidates:
+      - as_written: between 3:15 and 3:30 p.m.
+        value: 1964-12-19T15:15-05:00
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+        pages: '1'
+        verification: verified
+      - as_written: 1530 local
+        value: 1964-12-19T15:30-05:00
+        precision: approx_quarter_hour
+        origin: secondary
+        ref: doc-nicap-1965-03-05-patuxent-radar-case-report-form
+        verification: unverified
+      - as_written: 3:30 EST
+        value: 1964-12-19T15:30-05:00
+        precision: approx_quarter_hour
+        origin: secondary
+        ref: doc-nicap-1965-ufo-investigator-v3n1-new-sightings-put-af-on-spot
+        pages: pp. 2-4
+        verification: verified
+      - as_written: 3:30 a.m. / 0330 midwatch
+        value: 1964-12-19T03:30-05:00
+        precision: approx_quarter_hour
+        origin: secondary
+        ref: doc-nicap-2012-swords-transcription-mcdonald-patuxent-notes
+        verification: unverified
+location:
+  as_written: Patuxent Naval Air Station (Patuxent River, Maryland)
+  status: known
+  origin: source_text
+  ref: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+witnesses:
+  count:
+    as_written: one operator with two others on duty
+    value: 3
+    status: known
+    origin: secondary
+    ref: doc-nicap-1965-ufo-investigator-v3n1-new-sightings-put-af-on-spot
+    pages: pp. 2-4
+    verification: verified
+  kind:
+    - military
+  people:
+    - ref: person:bernard-sujka
+      role: witness
+      origin: secondary
+summary: 'Radar operators at Patuxent River Naval Air Station reported three trackings on 19 December 1964: first two returns
+  10 miles apart; then one picked up 39 miles southeast heading for the station at an estimated 6,000 mph and lost about 10
+  miles out; then one 8 miles northeast that made a 160-degree turn and dropped off. Altitude was put at 3,000-25,000 ft from
+  radar beam data. No visual sighting is in the CIA note; one NICAP-side source says two operators also saw the single object.'
+privacy:
+  names_removed: false
+features:
+  motion:
+    - term: approaching_reported
+      as_written: picked up 39 miles southeast, traveling toward the base, lost off the screen about 10 miles out
+      origin: source_text
+      ref: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+      pages: '1'
+      verification: verified
+    - term: fast_steady
+      as_written: estimated 6,000 miles per hour
+      origin: source_text
+      ref: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+      pages: '1'
+      verification: verified
+    - term: course_change_reported
+      as_written: one object 8 miles northeast made a 160-degree turn and dropped off the screen
+      origin: source_text
+      ref: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+      pages: '1'
+      verification: verified
+  altitude:
+    as_written: range of 3000 to 25000 feet, estimated from radar beam data
+    status: known
+    origin: source_text
+    ref: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+    pages: '1'
+    verification: verified
+  object_count:
+    as_written: two objects on the first tracking, one on each of the others (CIA note); three objects in all (NICAP form)
+    status: known
+    origin: source_text
+    ref: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+    pages: '1'
+    verification: verified
+sensors:
+  - kind: radar
+    status: known
+    detail: Radar at the air station; NICAP-side sources name a short-range set (CPN-18) with 10-mile and 40-mile displays;
+      the CIA note says a chief petty officer picked up the trackings.
+    refs:
+      - ref: doc-cia-1965-01-19-patuxent-naval-air-station-radar-trackings
+        pages: '1'
+        verification: verified
+      - ref: doc-nicap-2012-swords-transcription-mcdonald-patuxent-notes
+        verification: unverified
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
