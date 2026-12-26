@@ -5,28 +5,40 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 46, June 1952 list, entry 8
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 55
-    item: file number not read
-    note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
-    verification: verified_ocr
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 0000 Kirksville, Missouri (Case missing)
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 55
+      item: file number not read
+      note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
+      verification: verified_ocr
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 0000 Kirksville, Missouri (Case missing)
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-radcat-520623-kirksville
+      note: NICAP RADCAT entry with the radar details; it cites Hynek-CUFOS files, not the Blue Book file.
+      verification: secondary_only
   note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+category: aerial
 observed:
   start:
-    as_written: 23 (under the heading for June 1952)
-    value: '1952-06-23'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 46, June 1952 list, entry 8
-    verification: verified_ocr
+    as_written: 7:30 or 7:35 p.m. (zone not stated)
+    status: conflicting
+    precision: approx_minute
+    candidates:
+      - as_written: 7:30 p.m.
+        value: 1952-06-23T19:30
+        origin: secondary
+        ref: doc-nicap-radcat-520623-kirksville
+        verification: secondary_only
+      - as_written: 7:35 p.m.
+        value: 1952-06-23T19:35
+        origin: secondary
+        ref: doc-nicap-radcat-520623-kirksville
+        verification: secondary_only
+    note: The date is from the Blue Book listing (PDF p. 46); the two clock times are from the NICAP entry only.
+  duration:
+    status: not_stated
+    note: No source read gives how long the target was tracked.
 location:
   as_written: Kirksville, Missouri
   status: known
@@ -35,12 +47,34 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 8).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: seven ADC people
+    value: 7
+    status: known
+    origin: secondary
+    ref: doc-nicap-radcat-520623-kirksville
+    verification: secondary_only
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 June 1952 at Kirksville, Missouri. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - military
+  people:
+    - ref: person:a-n-robinson-jr-usaf
+      role: witness
+      origin: secondary
+      source: doc-nicap-radcat-520623-kirksville
+      verification: secondary_only
+    - ref: person:ray-h-foote-usaf
+      role: witness
+      origin: secondary
+      source: doc-nicap-radcat-520623-kirksville
+      verification: secondary_only
+    - ref: group:kirksville-radar-staff-1952-06-23
+      role: witness
+      origin: secondary
+      source: doc-nicap-radcat-520623-kirksville
+      verification: secondary_only
+summary: Blue Book's case listing has a case dated 23 June 1952 at Kirksville, Missouri, evaluated Unidentified, with the
+  case file marked missing. A later NICAP directory entry, citing Hynek-CUFOS files, describes seven Air Defense Command staff
+  tracking one fast target on radar at about 7:30 or 7:35 p.m.; nobody is said to have seen anything. The Air Force evaluation
+  is kept as a separate analysis.
 privacy:
   names_removed: false
 record_meta:
@@ -49,9 +83,27 @@ record_meta:
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
-- text: The listing marks this entry 'CASE MISSING'.
-  as_written: CASE MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 8
-  verification: verified_ocr
+  - text: The listing marks this entry 'CASE MISSING'.
+    as_written: CASE MISSING
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 8
+    verification: verified_ocr
+  - text: 'Seven ADC people tracked one target (marked "one (two?)"): about B-29 size (B-50 or B-36 also given), about 3,600
+      mph (4,300 also given), heading 357 degrees, path 120-125 miles, then disappeared from the scope.'
+    origin: secondary
+    ref: doc-nicap-radcat-520623-kirksville
+    verification: secondary_only
+  - text: Blue Book's own listing says CASE MISSING; the NICAP entry cites Hynek-CUFOS files instead. A note by Dan Wilson
+      on the NICAP page says the Blue Book files do not mention radar.
+    origin: secondary
+    ref: doc-nicap-radcat-520623-kirksville
+    verification: secondary_only
+sensors:
+  - kind: radar
+    status: known
+    detail: 'Per the NICAP entry: one target (query: two), clear sharp return, first at 80-85 miles NNW, about 3,600 mph (up
+      to 4,300), heading 357 degrees, path 120-125 miles, then gone from the scope. No visual sighting is given.'
+    refs:
+      - ref: doc-nicap-radcat-520623-kirksville
+        verification: secondary_only
