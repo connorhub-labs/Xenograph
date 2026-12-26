@@ -9,14 +9,14 @@ Reports say what was reported. The card's balloon suggestion and the interrogato
 <!-- xenograph:counts evt-westfield-massachusetts-1962-05-26 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 1 | 1 Project Blue Book, 0 from other documents |
+| Reports | 2 | 2 Project Blue Book, 0 from other documents |
 | Documents | 6 | 2 verified_ocr, 1 verified, 1 located, 1 secondary_only, 1 known_unlocated |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
-| Open questions | 6 |  |
+| Conflicts | 5 | 5 open |
+| Open questions | 7 |  |
 | Timeline entries | 5 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -24,12 +24,13 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope and time
 
-The file gives the time as 0345Z on 27 May 1962, which is 11:45 p.m. Eastern daylight time on 26 May (computed; `bluebook-1962-05-26-westfield-massachusetts`). The date used here is the local one. The teletype's own date and the interview date were not read (`oq-westfield-teletype-date`). This is a different case from the index-only Westfield entries of 26 March 1962 and 6 September 1964, which are not linked.
+The file gives the time as 0345Z on 27 May 1962, which is 11:45 p.m. Eastern daylight time on 26 May (computed; `bluebook-1962-05-26-westfield-massachusetts`). The date used here is the local one. The teletype's own date and the interview date were not read (`oq-westfield-teletype-date`). The case listing also has an index-only Westfield, Massachusetts line dated 26 March 1962 (`bluebook-1962-03-26-westfield-massachusetts`, PDF p. 59 entry 20 of `doc-usaf-bb-case-listing-1959-1965`, evaluation unidentified). It is linked here because no separate 1962 Westfield file was found in the archive.org series, but whether it is a misdated or second line of this case is not established (`cf-westfield-month`, `oq-westfield-march-line`). The index-only Westfield entry of 6 September 1964 is not linked.
 
 ## 2. Report
 
 | Report | When | Who | What |
 |---|---|---|---|
+| `bluebook-1962-03-26-westfield-massachusetts` | 26 March 1962 (listing date; no time) | an observer category only, unnamed | index line only: no description, file number not read |
 | `bluebook-1962-05-26-westfield-massachusetts` | about 11:45 p.m. EDT, 26 May 1962 (0345Z 27 May) | seven young people in a car, four interviewed (ages 19, 18, 15, 16), unnamed | one bright red, slightly oval object, about half-dollar size at arm's length, lighter yellowish-white centre; sparks in one account; descended slowly from 30-45 degrees to about 10 degrees toward the south-south-west and went behind trees; car driven about two miles, turned back, object kept in view; 3-10 minutes in all |
 
 ## 3. Documents
@@ -56,9 +57,11 @@ No proponent or skeptic analysis from outside the Air Force was found.
 - `cf-westfield-local-time`: 11:45 p.m. EDT computed from 0345Z (file) and about 11:45 p.m. (list snippet). The two agree on the clock time; the record is kept open because the snippet is unverified.
 - `cf-westfield-motion`: descended slowly behind trees (teletype) versus fell and then reappeared near where it began after a few minutes (one student's questionnaire).
 - `cf-westfield-explanation`: card suggests a hot-air balloon versus the interrogator's "no logical explanation".
+- `cf-westfield-month`: 26 March 1962 (the case listing's March section, PDF p. 59 entry 20; index line only) versus 26 May 1962 (file 7930 and the May listing, PDF p. 63 entry 15). Nothing is picked. A day-by-day chronology of 1962 cases is reported second-hand to give "March [May?]", but that page was not read and is not cited.
 
 ## 6. Open questions
 
+- `oq-westfield-march-line`: whether the March line belongs to this case or to a separate case with its own file; its file number was not read.
 - `oq-westfield-teletype-date`: dates of the teletype and the interview.
 - `oq-westfield-tv-documentary`: which documentary was shown, and whether the witnesses saw it.
 - `oq-westfield-questionnaires`: full content of the four AF Form 164 questionnaires.
@@ -68,4 +71,4 @@ No proponent or skeptic analysis from outside the Air Force was found.
 
 ## 7. What was searched
 
-Web searches and the Blue Book scan. Not reached: newspaper archives (Westfield, Springfield, Holyoke and Hartford papers, 27-29 May 1962), the APRO Bulletin, NICAP's UFO Investigator (a possible August 1964 mention is unverified), and skeptic literature. A hobbyist web copy of the file with a machine-written summary was not used as a source.
+Web searches and the Blue Book scan. For the March line: the archive.org project-blue-book collection has no Westfield item under March or April 1962; the page image of the NARA index entry (p. 266) and the NARA case-file zips (NAID 597821) were not searched. Not reached: newspaper archives (Westfield, Springfield, Holyoke and Hartford papers, 27-29 May 1962), the APRO Bulletin, NICAP's UFO Investigator (a possible August 1964 mention is unverified), and skeptic literature. A hobbyist web copy of the file with a machine-written summary was not used as a source.
