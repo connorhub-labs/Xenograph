@@ -14,13 +14,14 @@
 <tr class="yr-row"{% if anchor_years and lbl.isdigit() and lbl not in st.seen %}{% set _ = st.seen.append(lbl) %} id="y-{{ lbl }}"{% endif %}><th scope="rowgroup" colspan="{{ cols|length }}">{{ lbl }}</th></tr>
 {% endif %}
 <tr>{% for c in cols %}
+{# data-label: the column heading, shown beside the value when a narrow screen draws each row as a card #}
 {% if c == "date" %}<td class="when">{{ row.date }}</td>
 {% elif c == "place" %}<th scope="row"><a href="{{ row.url }}">{{ row.place|clip(80) }}</a></th>
-{% elif c == "src" %}<td>{{ row.src }}</td>
-{% elif c == "verdict" %}<td>{% if row.verdict %}{{ verdict(row.verdict, "badge badge-verdict badge-sm") }}{% elif row.notcase %}<span class="badge badge-muted badge-sm">Not a case</span>{% endif %}</td>
-{% elif c == "file" %}<td class="num">{{ row.file }}</td>
-{% elif c == "roll" %}<td class="num">{{ row.roll }}</td>
-{% elif c == "case" %}<td>{% if row.case %}<a href="{{ py.rec_url(row.case) }}">{{ py.short_title(row.case, 40) }}</a>{% endif %}</td>
+{% elif c == "src" %}<td data-label="{{ head[c] }}">{{ row.src }}</td>
+{% elif c == "verdict" %}<td data-label="{{ head[c] }}">{% if row.verdict %}{{ verdict(row.verdict, "badge badge-verdict badge-sm") }}{% elif row.notcase %}<span class="badge badge-muted badge-sm">Not a case</span>{% endif %}</td>
+{% elif c == "file" %}<td class="num" data-label="{{ head[c] }}">{{ row.file }}</td>
+{% elif c == "roll" %}<td class="num" data-label="{{ head[c] }}">{{ row.roll }}</td>
+{% elif c == "case" %}<td data-label="{{ head[c] }}">{% if row.case %}<a href="{{ py.rec_url(row.case) }}">{{ py.short_title(row.case, 40) }}</a>{% endif %}</td>
 {% endif %}
 {% endfor %}</tr>
 {% endfor %}
@@ -38,7 +39,7 @@
 
 {# Stat boxes: items are {label, value, small}. cls: "stats" or "stats stats-sm". #}
 {% macro stats(items, cls) -%}
-<dl class="{{ cls }}">{% for it in items %}<div><dt>{{ it.label }}</dt><dd>{{ it.value }}{% if it.small is not none %} <small>({{ it.small }})</small>{% endif %}</dd></div>{% endfor %}</dl>
+<dl class="{{ cls }}">{% for it in items %}<div><dt>{{ it.label }}</dt> <dd>{{ it.value }}{% if it.small is not none %} <small>({{ it.small }})</small>{% endif %}</dd></div> {% endfor %}</dl>
 {%- endmacro %}
 
 {# Previous / next year links; prefix is "/years" or "/blue-book". #}

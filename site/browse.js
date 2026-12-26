@@ -18,15 +18,17 @@
     return '<span class="badge badge-verdict badge-sm">' + inner + "</span>";
   }
 
-  function cell(col, r, F) {
+  /* L: column id -> heading, written as data-label so a narrow screen can draw each row as a card */
+  function cell(col, r, F, L) {
+    var lab = ' data-label="' + esc(L[col] || "") + '"';
     switch (col) {
       case "date": return '<td class="when">' + esc(r[F.date]) + "</td>";
       case "place": return '<th scope="row"><a href="' + esc(r[F.url]) + '">' + esc(r[F.place]) + "</a></th>";
-      case "src": return "<td>" + esc(r[F.srcName]) + "</td>";
-      case "verdict": return "<td>" + verdictHtml(r[F.verdict], r[F.notcase]) + "</td>";
-      case "file": return '<td class="num">' + esc(r[F.file]) + "</td>";
-      case "roll": return '<td class="num">' + esc(r[F.roll]) + "</td>";
-      case "case": return "<td>" + (r[F.case_url] ? '<a href="' + esc(r[F.case_url]) + '">' + esc(r[F.case_title]) + "</a>" : "") + "</td>";
+      case "src": return "<td" + lab + ">" + esc(r[F.srcName]) + "</td>";
+      case "verdict": return "<td" + lab + ">" + verdictHtml(r[F.verdict], r[F.notcase]) + "</td>";
+      case "file": return '<td class="num"' + lab + ">" + esc(r[F.file]) + "</td>";
+      case "roll": return '<td class="num"' + lab + ">" + esc(r[F.roll]) + "</td>";
+      case "case": return "<td" + lab + ">" + (r[F.case_url] ? '<a href="' + esc(r[F.case_url]) + '">' + esc(r[F.case_title]) + "</a>" : "") + "</td>";
     }
     return "<td></td>";
   }
@@ -69,6 +71,8 @@
     if (!table) return;
     var tbody = table.tBodies[0];
     var cols = Array.prototype.map.call(table.tHead.rows[0].cells, function (th) { return th.getAttribute("data-col"); });
+    var L = {};
+    Array.prototype.forEach.call(table.tHead.rows[0].cells, function (th) { L[th.getAttribute("data-col")] = th.textContent.trim(); });
     var F = {};
     d.fields.forEach(function (f, i) { F[f] = i; });
     F.srcName = d.fields.length;
@@ -108,7 +112,7 @@
       if (st.page >= n) st.page = n - 1;
       var part = rows.slice(st.page * PER, st.page * PER + PER);
       tbody.innerHTML = part.map(function (r) {
-        return "<tr>" + cols.map(function (c) { return cell(c, r, F); }).join("") + "</tr>";
+        return "<tr>" + cols.map(function (c) { return cell(c, r, F, L); }).join("") + "</tr>";
       }).join("") || '<tr><td colspan="' + cols.length + '" class="muted">No rows match.</td></tr>';
       count.textContent = rows.length === all.length
         ? all.length.toLocaleString("en") + " rows"

@@ -299,8 +299,11 @@ def safe_id(rid):
 
 def first_sentence(s, n=160):
     s = " ".join(str(s or "").split())
-    m = re.match(r"^(.+?[.;])(\s|$)", s)
-    out = m.group(1) if m and len(m.group(1)) <= n else s
+    # the first sentence, not cut at an abbreviation ('a U.S. Air Force base', 'Lt. Col.'); a semicolon ends it too
+    first = (split_sentences(s) or [""])[0]
+    m = re.match(r"^(.+?;)(\s|$)", first)
+    first = m.group(1) if m else first
+    out = first if first and len(first) <= n else s
     if len(out) > n:
         return clip(out, n)
     if out != s and out.count('"') % 2:      # the sentence ended inside a quotation: close it
@@ -1844,6 +1847,13 @@ class Site(BR.BrowsePages):
                   template="pages/about.html", page_ctx=dict(lead=lead),
                   ld={"@context": "https://schema.org", "@type": "AboutPage", "name": "Method", "description": lead,
                       "url": self.base + "/about/"})
+        # "About the archive": what the repository itself says about the archive, its corrections and licences.
+        # Not in the menu yet (site_config.yaml nav); who runs it and a contact line are not stated in the repository.
+        lead = "What the archive is, how its records are made and corrected, and the licences it uses."
+        self.page("/about/archive/", "About the archive", lead, "", crumbs=[("Home", "/"), ("About the archive", None)],
+                  sidebar=self.ai_box(), template="pages/about_archive.html", page_ctx=dict(lead=lead),
+                  ld={"@context": "https://schema.org", "@type": "AboutPage", "name": "About the archive",
+                      "description": lead, "url": self.base + "/about/archive/"})
 
     def build_data_page(self):
         lead = ("Everything on this site is generated from YAML records. Use the records, the JSON files or the tables; "
@@ -1878,6 +1888,28 @@ class Site(BR.BrowsePages):
                   template="pages/search.html", page_ctx=page_ctx,
                   ld={"@context": "https://schema.org", "@type": "SearchResultsPage", "name": "Search",
                       "url": self.base + "/search/"})
+        self.write("/assets/search-words.json", json.dumps({"words": " ".join(self.search_words())},
+                                                            ensure_ascii=False, separators=(",", ":")) + "\n")
+
+    def search_words(self):
+        """Words for the search page's 'Did you mean' (site/search.js): every word of four or more letters in the
+        titles and places of compiled cases, short entries, topics, claims and collections, most frequent first.
+        Small on purpose: a list of words, not an index."""
+        cnt = Counter()
+        texts = []
+        for rid, (t, r) in self.by_id.items():
+            if t == "event":
+                texts += [r.get("title"), r.get("region")]
+            elif t in ("topic", "claim", "collection"):
+                texts.append(r.get("title"))
+            elif t == "person" and r.get("public") is True and not r.get("minor"):
+                texts.append(r.get("display"))
+        for s in texts:
+            for w in re.findall(r"[a-zà-ɏ][a-zà-ɏ'-]{3,}", str(s or "").lower()):
+                w = w.strip("'-")
+                if len(w) >= 4:
+                    cnt[w] += 1
+        return [w for w, _n in sorted(cnt.items(), key=lambda x: (-x[1], x[0]))]
 
     # ------------------------------------------------------------------ sections shared by events and collections
     @staticmethod

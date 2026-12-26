@@ -28,6 +28,76 @@
     }
     return idsPromise;
   }
+  /* "Did you mean": a small list of the words in case, topic, claim and collection titles and places
+     (/assets/search-words.json, most frequent first, written by build_site.py), loaded only when a search runs.
+     A query word that is not in the list (nor the start of a word in it) is matched against it by edit distance. */
+  var wordsPromise = null;
+  function words() {
+    if (!wordsPromise) {
+      wordsPromise = fetch("/assets/search-words.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) {
+          var list = (d.words || "").split(" "), set = {};
+          list.forEach(function (w) { set[w] = 1; });
+          return { list: list, set: set };
+        }).catch(function () { wordsPromise = null; return { list: [], set: {} }; });
+    }
+    return wordsPromise;
+  }
+  /* optimal string alignment distance, giving up above max */
+  function editDistance(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var prev2 = null, prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i]; var best = i;
+      for (j = 1; j <= b.length; j++) {
+        var cost = a[i - 1] === b[j - 1] ? 0 : 1;
+        var v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+        if (prev2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1);
+        cur[j] = v; if (v < best) best = v;
+      }
+      if (best > max) return max + 1;
+      prev2 = prev; prev = cur;
+    }
+    return prev[b.length];
+  }
+  function suggestion(q) {
+    var toks = norm(q).toLowerCase().split(/\s+/).filter(Boolean);
+    if (!toks.length || ID_LIKE.test(norm(q)) && /\d/.test(q)) return Promise.resolve(null);
+    return words().then(function (W) {
+      if (!W.list.length) return null;
+      var changed = false;
+      var out = toks.map(function (t) {
+        var w = t.replace(/[^a-zÀ-ɏ'-]/g, "");
+        if (w.length < 4 || W.set[w]) return t;
+        for (var k = 0; k < W.list.length; k++) { if (W.list[k].indexOf(w) === 0) return t; }   /* 'saucer' of 'saucers' */
+        var max = w.length >= 7 ? 2 : 1, best = null, bestD = max + 1;
+        for (var i = 0; i < W.list.length && bestD > 0; i++) {
+          var c = W.list[i];
+          if (Math.abs(c.length - w.length) > max) continue;
+          var d = editDistance(w, c, max);
+          if (d < bestD) { bestD = d; best = c; }       /* the list is most frequent first: ties keep the commoner */
+        }
+        if (best) { changed = true; return best; }
+        return t;
+      });
+      return changed ? out.join(" ") : null;
+    });
+  }
+  function dymNode(s, cls) {
+    var p = el(cls === "li" ? "li" : "p", cls === "li" ? "pop-note dym" : "dym");
+    p.appendChild(doc.createTextNode("Did you mean "));
+    var a = el("a", null, s); a.href = "/search/?q=" + encodeURIComponent(s);
+    p.appendChild(a); p.appendChild(doc.createTextNode("?"));
+    return p;
+  }
+  /* among the first results, whole cases, topics, claims and collections come before their parts (rank kept otherwise) */
+  function hubsFirst(data, within) {
+    var head = data.slice(0, within), tail = data.slice(within);
+    head = head.map(function (d, i) { return [HUB[d.meta.type] ? 0 : 1, i, d]; })
+      .sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
+    return head.concat(tail);
+  }
   function norm(q) { return (q || "").trim(); }
   /* exact id, also with ':' written as '-' (record page folders) and any case */
   function exactId(map, q) {
@@ -115,16 +185,17 @@
         var map = r[0], pf = r[1];
         var hit = exactId(map, q), pre = prefixIds(map, q, 5);
         var p = pf ? pf.search(q).catch(function () { return null; }) : Promise.resolve(null);
-        return p.then(function (res) {
+        return Promise.all([p, hit ? null : suggestion(q)]).then(function (rs) {
+          var res = rs[0], dym = rs[1];
           var top = res ? Promise.all(res.results.slice(0, 14).map(function (x) { return x.data(); })) : Promise.resolve([]);
           return top.then(function (data) {
             if (my !== seq) return;
             /* among the best matches, hub pages (events, topics, claims...) come first, then the rest in rank order */
-            data = data.map(function (d, i) { return [HUB[d.meta.type] ? 0 : 1, i, d]; })
-              .sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).slice(0, 6).map(function (x) { return x[2]; });
+            data = hubsFirst(data, 14).slice(0, 6);
             pop.textContent = "";
             var ul = el("ul", "pop-list");
             ul.setAttribute("aria-label", "Search suggestions");
+            if (dym) ul.appendChild(dymNode(dym, "li"));
             if (hit) ul.appendChild(idItem(map, hit, "Go to"));
             pre.forEach(function (k) { if (k !== hit) ul.appendChild(idItem(map, k)); });
             data.forEach(function (d) { ul.appendChild(fromData(d)); });
@@ -223,7 +294,7 @@
       });
     }
     function showMore() {
-      var my = state.seq, r = readFilters(), batch = [], need = 20;
+      var my = state.seq, r = readFilters(), batch = [], need = 20, first = state.shown === 0;
       var take = function () {
         if (my !== state.seq) return;
         var slice = state.list.slice(state.shown, state.shown + 30);
@@ -236,17 +307,32 @@
             batch.push(d);
           });
           if (batch.length < need && state.shown < state.list.length) return take();
+          if (first && !filters.elements.sort.value) batch = hubsFirst(batch, 10);
           batch.forEach(function (d) { results.appendChild(fromData(d)); });
           more.hidden = state.shown >= state.list.length;
-          if (!results.children.length) status.textContent = "No results in that year range.";
+          if (!results.children.length) {
+            status.textContent = (r.from || r.to) ? "Nothing found in that year range. Widen the years or clear the filters." :
+              "Nothing found.";
+          }
         });
       };
       take();
+    }
+    var dymBox = doc.querySelector("[data-search-dym]");
+    function showSuggestion(q, my) {
+      if (!dymBox) return;
+      dymBox.textContent = ""; dymBox.hidden = true;
+      if (!q) return;
+      suggestion(q).then(function (s) {
+        if (my !== state.seq || !s) return;
+        dymBox.appendChild(dymNode(s)); dymBox.hidden = false;
+      });
     }
     var run = debounce(function () {
       var q = norm(input.value), r = readFilters(), my = ++state.seq;
       syncUrl(q, r);
       results.textContent = ""; more.hidden = true;
+      if (dymBox) { dymBox.textContent = ""; dymBox.hidden = true; }
       var nf = Object.keys(r.filters).length;
       var hasFilter = nf > 0;
       if (filterN) filterN.textContent = nf ? "(" + nf + " on)" : "";
@@ -263,10 +349,20 @@
           state.list = res.results; state.shown = 0;
           countLabels(res.filters);
           var n = res.results.length;
-          status.textContent = n + " result" + (n === 1 ? "" : "s") + (q ? " for “" + q + "”" : "") +
-            ((r.from || r.to) ? " (year range applied as results load)" : "");
+          if (!hit) showSuggestion(q, my);
           if (hit) results.appendChild(idItem(map, hit, "Go to"));
           prefixIds(map, q, 5).forEach(function (k) { if (k !== hit) results.appendChild(idItem(map, k)); });
+          if (!n) {
+            status.textContent = "";
+            status.appendChild(doc.createTextNode("Nothing found" + (q ? " for “" + q + "”" : "") +
+              (hasFilter ? " with these filters. Clear a filter, " : ". Try another spelling or fewer words, ") + "or "));
+            var b = el("a", null, "browse the cases"); b.href = "/events/";
+            status.appendChild(b); status.appendChild(doc.createTextNode("."));
+            more.hidden = true;
+            return;
+          }
+          status.textContent = n + " result" + (n === 1 ? "" : "s") + (q ? " for “" + q + "”" : "") +
+            ((r.from || r.to) ? " (year range applied as results load)" : "");
           showMore();
         });
       }).catch(function () {
