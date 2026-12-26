@@ -152,6 +152,8 @@ None yet. The archive's Spanish records so far come from other collections: U.S.
 
 ## 3. Reading method
 
+The papers read so far (188 reports, 179 analyses, 73 files) are listed as members; no complete copy was found of file 770213 (Gallarta) or of pages 52-148 of file 791111 (Manises), which stay marked as not read, and no event has been compiled yet. Document records list `pages_read`: the pages the reports and analyses cite. The narrative gives the counts by year and the identifications the papers themselves record.
+
 Files are read on the page images, in batches of about 50 PDF pages; the PDF's OCR text layer is a guide only, since it fails on stamps, handwriting and teletype. PDF page 1 of every file is the library's cover sheet, so the scans start at PDF page 2, and the order of pages inside a file is not always the order of the papers (in file 681104 it runs backwards). One light report is made per distinct sighting; the MOA summary, the original reports and the transcripts about the same sighting make one report citing all their PDF pages. Report IDs are `spain-<ISO date>-<place>-e<file key>-p<first PDF page>` (a letter is added when two sightings start on the same page), so batches never clash. Names of private people are never copied; minors are never named. The MOA summaries, regional commanders' conclusions, press notes and other official remarks become attributed analyses (`ana-spain-...`). Files of more than 75 pages have part records (`doc-ea-exp-<key>-pNNN`), and a batch marks only the document records of what it read. The source datasheet `spain` summarises the method.
 
 ## 4. Source mix
