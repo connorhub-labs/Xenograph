@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The core is the two patrol sightings of 3 November 1957, the press stories of 4-6 November, and the Air Force inquiry of 6-13 November. Later retellings (NICAP 1964; Magonia-derived catalogue entries) are members because they restate the event. The Stokes stalled-car report of 4 November is a different witness and place, compiled as `evt-white-sands-stokes-1957-11`; it is related only because its ATIC message sits in the same folder.
+The core is the two patrol sightings of 3 November 1957, the press stories of 4-6 November, and the Air Force inquiry of 6-13 November. Later retellings (NICAP 1964; Magonia-derived catalogue entries) are members because they restate the event. The Stokes stalled-car report of 4 November is a different witness and place, compiled as `evt-new-mexico-1957-11-04`; it is related only because its ATIC message sits in the same folder.
 
 ## 2. Reports
 
