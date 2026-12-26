@@ -1,0 +1,39 @@
+{# "About the archive": only what the repository itself states (README, AGENTS.md, CONTRIBUTING.md, DESIGN.md,
+   LICENSE, DATA_LICENSE). Who runs the archive and how to contact it are not stated there, so they are not here. #}
+{% extends "base.html" %}
+{% block body %}
+<p class="eyebrow">About</p><h1{% if hub %} data-pagefind-weight="10"{% endif %}>About the archive</h1><p class="lead">{{ lead }}</p>
+<section class="block" id="what" aria-labelledby="what-h"><h2 id="what-h">What it is</h2>
+<p>The Xenograph is an open archive of UFO and UAP records, the links between them, and the explanations people have given for them. It is built so that people and AI systems can search and study the record without conclusions built into the data.</p>
+<p>This website is a view generated from a public repository of records. It is rebuilt every time the repository changes. Where a page and a record differ, the record is right.</p>
+</section>
+<section class="block" id="how" aria-labelledby="how-h"><h2 id="how-h">How records are made</h2>
+<ul class="plain-list">
+<li>Each kind of thing is kept apart: what was reported, what each person or office concluded, what else was present at the time, and the documents all of these rest on. <a href="/about/">How the archive works</a> explains each kind.</li>
+<li>Every document says how far it has been read, from read in full to still sought.</li>
+<li>Explanations are attributed to whoever gave them, with their method and evidence. Explanations that point in different ways are shown side by side; none is presented as the answer.</li>
+<li>Private witnesses appear only by role. Real names appear only for officials acting in their role and for people publicly tied to a case, and no minor is ever named.</li>
+<li>Every change is proposed as a pull request in the repository and has to pass the archive's automatic checks before it is accepted.</li>
+</ul></section>
+<section class="block" id="corrections" aria-labelledby="corrections-h"><h2 id="corrections-h">Corrections</h2>
+<ul class="plain-list">
+<li>A correction is made as a change to the record, proposed in the repository; <a href="{{ py.gh_blob('CONTRIBUTING.md') }}">the contributing guide</a> says how.</li>
+<li>A record keeps its ID for good: a correction changes the record, never the ID, so citations keep working.</li>
+<li>Someone who disagrees with an explanation adds a new one that answers it; nobody edits another person's explanation.</li>
+<li>Requests to remove personal details go to the repository as an issue marked <q>privacy</q>. The personal details are removed, and the removal is noted without repeating them.</li>
+<li>Each public version of the archive is a numbered release; this site shows release {{ release }}.</li>
+</ul></section>
+<section class="block" id="licences" aria-labelledby="licences-h"><h2 id="licences-h">Licences</h2>
+<dl class="kv">
+<div><dt>The archive's own data</dt> <dd>Creative Commons Attribution 4.0 (<a href="{{ site.urls.data_license }}">CC BY 4.0</a>). Credit <q>Xenograph contributors</q>, with the record ID and the release.</dd></div>
+<div><dt>The code</dt> <dd>Apache License 2.0 (<a href="{{ py.gh_blob('LICENSE') }}">LICENSE</a>).</dd></div>
+<div><dt>Source material</dt> <dd>Keeps its own licence, recorded for each document. Scans, photographs and full texts are not stored in the archive; it holds pointers to them, measurements and short quotations.</dd></div>
+<div><dt>Pictures</dt> <dd>Copies are shown only of public-domain and openly licensed pictures; every other picture is a credited link to where it is held.</dd></div>
+</dl></section>
+<section class="block" id="read-more" aria-labelledby="read-more-h"><h2 id="read-more-h">Read more</h2>
+<ul class="plain-list">
+<li><a href="{{ py.gh_blob('DATA_LICENSE') }}">The data licence in full</a></li>
+<li><a href="{{ py.gh_blob('DESIGN.md') }}">Why the records are shaped this way</a></li>
+<li><a href="{{ py.gh_blob('SOURCING.md') }}">How sources are graded</a></li>
+</ul></section>
+{% endblock %}

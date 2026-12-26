@@ -4,7 +4,7 @@
 {% macro value(v, key=none, parent=none, self_id=none) -%}
 {%- if v is mapping -%}
 {%- if not v -%}<span class="muted">none</span>
-{%- else -%}<dl class="kv">{% for k, x in v.items() %}<div><dt>{{ py.humanize(k) }}</dt><dd>{{ value(x, k, v, self_id) }}</dd></div>{% endfor %}</dl>
+{%- else -%}<dl class="kv">{% for k, x in v.items() %}<div><dt>{{ py.humanize(k) }}</dt> <dd>{{ value(x, k, v, self_id) }}</dd></div> {% endfor %}</dl>
 {%- endif -%}
 {%- elif v is sequence and v is not string -%}
 {%- if not v -%}<span class="muted">none</span>
@@ -57,7 +57,7 @@
 
 {# A summary block: rows of (label, html). #}
 {% macro facts_dl(rows) -%}
-<dl class="facts">{% for k, v in rows %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+<dl class="facts">{% for k, v in rows %}<div><dt>{{ k }}</dt> <dd>{{ v }}</dd></div> {% endfor %}</dl>
 {%- endmacro %}
 
 {% macro muted(text) -%}

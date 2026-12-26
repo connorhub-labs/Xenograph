@@ -137,7 +137,7 @@ class BrowsePages:
         return self._col_reps.get(col_id, 0)
 
     # ------------------------------------------------------------------ table pieces
-    COL_HEAD = {"date": "Date", "place": "Place", "src": "Source", "verdict": "Official verdict",
+    COL_HEAD = {"date": "Date", "place": "Place", "src": "Source", "verdict": "What officials said",
                 "file": "File no.", "roll": "Roll", "case": "Full case"}
 
     def table_html(self, rows, cols, year_heads=False, head=None, sortable=False, anchor_years=False):
@@ -538,6 +538,9 @@ class BrowsePages:
                       {"label": "unidentified, Air Force count", "value": f"{o['unidentified']:,}", "small": None},
                       {"label": "full cases from this year", "value": f"{len(full):,}", "small": None}]
         note = []
+        if o["reported"] and s["cases"] > o["reported"]:
+            note.append(f"The Air Force's case listing has more entries for {y} than its yearly count, so the share "
+                        "is above 100%: the two do not count the same thing.")
         if s["notcase"]:
             note.append(f"The listing also has {plural(s['notcase'], 'line')} of “additional reported sightings "
                         "(not cases)”; they are in the table, marked “Not a case”, and not in the counts.")
@@ -549,7 +552,7 @@ class BrowsePages:
         crumbs = [("Home", "/"), ("Government files", "/government/"), ("Project Blue Book", "/blue-book/"), (str(y), None)]
         n_unid = sum(1 for r in rows if r["unid"])
         cols = ["date", "place", "verdict", "file", "roll", "case"]
-        head = {"verdict": "Air Force verdict"}
+        head = {"verdict": "What the Air Force said"}
 
         def render(k, n, tbl):
             title = f"Project Blue Book, {y}" + (f" (page {k})" if k > 1 else "")

@@ -26,7 +26,7 @@
 
 {# The "At a glance" side box's list. glance: [(label, value)] #}
 {% macro glance_box(glance) -%}
-<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2><dl class="glance">{% for k, v in glance %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl></section>
+<section class="side-box" aria-labelledby="glance-h"><h2 id="glance-h" class="side-h">At a glance</h2><dl class="glance">{% for k, v in glance %}<div><dt>{{ k }}</dt> <dd>{{ v }}</dd></div> {% endfor %}</dl></section>
 {%- endmacro %}
 
 {# --- section bodies of a collection page --- #}
@@ -56,7 +56,7 @@
 
 {# counts: [{badge (HTML), n}]; groups: [{head, title, n, lis (HTML)}] #}
 {% macro documents_body(n, counts, groups) -%}
-<p class="intro">{{ n }} documents recorded in the archive, grouped by release, each with how far it has been checked.</p>{% if n %}<dl class="avail-counts">{% for c in counts %}<div><dt>{{ c.badge|safe }}</dt><dd>{{ c.n }}</dd></div>{% endfor %}</dl>{% for g in groups %}<h3 class="src-h">{{ g.head }}{% if g.title %}{{ SEP }}{{ g.title }}{% endif %} ({{ g.n }})</h3><ul class="doc-list">{{ g.lis|safe }}</ul>{% endfor %}{% else %}<p class="muted">No documents recorded yet.</p>{% endif %}
+<p class="intro">{{ n }} documents recorded in the archive, grouped by release, each with how far it has been checked.</p>{% if n %}<dl class="avail-counts">{% for c in counts %}<div><dt>{{ c.badge|safe }}</dt> <dd>{{ c.n }}</dd></div> {% endfor %}</dl>{% for g in groups %}<h3 class="src-h">{{ g.head }}{% if g.title %}{{ SEP }}{{ g.title }}{% endif %} ({{ g.n }})</h3><ul class="doc-list">{{ g.lis|safe }}</ul>{% endfor %}{% else %}<p class="muted">No documents recorded yet.</p>{% endif %}
 {%- endmacro %}
 
 {# groups: either {years: true, label, n, bb, base, tiles: [{y, n}], nodate} or {years: false, label, n, lis (HTML)} #}

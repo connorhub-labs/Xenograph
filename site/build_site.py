@@ -89,6 +89,8 @@ OGI = _load_module("xenograph_og_image", os.path.join(HERE, "make_og_image.py"))
 PL = _load_module("xenograph_places", os.path.join(HERE, "places.py"))
 # Browse pages: years, countries and the Project Blue Book hub (mixed into Site; see site/browse.py).
 BR = _load_module("xenograph_browse", os.path.join(HERE, "browse.py"))
+# Narrative pages: opening notes to the end, Summary first, bracketed record citations as footnotes.
+NR = _load_module("xenograph_narrative", os.path.join(HERE, "narrative.py"))
 # Jinja2 setup (site/templating.py); the markup itself lives in site/templates/.
 TPL = _load_module("xenograph_templating", os.path.join(HERE, "templating.py"))
 Html = TPL.Html       # marks a string as HTML that is already safe (templates leave it unescaped)
@@ -297,13 +299,71 @@ def safe_id(rid):
 
 def first_sentence(s, n=160):
     s = " ".join(str(s or "").split())
-    m = re.match(r"^(.+?[.;])(\s|$)", s)
-    out = m.group(1) if m and len(m.group(1)) <= n else s
+    # the first sentence, not cut at an abbreviation ('a U.S. Air Force base', 'Lt. Col.'); a semicolon ends it too
+    first = (split_sentences(s) or [""])[0]
+    m = re.match(r"^(.+?;)(\s|$)", first)
+    first = m.group(1) if m else first
+    out = first if first and len(first) <= n else s
     if len(out) > n:
         return clip(out, n)
     if out != s and out.count('"') % 2:      # the sentence ended inside a quotation: close it
         out += '"'
     return out
+
+
+# ---- plain sentences for the "In short" box of a case page (Site.event_glance)
+# words before a full stop that do not end a sentence ('Lt. Walter Haut', 'U.S. Air Force', '8:30 p.m. on')
+_ABBREV = {"mr", "mrs", "ms", "dr", "st", "mt", "ft", "lt", "col", "gen", "capt", "cpt", "maj", "sgt", "cpl", "pvt",
+           "sr", "jr", "rev", "prof", "no", "nos", "vol", "pp", "p", "fig", "approx", "ca", "c", "vs", "etc", "e.g",
+           "i.e", "a.m", "p.m", "u.s", "u.k", "u.n", "u.s.a", "u.s.s.r", "jan", "feb", "mar", "apr", "jun", "jul", "aug",
+           "sep", "sept", "oct", "nov", "dec", "adm", "cmdr", "cdr", "gov", "sen", "rep", "hon", "lieut", "brig", "inc",
+           "co", "corp", "ltd", "dept", "est", "al", "ave", "rd", "sq", "mi", "km", "ibid", "cf", "op", "id"}
+# a closing quotation mark or bracket stays with its sentence (so quoted source wording keeps both marks)
+_SENT_END = re.compile(r'(?:(?<=[.!?])|(?<=[.!?]["”’)\]]))\s+(?=["“‘(]?[A-Z0-9])')
+# record codes and file names, which never belong in reader prose
+REC_CODE = re.compile(r"`[^`]*`|\b(?:doc|rpt|ana|evt|ctx|lnk|col|clm|top|pic|cf|oq|src|bluebook)-[a-z0-9][a-z0-9._-]*\b|"
+                      r"\b(?:person|witness|group|anon):[\w.-]+|\b[\w./-]+\.(?:md|ya?ml|json|pdf)\b", re.I)
+# sentences about the archive's own sourcing rather than about the event ('The record rests on the Blue Book file',
+# 'Sources are thin: ...', 'No press account was found.')
+ARCHIVE_TALK = re.compile(r"\b(?:the|this) (?:record|archive|entry)\b(?! card)|\bthe archive\b|\brecords? of this\b|\bsources? (?:are|is|were|"
+                          r"was) (?:thin|few|limited|sparse)|\b(?:no|neither|nor|none)\b[^.;]*\b(?:was|were|has been|have "
+                          r"been|is|are) (?:yet )?(?:found|located|read|consulted|checked)\b|\bnot (?:yet )?(?:read|"
+                          r"located|found|consulted|opened)\b|\b(?:rests|rest|relies|rely) (?:only |mainly |entirely )?on\b|"
+                          r"\bphase \d", re.I)
+
+
+def split_sentences(s):
+    """Sentences of a paragraph, keeping abbreviations ('Lt.', 'U.S.', 'p.m.') and initials ('J. Allen Hynek')
+    inside their sentence."""
+    s = " ".join(str(s or "").split())
+    if not s:
+        return []
+    parts = _SENT_END.split(s)
+    out = []
+    for p in parts:
+        if out:
+            prev = out[-1].rstrip('"”’)]')
+            word = re.split(r"[\s(]", prev)[-1].rstrip(".").lower() if prev.endswith(".") else ""
+            if word and (word in _ABBREV or re.fullmatch(r"[a-z]", word) or re.fullmatch(r"(?:[a-z]\.)+[a-z]", word)):
+                out[-1] += " " + p
+                continue
+        out.append(p)
+    return out
+
+
+def plain_sentences(s, limit=420, skip_archive_talk=True):
+    """Whole sentences of `s`, in order, up to about `limit` characters (always at least the first usable one):
+    sentences holding record codes or file names, and sentences about the archive's own sourcing, are left out.
+    Never cuts inside a sentence; '' when nothing usable is left."""
+    out, n = [], 0
+    for sent in split_sentences(s):
+        if REC_CODE.search(sent) or (skip_archive_talk and ARCHIVE_TALK.search(sent)):
+            continue
+        if out and n + len(sent) + 1 > limit:
+            break
+        out.append(sent)
+        n += len(sent) + 1
+    return " ".join(out)
 
 
 def clip(s, n):
@@ -791,19 +851,163 @@ class Site(BR.BrowsePages):
             items.append({"text": f"{lbl}: {n}" if isinstance(n, int) else lbl, "note": clip(w.get("note") or "", 300)})
         return self.macro("event", "witnesses", items)
 
+    def official_statements(self, ev):
+        """What officials said about an event: its official evaluations (verdict_of), one row per office and wording,
+        in time order (undated ones last), each with its date when the record gives one and a link to its card, so
+        the first statement never reads as the final one. [{date, who, what, href}]"""
+        rows, seen = [], set()
+        ana = [a for a in (ev.get("members") or {}).get("analyses") or [] if a in self.by_id]
+        ana.sort(key=lambda a: (not _date_parts(self.by_id[a][1].get("date")), self.date_key(self.by_id[a][1].get("date")), a))
+        for a in ana:
+            st = self.official_statement(self.by_id[a][1])
+            if not st:
+                continue
+            who, what, quoted = st
+            if (who, what) in seen:
+                continue
+            seen.add((who, what))
+            rows.append({"date": human_date(self.by_id[a][1].get("date")), "who": who, "what": what, "quoted": quoted,
+                         "href": f"#{a}"})
+        return rows
+
+    def official_statement(self, a):
+        """(speaker, statement, quoted) when an analysis is a statement made for an official body, else None:
+        an official evaluation (verdict_of: the office's own wording, quoted); an official body's own analysis; or an
+        analysis by a person acting for an official body (acting_for). Witness
+        accounts by officials are not statements of the office. The statement is the evaluation wording when there
+        is one, else the analysis title without its 'Who, year:' lead-in (the archive's summary, not a quotation)."""
+        v = self.verdict_of(a)
+        if v:
+            who, _, what = v.partition(": ")
+            return who, what, True
+        if a.get("kind") in ("witness_account_review", "data_quality"):
+            return None
+        au = a.get("author") if isinstance(a.get("author"), dict) else {}
+        af = a.get("acting_for") if isinstance(a.get("acting_for"), dict) else {}
+        body = None
+        if au.get("type") == "organization" and OFFICIAL_ORG.search(au.get("name") or ""):
+            body = au["name"]
+            who = verdict_label(body, "x").partition(": ")[0]
+        else:
+            # acting_for only: a person's recorded agency covers a whole career (a consultant's later books are not
+            # the office's statements)
+            if af.get("type") == "organization" and OFFICIAL_ORG.search(af.get("name") or ""):
+                body = af["name"]
+            if not body:
+                return None
+            name = self.glance_who(a)
+            who = f"{name}, {verdict_label(body, 'x').partition(': ')[0]}" if name != "an author not named here" \
+                else verdict_label(body, "x").partition(": ")[0]
+        if a.get("evaluation_as_written"):
+            ev_ = verdict_label("", a["evaluation_as_written"]).partition(": ")[2]
+            return who, ev_, True
+        t = " ".join(str(a.get("title") or "").split())
+        head, sep, rest = t.partition(": ")
+        if sep and len(head) <= 70 and rest:
+            t = rest
+        t = t[:1].upper() + t[1:]
+        return (who, clip(t, 140), False) if t else None
+
     def official_verdicts_html(self, ev):
-        """Official evaluations among an event's analyses, grouped by agency: 'Air Force: Unidentified, Balloon'."""
-        by_agency = {}
-        for a in (ev.get("members") or {}).get("analyses") or []:
-            if a in self.by_id:
-                v = self.verdict_of(self.by_id[a][1])
-                if v:
-                    who, _, what = v.partition(": ")
-                    lst = by_agency.setdefault(who, [])
-                    if what and what not in lst:
-                        lst.append(what)
-        rows = [{"who": who, "whats": whats} for who, whats in by_agency.items()]
-        return self.macro("event", "verdicts", rows), len(rows)
+        """The 'What officials said' value of the facts box: every official statement with date and speaker, in
+        time order. Long lists show the first four and the latest, with a count of the rest between."""
+        rows = self.official_statements(ev)
+        if not rows:
+            return "", 0
+        head, more, tail = rows, 0, []
+        if len(rows) > 6:
+            head, more, tail = rows[:4], len(rows) - 5, rows[-1:]
+        return self.macro("event", "verdicts", head, more, tail), len(rows)
+
+    # ---- the "In short" box at the top of a case page
+    GLANCE_FIELD = {"start": "the date or time", "date": "the date or time", "time": "the time", "start time": "the time",
+                    "end": "when it ended", "location": "the place", "motion": "how it moved",
+                    "duration": "how long it lasted", "count": "how many objects there were",
+                    "object_count": "how many objects there were", "objects": "how many objects there were",
+                    "shape": "the shape", "size": "the size", "witnesses": "the witnesses",
+                    "number of witnesses": "how many witnesses there were", "sensors": "what instruments recorded",
+                    "altitude": "the height", "light": "the lights", "sound": "any sound", "distance": "the distance",
+                    "speed": "the speed", "evaluation": "the official evaluation",
+                    "identification": "what it was identified as", "assessment": "the assessment",
+                    "display": "a name", "author": "who made a statement", "weather": "the weather",
+                    "role": "a person's role", "people": "who was involved"}
+
+    def glance_who(self, a):
+        """Short attribution for an analysis: its author's name without the bracketed detail ('509th Bomb Group'),
+        or a role word when the author is a pseudonymous person."""
+        name = self.author_name(a)
+        if REC_CODE.search(name) or name == "Author not stated":
+            return "a witness" if re.match(r"^witness:", name) else "an author not named here"
+        short = re.split(r" \(| / |; ", name)[0].strip()
+        return clip(short, 70)
+
+    def event_glance(self, ev):
+        """Plain data for the 'In short' box: what happened (the record's description, in whole sentences, without
+        record codes or remarks on the archive's sourcing), what was said about it (the explanation camps the record
+        names with who holds each, or the dated explanations themselves) and what is still argued about (open source
+        disagreements and claim records citing the case). A part with no data is None; nothing is invented, ranked
+        or merged."""
+        mem = ev.get("members") or {}
+        happened = plain_sentences(ev.get("description"), 420) or None
+        ana = [a for a in mem.get("analyses") or [] if a in self.by_id]
+        ana.sort(key=lambda a: (not _date_parts(self.by_id[a][1].get("date")), self.date_key(self.by_id[a][1].get("date")), a))
+        fams = self.family_labels(ev)
+        said = []
+        if fams:
+            holders = defaultdict(list)
+            for a in ana:
+                f = self.by_id[a][1].get("family")
+                if f in fams:
+                    r = self.by_id[a][1]
+                    y = (_date_parts(r.get("date")) or ("",))[0]
+                    who = self.glance_who(r)
+                    if not any(h["who"] == who and h["year"] == y for h in holders[f]):
+                        holders[f].append({"who": who, "year": y, "href": f"#{a}"})
+            for fid, lbl in fams.items():
+                hs = holders.get(fid) or []
+                if hs:
+                    said.append({"text": lbl, "holders": hs[:4], "more": max(0, len(hs) - 4), "date": "", "who": "",
+                                 "quoted": False, "href": "#analyses"})
+        else:
+            for a in ana:
+                r = self.by_id[a][1]
+                ev_as = r.get("evaluation_as_written") if self.verdict_of(r) else None
+                title = " ".join(str(r.get("title") or "").split())
+                head, sep, rest = title.partition(": ")
+                if sep and rest and len(head) <= 70:      # 'Carpenter: the particles ...': the who is shown already
+                    title = rest[:1].upper() + rest[1:]
+                text = verdict_label("", ev_as).partition(": ")[2] if ev_as else \
+                    plain_sentences(title, 200, skip_archive_talk=False)
+                if not text:
+                    continue
+                said.append({"text": text, "holders": [], "more": 0, "date": human_date(r.get("date")),
+                             "who": self.glance_who(r), "quoted": bool(ev_as), "href": f"#{a}"})
+        said_more = 0
+        if len(said) > 4 and not fams:
+            said, said_more = said[:4], len(said) - 4
+        # still argued about: open disagreements between sources, in the record's words where short and plain
+        opens = [c for c in ev.get("conflicts") or [] if c.get("status") == "open"]
+        points = []
+        for c in opens:
+            # a one-sentence description names the point ('When Brazel found the debris.'); the first sentence of a
+            # longer one is usually one side of it ('The record card says 3 witnesses.'), so the field names it instead
+            sents = split_sentences(c.get("description"))
+            txt = sents[0] if len(sents) == 1 and len(sents[0]) <= 160 and not REC_CODE.search(sents[0]) else ""
+            if not txt:
+                fld = str(c.get("field") or "").split(".")[-1].strip().lower()
+                txt = self.GLANCE_FIELD.get(fld, "")
+                txt = txt[:1].upper() + txt[1:] + "." if txt else ""
+            if txt and txt not in points:
+                points.append(txt)
+        claims = [{"href": self.rec_url(c), "title": self.title_of(c)}
+                  for c in self.claims_citing.get(ev["id"], []) if c in self.by_id]
+        argued = None
+        if opens or claims:
+            argued = {"n_open": len(opens), "points": points[:3],
+                      "claims": claims[:3], "claims_more": max(0, len(claims) - 3)}
+        if not (happened or said or argued):
+            return None
+        return {"happened": happened, "said": said, "said_more": said_more, "camps": bool(fams), "argued": argued}
 
     PRIMARY_KINDS = {"case_file", "record_card", "investigation_report", "trip_log", "letter", "teletype", "statement",
                      "hearing_transcript", "press_release", "complaint_log", "photograph", "drawing", "film", "map",
@@ -922,19 +1126,66 @@ class Site(BR.BrowsePages):
             return avail_badge(st)
         return self.macro("ui", "doc_badge_part", AVAIL_LABEL.get(st, st) + ", in part", no_model(part))
 
-    def md(self, text, md_relpath):
-        """Render repository markdown: raw HTML escaped, backticked record IDs linked, relative links -> GitHub."""
+    @staticmethod
+    def md_html(text):
+        """Markdown to HTML with raw HTML escaped (record IDs still in <code>, links not yet rewritten)."""
         text = text.replace("&", "&amp;").replace("<", "&lt;")
         out = markdown.markdown(text, extensions=["tables", "sane_lists", "toc"], output_format="html")
-        out = out.replace("&amp;amp;", "&amp;").replace("&amp;lt;", "&lt;")
+        return out.replace("&amp;amp;", "&amp;").replace("&amp;lt;", "&lt;")
 
+    def code_rid(self, code_inner):
+        """The record ID inside a <code> element when it names a record (or a conflict / question) of this release."""
+        rid = html.unescape(code_inner)
+        return rid if rid in self.by_id or rid in self.sub_anchor else None
+
+    def link_codes(self, out):
+        """Backticked record IDs -> links to their records, by title."""
         def link_code(m):
-            rid = html.unescape(m.group(1))
-            if rid in self.by_id or rid in self.sub_anchor:
-                return self.rec_link(rid)
-            return m.group(0)
+            rid = self.code_rid(m.group(1))
+            return self.rec_link(rid) if rid else m.group(0)
+        return CODE_ID.sub(link_code, out)
 
-        out = CODE_ID.sub(link_code, out)
+    def md(self, text, md_relpath):
+        """Render repository markdown: raw HTML escaped, backticked record IDs linked, relative links -> GitHub."""
+        return self.fix_md_hrefs(self.link_codes(self.md_html(text)), md_relpath)
+
+    NARR_STATS = Counter()     # record citations on narrative pages, before and after footnoting (checked per page)
+
+    def fn_link(self, rid):
+        """A record link in a narrative's source list: a document also gets its publication and date when its
+        title does not already say them."""
+        out = self.rec_link(rid)
+        if self.by_id.get(rid, (None,))[0] == "document":
+            r = self.by_id[rid][1]
+            t = str(r.get("title") or "")
+            bits = [x for x in (str(r.get("publication") or ""), human_date(r.get("date"))) if x and x not in t]
+            if bits:
+                out = Html(f'{out} <span class="fn-meta">({E(", ".join(bits))})</span>')
+        return out
+
+    def narrative_ctx(self, text, md_relpath):
+        """Template data for a narrative page (site/narrative.py): the Summary first, then the story with its
+        bracketed record citations as numbered footnotes, the list of those sources, the notes about the record
+        (moved from the top to a small note at the end), and the contents (h2 headings). Every record citation of the
+        Markdown is still on the page: inline, in a footnote or in the note (counted in NARR_STATS)."""
+        summary_md, lead_md, body_md, note_md = NR.split_narrative(text)
+        story_md = "\n\n".join(x for x in (summary_md, lead_md, body_md) if x)
+        raw = self.md_html(story_md)
+        story, notes, st = NR.footnote_html(raw, self.code_rid, self.rec_link, self.fn_link)
+        if st["before"] != st["inline"] + st["in_notes"]:
+            raise SystemExit(f"{md_relpath}: footnotes lost record citations ({st})")
+        note_raw = self.md_html(note_md) if note_md else ""
+        n_note = sum(1 for m in CODE_ID.finditer(note_raw) if self.code_rid(m.group(1)))
+        self.NARR_STATS.update({"pages": 1, "before": st["before"] + n_note, "inline": st["inline"],
+                                "in_notes": st["in_notes"], "footnotes": len(notes), "in_end_note": n_note})
+        toc = [(m.group(1), re.sub(r"<[^>]+>", "", m.group(2)))
+               for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', story)]
+        fix = lambda h: Html(self.fix_md_hrefs(h, md_relpath))
+        return {"story": fix(story), "notes": [dict(n, html=fix(n["html"])) for n in notes],
+                "note": fix(self.link_codes(note_raw)) if note_raw else "", "toc": toc if len(toc) >= 4 else []}
+
+    def fix_md_hrefs(self, out, md_relpath):
+        """Relative links of a Markdown file -> its GitHub page (site and external links stay)."""
         base = os.path.dirname(md_relpath)
 
         def fix_href(m):
@@ -1601,6 +1852,13 @@ class Site(BR.BrowsePages):
                   template="pages/about.html", page_ctx=dict(lead=lead),
                   ld={"@context": "https://schema.org", "@type": "AboutPage", "name": "Method", "description": lead,
                       "url": self.base + "/about/"})
+        # "About the archive": what the repository itself says about the archive, its corrections and licences.
+        # Not in the menu yet (site_config.yaml nav); who runs it and a contact line are not stated in the repository.
+        lead = "What the archive is, how its records are made and corrected, and the licences it uses."
+        self.page("/about/archive/", "About the archive", lead, "", crumbs=[("Home", "/"), ("About the archive", None)],
+                  sidebar=self.ai_box(), template="pages/about_archive.html", page_ctx=dict(lead=lead),
+                  ld={"@context": "https://schema.org", "@type": "AboutPage", "name": "About the archive",
+                      "description": lead, "url": self.base + "/about/archive/"})
 
     def build_data_page(self):
         lead = ("Everything on this site is generated from YAML records. Use the records, the JSON files or the tables; "
@@ -1635,6 +1893,28 @@ class Site(BR.BrowsePages):
                   template="pages/search.html", page_ctx=page_ctx,
                   ld={"@context": "https://schema.org", "@type": "SearchResultsPage", "name": "Search",
                       "url": self.base + "/search/"})
+        self.write("/assets/search-words.json", json.dumps({"words": " ".join(self.search_words())},
+                                                            ensure_ascii=False, separators=(",", ":")) + "\n")
+
+    def search_words(self):
+        """Words for the search page's 'Did you mean' (site/search.js): every word of four or more letters in the
+        titles and places of compiled cases, short entries, topics, claims and collections, most frequent first.
+        Small on purpose: a list of words, not an index."""
+        cnt = Counter()
+        texts = []
+        for rid, (t, r) in self.by_id.items():
+            if t == "event":
+                texts += [r.get("title"), r.get("region")]
+            elif t in ("topic", "claim", "collection"):
+                texts.append(r.get("title"))
+            elif t == "person" and r.get("public") is True and not r.get("minor"):
+                texts.append(r.get("display"))
+        for s in texts:
+            for w in re.findall(r"[a-zà-ɏ][a-zà-ɏ'-]{3,}", str(s or "").lower()):
+                w = w.strip("'-")
+                if len(w) >= 4:
+                    cnt[w] += 1
+        return [w for w, _n in sorted(cnt.items(), key=lambda x: (-x[1], x[0]))]
 
     # ------------------------------------------------------------------ sections shared by events and collections
     @staticmethod
@@ -1994,7 +2274,7 @@ class Site(BR.BrowsePages):
             facts.append(("Subject", self.cat_label_html(cat)))
         verdicts, n_ag = self.official_verdicts_html(ev)
         if verdicts:
-            facts.append(("Official verdict" if n_ag == 1 and verdicts.count("<q") == 1 else "Official verdicts", verdicts))
+            facts.append(("What officials said", verdicts))
         if s["open"]:
             facts.append(("Disputes", self.macro("event", "disputes", plural(s["open"], "open disagreement"))))
         key_docs = self.key_docs_html(ev)
@@ -2078,7 +2358,9 @@ class Site(BR.BrowsePages):
             pr = ev.get("proceeding") or {}
             counts.update({"participants": len(pr.get("participants") or []),
                            "statements": len(pr.get("statements") or [])})
-        head = ([("key-documents", "Key documents", "")] if key_docs else []) + [("summary", "Summary", "")]
+        in_short = self.event_glance(ev)
+        head = ([("in-short", "In short", "")] if in_short else []) + [("summary", "Summary", "")] + \
+            ([("key-documents", "Key documents", "")] if key_docs else [])
         side_toc = [{"k": k, "h": h, "n": counts.get(k)} for k, h, _ in head + sections]
         sidebar = self.render("partials/event_toc_side.html", items=side_toc, glance=SEP.join(glance))
         desc = ev.get("description") or title
@@ -2104,7 +2386,7 @@ class Site(BR.BrowsePages):
                "btns": bool(narr or scan), "narrative_href": f"/{base}/{slug}/narrative/" if narr else None, "scan": scan,
                "in_collections": self.in_collections_html(ev["id"]), "discussed_in": self.discussed_in_html(ev["id"]),
                "claims_topics": self.claims_topics_html(ev["id"]), "toc": toc, "sections": sections,
-               "prev_next": self.prev_next_html(ev)}
+               "prev_next": self.prev_next_html(ev), "in_short": in_short}
         self.page(f"/{base}/{slug}/", title, desc, "", yaml_paths=[ev["_path"]], ld=ld, crumbs=crumbs,
                   sidebar=sidebar, extra_alt=[("application/json", f"/data/events/{slug}.json", "Event as JSON")],
                   search=self.search_info(ev["id"]), side_cls=" has-toc",
@@ -2125,7 +2407,7 @@ class Site(BR.BrowsePages):
                       og_type="article", ld=self.article_ld(f"{title}: narrative", f"/{base}/{slug}/narrative/", narr,
                                                             about=f"{self.base}/{base}/{slug}/#event"),
                       template="pages/event_narrative.html",
-                      page_ctx={"ev_title": title, "ev_base": base, "ev_slug": slug, "md": Html(self.md(text, narr))})
+                      page_ctx=dict(self.narrative_ctx(text, narr), ev_title=title, ev_base=base, ev_slug=slug))
 
         # machine-readable event
         members = {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id] for g, lst in mem.items()}
@@ -2493,7 +2775,7 @@ class Site(BR.BrowsePages):
                       og_type="article", ld=self.article_ld(f"{title}: narrative", f"/collections/{slug}/narrative/",
                                                             narr, about=f"{self.base}/collections/{slug}/"),
                       template="pages/collection_narrative.html",
-                      page_ctx={"col_title": title, "slug": slug, "article": self.md(text, narr)})
+                      page_ctx=dict(self.narrative_ctx(text, narr), col_title=title, slug=slug))
 
         members = {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id and g != "events"]
                    for g, lst in mem.items()}
@@ -2886,7 +3168,7 @@ class Site(BR.BrowsePages):
                      ("Where", loc.get("as_written") or "" or self.macro("record", "muted", "Place not stated")),
                      ("Witnesses", SEP.join(x for x in ([plural(int(cnt_txt), "witness")] if cnt_txt.isdigit() else []) + kinds if x)
                       or self.macro("record", "muted", "Number and kind of witnesses not stated")),
-                     ("Official verdict", self.macro("record", "join", [self.verdict_html(v, href=self.rec_url(a))
+                     ("What officials said", self.macro("record", "join", [self.verdict_html(v, href=self.rec_url(a))
                                                                         for a, v in verdicts], " "))] + facts
             facts.append(("Source", src))
             if also:
