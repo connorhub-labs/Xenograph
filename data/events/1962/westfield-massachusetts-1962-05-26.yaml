@@ -12,6 +12,7 @@ description: "Late on 26 May 1962 four young people in a car on Massachusetts Ro
 members:
   reports:
     - bluebook-1962-05-26-westfield-massachusetts
+    - bluebook-1962-03-26-westfield-massachusetts
   documents:
     - doc-bb-1962-05-26-westfield-file-7930
     - doc-usaf-bb-case-listing-1959-1965
@@ -138,7 +139,22 @@ conflicts:
       - value: "Interrogator: no logical explanation offered"
         refs:
           - doc-bb-1962-05-26-westfield-file-7930
+  - id: cf-westfield-month
+    record: bluebook-1962-03-26-westfield-massachusetts
+    field: observed.start
+    description: "Month of the Westfield case: the case listing's March 1962 section has a Westfield, Massachusetts line for 26 March, while the case file (7930) and the May 1962 list place it on 26 May. Whether the two lines are one case is not established."
+    status: open
+    candidates:
+      - value: "26 March 1962 (March list, PDF p. 59, entry 20; index line only)"
+        refs:
+          - doc-usaf-bb-case-listing-1959-1965
+      - value: "26 May 1962 (file 7930 and May list)"
+        refs:
+          - doc-bb-1962-05-26-westfield-file-7930
+    next_step: "Lean: the March line may be a misdated or second line of the May case, since no separate 1962 Westfield file was found in the archive.org series. Next: read the page image of the NARA index p. 266 for a file number, and search the NARA case-file zips (NAID 597821) for a March card."
 open_questions:
+  - id: oq-westfield-march-line
+    question: "Does the March 1962 list line for Westfield (26 March) belong to this May case or to a separate case with its own file? Its file number was not read."
   - id: oq-westfield-teletype-date
     question: "When was the teletype sent and the interview held? Neither date was read on the page images."
   - id: oq-westfield-tv-documentary
