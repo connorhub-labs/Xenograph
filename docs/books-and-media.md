@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 95 | 62 | 188 | 481 |
+| [Books](#books) | 1 | 4 | 132 | 95 | 62 | 188 | 482 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 71 | 110 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 19 | 5 | 4 | 64 |
-| **All** | 2 | 8 | 173 | 152 | 74 | 271 | **680** |
+| **All** | 2 | 8 | 174 | 152 | 74 | 271 | **681** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -449,7 +449,8 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *Loren Gross, UFOs: A History (1950 volume), Teaticket entry* (`doc-gross-ufos-a-history-1950-teaticketmassachus19500205`) | Loren E. Gross | n.d. | Not located | [Teaticket, Massachusetts, 5 February 1950](events/teaticket-massachusetts-1950.md) |  |
 | *Loren Gross, UFOs: A History, 1952 August, Supplemental Notes (web edition)* (`doc-gross-ufos-a-history-1952-aug`) | Loren E. Gross | n.d. | Pointer only | [Fairfield, California, 18 August 1952 (three observers report a slow light changing colour for about 30 minutes)](events/fairfield-california-1952-08-18.md) |  |
 | *Loren Gross, UFOs: A History, 1952 July 21-31 (chapter PDF)* (`doc-gross-ufos-a-history-1952-07-21-31`) | Loren E. Gross | n.d. | Not located | [Patrick AFB, Florida, 18 July 1952 (amber lights over the airfield, a balloon release in the same hour)](events/patrick-afb-florida-1952-07-18.md) |  |
-| *Loren Gross, UFOs: A History, 1952 June-July 20 (chapter PDF, online edition)* (`doc-gross-ufos-a-history-1952-jun-jul-20`) | Loren E. Gross | n.d. | Not located | [Lake Kishkonoug, Wisconsin, 28 June 1952 (a silver sphere that turned near a jet)](events/lake-kishkonoug-wisconsin-1952-06-28.md) |  |
+| *Loren Gross, UFOs: A History, 1952 June-July 20 (chapter PDF, online edition)* (`doc-gross-ufos-a-history-1952-jun-jul-20`) | Loren E. Gross | n.d. | Not located | [Jersey Shore, Pennsylvania, about 19 June 1952 (round silver object, Army captain and wife; press only)](events/jersey-shore-pennsylvania-1952-06-19.md); [Lake Kishkonoug, Wisconsin, 28 June 1952 (a silver sphere that turned near a jet)](events/lake-kishkonoug-wisconsin-1952-06-28.md) |  |
+| ↳ *UFOs: A History, 1952 June-July 20 (Loren E. Gross), printed p. 22 (Jersey Shore, Pa. passage)* (`doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22`)<br>Chapter of UFOs: A History, 1952 June-July 20 (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [Jersey Shore, Pennsylvania, about 19 June 1952 (round silver object, Army captain and wife; press only)](events/jersey-shore-pennsylvania-1952-06-19.md) |  |
 | *Loren Gross, UFOs: A History, 1952 volume (January to May), passage on the Great Blue Hill sighting* (`doc-gross-ufos-history-1952-jan-may-milton`) | Loren E. Gross | n.d. | Not located | [Two reddish-orange flat objects seen from the Great Blue Hill tower, Milton, Massachusetts, 24 April 1952](events/milton-massachusetts-1952.md) |  |
 | *Loren Gross, UFOs: A History, 1952 volume: passage on the C-124 crew over Vermont, 24 April 1952 (as quoted by NICAP)* (`doc-gross-ufos-a-history-1952-jan-jun-bellevue-hill`) | Loren Gross | n.d. | Not located | [C-124 crew sees three blue objects over Vermont, 24 April 1952 (Blue Book case 1147, Bellevue Hill)](events/bellevue-hill-vermont-1952-04-24.md) |  |
 | *Loren Gross, UFOs: A History, 1954 January-May (PDF, page 94 cited for the Washington National Airport sightings)* (`doc-gross-ufos-history-1954-jan-may`) | Loren E. Gross | n.d. | Pointer only | [Washington National Airport, 11/12 May 1954 (three air police airmen report pairs of bright white lights)](events/washington-national-airport-1954-05-12.md) |  |
