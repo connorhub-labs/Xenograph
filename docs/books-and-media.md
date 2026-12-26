@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 95 | 62 | 188 | 481 |
+| [Books](#books) | 1 | 4 | 131 | 96 | 62 | 188 | 482 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 71 | 110 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 19 | 5 | 4 | 64 |
-| **All** | 2 | 8 | 173 | 152 | 74 | 271 | **680** |
+| **All** | 2 | 8 | 173 | 153 | 74 | 271 | **681** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -465,6 +465,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *Patrick Gross, "UFOs: A History", 1952 June-July (PDF)* (`doc-gross-1952-ufos-history-june-july`) | Patrick Gross | n.d. | Pointer only | [Pottstown, Pennsylvania, 26 June 1952 (five lights in pairs and a single light near the airport)](events/pottstown-pennsylvania-1952-06-26.md) |  |
 | *Patrick Gross, "UFOs: A History", 1954 June-August (Loren E. Gross), p. 62, Lorain / Westlake, Ohio, 2 August* (`doc-gross-ufos-history-1954-jun-aug`) | Loren E. Gross | n.d. | Pages or parts checked | [Westlake, Ohio, 2 August 1954: one observer reports a bright ellipse that hovered and dropped](events/westlake-ohio-1954-08-02.md) |  |
 | *Patrick Gross, "UFOs: A History", 1954 September (Loren E. Gross), pp. 38-41, Santa Maria Azores* (`doc-gross-ufos-history-1954-sep`) | Loren E. Gross | n.d. | Pointer only | [Santa Maria Airport, Azores, 21 September 1954](events/santa-maria-azores-1954-09-21.md) |  |
+| *Patrick Gross, "UFOs: A History", 21-31 July 1952 (lead, not read)* (`doc-gross-ufos-a-history-1952-july-21-31`) | Patrick Gross (compiler), UFOs: A History series | n.d. | Pointer only | [Central Ohio (Columbus and Dayton), 23 July 1952 (jet chase of an object)](events/central-ohio-1952-07-23.md) |  |
 | *Patrick Gross, 'UFOs: A History, 1952 June-July' (PDF): McChord AFB passages* (`doc-gross-1952-ufos-history-jun-jul-pdf-mcchord`) | Patrick Gross | n.d. | Pointer only | [McChord AFB, Washington, 23 June 1952](events/mcchord-afb-washington-1952-06-23.md) |  |
 | *Patrick Gross, UFOs: A History, 1952: August (Supplemental Notes)* (`doc-gross-sohp-1952-aug-supplemental`) | Patrick Gross | n.d. | Pointer only | [Levelland, Texas, 24 August 1952 (five residents report two spinning-top-shaped red, yellow and blue spheres about an hour apart)](events/levelland-texas-1952-08-24.md) |  |
 | *Project Blue Book Exposed (Kevin D. Randle), listing of Blue Book unknowns* (`doc-randle-project-blue-book-exposed`) | Kevin D. Randle | n.d. | Not located | [Round glittering object hovering over San Antonio, Texas, with a C-97 nearby, 30 July 1952](events/san-antonio-texas-1952-07-30.md) |  |
