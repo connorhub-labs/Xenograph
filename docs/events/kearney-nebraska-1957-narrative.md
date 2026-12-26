@@ -72,3 +72,90 @@ His later accounts, which add the Saturn origin, a captain called Mr. X and late
 7. The "courthouse report" mentioned in 2007 (`oq-kearney-courthouse`).
 
 Newspaper leads, none read: the Kearney Hub of 6-8 November 1957, the Omaha World-Herald and Lincoln papers, the Hazleton Plain Speaker of 16 November 1957, and the Oakland Tribune of 27 October 1961 and 9 June 1963.
+
+## A second account of the same material
+
+The account below was compiled separately from partly different sources; it covers the same claimant and day. Records it names are members of this event.
+
+**Summary.** On Tuesday 5 November 1957 Reinhold O. Schmidt, a grain buyer, told Kearney officials that he had met an object in a dry river bed about three miles south-east of town and had spent 25 to 30 minutes aboard with four men and two women (`rpt-1957-11-05-kearney-schmidt-aiir`). Wire stories on 6 November carried a slightly different version (`rpt-1957-11-06-kearney-schmidt-press`). Local officials, newsmen and Air Force interviewers questioned him; a sheriff reported his earlier record; oil at the site was compared with oil in his car; two psychiatrists were reported to have seen him; a county board committed him to a state hospital. The 1006th Air Intelligence Service Squadron's report of 13 November concluded the incident "has no basis in fact" (`doc-pursue-dow-uap-d192`, `ana-1006th-aiss-1957-11-13-kearney-hallucination`). Blue Book lists it as "Other (HOAX)" (`ana-bluebook-1957-11-05-kearney-nebraska-af-evaluation`). Sceptical writers and a UFO historian agree in tone; a research-group director is reported to have worried about publicity. This account rests mainly on the Air Force report, which sets down his words and the officers' own steps. Sources outside it are thin: the wire stories were read only as clippings in a book, and his own telling was not obtained. The account is therefore shorter than for a well-documented event, and it says where it stops.
+
+Source mix: official (1006th AISS report; Blue Book listing) / press (UP, AP, as clippings) / UFO-research and proponent (Gross's compilation; Keyhoe via Gross; an FSR aside) / skeptic (Menzel and Boyd) / academic-local (a university news item, not read). Thin or missing: the claimant's own accounts, NICAP and APRO primary pages, local newspaper text, Blue Book file 5122.
+
+Records are authoritative; times are Central Standard Time.
+
+### 1. The report as the Air Force took it down
+
+The Air Intelligence Information Report (AIIR) is numbered AISS-UFOB-388-57, comes from the 1006th AISS at Ent Air Force Base, Colorado, and runs to eight pages. It was prepared by Lt Col William P. Brunson (`person:william-p-brunson`), with investigators 1st Lt Gregory Alexander (`person:gregory-alexander`) and M/Sgt William Pangburn (`person:william-pangburn`). It gives 13 November 1957 as the report date and 6 November as the collection date, and was classified Confidential and later declassified (`doc-pursue-dow-uap-d192`, p. 1). The text was read in an OCR layer; the map and sketch on pages 5-6 could not be read as text.
+
+The source is named as Reinhold Oscar Schmidt, then staying at the Fort Kearney Hotel in Kearney. The report gives his age as 58, his job as grain buyer for a firm at Brawley, California, and his schooling as grade school, high school and a year at Kearney Normal College (p. 2). The summary page gives the time as 2 PM CST and the place as about three miles south-east of Kearney (p. 1).
+
+In the words the AIIR attributes to him (pp. 2-4): he was driving to look at a milo (sorghum) field, on a dirt trail off a highway, when he saw a flash in a dry river bed, which he first took for a crashed balloon. His car motor stopped about 60 feet from the bank. He saw "a ship on stilts" (his phrase as quoted) and, about 30 feet away, a flash that seemed to paralyse him. Two men came out, asked if he was armed and patted him down; he could then move. He was invited aboard. There were four men and two women. By his description the men were about 5 ft 4 in., dark, in street suits and narrow-brimmed hats, one with a small moustache; the women wore white blouses, brown skirts, lipstick and matching silver necklaces; all looked 45 to 50. They spoke broken English to him and what he took for High German among themselves; he said his own parents had come from Germany. Inside, the room was about 40 feet long, with instruments on aluminium stands and dials marked with Roman and ordinary numerals, lit from no visible source; the sides, bottom and floor, but not the ends, were transparent. A lounge had a sofa and two chairs; a two-way conveyor ran along the length with no visible moving parts, which he guessed was magnetic. The exterior felt like shiny metal with no seams or rivets, standing on four slanted supports about 3 ft long and 3-4 inches across, with black pads about 12 inches wide.
+
+He heard one of the crew say in German that they were ready for take-off. The stairway (four steps) retracted, the object rose slowly to about 10 feet, then to about 150 feet in a minute and a half in a smooth arc, with a loud humming and no blast of wind. It went south-west above the trees, turned brown at about 60 feet above them and vanished. Fan housings were about 25 feet long and the fans about 12 feet across. He then drove to a farmhouse to ask whether anyone there had seen it; no one had (p. 4). He was aboard, by his account, 25 to 30 minutes, with take-off about three o'clock.
+
+Durations and sizes differ across versions (see section 6 and `cf-schmidt-duration`, `cf-schmidt-object-size`). The AIIR also records that he did not test the horn, lights or radio of his car, and that his paralysing light came from a source about two inches across for two to three seconds, with paralysis of about ten seconds (pp. 3-4).
+
+### 2. The wire stories of 6 November
+
+Two clippings, reproduced in Gross's compilation (`doc-gross-1957-ufos-history-nov-3-5`, printed pp. 35-36), carry the press version. Their OCR is poor, so wording and numbers should be checked against the papers (a lead, not a result).
+
+The UP story, "Kearney Officials: Schmidt Story Weakening" (`doc-up-1957-11-06-kearney-schmidt-story-weakening`), says Schmidt, a grain buyer for a Brawley, California, firm, appeared in Kearney late Tuesday "white-faced and shaken" and asked to see a minister. He said he had seen an object like a Navy blimp; four men and two women, speaking English and German, in conventional dress and about 40 years old; his car stalled; he walked to within 25 to 30 feet; two men came out and one waved a flashlight-like object, after which he could not move "like being paralyzed"; the walls were transparent from inside, with masses of dials and wiring; he was inside 20 to 30 minutes; the crew said he might as well come in; it took off "like a helicopter" with propellers whirring. The UP's story then says the authorities thought the account was weakening. Scotts Bluff County Sheriff Steve Warrick (`person:steve-warrick`), at Gering, told Kearney officers that Schmidt, formerly a grain buyer in his county, was an ex-convict who had served time for embezzlement. Schmidt was reported to have turned down a lie-detector test. A can of greenish oil in the back of his car was said to match oil at the site, and the oil was to be tested at a college. Investigators from Continental Air Defense Command headquarters had arrived. The headline age and home are given as 41 and Bakersfield.
+
+The AP story, "He Saw 'Em: Space Men, Women, Too" (`doc-ap-1957-11-06-space-men-women-too`), datelined Kearney, a city of about 12,000, gives his age as 48 and his home as Brawley. Schmidt said he spent about half an hour with the crew, who used a "moving floor"; they spoke broken English and High German; one man looked like an acquaintance from the hotel with whom he had watched television; they searched him for weapons, assured him there was no danger and let him look around. Police found footprints at a spot used by duck hunters and an oil spot with a part-filled oil can nearby. Police Chief Thurston Nelson (`person:thurston-nelson`) said the questioning went on all night and Schmidt kept to his story. A photograph with the story shows officials at the site (names in the caption were too garbled to record). The clipping is from the York (Neb.) News-Times of 6 November.
+
+Together these were the first printed versions. They agree with the AIIR on the crew (four men, two women, English and German), on the paralysis and search, and on the time aboard, but not on the object's shape or the claimant's age (`cf-schmidt-age`, `cf-schmidt-shape`).
+
+### 3. What officers found and concluded
+
+The AIIR's Part Two (p. 7) is the officers' own record. They took him to the scene. Marks from the supports were not visible, but newsmen had walked the area. Weeds and scrub 4-5 feet high under the claimed 3-foot clearance were not broken. A greenish oil spot about 24 inches across lay on dry leaves under where a fan would have been. A quart can of motor oil about 30 feet away was identical to an unopened can in his car trunk, and a beer-type can opener in his car made the same marks as those on the can found. A sample went to the University of Nebraska; the result was "not yet available". A farmer's truck motor had stopped about two miles away at about that time, and a Kearney mechanic said he had replaced a broken rotor on the claimant's car ten days earlier and that a piece lodged between the points (`cf-schmidt-motor`). The Air Force interview ended about 17:00 on 6 November. Two psychiatrists then interviewed him for two hours and are reported to have called him "definitely a mental case", possibly suicidal, and one who would enjoy publicity. A county mental health board met at 20:00 and committed him to the state hospital at Hastings (`cf-schmidt-committal`).
+
+The reliability section (p. 2) records arrests and fines for bad cheques and absconding with crops between 1932 and 1938, a term in the Nebraska State Penitentiary for embezzlement in 1938-39, and two weeks' work for his latest employer. These are the report's statements about a man named in the press and in books; no court record was seen.
+
+The preparing officer's comments (p. 8) give the reasoning: asked to estimate 15 seconds he gave 5; he put 1,000 yards at 1,600 feet; he admitted trouble telling blue, grey and brown although he wore glasses and said his sight was 20-20; "ready answers" and minute detail counted against the account. The investigators reached him after all-night questioning. The officer's conclusion is that the incident "has no basis in fact" and that the source "suffered a hallucination"; the summary adds that it was instigated by his "personal publicity". This is an analysis by the 1006th AISS (`ana-1006th-aiss-1957-11-13-kearney-hallucination`). The same analysis lists what complicates it: the report leaves unexplained why his motor stopped and records the oil result as awaited. Distribution went to Air Force headquarters, ATIC and Air Defense Command, with a map and sketch.
+
+Blue Book's case listing gives file 5122 and the evaluation "Other (HOAX)" (`bluebook-1957-11-05-kearney-nebraska`, `ana-bluebook-1957-11-05-kearney-nebraska-af-evaluation`). Only the listing was read; the microfilm roll (`doc-nara-t1206-roll-29`) was not opened, and a site summary of the Blue Book card (`doc-ufoscans-1957-11-kearney-nebraska`) was located but not read.
+
+On 7 November AP reported that NORAD had said three of 46 recent reports deserved further study, with Kearney among them (`doc-ap-1957-11-07-air-force-study-3-of-46`). The AIIR of six days later reached the opposite view. The record does not say whether the two refer to the same stage of the inquiry.
+
+### 4. The local and research-community reaction
+
+Gross, a UFO historian, covers 5 November in a day-by-day compilation (`doc-gross-1957-ufos-history-nov-3-5`, printed pp. 35-37). He calls the claim a "widely publicized hoax" (his term), notes that a car-rental operator rented every car to out-of-town newsmen, that shop signs offered "SPACE" specials, and that residents did not take the story seriously (`ana-gross-2000-kearney-widely-publicized-hoax`, agreeing with the AIIR). Gross also says a tape of Schmidt was played on Long John Nebel's radio programme and that Donald Keyhoe, then director of NICAP, was displeased because it let newsmen go back to jokes (`ana-keyhoe-1960-kearney-tape-and-press-reaction`). Gross cites Keyhoe's *Flying Saucers: Top Secret* (1960), p. 124 for this; the book was not read. Keyhoe's comment, as relayed, is about publicity and not a judgment on what happened. A later telling by a university news item about a 2023 talk (`doc-unk-2023-10-03-kearney-schmidt-talk`) is only a pointer here.
+
+### 5. Later accounts
+
+Menzel and Boyd's *The World of Flying Saucers* (1963), chapter "The Saturnian Visitors" (`doc-menzel-boyd-1963-world-of-flying-saucers`), treats the incident as comic relief during the autumn scare. They give the object as about 100 by 30 by 14 feet in a dry river bed, say oil traces matched the brand in his own car and that no marks were found from four "hydraulic rams", and add that he became a lecturer to saucer clubs, claiming visits from Saturnians, trips to the Arctic and outer space, and a tip-off about minerals (`ana-menzel-boyd-1963-kearney-circumstances`). The authors cite his own article, "The Kearney Incident", in *Flying Saucers* for October 1959 (`doc-schmidt-1959-10-flying-saucers-kearney-incident`), which was not obtained. Their size figures are not in the AIIR (`cf-schmidt-object-size`).
+
+*Flying Saucer Review* (vol. 7, no. 5, Sept-Oct 1961, p. 13) mentions in passing, in a writer's comment on contact claims, that he had "just been jailed on charges of grand theft" (`doc-fsr-1961-09-10-v7n5-contact-claims-comment`). The author was not identified, and the statement was not checked against court records. A web encyclopedia entry, located but not read for the data, carries a later legal history and a death in 1974; those details are not used here (`doc-wikipedia-en-reinhold-o-schmidt`, `oq-schmidt-later-life`).
+
+### 6. How the account changed
+
+| Detail | First seen (6 Nov 1957) | Later |
+|---|---|---|
+| The object | Like a Navy blimp, propellers, took off like a helicopter (UP) | "A ship on stilts" on four supports with fan housings (AIIR, 13 Nov); about 100 x 30 x 14 ft (Menzel and Boyd, 1963); blimp-shaped with propellers at each end (web encyclopedia, not read) |
+| The crew | Four men, two women, English and German, ordinary dress (UP, AP) | Height, dress, necklaces and High German (AIIR); Saturnians (Menzel and Boyd, from his later lectures); Venus (web encyclopedia, not read) |
+| Time aboard | 20-30 minutes (UP); about half an hour (AP) | 25 to 30 minutes (AIIR) |
+| The claimant | 41, Bakersfield (UP) or 48, Brawley (AP) | 58 (AIIR); lecturer at saucer clubs (1963); "jailed on charges of grand theft" (FSR, 1961) |
+| The verdict | "Story weakening", ex-convict tip (UP) | Hallucination and personal publicity (AIIR); "Other (HOAX)" (listing); "widely publicized hoax" (Gross) |
+| The oil | Oil in his car matched oil at the site, "thought" to come from the object (UP) | A can near the spot matched one in his trunk; result pending (AIIR); matched the brand in his car (Menzel and Boyd) |
+
+### 7. Where the sources disagree
+
+Seven conflicts are recorded and none is resolved: `cf-schmidt-age`, `cf-schmidt-object-size`, `cf-schmidt-shape`, `cf-schmidt-duration`, `cf-schmidt-oil`, `cf-schmidt-motor` and `cf-schmidt-committal`. The age conflict has three candidates (58, 48, 41) and a home town that is Brawley in two sources and Bakersfield in the third; OCR could account for some of it. The shape conflict includes a "cigar-shaped" phrase from an earlier stub of this event; it was not found in the AP piece cited, so it is carried as an unsupported candidate and not used. The oil conflict does not show a disagreement of fact so much as stages of an inquiry: the press reports what police said at the site, the AIIR reports a comparison after, and no laboratory result has been seen.
+
+### 8. Claims ledger in brief
+
+- A single claimant reports meeting four men and two women aboard an object: his account, taken down by officers and given to the press; no one else saw it; the farmhouse occupants saw nothing.
+- Oil at the site came from the object: UP says a can in his car matched; the AIIR says a can near the spot matched one in his trunk; a result was awaited.
+- He had a record and was mentally ill: the AIIR and UP's sheriff tip; the officials' statements, not checked.
+- One of three of 46 NORAD reports to study: AP, 7 November; the AIIR reached the opposite view.
+- The crew came from a named planet: not in the AIIR or wire stories; Saturn appears in 1963.
+
+### 9. Still open
+
+- What the Kearney Hub, Lincoln Star and Omaha World-Herald printed on 6-8 November (`oq-schmidt-kearney-hub`).
+- The University of Nebraska's result on the oil (`oq-schmidt-oil-result`).
+- The contents of Blue Book file 5122 and any addendum to the AIIR (`oq-schmidt-bb-file`).
+- Whether a polygraph was offered and refused, as UP says; the AIIR does not mention one (`oq-schmidt-polygraph`).
+- His own telling: the 1959 article and the Nebel tape (`oq-schmidt-own-telling`).
+- His later legal history and death, known only from secondary pointers (`oq-schmidt-later-life`).
+- What NICAP, APRO or other groups held at the time (`oq-schmidt-nicap-apro`).
