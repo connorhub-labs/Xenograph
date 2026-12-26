@@ -5,6 +5,19 @@ A Harrisburg police officer's encounter appears in a Pennsylvania research group
 This event has no reports, analyses or context facts yet. The description on the event record is a pointer to where the event is mentioned, not a checked account. The Venus finding is the astronomers' identification hypothesis as relayed by Young; the archive records it beside the item and adds no verdict.
 
 <!-- xenograph:counts evt-harrisburg-pennsylvania-1989 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 1 | 0 Project Blue Book, 1 from other documents |
+| Documents | 7 | 2 verified_ocr, 2 verified, 2 known_unlocated, 1 sought |
+| People | 3 | 2 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
+| Analyses | 2 | 2 different authors |
+| Links | 0 |  |
+| Context facts | 0 |  |
+| Conflicts | 1 | 1 open |
+| Open questions | 5 |  |
+| Timeline entries | 6 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## 1. Scope and status
