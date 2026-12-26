@@ -6,7 +6,7 @@ Record: `evt-turkmenistan-2004-11-05`.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 1 | 1 verified_ocr |
+| Documents | 1 | 1 located |
 | People | 3 | 3 named (public role or publicly tied to the case), 1 groups, -1 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

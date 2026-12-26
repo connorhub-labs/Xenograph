@@ -10,7 +10,7 @@ This is a diplomatic episode, not a sighting. Every source describes planes and 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 8 | 3 known_unlocated, 2 located, 2 secondary_only, 1 verified |
+| Documents | 8 | 3 located, 3 known_unlocated, 2 secondary_only |
 | People | 4 | 4 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

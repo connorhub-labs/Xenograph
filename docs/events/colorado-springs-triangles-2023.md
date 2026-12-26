@@ -12,7 +12,7 @@ Two men told FBI interviewers about separate triangle sightings over Colorado Sp
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 8 | 4 verified, 2 verified_ocr, 2 located |
+| Documents | 8 | 4 located, 4 verified |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

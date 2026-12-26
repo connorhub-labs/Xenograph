@@ -10,7 +10,7 @@ Reports say what was reported. The artefact readings are attributed forum analys
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 5 | 2 verified, 2 located, 1 known_unlocated |
+| Documents | 5 | 3 located, 1 verified, 1 known_unlocated |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

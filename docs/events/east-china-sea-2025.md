@@ -10,7 +10,7 @@ A 4 min 59 s infrared clip from 2025 shows a sensor tracking an area of contrast
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 3 | 3 verified |
+| Documents | 3 | 2 verified, 1 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |

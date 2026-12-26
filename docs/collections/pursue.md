@@ -7,7 +7,7 @@ The Department of War's continuing publication of UAP files from several agencie
 |---|---|---|
 | Releases | 9 | 602 files in the publisher's counts |
 | Documents | 640 | 423 located, 131 verified, 86 verified_ocr |
-| Events | 180 | 14 stubs, 166 compiled |
+| Events | 182 | 4 stubs, 178 compiled |
 | Analyses | 11 | 11 different authors |
 | People | 14 |  |
 | Conflicts | 4 | 4 open |
@@ -86,7 +86,7 @@ Catalog count; by type: 19 video, 14 PDF, 4 audio, 3 image; largest agencies: De
 - STS-80 images, the Pantex report and a 2019 Navy debrief in which the object drifted with the wind (EarthSky). (`evt-sts-80-1996`, `evt-pantex-2015-09-01`, `doc-earthsky-2026-07-12-release-4`)
 
 - **Records listed (files and documents about the release):** 40 (33 located, 6 verified, 1 verified_ocr)
-- **Events with files in this release (10):** `evt-sandia-base-1948`, `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
+- **Events with files in this release (12):** `evt-sandia-base-1948`, `evt-azerbaijan-russell-1955-10-04`, `evt-pantex-2015-09-01`, `evt-apollo-14-1971`, `evt-apollo-17-1972`, `evt-sts-80-1996`, `evt-east-china-sea-2025`, `evt-east-china-sea-2024-pr102`, `evt-east-china-sea-2024-pr103`, `evt-gulf-of-america-2019`, `evt-south-china-sea-2024`, `evt-yellow-sea-2025`
 - **Coverage:** `doc-earthsky-2026-07-12-release-4`
 
 ### R05, 2026-08-07 (41 files in the publisher's count)

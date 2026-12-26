@@ -10,7 +10,7 @@ Reports say what was reported. Blue Book's "insufficient information" and its la
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 9 | 6 verified, 2 verified_ocr, 1 located |
+| Documents | 9 | 5 verified, 2 located, 2 verified_ocr |
 | People | 4 | 2 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |

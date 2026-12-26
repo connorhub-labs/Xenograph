@@ -10,7 +10,7 @@ Reports say what was reported. The balloon conclusion is an attributed analysis 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 7 | 5 verified_ocr, 2 located |
+| Documents | 7 | 4 verified_ocr, 3 located |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |

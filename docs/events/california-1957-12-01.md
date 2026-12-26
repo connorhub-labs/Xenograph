@@ -10,7 +10,7 @@ Reports say what was reported. The meteor evaluations are attributed analyses by
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 1 Project Blue Book, 6 from other documents |
-| Documents | 3 | 2 verified_ocr, 1 located |
+| Documents | 3 | 2 located, 1 verified_ocr |
 | People | 7 | 0 named (public role or publicly tied to the case), 0 groups, 7 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
