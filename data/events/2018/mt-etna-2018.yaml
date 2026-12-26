@@ -1,22 +1,165 @@
-id: "evt-mt-etna-2018"
-record_type: "event"
-event_kind: "encounter"
-record_status: "stub"
-title: "Mt. Etna object of 2018 shown at the AARO hearing"
-category: "other"
+id: evt-mt-etna-2018
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Mt. Etna object of 2018 shown at the AARO hearing
+category: other
 period:
-  start:
-    as_written: "2018"
-    value: "2018"
-    precision: "year"
-    status: "known"
-    origin: "secondary"
-    ref: "doc-defensescoop-2024-11-19-aaro-findings"
-    verification: "verified"
-description: "A case shown by AARO at the 19 Nov 2024 Senate hearing; DefenseScoop reports the object about 170 m from the plume. Not compiled; nothing beyond the hearing mention has been checked."
+  start: 2018-12
+  end: 2018-12
+  note: December 2018, from the DVIDS description; the DVIDS date taken reads 12.01.2018 (day and month order unclear).
+region: Mediterranean Sea, near Mount Etna
+description: 'Infrared video from an uncrewed U.S. Air Force platform, taken over the Mediterranean in December 2018 while
+  Mount Etna was erupting, shows a small object that appears to pass through the eruption plume. AARO released it on 19 November
+  2024 and its director showed it at the Senate hearing that day. AARO assesses with moderate confidence a balloon about 170
+  kilometers away, with optical effects distorting the view; press and a transcript of the spoken testimony give the distance
+  as 170 meters. Sources are thin: AARO material and press on the hearing only; no witness, 2018 report, or UFO-research or
+  skeptic commentary on this clip was found.'
 referenced_by:
-  - "evt-hearing-2024-11-19"
-members: {}
+  - evt-hearing-2024-11-19
+members:
+  reports:
+    - rpt-2018-12-mt-etna-sensor-video
+  documents:
+    - doc-dvids-2024-11-19-mt-etna-object
+    - doc-aaro-mt-etna-object-case-resolution-report
+    - doc-rev-2024-11-19-senate-aaro-hearing-transcript
+    - doc-spacecom-2024-11-19-pentagon-ufo-chief-tells-senate
+    - doc-fulldisclosure-2026-10-17-aaro-etna-balloon
+    - doc-defensescoop-2024-11-19-aaro-findings
+    - doc-debrief-2024-11-19-anomalous-objects
+    - doc-sasc-2024-11-19-subcommittee-transcript
+    - doc-aaro-2024-11-19-sasc-slides
+    - doc-aaro-2024-official-uap-imagery-page
+  people:
+    - person:jon-kosloski
+  analyses:
+    - ana-aaro-2024-11-19-mt-etna-balloon
+case_types:
+  - photo_film
+  - government_release
+duration:
+  as_written: DVIDS page shows 00:12:21 (length of the posted video, not of the object visibility)
+  source: doc-dvids-2024-11-19-mt-etna-object
+witnesses_summary:
+  - role: military
+    note: Sensor operators on the platform are not described; the case is video only.
+    source: rpt-2018-12-mt-etna-sensor-video
+objects_summary:
+  text: One small object that appears to pass through a volcanic plume in infrared video
+  source: rpt-2018-12-mt-etna-sensor-video
+explanation_families:
+  - id: balloon
+    label: A balloon far from the plume (AARO)
+timeline:
+  - when: December 2018
+    start: '2018-12-01'
+    what: Forward-looking infrared video is recorded from an uncrewed U.S. Air Force platform over the Mediterranean while
+      Etna erupts (DVIDS date taken 12.01.2018, day and month order unclear).
+    records:
+      - rpt-2018-12-mt-etna-sensor-video
+    sources:
+      - ref: doc-dvids-2024-11-19-mt-etna-object
+        strength: verified_primary
+  - when: 19 November 2024
+    start: '2024-11-19'
+    what: DVIDS posts the video with AARO description; the AARO director shows the case at the Senate Armed Services subcommittee
+      hearing, calling it not widely known and "a rather difficult case"; DefenseScoop, The Debrief and Space.com report it.
+    records:
+      - ana-aaro-2024-11-19-mt-etna-balloon
+      - evt-hearing-2024-11-19
+    sources:
+      - ref: doc-dvids-2024-11-19-mt-etna-object
+        strength: verified_primary
+      - ref: doc-defensescoop-2024-11-19-aaro-findings
+        strength: secondary_only
+      - ref: doc-spacecom-2024-11-19-pentagon-ufo-chief-tells-senate
+        strength: secondary_only
+      - ref: doc-rev-2024-11-19-senate-aaro-hearing-transcript
+        strength: secondary_only
+conflicts:
+  - id: cf-etna-distance-unit
+    record: rpt-2018-12-mt-etna-sensor-video
+    field: distance of the object from the plume or caldera
+    description: The unit of the 170 figure differs between sources.
+    status: open
+    candidates:
+      - value: about 170 meters from the plume (testimony as reported)
+        refs:
+          - doc-defensescoop-2024-11-19-aaro-findings
+          - doc-rev-2024-11-19-senate-aaro-hearing-transcript
+          - doc-spacecom-2024-11-19-pentagon-ufo-chief-tells-senate
+      - value: about 170 kilometers from the caldera (DVIDS description)
+        refs:
+          - doc-dvids-2024-11-19-mt-etna-object
+    related_analyses:
+      - ana-aaro-2024-11-19-mt-etna-balloon
+    next_step: 'Lean: AARO written description says kilometers; press and one transcript give meters for the spoken line.
+      Next: read the official Senate transcript and the AARO case report text.'
+open_questions:
+  - id: oq-etna-unit
+    question: Which unit did the director say in the official Senate transcript? The official PDF was not retrievable.
+    records:
+      - rpt-2018-12-mt-etna-sensor-video
+  - id: oq-etna-report
+    question: What does the AARO case resolution report give (date, sensor, platform, size, speed, altitude, confidence)?
+      It was not read; a search-result summary and an aggregator mention an April 2025 review and a short-wave infrared camera,
+      unverified.
+    records:
+      - rpt-2018-12-mt-etna-sensor-video
+  - id: oq-etna-date
+    question: What is the exact December 2018 date and which eruption episode? The DVIDS date reads 12.01.2018, and an AARO
+      X post is said (snippet only, not read) to give 20 November 2024 as the posting date.
+    records:
+      - rpt-2018-12-mt-etna-sensor-video
+  - id: oq-etna-dvids
+    question: Why does the DVIDS page show 00:12:21 and the credit "War Media Agency - Proper"?
+    records:
+      - rpt-2018-12-mt-etna-sensor-video
+  - id: oq-etna-commentary
+    question: Is there UFO-research or skeptic commentary specific to this clip? None was found; a forum thread on the hearing
+      covered other cases.
+    records:
+      - rpt-2018-12-mt-etna-sensor-video
+claims_ledger:
+  - claim: The object is a balloon about 170 km away, with moderate confidence.
+    status_as_written: AARO assessment on the DVIDS page; case report not read
+    refs:
+      - doc-dvids-2024-11-19-mt-etna-object
+  - claim: The object appears to pass through the plume with no effect on its performance, altitude or bearing.
+    status_as_written: Press report of the hearing (DefenseScoop, Debrief); AARO says optical effects distorted the video
+    refs:
+      - doc-defensescoop-2024-11-19-aaro-findings
+      - doc-debrief-2024-11-19-anomalous-objects
+      - doc-dvids-2024-11-19-mt-etna-object
+  - claim: The object was a round object at high speed.
+    status_as_written: Aggregator wording, unquantified; secondary only
+    refs:
+      - doc-fulldisclosure-2026-10-17-aaro-etna-balloon
+narrative_drift:
+  - topic: Distance from the plume
+    earliest: About 170 meters from the plume, as spoken at the hearing and reported by press (19 Nov 2024)
+    later: About 170 kilometers from the caldera (DVIDS description, 19 Nov 2024; aggregator, 2026)
+    refs:
+      - doc-defensescoop-2024-11-19-aaro-findings
+      - doc-rev-2024-11-19-senate-aaro-hearing-transcript
+      - doc-dvids-2024-11-19-mt-etna-object
+      - doc-fulldisclosure-2026-10-17-aaro-etna-balloon
+  - topic: Status
+    earliest: '"A rather difficult case" (director, 19 Nov 2024)'
+    later: Balloon with moderate confidence and no anomalous behavior with high confidence (aggregator citing an April 2025
+      review)
+    refs:
+      - doc-spacecom-2024-11-19-pentagon-ufo-chief-tells-senate
+      - doc-fulldisclosure-2026-10-17-aaro-etna-balloon
+  - topic: Platform
+    earliest: '"American drone" (DefenseScoop, 19 Nov 2024)'
+    later: Uncrewed U.S. Air Force platform with a forward-looking infrared sensor (DVIDS)
+    refs:
+      - doc-defensescoop-2024-11-19-aaro-findings
+      - doc-dvids-2024-11-19-mt-etna-object
+write_up: docs/events/mt-etna-2018.md
 record_meta:
-  created: "2026-12-24"
-  created_by: "xenograph (claude)"
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+  updated: '2026-12-25'
