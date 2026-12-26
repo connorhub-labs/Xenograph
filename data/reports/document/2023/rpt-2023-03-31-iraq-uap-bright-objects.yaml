@@ -1,0 +1,99 @@
+id: rpt-2023-03-31-iraq-uap-bright-objects
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-d020
+  pages: narrative p.1 (001); UAP section p.6 (006) (text layer)
+category: aerial
+observed:
+  start:
+    value: 2023-03-31T23:02:05Z
+    as_written: 312302:05ZMAR23
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d020
+    verification: verified_ocr
+    note: Initial contact time stamp. About 02:02 local time on 1 April (UTC+3), computed here, not in the file. The end of the observation is not stated.
+location:
+  as_written: DATA MASKED (flight position given only as a masked grid in zone 37S; NE of RLZ)
+  precision: region
+  status: conflicting
+  candidates:
+    - value: Iraq
+      as_written: Iraq
+      origin: source_text
+      ref: doc-pursue-catalog-2026
+    - value: Not stated; the flight was in Syrian airspace from 2058 and the objects' first-seen location is masked
+      as_written: DATA MASKED
+      origin: source_text
+      ref: doc-pursue-dow-uap-d020
+  note: cf-iraq0323-place. The file does not say which country the objects were over.
+witnesses:
+  count:
+    status: not_stated
+    note: A two-plane flight of F-16CM; the report does not say who saw the objects. Names are redacted.
+  kind:
+    - military
+features:
+  shape:
+    - term: not_stated
+      as_written: several bright objects
+      detail: No shape is given.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d020
+      verification: verified_ocr
+  motion:
+    - term: transit
+      as_written: maneuvering quickly west to east
+      detail: NE of RLZ (not expanded in the file). The flight obtained a possible UAP on the targeting pod (TV mode) for about 20 seconds before it dimmed and disappeared from the pod.
+      origin: source_text
+      ref: doc-pursue-dow-uap-d020
+      verification: verified_ocr
+  object_count:
+    status: conflicting
+    candidates:
+      - value: several
+        as_written: several bright objects
+        origin: source_text
+        ref: doc-pursue-dow-uap-d020
+        verification: verified_ocr
+      - value: 10-20
+        as_written: POSS 10X-20X
+        origin: source_text
+        ref: doc-pursue-dow-uap-d020
+        verification: verified_ocr
+    note: cf-iraq0323-count. Both wordings are in the same file (GENTEXT and UAP table).
+  altitude:
+    value: FL600+
+    as_written: FL600+
+    precision: lower_bound
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d020
+    verification: verified_ocr
+    note: Listed for the UAP; not marked as estimated or measured. The reporting planes were at FL265.
+sensors:
+  - kind: other
+    status: known
+    value: targeting pod (SNIPER LDP) in TV mode, about 20 seconds; the file lists no radar detection and the radar fields are redacted
+details:
+  - text: The GENTEXT says none of the objects was seen in any formation as seen in prior sorties; the file does not identify those sorties.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d020
+    verification: verified_ocr
+  - text: The UAP table gives signatures No, effects on persons None, first-seen location masked.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d020
+    verification: verified_ocr
+  - text: The analyst comment says the flight compared the pod view of the possible UAP with a star and the results were different.
+    origin: source_text
+    ref: doc-pursue-dow-uap-d020
+    verification: verified_ocr
+summary: At about 23:02 Z on 31 March 2023 a two-plane F-16CM flight on a defensive counter-air sortie reported several bright objects moving quickly west to east, one tracked on the targeting pod for about 20 seconds before it dimmed and disappeared; the UAP table gives 10-20 possible objects at FL600+.
+privacy:
+  names_removed: true
+  note: Crew names, phones and e-mails are redacted in the file; no individual is named.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)
