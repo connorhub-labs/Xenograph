@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 95 | 62 | 188 | 481 |
+| [Books](#books) | 1 | 4 | 131 | 95 | 62 | 189 | 482 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 71 | 110 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 19 | 5 | 4 | 64 |
-| **All** | 2 | 8 | 173 | 152 | 74 | 271 | **680** |
+| **All** | 2 | 8 | 173 | 152 | 74 | 272 | **681** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -403,6 +403,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: A Scientist Explains What We Know (And Don't Know) (Damon passage)* (`doc-powell-2024-ufos-scientist-damon`)<br>Section of UFOs: A Scientist Explains What We Know (And Don't Know) (Powell, 2024) | Robert Powell | 2024 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
 | *UFOs: A Scientist Explains What We Know (And Don't Know) (RB-47 passage)* (`doc-powell-2024-ufos-scientist-explains-rb47`)<br>Section of UFOs: A Scientist Explains What We Know (And Don't Know) (Powell, 2024) | Robert Powell | 2024 | Pages or parts checked | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |
 | *Wilhelm Reich versus the Flying Saucers: An American Tragedy* (`doc-reich-2024-reich-versus-flying-saucers`) | James Reich | 2024 | Pointer only | [Rangeley, Maine: two lights moving into a valley, seen from a research station, 28 January 1954](events/rangeley-maine-1954-01-28.md) |  |
+| *"UFOE, p. 160" as cited by NICAP for the 18 July 1952 radio engineer entry (pointer only)* (`doc-nicap-ufoe-p160-pointer-washington-orange-discs`) | NICAP (as cited; work not identified in the entry) | n.d. | Not located | Washington, D.C., suburbs, about 2 a.m. on 18 July 1952 (orange discs in single file) (`evt-washington-suburbs-dc-1952-07-18-orange-discs`) |  |
 | *Advanced Aerial Devices Reported During the Korean War, chapter 3, "American Pilots Report UFOs over Korea" (NICAP web copy)* (`doc-haines-1990-advanced-aerial-devices-ch3`)<br>Chapter of Advanced Aerial Devices Reported During the Korean War | Richard F. Haines | n.d. | Pages or parts checked | [West-central Korea, 20 June 1952 (four of five Marine fighter pilots watch an oval object orbit their target area)](events/korea-1952-06-20.md) |  |
 | *Arquivo UFO (Alerta Brasil)* (`doc-sifete-arquivo-ufo-alerta-brasil`) | not stated | n.d. | Pages or parts checked | [Campinas "silver rain", Brazil](events/campinas-1954.md) |  |
 | *Blue Book Unknown Files (B. Sparks), case 345, p. 84, and the Blue Book file for Farmington* (`doc-sparks-bluebook-unknown-files-case-345-farmington`) | Brad Sparks | n.d. | Not located | [Farmington, New Mexico, 17 March 1950](events/farmington-new-mexico-1950-03-17.md) |  |

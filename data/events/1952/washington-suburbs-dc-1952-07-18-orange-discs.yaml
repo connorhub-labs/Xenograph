@@ -1,28 +1,143 @@
 id: evt-washington-suburbs-dc-1952-07-18-orange-discs
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Washington, D.C., suburbs, about 2 a.m. on 18 July 1952 (orange discs in single file)
 category: uap
 region: Washington, D.C., suburbs (near a radio transmitter site)
 period:
-  start:
-    as_written: 2 a.m. Friday (item printed Saturday 19 July 1952)
-    value: '1952-07-18'
-    precision: day
-    status: known
-    origin: press
-    verification: verified
-    pages: '2'
-    ref: doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs
-    note: Time zone not stated. The item says Friday; the paper is dated Saturday 19 July.
-description: 'An Associated Press item in the Bismarck Tribune of 19 July 1952 says a radio engineer, 41, chief engineer at the WRC transmitter in the Washington suburbs, saw six or seven bright orange discs in single file at 2 a.m. on Friday 18 July. They crossed the sky for about five seconds, then each veered sharply upward and disappeared. This is a different account from the 0045 golden light of the same night (evt-washington-dc-1952-07-18): other witness, different time, several objects. Whether the two are related is not stated by any source read. Not compiled yet: the details come only from the newspaper item.'
+  start: 1952-07-18T02:00
+  end: 1952-07-18T02:00
+  note: About 2 a.m.; time zone not stated by the wire item (NICAP adds EDT).
+description: At 2 a.m. on Friday 18 July 1952 the 41-year-old chief engineer at the WRC transmitter in the Washington suburbs
+  reported six or seven bright orange discs moving in single file across the sky for about five seconds; each in turn then
+  veered sharply upward and disappeared. The only source read in full is an Associated Press item of 19 July 1952; NICAP's
+  casebook entry repeats it and cites a page of "UFOE". No official file, skeptic account or other newspaper printing was
+  found. A Washington Post piece of 28 July, read only in transcription, reports a WRC engineer at the Hyattsville tower seeing
+  lights in the early hours of 20 July; whether he is the same person is not stated. This is a different account from the
+  0045 golden light of the same night (evt-washington-dc-1952-07-18).
 referenced_by:
   - doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs
 members:
+  reports:
+    - rpt-1952-07-18-washington-suburbs-orange-discs
   documents:
     - doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs
+    - doc-nicap-1952-07-casebook-washington-orange-discs-entry
+    - doc-nicap-ufoe-p160-pointer-washington-orange-discs
+    - doc-salisbury-times-1952-07-19-radio-man-sees-flying-saucers
+    - doc-washington-post-1952-07-28-sampson-saucer-outran-jet-ufocasebook
+  people:
+    - person:wrc-chief-engineer-1952
 record_meta:
   created: '2026-12-25'
   created_by: xenograph (claude)
   updated: '2026-12-25'
+case_types:
+  - lights
+duration:
+  as_written: about five seconds
+  approx_minutes: 0.1
+  source: rpt-1952-07-18-washington-suburbs-orange-discs
+witnesses_summary:
+  - role: civilian
+    note: One witness, a radio station chief engineer aged 41.
+    source: rpt-1952-07-18-washington-suburbs-orange-discs
+objects_summary:
+  text: Six or seven bright orange discs in single file, each veering sharply upward in turn.
+  source: rpt-1952-07-18-washington-suburbs-orange-discs
+timeline:
+  - when: 18 July 1952, about 2 a.m.
+    start: 1952-07-18T02:00
+    what: The WRC chief engineer sees six or seven orange discs in single file for about five seconds.
+    records:
+      - rpt-1952-07-18-washington-suburbs-orange-discs
+    sources:
+      - ref: doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs
+        strength: verified_primary
+      - ref: doc-nicap-1952-07-casebook-washington-orange-discs-entry
+        strength: secondary_only
+  - when: 19 July 1952
+    start: '1952-07-19'
+    what: An Associated Press item with a Washington dateline reports the sighting; the Bismarck Tribune prints it on page
+      2.
+    records:
+      - rpt-1952-07-18-washington-suburbs-orange-discs
+    sources:
+      - ref: doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs
+        strength: verified_primary
+  - when: 19 July 1952
+    start: '1952-07-19'
+    what: The Salisbury Times is reported, from a search snippet, to have printed an item on the same subject (page not opened).
+    records: []
+    sources:
+      - ref: doc-salisbury-times-1952-07-19-radio-man-sees-flying-saucers
+        strength: located
+  - when: 20 July 1952, early hours
+    start: '1952-07-20'
+    what: A WRC engineer at the Hyattsville tower is later reported to have seen lights (per a Post piece in transcription).
+    records: []
+    sources:
+      - ref: doc-washington-post-1952-07-28-sampson-saucer-outran-jet-ufocasebook
+        strength: secondary_only
+  - when: 28 July 1952
+    start: '1952-07-28'
+    what: The Washington Post (Paul Sampson) prints the piece naming a WRC tower engineer.
+    records: []
+    sources:
+      - ref: doc-washington-post-1952-07-28-sampson-saucer-outran-jet-ufocasebook
+        strength: secondary_only
+conflicts:
+  - id: cf-sighting-date
+    record: rpt-1952-07-18-washington-suburbs-orange-discs
+    field: observed.start
+    description: The AP item and NICAP place the WRC chief engineer's sighting at 2 a.m. on 18 July 1952. A Post piece, read
+      only in transcription, has a WRC engineer at the Hyattsville tower seeing lights in the early hours of 20 July. If these
+      are one person, the dates differ; they may instead be two sightings.
+    status: open
+    candidates:
+      - value: 1952-07-18T02:00
+        refs:
+          - doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs
+          - doc-nicap-1952-07-casebook-washington-orange-discs-entry
+      - value: 1952-07-20 (early hours)
+        refs:
+          - doc-washington-post-1952-07-28-sampson-saucer-outran-jet-ufocasebook
+    next_step: '"Lean: no pick; the sources do not say they are one sighting. Next: read the Washington Post page of 28 July
+      1952 and the Salisbury Times of 19 July."'
+open_questions:
+  - id: oq-same-witness
+    question: Is the WRC engineer of the 18 July wire item the same person as the WRC Hyattsville tower engineer of the Post
+      piece, and are the two sightings one? No source read says so.
+    records:
+      - rpt-1952-07-18-washington-suburbs-orange-discs
+  - id: oq-ufoe-p160
+    question: What does the page cited by NICAP as "UFOE, p. 160" say about this sighting?
+    records:
+      - rpt-1952-07-18-washington-suburbs-orange-discs
+  - id: oq-press
+    question: Did the Washington Evening Star, Post, Times-Herald or other papers print the item or follow it up? Only the
+      AP item in one paper was read; a Salisbury Times printing is a lead.
+    records:
+      - rpt-1952-07-18-washington-suburbs-orange-discs
+  - id: oq-official
+    question: Did the Air Force or Blue Book record the sighting? No matching entry was found; no official comment appears
+      in the item.
+    records:
+      - rpt-1952-07-18-washington-suburbs-orange-discs
+claims_ledger:
+  - claim: A radio station chief engineer saw six or seven orange discs in single file at 2 a.m. on 18 July 1952.
+    status_as_written: Single press account (AP wire) printed in one paper read; NICAP repeats it and cites the same wire.
+      No official or independent confirmation found.
+    refs:
+      - doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs
+      - doc-nicap-1952-07-casebook-washington-orange-discs-entry
+narrative_drift:
+  - topic: the sighting account
+    earliest: 'AP, 19 July 1952: six or seven bright orange discs in single file, about five seconds, each veering sharply
+      upward.'
+    later: 'NICAP casebook (undated web copy): six or seven orange discs in single file, each angling steeply upward; adds
+      EDT and a "UFOE, p. 160" citation. No change in the core account found; the UFOE page itself was not read.'
+    refs:
+      - doc-bismarck-tribune-1952-07-19-p2-washington-radio-engineer-orange-discs
+      - doc-nicap-1952-07-casebook-washington-orange-discs-entry
