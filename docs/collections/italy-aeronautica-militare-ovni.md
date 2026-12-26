@@ -8,8 +8,8 @@ This is a collection (`col-italy-aeronautica-militare-ovni`): the case lists of 
 | Releases | 4 | 33 files in the publisher's counts |
 | Documents | 39 | 37 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 0 |  |
-| Analyses | 42 | 1 different authors |
-| Reports | 42 |  |
+| Analyses | 501 | 1 different authors |
+| Reports | 501 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 3 |  |
 | Timeline entries | 10 |  |
