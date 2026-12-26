@@ -1,23 +1,157 @@
 id: evt-hart-hardin-kentucky-1973-10-16
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Hart and Hardin counties, Kentucky, glowing objects, 16 October 1973
 category: uap
 region: Kentucky, United States
 period:
-  start:
-    as_written: Tuesday night (AP, Glasgow Daily Times, Wednesday 17 October 1973)
-    value: '1973-10-16'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
-    pages: '1'
-description: 'AP item of 17 October 1973 (Glasgow Daily Times, p. 1): central Kentuckians in Hart and Hardin counties said they watched unidentified flying objects with lights on Tuesday night (16 October). A woman of about 19 near Stephensburg was said by her father to have watched an object with red and green lights land in a field and a smaller object with red and white lights come out of it; Elizabethtown state police received several reports; Munfordville officials, including the mayor, said they saw three small reddish objects and a large bluish one on Monday and Tuesday night, and a radio station man described spherical star-like objects that circled and swiftly moved near a farm on KY 88 five miles east of Munfordville. Not compiled yet: nothing beyond this one wire item has been checked.'
+  start: '1973-10-15'
+  end: '1973-10-16'
+  note: Nights of Monday 15 and Tuesday 16 October 1973 (AP item of 17 October); a NICAP table dates a Munfordville case 14
+    October.
+description: 'AP item of 17 October 1973 (Glasgow Daily Times, p. 1): central Kentuckians in Hart and Hardin counties said
+  they watched unidentified flying objects with lights on Tuesday night (16 October). A woman of about 19 near Stephensburg
+  was said by her father to have watched an object with red and green lights land in a field and a smaller object with red
+  and white lights come out of it; Elizabethtown state police received several reports; Munfordville officials, including
+  the mayor, said they saw three small reddish objects and a large bluish one on Monday and Tuesday night, and a radio station
+  man described spherical star-like objects that circled and swiftly moved near a farm on KY 88 five miles east of Munfordville.
+  Sources are thin: one AP item printed in one paper read in full, one NICAP table row pair known second-hand, and one unplaced
+  newspaper snippet. No named witness, official statement or investigation was found.'
 referenced_by:
   - doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
-members: {}
+members:
+  reports:
+    - rpt-1973-10-15-munfordville-kentucky-officials-objects
+    - rpt-1973-10-16-stephensburg-kentucky-landing-account
+    - rpt-1973-10-16-ky88-munfordville-spherical-objects
+  documents:
+    - doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+    - doc-nicap-wave73-rsid-ufo-wave-1973
+    - doc-eberhart-geobibliography-of-anomalies
+    - doc-courier-journal-ap-munfordville-wloc-lead
+  people:
+    - group:munfordville-1973-officials
+    - witness:hart-hardin-1973-10-ky88-radio-man
+    - witness:hart-hardin-1973-10-stephensburg-woman
+    - witness:hart-hardin-1973-10-stephensburg-father
+    - group:hart-hardin-1973-elizabethtown-state-police
 record_meta:
   created: '2026-12-24'
   created_by: xenograph (claude)
+  updated: '2026-12-25'
+write_up: docs/events/hart-hardin-kentucky-1973-10-16.md
+case_types:
+  - lights
+  - multiple_witness_wave
+witnesses_summary:
+  - role: official
+    note: Munfordville officials including the mayor (not named).
+    source: rpt-1973-10-15-munfordville-kentucky-officials-objects
+  - role: civilian
+    note: A radio station man; a woman of about 19 (second-hand through her father).
+    source: rpt-1973-10-16-ky88-munfordville-spherical-objects
+  - role: police
+    note: State police at Elizabethtown received several reports; no officer is said to have seen anything.
+    source: doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+objects_summary:
+  text: Lights in red, green, white, reddish and bluish; an object said to land in a field with a smaller one coming out of
+    it; spherical star-like objects that circled.
+  source: doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+timeline:
+  - when: Sun 14 October 1973 (as coded)
+    start: '1973-10-14'
+    what: A NICAP 1973 wave table lists a Munfordville, Kentucky, case dated 731014, one witness, code C2 (as coded; the codes
+      were not checked).
+    sources:
+      - ref: doc-nicap-wave73-rsid-ufo-wave-1973
+        strength: secondary_only
+  - when: Mon 15 October 1973 (night)
+    start: '1973-10-15'
+    what: Munfordville officials, including the mayor, say they saw three small reddish objects and a large bluish one on
+      this night and the next.
+    records:
+      - rpt-1973-10-15-munfordville-kentucky-officials-objects
+    sources:
+      - ref: doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+        strength: verified_primary
+  - when: Tue 16 October 1973 (night)
+    start: '1973-10-16'
+    what: A woman of about 19 near Stephensburg is said by her father to have watched an object with red and green lights
+      land in a field and a smaller object with red and white lights come out of it. The NICAP table lists a Stephensburg
+      case dated 731016, one witness, code NL.
+    records:
+      - rpt-1973-10-16-stephensburg-kentucky-landing-account
+    sources:
+      - ref: doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+        strength: verified_primary
+      - ref: doc-nicap-wave73-rsid-ufo-wave-1973
+        strength: secondary_only
+  - when: Tue 16 October 1973 (night)
+    start: '1973-10-16'
+    what: A radio station man describes spherical, star-like objects that circled and moved swiftly near a farm on KY 88 east
+      of Munfordville; Elizabethtown state police receive several reports.
+    records:
+      - rpt-1973-10-16-ky88-munfordville-spherical-objects
+    sources:
+      - ref: doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+        strength: verified_primary
+  - when: Wed 17 October 1973
+    start: '1973-10-17'
+    what: The AP item "Hart Countians Report Strange Glowing Objects" (Elizabethtown dateline) is printed on page 1 of the
+      Glasgow Daily Times.
+    sources:
+      - ref: doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+        strength: verified_primary
+conflicts:
+  - id: cf-munfordville-date
+    record: rpt-1973-10-15-munfordville-kentucky-officials-objects
+    field: observed.start
+    description: The AP item gives Monday and Tuesday night (15 and 16 October 1973) for the Munfordville sightings; the NICAP
+      table dates a Munfordville case 14 October 1973.
+    status: open
+    candidates:
+      - value: Monday and Tuesday night, 15 and 16 October 1973
+        refs:
+          - doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+      - value: 731014 (14 October 1973)
+        refs:
+          - doc-nicap-wave73-rsid-ufo-wave-1973
+    next_step: 'Lean: both are second-hand dates, nothing picked. Next: read Eberhart pp. 511 and 514 and the Hart County
+      weekly of 18 Oct 1973.'
+open_questions:
+  - id: oq-hart-hardin-ap-text
+    question: Does the full AP text name the mayor, the radio man or the reporter, and give times of night? The recorded summary
+      gives none.
+  - id: oq-hart-hardin-local
+    question: Do the Elizabethtown, Louisville and Hart County papers of 17 and 18 October 1973 carry a fuller or different
+      account?
+  - id: oq-hart-hardin-wloc
+    question: Is the Courier-Journal snippet about station WLOC and lights joining and parting about these nights, and which
+      year and date is it?
+    records:
+      - rpt-1973-10-16-ky88-munfordville-spherical-objects
+  - id: oq-hart-hardin-codes
+    question: What do the NICAP codes C2 and NL mean, and what do Eberhart pp. 511 and 514 say?
+claims_ledger:
+  - claim: An object with red and green lights landed in a field near Stephensburg and a smaller object came out of it.
+    status_as_written: Relayed by the witness's father in one AP item; no police or other confirmation was found.
+    independent_sources: One wire item; a NICAP table row lists a Stephensburg case of the same date without description.
+    refs:
+      - doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+      - doc-nicap-wave73-rsid-ufo-wave-1973
+  - claim: Munfordville officials saw three small reddish objects and a large bluish one on two nights.
+    status_as_written: Stated by unnamed officials in the AP item; the NICAP table dates a Munfordville case one day earlier.
+    independent_sources: One wire item.
+    refs:
+      - doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+      - doc-nicap-wave73-rsid-ufo-wave-1973
+narrative_drift:
+  - topic: Retellings
+    earliest: '17 Oct 1973, AP item in the Glasgow Daily Times: the only account found.'
+    later: No later retelling was found. The NICAP table (undated) and its Eberhart references give dates and witness counts
+      only; a Courier-Journal snippet of unconfirmed date is a lead.
+    refs:
+      - doc-glasgow-daily-times-1973-10-17-ufo-sightings-now-widespread
+      - doc-nicap-wave73-rsid-ufo-wave-1973
+      - doc-courier-journal-ap-munfordville-wloc-lead
