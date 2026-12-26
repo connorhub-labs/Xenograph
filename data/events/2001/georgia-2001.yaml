@@ -1,25 +1,230 @@
 id: evt-georgia-2001
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Georgia, 2001 (diplomatic cable)
+record_status: in_progress
+title: Kodori Gorge airspace incident and the "UFOs over Georgia" cable, Georgia, Oct 2001
 category: uap
 period:
-  start:
-    as_written: 10/28/2001-10/29/2001
-    value: '2001'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
-description: 'A diplomatic cable; the catalog says: "On October 28-29, there was an incident alleged by the Georgian
-  Foreign Ministry that Russian aircraft had violated Georgian airspace and bombed areas of the Kodori Gorge." Place:
-  Georgia. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the
-  PURSUE catalog has been checked.'
+  start: '2001-10-28'
+  end: '2001-10-29'
+  note: 'Cable: 28-29 Oct 2001; the Jamestown Monitor says 27-29 Oct (see cf-kodori-dates).'
+description: A Georgian allegation that Russian aircraft violated Georgian airspace and bombed the Kodori Gorge
+  on 28-29 Oct 2001, the Russian denials given to the US ambassador on 30 Oct, and the cable recording them, in
+  which a Russian foreign ministry desk chief remarked that reports of planes might as well have been about "UFOs".
+  The sources describe aircraft; none reports an unidentified object. The cable was declassified in 2026 and appears
+  in the PURSUE release.
 referenced_by:
   - col-pursue
   - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
-members: {}
+members:
+  reports:
+    - rpt-2001-10-28-kodori-gorge-alleged-air-attack
+  documents:
+    - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+    - doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+    - doc-un-s-2001-1008
+    - doc-bbc-2001-10-29-georgia-says-russia-bombed-villages
+    - doc-rferl-2001-10-29-caucasus-report
+    - doc-cnn-2001-10-27-russia-pulls-armour-abkhazia
+    - doc-militarnyi-2026-05-10-cable-coverage
+    - doc-united24-2026-05-cable-coverage
+  people:
+    - person:vershbow-alexander
+    - person:mamedov-russian-mfa
+    - person:tereoken-russian-mfa
+    - person:krol-george
+  analyses:
+    - ana-usembassy-moscow-2001-kodori-comment
+    - ana-russia-mfa-mod-2001-kodori-denial
+    - ana-abkhaz-officials-2001-kodori-statements
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: Kodori Gorge, Abkhazia, Georgia
+write_up: docs/events/georgia-2001.md
+objects_summary:
+  text: Aircraft (planes and helicopters) alleged by Georgia to have bombed the gorge; Russia denied flights. No
+    unidentified object is described.
+  source: doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+explanation_families:
+  - id: russian_aircraft
+    label: Russian aircraft
+  - id: abkhaz_or_other_aircraft
+    label: Abkhaz helicopters or aircraft of another side
+timeline:
+  - when: 25-28 Oct 2001
+    start: '2001-10-25'
+    what: Georgian parliament speaker Zvania visits Moscow; tone positive, "no practical outcome" (cable).
+    records: []
+    sources:
+      - ref: doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+        strength: verified_primary
+  - when: 27-29 Oct 2001
+    start: '2001-10-27'
+    what: 'Bombing and strafing of the Kodori Gorge alleged (Jamestown: 27-29 Oct; cable: 28-29 Oct).'
+    records:
+      - rpt-2001-10-28-kodori-gorge-alleged-air-attack
+    sources:
+      - ref: doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+        strength: located
+      - ref: doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+        strength: verified_primary
+  - when: 28 Oct 2001
+    start: '2001-10-28'
+    what: Georgian foreign ministry protest; Georgian defense ministry claim of the day's attacks (press).
+    records:
+      - rpt-2001-10-28-kodori-gorge-alleged-air-attack
+    sources:
+      - ref: doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+        strength: located
+  - when: 29 Oct 2001, morning
+    start: 2001-10-29T08:00
+    what: First trainload of equipment leaves the Gudauta base into Russia; two more wait for Abkhaz permission
+      (cable).
+    records: []
+    sources:
+      - ref: doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+        strength: verified_primary
+  - when: 30 Oct 2001
+    start: '2001-10-30'
+    what: Ambassador Vershbow raises the reports with Deputy FM Mamedov and the Georgia desk chief; both deny Russian
+      flights; the desk chief says reports of planes might as well have been about "UFOs". Cable sent that day.
+    records:
+      - ana-russia-mfa-mod-2001-kodori-denial
+      - ana-usembassy-moscow-2001-kodori-comment
+    sources:
+      - ref: doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+        strength: verified_primary
+  - when: 31 Oct 2001
+    start: '2001-10-31'
+    what: Jamestown Monitor analysis; Abkhaz statements conflict.
+    records:
+      - ana-abkhaz-officials-2001-kodori-statements
+    sources:
+      - ref: doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+        strength: located
+  - when: 25 Feb 2026
+    start: '2026-02-25'
+    what: Cable declassified in full by the State Department.
+    records: []
+    sources:
+      - ref: doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+        strength: verified_primary
+  - when: 8 May 2026
+    start: '2026-05-08'
+    what: Cable released in PURSUE release 01.
+    records: []
+    sources:
+      - ref: doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+        strength: verified_primary
+  - when: 10-11 May 2026
+    start: '2026-05-10'
+    what: Militarnyi and United24 report on the cable.
+    records: []
+    sources:
+      - ref: doc-militarnyi-2026-05-10-cable-coverage
+        strength: secondary_only
+      - ref: doc-united24-2026-05-cable-coverage
+        strength: secondary_only
+conflicts:
+  - id: cf-kodori-who
+    record: rpt-2001-10-28-kodori-gorge-alleged-air-attack
+    field: what flew
+    status: open
+    description: Georgia alleges Russian aircraft bombed the gorge; Russian ministries deny it and the desk chief
+      points to Abkhaz helicopters and, loosely, any side; the embassy comment judges Russian planes most likely.
+      An Abkhaz official is reported to have admitted Abkhaz air strikes while another denied them. Nothing is picked.
+    candidates:
+      - value: Russian aircraft
+        refs:
+          - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+      - value: Abkhaz helicopters
+        refs:
+          - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+          - doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+      - value: aircraft of an unspecified side
+        refs:
+          - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+  - id: cf-kodori-dates
+    record: rpt-2001-10-28-kodori-gorge-alleged-air-attack
+    field: observed.start
+    status: open
+    description: The cable gives 28-29 Oct; the Jamestown Monitor gives 27-29 Oct.
+    candidates:
+      - value: 28-29 Oct 2001
+        refs:
+          - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+      - value: 27-29 Oct 2001
+        refs:
+          - doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+  - id: cf-kodori-numbers
+    record: rpt-2001-10-28-kodori-gorge-alleged-air-attack
+    field: aircraft numbers and types
+    status: open
+    description: 'Georgian figures reach us only second-hand: up to ten aircraft (Jamestown); four aircraft and
+      six helicopters (a 2026 press snippet citing the Georgian defense ministry). The cable gives none. A UN report
+      is said to mention two helicopters and a jet but has not been opened.'
+    candidates:
+      - value: up to ten aircraft
+        refs:
+          - doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+      - value: four aircraft and six helicopters
+        refs:
+          - doc-militarnyi-2026-05-10-cable-coverage
+open_questions:
+  - id: oq-tbilisi-3087
+    question: What did Tbilisi 3087 and Moscow 13072, the cable's references, say about the Georgian allegation?
+      Are they in the PURSUE release?
+    records:
+      - rpt-2001-10-28-kodori-gorge-alleged-air-attack
+    next_sources:
+      - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+  - id: oq-un-report
+    question: Does UN report S/2001/1008 attribute the bombing to Abkhaz forces, and what aircraft does it name?
+    records:
+      - rpt-2001-10-28-kodori-gorge-alleged-air-attack
+    next_sources:
+      - doc-un-s-2001-1008
+  - id: oq-aircraft-types
+    question: What aircraft types and numbers were involved? No source read in full says.
+    records:
+      - rpt-2001-10-28-kodori-gorge-alleged-air-attack
+  - id: oq-desk-chief-name
+    question: Is "Tereoken" a transliteration of a known surname? The cable gives no other form.
+    records:
+      - person:tereoken-russian-mfa
+  - id: oq-ufo-research
+    question: Has any UFO-research or skeptic source discussed the cable? None was found.
+    records: []
+claims_ledger:
+  - claim: Russian planes bombed the Kodori Gorge on 28-29 Oct 2001
+    status_as_written: Alleged by the Georgian foreign ministry; denied by Russia; the embassy comment finds the
+      denials hard to accept
+    independent_sources: 0 read in full beyond the cable
+    refs:
+      - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+      - doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+  - claim: Abkhaz helicopters bombed the gorge
+    status_as_written: Stated by the Russian desk chief; one Abkhaz official reportedly admitted air strikes, another
+      denied
+    independent_sources: 1 verified (cable), 1 page summary
+    refs:
+      - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+      - doc-jamestown-monitor-2001-10-31-russian-air-raids-georgia
+  - claim: Russia offered UFOs as an explanation
+    status_as_written: The desk chief said reports of planes might as well have been about "UFOs"; the cable does
+      not present it as an offered explanation
+    independent_sources: 1 (cable)
+    refs:
+      - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+narrative_drift:
+  - topic: Who made the UFO remark
+    earliest: 'Cable, 30 Oct 2001 (public only from 2026): the desk chief says reports of planes might as well have
+      been about "UFOs"; the embassy comment calls the suggestion humorous'
+    later: 'PURSUE catalog line: "Russians denied any of the claims and said that it could have been UFOs"; United24
+      (May 2026) presents it as the ambassador mocking the denial'
+    refs:
+      - doc-pursue-state-department-uap-cable-003-tbilisi-georgia-october-30-2001
+      - doc-united24-2026-05-cable-coverage
+    note: The cable puts the remark in the desk chief's mouth and the "humorous" comment in the embassy's.
