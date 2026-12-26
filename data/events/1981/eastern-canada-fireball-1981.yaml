@@ -1,0 +1,160 @@
+id: evt-eastern-canada-fireball-1981-05-24
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Eastern Canada fireball reports, 24-25 May 1981
+category: uap
+period:
+  start: '1981-05-24'
+  end: '1981-05-25'
+  note: Local date 24 May (evening, Atlantic zones) is 25 May in UTC; the teletypes give 0120Z-0130Z on 25 May. The Fredericton card gives 24 May with a time that is not clearly evening.
+description: "Four papers in the Canadian government's NRC files (Part 19 of the FOIA set, running pp. 5413-5416) report a very bright light in the sky over eastern Canada at about the same moment: near Larouche, Quebec (orange, 5 or 6 seconds), from three airliners in the Montreal and Quebec City area (a large green object that broke up, 1 or 2 minutes), at the Fredericton airport control tower (a white to greenish ball with an orange trail, 3-4 seconds) and in the Labrador City area (very bright, with sparks and smoke, southeast to northwest). The senders' own subject lines call two of them meteorite observations and one a UFO report. The NRC filed them as N81/40A-D. Only these official papers were found: no press, UFO-research or skeptic comment on the case turned up."
+members:
+  reports: ["canada-1981-05-25-larouche-p5413", "canada-1981-05-25-montreal-vortac-p5414", "canada-1981-05-24-fredericton-p5415", "canada-1981-05-25-labrador-city-area-p5416"]
+  documents: ["doc-lac-foia-part-19", "doc-lac-1981-05-25-mont-apica-teletype-p5413", "doc-lac-1981-05-25-north-bay-ufo-report-p5414", "doc-lac-1981-05-24-fredericton-fireball-card-p5415", "doc-lac-1981-05-25-rcc-halifax-meteorite-observation-p5416"]
+  people: [witness:fireball-1981-larouche, witness:fireball-1981-fredericton, group:fireball-1981-airline-crews]
+  analyses: ["ana-canada-1981-05-25-mont-apica-meteorites-label", "ana-canada-1981-05-25-airline-pilots-disintegrating-space-object", "ana-canada-1981-05-25-rcc-halifax-meteorite-observation-label"]
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude, Sonnet 5.5)
+conflicts:
+  - id: cf-fireball81-time-fredericton
+    record: canada-1981-05-24-fredericton-p5415
+    field: observed.start
+    description: The Fredericton card gives 10:23 AST on 24 May with no am or pm; the other three papers give 0120Z, 0123Z and 0130Z on 25 May (about 21:20-21:30 Atlantic daylight time, computed at UTC-4). A card time of 10:23 pm AST would be 0223Z, about an hour after the others; the page does not say which was meant, or whether AST here means standard or daylight time.
+    status: open
+    candidates:
+      - value: Fredericton card, 10:23 AST, 24 May
+        refs: [doc-lac-1981-05-24-fredericton-fireball-card-p5415]
+      - value: Mont Apica, North Bay and Halifax teletypes, 0120Z-0130Z, 25 May
+        refs: [doc-lac-1981-05-25-mont-apica-teletype-p5413, doc-lac-1981-05-25-north-bay-ufo-report-p5414, doc-lac-1981-05-25-rcc-halifax-meteorite-observation-p5416]
+    related_analyses: []
+    next_step: "Lean: none; the card does not mark am or pm. Next: look for the reporter's own account or a press note giving the clock time, and for the zone the Fredericton tower used in May 1981."
+  - id: cf-fireball81-colour
+    record: canada-1981-05-25-montreal-vortac-p5414
+    field: appearance.colour
+    description: "The papers describe different colours (as written; the observers saw it from different places): orange at Larouche, large bright green from the airliners, white to greenish with a long orange trail at Fredericton; the Halifax teletype gives no colour."
+    status: open
+    candidates:
+      - value: Larouche, orange
+        refs: [doc-lac-1981-05-25-mont-apica-teletype-p5413]
+      - value: Airliners, large bright green
+        refs: [doc-lac-1981-05-25-north-bay-ufo-report-p5414]
+      - value: Fredericton, white to greenish ball with orange trail
+        refs: [doc-lac-1981-05-24-fredericton-fireball-card-p5415]
+    related_analyses: []
+    next_step: "Lean: different observers and distances, so the differences are recorded, not reconciled. Next: look for further observer accounts."
+  - id: cf-fireball81-duration
+    record: canada-1981-05-25-montreal-vortac-p5414
+    field: observed.duration
+    description: Durations written are 5 or 6 seconds (Larouche), 1 or 2 minutes (airliners), 3-4 seconds (Fredericton) and unknown (Labrador City area).
+    status: open
+    candidates:
+      - value: Larouche, 5 or 6 seconds
+        refs: [doc-lac-1981-05-25-mont-apica-teletype-p5413]
+      - value: Airliners, short period about 1 or 2 minutes
+        refs: [doc-lac-1981-05-25-north-bay-ufo-report-p5414]
+      - value: Fredericton, 3-4 seconds
+        refs: [doc-lac-1981-05-24-fredericton-fireball-card-p5415]
+    related_analyses: []
+    next_step: "Lean: the North Bay figure is the longest by a factor of ten; nothing picked. Next: the airline crews' own reports, if any survive."
+region: Eastern Canada (Quebec, New Brunswick, Labrador)
+write_up: docs/events/eastern-canada-fireball-1981.md
+case_types: [aircrew, lights, multiple_witness_wave, government_release]
+duration:
+  as_written: 5 or 6 seconds (Larouche); 1 or 2 minutes (airliners); 3-4 seconds (Fredericton)
+  source: doc-lac-1981-05-25-mont-apica-teletype-p5413
+  note: The Larouche teletype gives the earliest observation time of the four papers; the others differ, see conflict cf-fireball81-duration. The Labrador City area teletype gives no duration.
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: A private observer near Larouche, not named.
+    source: canada-1981-05-25-larouche-p5413
+  - role: aircrew
+    note: Crews of three airliners named by flight number in one teletype; whether all three saw it is not clear from the page.
+    source: canada-1981-05-25-montreal-vortac-p5414
+  - role: official
+    count: 1
+    note: An observer in the Fredericton airport control tower, role as given by the place on the card.
+    source: canada-1981-05-24-fredericton-p5415
+  - role: unknown
+    note: Observers unknown; reported through the RCMP and Wabush Flight Service Station.
+    source: canada-1981-05-25-labrador-city-area-p5416
+objects_summary:
+  text: A very bright light, orange, green or white to greenish by observer, high in the sky, with a trail, sparks or smoke in some papers.
+  source: canada-1981-05-25-larouche-p5413
+explanation_families:
+  - id: meteor_fireball
+    label: Meteor or fireball (as the senders' subject lines label it)
+  - id: space_debris
+    label: Re-entering space debris (the pilots' remark)
+timeline:
+  - when: 24 May 1981, 10:23 AST as written
+    start: '1981-05-24'
+    what: Date and time written on the Fredericton control tower fireball card; am or pm not marked (see cf-fireball81-time-fredericton).
+    records: [canada-1981-05-24-fredericton-p5415]
+    sources:
+      - ref: doc-lac-1981-05-24-fredericton-fireball-card-p5415
+        strength: verified_primary
+  - when: 25 May 1981, 0120Z (evening of 24 May in Atlantic zones)
+    start: '1981-05-25T01:20:00Z'
+    what: Time of observation written on the Mont Apica teletype for the very bright orange light near Larouche (about 21:20 Atlantic daylight time, computed).
+    records: [canada-1981-05-25-larouche-p5413]
+    sources:
+      - ref: doc-lac-1981-05-25-mont-apica-teletype-p5413
+        strength: verified_primary
+  - when: 25 May 1981, 0123Z
+    start: '1981-05-25T01:23:00Z'
+    what: Time given on the North Bay teletype for the large bright green object seen from three airliners in the Montreal and Quebec City area.
+    records: [canada-1981-05-25-montreal-vortac-p5414]
+    sources:
+      - ref: doc-lac-1981-05-25-north-bay-ufo-report-p5414
+        strength: verified_primary
+  - when: 25 May 1981, 0130Z
+    start: '1981-05-25T01:30:00Z'
+    what: Event time on the RCC Halifax teletype for the very bright object with sparks and smoke in the Labrador City area; reported 0221Z.
+    records: [canada-1981-05-25-labrador-city-area-p5416]
+    sources:
+      - ref: doc-lac-1981-05-25-rcc-halifax-meteorite-observation-p5416
+        strength: verified_primary
+  - when: 25 May 1981, 0240Z
+    start: '1981-05-25T02:40:00Z'
+    what: Header time of the North Bay teletype to NDOC Ottawa, information NRC for the Herzberg Institute of Astrophysics.
+    sources:
+      - ref: doc-lac-1981-05-25-north-bay-ufo-report-p5414
+        strength: verified_primary
+  - when: 25 May 1981, 0300Z
+    start: '1981-05-25T03:00:00Z'
+    what: Header time of the RCC Halifax teletype; the NRC records stamp on it is dated 25 May 1981.
+    sources:
+      - ref: doc-lac-1981-05-25-rcc-halifax-meteorite-observation-p5416
+        strength: verified_primary
+open_questions:
+  - id: oq-fireball81-satellite-decays
+    question: McDowell's General Catalog of Artificial Space Objects lists decays dated 24-25 May 1981 (for instance a Soyuz-U rocket stage, 1981-048B, dated 25 May); the catalogue gives dates only, no time or ground track. Did any pass over eastern Canada near 0120Z? No orbit was computed and no source links any of them to these papers.
+  - id: oq-fireball81-fredericton-time
+    question: Was the Fredericton card's 10:23 an evening time, and in which zone?
+  - id: oq-fireball81-handwriting
+    question: What does the handwritten note on the North Bay teletype page (p. 5414) say? It is not clearly legible.
+  - id: oq-fireball81-press
+    question: Did Quebec, New Brunswick or Labrador papers print anything on 25-26 May 1981? None was found; the leads (Le Soleil, Le Quotidien, the Fredericton papers) were not read.
+  - id: oq-fireball81-nrc-reply
+    question: Did NRC's Herzberg Institute or its Meteor Centre reply? No reply is in running pp. 5413-5417.
+  - id: oq-fireball81-other-observers
+    question: Did meteor observers elsewhere (for example in the north-eastern United States) report the same fireball? None was found.
+claims_ledger:
+  - claim: A very bright light was seen at about 0120Z-0130Z on 25 May 1981 from Larouche, from three airliners, and in the Labrador City area.
+    status_as_written: Three teletypes, each filed separately; the Fredericton card has a different, unclear time
+    refs: ["doc-lac-1981-05-25-mont-apica-teletype-p5413", "doc-lac-1981-05-25-north-bay-ufo-report-p5414", "doc-lac-1981-05-24-fredericton-fireball-card-p5415", "doc-lac-1981-05-25-rcc-halifax-meteorite-observation-p5416"]
+  - claim: The pilots said the object could have been a disintegrating space object.
+    status_as_written: Item H of the North Bay teletype, second-hand
+    refs: [doc-lac-1981-05-25-north-bay-ufo-report-p5414]
+narrative_drift:
+  - topic: Colour
+    earliest: Orange (Mont Apica teletype, Larouche)
+    later: Large bright green (North Bay, airliners); white to greenish with orange trail (Fredericton card); none given (Halifax)
+    refs: ["doc-lac-1981-05-25-mont-apica-teletype-p5413", "doc-lac-1981-05-25-north-bay-ufo-report-p5414", "doc-lac-1981-05-24-fredericton-fireball-card-p5415", "doc-lac-1981-05-25-rcc-halifax-meteorite-observation-p5416"]
+  - topic: Duration
+    earliest: 5 or 6 seconds (Mont Apica teletype)
+    later: 1 or 2 minutes (North Bay); 3-4 seconds (Fredericton card)
+    refs: ["doc-lac-1981-05-25-mont-apica-teletype-p5413", "doc-lac-1981-05-25-north-bay-ufo-report-p5414", "doc-lac-1981-05-24-fredericton-fireball-card-p5415"]
