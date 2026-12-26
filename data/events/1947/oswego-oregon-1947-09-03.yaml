@@ -1,0 +1,199 @@
+id: evt-oswego-oregon-1947
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Oswego, Oregon, 3 September 1947
+category: uap
+period:
+  start: '1947-09-03'
+  end: '1947-09-17'
+  note: From the sighting to the stamped date of the FBI Portland memorandum; list entries run to 2003.
+description: A woman in Oswego, Oregon, watching a plane overhead at about 12:15 p.m. on 3 September 1947, reported
+  12 to 15 round silver objects at high altitude. Blue Book kept it as Sign Incident 51 and its listing evaluates
+  it unidentified; Project Grudge in 1949 reached no conclusion for lack of information, and an astronomer's note
+  in the file (attributed to Hynek) found nothing astronomical and named planes at a distance or balloons as alternatives.
+  An FBI Portland memorandum, read only in summary, adds that two children were present, that some objects rotated
+  and that one fell slowly, and gives "approximately two dozen". No press report and no skeptic comment specific
+  to the case has been found.
+region: Oswego (now Lake Oswego), Oregon, United States
+write_up: docs/events/oswego-oregon-1947.md
+case_types:
+  - multiple_witness_wave
+  - government_release
+duration:
+  as_written: not stated
+  note: Blue Book marks time in sight not stated; the FBI summary gives none.
+  source: bluebook-1947-09-03-oswego-oregon
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: An adult woman, a housewife per Grudge; the FBI summary says two children were with her.
+    source: bluebook-1947-09-03-oswego-oregon
+objects_summary:
+  source: bluebook-1947-09-03-oswego-oregon
+  text: Twelve to fifteen round silver objects at high altitude; the FBI memorandum says about two dozen, some rotating,
+    one falling slowly.
+members:
+  reports:
+    - bluebook-1947-09-03-oswego-oregon
+    - rpt-1947-09-03-oswego-fbi-account
+  documents:
+    - doc-bb-1947-09-03-oswego-incident-51
+    - doc-fbi-1947-62-hq-83894-sec2-oswego
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-02
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-bluebook-unknowns-list-oswegooregon19470903
+    - doc-gross-2003-bluebook-unknowns-1947-oswego
+    - doc-gross-1947-revision-oswego-p63
+    - doc-condon-1968-s5ch2-grudge-incident-51
+    - doc-oregonian-1947-09-04-oswego-lead
+  analyses:
+    - ana-bluebook-1947-09-03-oswego-oregon-af-evaluation
+    - ana-amc-1949-grudge-incident-51-oswego
+    - ana-hynek-1949-incident-51-oswego
+timeline:
+  - when: Blue Book listing
+    start: 1947-09
+    what: The case listing carries the entry with the evaluation Unidentified.
+    records:
+      - bluebook-1947-09-03-oswego-oregon
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 3 Sep 1947, 12:15
+    start: 1947-09-03T12:15-08:00
+    what: A woman in Oswego sees 12 to 15 round silver objects at high altitude while watching a local plane (Blue
+      Book check-list); the FBI memorandum says about noon.
+    records:
+      - bluebook-1947-09-03-oswego-oregon
+      - rpt-1947-09-03-oswego-fbi-account
+    sources:
+      - ref: doc-bb-1947-09-03-oswego-incident-51
+        strength: verified_primary
+      - ref: doc-fbi-1947-62-hq-83894-sec2-oswego
+        strength: located
+  - when: 4 Sep 1947
+    start: '1947-09-04'
+    what: FBI Portland teletype to the Director reports the sighting and says the woman is to be interviewed (summary
+      of OCR text).
+    records:
+      - rpt-1947-09-03-oswego-fbi-account
+    sources:
+      - ref: doc-fbi-1947-62-hq-83894-sec2-oswego
+        strength: located
+  - when: c. 13 Sep 1947
+    start: '1947-09-13'
+    what: 'SAC Portland memorandum reports the interview: two children present, some objects rotating, one falling
+      slowly. The date is garbled; the stamp reads about 17 September.'
+    records:
+      - rpt-1947-09-03-oswego-fbi-account
+    sources:
+      - ref: doc-fbi-1947-62-hq-83894-sec2-oswego
+        strength: located
+  - when: '1949'
+    start: '1949'
+    what: Project Grudge summary of Incident 51 reaches no conclusion for lack of further information; an astronomer's
+      note follows.
+    records:
+      - bluebook-1947-09-03-oswego-oregon
+    sources:
+      - ref: doc-bb-1947-09-03-oswego-incident-51
+        strength: verified_primary
+  - when: 2003 onward
+    start: '2003-11-13'
+    what: Gross and NICAP lists of Blue Book unknowns repeat the card data (NICAP gives the place as Lake Oswego).
+    records:
+      - bluebook-1947-09-03-oswego-oregon
+    sources:
+      - ref: doc-gross-2003-bluebook-unknowns-1947-oswego
+        strength: located
+      - ref: doc-nicap-bluebook-unknowns-list-oswegooregon19470903
+        strength: located
+conflicts:
+  - id: cf-oswego-object-count
+    record: rpt-1947-09-03-oswego-fbi-account
+    field: Number of objects
+    description: Blue Book and the FBI teletype give 12 to 15; the FBI memorandum reads about two dozen.
+    status: open
+    candidates:
+      - value: 12-15
+        refs:
+          - doc-bb-1947-09-03-oswego-incident-51
+          - doc-fbi-1947-62-hq-83894-sec2-oswego
+      - value: about two dozen (OCR reading uncertain)
+        refs:
+          - doc-fbi-1947-62-hq-83894-sec2-oswego
+    next_step: '"Lean: none. Next: read p. 94 of the FBI section on the scan."'
+  - id: cf-oswego-motion-detail
+    record: rpt-1947-09-03-oswego-fbi-account
+    field: Reported motion
+    description: Blue Book records no motion; the FBI memorandum adds rotation and one object falling slowly. A
+      difference of content, not a contradiction.
+    status: open
+    candidates:
+      - value: no motion stated
+        refs:
+          - doc-bb-1947-09-03-oswego-incident-51
+      - value: some rotating, one falling slowly
+        refs:
+          - doc-fbi-1947-62-hq-83894-sec2-oswego
+    next_step: '"Lean: none. Next: check the FBI page image."'
+open_questions:
+  - id: oq-oswego-fbi-scan
+    question: What do pp. 92 and 94 of the FBI section say on the scan, including the memorandum date and the object
+      count?
+    records:
+      - rpt-1947-09-03-oswego-fbi-account
+    next_sources:
+      - doc-fbi-1947-62-hq-83894-sec2-oswego
+  - id: oq-oswego-press
+    question: Did a Portland paper print the sighting about 4 September 1947?
+    records: []
+    next_sources:
+      - doc-oregonian-1947-09-04-oswego-lead
+  - id: oq-oswego-grouped
+    question: What are the Grudge incidents 5-9 and 12-16 that the astronomer's note groups it with?
+    records: []
+    next_sources:
+      - doc-bb-1947-09-03-oswego-incident-51
+  - id: oq-oswego-naid
+    question: Which National Archives catalog number holds the case-file PDF? The archive.org copy of the microfilm
+      roll was used and no catalog number was identified.
+    records:
+      - bluebook-1947-09-03-oswego-oregon
+    next_sources:
+      - doc-nara-t1206-roll-02
+claims_ledger:
+  - claim: 12 to 15 round silver objects were seen at high altitude over Oswego.
+    refs:
+      - doc-bb-1947-09-03-oswego-incident-51
+      - doc-fbi-1947-62-hq-83894-sec2-oswego
+    status_as_written: 'Blue Book check-list (read on the page image): 12-15; FBI memorandum: about two dozen.'
+  - claim: The case is unidentified.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-bb-1947-09-03-oswego-incident-51
+    status_as_written: 'Hand-marked UNIDENTIFIED on the record card; Grudge 1949: no conclusion can be reached.'
+narrative_drift:
+  - topic: Number of objects
+    earliest: 12-15 (FBI teletype 4 Sep 1947; Blue Book card)
+    later: About two dozen (FBI memorandum, c. 13 Sep 1947, OCR reading)
+    refs:
+      - doc-bb-1947-09-03-oswego-incident-51
+      - doc-fbi-1947-62-hq-83894-sec2-oswego
+  - topic: Place
+    earliest: Oswego, Ore. (Blue Book 1947-49)
+    later: Lake Oswego (NICAP list); the date of any renaming was not checked
+    refs:
+      - doc-bb-1947-09-03-oswego-incident-51
+      - doc-nicap-bluebook-unknowns-list-oswegooregon19470903
+  - topic: Town or city
+    earliest: '"city" (astronomer''s note, 1949)'
+    later: '"town" in some summaries of the case'
+    refs:
+      - doc-bb-1947-09-03-oswego-incident-51
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude, Sonnet 5.5)
