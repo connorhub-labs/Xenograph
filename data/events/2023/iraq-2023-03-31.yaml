@@ -1,24 +1,192 @@
 id: evt-iraq-2023-03-31
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Iraq, 31 March 2023 (mission report)
+record_status: in_progress
+title: Iraq, 31 March 2023 (several bright objects on a targeting pod, F-16 mission report)
 category: uap
+region: Iraq / Syria border area (position masked)
+description: A mission report from a two-plane F-16CM defensive counter-air sortie records several bright objects moving quickly west to east at about 23:02 Z on 31 March 2023, with one tracked on the targeting pod for about 20 seconds before it dimmed and disappeared. The UAP table gives 10 to 20 possible objects at FL600+. The report's analyst comment says a comparison with a star gave a different result. Declassified in October 2025 and released in PURSUE Release 01 in May 2026; the only source read is the file itself.
 period:
-  start:
-    as_written: 3/31/23
-    value: '2023-03-31'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d020
-description: 'A mission report; the catalog says: "A U.S. military operator reported observing “several bright objects
-  maneuvering quickly” west to east northeast." Place: Iraq. Covered by 1 file in the Department of War''s 2026
-  PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2023-03-31T23:02Z
+  end: 2023-03-31T23:02Z
+case_types: [aircrew, government_release]
+duration:
+  as_written: approximately 20 seconds
+  source: doc-pursue-dow-uap-d020
+  note: The length of the pod track of one possible UAP; the total observation time is not stated.
+witnesses_summary:
+  - role: aircrew
+    count: 2
+    note: Two-plane F-16CM flight; crew names redacted, and the file does not say who saw the objects.
+    source: doc-pursue-dow-uap-d020
+objects_summary:
+  text: Several bright objects moving quickly west to east; one was tracked on the targeting pod for about 20 seconds, then dimmed and disappeared.
+  source: doc-pursue-dow-uap-d020
+explanation_families:
+  - {id: not_identified, label: Object not identified}
+  - {id: star_comparison, label: Comparison with a star (analyst comment)}
+write_up: docs/events/iraq-2023-03-31.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d020
-members: {}
+members:
+  reports:
+    - rpt-2023-03-31-iraq-uap-bright-objects
+  documents:
+    - doc-pursue-dow-uap-d020
+    - doc-pursue-catalog-2026
+    - doc-declassifiedtoday-2026-07-27-d20-f16-report
+    - doc-lasvegassun-2026-05-08-ap-bright-lights-hot-orbs
+  analyses:
+    - ana-pursue-d20-analyst-star-comparison
+timeline:
+  - when: "31 March 2023, 1901Z"
+    start: "2023-03-31"
+    what: "Two F-16CM planes take off from Prince Sultan Air Base for a defensive counter-air sortie."
+    sources:
+      - ref: doc-pursue-dow-uap-d020
+        strength: verified_ocr_or_transcription
+  - when: "31 March 2023, about 2007Z"
+    start: "2023-03-31"
+    what: "The flight enters Iraqi airspace (narrative entry)."
+    sources:
+      - ref: doc-pursue-dow-uap-d020
+        strength: verified_ocr_or_transcription
+  - when: "31 March 2023, 2058Z"
+    start: "2023-03-31"
+    what: "The flight checks on station with the controller KINGPIN (narrative entry notes Syrian airspace)."
+    sources:
+      - ref: doc-pursue-dow-uap-d020
+        strength: verified_ocr_or_transcription
+  - when: "31 March 2023, 2302Z"
+    start: "2023-03-31"
+    what: "Several bright objects are seen moving west to east; one is tracked on the targeting pod for about 20 seconds, then dims and disappears from the pod."
+    records:
+      - rpt-2023-03-31-iraq-uap-bright-objects
+    sources:
+      - ref: doc-pursue-dow-uap-d020
+        strength: verified_ocr_or_transcription
+  - when: "1 April 2023, 0000Z"
+    start: "2023-04-01"
+    what: "The flight checks off station; 3 h 2 min on station."
+    sources:
+      - ref: doc-pursue-dow-uap-d020
+        strength: verified_ocr_or_transcription
+  - when: "1 April 2023, 0148Z"
+    start: "2023-04-01"
+    what: "The flight lands at Prince Sultan Air Base."
+    sources:
+      - ref: doc-pursue-dow-uap-d020
+        strength: verified_ocr_or_transcription
+  - when: "8 October 2025"
+    start: "2025-10-08"
+    what: "USCENTCOM declassifies the mission report."
+    records:
+      - doc-pursue-dow-uap-d020
+    sources:
+      - ref: doc-pursue-dow-uap-d020
+        strength: verified_ocr_or_transcription
+  - when: "8 May 2026"
+    start: "2026-05-08"
+    what: "PURSUE Release 01 publishes the report with a catalog line about several bright objects."
+    records:
+      - doc-pursue-dow-uap-d020
+    sources:
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+  - when: "27 July 2026"
+    start: "2026-07-27"
+    what: "Declassified Today restates the report and adds the author's own comment on a 20-second track."
+    sources:
+      - ref: doc-declassifiedtoday-2026-07-27-d20-f16-report
+        strength: located
+conflicts:
+  - id: cf-iraq0323-place
+    record: rpt-2023-03-31-iraq-uap-bright-objects
+    field: location
+    description: "Where the objects were."
+    status: open
+    candidates:
+      - value: "Iraq (release catalog)"
+        refs:
+          - doc-pursue-catalog-2026
+      - value: "Not stated: the flight was in Syrian airspace from 2058 and the first-seen location is masked (mission report)"
+        refs:
+          - doc-pursue-dow-uap-d020
+    next_step: "An unredacted file or an AARO case page."
+  - id: cf-iraq0323-count
+    record: rpt-2023-03-31-iraq-uap-bright-objects
+    field: features.object_count
+    description: "How many objects."
+    status: open
+    candidates:
+      - value: "Several bright objects (GENTEXT and catalog)"
+        refs:
+          - doc-pursue-dow-uap-d020
+      - value: "Possibly 10 to 20 (UAP table, POSS 10X-20X)"
+        refs:
+          - doc-pursue-dow-uap-d020
+    next_step: "The pod video, which was not released."
+  - id: cf-iraq0323-date
+    record: rpt-2023-03-31-iraq-uap-bright-objects
+    field: period.start
+    description: "Date of the observation."
+    status: open
+    candidates:
+      - value: "31 March 2023 (catalog and 2302Z stamp, UTC)"
+        refs:
+          - doc-pursue-catalog-2026
+      - value: "About 02:02 local time on 1 April 2023 (computed from the UTC stamp, UTC+3)"
+        refs:
+          - doc-pursue-dow-uap-d020
+    next_step: "None needed; the two differ only by time zone."
+open_questions:
+  - id: oq-iraq0323-terms
+    question: "What do \"RLZ\" and the airspace abbreviations in the narrative stand for? The file does not expand them."
+    records:
+      - rpt-2023-03-31-iraq-uap-bright-objects
+  - id: oq-iraq0323-country
+    question: "Which country were the objects over? The first-seen location is masked."
+    records:
+      - rpt-2023-03-31-iraq-uap-bright-objects
+  - id: oq-iraq0323-prior
+    question: "Which \"prior sorties\" showed objects in formations? The file does not say."
+    records:
+      - rpt-2023-03-31-iraq-uap-bright-objects
+  - id: oq-iraq0323-resolution
+    question: "Did AARO issue a case resolution? None was found."
+    records:
+      - rpt-2023-03-31-iraq-uap-bright-objects
+  - id: oq-iraq0323-video
+    question: "Does pod video of the 20-second track exist? None was released with the file."
+    records:
+      - rpt-2023-03-31-iraq-uap-bright-objects
+claims_ledger:
+  - claim: Several bright objects maneuvered quickly west to east, and one was tracked on the pod for about 20 seconds.
+    status_as_written: Official mission report, declassified 2025; single report
+    refs:
+      - doc-pursue-dow-uap-d020
+  - claim: The UAP table gives 10 to 20 possible objects at FL600+.
+    status_as_written: Same report, table entry; not marked estimated or measured
+    refs:
+      - doc-pursue-dow-uap-d020
+  - claim: A 20-second track does not fit a bird or a weather balloon.
+    status_as_written: Opinion of the article's author, July 2026; not in the report
+    refs:
+      - doc-declassifiedtoday-2026-07-27-d20-f16-report
+narrative_drift:
+  - topic: What was seen
+    earliest: Several bright objects maneuvering quickly; possibly 10-20; none in formations (mission report, March 2023; declassified October 2025)
+    later: Several bright objects maneuvering quickly (release catalog, May 2026)
+    refs:
+      - doc-pursue-dow-uap-d020
+      - doc-pursue-catalog-2026
+  - topic: What the track implies
+    earliest: Pod view differs from a star (analyst comment in the report)
+    later: A 20-second track said to argue against a bird or weather balloon (article author's opinion, July 2026)
+    refs:
+      - doc-pursue-dow-uap-d020
+      - doc-declassifiedtoday-2026-07-27-d20-f16-report
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

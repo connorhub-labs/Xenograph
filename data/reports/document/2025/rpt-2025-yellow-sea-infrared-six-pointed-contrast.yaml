@@ -1,0 +1,96 @@
+id: rpt-2025-yellow-sea-infrared-six-pointed-contrast
+record_type: report
+source: document
+source_ref:
+  document: doc-pursue-dow-uap-pr104
+  note: An infrared clip submitted by Indo-Pacific Command to AARO; no operator's account is released.
+category: aerial
+observed:
+  start:
+    as_written: in 2025
+    value: '2025'
+    precision: year
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr104
+    verification: unverified
+    note: DVIDS date taken is 1 January 2025, which matches the VIRIN prefix and looks like a placeholder; the catalog says only "in 2025". No month, day or time of day.
+  duration:
+    status: conflicting
+    origin: source_text
+    unit: s
+    candidates:
+      - value: 18
+        as_written: 18 seconds of video footage
+        origin: source_text
+        ref: doc-pursue-dow-uap-pr104
+        verification: unverified
+        note: Catalog text.
+      - value: 15
+        as_written: 00:00:15
+        origin: source_text
+        ref: doc-pursue-dow-uap-pr104
+        verification: unverified
+        note: DVIDS metadata length; the timed description ends at 00:15.
+      - value: 15.67
+        as_written: file runs 15.67 s
+        origin: secondary
+        ref: doc-metabunk-2026-07-uap-release-4
+        verification: unverified
+        note: A forum poster's measurement of the posted file (posts 373393-373417).
+location:
+  as_written: Yellow Sea
+  precision: region
+  status: known
+  origin: source_text
+  ref: doc-pursue-dow-uap-pr104
+witnesses:
+  count:
+    status: not_stated
+    note: The sensor operator is not described.
+  kind:
+    - military
+features:
+  shape:
+    - term: star_shaped
+      as_written: an area of contrast resembling a six-pointed star
+      origin: source_text
+      ref: doc-pursue-dow-uap-pr104
+      verification: unverified
+  object_count:
+    value: 1
+    as_written: an area of contrast
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr104
+    verification: unverified
+  motion:
+    - term: transit
+      as_written: The sensor pans to track an area of contrast ... keeping it generally centered
+      detail: 00:01-00:15 of the clip; what the area did relative to the sensor is not described.
+      origin: source_text
+      ref: doc-pursue-dow-uap-pr104
+      verification: unverified
+sensors:
+  - kind: video
+    status: known
+    value: Infrared sensor aboard a U.S. military platform, 18 s (catalog)
+    refs:
+      - ref: doc-pursue-dow-uap-pr104
+    note: Platform type, sensor model, range and bearing are not given. The footage was not viewed by the archive.
+details:
+  - text: Indo-Pacific Command submitted the report to AARO; the clip was posted on DVIDS on 10 July 2026 in the fourth PURSUE release.
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr104
+    verification: unverified
+  - text: The catalog says its description is informational and not an analytical judgment, investigative conclusion or factual determination.
+    origin: source_text
+    ref: doc-pursue-dow-uap-pr104
+    verification: unverified
+summary: An 18-second infrared clip (15 seconds in the DVIDS metadata) from a U.S. military platform in the Yellow Sea in 2025, submitted by Indo-Pacific Command to AARO. The catalog description says the sensor pans to track an area of contrast resembling a six-pointed star, keeping it generally centered. Platform, month and position are not stated.
+privacy:
+  names_removed: true
+  note: No operator is named.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)

@@ -1,25 +1,188 @@
 id: evt-california-1966-11-30
 record_type: event
 event_kind: encounter
-record_status: stub
-title: California, 30 November 1966 (unresolved UAP report)
+record_status: in_progress
+title: San Pedro, California, 30 November 1966 (light seen toward Catalina Island)
 category: uap
 period:
-  start:
-    as_written: 11/30/66
-    value: '1966-11-30'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d212
-description: 'An unresolved UAP report; the catalog says: "This file contains a U.S. Air Force Project 10073 Record
-  Card and related correspondence, including drawn depictions, concerning a reported observation of an unidentified
-  flying object from San Pedro, California, on November 30, 1966." Place: California. Covered by 1 file in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1966-11-30'
+  end: '1966-11-30'
+description: 'Two civilians, one a 13-year-old respondent, reported a light at San Pedro on the night of 30 November 1966.
+  The Air Force record card describes one light, white with a red centre, brighter than the brightest star and compared with
+  the moon, which travelled northwest and disappeared slowly after 5 minutes 10 seconds. The card concludes "Possible (Hot
+  Air) BALLOON"; the Blue Book case listing reads "BALLOON"; a letter of 15 March 1967 says the information first received
+  was insufficient for a scientific evaluation. Everything found is official: the 2026 PURSUE file, the case listing and a
+  third-party scan page. No press, UFO-group, skeptic or witness account was found.'
 referenced_by:
-  - col-pursue
+- col-pursue
+- doc-pursue-dow-uap-d212
+members:
+  reports:
+  - bluebook-1966-11-30-san-pedro-california
+  analyses:
+  - ana-bluebook-1966-11-30-san-pedro-california-af-evaluation
+  - ana-usaf-ftd-1966-san-pedro-card-balloon-conclusion
+  documents:
   - doc-pursue-dow-uap-d212
-members: {}
+  - doc-usaf-ftd-1967-03-15-san-pedro-letter
+  - doc-usaf-ftd-form164-1966-san-pedro
+  - doc-ufoscans-1966-11-30-san-pedro-bluebook-file
+  - doc-usaf-bb-case-listing-1966-1969
+  - doc-nara-1976-t1206-roll-1-index
+  - doc-nara-t1206-roll-67
+  people:
+  - witness:california-1966-11-30-a
+  - witness:california-1966-11-30-b
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
+region: San Pedro, California, USA
+write_up: docs/events/california-1966-11-30.md
+case_types:
+- lights
+- government_release
+duration:
+  as_written: 5 minutes 10 seconds
+  approx_minutes: 5.2
+  source: bluebook-1966-11-30-san-pedro-california
+  note: As written on the record card.
+witnesses_summary:
+- role: civilian
+  count: 2
+  note: Two civilians per the record card; one respondent, aged 13 on the questionnaire; companions redacted.
+  source: bluebook-1966-11-30-san-pedro-california
+objects_summary:
+  text: One light, white with a red centre, brighter than the brightest star, travelling northwest and fading out slowly.
+  source: bluebook-1966-11-30-san-pedro-california
+explanation_families:
+- id: balloon
+  label: Hot-air balloon (Air Force record card and case listing)
+timeline:
+  - when: Nov 1966 (undated)
+    start: 1966-11
+    what: The Blue Book case listing enters the case as entry 44 with the evaluation BALLOON; the card date for the evaluation
+      was not read.
+    records:
+    - ana-bluebook-1966-11-30-san-pedro-california-af-evaluation
+    sources:
+    - ref: doc-usaf-bb-case-listing-1966-1969
+      strength: verified_ocr_or_transcription
+  - when: 30 Nov 1966
+    start: '1966-11-30'
+    what: A light is observed at San Pedro; the time of day is not established (the questionnaire fragment is unclear; a third-party
+      summary gives 6:29 p.m., unverified).
+    records:
+    - bluebook-1966-11-30-san-pedro-california
+    sources:
+    - ref: doc-pursue-dow-uap-d212
+      strength: verified_ocr_or_transcription
+  - when: 15 Mar 1967
+    start: '1967-03-15'
+    what: The Foreign Technology Division writes to a San Pedro resident that the information received was not sufficient for
+      a scientific evaluation and asks for FTD Form 164.
+    records:
+    - doc-usaf-ftd-1967-03-15-san-pedro-letter
+    sources:
+    - ref: doc-usaf-ftd-1967-03-15-san-pedro-letter
+      strength: verified_ocr_or_transcription
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: The file is released in the Department of War PURSUE release 08.
+    records:
+    - doc-pursue-dow-uap-d212
+    sources:
+    - ref: doc-pursue-dow-uap-d212
+      strength: located
+conflicts:
+- id: cf-sanpedro-time
+  record: bluebook-1966-11-30-san-pedro-california
+  field: observed.start (time)
+  status: open
+  description: The time of day is not established. The questionnaire shows an unclear fragment (read as "5:00", AM/PM not
+    read); a machine-written summary on a third-party page says 6:29 p.m.
+  candidates:
+  - value: unclear fragment "5:00"
+    refs:
+    - doc-usaf-ftd-form164-1966-san-pedro
+  - value: 6:29 P.M. (machine summary, unverified)
+    refs:
+    - doc-ufoscans-1966-11-30-san-pedro-bluebook-file
+  next_step: Read the questionnaire page image and the third-party PDF.
+- id: cf-sanpedro-eval-wording
+  record: bluebook-1966-11-30-san-pedro-california
+  field: evaluation
+  status: open
+  description: The record card concludes "Possible (Hot Air) BALLOON"; the Blue Book case listing reads "BALLOON". Same direction,
+    different wording.
+  candidates:
+  - value: Possible (Hot Air) BALLOON
+    refs:
+    - doc-pursue-dow-uap-d212
+  - value: BALLOON
+    refs:
+    - doc-usaf-bb-case-listing-1966-1969
+  related_analyses:
+  - ana-bluebook-1966-11-30-san-pedro-california-af-evaluation
+  - ana-usaf-ftd-1966-san-pedro-card-balloon-conclusion
+- id: cf-sanpedro-description
+  record: bluebook-1966-11-30-san-pedro-california
+  field: summary
+  status: open
+  description: The record card describes a light, white with a red centre. A machine-written summary on a third-party page
+    mentions a "cigar-shaped" listing and a ring of smoke. Not checked against the PDF.
+  candidates:
+  - value: a light, white with a red centre
+    refs:
+    - doc-pursue-dow-uap-d212
+  - value: cigar-shaped, ring of smoke (machine summary, unverified)
+    refs:
+    - doc-ufoscans-1966-11-30-san-pedro-bluebook-file
+open_questions:
+- id: oq-sanpedro-time
+  question: At what local time did the sighting happen?
+  records:
+  - bluebook-1966-11-30-san-pedro-california
+- id: oq-sanpedro-catalina
+  question: Does "Catalina Island" appear in the handwriting of the file? It was not found in the typed text read.
+  records:
+  - bluebook-1966-11-30-san-pedro-california
+  next_sources:
+  - doc-pursue-dow-uap-d212
+- id: oq-sanpedro-basis
+  question: What was the basis for the hot-air balloon conclusion, and when was the card completed relative to the March 1967
+    letter?
+  records:
+  - bluebook-1966-11-30-san-pedro-california
+  - ana-usaf-ftd-1966-san-pedro-card-balloon-conclusion
+  next_sources:
+  - doc-pursue-dow-uap-d212
+- id: oq-sanpedro-bundle
+  question: Which of the bundled pages 11-14, 24-27 and 31-34 of the PURSUE PDF belong to San Pedro?
+  next_sources:
+  - doc-pursue-dow-uap-d212
+- id: oq-sanpedro-press
+  question: Did the San Pedro News-Pilot, Los Angeles papers or UFO groups (APRO, NICAP) report it in December 1966? None
+    was found.
+  records:
+  - bluebook-1966-11-30-san-pedro-california
+claims_ledger:
+- claim: The catalogue says two observers saw a bright light in the direction of Catalina Island.
+  status_as_written: Catalogue wording; Catalina not found in the typed pages read.
+  refs:
+  - doc-pursue-dow-uap-d212
+- claim: The record card describes a light, white with a red centre, brighter than the brightest star, for 5 minutes 10 seconds,
+    moving northwest.
+  status_as_written: Card summary, read from OCR text.
+  refs:
+  - doc-pursue-dow-uap-d212
+- claim: The Air Force concluded a possible hot-air balloon.
+  status_as_written: Card conclusion and case listing entry; no reasoning given.
+  refs:
+  - doc-pursue-dow-uap-d212
+  - doc-usaf-bb-case-listing-1966-1969
+- claim: The Air Force wrote in March 1967 that the information was insufficient for a scientific evaluation.
+  status_as_written: Letter, PDF p. 9.
+  refs:
+  - doc-usaf-ftd-1967-03-15-san-pedro-letter
+narrative_drift: []

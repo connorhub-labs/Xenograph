@@ -1,26 +1,286 @@
 id: evt-california-1965-08-08
 record_type: event
 event_kind: encounter
-record_status: stub
-title: California, 8 August 1965 (unresolved UAP report)
-category: uap
+record_status: in_progress
+title: Palos Verdes, California, 8 August 1965 (two boys, a telescope, Catalina Island)
+description: On the evening of 8 August 1965 two boys, 14 and 15, looking through a telescope from the Palos Verdes peninsula,
+  reported a round object with flashing red, white and blue lights moving back and forth between the peninsula and Catalina
+  Island faster than a plane, for 10 to 15 minutes. They telephoned the Space Systems Division command post at 2145; the staff
+  duty officer's report was forwarded through the 6592d Support Group to Project Blue Book, which wrote to the observer on
+  2 September saying the information was insufficient and sending a questionnaire. The boy of 15 completed it on 24 September,
+  describing two objects, four colours, a colour change and a shape like half a plane. Blue Book's card later carries the
+  evaluation "Astro (MARS)" with a note on Mars's position. The Department of War released the file in the PURSUE release
+  of 2026-11-20 as an unresolved report. The archive holds this one file and Blue Book index entries; no press or UFO-research
+  coverage has been found.
 period:
-  start:
-    as_written: 8/8/65
-    value: '1965-08-08'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d208
-description: 'An unresolved UAP report; the catalog says: "This file contains a Flying Objects Report prepared in
-  accordance with Air Force Regulation 200-2, which established guidance for reporting unidentified flying objects,
-  concerning an August 8, 1965, incident involving an observation of an unidentified flying object (UFO) near Palos
-  Verdes, California." Place: California. Covered by 1 file in the Department of War''s 2026 PURSUE release. Not
-  compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: '1965-08-08'
+  end: '1965-09-24'
+  note: The sighting lasted 10 to 15 minutes on the evening of 8 August 1965; the end date is the last paper in the file (the
+    questionnaire of 24 September).
+category: uap
+write_up: docs/events/california-1965-08-08.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d208
-members: {}
+duration:
+  as_written: 10 minutes (typed); 15 (handwritten, and on the questionnaire)
+  source: rpt-1965-08-08-palos-verdes-official-summary
+  note: See cf-palos-verdes-duration.
+witnesses_summary:
+  - role: civilian
+    note: Two boys, 14 and 15; names redacted in the file.
+    source: rpt-1965-08-08-palos-verdes-official-summary
+objects_summary:
+  text: A round object with red, white and blue flashing lights moving back and forth across Catalina Island, seen through
+    a telescope; on the later questionnaire, two objects with four colours.
+  source: rpt-1965-08-08-palos-verdes-official-summary
+  note: See cf-palos-verdes-number and cf-palos-verdes-colours.
+explanation_families:
+  - id: insufficient_data
+    label: Insufficient information to evaluate
+  - id: mars
+    label: Planet Mars (Blue Book card annotation)
+members:
+  reports:
+    - bluebook-1965-08-08-palos-verdes-california
+    - rpt-1965-08-08-palos-verdes-official-summary
+    - rpt-1965-08-08-palos-verdes-form-164
+  documents:
+    - doc-pursue-dow-uap-d208
+    - doc-bb-card-1965-08-08-palos-verdes
+    - doc-bb-letter-1965-09-02-quintanilla-palos-verdes
+    - doc-ssd-1965-08-09-staff-duty-officer-extract
+    - doc-6592sg-1965-08-13-ufo-report
+    - doc-ftd-form-164-1965-09-24-palos-verdes
+    - doc-usaf-bb-case-listing-1959-1965
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-56
+  people:
+    - person:maj-quintanilla
+    - person:howard-e-short
+    - witness:palos-verdes-1965-08-08-boy-15
+    - witness:palos-verdes-1965-08-08-boy-14
+  analyses:
+    - ana-bluebook-1965-09-02-palos-verdes-insufficient-data
+    - ana-bluebook-1965-08-08-palos-verdes-mars-card-annotation
+    - ana-bluebook-1965-08-08-palos-verdes-california-af-evaluation
+timeline:
+  - when: 8 Aug 1965, about 9:15-9:30 p.m.
+    start: 1965-08-08T21:15-07:00
+    what: Two boys on the Palos Verdes peninsula watch an object through a telescope for 10 to 15 minutes (the time differs
+      between papers, see cf-palos-verdes-time).
+    records:
+      - rpt-1965-08-08-palos-verdes-official-summary
+      - rpt-1965-08-08-palos-verdes-form-164
+    sources:
+      - ref: doc-ssd-1965-08-09-staff-duty-officer-extract
+        strength: verified_primary
+      - ref: doc-ftd-form-164-1965-09-24-palos-verdes
+        strength: verified_primary
+  - when: 8 Aug 1965, 9:45 p.m.
+    start: 1965-08-08T21:45-07:00
+    what: The sighting is reported to the Space Systems Division command post (2145).
+    records:
+      - rpt-1965-08-08-palos-verdes-official-summary
+    sources:
+      - ref: doc-6592sg-1965-08-13-ufo-report
+        strength: verified_primary
+  - when: 8-9 Aug 1965
+    start: '1965-08-09'
+    what: The Space Systems Division staff duty officer's report (1630 on 8 Aug to 0800 on 9 Aug) records the sighting; no
+      inquiry about photos or weather, no action taken.
+    records:
+      - doc-ssd-1965-08-09-staff-duty-officer-extract
+    sources:
+      - ref: doc-ssd-1965-08-09-staff-duty-officer-extract
+        strength: verified_primary
+  - when: 13 Aug 1965
+    start: '1965-08-13'
+    what: The 6592d Support Group's Deputy Commander forwards the report to the Foreign Technology Division by pouch; the
+      preparing officer asked whether a helicopter would normally be in the area.
+    records:
+      - doc-6592sg-1965-08-13-ufo-report
+    sources:
+      - ref: doc-6592sg-1965-08-13-ufo-report
+        strength: verified_primary
+  - when: 2 Sep 1965
+    start: '1965-09-02'
+    what: 'Project Blue Book writes to the observer: information not sufficient for evaluation; Form 164 enclosed.'
+    records:
+      - doc-bb-letter-1965-09-02-quintanilla-palos-verdes
+      - ana-bluebook-1965-09-02-palos-verdes-insufficient-data
+    sources:
+      - ref: doc-bb-letter-1965-09-02-quintanilla-palos-verdes
+        strength: verified_primary
+  - when: 24 Sep 1965
+    start: '1965-09-24'
+    what: A boy of 15 completes the Form 164 questionnaire.
+    records:
+      - rpt-1965-08-08-palos-verdes-form-164
+    sources:
+      - ref: doc-ftd-form-164-1965-09-24-palos-verdes
+        strength: verified_primary
+  - when: 20 Nov 2026
+    start: '2026-11-20'
+    what: The Department of War releases the file in PURSUE Release 8 as an unresolved UAP report.
+    records:
+      - doc-pursue-dow-uap-d208
+    sources:
+      - ref: doc-pursue-dow-uap-d208
+        strength: verified_primary
+conflicts:
+  - id: cf-palos-verdes-time
+    record: rpt-1965-08-08-palos-verdes-official-summary
+    field: observed.start
+    description: When the object was seen.
+    status: open
+    candidates:
+      - refs:
+          - doc-ssd-1965-08-09-staff-duty-officer-extract
+          - doc-6592sg-1965-08-13-ufo-report
+        value: about 2130 local (staff duty officer extract; 6592d letter)
+      - refs: &id001
+          - doc-ftd-form-164-1965-09-24-palos-verdes
+        value: 9:15 p.m. PDT (the boy's questionnaire, six weeks later)
+      - refs:
+          - doc-bb-card-1965-08-08-palos-verdes
+        value: time group 09/0530Z on the card (10:30 p.m. PDT on 8 Aug if read as the 9th)
+    next_step: Nothing resolves it; the 2145 report time (6592d letter) limits the sighting to before 9:45 p.m.
+  - id: cf-palos-verdes-duration
+    record: rpt-1965-08-08-palos-verdes-official-summary
+    field: observed.duration
+    description: How long it was in view.
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-card-1965-08-08-palos-verdes
+          - doc-ssd-1965-08-09-staff-duty-officer-extract
+        value: 10 minutes (typed on the card; staff duty officer extract)
+      - refs:
+          - doc-bb-card-1965-08-08-palos-verdes
+          - doc-ftd-form-164-1965-09-24-palos-verdes
+        value: 15 minutes (handwritten over the 10 on the card; questionnaire)
+    next_step: Who wrote the 15 on the card is not stated.
+  - id: cf-palos-verdes-number
+    record: rpt-1965-08-08-palos-verdes-form-164
+    field: features
+    description: How many objects.
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-card-1965-08-08-palos-verdes
+          - doc-6592sg-1965-08-13-ufo-report
+        value: 'one object (card, 6592d letter: "a round object")'
+      - refs: *id001
+        value: two objects travelling back and forth (questionnaire); the second sketch is "one wing"
+    next_step: The questionnaire is the only surviving account in an observer's own hand.
+  - id: cf-palos-verdes-colours
+    record: rpt-1965-08-08-palos-verdes-form-164
+    field: features.light
+    description: What colours were seen.
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-card-1965-08-08-palos-verdes
+          - doc-ssd-1965-08-09-staff-duty-officer-extract
+          - doc-6592sg-1965-08-13-ufo-report
+        value: red, white and blue flashing lights (card, extract, 6592d letter)
+      - refs: *id001
+        value: red, blue, white and green, and a blink-off then back on in a different colour (questionnaire)
+    next_step: No later telling is known.
+  - id: cf-palos-verdes-motion
+    record: rpt-1965-08-08-palos-verdes-form-164
+    field: features.motion
+    description: How it moved.
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-card-1965-08-08-palos-verdes
+          - doc-6592sg-1965-08-13-ufo-report
+        value: moving back and forth across Catalina faster than a possible plane; "extremely high speed" (card, 6592d letter)
+      - refs: *id001
+        value: stood still, suddenly sped up and rushed away; speed could not be estimated (questionnaire)
+    next_step: The two accounts are not mutually exclusive; both are recorded.
+  - id: cf-palos-verdes-evaluation
+    record: bluebook-1965-08-08-palos-verdes-california
+    field: analysis
+    description: What Blue Book concluded.
+    status: open
+    candidates:
+      - refs:
+          - doc-bb-card-1965-08-08-palos-verdes
+          - doc-bb-letter-1965-09-02-quintanilla-palos-verdes
+        value: insufficient data for evaluation (2 Sep letter; typed card entry; PURSUE catalog)
+      - refs:
+          - doc-bb-card-1965-08-08-palos-verdes
+          - doc-usaf-bb-case-listing-1959-1965
+        value: Astro (MARS) (handwritten card entry; Blue Book case listing)
+    next_step: Both sit in one file; the later change is undated and the card says the case would be reevaluated if the form
+      came back.
+open_questions:
+  - id: oq-palos-verdes-mars
+    question: Where were Mars and the Moon at the time the boys saw the object (the card says Mars at 260° azimuth on the
+      horizon, setting; the questionnaire says bright moonlight)? Not computed in this archive yet; an ephemeris calculation
+      with the tool and source cited would be a context fact.
+    next_sources:
+      - doc-bb-card-1965-08-08-palos-verdes
+      - doc-ftd-form-164-1965-09-24-palos-verdes
+  - id: oq-palos-verdes-annotator
+    question: Who wrote the Mars note and when, and was it before or after the 24 September questionnaire (the card says the
+      form was not returned as of its date)?
+    next_sources:
+      - doc-bb-card-1965-08-08-palos-verdes
+  - id: oq-palos-verdes-zulu
+    question: How does the card's time group 09/0530Z relate to the local times of 9:15 and 9:30 p.m.?
+    next_sources:
+      - doc-bb-card-1965-08-08-palos-verdes
+  - id: oq-palos-verdes-file-9721
+    question: Is the PURSUE file the contents of Blue Book file 9721 on microfilm roll 56 (the number was read from a listing
+      by a model and may be off by one)?
+    next_sources:
+      - doc-nara-t1206-roll-56
+      - doc-nara-1976-t1206-roll-1-index
+  - id: oq-palos-verdes-press
+    question: Did local papers (San Pedro News Pilot, Daily Breeze, Torrance Press-Herald, Los Angeles Times) or UFO-research
+      groups of 1965 cover the report? None found; the California Digital Newspaper Collection blocked automated search.
+    next_sources: []
+  - id: oq-palos-verdes-telescope
+    question: What telescope, which direction (the direction sketch is blank), and do the two boys' accounts differ (only
+      one questionnaire survives)? The form's answer to "moved behind something" is overwritten.
+    next_sources:
+      - doc-ftd-form-164-1965-09-24-palos-verdes
+claims_ledger:
+  - claim: Two boys saw a round object with flashing red, white and blue lights moving back and forth between Palos Verdes
+      and Catalina on 8 August 1965.
+    refs:
+      - doc-ssd-1965-08-09-staff-duty-officer-extract
+      - doc-6592sg-1965-08-13-ufo-report
+      - doc-bb-card-1965-08-08-palos-verdes
+    status_as_written: Given by the Air Force papers as the telephone report; the observers' own questionnaire differs in
+      detail. No other witness or press source found.
+  - claim: Project Blue Book first held the information insufficient to evaluate and later entered Mars (setting in the west)
+      on the card.
+    refs:
+      - doc-bb-letter-1965-09-02-quintanilla-palos-verdes
+      - doc-bb-card-1965-08-08-palos-verdes
+      - doc-usaf-bb-case-listing-1959-1965
+    status_as_written: Two entries in one file; the later one is undated and its reasoning is one handwritten line.
+narrative_drift:
+  - topic: What the object was reported to be
+    earliest: one round object with red, white and blue flashing lights, moving back and forth faster than a plane (report
+      of 8-13 Aug 1965)
+    later: two objects, four colours, a colour change after a blink, and a shape like half a plane (the boy's questionnaire,
+      24 Sep 1965); the 2026 catalog text repeats the earlier version
+    refs:
+      - doc-pursue-dow-uap-d208
+      - doc-ftd-form-164-1965-09-24-palos-verdes
+      - doc-ssd-1965-08-09-staff-duty-officer-extract
+  - topic: Blue Book's evaluation
+    earliest: insufficient information (letter of 2 Sep 1965)
+    later: Astro (MARS) (card annotation, undated; case listing); the 2026 catalog still says insufficient
+    refs:
+      - doc-bb-letter-1965-09-02-quintanilla-palos-verdes
+      - doc-bb-card-1965-08-08-palos-verdes
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

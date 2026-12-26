@@ -1,25 +1,95 @@
 id: evt-turkmenistan-2004-11-05
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Turkmenistan, 5 November 2004 (diplomatic cable)
+title: Union of UFOlogists of Turkmenabat meeting, 5 November 2004 (Ashgabat embassy cable)
 category: uap
-period:
-  start:
-    as_written: 11/5/04
-    value: '2004-11-05'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004
-description: 'A diplomatic cable; the catalog says: "UFOlogists of Turkmenistan has gained a positive reputation
-  as a reliable partner for the United States in Turkmenistan to the bemusement of the cable’s author in the build
-  up of civil society organizations within the country." Place: Turkmenistan. Covered by 1 file in the Department
-  of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+description: "On 5 November 2004 the U.S. deputy chief of mission and USAID director in Ashgabat met the board of the Union of UFOlogists of Turkmenabat, a Lebap Welayet organization that helps other groups register under Turkmenistan's NGO law. Cable 04 ASHGABAT 1028 (12 November 2004), released in the 2026 PURSUE release, reports the meeting. No sighting is described: the Union's president said there had been no confirmed UFO sightings in Turkmenistan, though military and government authorities had consulted him about mysterious occurrences in the airspace. The embassy called the group a reliable partner."
+period: {start: '2004-11-05', end: '2004-11-05', note: The meeting date; the cable is dated 12 November 2004.}
+region: Turkmenabat, Lebap Welayet, Turkmenistan
+write_up: docs/events/turkmenistan-2004.md
 referenced_by:
   - col-pursue
   - doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004
-members: {}
-record_meta:
-  created: '2026-12-06'
-  created_by: xenograph (claude)
+case_types: [government_release]
+objects_summary:
+  text: No object is described. The president is reported to say there were no confirmed sightings; the cable concerns a civil-society partner.
+  source: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004
+members:
+  documents: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]
+  people: [person:ovezberdy-muradov, person:jacobson-ashgabat-2004, group:union-of-ufologists-turkmenabat]
+  analyses:
+    - ana-embassy-ashgabat-2004-uou-reliable-partner
+    - ana-muradov-2004-no-confirmed-sightings
+    - ana-xenograph-2026-uou-catalog-location
+timeline:
+  - when: "1990s"
+    start: "1990"
+    what: "The Union says it helped 187 enterprises register, pro bono according to its president (relayed in the cable)."
+    sources: [{ref: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004, strength: verified_ocr_or_transcription}]
+  - when: "1992"
+    start: "1992"
+    what: "The Union says it is the first NGO registered after independence (its own account, relayed in the cable)."
+    sources: [{ref: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004, strength: verified_ocr_or_transcription}]
+  - when: "2003"
+    start: "2003"
+    what: "The Union says it was the first organization to re-register under the 2003 NGO law (relayed in the cable)."
+    sources: [{ref: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004, strength: verified_ocr_or_transcription}]
+  - when: "Nov 5, 2004"
+    start: "2004-11-05"
+    what: "The deputy chief of mission and USAID director meet the Union board and interested members in Lebap Welayet; the president says there have been no confirmed sightings."
+    records: [ana-muradov-2004-no-confirmed-sightings]
+    sources: [{ref: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004, strength: verified_ocr_or_transcription}]
+  - when: "Nov 12, 2004"
+    start: "2004-11-12"
+    what: "Embassy Ashgabat sends cable 04 ASHGABAT 1028 to the State Department, with copies to the CIA, DIA, NSC, CENTCOM and others; its comment recommends support."
+    records: [ana-embassy-ashgabat-2004-uou-reliable-partner]
+    sources: [{ref: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004, strength: verified_ocr_or_transcription}]
+  - when: "Feb 25, 2026"
+    start: "2026-02-25"
+    what: "The cable is stamped Released in Full by the State Department."
+    sources: [{ref: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004, strength: verified_ocr_or_transcription}]
+  - when: "May 8, 2026"
+    start: "2026-05-08"
+    what: "The cable is published in PURSUE Release 01 and catalogued as incident date 11/5/04, place Turkmenistan."
+    records: [ana-xenograph-2026-uou-catalog-location]
+    sources: [{ref: doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004, strength: verified_ocr_or_transcription}]
+conflicts:
+  - id: cf-tm04-org
+    record: evt-turkmenistan-2004-11-05
+    field: description
+    description: Which organization, and what it did, as the catalog and the cable give it.
+    status: resolved_by_primary
+    candidates:
+      - {value: "UFOlogists of Turkmenistan, a reliable partner 'in the build up of civil society organizations' (catalog description)", refs: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]}
+      - {value: "Union of UFOlogists of Turkmenabat, Lebap Welayet, a reliable implementer for small-business help, aid distribution and NGO registration (the cable's text)", refs: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]}
+    related_analyses: [ana-xenograph-2026-uou-catalog-location]
+open_questions:
+  - id: oq-tm04-occurrences
+    question: "What mysterious occurrences in Turkmen airspace did the military and government ask the president about, and when? Next to check: Turkmen and Russian-language press and UFO-group periodicals."
+    records: [ana-muradov-2004-no-confirmed-sightings]
+  - id: oq-tm04-grants
+    question: "Were the $8,532 grant, the proposed $15,000 capacity grant and the printing-equipment proposal funded, and did the newsletter appear? Next to check: USAID and Counterpart International records."
+    records: [ana-embassy-ashgabat-2004-uou-reliable-partner]
+  - id: oq-tm04-refs
+    question: "What do the cables cited in the text (Ashgabat 989, 406, 291 and 234), which are not in the release, say? Next to check: the WikiLeaks cable archive."
+    records: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]
+  - id: oq-tm04-other-copies
+    question: Does any other published copy of 04 ASHGABAT 1028 match the PURSUE copy?
+    records: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]
+claims_ledger:
+  - claim: The Union was the first NGO registered after independence and the first to re-register under the 2003 law.
+    status_as_written: The Union's own account, relayed in the cable; not checked against registers.
+    refs: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]
+  - claim: The Union helped 187 enterprises register in the 1990s.
+    status_as_written: Relayed from the president; not checked.
+    refs: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]
+  - claim: Authorities consulted the president about mysterious occurrences in the airspace.
+    status_as_written: The president's statement as relayed; no other source found.
+    refs: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]
+narrative_drift:
+  - topic: Who and what
+    earliest: "Cable, 12 Nov 2004: the Union of UFOlogists of Turkmenabat, a reliable implementer for NGO registration, small-business help and aid distribution."
+    later: "2026 catalog description: \"UFOlogists of Turkmenistan\", a reliable partner in building up civil society organizations."
+    refs: [doc-pursue-state-department-uap-cable-004-ashgabat-turkmenistan-november-5-2004]
+    note: No earlier retelling than the catalog was found.
+record_meta: {created: '2026-12-06', updated: '2026-12-15', created_by: xenograph (claude)}

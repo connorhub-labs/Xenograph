@@ -1,26 +1,127 @@
 id: evt-east-china-sea-2025
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: East China Sea, 2025 (unresolved UAP report)
 category: uap
 period:
-  start:
-    as_written: '2025'
-    value: '2025'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr105
-description: 'An unresolved UAP report; the catalog says: "The United States Indo-Pacific Command submitted a report
-  of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of 5 minutes
-  of video footage from an infrared sensor aboard a U.S. military platform in 2025." Place: East China Sea. Covered
-  by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
+  start: '2025'
+  end: '2025'
+description: A 4 min 59 s infrared clip from 2025, submitted by U.S. Indo-Pacific Command to AARO and released with
+  no reporter account. The official description says the sensor tracks an area of contrast over the East China Sea,
+  with the area intermittently losing distinctiveness against the background and leaving the frame several times;
+  the last three minutes are marked "No content". The release lists it as unresolved. Only the official page text
+  and two press mentions were read; the footage was not viewed.
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr105
-members: {}
+members:
+  reports:
+    - rpt-2025-east-china-sea-infrared-clip
+  documents:
+    - doc-pursue-dow-uap-pr105
+    - doc-cbs-2026-07-10-pursue-fourth-release
+    - doc-debrief-2026-07-10-fourth-pursue-release
+  analyses:
+    - ana-dow-2026-east-china-sea-2025-unresolved
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: East China Sea
+write_up: docs/events/east-china-sea-2025.md
+case_types:
+  - photo_film
+  - government_release
+duration:
+  as_written: 00:04:59
+  approx_minutes: 5
+  source: doc-pursue-dow-uap-pr105
+  note: The catalog text says "5 minutes"; the DVIDS page gives 4 min 59 s. This is the length of the released clip,
+    not of an observation.
+objects_summary:
+  text: An area of contrast tracked by an infrared sensor, intermittently losing distinctiveness against the background
+    and exiting the frame edge several times.
+  source: rpt-2025-east-china-sea-infrared-clip
+timeline:
+  - when: '2025'
+    start: '2025'
+    what: Infrared video is recorded aboard a U.S. military platform and reported by U.S. Indo-Pacific Command to
+      AARO (year only; the DVIDS "date taken" is 01.01.2025).
+    records:
+      - rpt-2025-east-china-sea-infrared-clip
+    sources:
+      - ref: doc-pursue-dow-uap-pr105
+        strength: verified_primary
+  - when: 10 July 2026
+    start: '2026-07-10'
+    what: PURSUE Release 04 posts the clip on DVIDS; CBS and The Debrief report on the release the same day.
+    records:
+      - ana-dow-2026-east-china-sea-2025-unresolved
+    sources:
+      - ref: doc-pursue-dow-uap-pr105
+        strength: verified_primary
+      - ref: doc-cbs-2026-07-10-pursue-fourth-release
+        strength: verified_primary
+      - ref: doc-debrief-2026-07-10-fourth-pursue-release
+        strength: verified_primary
+conflicts:
+  - id: cf-ecs2025-date
+    record: rpt-2025-east-china-sea-infrared-clip
+    field: observed.start
+    description: The catalog gives the year 2025 only; the DVIDS page gives a "date taken" of 01.01.2025, which
+      may be a placeholder for the year.
+    status: open
+    candidates:
+      - value: 2025 (year only)
+        refs:
+          - doc-pursue-dow-uap-pr105
+      - value: 01.01.2025 (DVIDS date taken)
+        refs:
+          - doc-pursue-dow-uap-pr105
+open_questions:
+  - id: oq-ecs2025-platform
+    question: What platform and sensor produced the clip, when in 2025, and where exactly? The page does not say.
+    records:
+      - rpt-2025-east-china-sea-infrared-clip
+  - id: oq-ecs2025-last-minutes
+    question: What is in the last three minutes (02:06 to 04:59), which the page marks "No content"?
+    records:
+      - rpt-2025-east-china-sea-infrared-clip
+  - id: oq-ecs2025-redaction
+    question: What was redacted? The catalog Redaction column says yes; the black rectangles at 00:15 to 00:19 are
+      described as part of the sensor image.
+    records:
+      - rpt-2025-east-china-sea-infrared-clip
+  - id: oq-ecs2025-aaro
+    question: Has AARO stated an assessment or chain-of-custody note for this clip, as it did for PR075? None was
+      found on the DVIDS page; the war.gov page was not reachable.
+    records:
+      - ana-dow-2026-east-china-sea-2025-unresolved
+  - id: oq-ecs2025-d050
+    question: Does the April 2025 INDOPACOM email thread (doc-pursue-dow-uap-d050) relate to any 2025 INDOPACOM
+      clip? No link is stated.
+    records:
+      - doc-pursue-dow-uap-d050
+  - id: oq-ecs2025-release-no
+    question: One press mention calls this release the fourth (CBS); a search snippet from another outlet, not re-read,
+      called it the fifth. The collection record uses R04.
+    records:
+      - doc-cbs-2026-07-10-pursue-fourth-release
+claims_ledger:
+  - claim: The U.S. Indo-Pacific Command submitted to AARO a report of an unidentified anomalous phenomenon consisting
+      of infrared video from a U.S. military platform in 2025.
+    status_as_written: Official clip description
+    refs:
+      - doc-pursue-dow-uap-pr105
+  - claim: The clip seems to track an object over the East China Sea for several minutes.
+    status_as_written: CBS News wording
+    refs:
+      - doc-cbs-2026-07-10-pursue-fourth-release
+narrative_drift:
+  - topic: What the clip shows
+    earliest: The sensor tracks an area of contrast, which intermittently loses distinctiveness against the background
+      (DVIDS description, 10 Jul 2026)
+    later: The clip seems to track an object over the East China Sea for several minutes (CBS, 10 Jul 2026)
+    refs:
+      - doc-pursue-dow-uap-pr105
+      - doc-cbs-2026-07-10-pursue-fourth-release

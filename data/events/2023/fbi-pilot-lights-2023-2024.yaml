@@ -1,27 +1,200 @@
 id: evt-fbi-pilot-lights-2023-2024
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Former military pilot's reports of distant lights from airline cockpits, 2023-2024
 category: uap
 period:
-  start:
-    as_written: starting in October 2023
-    value: 2023-10
-    precision: month
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-uap-d024
-    pages: '1'
-    verification: verified
+  start: 2023-10
+  end: 2024-03
+  note: Months only (the form says "starting in October 2023"); the interview of March 2024 closes the account, and the sightings are said to continue.
 region: North Atlantic and United States airspace
-description: 'FBI-UAP-D024 (a March 2024 interview) records a former military pilot''s account of white lights seen high and
-  far off from airline cockpits about ten times from October 2023, with a phone video of February 2024. Not compiled yet:
-  nothing beyond this file has been checked.'
+description: "A former U.S. military pilot told the FBI in March 2024 that from October 2023 he had seen white lights, singly or up to ten at once, high and far off from cockpits on flights over the North Atlantic and the United States, about ten times, and had filmed them on a phone in February 2024. He says other pilots have seen them and that he ruled out airplanes, Starlink, satellites and meteors. The interview form is the only source of the account; the video is not in the release as read, and no official finding is recorded."
+write_up: docs/events/fbi-pilot-lights-2023-2024.md
 referenced_by:
   - doc-pursue-fbi-uap-d024
   - col-pursue
-members: {}
+case_types:
+  - lights
+  - aircrew
+  - photo_film
+  - government_release
+duration:
+  as_written: each cycle 10 seconds to a minute; episodes 45 minutes to two hours
+  source: doc-pursue-fbi-uap-d024
+  note: Per the interview form; the first is the cycle of one light, the second the length of an episode.
+witnesses_summary:
+  - role: military
+    count: 1
+    note: One former military pilot, describing flights from cockpits; other pilots are mentioned but give no account here.
+    source: rpt-2023-2024-recurring-high-lights
+objects_summary:
+  text: White lights, from one to four at a time and sometimes ten or more, that brightened, dimmed and faded, some still and some moving in straight lines.
+  source: rpt-2023-10-boston-dublin-high-lights
+explanation_families:
+  - id: not_identified
+    label: Object not identified
+  - id: satellite_flare
+    label: Satellite or Starlink flare
+members:
+  reports:
+    - rpt-2023-10-boston-dublin-high-lights
+    - rpt-2023-2024-recurring-high-lights
+    - rpt-2024-02-minneapolis-phone-video-lights
+  documents:
+    - doc-pursue-fbi-uap-d024
+    - doc-cbs-2026-08-07-pursue-release-5
+    - doc-watchthestars-2026-08-fifth-ufo-file-release
+    - doc-uapbrowser-d024
+    - doc-metabunk-starlink-racetrack-flares
+    - doc-pprune-2022-11-light-show-40-30-west
+  people:
+    - anon:fbi-d024-former-military-pilot
+    - person:mick-west
+  analyses:
+    - ana-witness-2024-lights-not-known-objects
+    - ana-metabunk-2024-starlink-flares-seen-from-planes
+timeline:
+  - when: 21-22 Nov 2022
+    start: '2022-11-21'
+    what: A pilots' forum thread discusses moving lights over the North Atlantic (background; before the account).
+    records: []
+    sources:
+      - ref: doc-pprune-2022-11-light-show-40-30-west
+        strength: secondary_only
+  - when: Oct 2023
+    start: 2023-10
+    what: First observation, Boston to Dublin at 37,000 ft, lights toward Gander.
+    records:
+      - rpt-2023-10-boston-dublin-high-lights
+    sources:
+      - ref: doc-pursue-fbi-uap-d024
+        strength: verified_primary
+  - when: Oct 2023 onward
+    start: 2023-10
+    what: About ten further sightings in various directions.
+    records:
+      - rpt-2023-2024-recurring-high-lights
+    sources:
+      - ref: doc-pursue-fbi-uap-d024
+        strength: verified_primary
+  - when: Feb 2024 (day redacted), about 4:36 AM EST
+    start: 2024-02
+    what: Phone video from the cockpit, northwest of Minneapolis.
+    records:
+      - rpt-2024-02-minneapolis-phone-video-lights
+    sources:
+      - ref: doc-pursue-fbi-uap-d024
+        strength: verified_primary
+  - when: Mar 2024
+    start: 2024-03
+    what: The FBI interviews the pilot and drafts the interview form.
+    records: []
+    sources:
+      - ref: doc-pursue-fbi-uap-d024
+        strength: verified_primary
+  - when: 7 Aug 2026
+    start: '2026-08-07'
+    what: The form is released in PURSUE release 5; CBS and a retail blog report on it that week.
+    records: []
+    sources:
+      - ref: doc-pursue-fbi-uap-d024
+        strength: verified_primary
+      - ref: doc-cbs-2026-08-07-pursue-release-5
+        strength: secondary_only
+      - ref: doc-watchthestars-2026-08-fifth-ufo-file-release
+        strength: secondary_only
+conflicts:
+  - id: cf-timing-pattern
+    record: rpt-2023-2024-recurring-high-lights
+    field: details
+    description: When the lights are seen.
+    status: open
+    candidates:
+      - value: Typically between midnight and 3 AM; he did not know if that is just darkness. The video time of 4:36 AM Eastern lies outside that window.
+        refs:
+          - doc-pursue-fbi-uap-d024
+      - value: Always between midnight and 3 am.
+        refs:
+          - doc-watchthestars-2026-08-fifth-ufo-file-release
+  - id: cf-others-reported
+    record: rpt-2023-2024-recurring-high-lights
+    field: details
+    description: Whether other pilots' reports reached federal agents.
+    status: open
+    candidates:
+      - value: Pilots have been discussing the lights; no report to agents is mentioned.
+        refs:
+          - doc-pursue-fbi-uap-d024
+      - value: Federal agents took several reports from other pilots in the same month.
+        refs:
+          - doc-watchthestars-2026-08-fifth-ufo-file-release
+  - id: cf-location-video
+    record: rpt-2024-02-minneapolis-phone-video-lights
+    field: location
+    description: Where the plane was during the February 2024 video.
+    status: open
+    candidates:
+      - value: About 150 miles northwest of Minneapolis, flying east.
+        refs:
+          - doc-pursue-fbi-uap-d024
+      - value: At 5:22 on the video, 40-50 miles northeast of Sioux Falls (south of that point).
+        refs:
+          - doc-pursue-fbi-uap-d024
+open_questions:
+  - id: oq-lights-dates
+    question: On which dates were the interview and the flights? The release redacts or garbles the days.
+    records:
+      - doc-pursue-fbi-uap-d024
+  - id: oq-lights-video
+    question: Is the February 2024 video held by the FBI or released? It was not seen in the release as read.
+    records:
+      - rpt-2024-02-minneapolis-phone-video-lights
+  - id: oq-lights-geography
+    question: How do the points northwest of Minneapolis and northeast of Sioux Falls fit one flight? The form gives both.
+    records:
+      - rpt-2024-02-minneapolis-phone-video-lights
+  - id: oq-lights-pilot
+    question: Does the witness fly for an airline now? The form calls him a former military pilot and describes airline cockpit flights without stating his employer.
+    records:
+      - anon:fbi-d024-former-military-pilot
+  - id: oq-lights-others
+    question: Did other pilots' reports go to the FBI or any other body? Only one retail blog says so.
+  - id: oq-lights-assessment
+    question: Has AARO or any other body assessed these lights? No assessment was found.
+claims_ledger:
+  - claim: Lights were seen high and far off on about ten flights from October 2023.
+    status_as_written: The account of one interviewee, recorded by the FBI; no second witness or record.
+    refs:
+      - doc-pursue-fbi-uap-d024
+  - claim: The lights were not airplanes, Starlink, satellites or meteors.
+    status_as_written: The interviewee's own statement; a skeptic discussion offers Starlink flares as a general hypothesis for such reports.
+    refs:
+      - doc-pursue-fbi-uap-d024
+      - doc-metabunk-starlink-racetrack-flares
+  - claim: Federal agents took reports from other pilots.
+    status_as_written: A retail blog's wording; the interview form does not say this.
+    refs:
+      - doc-watchthestars-2026-08-fifth-ufo-file-release
+narrative_drift:
+  - topic: When the lights are seen
+    earliest: '2024 FD-302: typically between midnight and 3 AM.'
+    later: '2026 blog: always between midnight and 3 am.'
+    refs:
+      - doc-pursue-fbi-uap-d024
+      - doc-watchthestars-2026-08-fifth-ufo-file-release
+  - topic: Other pilots
+    earliest: '2024 FD-302: a lot of pilots have seen the lights and discussed them.'
+    later: '2026 blog: federal agents took several reports from other pilots.'
+    refs:
+      - doc-pursue-fbi-uap-d024
+      - doc-watchthestars-2026-08-fifth-ufo-file-release
+  - topic: What is kept of the account
+    earliest: '2024 FD-302: about ten sightings, a phone video, and exclusion of Starlink, satellites and meteors.'
+    later: '2026 CBS: only a former military pilot and an October 2023 flight from Massachusetts to Ireland.'
+    refs:
+      - doc-pursue-fbi-uap-d024
+      - doc-cbs-2026-08-07-pursue-release-5
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude, Sonnet 5.5)
+  updated: '2026-12-15'
