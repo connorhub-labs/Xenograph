@@ -5,21 +5,22 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 46, June 1952 list, entry 10
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 55
-    item: file 1334
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-10
-    item: file 1334
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1334 Oak Ridge, Tennessee
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 55
+      item: file 1334
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-10
+      item: file 1334
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read
+        in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 1334 Oak Ridge, Tennessee
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+  note: Light record from Blue Book's own case listing, extended from the eight-page observer questionnaire in the case file
+    (read on page images, PDF pp. 107-114 of NAID 28942965). The questionnaire is the only account of the sighting.
 category: not_stated
 observed:
   start:
@@ -40,12 +41,27 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 46, June 1952 list, entry 10).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-oak-ridge-file-1334
+    pages: 'PDF p. 114 (Q29: nobody with the witness)'
+    verification: verified
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 23 June 1952 at Oak Ridge, Tennessee, Blue Book file
-  1334. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - civilian
+  people:
+    - ref: witness:oak-ridge-1952-06-23-1
+      role: witness
+      origin: source_text
+      source: doc-bb-1952-06-23-oak-ridge-file-1334
+      verification: verified
+      note: Woman, 29, secretary (PDF p. 113).
+summary: 'At about 3:30 a.m. on 23 June 1952 a woman outdoors in a residential part of Oak Ridge, Tennessee, hanging out washing,
+  looked up at the stars and saw one dark, elongated, bullet-shaped body with a burnt-orange glow at its rear, moving straight
+  and steadily, silent, for 30 to 60 seconds before it disappeared at once. Her questionnaire gives height 5,000 ft, distance
+  about 6 miles (about 10 in a later comment) and speed a guess of 300-500 mph. Her opinion: a test of a new rocket if American,
+  or a foreign guided missile. Blue Book''s listing evaluates the case as unidentified; the case file read has no record card
+  or evaluation page. The Air Force evaluation is a separate analysis.'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -55,14 +71,98 @@ record_meta:
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 10
-  verification: verified_ocr
-- text: The listing marks this entry 'CARDS MISSING'.
-  as_written: CARDS MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 46, June 1952 list, entry 10
-  verification: verified_ocr
+  - text: 'Observer column: a named private observer.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 10
+    verification: verified_ocr
+  - text: The listing marks this entry 'CARDS MISSING'.
+    as_written: CARDS MISSING
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 46, June 1952 list, entry 10
+    verification: verified_ocr
+  - text: 'Questionnaire: 23 June 1952, "3:30 A.M.", with the time zone circled as Central standard (Oak Ridge is in the Eastern
+      zone). Outdoors in a residential section of a city; she noticed it while looking up at the stars and was hanging out
+      washing. Clear, dry, no wind, cool; no glasses; seen through open space; facing southwest at first sight and at disappearance;
+      reported to an official on 23 June 1952.'
+    origin: source_text
+    ref: doc-bb-1952-06-23-oak-ridge-file-1334
+    pages: PDF pp. 107-109
+    verification: verified
+  - text: Duration written as "30-60" seconds; solid-looking; one object; no sound. The "Yes" on the smoke line of question
+      14 was read on a page image and is low-confidence.
+    origin: source_text
+    ref: doc-bb-1952-06-23-oak-ridge-file-1334
+    pages: PDF p. 110
+    verification: verified
+  - text: 'Her comments: the sudden appearance and disappearance, with no change of direction and no following of the earth''s
+      curve, could mean the object was in space; she then put it about 10 miles away. First time she had seen such an object.'
+    origin: source_text
+    ref: doc-bb-1952-06-23-oak-ridge-file-1334
+    pages: PDF pp. 113-114
+    verification: verified
+  - text: The NICAP/Berliner entry (3:30 a.m., secretary, bullet-shaped, burnt-orange exhaust, straight and level) agrees
+      with the questionnaire.
+    origin: secondary
+    ref: doc-nicap-1952-06-23-oak-ridge-bbu-1334-entry
+    pages: the entry
+    verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-oak-ridge-file-1334
+    pages: PDF p. 110
+    verification: verified
+  shape:
+    - term: elongated_cylinder
+      as_written: had definite shape of a bullet; "football (from distance)"
+      detail: Elongated dark body; the drawing on p. 113 shows it with a trailing glow.
+      origin: source_text
+      ref: doc-bb-1952-06-23-oak-ridge-file-1334
+      pages: PDF pp. 111, 113
+      verification: verified
+  light:
+    - color: orange
+      behavior: glow
+      as_written: burnt orange glow from rear; "burnt orange flare-like exhaust"
+      detail: Body dark gunmetal, with a faint white glow on one side as if lit from the other side (drawing label, p. 113).
+      origin: source_text
+      ref: doc-bb-1952-06-23-oak-ridge-file-1334
+      pages: PDF pp. 110, 113
+      verification: verified
+  motion:
+    - term: fast_steady
+      as_written: Straight steady, swift movement
+      detail: No change of direction, speed, size, colour or brightness; no flicker. Speed a guess of 300-500 mph, margin
+        note "Unbelievable rate of speed". It disappeared suddenly.
+      origin: source_text
+      ref: doc-bb-1952-06-23-oak-ridge-file-1334
+      pages: PDF pp. 110-112
+      verification: verified
+  sound:
+    - term: none_reported
+      as_written: none
+      origin: source_text
+      ref: doc-bb-1952-06-23-oak-ridge-file-1334
+      pages: PDF p. 110
+      verification: verified
+  size:
+    as_written: football (from distance)
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-oak-ridge-file-1334
+    pages: PDF p. 111
+    verification: verified
+  altitude:
+    as_written: 5,000 feet
+    value: about 5,000 ft (estimate)
+    precision: approx
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-06-23-oak-ridge-file-1334
+    pages: PDF p. 111
+    verification: verified
+    note: Distance given as about 6 miles (p. 111) and, in a comment, about 10 miles (p. 114).
