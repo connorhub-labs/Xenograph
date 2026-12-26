@@ -1,0 +1,123 @@
+id: evt-roonie-lake-1966
+record_type: event
+event_kind: encounter
+title: Roonie Lake, British Columbia, object recovery, 2 June 1966
+category: other
+period:
+  start: '1966-06-02'
+  end: '1966-06-06'
+description: "On 2 June 1966 a Comox base team investigated an unidentified object, about three miles beyond Roonie Lake and seventeen miles inland from Kelsey Bay, after a call from the Campbell River RCMP detachment. Its teletype describes five parachutes, a harness and two packages (one with a porous black substance, one with electronic items and about fifty plastic bottles) and reports a nil radiation check. Headquarters replied on 3 June that it was trying to establish the identity and origin, and on 6 June that it could not establish owner and ordered the packages flown to Ottawa. The papers do not say it was seen in the sky and give no identification. This is the file only; no press, UFO-research or skeptic source was found."
+region: Roonie Lake, near Kelsey Bay, British Columbia
+write_up: docs/events/roonie-lake-1966.md
+case_types:
+  - other
+witnesses_summary:
+  - role: official
+    note: A Campbell River RCMP detachment call; the finder is not stated in the papers.
+    source: canada-1966-06-02-roonie-lake-p6650
+objects_summary:
+  text: Five parachutes about 15 feet across with a web harness holding two packages; one holds a porous black substance in a broken case, the other a transmitter, recorder, counter, pressure switch, battery and about fifty plastic bottles.
+  source: canada-1966-06-02-roonie-lake-p6650
+members:
+  reports:
+    - canada-1966-06-02-roonie-lake-p6650
+  documents:
+    - doc-lac-foia-part-23
+    - doc-lac-roonielake-1966-comox-teletype
+    - doc-lac-roonielake-1966-canforcehed-3jun
+    - doc-lac-roonielake-1966-canforcehed-6jun
+  analyses:
+    - ana-canforcehed-1966-06-03-roonie-lake-identity-sought
+    - ana-canforcehed-1966-06-06-roonie-lake-owner-not-established
+timeline:
+  - when: 2 Jun 1966 (message time group 022120Z, about 1420 PDT, computed)
+    start: 1966-06-02T21:20Z
+    what: Comox explosive-ordnance-disposal staff investigate the object after an RCMP call, check for radiation (nil), recover some items, and send a priority teletype. The date and time it was found are not stated.
+    records:
+      - canada-1966-06-02-roonie-lake-p6650
+    sources:
+      - ref: doc-lac-roonielake-1966-comox-teletype
+        strength: verified_primary
+  - when: 3 Jun 1966
+    start: '1966-06-03'
+    what: Canadian Forces Headquarters replies to Comox that it is trying to establish identity and origin, and that the object is not considered explosive.
+    records:
+      - canada-1966-06-02-roonie-lake-p6650
+    sources:
+      - ref: doc-lac-roonielake-1966-canforcehed-3jun
+        strength: verified_primary
+  - when: 6 Jun 1966 (062100Z)
+    start: 1966-06-06T21:00Z
+    what: Headquarters says it cannot establish owner and orders the packages sent by air to Ottawa for Dr Arnell, care of CEPE Uplands.
+    records:
+      - canada-1966-06-02-roonie-lake-p6650
+    sources:
+      - ref: doc-lac-roonielake-1966-canforcehed-6jun
+        strength: verified_primary
+conflicts:
+  - id: cf-roonie-message-time
+    record: canada-1966-06-02-roonie-lake-p6650
+    field: observed.start
+    description: The Comox teletype carries the time group 022120Z, while the 3 June reply quotes the Comox message as 022130Z, ten minutes later.
+    status: open
+    candidates:
+      - value: 022120Z
+        refs:
+          - doc-lac-roonielake-1966-comox-teletype
+      - value: 022130Z (as quoted by headquarters)
+        refs:
+          - doc-lac-roonielake-1966-canforcehed-3jun
+    related_analyses: []
+    next_step: "Lean: a typing or reading slip, with no bearing on the case. Next: none needed unless a clearer copy of either message turns up."
+open_questions:
+  - id: oq-roonie-owner
+    question: Who owned or launched the parachutes and packages? The archive records no identification.
+    records:
+      - canada-1966-06-02-roonie-lake-p6650
+    next_sources:
+      - doc-lac-roonielake-1966-canforcehed-6jun
+  - id: oq-roonie-found
+    question: Who found the object, and on what date and at what time?
+    records:
+      - canada-1966-06-02-roonie-lake-p6650
+    next_sources:
+      - doc-lac-roonielake-1966-comox-teletype
+  - id: oq-roonie-nrc
+    question: Did the National Research Council or Dr Arnell's office examine the packages, and what did it conclude?
+    records:
+      - canada-1966-06-02-roonie-lake-p6650
+    next_sources: []
+  - id: oq-roonie-press
+    question: Did Vancouver Island newspapers report the find?
+    records:
+      - canada-1966-06-02-roonie-lake-p6650
+    next_sources: []
+  - id: oq-roonie-ufo
+    question: Why did the case enter the UFO file, when the papers do not say it was seen in the sky?
+    records:
+      - canada-1966-06-02-roonie-lake-p6650
+    next_sources:
+      - doc-lac-foia-part-23
+claims_ledger:
+  - claim: The packages held a transmitter, recorder, counter, pressure switch, battery and about fifty plastic bottles
+    status_as_written: Described in the Comox teletype from its team's inspection; no later document confirms or corrects the list.
+    refs:
+      - doc-lac-roonielake-1966-comox-teletype
+  - claim: A radiation check before recovery gave nil readings
+    status_as_written: Stated in the Comox teletype; no instrument or reading is given.
+    refs:
+      - doc-lac-roonielake-1966-comox-teletype
+  - claim: The object was not considered explosive
+    status_as_written: Stated by Canadian Forces Headquarters on 3 June; no basis is given.
+    refs:
+      - doc-lac-roonielake-1966-canforcehed-3jun
+narrative_drift:
+  - topic: What headquarters said it was seeking
+    earliest: 3 June 1966 message, identity and origin being established.
+    later: 6 June 1966 message, the owner could not be established from the description.
+    refs:
+      - doc-lac-roonielake-1966-canforcehed-3jun
+      - doc-lac-roonielake-1966-canforcehed-6jun
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
