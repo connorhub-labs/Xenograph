@@ -1,26 +1,174 @@
 id: evt-jersey-shore-pennsylvania-1952-06-19
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Jersey Shore, Pennsylvania, about 19 June 1952
+record_status: complete
+title: Jersey Shore, Pennsylvania, about 19 June 1952 (round silver object, Army captain and wife; press only)
 category: uap
 period:
-  start:
-    as_written: about 6 P.M. last Thursday
-    value: '1952-06-19'
-    precision: day
-    status: known
-    origin: computed
-    ref: doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
-    note: Computed from the item's date (Tuesday 24 June 1952) and "last Thursday"; the printed item gives no calendar date.
-description: 'An Associated Press item of 24 June 1952, datelined Middletown, Pa., quotes an Olmsted Air Force Base
-  officer: several round, silver and cigar-shaped objects were reported high over Jersey Shore, Pa., among them one
-  seen by an Army captain and his wife at about 6 p.m. the previous Thursday, with a second woman reporting it at the
-  same time. Not compiled yet: these details come only from the one newspaper item.'
-referenced_by:
-  - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
-members: {}
+  start: '1952-06-19'
+  end: '1952-06-24'
+  note: The sighting is dated by "last Thursday"; the timeline runs on to the 23-24 June wire items.
+description: 'At about 6 p.m. on Thursday 19 June 1952 an Army captain and his wife near their home at Jersey Shore, Pennsylvania,
+  reported by the press account a round, silver, saucer-like object flying fast across the sky; another woman reported seeing
+  it at the same time. The account comes from an Olmsted Air Force Base captain, who told the press on 23-24 June that several
+  round and cigar-shaped objects had been reported high over Jersey Shore and that the information was going to the Air Force
+  director of intelligence. The sources are thin: one newspaper item read on the page image (Associated Press, Newark Star-Ledger,
+  24 June), a later UFO-history chronology quoting a United Press wire, and a New York Times page known only from a footnote.
+  No Blue Book file, identification or analysis has been found. A short write-up.'
+members:
+  reports:
+    - jerseyshore-1952-06-19-army-captain-couple-press
+  documents:
+    - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+    - doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+    - doc-nyt-1952-06-24-p26-jersey-shore-saucers
+  people:
+    - person:lloyd-arthur-s-olmsted-1952
+    - witness:jersey-shore-pa-1952-06-19-army-captain
+    - witness:jersey-shore-pa-1952-06-19-army-captain-wife
+    - witness:jersey-shore-pa-1952-06-19-second-woman
 record_meta:
   created: '2026-12-25'
   created_by: xenograph (claude, Sonnet 5.5)
   updated: '2026-12-25'
+region: Jersey Shore, Lycoming County, Pennsylvania
+write_up: docs/events/jersey-shore-pennsylvania-1952-06-19.md
+case_types:
+  - multiple_witness_wave
+witnesses_summary:
+  - role: military
+    count: 1
+    note: An Army captain, by the press item.
+    source: jerseyshore-1952-06-19-army-captain-couple-press
+  - role: civilian
+    count: 2
+    note: His wife and another woman, by the press item (the second woman is not described further).
+    source: jerseyshore-1952-06-19-army-captain-couple-press
+objects_summary:
+  text: One round, silver, saucer-like object flying fast across the sky; the officer also spoke of other round and cigar-shaped
+    objects high over the town, without dates or witnesses.
+  source: jerseyshore-1952-06-19-army-captain-couple-press
+timeline:
+  - start: '1952-06-19'
+    when: 19-23 June 1952, undated
+    what: Other round and cigar-shaped objects are reported high over Jersey Shore, by the Olmsted officer's account; no dates
+      or witnesses are given.
+    sources:
+      - ref: doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+        strength: verified_primary
+  - start: 1952-06-19T18:00
+    when: Thursday 19 June 1952, about 6 p.m.
+    what: An Army captain and his wife near their home at Jersey Shore see a round, silver, saucer-like object fly fast across
+      the sky; another woman reports seeing it at the same time.
+    records:
+      - jerseyshore-1952-06-19-army-captain-couple-press
+    sources:
+      - ref: doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+        strength: verified_primary
+      - ref: doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+        strength: verified_ocr_or_transcription
+  - start: '1952-06-23'
+    when: 23 June 1952
+    what: A United Press wire is headed Middletown, Pa., June 23, with the officer's remarks (quoted by Gross).
+    sources:
+      - ref: doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+        strength: verified_ocr_or_transcription
+  - start: '1952-06-24'
+    when: 24 June 1952
+    what: An Associated Press item datelined Middletown is printed at the foot of page 1 of the Newark Star-Ledger; the officer
+      says the information is going to the Air Force director of intelligence in Washington (his statement; receipt not confirmed).
+      Gross cites the New York Times of the same date, p. 26.
+    sources:
+      - ref: doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+        strength: verified_primary
+      - ref: doc-nyt-1952-06-24-p26-jersey-shore-saucers
+        strength: secondary_only
+conflicts:
+  - id: cf-js52-wording
+    record: jerseyshore-1952-06-19-army-captain-couple-press
+    field: features.light / shape
+    status: open
+    description: The AP item (as read) calls the objects "round and silver" flying saucers; the United Press wording quoted
+      by Gross reads "round and silent" (OCR text).
+    candidates:
+      - value: round and silver (AP, Star-Ledger)
+        refs:
+          - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+      - value: round and silent (UP, as quoted by Gross, OCR)
+        refs:
+          - doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+    next_step: '"Lean: a difference between the wires or an OCR slip. Next: read the New York Times p. 26 item or the UP original."'
+  - id: cf-js52-witnesses
+    record: jerseyshore-1952-06-19-army-captain-couple-press
+    field: witnesses.count
+    status: open
+    description: The AP item says another woman saw the couple's object at the same time; the UP wording quoted by Gross says
+      two other persons saw flying objects, without tying them to the same object.
+    candidates:
+      - value: one other woman, same object, same time (AP)
+        refs:
+          - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+      - value: two other persons saw flying objects (UP via Gross)
+        refs:
+          - doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+    next_step: '"Lean: possibly one report in two wordings. Next: read the original wires."'
+  - id: cf-js52-wire-date
+    record: jerseyshore-1952-06-19-army-captain-couple-press
+    field: source_ref
+    status: open
+    description: The item read is Associated Press, printed 24 June; the passage Gross quotes is United Press with a dateline
+      of 23 June. The wire service and date differ; they may be two versions.
+    candidates:
+      - value: AP, printed 24 June 1952
+        refs:
+          - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+      - value: UP, dateline 23 June 1952 (via Gross)
+        refs:
+          - doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+    next_step: '"Lean: two wire versions of one briefing. Next: find both originals."'
+open_questions:
+  - id: oq-js52-waterville
+    question: Is the Blue Book entry for Waterville, Pennsylvania, 19 June 1952 (file 1309, evaluation insufficient data;
+      Waterville is in the same county) the same sighting? No source links them; not merged.
+  - id: oq-js52-file
+    question: Did Olmsted AFB or ATIC file a report on the Jersey Shore reports, and is there a Blue Book file? None has been
+      found.
+  - id: oq-js52-wires
+    question: What did the New York Times (24 June, p. 26), the UP and the AP versions say in full, and which wire carried
+      what?
+  - id: oq-js52-local
+    question: Did the Williamsport Sun-Gazette, a Jersey Shore paper or the Harrisburg papers cover it? Not searched.
+  - id: oq-js52-others
+    question: When and by whom were the other round and cigar-shaped objects seen, and how many witnesses were there?
+  - id: oq-js52-sky
+    question: What was in the sky at about 6 p.m. on 19 June 1952 (Moon, planets, balloons, aircraft)? No context facts were
+      checked.
+claims_ledger:
+  - claim: An Army captain and his wife reported a round, silver, saucer-like object flying fast at about 6 p.m. on 19 June
+      1952 near Jersey Shore, Pa.
+    refs:
+      - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+      - doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+    status_as_written: An Olmsted AFB captain's relay in a wire item; the witnesses were not interviewed in the item.
+  - claim: Several round and cigar-shaped objects were reported high over Jersey Shore.
+    refs:
+      - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+      - doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+    status_as_written: The officer's statement to the press; no dates or witnesses.
+  - claim: The information was being sent to the Air Force director of intelligence in Washington.
+    refs:
+      - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+    status_as_written: The officer's statement; receipt not confirmed in any source found.
+narrative_drift:
+  - topic: Wording of the objects
+    earliest: '24 Jun 1952 AP item (Star-Ledger): round and silver flying saucers, plus cigar-shaped objects'
+    later: 'Gross chronology quoting a UP wire (OCR): round and silent flying saucers'
+    refs:
+      - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+      - doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
+  - topic: Date and witnesses
+    earliest: '24 Jun 1952 AP item: "last Thursday", an Army captain and wife, one other woman'
+    later: 'Gross: adds "(the 19th)", names the captain in the quoted wire and says two other persons saw flying objects'
+    refs:
+      - doc-starledger-1952-06-24-flying-saucers-seen-in-penna-middletown-pa
+      - doc-gross-1952-ufos-history-jun-jul-20-jersey-shore-p22
