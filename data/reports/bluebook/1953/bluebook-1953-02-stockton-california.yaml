@@ -5,38 +5,59 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 84, February 1953 list, entry 12
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 93
-    item: file number not read
-    note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
-    verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 93
+      item: file number not read
+      note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
+      verification: verified_ocr
+    - ref: doc-bb-1953-02-20-pittsburg-stockton-card
+      pages: p. 1
+      item: Project 10073 record card, line 2
+      note: Record card shared with the Pittsburg line (file 2425 in the index margin); it reads "NO CASE IN FILE".
+      verification: verified
+  note: Index line in Blue Book's case listing, plus the record card in the archive.org copy of the Pittsburg file (no case
+    papers). The card shows Stockton is the second line of the 20 February 1953 Pittsburg case.
+category: aerial
 observed:
   start:
-    as_written: no day printed (entry under the heading for February 1953)
-    value: 1953-02
-    precision: month
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 84, February 1953 list, entry 12
-    verification: verified_ocr
+    as_written: 21/0730Z on the card; "10:30 p.m." in NICAP's list; the Blue Book listing prints no day
+    status: conflicting
+    precision: approx_hour
+    origin: source_text
+    note: Both sources put the Stockton line on 20 February 1953 local time; they differ by one hour. The card's 0730Z on
+      21 February converts to 2330 PST on 20 February (computed, UTC-8).
+    candidates:
+      - as_written: 21/0730Z
+        value: 1953-02-20T23:30-08:00
+        origin: computed
+        ref: doc-bb-1953-02-20-pittsburg-stockton-card
+        pages: p. 1
+        verification: verified
+      - as_written: 10:30 p.m.
+        value: 1953-02-20T22:30
+        origin: secondary
+        ref: doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+        verification: secondary_only
+        note: No time zone given; local time assumed.
 location:
   as_written: Stockton, California
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 84, February 1953 list, entry 12).
+  origin: source_text
+  ref: doc-bb-1953-02-20-pittsburg-stockton-card
+  note: Card p. 1 (verified). The card gives the place only as the city; nothing says where the aircraft was.
 witnesses:
   count:
     status: not_stated
-    note: The listing gives an observer category, not a number.
+    note: The card says "Both observers" for the case and gives the source as "AF Pilots"; whether line 2 was the same crew
+      as line 1 is not stated.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated February 1953 (no day printed) at Stockton, California.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - pilot
+    - military
+summary: According to Blue Book's record card for the 20 February 1953 Pittsburg and Stockton case, the second line records
+  a bright light that approached an Air Force aircraft from the north on a collision course, appearing dimmer as it came nearer,
+  then turned east and accelerated rapidly, climbing at about 30 degrees. The card gives the source as Air Force pilots, the
+  time as 0730Z on 21 February (2330 PST on 20 February, computed) and the evaluation as UNKNOWN with "no case in file". NICAP's
+  list gives the time as 10:30 p.m. The Blue Book listing evaluates this entry as unidentified.
 privacy:
   names_removed: false
 record_meta:
@@ -44,10 +65,68 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-26'
 details:
-- text: 'Observer column: Air Visual.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 84, February 1953 list, entry 12
-  verification: verified_ocr
-  as_written: Air Visual
+  - text: 'Observer column: Air Visual.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 84, February 1953 list, entry 12
+    verification: verified_ocr
+    as_written: Air Visual
+  - text: 'Type of observation on the card: "air visual"; number of objects one; course for line 2 as read "S-E" (faint);
+      duration for line 2 left blank; photographs: no; physical evidence: none ticked.'
+    origin: source_text
+    ref: doc-bb-1953-02-20-pittsburg-stockton-card
+    pages: p. 1
+    verification: verified
+  - text: The card's comments say a check for balloon launches and aircraft in the area was made with negative results, and
+      that the observers stated the object was not a planet or other astronomical body.
+    origin: source_text
+    ref: doc-bb-1953-02-20-pittsburg-stockton-card
+    pages: p. 1
+    verification: verified
+  - text: NICAP's list says both lines were by "USAF B-25 bomber pilots" and that the second light "flew on a collision course,
+      dimmed and climbed away fast".
+    origin: secondary
+    ref: doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+    verification: secondary_only
+features:
+  object_count:
+    origin: source_text
+    ref: doc-bb-1953-02-20-pittsburg-stockton-card
+    pages: p. 1
+    verification: verified
+    value: 1
+    status: known
+  light:
+    - color: yellow
+      behavior: steady
+      as_written: bright yellow (line 1 only)
+      detail: The colour is given for the Pittsburg line; the Stockton line says "bright light".
+      origin: source_text
+      ref: doc-bb-1953-02-20-pittsburg-stockton-card
+      pages: p. 1
+      verification: verified
+  motion:
+    - term: approaching_reported
+      as_written: approached ... on a collision course
+      detail: A bright light approached the observers' aircraft from the north on a collision course, appearing dimmer as
+        it came nearer.
+      origin: source_text
+      ref: doc-bb-1953-02-20-pittsburg-stockton-card
+      pages: p. 1
+      verification: verified
+    - term: course_change_reported
+      as_written: turned E
+      detail: It turned east.
+      origin: source_text
+      ref: doc-bb-1953-02-20-pittsburg-stockton-card
+      pages: p. 1
+      verification: verified
+    - term: rapid_departure
+      as_written: accelerated rapidly to high altitude, climbing at an angle of 30 deg
+      detail: Acceleration and climb are as the card words them.
+      origin: source_text
+      ref: doc-bb-1953-02-20-pittsburg-stockton-card
+      pages: p. 1
+      verification: verified
