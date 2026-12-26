@@ -8,16 +8,24 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: A. 040515Z TO 040830Z AUG 81 (additions message P R 071630Z AUG 81); time 0515Z-0830Z
-    value: '1981-08-04'
-    precision: day
-    status: known
+    as_written: 'Message ops 045: 041215Z Aug 81; additions message ops 046: 040515Z to 040830Z Aug 81'
+    status: conflicting
     origin: extracted
     extractor: claude-sonnet-5-5@2026-12-25
-    ref: doc-lac-foia-part-19
-    pages: running p. 5459-5460 (Part 19, PDF p. 59-60)
-    verification: verified
-    note: Time given in GMT (Z); the local date may be one day earlier.
+    precision: day
+    note: Times are in Z (UTC); local time in Saskatchewan (UTC-6, computed) would be 0615 on 4 August for the first, and
+      2315 on 3 August to 0230 on 4 August for the second. Neither is picked.
+    candidates:
+    - value: 1981-08-04T12:15Z
+      origin: source_text
+      ref: doc-lac-foia-esterhazy-1981-p5460-yorkton-ops045
+      pages: running p. 5460
+      verification: verified
+    - value: 1981-08-04T05:15Z/08:30Z
+      origin: source_text
+      ref: doc-lac-foia-esterhazy-1981-p5459-yorkton-ops046
+      pages: running p. 5459
+      verification: verified
 location:
   as_written: Esterhazy, SK
   status: known
@@ -83,4 +91,17 @@ details:
   origin: extracted
   ref: doc-lac-foia-part-19
   pages: running p. 5459-5460 (Part 19, PDF p. 59-60)
+  verification: verified
+- text: 'The two messages are now separate document records: ops 045 on p. 5460 (doc-lac-foia-esterhazy-1981-p5460-yorkton-ops045)
+    and ops 046 on p. 5459 (doc-lac-foia-esterhazy-1981-p5459-yorkton-ops046). Ops 045 gives 041215Z and 40 minutes; ops 046
+    gives 040515Z-040830Z and 3 hours 15 minutes. Both are kept and neither is picked (conflicts cf-es-start and cf-es-duration
+    on the event).'
+  origin: extracted
+  ref: doc-lac-foia-esterhazy-1981-p5459-yorkton-ops046
+  pages: running pp. 5459-5460
+  verification: verified
+- text: The camera lens is written as 215 mm "double power lens" on a blurred line of p. 5459; the figure is uncertain.
+  origin: extracted
+  ref: doc-lac-foia-esterhazy-1981-p5459-yorkton-ops046
+  pages: running p. 5459
   verification: verified
