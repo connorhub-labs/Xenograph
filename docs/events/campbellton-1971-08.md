@@ -9,7 +9,7 @@ In mid-August 1971 a Campbellton resident told the RCMP that, at about 4:30 in t
 <!-- xenograph:counts evt-campbellton-1971-08 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 5 | 0 Project Blue Book, 5 from other documents |
+| Reports | 4 | 0 Project Blue Book, 4 from other documents |
 | Documents | 9 | 5 verified, 2 located, 1 secondary_only, 1 known_unlocated |
 | People | 6 | 3 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |

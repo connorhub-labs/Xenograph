@@ -2,14 +2,14 @@
 
 > **Narrative:** the full account is in [flinflon-manitoba-1968-12-05-narrative.md](flinflon-manitoba-1968-12-05-narrative.md).
 
-On the evening of 5 December 1968 four people in a car south of Flin Flon, Manitoba, reported a bright blue-white streak that flashed straight up beside Highway 10. They followed it to Manistikwan Lake, where two of them on a dock saw a red glow at the south end of a large island with a narrow blue-white beam rising from it every few seconds (`canada-1968-12-05-flin-flon-p7664`). The Flin Flon Rural Detachment of the RCMP took four statements; the Dauphin Sub-Division teletyped the National Research Council's Meteor Centre on 6 December, wording the report as a sighting of unknown origin (`ana-canada-1968-12-05-flin-flon-p0504`, `canada-1968-12-05-flin-flon-p0504`). The detachment corporal wrote on 12 December that he had no doubt something was observed (`ana-canada-1968-12-12-flin-flon-p7667`). On 30 December he wrote that he and a constable had watched car lights reflect upward in frost crystals and that the witnesses may have seen something similar, while noting that the test showed no red glow (`ana-canada-1968-12-30-flin-flon-p7661`). The sources are an eight-page RCMP file and one table row that was not read; no press, UFO-research or skeptic treatment was found.
+On the evening of 5 December 1968 four people in a car south of Flin Flon, Manitoba, reported a bright blue-white streak that flashed straight up beside Highway 10. They followed it to Manistikwan Lake, where two of them on a dock saw a red glow at the south end of a large island with a narrow blue-white beam rising from it every few seconds (`canada-1968-12-05-flin-flon-p7664`). The Flin Flon Rural Detachment of the RCMP took four statements; the Dauphin Sub-Division teletyped the National Research Council's Meteor Centre on 6 December, wording the report as a sighting of unknown origin (`ana-canada-1968-12-05-flin-flon-p0504`, `canada-1968-12-05-flin-flon-p7664`). The detachment corporal wrote on 12 December that he had no doubt something was observed (`ana-canada-1968-12-12-flin-flon-p7667`). On 30 December he wrote that he and a constable had watched car lights reflect upward in frost crystals and that the witnesses may have seen something similar, while noting that the test showed no red glow (`ana-canada-1968-12-30-flin-flon-p7661`). The sources are an eight-page RCMP file and one table row that was not read; no press, UFO-research or skeptic treatment was found.
 
 > **Records are authoritative** (`data/events/1968/flinflon-manitoba-1968-12-05.yaml`, `evt-flinflon-manitoba-1968`).
 
 <!-- xenograph:counts evt-flinflon-manitoba-1968 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 2 | 0 Project Blue Book, 2 from other documents |
+| Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 3 | 2 verified, 1 located |
 | People | 8 | 4 named (public role or publicly tied to the case), 0 groups, 4 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
@@ -35,7 +35,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## What the sources say
 
 - **Report** (`canada-1968-12-05-flin-flon-p7664`): four statements taken on 5 December from the driver, his wife, a visitor from Cross Lake and a fourth man. Two of them went to the dock. Names and addresses are left out here.
-- **Teletype** (`canada-1968-12-05-flin-flon-p0504`): sighted at 8:45 p.m. CST; a beam of blue-white light rising several hundred feet at 4 to 5 second intervals, a red glow at ground level; about 10 minutes in all.
+- **Teletype** (Part 02 p. 504, a second copy now folded into `canada-1968-12-05-flin-flon-p7664`): sighted at 8:45 p.m. CST; a beam of blue-white light rising several hundred feet at 4 to 5 second intervals, a red glow at ground level; about 10 minutes in all.
 - **Analyses:** the Dauphin teletype wording, "genuine sighting of unknown origin" (RCMP, `ana-canada-1968-12-05-flin-flon-p0504`); the corporal's assessment of 12 December (`ana-canada-1968-12-12-flin-flon-p7667`); the frost-reflection proposal of 30 December (`ana-canada-1968-12-30-flin-flon-p7661`). They have the same standing; the last revises the first and none is a finding about the report.
 
 ## Conflicts
