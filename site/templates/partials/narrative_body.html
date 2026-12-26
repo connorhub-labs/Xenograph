@@ -1,0 +1,9 @@
+{# The body of a narrative page (Site.narrative_ctx): a plain intro, contents (folded), the story with numbered
+   footnotes, the sources those footnotes point to (each linking back to the text), and the notes about the record
+   that used to open the page. #}
+<p class="narr-intro">This is the full story, told in order. Each small number leads to its source in the list at the end.</p>
+{% if toc %}<details class="narr-toc" data-pagefind-ignore><summary>Contents</summary><ol>{% for k, h in toc %}<li><a href="#{{ k }}">{{ h }}</a></li>{% endfor %}{% if notes %}<li><a href="#sources-list">Sources</a></li>{% endif %}</ol></details>{% endif %}
+<article class="prose">{{ story }}
+{% if notes %}<section class="fn-list" id="sources-list" aria-labelledby="sources-list-h"><h2 id="sources-list-h">Sources</h2><ol>{% for n in notes %}<li id="fn-{{ n.n }}">{{ n.html }}{% for r in n.refs %} <a class="fn-back" href="#{{ r }}" aria-label="Back to the text{% if n.refs|length > 1 %} ({{ loop.index }}){% endif %}">&#8617;{% if n.refs|length > 1 %}<sup>{{ loop.index }}</sup>{% endif %}</a>{% endfor %}</li>{% endfor %}</ol></section>{% endif %}
+{% if note %}<aside class="narr-note small muted" aria-label="About this account"><h2 class="narr-note-h">About this account</h2>{{ note }}</aside>{% endif %}
+</article>

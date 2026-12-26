@@ -24,9 +24,13 @@
 {% for w in items %}{% if not loop.first %}{{ DOT }}{% endif %}<span class="wit"{% if w.note %} title="{{ w.note }}"{% endif %}>{{ w.text }}</span>{% endfor %}
 {%- endmacro %}
 
-{# rows: [{who, whats}]: official evaluations grouped by agency #}
-{% macro verdicts(rows) -%}
-{% for r in rows %}{% if not loop.first %} {% endif %}<a class="badge badge-verdict" href="#analyses">{{ r.who }}: {% for w in r.whats[:4] %}{% if not loop.first %}, {% endif %}<q class="vq">{{ w }}</q>{% endfor %}{% if r.whats|length > 4 %} and {{ r.whats|length - 4 }} more{% endif %}</a>{% endfor %}
+{# "What officials said": rows [{date, who, what, href}] in time order; more: how many are left out between the
+   first rows and the tail (the latest), so the first statement never stands alone as the last word. #}
+{% macro off_row(r) -%}
+<li>{% if r.date %}<span class="off-date">{{ r.date }}</span> {% endif %}<a href="{{ r.href }}">{{ r.who }}</a>: {% if r.quoted %}<q>{{ r.what }}</q>{% else %}{{ r.what }}{% endif %}</li>
+{%- endmacro %}
+{% macro verdicts(rows, more=0, tail=()) -%}
+<ol class="off-list">{% for r in rows %}{{ off_row(r) }}{% endfor %}{% if more %}<li class="muted small"><a href="#analyses">{{ more }} more official statement{{ "s" if more != 1 }}</a></li>{% endif %}{% for r in tail %}{{ off_row(r) }}{% endfor %}</ol>
 {%- endmacro %}
 
 {# One document in a list: title, publication and date, availability badge. meta is plain text. #}
@@ -36,7 +40,7 @@
 
 {# "In collections", "In topics", "Discussed in" lines. links: [(href, text)] #}
 {% macro in_line(label, links) -%}
-<p class="small in-cols"><span class="lbl">{{ label }}</span> {% for href, text in links %}{% if not loop.first %}, {% endif %}<a href="{{ href }}">{{ text }}</a>{% endfor %}</p>
+<div class="small in-cols"><span class="lbl">{{ label }}</span> <ul class="in-list">{% for href, text in links %}<li><a href="{{ href }}">{{ text }}</a></li>{% endfor %}</ul></div>
 {%- endmacro %}
 
 {# Section bodies #}

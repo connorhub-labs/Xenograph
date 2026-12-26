@@ -49,7 +49,8 @@ Every spacing, font-size, line-height and max-width the rules use is a variable 
 
 - `--space-2` ... `--space-56`: the scale used by `padding`, `margin` and `gap`. `--space-12` is 12px; changing it
   changes every 12px gap, which is the point.
-- `--fs-12` ... `--fs-30`: font sizes (`--fs-14_5` is 14.5px). `--lh-100` ... `--lh-170`: line heights (`--lh-160` is 1.6).
+- `--fs-12` ... `--fs-30`: font sizes, named by their pixel size at the browser's default text size and written in
+  `rem` so a reader's own text-size setting enlarges them (`--fs-14_5` is 14.5px, `.90625rem`). `--lh-100` ... `--lh-170`: line heights (`--lh-160` is 1.6).
 - `--max-1180` is the page column; `--max-760` the text measure of prose; the others are narrower panels.
 - `--bp-*` list the breakpoints. A CSS `@media` rule cannot read a variable, so to move a breakpoint, change the number in
   `:root` (for your notes) and in the `@media (max-width: ...)` lines.
@@ -62,13 +63,13 @@ To make the whole site airier, scale the `--space-*` values; to make text larger
 |---|---|
 | every page | `base.html` (`<head>`, meta, JSON-LD, shell), `partials/header.html`, `partials/footer.html`, `partials/cite_panel.html`, `partials/search_tags.html` |
 | home | `pages/home.html` (loops over `site.home.sections`) and `partials/home_*.html` |
-| case (event) page, its narrative, short entries, hearings and briefings | `pages/event.html`, `event_narrative.html`, `stub.html`; sections in `partials/event_*.html`, `macros/event.html` |
+| case (event) page, its narrative, short entries, hearings and briefings | `pages/event.html`, `event_narrative.html`, `stub.html`; sections in `partials/event_*.html`, `macros/event.html`; the "In short" box `partials/event_in_short.html` (data: `Site.event_glance`); a narrative's body, footnotes and source list `partials/narrative_body.html` (data: `Site.narrative_ctx`, `site/narrative.py`) |
 | case lists: `/events/`, decades, categories, kinds, `/stubs/`, `/proceedings/`, `/government/` | `pages/events.html`, `hub_browse.html`, `categories.html`, `kinds.html`, `stubs.html`, `proceedings.html`, `government.html`; cards in `macros/cards.html` |
 | file collections | `pages/collections.html`, `collection.html`, `collection_narrative.html`; `macros/collection.html` |
 | topics and claims | `pages/topics.html`, `topic.html`, `claims.html`, `claim.html`; `macros/claim.html` |
 | records (document, report, person, analysis ...), index, Books and media, write-ups | `pages/record.html`, `records.html`, `media.html`, `source_writeup.html`; `macros/record.html`, `partials/record_*.html` |
 | years, countries, Project Blue Book, a Blue Book case | `pages/years.html`, `year.html`, `countries.html`, `country.html`, `bluebook*.html`; `macros/browse.html`, `partials/browse_*.html` |
-| search, about, data, API, 404 | `pages/search.html`, `about.html`, `data.html`, `api.html`, `404.html` |
+| search, about (method), about the archive, data, API, 404 | `pages/search.html`, `about.html`, `about_archive.html`, `data.html`, `api.html`, `404.html` |
 
 Page-type templates start with `{% extends "base.html" %}` and fill `{% block body %}`; `base.html` also has the blocks
 `meta`, `head`, `content` and `scripts`. Shared pieces: `macros/ui.html` (search box, breadcrumbs, badges, record links).
