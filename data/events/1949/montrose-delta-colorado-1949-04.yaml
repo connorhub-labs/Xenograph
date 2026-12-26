@@ -1,20 +1,272 @@
 id: evt-montrose-delta-colorado-1949-04
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Montrose and Delta, Colorado, April 1949 (wheel-shaped segments recovered)
+record_status: in_progress
+title: Montrose and Delta, Colorado, April 1949 (wheel-shaped segments recovered; reported as part of a Japanese balloon)
 category: uap
 period:
-  start: '1949-04'
-  note: Press of 7 April 1949 says the segments were reported found and collected in the days before; the Merced Blue Book file holds a 7 April report on balloon-bomb fragments near Delta.
-description: A United Press item of 7 April 1949 says Air Force intelligence men recovered two segments of a wheel-shaped
-  instrument about four feet across, one from a Montrose man and a second reported near Delta, and links them to the
-  "flying discs" of 1947. A report from Lowry Air Force Base dated 7 April 1949, filed in the Merced Blue Book case file,
-  concerns fragments of a Japanese balloon bomb near Delta. Whether the two are the same find is not shown. Not compiled.
+  start: '1949-04-05'
+  end: '1949-04-07'
+  note: 'No find date is stated: the United Press item of 7 April says the segments were recovered in the past few days and
+    one was surrendered on Tuesday 5 April; a Blue Book file label (per a 2023 blog post) says 4 April 1949.'
+description: 'A United Press item of 7 April 1949, printed in the Merced Sun-Star, says Air Force intelligence men recovered
+  two segments of what may have been one of the "flying discs" of 1947: one held by a Montrose man until asked on Tuesday
+  to hand it over, and a second, longer one sought for two days in rough country about 15 miles west of Delta. Pieced together
+  they were said to be part of a wheel-shaped instrument about four feet across with an aluminium rim and brass tube-like
+  wicks. An Associated Press item the same day, as described by a 2023 blog post, quotes an Office of Special Investigations
+  officer at Lowry Air Force Base calling the piece part of a Japanese incendiary balloon, and the Merced Blue Book file holds
+  a Lowry report of 7 April 1949 on balloon-bomb fragments near Delta. The blog post names the man in both wire items, which
+  suggests one find, but the Lowry pages were not read for his name. Sources are thin: one page image read, the rest second-hand.'
 referenced_by:
   - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
   - evt-merced-california-1949-04-04
-members: {}
+members:
+  reports:
+    - rpt-1949-04-07-montrose-delta-segments
+  documents:
+    - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+    - doc-bb-1949-04-04-merced-incident-286
+    - doc-saucers-that-time-forgot-2023-02-noah-clubb
+    - doc-arizona-republic-1949-04-08-p5-relic-identified-jap-war-gadget
+    - doc-santa-cruz-sentinel-1949-04-07-flying-disc-segments
+    - doc-fbi-ufo-part-06-1949-05-26-memo
+    - doc-lang-1952-09-06-new-yorker-something-in-the-sky
+    - doc-hilberg-1970-flying-saucer-digest-15-saucer-fragments
+    - doc-highcountryspotlight-world-war-ii-comes-to-delta
+  analyses:
+    - ana-lowry-osi-1949-04-07-balloon-identification
+    - ana-bluebook-1949-delta-ballast-ring
+  people:
+    - person:noah-clubb
+    - person:lester-seibert
 record_meta:
   created: '2026-12-24'
   created_by: xenograph (claude)
+region: Montrose and Delta counties, Colorado
+write_up: docs/events/montrose-delta-colorado-1949-04.md
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: One man from Montrose who held a segment, named in the wire items per a later blog post.
+    source: doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+objects_summary:
+  text: Two metal segments said to be part of a wheel-shaped instrument about four feet across, aluminium rim, brass tube-like
+    wicks; the AP item describes a single curved hollow piece.
+  source: doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+explanation_families:
+  - id: japanese_balloon_bomb
+    label: Part of a Japanese incendiary balloon (Air Force statement)
+  - id: flying_disc_segments
+    label: Segments of a possible "flying disc" (wire-service headline framing)
+timeline:
+  - when: 4 Apr 1949
+    start: '1949-04-04'
+    what: Date on a Blue Book file label for a Delta, Colorado find, as quoted second-hand.
+    sources:
+      - ref: doc-saucers-that-time-forgot-2023-02-noah-clubb
+        strength: secondary_only
+  - when: Tue 5 Apr 1949
+    start: '1949-04-05'
+    what: A Montrose man is asked to hand over the segment he holds; Air Force intelligence men have spent two days searching
+      about 15 miles west of Delta for a second segment.
+    records:
+      - rpt-1949-04-07-montrose-delta-segments
+    sources:
+      - ref: doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+        strength: verified_primary
+  - when: 7 Apr 1949
+    start: '1949-04-07'
+    what: A Lowry Air Force Base Office of Special Investigations report on Japanese balloon-bomb fragments near Delta is
+      dated this day (five pages in the Merced file, only skimmed).
+    records:
+      - ana-lowry-osi-1949-04-07-balloon-identification
+    sources:
+      - ref: doc-bb-1949-04-04-merced-incident-286
+        strength: verified_primary
+  - when: 7 Apr 1949
+    start: '1949-04-07'
+    what: The United Press item on possible flying-disc segments is printed in the Merced Sun-Star (and, per a blog post,
+      the Santa Cruz Sentinel).
+    records:
+      - rpt-1949-04-07-montrose-delta-segments
+    sources:
+      - ref: doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+        strength: verified_primary
+      - ref: doc-santa-cruz-sentinel-1949-04-07-flying-disc-segments
+        strength: located
+  - when: 7-8 Apr 1949
+    start: '1949-04-08'
+    what: The Associated Press, datelined Denver, quotes an OSI officer at Lowry calling the piece part of a Japanese incendiary
+      balloon; the Arizona Republic carries it on 8 April (per a blog post).
+    records:
+      - ana-lowry-osi-1949-04-07-balloon-identification
+    sources:
+      - ref: doc-arizona-republic-1949-04-08-p5-relic-identified-jap-war-gadget
+        strength: secondary_only
+      - ref: doc-saucers-that-time-forgot-2023-02-noah-clubb
+        strength: secondary_only
+  - when: 13 Apr 1949
+    start: '1949-04-13'
+    what: A telegram about a "Japanese flying saucer" from a newspaper cartoonist to a columnist is passed to the FBI, per
+      the blog post; link to this find unconfirmed.
+    sources:
+      - ref: doc-saucers-that-time-forgot-2023-02-noah-clubb
+        strength: secondary_only
+  - when: 26 May 1949
+    start: '1949-05-26'
+    what: An FBI memo records finding no Air Force information on a recovered saucer, per the blog post; link to this find
+      unconfirmed.
+    sources:
+      - ref: doc-fbi-ufo-part-06-1949-05-26-memo
+        strength: secondary_only
+  - when: 6 Sep 1952
+    start: '1952-09-06'
+    what: Daniel Lang's New Yorker piece, per the blog post, describes an unnamed Colorado rancher; unread.
+    sources:
+      - ref: doc-lang-1952-09-06-new-yorker-something-in-the-sky
+        strength: located
+  - when: Fall 1970
+    start: 1970-09
+    what: Rick Hilberg publishes "Saucer Fragments" in Flying Saucer Digest no. 15 (title only known).
+    sources:
+      - ref: doc-hilberg-1970-flying-saucer-digest-15-saucer-fragments
+        strength: located
+  - when: Feb 2023
+    start: 2023-02
+    what: A blog post gathers the wire items, file label and later retellings under the title of a "crash retrieval case".
+    sources:
+      - ref: doc-saucers-that-time-forgot-2023-02-noah-clubb
+        strength: secondary_only
+conflicts:
+  - id: cf-montrose-delta-identity
+    record: rpt-1949-04-07-montrose-delta-segments
+    field: details
+    description: 'What the recovered piece was, as the sources characterise it: the United Press item says the segments may
+      have been one of the "flying discs" and describes a wheel-shaped instrument with brass wicks; the AP item and the Lowry
+      report describe a piece of a Japanese incendiary balloon (a ballast ring, per the blog post quoting Blue Book).'
+    status: open
+    candidates:
+      - refs:
+          - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+        value: Segments of a possible "flying disc", wheel-shaped instrument about 4 ft across (UP, 7 Apr 1949)
+      - refs:
+          - doc-arizona-republic-1949-04-08-p5-relic-identified-jap-war-gadget
+          - doc-bb-1949-04-04-merced-incident-286
+          - doc-saucers-that-time-forgot-2023-02-noah-clubb
+        value: Part of a Japanese incendiary balloon (AP and Lowry OSI; "ballast ring" per Blue Book label as quoted by the
+          blog)
+    related_analyses:
+      - ana-lowry-osi-1949-04-07-balloon-identification
+      - ana-bluebook-1949-delta-ballast-ring
+    next_step: 'Lean: report both as the sources state them. Next: read pp. 3-8 of the Merced file and the AP text.'
+  - id: cf-montrose-delta-date-place
+    record: rpt-1949-04-07-montrose-delta-segments
+    field: observed.start
+    description: 'Date and place of the find: Tuesday 5 April 1949 at Montrose (UP dateline, surrender date) against 4 April
+      1949 at Delta (Blue Book label per blog; AP).'
+    status: open
+    candidates:
+      - refs:
+          - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+        value: Surrendered Tuesday 5 April; Montrose dateline; search 15 miles west of Delta
+      - refs:
+          - doc-saucers-that-time-forgot-2023-02-noah-clubb
+        value: 4 April 1949, Delta, Colorado (file label, second-hand)
+    related_analyses:
+      - ana-bluebook-1949-delta-ballast-ring
+    next_step: 'Lean: none; the dates may describe different events (find, surrender, label). Next: read the file label on
+      the Merced scans.'
+  - id: cf-montrose-delta-description
+    record: rpt-1949-04-07-montrose-delta-segments
+    field: features
+    description: 'Description of the piece: two segments of a four-foot wheel-shaped instrument with brass wicks (UP) against
+      one curved, hollow piece of metal (AP, per blog).'
+    status: open
+    candidates:
+      - refs:
+          - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+        value: Two segments, wheel-shaped, aluminium rim, brass tubes
+      - refs:
+          - doc-arizona-republic-1949-04-08-p5-relic-identified-jap-war-gadget
+        value: A curved, hollow piece of metal
+    related_analyses:
+      - ana-lowry-osi-1949-04-07-balloon-identification
+    next_step: 'Lean: both reported as printed. Next: read the AP text and Lowry pages.'
+open_questions:
+  - id: oq-montrose-delta-same-find
+    question: Are the Delta pages in the Merced Blue Book file and the United Press story one find? The blog post says the
+      two wire items name the same man; the Lowry pages were not read for a Montrose name.
+    next_sources:
+      - doc-bb-1949-04-04-merced-incident-286
+      - doc-saucers-that-time-forgot-2023-02-noah-clubb
+  - id: oq-montrose-delta-lowry
+    question: What do pp. 3-8 of the Merced file say in full (author, case number, description, conclusion)?
+    next_sources:
+      - doc-bb-1949-04-04-merced-incident-286
+  - id: oq-montrose-delta-press
+    question: What do the United Press and AP texts say in other papers (Colorado papers, Santa Cruz Sentinel, Arizona Republic
+      p. 5)? None was read apart from the Merced Sun-Star.
+    next_sources:
+      - doc-arizona-republic-1949-04-08-p5-relic-identified-jap-war-gadget
+      - doc-santa-cruz-sentinel-1949-04-07-flying-disc-segments
+  - id: oq-montrose-delta-lang
+    question: Does Lang's unnamed Colorado rancher of 1952 refer to this man, and what does Hilberg's 1970 piece say?
+    next_sources:
+      - doc-lang-1952-09-06-new-yorker-something-in-the-sky
+      - doc-hilberg-1970-flying-saucer-digest-15-saucer-fragments
+  - id: oq-montrose-delta-fbi
+    question: Do the 13 April telegram and the 26 May FBI memo concern this find? The FBI file part 6 pp. 26-27 was not read.
+    next_sources:
+      - doc-fbi-ufo-part-06-1949-05-26-memo
+  - id: oq-montrose-delta-wright
+    question: What happened to the half of the device said to have gone to Wright Field?
+    next_sources:
+      - doc-saucers-that-time-forgot-2023-02-noah-clubb
+claims_ledger:
+  - claim: Air Force intelligence men recovered two segments of a possible "flying disc".
+    refs:
+      - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+    status_as_written: 'United Press wording: "may have been"; a wire report, not a finding.'
+  - claim: The segments were part of a wheel-shaped instrument about four feet across with brass wicks.
+    refs:
+      - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+    status_as_written: Pieced-together description in the UP item; no measurement or examination report is cited.
+  - claim: The piece was part of a Japanese incendiary balloon.
+    refs:
+      - doc-arizona-republic-1949-04-08-p5-relic-identified-jap-war-gadget
+      - doc-bb-1949-04-04-merced-incident-286
+      - doc-saucers-that-time-forgot-2023-02-noah-clubb
+    status_as_written: Attributed to an OSI officer at Lowry (AP, second-hand) and to a Lowry report of 7 April on balloon-bomb
+      fragments near Delta (file pages skimmed).
+  - claim: The Blue Book entry calls it a ballast ring from a Japanese incendiary balloon.
+    refs:
+      - doc-saucers-that-time-forgot-2023-02-noah-clubb
+    status_as_written: Quoted by the 2023 blog post only; not found on the pages read.
+  - claim: The two wire items name the same man.
+    refs:
+      - doc-saucers-that-time-forgot-2023-02-noah-clubb
+      - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+    status_as_written: Blog post says so; the Sun-Star page names a Montrose man, and the name on the archive record is the
+      blog's reading.
+narrative_drift:
+  - topic: What the object was
+    earliest: '"May have been" a flying disc, wheel-shaped instrument (United Press, 7 Apr 1949)'
+    later: Part of a Japanese incendiary balloon (AP, 7-8 Apr 1949); ballast ring (Blue Book label, per 2023 blog); "crash
+      retrieval case" framing in the blog title (Feb 2023)
+    refs:
+      - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+      - doc-arizona-republic-1949-04-08-p5-relic-identified-jap-war-gadget
+      - doc-saucers-that-time-forgot-2023-02-noah-clubb
+  - topic: Description
+    earliest: Two segments, 4-ft wheel with brass wicks (UP, 1949)
+    later: A curved, hollow piece of metal (AP, 1949, per blog)
+    refs:
+      - doc-merced-sun-star-1949-04-07-p1-montrose-flying-saucer-segments-found
+      - doc-arizona-republic-1949-04-08-p5-relic-identified-jap-war-gadget
+  - topic: Later retellings
+    earliest: Unnamed Colorado rancher (Lang, 1952, per blog; unread)
+    later: '"Saucer Fragments" (Hilberg, 1970; title only); blog post (2023)'
+    refs:
+      - doc-lang-1952-09-06-new-yorker-something-in-the-sky
+      - doc-hilberg-1970-flying-saucer-digest-15-saucer-fragments
+      - doc-saucers-that-time-forgot-2023-02-noah-clubb
