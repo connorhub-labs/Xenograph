@@ -1,37 +1,326 @@
 id: evt-anapolis-radar-lights-1982-04-28
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Radar plots and lights at Anápolis air base, April-May 1982
 category: uap
 period:
-  start:
-    as_written: 28 Apr 1982
-    value: '1982-04-28'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-vicomar-1982-07-12-ovnis-anapolis
-    verification: verified
-    pages: PDF pp.2-3
+  start: '1982-04-28'
   end: '1982-05-16'
+  note: First plots on the night of 28/29 April; last scope charts headed 15 and 16 May (ARX.0.0.224 pp. 6-17); the file is
+    forwarded on 12 July 1982.
 region: Anápolis, Goiás, Brazil
-description: 'From 28 April to 16 May 1982 Anápolis approach radar, the Brasília air-defence centre''s radar and a precision
-  radar showed moving and stationary targets near the air base on several nights, while pilots of fighters and transport
-  plane and tower staff reported lights (a flashing light over the beacon, white lights moving east to west, a yellow light
-  with a luminous ring seen with binoculars). Fighters were sent to look on 28 April and 5 May. The approach-control writer
-  says technicians found no radar fault and a 12 May meeting accepted that the echoes were neither a radar failure nor reflection
-  from moving ground objects. The documents give the collision-course event of 30 April as 2147Z and as 22:47 local, and
-  the day is overwritten in two of them. Stub: compiled from four dossiers (ARX.0.0.216, 218, 222 and 224) read in the Arquivo
-  Nacional file; no outside sources checked.'
+description: From 28 April to 16 May 1982 Anápolis approach radar, the Brasília air-defence centre's radar and a precision
+  radar showed moving and stationary targets near the air base on several nights, while pilots of fighters and of a transport plane
+  and tower staff reported lights (a flashing light over the beacon, white lights moving east to west, a yellow light with
+  a luminous ring seen with binoculars). Fighters were sent to look on 28 April and 5 May. The approach-control writer says
+  technicians found no radar fault and a 12 May meeting accepted that the echoes were neither a radar failure nor reflection
+  from moving ground objects. The documents give the collision-course event of 30 April as 2147Z and as 22:47 local, and the
+  day is overwritten in two of them. The archive holds only the Brazilian Air Force files; no press, UFO-research or sceptic
+  sources were found.
 referenced_by:
-- col-brazil-arquivo-nacional-ovni
+  - col-brazil-arquivo-nacional-ovni
 members:
   documents:
-  - doc-fab-1982-arx-0216-anapolis-ficha
-  - doc-copm-1982-arx-0218-ocorrencias
-  - doc-fab-1982-arx-0222-anapolis-28-29-abril
-  - doc-vicomar-1982-07-12-ovnis-anapolis
+    - doc-fab-1982-arx-0216-anapolis-ficha
+    - doc-copm-1982-arx-0218-ocorrencias
+    - doc-fab-1982-arx-0222-anapolis-28-29-abril
+    - doc-vicomar-1982-07-12-ovnis-anapolis
+  reports:
+    - rpt-1982-04-28-anapolis-radar-plots-first
+    - rpt-1982-04-29-anapolis-flashing-light-over-beacon
+    - rpt-1982-04-29-anapolis-binocular-yellow-ring-light
+    - rpt-1982-04-29-anapolis-copm-south-contacts
+    - rpt-1982-04-30-anapolis-collision-course-plot
+    - rpt-1982-05-05-anapolis-fighters-scrambled
+    - rpt-1982-05-05-anapolis-echoes-crossing-centreline
+  analyses:
+    - ana-vicomar-1982-05-27-approach-control-not-radar-fault
+    - ana-cindacta-1982-05-12-meeting-not-radar-fault
+    - ana-copm-1982-05-07-operations-centre-report
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+write_up: docs/events/anapolis-radar-lights-1982-04-28.md
+case_types:
+  - radar_visual
+  - aircrew
+  - lights
+  - multiple_witness_wave
+  - government_release
+duration:
+  as_written: 28 April to 16 May 1982, on several nights
+  source: doc-vicomar-1982-07-12-ovnis-anapolis
+  note: Individual episodes last from about 30 minutes to some hours.
+witnesses_summary:
+  - role: military
+    note: Radar operators, tower staff and fighter crews of the Brazilian Air Force; not named in the records.
+    source: rpt-1982-04-28-anapolis-radar-plots-first
+objects_summary:
+  text: 'Moving radar plots, mostly heading west or west-north-west at low speed, and lights seen from the tower and from
+    planes: a flashing light, white lights moving east to west, a yellow light with a luminous ring.'
+  source: rpt-1982-04-30-anapolis-collision-course-plot
+explanation_families:
+  - id: not_radar_fault_or_ground_reflection
+    label: Not a radar fault or ground reflection (approach-control account)
+  - id: no_conclusion_stated
+    label: No conclusion stated
+timeline:
+  - when: 28 Apr, ~22:25 local
+    start: 1982-04-28T22:25-03:00
+    what: Several moving plots on the approach radar between radials 080 and 110, heading about 290; the airfield asks the
+      operations centre for fighters at 0120Z (29 Apr).
+    records:
+      - rpt-1982-04-28-anapolis-radar-plots-first
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_primary
+      - ref: doc-fab-1982-arx-0222-anapolis-28-29-abril
+        strength: verified_primary
+  - when: 29 Apr, 0240Z
+    start: 1982-04-28T23:40-03:00
+    what: A second fighter element is asked to try the plot common to both radars; own radar contact at 3 and 1 NM, then lost.
+    records:
+      - rpt-1982-04-28-anapolis-radar-plots-first
+    sources:
+      - ref: doc-fab-1982-arx-0222-anapolis-28-29-abril
+        strength: verified_primary
+      - ref: doc-copm-1982-arx-0218-ocorrencias
+        strength: verified_primary
+  - when: 29 Apr, 0434Z
+    start: 1982-04-29T01:34-03:00
+    what: A fighter pilot reports a flashing light at 9 NM, loses it, and under approach control sees an object over the beacon.
+    records:
+      - rpt-1982-04-29-anapolis-flashing-light-over-beacon
+    sources:
+      - ref: doc-fab-1982-arx-0222-anapolis-28-29-abril
+        strength: verified_primary
+      - ref: doc-copm-1982-arx-0218-ocorrencias
+        strength: verified_primary
+  - when: 29 Apr, 0525Z
+    start: 1982-04-29T02:25-03:00
+    what: The operations centre detects an object; a tower operator sees a yellow light with a luminous ring through binoculars;
+      the approach radar also makes contact.
+    records:
+      - rpt-1982-04-29-anapolis-binocular-yellow-ring-light
+    sources:
+      - ref: doc-fab-1982-arx-0222-anapolis-28-29-abril
+        strength: verified_primary
+      - ref: doc-copm-1982-arx-0218-ocorrencias
+        strength: verified_primary
+  - when: 29 Apr, ~22:15 local
+    start: 1982-04-29T22:15-03:00
+    what: Intermittent operations-centre radar contact on radial 210 at 18 NM until 00:30; later contacts west and north-east;
+      an F-103 on a training flight sees nothing.
+    records:
+      - rpt-1982-04-29-anapolis-copm-south-contacts
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_primary
+  - when: 30 Apr (or 1 May), 2147Z or 22:47 local
+    start: '1982-04-30'
+    what: Approach control reports unknown traffic on a collision course with FAB 2305 on final; lights seen near the VOR
+      (cf-anapolis82-third-date, cf-anapolis82-third-time).
+    records:
+      - rpt-1982-04-30-anapolis-collision-course-plot
+    sources:
+      - ref: doc-fab-1982-arx-0216-anapolis-ficha
+        strength: verified_primary
+      - ref: doc-copm-1982-arx-0218-ocorrencias
+        strength: verified_primary
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_primary
+  - when: 5 May, 1934Z-2018Z
+    start: 1982-05-05T16:34-03:00
+    what: Repeated approach-radar plots; four F-103s up at 2005Z see nothing; plots vanish at 2018Z.
+    records:
+      - rpt-1982-05-05-anapolis-fighters-scrambled
+    sources:
+      - ref: doc-copm-1982-arx-0218-ocorrencias
+        strength: verified_primary
+  - when: 5 May, ~22:05 local (0105-0120Z, 6 May)
+    start: 1982-05-05T22:05-03:00
+    what: Echoes cross the runway centreline east to west, three also on the precision radar; operations-centre radar tracks
+      west at 30-40 kt; video negative.
+    records:
+      - rpt-1982-05-05-anapolis-echoes-crossing-centreline
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_primary
+      - ref: doc-copm-1982-arx-0218-ocorrencias
+        strength: verified_primary
+  - when: 6 May
+    start: '1982-05-06'
+    what: An F-103 pilot asked about the terrain reports high-voltage lines and hills on radials 070 and 100 at about 10 NM.
+    records:
+      - rpt-1982-05-05-anapolis-echoes-crossing-centreline
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_primary
+  - when: 6-16 May
+    start: '1982-05-06'
+    what: Echoes plotted on twelve scope charts; the last are headed 15 and 16 May.
+    records: []
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_ocr_or_transcription
+  - when: 7 May
+    start: '1982-05-07'
+    what: The operations-centre report is signed (as written; it also covers later events, see oq-anapolis82-copm-date).
+    records:
+      - ana-copm-1982-05-07-operations-centre-report
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_ocr_or_transcription
+  - when: 12 May
+    start: '1982-05-12'
+    what: Meeting at CINDACTA of engineers and officers accepts the echoes were neither radar failure nor ground reflection.
+    records:
+      - ana-cindacta-1982-05-12-meeting-not-radar-fault
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_primary
+  - when: 27 May
+    start: '1982-05-27'
+    what: Approach-control report written (copy dated 21 June); CINDACTA letter 3 June.
+    records:
+      - ana-vicomar-1982-05-27-approach-control-not-radar-fault
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_primary
+  - when: 12 Jul
+    start: '1982-07-12'
+    what: VI COMAR forwards the file to CISA-BR as no. 034/SI/VI COMAR/82.
+    records: []
+    sources:
+      - ref: doc-vicomar-1982-07-12-ovnis-anapolis
+        strength: verified_primary
+conflicts:
+  - id: cf-anapolis82-third-date
+    record: rpt-1982-04-30-anapolis-collision-course-plot
+    field: observed.start (day)
+    description: The third appearance is dated 30 April in the approach-control charts and the stub text; the sheet headings
+      carry an overwritten day ("0? MAIO 82", "30/0? Maio 82").
+    status: open
+    candidates:
+      - value: 30 April (chart heading)
+        refs:
+          - doc-vicomar-1982-07-12-ovnis-anapolis
+      - value: 1 May, as one sheet heading may read
+        refs:
+          - doc-fab-1982-arx-0216-anapolis-ficha
+      - value: 30/0? May, day overwritten
+        refs:
+          - doc-copm-1982-arx-0218-ocorrencias
+    next_step: Image check of the handwritten digits.
+  - id: cf-anapolis82-third-time
+    record: rpt-1982-04-30-anapolis-collision-course-plot
+    field: observed.start (time)
+    description: Sheets give 2147Z (18:47 local); the approach-control report gives 22:47 local (01:47Z), about four hours
+      later. The sheets say the lights were gone near 0300Z, which fits the later time.
+    status: open
+    candidates:
+      - value: 2147Z
+        refs:
+          - doc-fab-1982-arx-0216-anapolis-ficha
+          - doc-copm-1982-arx-0218-ocorrencias
+      - value: 22:47 local
+        refs:
+          - doc-vicomar-1982-07-12-ovnis-anapolis
+  - id: cf-anapolis82-5may-time
+    record: rpt-1982-05-05-anapolis-echoes-crossing-centreline
+    field: observed.start
+    description: The operations-centre sheet gives 1934Z-2018Z (16:34-17:18 local) for the fighters and recording; the approach-control
+      report gives about 22:05 local, which matches the sheet's 0105-0120Z contacts. The sources may describe two episodes
+      on the same day.
+    status: open
+    candidates:
+      - value: 1934Z-2018Z
+        refs:
+          - doc-copm-1982-arx-0218-ocorrencias
+      - value: about 22:05 local
+        refs:
+          - doc-vicomar-1982-07-12-ovnis-anapolis
+  - id: cf-anapolis82-corroboration
+    record: rpt-1982-04-28-anapolis-radar-plots-first
+    field: sensors
+    description: One sheet says some plots were also on the operations-centre radar on 28/29 April; for 30 April and for the
+      video of 5 May the operations centre had no positive contact. The sources do not say whether this is a disagreement
+      or different radars and nights.
+    status: open
+    candidates:
+      - value: some plots also on the operations-centre radar
+        refs:
+          - doc-fab-1982-arx-0222-anapolis-28-29-abril
+      - value: no contact at the operations centre on 30 April; video negative on 5 May
+        refs:
+          - doc-copm-1982-arx-0218-ocorrencias
+          - doc-vicomar-1982-07-12-ovnis-anapolis
+  - id: cf-anapolis82-aircraft-type
+    record: evt-anapolis-radar-lights-1982-04-28
+    field: aircraft type
+    description: The files name the fighters F-103; the earlier stub of this record said Mirage, which is not in the files.
+    status: open
+    candidates:
+      - value: F-103
+        refs:
+          - doc-vicomar-1982-07-12-ovnis-anapolis
+          - doc-copm-1982-arx-0218-ocorrencias
+      - value: Mirage (stub text; not found in the files)
+        refs:
+          - doc-vicomar-1982-07-12-ovnis-anapolis
+open_questions:
+  - id: oq-anapolis82-date
+    question: Which day was the third appearance (30 April or 1 May), and which time (2147Z or 22:47 local)? Was 5 May one
+      episode or two?
+    records:
+      - rpt-1982-04-30-anapolis-collision-course-plot
+      - rpt-1982-05-05-anapolis-echoes-crossing-centreline
+  - id: oq-anapolis82-copm-date
+    question: Why is the operations-centre report signed 7 May when it covers events to 16 May?
+    records:
+      - ana-copm-1982-05-07-operations-centre-report
+    next_sources:
+      - doc-vicomar-1982-07-12-ovnis-anapolis
+  - id: oq-anapolis82-minutes
+    question: What do the minutes of the 12 May CINDACTA meeting say? They are not in the file.
+    records:
+      - ana-cindacta-1982-05-12-meeting-not-radar-fault
+  - id: oq-anapolis82-charts
+    question: What do the twelve scope charts (ARX.224 pp. 7-16) show echo by echo? They were not read in detail.
+    records: []
+    next_sources:
+      - doc-vicomar-1982-07-12-ovnis-anapolis
+  - id: oq-anapolis82-press
+    question: Did the press cover the episode (BNDigital Hemeroteca, Correio Braziliense, Jornal do Brasil, 28 April to 17
+      May 1982)? Not searched.
+    records: []
+  - id: oq-anapolis82-carnaval
+    question: An O Povo article of 2023 mentions a "Carnaval 1982" radar track near Anápolis and a chase to about 12 km; it
+      may concern a different episode (23 March 1982 or 1980) and is not attached here.
+    records: []
+claims_ledger:
+  - claim: The echoes were not a radar fault.
+    refs:
+      - doc-vicomar-1982-07-12-ovnis-anapolis
+    status_as_written: The approach-control writer says technicians found no radar fault; a 12 May meeting accepted this.
+      No minutes or technical report is in the file.
+  - claim: The echoes were not reflection from moving ground objects.
+    refs:
+      - doc-vicomar-1982-07-12-ovnis-anapolis
+    status_as_written: Stated as the meeting's acceptance, with no reasoning given. A pilot's note of hills and high-voltage
+      lines on radials 070 and 100 is in the same report.
+  - claim: Fighters sent to the area found nothing.
+    refs:
+      - doc-fab-1982-arx-0222-anapolis-28-29-abril
+      - doc-copm-1982-arx-0218-ocorrencias
+      - doc-vicomar-1982-07-12-ovnis-anapolis
+    status_as_written: Several elements report no radar or visual contact; one second-element pilot reports brief radar contact
+      and another a light that went out.
+narrative_drift:
+  - topic: Later retellings
+    earliest: The four dossiers (28 Apr to 12 Jul 1982) are the only accounts found; they differ on time and date (see conflicts).
+    later: No later retellings were found. A web transcription of the 1982 report is recorded as a lead, and an unsourced
+      2023 newspaper passage may concern another episode.
+    refs:
+      - doc-vicomar-1982-07-12-ovnis-anapolis
