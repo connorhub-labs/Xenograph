@@ -32,10 +32,10 @@ claims and collections that hold or cite it.
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 1 | 4 | 131 | 95 | 62 | 188 | 481 |
-| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 1 | 8 | 24 |
+| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 71 | 110 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 19 | 5 | 4 | 64 |
-| **All** | 2 | 8 | 173 | 152 | 73 | 271 | **679** |
+| **All** | 2 | 8 | 173 | 152 | 74 | 271 | **680** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -531,6 +531,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 |---|---|---|---|---|---|---|
 | *La Settimana Incom 01166 (newsreel item on the filaments)* (`doc-incom-1954-11-04-settimana-01166`) | La Settimana Incom | 1954 | Newsreel | Pointer only | [Florence, October 1954: objects over the Comunale stadium and the 'glass fluff'](events/florence-1954.md) |  |
 | *Unidentified Flying Objects: The True Story of Flying Saucers (documentary feature, Greene-Rouse Productions, 1956)* (`doc-greenrouse-1956-ufo-documentary`) | Greene-Rouse Productions (Clarence Greene and Russell Rouse), released by United Artists | 1956 | Documentary film | Pages or parts checked | [Great Falls, Montana film (Mariana)](events/montana-film-1950.md); [Tremonton, Utah film, 2 July 1952](events/tremonton-film-1952.md) |  |
+| *British Pathe newsreel: "USA: German Barium Cloud Experiment Launched at Wallops"* (`doc-pathe-1970-10-05-german-barium-cloud-wallops`) | British Pathe | 1970 | Documentary film | Known second-hand | [Barium rocket release seen over eastern Canada, 5 October 1970](events/barium-release-eastern-canada-1970.md) |  |
 | *UFOs Are Real (documentary film, 1979)* (`doc-ufos-are-real-1979-film`) | Brandon Chase / Mutual Film | 1979 | Documentary film | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md) |  |
 | *A Strange Harvest* (`doc-howe-1980-a-strange-harvest`) | Linda Moulton Howe | 1980 | Documentary film | Pointer only | [Animal (cattle) mutilation reports in the western United States, 1970s (FBI file)](events/animal-mutilations-1970s.md) |  |
 | *Hangar 18* (`doc-hangar18-1980-film`) | Sunn Classic Pictures (director James L. Conway) | 1980 | Feature film | Pointer only | [Crash retrievals](topics/crash-retrievals.md); The U.S. military has recovered and stores crashed discs and bodies (`clm-crash-retrieval-tradition`) |  |
