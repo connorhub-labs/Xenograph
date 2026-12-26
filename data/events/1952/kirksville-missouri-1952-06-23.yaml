@@ -1,0 +1,183 @@
+id: evt-kirksville-missouri-1952-06-23
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Kirksville, Missouri, 23 June 1952 (radar track; Blue Book file missing)
+category: uap
+period:
+  start: '1952-06-23'
+  end: '1952-06-23'
+description: 'Project Blue Book''s case listing enters a Kirksville, Missouri case of 23 June 1952 as UNIDENTIFIED and marks
+  the case file missing. The only detail comes from a NICAP RADCAT entry by Brad Sparks, citing Hynek-CUFOS files: seven Air
+  Defense Command staff at Kirksville AFS are said to have tracked one fast target on radar at about 7:30 or 7:35 p.m., about
+  the size of a B-29, at about 3,600 mph, nothing seen by eye. A note by Dan Wilson on that page says the Blue Book files
+  do not mention radar. The case file was not found and no press report was found. This is a separate case from the 12/13
+  July 1952 Kirksville radar tracks. A short record on thin sources.'
+members:
+  reports:
+    - bluebook-1952-06-23-kirksville-missouri
+  analyses:
+    - ana-bluebook-1952-06-23-kirksville-missouri-af-evaluation
+    - ana-sparks-radcat-kirksville-1952-06-23
+    - ana-wilson-nicap-kirksville-1952-06-23-case-missing-note
+  documents:
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nicap-radcat-520623-kirksville
+    - doc-nicap-unknowns-1952-06-23-kirksville-entry
+    - doc-nicap-chronology-1952-06-23-kirksville-entry
+  people:
+    - person:a-n-robinson-jr-usaf
+    - person:ray-h-foote-usaf
+    - group:kirksville-radar-staff-1952-06-23
+    - person:brad-sparks
+    - person:dan-wilson-nicap
+region: Missouri (Kirksville)
+write_up: docs/events/kirksville-missouri-1952-06-23.md
+case_types:
+  - radar_visual
+duration:
+  as_written: not stated
+  source: bluebook-1952-06-23-kirksville-missouri
+witnesses_summary:
+  - role: military
+    note: Seven Air Defense Command staff, two radar operators named in the NICAP entry; five others unnamed.
+    source: bluebook-1952-06-23-kirksville-missouri
+objects_summary:
+  text: One radar target (the entry queries two), about B-29 size, at a constant speed of about 3,600 mph, first at 80-85
+    miles NNW; no visual sighting.
+  source: bluebook-1952-06-23-kirksville-missouri
+explanation_families:
+  - id: radar_real_objects
+    label: Track reported as one fast target (Sparks, NICAP)
+  - id: unidentified_listing
+    label: Listed Unidentified; file missing (Blue Book listing)
+timeline:
+  - when: Undated
+    start: '1952'
+    what: Blue Book case listing enters the case as UNIDENTIFIED and marks the case file missing.
+    records:
+      - ana-bluebook-1952-06-23-kirksville-missouri-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: Undated
+    start: '1952'
+    what: The NICAP RADCAT entry by Sparks gives the radar details from Hynek-CUFOS files; a note by Wilson says the Blue
+      Book files do not mention radar.
+    records:
+      - ana-sparks-radcat-kirksville-1952-06-23
+      - ana-wilson-nicap-kirksville-1952-06-23-case-missing-note
+    sources:
+      - ref: doc-nicap-radcat-520623-kirksville
+        strength: secondary_only
+  - when: 23 June 1952, about 7:30 or 7:35 p.m. (zone not stated)
+    start: 1952-06-23T19:30
+    what: Per the NICAP entry, seven ADC staff at Kirksville AFS track one target on radar, first at 80-85 miles NNW, then
+      lost from the scope.
+    records:
+      - bluebook-1952-06-23-kirksville-missouri
+    sources:
+      - ref: doc-nicap-radcat-520623-kirksville
+        strength: secondary_only
+  - when: '1976'
+    start: '1976'
+    what: NARA's microfilm copy of the same listing is made (T1206 roll 1 index); the file number was not read.
+    records:
+      - bluebook-1952-06-23-kirksville-missouri
+    sources:
+      - ref: doc-nara-1976-t1206-roll-1-index
+        strength: verified_ocr_or_transcription
+  - when: '2015'
+    start: '2015'
+    what: Gross's list of Blue Book unknowns includes the case as "Case missing".
+    records:
+      - ana-bluebook-1952-06-23-kirksville-missouri-af-evaluation
+    sources:
+      - ref: doc-patrickgross-2015-bluebook-unknowns-list
+        strength: secondary_only
+conflicts:
+  - id: cf-kv23-time
+    record: bluebook-1952-06-23-kirksville-missouri
+    field: observed.start
+    description: Clock time of the track.
+    status: open
+    candidates:
+      - value: 7:30 p.m.
+        refs:
+          - doc-nicap-radcat-520623-kirksville
+      - value: 7:35 p.m.
+        refs:
+          - doc-nicap-radcat-520623-kirksville
+    next_step: 'Lean: report both; both are on one NICAP page. Next: the Hynek-CUFOS item or a station log.'
+  - id: cf-kv23-detail
+    record: bluebook-1952-06-23-kirksville-missouri
+    field: details
+    description: Number of targets, speed and size within the one NICAP entry.
+    status: open
+    candidates:
+      - value: one target, about 3,600 mph, B-29 size
+        refs:
+          - doc-nicap-radcat-520623-kirksville
+      - value: '"two?" targets, up to 4,300 mph, B-50 or B-36 size'
+        refs:
+          - doc-nicap-radcat-520623-kirksville
+    next_step: 'Lean: report all variants. Next: the underlying file.'
+open_questions:
+  - id: oq-kv23-file
+    question: Is the case file anywhere in the National Archives series or the archive.org scans? Blue Book's listing, NICAP
+      and Gross all say it is missing; the National Archives zips were not searched.
+    records:
+      - bluebook-1952-06-23-kirksville-missouri
+  - id: oq-kv23-source
+    question: Is the Hynek-CUFOS item a station report or a later note, and what is its date?
+    records:
+      - bluebook-1952-06-23-kirksville-missouri
+  - id: oq-kv23-time
+    question: Which clock time is right, and in which zone? A search snippet of another site gives 1:30 a.m.; it was not read
+      and may be another case.
+    records:
+      - bluebook-1952-06-23-kirksville-missouri
+  - id: oq-kv23-press
+    question: Did Kirksville or Missouri papers report it on 24 June 1952? No newspaper archive was searched.
+    records:
+      - bluebook-1952-06-23-kirksville-missouri
+  - id: oq-kv23-lit
+    question: What do Gross's history, Ruppelt, Hall and skeptic writers say? None was searched.
+    records:
+      - bluebook-1952-06-23-kirksville-missouri
+claims_ledger:
+  - claim: Seven ADC staff tracked one fast target on radar at Kirksville on 23 June 1952.
+    status_as_written: NICAP RADCAT entry, preliminary, rating 5; cites Hynek-CUFOS files not seen
+    refs:
+      - doc-nicap-radcat-520623-kirksville
+  - claim: The case is carried as unidentified and its file is missing.
+    status_as_written: Blue Book case listing ("CASE MISSING"); repeated by NICAP and Gross
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-unknowns-1952-06-23-kirksville-entry
+      - doc-patrickgross-2015-bluebook-unknowns-list
+  - claim: The Blue Book files do not mention radar.
+    status_as_written: Dan Wilson, note on the NICAP page; source image not seen
+    refs:
+      - doc-nicap-radcat-520623-kirksville
+narrative_drift:
+  - topic: Time
+    earliest: 7:30 p.m. (NICAP)
+    later: 7:35 p.m. (same page)
+    refs:
+      - doc-nicap-radcat-520623-kirksville
+  - topic: Number of targets
+    earliest: one (NICAP)
+    later: '"two?" (same entry)'
+    refs:
+      - doc-nicap-radcat-520623-kirksville
+  - topic: Speed
+    earliest: about 3,600 mph (NICAP)
+    later: up to 4,300 mph (same entry)
+    refs:
+      - doc-nicap-radcat-520623-kirksville
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude)
