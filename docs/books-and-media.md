@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 137 | 100 | 64 | 198 | 507 |
+| [Books](#books) | 3 | 5 | 137 | 101 | 64 | 198 | 508 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 72 | 111 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 21 | 7 | 4 | 68 |
-| **All** | 4 | 9 | 179 | 159 | 78 | 282 | **711** |
+| **All** | 4 | 9 | 179 | 160 | 78 | 282 | **712** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -54,6 +54,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Diary of Cotton Mather, vol. 1 (1681-1708)* (`doc-mather-diary-1911-vol1`)<br>Volume of Diary of Cotton Mather | Cotton Mather (ed. Worthington C. Ford) | 1911 | Pages or parts checked | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *Narratives of the Witchcraft Cases, 1648-1706* (`doc-burr-1914-narratives-witchcraft-cases`) | George Lincoln Burr (editor) | 1914 | Pages or parts checked | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *The Book of the Damned, chapter 26* (`doc-fort-1919-book-of-the-damned-ch26`)<br>Chapter of The Book of the Damned (Fort, 1919) | Charles Fort | 1919 | Pages or parts checked | [Three red objects seen from USS Supply in the Pacific west-south-west of San Francisco, 28 February 1904](events/uss-supply-1904.md) |  |
+| *Gross, UFOs: A History, 1947 revision (index entry "Oswego, Ore.", p. 63)* (`doc-gross-1947-revision-oswego-p63`) | Loren E. Gross | 1947 | Pointer only | Oswego, Oregon, 3 September 1947 (`evt-oswego-oregon-1947`) |  |
 | *The Army Air Forces in World War II, Vol. I: Plans and Early Operations, January 1939 to August 1942, chapter 8 'Air Defense of the Western Hemisphere' (pp. 277-286 on the West Coast and Los Angeles)* (`doc-craven-cate-1948-aaf-vol1-air-defense-western-hemisphere`)<br>Chapter of The Army Air Forces in World War II, Vol. I (Craven and Cate, eds.) | Wesley Frank Craven and James Lea Cate (eds.), Army Air Forces Historical Office; reprinted by the Office of Air Force History (1983) | 1948 | Pages or parts checked | ['Battle of Los Angeles': air raid alarm and antiaircraft barrage, Los Angeles, 24-25 February 1942](events/battle-of-los-angeles-1942.md) |  |
 | *Behind the Flying Saucers* (`doc-scully-1950-behind-the-flying-saucers`) | Frank Scully | 1950 | Pointer only | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md); [Alien technology and reverse engineering](topics/alien-technology.md); [Crash retrievals](topics/crash-retrievals.md); A disc and bodies were recovered near Aztec, New Mexico (`clm-aztec-saucer-recovery`); The U.S. military has recovered and stores crashed discs and bodies (`clm-crash-retrieval-tradition`) |  |
 | *Loren Gross, UFOs: A History, 1950 volume (Pope AFB entry and p. 40)* (`doc-gross-ufos-a-history-1950`) | Loren Gross | 1950 | Known second-hand | [Pope AFB, North Carolina, 15 October 1950](events/pope-afb-1950.md) |  |
