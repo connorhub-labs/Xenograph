@@ -6,7 +6,7 @@
 <p class="lead">{{ lead }}</p>{{ stats(stat_items, "stats stats-sm") }}
 {% if blue_book %}<p class="btn-row"{% if search %} data-pagefind-ignore{% endif %}><a class="btn btn-ghost" href="/blue-book/{{ y }}/">Project Blue Book, {{ y }}</a></p>{% endif %}
 {{ full_and_stubs(full, stubs, "from " ~ y) }}
-<section class="block" id="reports" aria-labelledby="reports-h"><h2 id="reports-h">Every witness report of {{ y }} ({{ n_rows }})</h2>{% if has_rows %}<p class="intro">Each row is one report as its source gives it. The verdict, where there is one, is the official evaluation, attributed to the office that made it.</p>{{ tbl }}{% else %}<p class="muted">No witness reports dated this year yet.</p>{% endif %}</section>{{ year_pn("/years", prev, nxt) }}
+<section class="block" id="reports" aria-labelledby="reports-h"><h2 id="reports-h">Every witness report of {{ y }} ({{ n_rows }})</h2>{% if has_rows %}<p class="intro">Each row is one report as its source gives it. The last column, where filled, is what an office said about the report, attributed to that office; it is one statement, not a final answer.</p>{{ tbl }}{% else %}<p class="muted">No witness reports dated this year yet.</p>{% endif %}</section>{{ year_pn("/years", prev, nxt) }}
 {% else %}
 <p class="lead">Every witness report of {{ y }}, page {{ k }} of {{ n }}. <a href="{{ base }}">Back to {{ y }}: full cases and short entries</a>.</p>{{ tbl }}{{ year_pn("/years", prev, nxt) }}
 {% endif %}

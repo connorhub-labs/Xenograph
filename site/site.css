@@ -310,7 +310,18 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 /* collection page */
 .col-facts { color: var(--sec); max-width: var(--max-780); }
 .col-facts .lbl { margin-left: var(--space-2); }
+.in-cols { margin: 0 0 var(--space-8); }
+.in-list { list-style: none; margin: 0; padding: 0; display: inline; }
+.in-list li { display: inline; }
+.in-list li + li::before { content: " \00B7  "; color: var(--muted); }
 .in-cols a { display: inline-block; padding: 11px 0; line-height: var(--lh-160); }
+@media (max-width: 720px) {
+  .in-cols .lbl { display: block; margin-top: var(--space-8); }
+  .in-list { display: block; }
+  .in-list li { display: block; border-bottom: 1px solid var(--line); }
+  .in-list li + li::before { content: none; }
+  .in-cols a { display: block; padding: var(--space-10) 0; }
+}
 .releases th[scope="row"] { min-width: 120px; white-space: nowrap; }
 .releases td:last-child { min-width: 220px; }
 
@@ -525,3 +536,41 @@ ul.bb-grid { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); }
 .pic-links { list-style: none; padding: 0; margin: var(--space-14) 0 0; }
 .pic-links li { border-top: 1px solid var(--line); padding: var(--space-14) 0; }
 .pic-links li p { margin: var(--space-10) 0 0; }
+
+/* "In short" box at the top of a case page (partials/event_in_short.html) */
+.in-short { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--teal); border-radius: var(--r); padding: var(--space-14) var(--space-18) var(--space-4); margin: 0 0 var(--space-18); max-width: var(--max-820); }
+.in-short-h { font-size: var(--fs-18); margin: 0 0 var(--space-8); }
+.is-list { margin: 0; }
+.is-part { padding: 0 0 var(--space-10); }
+.is-part + .is-part { border-top: 1px solid var(--line); padding-top: var(--space-10); }
+.is-part dt { font: 600 var(--fs-14_5)/var(--lh-140) var(--f-body); color: var(--teal-ink); margin: 0 0 var(--space-4); }
+.is-part dd { margin: 0; }
+.is-part dd p { margin: 0 0 var(--space-6); }
+.is-lead { color: var(--sec); }
+.is-items { margin: 0 0 var(--space-6); padding-left: 20px; }
+.is-items li { margin: var(--space-2) 0; }
+.is-src { margin: 0; }
+
+/* "What officials said" in the facts box: dated statements in time order */
+.off-list { list-style: none; margin: 0; padding: 0; }
+.off-list li { padding: var(--space-2) 0; }
+.off-date { display: inline-block; min-width: 6.5em; font-variant-numeric: tabular-nums; color: var(--sec); font-size: var(--fs-14_5); }
+
+/* narrative pages: intro, folded contents, footnotes and the source list (partials/narrative_body.html) */
+.narr-intro { max-width: var(--max-760); color: var(--sec); }
+.narr-toc { max-width: var(--max-760); margin: 0 0 var(--space-20); background: var(--card); border: 1px solid var(--line); border-radius: var(--r); }
+.narr-toc > summary { cursor: pointer; min-height: 44px; padding: var(--space-10) var(--space-16); font-weight: 600; display: flex; align-items: center; }
+.narr-toc[open] > summary { border-bottom: 1px solid var(--line); }
+.narr-toc ol { margin: 0; padding: var(--space-8) var(--space-16) var(--space-8) 38px; }
+.narr-toc li a { display: inline-block; padding: var(--space-6) 0; }
+sup.fn { font-size: .68em; line-height: 0; margin-left: 1px; }
+sup.fn a { text-decoration: none; padding: 0 2px; font-weight: 600; }
+sup.fn a:hover { text-decoration: underline; }
+.fn-list { margin-top: var(--space-40); border-top: 1px solid var(--line); padding-top: var(--space-8); }
+.fn-list ol { font-size: var(--fs-14_5); line-height: var(--lh-150); padding-left: 30px; }
+.fn-list li { margin: 0 0 var(--space-8); scroll-margin-top: 16px; overflow-wrap: anywhere; }
+.fn-list li:target, sup.fn:target { background: var(--amber-tint); }
+.fn-back { text-decoration: none; padding: 0 var(--space-4); }
+.narr-note { margin-top: var(--space-32); padding: var(--space-12) var(--space-16); background: var(--panel); border-radius: var(--r); font-size: var(--fs-14); line-height: var(--lh-150); }
+.narr-note-h { font-size: var(--fs-15); margin: 0 0 var(--space-6); }
+.narr-note p, .narr-note blockquote { margin: 0 0 var(--space-6); padding: 0; border: 0; }

@@ -4,8 +4,8 @@
 <p class="eyebrow" data-pagefind-ignore>Project Blue Book case</p><h1 class="rec-h1">{{ title }}</h1>
 {% if vline %}<p class="verdict-line">{{ vline }}</p>{% endif %}
 <div class="summary-block">{{ facts }}</div>
-<section class="provenance bb-source" aria-labelledby="bbsrc-h"><h2 id="bbsrc-h">Where the case is</h2>{% if btns %}<div class="read-row">{% for b in btns %}{{ b }}{% endfor %}</div>{% endif %}{{ src_facts }}</section>
-<section class="block" id="seen" aria-labelledby="seen-h"><h2 id="seen-h">What was seen</h2>{% if index_only %}<p>Not described yet: the listing gives only date, place and verdict; the case file has not been opened.</p>{% else %}<p>{{ summary }}</p>{% endif %}{% if dets %}<ul class="plain-list">{% for d in dets %}<li>{{ d }}</li>{% endfor %}</ul>{% endif %}</section>
+<section class="block" id="seen" aria-labelledby="seen-h"><h2 id="seen-h">What was seen</h2>{% if index_only %}<p>Not described yet. The Air Force's typed list of cases gives only the date, the place and its evaluation; the case file itself has not been read for this archive yet.</p>{% else %}<p>{{ summary }}</p>{% endif %}{% if dets %}<ul class="plain-list">{% for d in dets %}<li>{{ d }}</li>{% endfor %}</ul>{% endif %}</section>
+<section class="provenance bb-source" aria-labelledby="bbsrc-h"><h2 id="bbsrc-h">Where the original is</h2>{% if btns %}<div class="read-row">{% for b in btns %}{{ b }}{% endfor %}</div>{% endif %}{{ src_facts }}</section>
 {% if cav %}
 <section class="block" id="caveats" aria-labelledby="cav-h"><h2 id="cav-h">Caveats</h2><ul class="plain-list">{% for c in cav %}<li>{{ c }}</li>{% endfor %}</ul></section>
 {% endif %}
