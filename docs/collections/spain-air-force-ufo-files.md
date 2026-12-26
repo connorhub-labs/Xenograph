@@ -8,8 +8,8 @@ This is a collection (`col-spain-air-force-ufo-files`): the UFO case files of th
 | Releases | 3 | 167 files in the publisher's counts |
 | Documents | 116 | 91 verified, 25 located |
 | Events | 0 |  |
-| Analyses | 15 | 8 different authors |
-| Reports | 23 |  |
+| Analyses | 179 | 98 different authors |
+| Reports | 188 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 3 |  |
 | Timeline entries | 10 |  |
