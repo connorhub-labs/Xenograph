@@ -1,22 +1,272 @@
-id: "evt-guam-base-lights-2018"
-record_type: "event"
-event_kind: "encounter"
-record_status: "stub"
-title: "Brightly lit objects over a Guam base, 2018 (Mellon's account)"
-category: "uap"
+id: evt-guam-base-lights-2018
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Brightly lit objects over a Guam base, 2018 (Mellon's account)
+category: uap
 period:
-  start:
-    as_written: "Guam in 2018"
-    value: "2018"
-    precision: "year"
-    status: "known"
-    origin: "source_text"
-    ref: "doc-gavelin-2026-06-30-ct-transcript"
-    verification: "verified_ocr"
-description: "Christopher Mellon told a Pennsylvania House committee on 30 June 2026 that small, brightly lit objects went to the most sensitive part of a base on Guam on consecutive nights in 2018 and shone lights down on it. Known only from an automated transcript; not compiled and nothing beyond the mention has been checked."
+  start: '2018'
+  end: 2019-04
+  note: 'Nothing is picked: 2018 is the year only the 2026 transcript gives (the title keeps it); The War Zone and Mellon
+    2024 give 2019, late February to early April. Start and end are the earliest and latest dates named, not a claim that
+    one event spanned them (cf-guam-year).'
+description: Reports of small unmanned objects with bright lights over the Army THAAD missile-defense battery at North West
+  Field, Andersen Air Force Base, Guam. The War Zone (14 Sep 2020, from FOIA releases) places them in early 2019, and Christopher
+  Mellon's May 2024 Substack lists "Guam 2019"; on 30 June 2026 he told a Pennsylvania House committee "Guam in 2018", on
+  consecutive nights, with lights shone down on the most sensitive part of the base. No source states that the 2018 and 2019
+  accounts describe the same episode, and none identifies the objects or operators. No official statement was found; the sources
+  are one press report (read as a summary), Mellon's own words and a blotter excerpt quoted by the press.
 referenced_by:
-  - "evt-pa-house-ct-meeting-2026-06-30"
-members: {}
+  - evt-pa-house-ct-meeting-2026-06-30
+members:
+  reports:
+    - rpt-2019-02-guam-thaad-lights-late-feb-early-mar
+    - rpt-2019-03-guam-thaad-lights-late-mar-early-apr
+    - rpt-2019-guam-thaad-security-incident-2019-2
+    - rpt-2026-06-30-mellon-guam-2018-recollection
+  documents:
+    - doc-twz-2020-09-14-guam-thaad-drone-incursions
+    - doc-mellon-2024-05-21-who-is-operating-mystery-drones
+    - doc-gavelin-2026-06-30-ct-transcript
+    - doc-guampost-2020-09-possible-drone-intrusion-missile-defense-site
+    - doc-mellon-2024-x-post-thaad-guam-drone-lights
+    - doc-randle-2024-12-drones-my-estimate-of-the-situation
+    - doc-disclosurefoundation-2026-06-25-livestream
+  people:
+    - person:christopher-mellon
+    - group:guam-2019-thaad-tower-guards
+  analyses:
+    - ana-twz-2020-09-14-guam-thaad-risk-to-battery
+    - ana-mellon-2024-05-21-guam-2019-thaad-spotlights
+    - ana-mellon-2026-06-30-guam-2018-recollection
+    - ana-mellon-2026-pa-restricted-airspace-incursions
 record_meta:
-  created: "2026-12-24"
-  created_by: "xenograph (claude)"
+  created: '2026-12-24'
+  created_by: xenograph (claude)
+  updated: '2026-12-25'
+region: Army THAAD battery, North West Field, Andersen Air Force Base, Guam
+write_up: docs/events/guam-base-lights-2018.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: a number of nights; "consecutive nights" per Mellon 2026
+  source: rpt-2019-02-guam-thaad-lights-late-feb-early-mar
+  note: No exact length in any source; the 2019 reports describe early-morning passes with returns hours later.
+witnesses_summary:
+  - role: military
+    note: Army tower guards at the THAAD battery, unnamed (per The War Zone).
+    source: rpt-2019-02-guam-thaad-lights-late-feb-early-mar
+objects_summary:
+  text: Small objects with a bright spotlight, described by guards as quadcopter-like and about 3-5 feet across, 20-30 feet
+    up; Mellon's 2026 wording is small, brightly lit objects.
+  source: rpt-2019-02-guam-thaad-lights-late-feb-early-mar
+explanation_families:
+  - id: national_security_incursions
+    label: Unidentified unmanned objects entering restricted airspace
+  - id: drone_risk
+    label: Cheap small drones as a risk to the battery
+timeline:
+  - when: 2018 (Mellon, 2026 only)
+    start: '2018'
+    what: The year Mellon gave in 2026 for lights over a Guam base. No other source found places events then.
+    records:
+      - rpt-2026-06-30-mellon-guam-2018-recollection
+      - doc-gavelin-2026-06-30-ct-transcript
+    sources:
+      - ref: doc-gavelin-2026-06-30-ct-transcript
+        strength: verified_ocr_or_transcription
+  - when: 2019 (day not given)
+    start: '2019'
+    what: 'Blotter entry 2019-2: a hovering white light reported at 2315; patrols at 2318 found nothing.'
+    records:
+      - rpt-2019-guam-thaad-security-incident-2019-2
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+    sources:
+      - ref: doc-twz-2020-09-14-guam-thaad-drone-incursions
+        strength: located
+  - when: late Feb to early Mar 2019
+    start: 2019-02
+    what: First episode of lights over the THAAD battery, per The War Zone and Mellon's 2024 text.
+    records:
+      - rpt-2019-02-guam-thaad-lights-late-feb-early-mar
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - doc-mellon-2024-05-21-who-is-operating-mystery-drones
+    sources:
+      - ref: doc-twz-2020-09-14-guam-thaad-drone-incursions
+        strength: located
+      - ref: doc-mellon-2024-05-21-who-is-operating-mystery-drones
+        strength: secondary_only
+  - when: late Mar to early Apr 2019
+    start: 2019-03
+    what: Later section of the article dates further sightings here (cf-guam-episodes).
+    records:
+      - rpt-2019-03-guam-thaad-lights-late-mar-early-apr
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+    sources:
+      - ref: doc-twz-2020-09-14-guam-thaad-drone-incursions
+        strength: located
+  - when: 14 Sep 2020
+    start: '2020-09-14'
+    what: The War Zone publishes the FOIA-based report; a local news item of about the same time is a lead.
+    records:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - doc-guampost-2020-09-possible-drone-intrusion-missile-defense-site
+    sources:
+      - ref: doc-twz-2020-09-14-guam-thaad-drone-incursions
+        strength: located
+  - when: 21 May 2024
+    start: '2024-05-21'
+    what: Mellon's Substack lists "Guam 2019" among drone incursions over military sites.
+    records:
+      - doc-mellon-2024-05-21-who-is-operating-mystery-drones
+      - ana-mellon-2024-05-21-guam-2019-thaad-spotlights
+    sources:
+      - ref: doc-mellon-2024-05-21-who-is-operating-mystery-drones
+        strength: verified_primary
+  - when: late 2024 (date unread)
+    start: 2024-11
+    what: Mellon asks on X why a drone lighting the Guam battery could not be shot down; Randle's blog of December 2024 passes
+      on his description. Both unread beyond snippets.
+    records:
+      - doc-mellon-2024-x-post-thaad-guam-drone-lights
+      - doc-randle-2024-12-drones-my-estimate-of-the-situation
+    sources:
+      - ref: doc-randle-2024-12-drones-my-estimate-of-the-situation
+        strength: secondary_only
+  - when: 25 Jun 2026
+    start: '2026-06-25'
+    what: The Disclosure Forum's opening statement mentions military facilities in Guam, no year (speaker unconfirmed).
+    records:
+      - doc-disclosurefoundation-2026-06-25-livestream
+    sources:
+      - ref: doc-disclosurefoundation-2026-06-25-livestream
+        strength: verified_ocr_or_transcription
+  - when: 30 Jun 2026
+    start: '2026-06-30'
+    what: Mellon tells the Pennsylvania House committee "Guam in 2018", consecutive nights, lights shone down.
+    records:
+      - rpt-2026-06-30-mellon-guam-2018-recollection
+      - doc-gavelin-2026-06-30-ct-transcript
+      - evt-pa-house-ct-meeting-2026-06-30
+    sources:
+      - ref: doc-gavelin-2026-06-30-ct-transcript
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-guam-year
+    record: rpt-2026-06-30-mellon-guam-2018-recollection
+    field: observed.start
+    description: The year of the Guam lights.
+    status: open
+    candidates:
+      - value: 2018 (Mellon, 30 Jun 2026)
+        refs:
+          - doc-gavelin-2026-06-30-ct-transcript
+      - value: late Feb to early Mar 2019 (The War Zone; Mellon, 21 May 2024)
+        refs:
+          - doc-twz-2020-09-14-guam-thaad-drone-incursions
+          - doc-mellon-2024-05-21-who-is-operating-mystery-drones
+    related_analyses:
+      - ana-mellon-2024-05-21-guam-2019-thaad-spotlights
+      - ana-mellon-2026-06-30-guam-2018-recollection
+  - id: cf-guam-nights
+    record: rpt-2019-02-guam-thaad-lights-late-feb-early-mar
+    field: duration
+    description: How many nights and how they ran.
+    status: open
+    candidates:
+      - value: consecutive nights (Mellon, 2026)
+        refs:
+          - doc-gavelin-2026-06-30-ct-transcript
+      - value: a number of nights, with objects vanishing and returning hours later (The War Zone)
+        refs:
+          - doc-twz-2020-09-14-guam-thaad-drone-incursions
+  - id: cf-guam-episodes
+    record: rpt-2019-03-guam-thaad-lights-late-mar-early-apr
+    field: observed.start
+    description: The War Zone dates the incursions late Feb to early Mar 2019 in its introduction and late Mar to early Apr
+      2019 in a later section, without reconciling them.
+    status: open
+    candidates:
+      - value: late February to early March 2019 (introduction)
+        refs:
+          - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - value: late March to early April 2019 (later section)
+        refs:
+          - doc-twz-2020-09-14-guam-thaad-drone-incursions
+open_questions:
+  - id: oq-guam-same-event
+    question: Is Mellon's 2018 a different year for the 2019 THAAD reports, or a separate episode? Both place lights over
+      the missile-defense area; no source says they are the same.
+    records:
+      - rpt-2026-06-30-mellon-guam-2018-recollection
+      - rpt-2019-02-guam-thaad-lights-late-feb-early-mar
+  - id: oq-guam-wording
+    question: What are Mellon's exact words and the year in the committee's own record? The only text is an automated transcript.
+    records:
+      - doc-gavelin-2026-06-30-ct-transcript
+  - id: oq-guam-twz-read
+    question: Does the full War Zone article match the summary used here (dates, size, heights, blotter)? It has not been
+      read verbatim.
+    records:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+  - id: oq-guam-blotter
+    question: What date does blotter entry 2019-2 carry, and what does withheld entry 2019-1 hold?
+    records:
+      - rpt-2019-guam-thaad-security-incident-2019-2
+  - id: oq-guam-official
+    question: Did the Army, 36th Wing, INDOPACOM or the Missile Defense Agency answer the FOIA requests or questions? None
+      found.
+    records:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+  - id: oq-guam-skeptic
+    question: Is there any skeptic or technical commentary on these reports? None located in a light search.
+    records:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+claims_ledger:
+  - claim: Small lit objects shone lights down on the sensitive part of a Guam base on consecutive nights.
+    status_as_written: Said by Mellon in 2026 (year 2018); not in the 2019 sources as consecutive; no official statement found.
+    refs:
+      - doc-gavelin-2026-06-30-ct-transcript
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+  - claim: The objects could not be tracked or shot down.
+    status_as_written: Mellon, 2026 (no ability to track them) and his X post; the 2019 sources describe guards seeing them
+      and patrols finding nothing at 2318.
+    refs:
+      - doc-gavelin-2026-06-30-ct-transcript
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - doc-mellon-2024-x-post-thaad-guam-drone-lights
+  - claim: The lights were small multirotor-type drones.
+    status_as_written: The guards' description as summarised by The War Zone (quadcopter-like); Mellon calls them objects
+      in 2026 and says he does not call these UAP in 2024.
+    refs:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - doc-mellon-2024-05-21-who-is-operating-mystery-drones
+narrative_drift:
+  - topic: Year
+    earliest: early 2019 (The War Zone, 14 Sep 2020)
+    later: '"Guam 2019" (Mellon, 21 May 2024); "Guam in 2018" (Mellon, 30 Jun 2026)'
+    refs:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - doc-mellon-2024-05-21-who-is-operating-mystery-drones
+      - doc-gavelin-2026-06-30-ct-transcript
+  - topic: Duration
+    earliest: a number of nights; early-morning passes with returns hours later (2020)
+    later: on consecutive nights (2026)
+    refs:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - doc-gavelin-2026-06-30-ct-transcript
+  - topic: Description
+    earliest: quadcopter-like, 3-5 feet across, 20-30 feet up, a spotlight (guards via The War Zone)
+    later: drones with bright spotlights (Mellon 2024); small brightly lit objects, no ability to track them (Mellon 2026)
+    refs:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - doc-mellon-2024-05-21-who-is-operating-mystery-drones
+      - doc-gavelin-2026-06-30-ct-transcript
+  - topic: Place
+    earliest: Army THAAD battery, North West Field, Andersen AFB (2020)
+    later: THAAD battery on Guam (2024); the most sensitive part of the base, where the air defense system is (2026)
+    refs:
+      - doc-twz-2020-09-14-guam-thaad-drone-incursions
+      - doc-mellon-2024-05-21-who-is-operating-mystery-drones
+      - doc-gavelin-2026-06-30-ct-transcript
