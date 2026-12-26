@@ -19,11 +19,15 @@ source_ref:
     item: 2126 41'N-35'W (Atlantic)
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+  - ref: doc-bb-1952-09-26-410n-350w-file-2126
+    item: file 2126
+    note: The case file was looked for and not found (see the document record); nothing is read from it.
+  note: Light record from Blue Book's own case listing. The case file was not found. The description comes from secondary
+    summaries (NICAP chronology, Black Vault list) of the same entry.
+category: aerial
 observed:
   start:
-    as_written: 26 (under the heading for September 1952)
+    as_written: 26 September 1952 (listing); 11:16 p.m., zone not stated (NICAP chronology, Black Vault list)
     value: '1952-09-26'
     precision: day
     status: known
@@ -32,20 +36,50 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 74, September 1952 list, entry 24
     verification: verified_ocr
+    note: The date is the listing's. The time of day comes only from the secondary summaries and carries no time zone, so
+      the local date and the zone are open (oq-atlantic-time-zone).
+  duration:
+    as_written: 1 hr +
+    value: over 1 hour
+    precision: lower_bound
+    status: known
+    origin: secondary
+    ref: doc-nicap-1952-chronology-atlantic-azores-1952-09-26-entry
+    verification: secondary_only
 location:
-  as_written: 410N - 350W (Atlantic)
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 74, September 1952 list, entry 24).
+  as_written: 410N - 350W (Atlantic) (listing); 400 miles NNW of Azores Islands (NICAP chronology, Black Vault list)
+  status: conflicting
+  origin: source_text
+  candidates:
+  - as_written: 410N - 350W (Atlantic)
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 74, September 1952 list, entry 24
+    verification: verified_ocr
+    note: About 41 degrees north, 35 degrees west.
+  - as_written: 400 miles NNW of Azores Islands
+    origin: secondary
+    ref: doc-nicap-1952-chronology-atlantic-azores-1952-09-26-entry
+    verification: secondary_only
+    note: The listing's point lies west-north-west of the islands (about 375 to 550 statute miles from Faial and Sao Miguel,
+      bearing about 297 to 299 degrees, own computation); this description gives a different direction.
+  note: Both may be rough; see cf-atlantic-position.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 4
+    status: known
+    origin: secondary
+    ref: doc-nicap-1952-chronology-atlantic-azores-1952-09-26-entry
+    verification: secondary_only
+    note: Pilot, copilot, engineer and aircraft commander of one C-124, as the summaries word it.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 26 September 1952 at 410N - 350W (Atlantic), Blue Book
-  file 2126. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: Listed in Blue Book's case listing at 410N - 350W (Atlantic) on 26 September 1952, military observers, file 2126,
+  evaluated unidentified. Secondary summaries (NICAP chronology, credited to Berliner; Black Vault list) say the crew of a
+  USAF C-124 transport plane saw two distinct green lights to the right of and slightly above the plane at 11:16 p.m. (zone
+  not stated), 400 miles north-north-west of the Azores, for over an hour; the lights at one time seemed to turn toward the
+  plane and alternated leading each other. The case file was not found. The Air Force evaluation is kept as a separate analysis.
 privacy:
   names_removed: false
 record_meta:
@@ -60,3 +94,29 @@ details:
   pages: PDF p. 74, September 1952 list, entry 24
   verification: verified_ocr
   as_written: Military
+- text: Secondary summaries name the observers as the pilot, copilot, engineer and aircraft commander of a USAF C-124 transport
+    plane; no names appear in them. Radar, interception and the Air Force's reasons are not stated in any source read.
+  origin: secondary
+  ref: doc-nicap-1952-chronology-atlantic-azores-1952-09-26-entry
+  verification: secondary_only
+features:
+  object_count:
+    value: 2
+    status: known
+    origin: secondary
+    ref: doc-nicap-1952-chronology-atlantic-azores-1952-09-26-entry
+    verification: secondary_only
+  light:
+  - color: green
+    as_written: 2 distinct green lights
+    origin: secondary
+    ref: doc-nicap-1952-chronology-atlantic-azores-1952-09-26-entry
+    verification: secondary_only
+    detail: To the right of and slightly above the plane.
+  motion:
+  - term: approaching_reported
+    as_written: at one time seemed to turn toward it
+    detail: The lights alternated leading each other.
+    origin: secondary
+    ref: doc-nicap-1952-chronology-atlantic-azores-1952-09-26-entry
+    verification: secondary_only
