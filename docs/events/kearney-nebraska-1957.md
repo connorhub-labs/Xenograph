@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The core is the claim of 5 November 1957, the questioning, site visit and committal of 5-6 November, the wire stories of 6-7 November and the Air Force report of 13 November. Later tellings (1958 to 2007) are members because they argue about this one claim. The claimant's later contactee career and his 1961 trial are not part of the event; the trial is a stub (`evt-schmidt-oakland-trial-1961-10`) that points back here.
+The core is the claim of 5 November 1957, the questioning, site visit and committal of 5-6 November, the wire stories of 6-7 November and the Air Force report of 13 November. Later tellings (1958 to 2007) are members because they argue about this one claim. The claimant's later contactee career and his 1961 trial are not part of the event; the trial has its own short record (`evt-schmidt-oakland-trial-1961-10`) that points back here.
 
 ## 2. Reports
 
