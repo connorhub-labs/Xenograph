@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 1 | 4 | 131 | 95 | 62 | 188 | 481 |
+| [Books](#books) | 1 | 4 | 131 | 95 | 62 | 189 | 482 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 71 | 110 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 19 | 5 | 4 | 64 |
-| **All** | 2 | 8 | 173 | 152 | 74 | 271 | **680** |
+| **All** | 2 | 8 | 173 | 152 | 74 | 272 | **681** |
 
 Not listed: 197 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -86,6 +86,7 @@ Not listed: 197 footage and recording documents (medium `recording`: sensor vide
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much`) | Gray Barker | 1956 | Pages or parts checked | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much-about-flying-saucers`) | Gray Barker | 1956 | Not located | [Maury Island, Washington, 21 June 1947](events/maury-island-1947-06-21.md) |  |
 | *Contact with Space: Oranur Second Report 1951-1956* (`doc-reich-1957-contact-with-space`) | Wilhelm Reich | 1957 | Pages or parts checked | [Rangeley, Maine: two lights moving into a valley, seen from a research station, 28 January 1954](events/rangeley-maine-1954-01-28.md) |  |
+| *Proceedings of the College of Universal Wisdom (1957 issues)* (`doc-vantassel-1957-proceedings-college-of-universal-wisdom`) | George Van Tassel | 1957 | Not located | Yucca Valley, California, light and round orb reported by a convention visitor, 11-12 May 1957 (`evt-yucca-valley-california-1957-05-11`) |  |
 | *UFOs: A History, 1957 November 3-5 (Loren Gross), index page* (`doc-gross-ufos-a-history-1957-nov-3-5`) | Loren E. Gross | 1957 | Pointer only | Abilene, Texas, orange-red light near Dyess AFB, 3 November 1957 (`evt-abilene-texas-1957-11-03`); [Coast Guard cutter Sebago radar contact, Gulf of Mexico](events/coast-guard-sebago-gulf-of-mexico-1957-11-05.md) |  |
 | *UFOs: A History, 1957: November 6th-8th (Gross chronology)* (`doc-gross-1957-ufos-history-nov-6-8`) | Loren E. Gross | 1957 | Not located | [Merrick, Long Island, New York, blue flash seen in a living room, 8 November 1957](events/merrick-long-island-new-york-1957-11-08.md); [Lights reported by guards at the Pantex plant, 7 November 1957](events/pantex-lights-1957-11.md) |  |
 | *Aimé Michel, Mystérieux objets célestes (English: Flying Saucers and the Straight-Line Mystery)* (`doc-michel-1958-mysterieux-objets-celestes`) | Aimé Michel | 1958 | Known second-hand | [French wave of reports](events/france-wave-1954-autumn.md); Quarouble railway-line report, France, 10 September 1954 (`evt-quarouble-france-1954-09-10`) |  |
