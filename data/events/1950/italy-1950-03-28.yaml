@@ -1,17 +1,169 @@
 id: evt-italy-1950-03-28
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Italy, 28-29 March 1950 (five reports in a day)
 category: uap
 period:
   start: '1950-03-28'
   end: '1950-03-29'
-description: A wire report from Rome dated 29 March 1950, printed in the Newcastle Morning Herald of 30 March, says "flying saucers" were sighted over Italy five times in 24 hours, at Salo on Lake Garda, Carrara, Catanzaro, Cagliari and Val d'Aosta, with a disc as large as a full moon at Salo. It adds undetailed "similar reports" from Addis Ababa, Cyprus, Santiago (Chile), Bogota and Barranquilla. Not compiled.
+description: A wire report from Rome dated 29 March 1950, printed in the Newcastle Morning Herald of 30 March, says "flying
+  saucers" were sighted over Italy five times in 24 hours, at Salo on Lake Garda, Carrara, Catanzaro, Cagliari and Val d'Aosta,
+  with a disc as large as a full moon at Salo. It adds undetailed "similar reports" from Addis Ababa, Cyprus, Santiago (Chile),
+  Bogota and Barranquilla. The record rests on that one verified wire item; the other sources found are secondary or leads,
+  and no Italian official or astronomer comment from March 1950 was found.
 referenced_by:
   - doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
   - evt-santiago-chile-1950-03-28
-members: {}
+members:
+  reports: &id001
+    - rpt-1950-03-29-italy-salo-garda
+    - rpt-1950-03-29-italy-carrara
+    - rpt-1950-03-29-italy-catanzaro
+    - rpt-1950-03-29-italy-cagliari
+    - rpt-1950-03-29-italy-val-d-aosta
+  documents:
+    - doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+    - doc-apmagazine-2022-01-advent-of-the-flying-saucers-1950
+    - doc-hamilton-spectator-1950-03-29-italy-saucers
+    - doc-cun-massa-carrara-catalogue
+    - doc-ufo-it-puglia-1950-1953
+    - doc-cun-attiparlamentari
+    - doc-cisu-introduzione-operazione-origini
+    - doc-pursue2026-italia
+    - doc-cun-barone-ufo-autorita-italia
 record_meta:
   created: '2026-12-24'
   created_by: xenograph (claude)
+region: Italy (Salo on Lake Garda, Carrara, Catanzaro, Cagliari, Val d'Aosta)
+write_up: docs/events/italy-1950-03-28.md
+case_types:
+  - other
+witnesses_summary:
+  - role: unknown
+    note: Several people at Salo; ten people in Val d'Aosta per the second wording; others unstated. None named.
+    source: rpt-1950-03-29-italy-salo-garda
+objects_summary:
+  text: Five Italian reports in 24 hours of discs or "saucers", one as large as a full moon, one with a wake of fire, one
+    hanging about 20 seconds.
+  source: rpt-1950-03-29-italy-salo-garda
+timeline:
+  - when: '1950-03-23'
+    start: '1950-03-23'
+    what: 'Brindisi evening report listed in a regional catalogue (context: another Italian report of the same weeks).'
+    records: []
+    sources:
+      - ref: doc-ufo-it-puglia-1950-1953
+        strength: secondary_only
+  - when: '1950-03-27'
+    start: '1950-03-27'
+    what: A Carrara driver is said to have seen a "disco" at about 09:00, per a CUN catalogue snippet citing La Nazione of
+      29 March.
+    records: []
+    sources:
+      - ref: doc-cun-massa-carrara-catalogue
+        strength: secondary_only
+  - when: 1950-03-28/29
+    start: '1950-03-28'
+    what: Five Italian reports in 24 hours (Salo, Carrara, Catanzaro, Cagliari, Val d'Aosta), as the wire counts them; hours
+      not given.
+    records: *id001
+    sources:
+      - ref: doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+        strength: verified_primary
+      - ref: doc-apmagazine-2022-01-advent-of-the-flying-saucers-1950
+        strength: secondary_only
+  - when: '1950-03-29'
+    start: '1950-03-29'
+    what: Wire item datelined Rome; at Ceglie Messapica an object is reported between 18:00 and 19:00 (regional catalogue;
+      not among the five).
+    records: []
+    sources:
+      - ref: doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+        strength: verified_primary
+      - ref: doc-ufo-it-puglia-1950-1953
+        strength: secondary_only
+  - when: '1950-03-30'
+    start: '1950-03-30'
+    what: The Newcastle Morning Herald prints the AAP item; Italian local papers carry reports on 30-31 March per the Apulian
+      list (leads).
+    records: []
+    sources:
+      - ref: doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+        strength: verified_primary
+      - ref: doc-ufo-it-puglia-1950-1953
+        strength: secondary_only
+  - when: '1950-07-08'
+    start: '1950-07-08'
+    what: First parliamentary question on the sightings; the undersecretary answers that the military administration has nothing
+      to communicate (context, not specific to March).
+    records: []
+    sources:
+      - ref: doc-cun-attiparlamentari
+        strength: secondary_only
+conflicts:
+  - id: cf-italy-1950-carrara
+    record: rpt-1950-03-29-italy-carrara
+    field: observed.start
+    description: 'Date and number of the Carrara report: four saucers in the 24 hours to 29 March (wire) against one "disco"
+      on 27 March at about 09:00 (CUN snippet citing La Nazione of 29 March).'
+    status: open
+    candidates:
+      - value: four saucers, in the 24 hours before 29 March (AAP wire; second wording adds three miles up, flying south)
+        refs:
+          - doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+          - doc-apmagazine-2022-01-advent-of-the-flying-saucers-1950
+      - value: one "disco", 27 March about 09:00 (CUN catalogue snippet)
+        refs:
+          - doc-cun-massa-carrara-catalogue
+    next_step: '"Lean: probably a separate or earlier observation. Next: read La Nazione of 29 March 1950 and the Hamilton
+      Spectator item."'
+open_questions:
+  - id: oq-italy-1950-times
+    question: On which day and at what hour was each of the five reports made (28 or 29 March)?
+  - id: oq-italy-1950-original
+    question: What was the original Reuters, UP, AAP or ANSA wording, and which Italian papers ran it on 29-30 March?
+  - id: oq-italy-1950-santiago
+    question: Is the wire's Santiago mention the 28 March case in the Air Force file (evt-santiago-chile-1950-03-28)? The
+      wire gives no date or detail.
+  - id: oq-italy-1950-fbi
+    question: Does the Reuters Rome clipping in FBI file 62-HQ-83894 Sub A belong to this wave? Its date is not legible and
+      its host page dates the wave to 1954.
+  - id: oq-italy-1950-comment
+    question: Did any Italian military body or astronomer comment on these reports in March 1950? None was found.
+  - id: oq-italy-1950-aosta
+    question: What did the Val d'Aosta, Catanzaro and Cagliari reports say beyond the wire? No local text was found.
+claims_ledger:
+  - claim: Flying saucers were sighted over Italy five times in 24 hours
+    status_as_written: Stated as fact in the wire; no Italian source read
+    refs:
+      - doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+      - doc-apmagazine-2022-01-advent-of-the-flying-saucers-1950
+  - claim: An Air Force spokesman at Dayton said there can be no such thing as a flying saucer (general statement in the same
+      article, not about the Italian reports)
+    status_as_written: Attributed statement
+    refs:
+      - doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+  - claim: A University of Texas spokesman linked target drones for guided missiles with possible saucer talk (general statement)
+    status_as_written: Attributed statement
+    refs:
+      - doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+  - claim: Italian military authorities had nothing to communicate (8 July 1950 reply to a senator)
+    status_as_written: Attributed, via a secondary list
+    refs:
+      - doc-cun-attiparlamentari
+narrative_drift:
+  - topic: Carrara and the other four places
+    earliest: 'AAP wire, printed 30 March 1950: five places, bare counts, Salo disc as large as a full moon'
+    later: '2022 compilation (second wire wording): adds altitude, directions and ten witnesses; CUN catalogue: Carrara disc
+      on 27 March'
+    refs:
+      - doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+      - doc-apmagazine-2022-01-advent-of-the-flying-saucers-1950
+      - doc-cun-massa-carrara-catalogue
+  - topic: Date of the wave
+    earliest: 'Wire: past 24 hours to 29 March 1950'
+    later: FBI-file host page (2026) places a similar Reuters clipping in 1954; not matched
+    refs:
+      - doc-newcastlemorningherald-1950-03-30-flying-saucers-seen-over-italy
+      - doc-pursue2026-italia
