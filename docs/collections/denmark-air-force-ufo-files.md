@@ -24,10 +24,10 @@ The years and kinds of paper in this table come from a thumbnail survey of every
 | Releases | 2 | 5 files in the publisher's counts |
 | Documents | 11 | 8 verified, 2 known_unlocated, 1 located |
 | Events | 0 |  |
-| Analyses | 11 | 11 different authors |
-| Reports | 53 |  |
+| Analyses | 41 | 37 different authors |
+| Reports | 218 |  |
 | Conflicts | 1 | 1 open |
-| Open questions | 2 |  |
+| Open questions | 3 |  |
 | Timeline entries | 7 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -105,7 +105,7 @@ Most forms carry no identification at all: the duty officer wrote down what the 
 
 - **Letters from the Air Force's tactical command (FTK), 1979 and 1983.** A satellite re-entry for the evening of 31 December 1978 (five forms in western Jutland); "planeten Venus" for a sighting at Vejle on 13 January 1979; Draken fighters for Østmøn on 5 July 1979 and for a report near Sorø; a photoflash fired from an RAF Canberra for Varde on 5 July 1979; a local steam release for the Viborg photograph of 17 November 1974; a mistake for an Århus report of 1973. For the Hæsum report of 5 July 1976, FTK's letter of June 1983 attributes it to a meteor fall; the deputy chair of the civilian group SUFOI answered that the facts spoke against this, and FTK's letter of September 1983 said it could not take the matter further as an official case.
 - **Notes on the forms, by units and officers.** A weather balloon (Århus, 1986, a handwritten note); "Har nok været et SAS fly" (Nivå, 1987); a naval exercise (Tejn, Bornholm, 1987); a Singapore Airlines flight at 6,000 feet (Præstø, 1989); a satellite burning up, which the observer had heard of (Odense, 1991); "Intet unormalt obs." (Ordrup, 1991); an AWACS landing exercise (Kragelund, no date). Others record that no aircraft were in the area or that nothing showed on radar.
-- **Greenland and the Faroes.** For 5 January 1981 the police at Thule Air Base and Grønlands Kommando discussed the direction of an earthquake centre, the northern lights, and a searchlight lighting a patch of hillside. At Angmagssalik an officer wrote that he had thought it was the Pole Star. At Egedesminde the police said the witnesses denied having mistaken ships' lanterns, while the flight information centre had nothing on radar. At Tórshavn the air station said operators had seen northern lights on the radar screen and had no explanation for the sighting.
+- **Greenland and the Faroes.** For 5 January 1981 the police at Thule Air Base and Grønlands Kommando discussed the direction of an earthquake centre, the northern lights, and a searchlight lighting a patch of hillside. At Angmagssalik an officer wrote that he had thought it was the Pole Star. At Egedesminde the police said the witnesses denied having mistaken the lanterns of boats, while the flight information centre had nothing on radar. At Tórshavn the air station said operators had seen northern lights on the radar screen and had no explanation for the sighting.
 - **Other bodies.** A laboratory letter of 1980 (Jydsk Teknologisk Institut) said an ice lump that fell at Brabrand was most like toilet waste; SUFOI's investigation department tentatively traced it to a Defence C-130, and an unsigned note in the file argued that ice could not form that way. SUFOI's reporting section called a case on Funen "uopklaret" (unsolved) for the time being. The Civil Aviation Administration's fax of 1990 said it had received no other reports.
 
 These are the writers' views, set side by side; the archive does not rank them or say which was right. FTK's own notice of January 2009 says that, where reports were precise enough, the cause was typically a military or civil plane, weather, "Kinalamper", a bright planet or something fairly natural.
