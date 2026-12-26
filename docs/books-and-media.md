@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 137 | 100 | 64 | 198 | 507 |
+| [Books](#books) | 3 | 5 | 137 | 100 | 64 | 200 | 509 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 72 | 111 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 21 | 7 | 4 | 68 |
-| **All** | 4 | 9 | 179 | 159 | 78 | 282 | **711** |
+| **All** | 4 | 9 | 179 | 159 | 78 | 284 | **713** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -150,7 +150,9 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The Intruders* (`doc-hewes-1971-the-intruders`) | Hal Crawford, Hayden Hewes and Kietha Hewes | 1971 | Not located | [Temple, Oklahoma, 23 March 1966: a wingless, fish-shaped object on U.S. 70 and a man in a cap](events/temple-oklahoma-1966-03-23.md) |  |
 | *Vanguard: A History (NASA SP-4202), chapter 10* (`doc-nasa-sp4202-vanguard-history-ch10`) | not stated | 1971 | Pointer only | [Cape Canaveral, Florida, 6 December 1956: red flare during a Vanguard test launch](events/cape-canaveral-florida-1956-12-06.md) |  |
 | *Canadian UFO Survey, 1972 and 1973 editions (lead)* (`doc-parksville-1972-lead-canadian-ufo-survey`) | Canadian UFO Survey | 1972 | Not located | Parksville, British Columbia, 26 September to 2 December 1972 (eight evenings of lights over the Strait of Georgia) (`evt-parksville-bc-1972`) |  |
+| *Data Net VI, vol. 11 (UFO catalogue; lead)* (`doc-lydiatt-1972-lead-data-net-vi`) | unknown | 1972 | Not located | Lydiatt and Beausejour, Manitoba, 7 September 1972 (a light followed a family car, 20 to 25 minutes) (`evt-lydiatt-beausejour-1972-09-07`) |  |
 | *Donald H. Menzel, 'UFOs - The Modern Myth', in Sagan and Page (eds.), UFOs: A Scientific Debate (Cornell, 1972)* (`doc-sagan-page-1972-menzel-ufos-modern-myth`)<br>Chapter of UFOs: A Scientific Debate (Sagan and Page, eds., 1972) | Donald H. Menzel | 1972 | Pointer only | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Salt Lake City, Utah, 2 October 1961](events/salt-lake-city-utah-1961-10-03.md) |  |
+| *Manitoba UFO Survey data table and "The M-Files: UFOs in Manitoba" (lead)* (`doc-lydiatt-1972-lead-manitoba-ufo-survey`) | unknown | 1972 | Not located | Lydiatt and Beausejour, Manitoba, 7 September 1972 (a light followed a family car, 20 to 25 minutes) (`evt-lydiatt-beausejour-1972-09-07`) |  |
 | *The UFO Experience: A Scientific Inquiry* (`doc-hynek-1972-ufo-experience`) | J. Allen Hynek | 1972 | Pages or parts checked | [Arrey, New Mexico, 24 April 1949: whitish ellipsoid tracked from a balloon site](events/arrey-new-mexico-1949-04-24.md); [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Dexter-Hillsdale, Michigan](events/dexter-hillsdale-1966.md); [Homer, New York, 11 April 1964](events/homer-new-york-1964.md); [Lock Raven (Loch Raven) Dam, Maryland, 26 October 1958: egg-shaped glowing object over a bridge, car electrics failed](events/lock-raven-dam-maryland-1957.md); [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Minneapolis, Minnesota, 15 October 1953](events/minneapolis-minnesota-1953-10-15.md); [Nederland, Texas, 6 February 1966: red glow, lights out and a dark object with eight lights, filed by Blue Book as Unidentified](events/nederland-texas-1966-02-06.md); [New Mexico, 4 November 1957: Orogrande (Stokes) and Kirtland AFB tower reports](events/new-mexico-1957-11-04.md); [New Winchester, Ohio, oval copper-coloured object tumbling in daylight, 26 March 1967](events/new-winchester-ohio-1967.md); [Redlands, California, 4 February 1968](events/redlands-california-1968-02-04.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *Aliens From Space* (`doc-keyhoe-1973-aliens-from-space`) | Donald E. Keyhoe | 1973 | Not located | [Odessa, Washington, 10 December 1952](events/odessa-washington-1952-12-10.md); [Crescent reports in southern Russia, 17 July 1967](events/south-russia-crescent-1967-07-17.md) |  |
 | *Beyond Earth: Man's Contact with UFOs* (`doc-blum-1974-beyond-earth`) | Ralph Blum, with Judy Blum | 1974 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
