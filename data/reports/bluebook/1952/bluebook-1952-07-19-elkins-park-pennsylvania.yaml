@@ -5,33 +5,42 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 50, July 1952 list, entry 6
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 60
-    item: file 1494
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-11
-    item: file 1494
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1494 Elkins Park, Pennsylvania
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 60
+      item: file 1494
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's margin and confirmed
+        by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-11
+      item: file 1494
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in NARA's margin and
+        confirmed by counting case entries between two numbered cases in the Gross list.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 1494 Elkins Park, Pennsylvania
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+  note: Light record from Blue Book's own case listing, with detail from the NICAP 1952 chronology. The case file itself was not found or opened.
 category: not_stated
 observed:
   start:
-    as_written: 19 (under the heading for July 1952)
-    value: '1952-07-19'
-    precision: day
+    as_written: 11:35 p.m., 19 July 1952
+    value: 1952-07-19T23:35
+    precision: minute
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 50, July 1952 list, entry 6
-    verification: verified_ocr
+    origin: secondary
+    note: Time zone not stated; the listing gives the day only.
+    ref: doc-nicap-1952-chronology-elkins-park-entry
+    pages: 19 Jul 1952 entry
+    verification: secondary_only
+  duration:
+    as_written: 5-7 mins.
+    value: 5-7 min
+    precision: range
+    status: known
+    origin: secondary
+    ref: doc-nicap-1952-chronology-elkins-park-entry
+    pages: 19 Jul 1952 entry
+    verification: secondary_only
 location:
   as_written: Elkins Park, Pennsylvania
   status: known
@@ -40,12 +49,19 @@ location:
   note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 50, July 1952 list, entry 6).
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: USAF pilot ... and wife
+    value: 2
+    status: known
+    origin: secondary
+    note: A U.S. Air Force pilot with the rank of captain and his wife (not named here).
+    ref: doc-nicap-1952-chronology-elkins-park-entry
+    pages: 19 Jul 1952 entry
+    verification: secondary_only
   kind:
-  - military
-summary: Index-only record. Blue Book's case listing has a case dated 19 July 1952 at Elkins Park, Pennsylvania, Blue Book
-  file 1494. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - military
+summary: Blue Book's case listing has a case dated 19 July 1952 at Elkins Park, Pennsylvania, Blue Book file 1494, evaluated UNIDENTIFIED. The
+  NICAP 1952 chronology adds that at 11:35 p.m. a U.S. Air Force pilot with the rank of captain and his wife saw two star-like lights manoeuvre,
+  hover and move fast for 5 to 7 minutes. The case file was not found or opened, so nothing more is known.
 privacy:
   names_removed: false
 record_meta:
@@ -54,9 +70,31 @@ record_meta:
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
-- text: 'Observer column: Military.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 50, July 1952 list, entry 6
-  verification: verified_ocr
-  as_written: Military
+  - text: 'Observer column: Military.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 50, July 1952 list, entry 6
+    verification: verified_ocr
+    as_written: Military
+  - text: NICAP's entry cites the Blue Book files and Berliner as its source; the observers are a pilot with the rank of captain and his wife.
+    origin: secondary
+    ref: doc-nicap-1952-chronology-elkins-park-entry
+    pages: 19 Jul 1952 entry
+    verification: secondary_only
+features:
+  object_count:
+    as_written: 2 star-like lights
+    value: 2
+    status: known
+    origin: secondary
+    ref: doc-nicap-1952-chronology-elkins-park-entry
+    pages: 19 Jul 1952 entry
+    verification: secondary_only
+  motion:
+    - term: hovering
+      as_written: maneuver, hover and speed
+      detail: NICAP's line says the two lights manoeuvred, hovered and moved fast; no directions or order are given.
+      origin: secondary
+      ref: doc-nicap-1952-chronology-elkins-park-entry
+      pages: 19 Jul 1952 entry
+      verification: secondary_only
