@@ -1,0 +1,95 @@
+id: evt-mission-report-light-1969-08-22
+record_type: event
+event_kind: encounter
+record_status: complete
+title: "Mission-report remark of a pinwheel-like light, position not stated, 22 August 1969 (message sent from March AFB, California)"
+category: uap
+period:
+  start: '1969-08-22'
+  end: '1969-08-22'
+  note: "Time group 22/0853Z or 22/0053Z; the digit is unclear on the scan."
+region: "Position not stated; the mission route entries run around Cuba, the Yucatan Channel and the Gulf of Mexico"
+description: "A 1969 operational message from March AFB, California, on a one-plane mission, is bound into an NSA file on UFO reports (NSA item 31, pp. 23-27). Remark 22, headed SIGHTINGS, says a bright white light appeared in the northwest above the horizon, looked like a giant pinwheel in a fireworks display, rose to about 40 degrees, grew brighter and went out. March AFB is the sending station; no position, observer count, duration or evaluation is given. No press, Project Blue Book, UFO-research or skeptic item was found, so the only source is this one official message."
+write_up: docs/events/mission-report-light-1969-08-22.md
+members:
+  reports:
+    - rpt-1969-08-22-mission-report-pinwheel-light
+  documents:
+    - doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area
+    - doc-nicap-1969-chronology-e-u-marchafb19690822
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
+case_types:
+  - lights
+  - aircrew
+witnesses_summary:
+  - role: military
+    note: Not stated; presumed aircrew from the type of report.
+    source: doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area
+objects_summary:
+  text: A bright white light in the northwest that looked like a pinwheel firework, rose to about 40 degrees, brightened and went out.
+  source: doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area
+timeline:
+  - when: 21-22 Aug 1969 (times garbled)
+    start: '1969-08-21'
+    what: A one-plane mission is flown; route entries run around Cuba and the Yucatan Channel (read on a poor scan).
+    records: []
+    sources:
+      - ref: doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area
+        strength: verified_ocr_or_transcription
+  - when: 22 Aug 1969, 0053Z or 0853Z
+    start: '1969-08-22'
+    what: The remark records a bright white light in the northwest that rose to about 40 degrees, brightened and went out.
+    records:
+      - rpt-1969-08-22-mission-report-pinwheel-light
+    sources:
+      - ref: doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area
+        strength: verified_ocr_or_transcription
+  - when: 22 Aug 1969 (time group as read, uncertain)
+    start: '1969-08-22'
+    what: The operational message is sent from March AFB to an addressee at Offutt AFB, with a long information list.
+    records: []
+    sources:
+      - ref: doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-mission-light-time
+    record: rpt-1969-08-22-mission-report-pinwheel-light
+    field: observed.start
+    description: The circled time group reads 22/0853Z or 22/0053Z; one digit is unclear on the scan.
+    status: open
+    candidates:
+      - refs: [doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area]
+        value: 22/0853Z
+      - refs: [doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area]
+        value: 22/0053Z
+    next_step: "Lean: unresolved. Next: a clearer scan of the NSA copy."
+open_questions:
+  - id: oq-mission-light-position
+    question: Where was the plane when the light was seen? The message gives no position; March AFB is only the sender.
+    records:
+      - rpt-1969-08-22-mission-report-pinwheel-light
+  - id: oq-mission-light-series
+    question: What was the JOPREP / Burning Pipe series, and did Project Blue Book receive or list this message? No 22 August 1969 Blue Book entry is in the archive.
+    records:
+      - rpt-1969-08-22-mission-report-pinwheel-light
+  - id: oq-mission-light-file
+    question: Why does a 1969 message sit in an NSA file dated 1955? No source says.
+    records: []
+  - id: oq-mission-light-natural
+    question: "Was a meteor, re-entry or launch in view that night? Only one launch (Kosmos 295, 14:14 UTC) was checked from Wikipedia; it is hours from either time and no explanation is offered."
+    records:
+      - rpt-1969-08-22-mission-report-pinwheel-light
+  - id: oq-mission-light-margin
+    question: What does the handwritten margin note on p. 27 say? It was not legible.
+    records: []
+claims_ledger:
+  - claim: A bright white light rose to about 40 degrees in the northwest, brightened and went out.
+    refs: [doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area]
+    status_as_written: One remark in an official message; no other account and no evaluation in the file. NICAP's 1969 chronology has no entry for 21-23 August.
+narrative_drift:
+  - topic: Single source
+    earliest: 'Operational message (1969): the only account'
+    later: No later retelling found in press, UFO-research literature or skeptic comment.
+    refs: [doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area]
