@@ -2,46 +2,85 @@ id: bluebook-1952-07-27-wilmington-delaware
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-nara-1976-t1206-roll-1-index
-  pages: PDF p. 67, list 'Washington D.C. and surrounding area, Nov/Dec 49 - July 52', file 1664
+  document: doc-bb-1952-07-27-wilmington-delaware-file-1664
+  pages: PDF pp. 252-254
   also:
-  - ref: doc-nara-t1206-roll-12
-    item: file 1664
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1664 Wilmington, Delaware
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Light record from the Washington-area list in NARA's copy of the Blue Book listing (index only; this list is not in
-    the Black Vault scan). The case file itself was not opened.
-category: not_stated
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 67, list 'Washington D.C. and surrounding area, Nov/Dec 49 - July 52', file 1664
+      note: NARA copy of the Blue Book listing with the file number in the margin (the index entry for file 1664).
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-12
+      item: file 1664
+      note: Microfilm roll holding file 1664 by number (roll table in the 1976 index). The same papers were read as a NARA
+        PDF (see the case-file document); the file number was not seen on a page read.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 1664 Wilmington, Delaware
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nicap-1952-chronology-wilmington-entry-wilmingtondelaware19520727
+      note: NICAP chronology entry, date flagged "[25?]", number "1664?".
+      verification: secondary_only
+    - ref: doc-thinkaboutitdocs-1952-07-26-31-wilmington-entry
+      note: Derivative web entry, date "25 (or 27)".
+      verification: secondary_only
+  note: Case-file papers read on page images (NARA PDF, NAID 28945857). The first listing entry came from the Blue Book list.
+category: aerial
 observed:
   start:
-    as_written: 27 (under the heading for July 1952)
-    value: '1952-07-27'
-    precision: day
+    as_written: approximately 2300Z, 27 July 1952 (report); "APRX 2300, 27 JULY 1952" (teletype, no zone letter)
+    status: conflicting
+    origin: source_text
+    precision: approx_quarter_hour
+    candidates:
+      - value: 1952-07-27T19:00-04:00
+        as_written: approximately 2300Z, 27 July 1952
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+        pages: PDF p. 252
+        verification: verified
+        note: 2300Z is 1900 EDT (computed).
+      - value: 1952-07-27T23:00-04:00
+        as_written: SIGHTING APRX 2300, 27 JULY 1952
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+        pages: PDF p. 253
+        verification: verified
+        note: No zone letter; if read as local time it is 2300 EDT, which is 0300Z on 28 July.
+    note: See cf-wilm-time. Both sources agree on 27 July.
+  duration:
+    as_written: about 90 seconds
+    value: PT90S
+    precision: approx
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 67, list 'Washington D.C. and surrounding area, Nov/Dec 49 - July 52', file 1664
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+    pages: PDF p. 252
+    verification: verified
 location:
-  as_written: Wilmington, Delaware
+  as_written: Wilmington, Delaware (observer in his front yard in a residential area north of New Castle County Airport)
   status: known
-  origin: extracted
-  ref: doc-nara-1976-t1206-roll-1-index
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 67, list 'Washington D.C. and surrounding area, Nov/Dec
-    49 - July 52', file 1664).
+  origin: source_text
+  ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+  note: Pages PDF pp. 252-253, verified. The object is described as moving from the direction of Parkersburg, Pennsylvania
+    toward Delaware City, Delaware.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+    pages: PDF p. 252
+    verification: verified
+    note: One observer on the form.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 27 July 1952 at Wilmington, Delaware, Blue Book file
-  1664. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - civilian
+summary: One civilian man in his front yard in a Wilmington residential area reported a grey cylindrical object with domed
+  top and bottom crossing the sky north-west to south-east in about 90 seconds at about 2300Z on 27 July 1952, upright, silent
+  and without trails, briefly reflecting silver light before it disappeared. He also saw three interceptors on camera gunnery
+  below it; the report says their pilots did not see it. The 4710th Defense Wing reported it two days later. Blue Book lists
+  the case as UNKNOWN; the case-file pages read hold no conclusion page.
 privacy:
   names_removed: false
 record_meta:
@@ -49,3 +88,71 @@ record_meta:
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-26'
+features:
+  object_count:
+    value: 1
+    as_written: one object
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+    pages: PDF p. 252
+    verification: verified
+  shape:
+    - term: elongated_cylinder
+      as_written: cylindrical, slightly domed top and bottom, grey
+      detail: Described as upright as it moved.
+      origin: source_text
+      ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+      pages: PDF p. 252
+      verification: verified
+  light:
+    - color: white
+      as_written: reflected silver light just before it disappeared
+      detail: The observer said the reflection did not look like an explosion.
+      origin: source_text
+      ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+      pages: PDF p. 252
+      verification: verified
+  motion:
+    - term: transit
+      as_written: from the direction of Parkersburg, Pennsylvania toward Delaware City, Delaware
+      detail: North-west to south-east at about the speed of three interceptors below it; then it disappeared.
+      origin: source_text
+      ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+      pages: PDF pp. 252, 254
+      verification: verified
+  sound:
+    - term: none_reported
+      as_written: no trails, no sound
+      origin: source_text
+      ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+      pages: PDF p. 252
+      verification: verified
+details:
+  - text: 'Weather: visibility unlimited; no local meteorological activity to account for the sighting. No physical evidence
+      such as fragments or photographs.'
+    origin: source_text
+    ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+    pages: PDF pp. 252-254
+    verification: verified
+  - text: A flight of three interceptors from New Castle County Airport was on camera gunnery over Wilmington at the same
+      time; the observer saw them and put the object at a considerable distance above them. The report says none of the pilots
+      saw it.
+    origin: source_text
+    ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+    pages: PDF pp. 252, 254
+    verification: verified
+  - text: 'Chain: report dated 29 July 1952 (signed by the wing intelligence officer, copy to the Chief, ATIC); teletype 291920Z
+      with page two at 29/2115Z to the Director of Intelligence HQ USAF, ATIC, ENT AFB and the Eastern Air Defense Force.
+      The form rates the information F-2.'
+    origin: source_text
+    ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+    pages: PDF pp. 252-254
+    verification: verified
+  - text: The observer is a civilian man who the form says served 25 months as an administrative clerk in a Navy aviation
+      branch in the Second World War. He is not named here.
+    origin: source_text
+    ref: doc-bb-1952-07-27-wilmington-delaware-file-1664
+    pages: PDF pp. 252-253
+    verification: verified
