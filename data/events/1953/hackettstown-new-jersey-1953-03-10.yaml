@@ -1,0 +1,168 @@
+id: "evt-hackettstown-new-jersey-1953-03-10"
+record_type: event
+event_kind: encounter
+title: "Blinking light along a mountain range reported by a woman private pilot, Hackettstown, New Jersey, 10-11 March 1953"
+category: uap
+record_status: in_progress
+description: "Project Blue Book's case listing has a case dated 10-11 March 1953 at Hackettstown, New Jersey (file 2490) with three evaluation lines: Venus, star or planet, and UNIDENTIFIED. NICAP's 1953 chronology, citing Berliner and the FUFOR index, describes a woman private pilot who reported a large light blinking 10 to 15 times a minute and moving up and down along a mountain range at about 4 a.m. EST (possibly 2 a.m.), and notes a possible earlier sighting at about 9 p.m. The case file itself was not found online, no period press item was found, and no skeptic comment specific to the case was found, so the record rests on listings and one chronology entry."
+period:
+  start: "1953-03-10"
+  end: "1953-03-11"
+  note: "The sighting overnight; the day of the reported hour is not stated in the sources read."
+region: "New Jersey: Hackettstown"
+write_up: "docs/events/hackettstown-new-jersey-1953-03-10.md"
+case_types:
+  - lights
+witnesses_summary:
+  - role: civilian
+    count: 1
+    note: "A woman private pilot, per NICAP's chronology; the Blue Book listing names a private observer."
+    source: "doc-nicap-1953-chronology-hackettstown-entry"
+objects_summary:
+  text: "A large light blinking 10 to 15 times a minute and moving up and down along a mountain range (NICAP chronology wording)."
+  source: "doc-nicap-1953-chronology-hackettstown-entry"
+explanation_families:
+  - id: astronomical_in_listing
+    label: "Venus or star/planet (listed evaluations)"
+  - id: unidentified_in_file
+    label: "Listed as unidentified"
+members:
+  reports:
+    - "bluebook-1953-03-10-hackettstown-new-jersey"
+  documents:
+    - "doc-bb-1953-03-10-hackettstown-file-2490"
+    - "doc-nicap-1953-chronology-hackettstown-entry"
+    - "doc-nicap-bluebook-unsolved-list-hackettstown19530310"
+    - "doc-usaf-bb-case-listing-1947-1958"
+    - "doc-nara-1976-t1206-roll-1-index"
+    - "doc-nara-t1206-roll-17"
+    - "doc-patrickgross-2015-bluebook-unknowns-list"
+  analyses:
+    - "ana-bluebook-1953-03-10-hackettstown-new-jersey-af-evaluation"
+  people:
+    - "witness:hackettstown-1953-03-10-pilot"
+timeline:
+  - when: "Undated"
+    start: "1953"
+    what: "Blue Book's case listing gives file 2490, 10-11 March 1953, Hackettstown, with evaluations Venus, star/planet and UNIDENTIFIED."
+    records:
+      - "doc-usaf-bb-case-listing-1947-1958"
+      - "ana-bluebook-1953-03-10-hackettstown-new-jersey-af-evaluation"
+    sources:
+      - ref: "doc-usaf-bb-case-listing-1947-1958"
+        strength: verified_ocr_or_transcription
+  - when: "Undated (page date not stated)"
+    start: "1953"
+    what: "The NICAP web list of Blue Book unsolved cases names file 2490, Hackettstown, with no detail."
+    records:
+      - "doc-nicap-bluebook-unsolved-list-hackettstown19530310"
+    sources:
+      - ref: "doc-nicap-bluebook-unsolved-list-hackettstown19530310"
+        strength: located
+  - when: "10 Mar 1953, about 9 p.m. (possible earlier sighting)"
+    start: "1953-03-10T21:00-05:00"
+    what: "NICAP's chronology notes a possible earlier sighting at about 9 p.m.; whether it is the same observation is not stated."
+    records:
+      - "doc-nicap-1953-chronology-hackettstown-entry"
+    sources:
+      - ref: "doc-nicap-1953-chronology-hackettstown-entry"
+        strength: secondary_only
+  - when: "10-11 Mar 1953, about 4 a.m. EST (possibly 2 a.m.)"
+    start: "1953-03-11T04:00-05:00"
+    what: "A woman private pilot reports a large light blinking 10 to 15 times a minute, moving up and down along a mountain range (NICAP chronology wording). The day of the hour is presumed, not stated."
+    records:
+      - "bluebook-1953-03-10-hackettstown-new-jersey"
+      - "doc-nicap-1953-chronology-hackettstown-entry"
+    sources:
+      - ref: "doc-nicap-1953-chronology-hackettstown-entry"
+        strength: secondary_only
+  - when: "1976"
+    start: "1976"
+    what: "The NARA index to microfilm roll 1 lists file 2490; the file belongs on roll 17, but the frames of roll 17 that were read end with 5 March 1953 material."
+    records:
+      - "doc-nara-1976-t1206-roll-1-index"
+      - "doc-nara-t1206-roll-17"
+      - "doc-bb-1953-03-10-hackettstown-file-2490"
+    sources:
+      - ref: "doc-nara-1976-t1206-roll-1-index"
+        strength: verified_ocr_or_transcription
+  - when: "2015"
+    start: "2015"
+    what: "The Patrick Gross list of Blue Book unknowns includes file 2490 Hackettstown."
+    records:
+      - "doc-patrickgross-2015-bluebook-unknowns-list"
+    sources:
+      - ref: "doc-patrickgross-2015-bluebook-unknowns-list"
+        strength: secondary_only
+conflicts:
+  - id: cf-hackettstown-time
+    record: "bluebook-1953-03-10-hackettstown-new-jersey"
+    field: "observed.start"
+    description: "The hour of the main sighting: NICAP's chronology gives about 4 a.m. EST with a question mark and notes it may be 2 a.m.; it also notes a possible earlier sighting at about 9 p.m."
+    status: open
+    candidates:
+      - value: "about 4 a.m. EST"
+        refs:
+          - "doc-nicap-1953-chronology-hackettstown-entry"
+      - value: "about 2 a.m. EST (possible)"
+        refs:
+          - "doc-nicap-1953-chronology-hackettstown-entry"
+      - value: "about 9 p.m. (possible earlier sighting, perhaps a separate observation)"
+        refs:
+          - "doc-nicap-1953-chronology-hackettstown-entry"
+    next_step: "Lean: none; one secondary entry gives all three. Next: the case file or the Berliner and FUFOR entries."
+open_questions:
+  - id: oq-hackettstown-file
+    question: "Where is case file 2490? The roll 17 frames served end with 5 March 1953 material, and archive.org has no Hackettstown item for March 1953."
+    records:
+      - "doc-bb-1953-03-10-hackettstown-file-2490"
+    next_sources:
+      - "doc-nara-t1206-roll-17"
+  - id: oq-hackettstown-evaluation
+    question: "Which of the three listed evaluations (Venus; star/planet; unidentified) is the final one, and when were they entered? The record card was not read."
+    records:
+      - "ana-bluebook-1953-03-10-hackettstown-new-jersey-af-evaluation"
+    next_sources:
+      - "doc-bb-1953-03-10-hackettstown-file-2490"
+  - id: oq-hackettstown-earlier
+    question: "Is the possible 9 p.m. sighting part of the same case or a separate one, and who saw it?"
+    records:
+      - "doc-nicap-1953-chronology-hackettstown-entry"
+    next_sources: []
+  - id: oq-hackettstown-origin
+    question: "Was NICAP's description drawn from the case file or from the Berliner and FUFOR index entries it cites?"
+    records:
+      - "doc-nicap-1953-chronology-hackettstown-entry"
+    next_sources: []
+  - id: oq-hackettstown-press
+    question: "Did local papers (Hackettstown, Newark, Morristown, Easton, 10-13 March 1953) mention the sighting? None was found online."
+    records:
+      - "bluebook-1953-03-10-hackettstown-new-jersey"
+    next_sources: []
+  - id: oq-hackettstown-sky
+    question: "Which of Venus or a star or planet was where in the sky at the reported hour from Hackettstown? No sourced check has been made."
+    records:
+      - "ana-bluebook-1953-03-10-hackettstown-new-jersey-af-evaluation"
+    next_sources: []
+claims_ledger:
+  - claim: "A woman private pilot reported a large light blinking 10 to 15 times a minute and moving up and down along a mountain range."
+    status_as_written: "NICAP chronology entry citing Berliner and the FUFOR index; not checked against the case file."
+    refs:
+      - "doc-nicap-1953-chronology-hackettstown-entry"
+  - claim: "The case is unidentified."
+    status_as_written: "The listing gives three evaluation lines, the last UNIDENTIFIED; the NICAP and Gross lists include it among unsolved cases."
+    refs:
+      - "doc-usaf-bb-case-listing-1947-1958"
+      - "doc-nicap-bluebook-unsolved-list-hackettstown19530310"
+      - "doc-patrickgross-2015-bluebook-unknowns-list"
+narrative_drift:
+  - topic: "Description"
+    earliest: "Blue Book listing: place, date and three evaluation lines only, no description"
+    later: "NICAP chronology adds a woman private pilot, a blinking large light, movement along a mountain range and a time near 4 a.m. (or 2 a.m.); the unsolved lists add nothing"
+    refs:
+      - "doc-usaf-bb-case-listing-1947-1958"
+      - "doc-nicap-1953-chronology-hackettstown-entry"
+      - "doc-nicap-bluebook-unsolved-list-hackettstown19530310"
+record_meta:
+  created: "2026-12-26"
+  created_by: "xenograph (claude)"
