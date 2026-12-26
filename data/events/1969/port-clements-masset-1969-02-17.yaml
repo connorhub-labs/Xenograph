@@ -1,0 +1,223 @@
+id: evt-port-clements-masset-1969
+record_type: event
+event_kind: encounter
+title: 'Port Clements and Masset, British Columbia, 17 February 1969: a blue object, a lit-up area and a double bang, four
+  statements over 75 miles'
+category: uap
+period:
+  start: '1969-02-17'
+  end: '1969-03-14'
+description: Shortly after midnight on 17 February 1969, four people on Graham Island and at Sandspit gave RCMP statements
+  about different parts of one episode. A driver south of Port Clements reported an egg-shaped bright blue object with a red
+  trail passing over at jet speed for 15-20 seconds, then a double bang; a Masset man reported a stationary, very bright object
+  with eight lights that lit about 75 yards of ground for about a minute, then a crash like thunder; a Canadian Forces Station
+  man saw the area light for about 15 seconds; a Department of Transport employee at Sandspit heard the bang only. The RCMP
+  Prince Rupert telex of the same day was headed "POSS METEOR" and said the object appeared to have landed near Graham Island;
+  the Masset constable's report of 14 March 1969 calls it an object of unknown origin. The Canada FOIA file is the only source
+  read; no reply from the Meteor Centre or the geologist is in the pages read.
+case_types:
+  - lights
+  - multiple_witness_wave
+  - government_release
+duration:
+  as_written: 15-20 seconds (Port Clements); about one minute (Masset); about 15 seconds of light (Forces Station)
+  source: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A driver at Port Clements and a man at a Masset trailer court; not named here.
+    source: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+  - role: official
+    count: 2
+    note: A Canadian Forces Station Masset man (light only) and a Department of Transport employee at Sandspit (bang only);
+      not named here.
+    source: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+objects_summary:
+  text: At Port Clements an egg-shaped, bright blue object with a red flaming trail moving at about jet speed; at Masset a
+    stationary very bright object with eight lights; elsewhere only a lit-up area or a double explosion.
+  source: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+explanation_families:
+  - id: unknown_origin
+    label: 'Constable''s closing remark: an object of unknown origin'
+  - id: possible_meteor
+    label: 'Telex heading: possible meteor'
+conflicts:
+  - id: cf-pcm-direction
+    record: canada-1969-02-17-port-clements-p7985
+    field: location / direction of the Port Clements observation
+    status: open
+    description: The detachment report puts the driver about four miles south of Port Clements on the Juskatla road, the object
+      coming toward him from the south. The telex says the object was seen from a point four miles west of Port Clements and
+      travelling north-west, says the Sandspit man also observed it (the report says he only heard the bang), and says it
+      appeared to have landed near Graham Island west of Masset Inlet (the report has the object pass over the driver, with
+      no landing).
+    candidates:
+      - value: Four miles south of Port Clements, object coming from the south (report)
+        refs:
+          - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+      - value: Four miles west of Port Clements, travelling north-west; appeared to have landed (telex)
+        refs:
+          - doc-lac-foia-part-27-p7988-prupert-telex-1969-02-17
+    related_analyses:
+      - ana-rcmp-prince-rupert-1969-02-17-telex-poss-meteor
+    next_step: 'Lean: no pick; the report is the later and fuller paper, the telex the earlier. Next: look for the detachment''s
+      first message to Prince Rupert and any NRC reply in nearby pages.'
+  - id: cf-pcm-time
+    record: canada-1969-02-17-port-clements-p7985
+    field: observed.start
+    status: open
+    description: The report gives 12:30 AM PST for the Port Clements driver and 12:45 am PST for the Masset man; the telex
+      gives 12:30 AM for the account as a whole. The Sandspit and Forces Station statements carry no time, and the Rescue
+      Control message reached Masset at about 1:15 AM.
+    candidates:
+      - value: 12:30 AM PST (Port Clements, report; telex)
+        refs:
+          - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+          - doc-lac-foia-part-27-p7988-prupert-telex-1969-02-17
+      - value: 12:45 am PST (Masset, report)
+        refs:
+          - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+    related_analyses: []
+    next_step: 'Lean: no pick; they may be two different observations. Next: check whether any other source times the bang.'
+members:
+  reports:
+    - canada-1969-02-17-port-clements-p7985
+  analyses:
+    - ana-canada-1969-02-17-port-clements-p7985
+    - ana-rcmp-prince-rupert-1969-02-17-telex-poss-meteor
+  documents:
+    - doc-lac-foia-part-27
+    - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+    - doc-lac-foia-part-27-p7988-prupert-telex-1969-02-17
+  people:
+    - witness:port-clements-1969-02-17-driver
+    - witness:masset-1969-02-17-yard-observer
+    - witness:masset-1969-02-17-forces-station-driver
+    - witness:sandspit-1969-02-17-dot-employee
+    - person:deans-rcmp-masset-1969
+timeline:
+  - when: 17 Feb 1969, about the same time
+    start: '1969-02-17'
+    what: A Department of Transport employee at Sandspit does not see the object but hears a double explosion and reports
+      it to the DOT radio operator (report pp. 7985-7986).
+    records:
+      - canada-1969-02-17-port-clements-p7985
+    sources:
+      - ref: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+        strength: verified_primary
+  - when: 17 Feb 1969, time not stated
+    start: '1969-02-17'
+    what: A man leaving Canadian Forces Station Masset by car sees the area light up for about 15 seconds; he sees no object
+      and hears no explosion (report pp. 7986-7987).
+    records:
+      - canada-1969-02-17-port-clements-p7985
+    sources:
+      - ref: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+        strength: verified_primary
+  - when: 17 Feb 1969
+    start: '1969-02-17'
+    what: RCMP Prince Rupert sends telex PR234 headed "POSS METEOR" to a UBC geologist, Canadian Forces Headquarters, the
+      NRC Meteor Centre and the Commissioner; Ottawa handling notes read 11:45 and 1135 hrs (p. 7988).
+    records:
+      - canada-1969-02-17-port-clements-p7985
+      - ana-rcmp-prince-rupert-1969-02-17-telex-poss-meteor
+    sources:
+      - ref: doc-lac-foia-part-27-p7988-prupert-telex-1969-02-17
+        strength: verified_primary
+  - when: 17 Feb 1969, about 00:30 PST
+    start: 1969-02-17T00:30
+    what: The Port Clements driver, alone on the Juskatla road about four miles south of town, sees an egg-shaped bright blue
+      object with a red flaming trail pass over for 15-20 seconds, then hears a double explosion two to three minutes later
+      (report pp. 7985-7986).
+    records:
+      - canada-1969-02-17-port-clements-p7985
+    sources:
+      - ref: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+        strength: verified_primary
+  - when: 17 Feb 1969, about 00:45 PST
+    start: 1969-02-17T00:45
+    what: A Masset man in a trailer court yard sees a very bright area and a stationary object with eight lights or windows,
+      about two-thirds the size of a full moon, for about a minute; the lights go out; a loud crash like close thunder follows
+      about three minutes later (report p. 7986).
+    records:
+      - canada-1969-02-17-port-clements-p7985
+    sources:
+      - ref: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+        strength: verified_primary
+  - when: 17 Feb 1969, about 01:15 PST
+    start: 1969-02-17T01:15
+    what: A message from Vancouver Rescue Control Centre reaches Canadian Forces Station Masset reporting an explosion or
+      fire near Port Clements, relayed from the DOT station at Sandspit (report p. 7985).
+    records:
+      - canada-1969-02-17-port-clements-p7985
+    sources:
+      - ref: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+        strength: verified_primary
+  - when: 14 Mar 1969
+    start: '1969-03-14'
+    what: The Masset Detachment constable dates the report on the four statements and writes that these four persons actually
+      did observe an object of unknown origin; the detachment commander initials it (pp. 7985-7987).
+    records:
+      - canada-1969-02-17-port-clements-p7985
+      - ana-canada-1969-02-17-port-clements-p7985
+    sources:
+      - ref: doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+        strength: verified_primary
+open_questions:
+  - id: oq-pcm-reply
+    question: Did the NRC Meteor Centre or the UBC geologist answer the telex? Nothing is in pp. 7984-7989; pp. 7951-7983
+      and 7990-8000 were not read in full for a reply.
+    records:
+      - canada-1969-02-17-port-clements-p7985
+  - id: oq-pcm-fireball
+    question: Was a fireball reported elsewhere in British Columbia on the night of 16-17 February 1969? No press or meteor
+      catalogue was found or searched.
+    records:
+      - canada-1969-02-17-port-clements-p7985
+  - id: oq-pcm-telex-source
+    question: Who supplied the telex's north-west direction and the landing wording? Neither is in the detachment report.
+    records:
+      - canada-1969-02-17-port-clements-p7985
+  - id: oq-pcm-hand
+    question: Handwritten dates and initials on pp. 7985 and 7988 are partly illegible, and the dates on which the statements
+      were taken are not stated.
+    records:
+      - canada-1969-02-17-port-clements-p7985
+claims_ledger:
+  - claim: A bright blue egg-shaped object with a red trail passed over a driver south of Port Clements.
+    status_as_written: One witness's statement in the detachment report; the writer calls the man well known in the area and
+      believed reliable.
+    refs:
+      - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+  - claim: A stationary object with eight windows lit about 75 yards of ground at Masset.
+    status_as_written: One witness's statement; the writer says he felt the man reliable. The shape could not be made out.
+    refs:
+      - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+  - claim: The object appeared to have landed near Graham Island west of Masset Inlet.
+    status_as_written: Appears only in the telex; the detachment report does not describe a landing.
+    refs:
+      - doc-lac-foia-part-27-p7988-prupert-telex-1969-02-17
+  - claim: The episode was a possible meteor.
+    status_as_written: Telex heading; no reasoning given. The report of 14 March calls it an object of unknown origin.
+    refs:
+      - doc-lac-foia-part-27-p7988-prupert-telex-1969-02-17
+      - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+narrative_drift:
+  - topic: Where the driver saw it and where it went
+    earliest: 'Telex of 17 Feb 1969: seen from four miles west of Port Clements, travelling north-west, appeared to have landed.'
+    later: 'Report of 14 Mar 1969: four miles south on the Juskatla road, coming from the south and passing over the driver;
+      no landing.'
+    refs:
+      - doc-lac-foia-part-27-p7988-prupert-telex-1969-02-17
+      - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+  - topic: Who saw the object
+    earliest: 'Telex: the object was observed by the Sandspit man and the Port Clements man.'
+    later: 'Report: the Sandspit man saw nothing and only heard the double explosion; a separate Masset man saw a stationary
+      object.'
+    refs:
+      - doc-lac-foia-part-27-p7988-prupert-telex-1969-02-17
+      - doc-lac-foia-part-27-pp7985-7987-port-clements-masset-report
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude)
+region: Graham Island and Sandspit, Queen Charlotte Islands, British Columbia, Canada
