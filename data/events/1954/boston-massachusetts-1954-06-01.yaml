@@ -1,24 +1,283 @@
 id: evt-boston-massachusetts-1954-06-01
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Boston, Massachusetts, 1 June 1954
+record_status: in_progress
+title: 'Boston, Massachusetts, 1 June 1954: TWA crew report a white disc-like object'
 category: uap
-period:
-  start:
-    as_written: June 1, 1954
-    value: '1954-06-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-hssa-1968-07-29-symposium
-    note: Symposium record p. 68.
-description: 'Case 34 in James McDonald''s statement to the 1968 House symposium on UFOs (p. 68). Not compiled yet:
-  these details come only from the records that mention it.'
+region: Near Boston, Massachusetts (airliner on a south-westward course to New York)
+write_up: docs/events/boston-massachusetts-1954-06-01.md
 referenced_by:
   - evt-house-ufo-symposium-1968-07-29
   - doc-hssa-1968-07-29-symposium
-members: {}
+description: 'On the morning of 1 June 1954 the cockpit crew of a TWA Constellation flying from Paris to New York reported
+  a large white disc-like object overhead near Boston, in view on and off for about 10 minutes (5-8 in one catalogue). The
+  tower is said to have seen it and to have sent up jets. After landing the captain was told of a weather-balloon attribution
+  (Grenier Air Force Base); he is quoted as saying he had never seen a balloon travel against the wind. Project Blue Book
+  lists a 1 June 1954 Boston case as "Balloon" (file not read). James McDonald made it Case 34 of his 1968 House statement
+  and argued from winds and timing that a balloon does not fit. Sources are thin: McDonald''s summary of New York press stories,
+  one French reprint, catalogue pages and an unread Blue Book file.'
+period:
+  start: '1954-06-01'
+  end: '1954-06-01'
+case_types:
+  - aircrew
+duration:
+  as_written: about 10 minutes (5-8 minutes in one catalogue)
+  approx_minutes: 10
+  source: rpt-1954-06-01-boston-twa-crew
+  note: See cf-bos54-duration.
+witnesses_summary:
+  - role: pilot
+    count: 1
+    note: The captain, named in the press.
+    source: rpt-1954-06-01-boston-twa-crew
+  - role: aircrew
+    count: 2
+    note: The co-pilot and flight engineer, named in the press.
+    source: rpt-1954-06-01-boston-twa-crew
+objects_summary:
+  text: One large white disc-like object overhead, at times behind cloud.
+  source: rpt-1954-06-01-boston-twa-crew
+explanation_families:
+  - id: balloon
+    label: Weather balloon (Air Force attribution)
+  - id: not_balloon
+    label: Balloon does not fit the winds and timing
+members:
+  reports:
+    - rpt-1954-06-01-boston-twa-crew
+    - bluebook-1954-06-01-boston-massachusetts
+  analyses:
+    - ana-usaf-1954-06-01-boston-grenier-balloon-statement
+    - ana-mcdonald-1968-case-34-boston
+    - ana-bluebook-1954-06-01-boston-massachusetts-af-evaluation
+  documents:
+    - doc-hssa-1968-07-29-symposium
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-21
+    - doc-usaf-bb-case-file-3028-boston-1954-06-01
+    - doc-nyt-1954-06-02-twa-pilots-boston-disk
+    - doc-nywt-1954-06-01-twa-boston
+    - doc-nypost-1954-06-01-twa-boston
+    - doc-nydn-1954-06-02-flying-saucer-seen-by-pilots-boston-area
+    - doc-varmatin-1954-06-03
+    - doc-nicap-mcdonald-case-34-web
+    - doc-nicap-avcat-540601boston
+    - doc-nicap-540601boston-bluebook-links
+    - doc-uapdiscovery-2025-06-01-kratovil-thread
+    - doc-fsn-1955-03-v1n1-p8
+    - doc-gross-1954-fifth-horseman-jun-aug-supplement
+    - doc-sparks-2026-bluebook-unknowns-catalog
+    - doc-nicap-1964-the-ufo-evidence
+  people:
+    - person:charles-kratovil
+    - person:w-r-davis
+    - person:harold-raney
+timeline:
+  - when: Jun 1954 (listing date not read)
+    start: 1954-06
+    what: Project Blue Book lists a 1 June 1954 Boston case (file 3028) with the evaluation "Balloon"; a separate 31 May entry
+      (file 3019) with "New York Times" in the observer column has no evaluation.
+    records:
+      - bluebook-1954-06-01-boston-massachusetts
+      - bluebook-1954-05-31-boston-massachusetts
+      - ana-bluebook-1954-06-01-boston-massachusetts-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 1 Jun 1954
+    start: '1954-06-01'
+    what: The crew radios the Boston tower; the tower is reported to say jets were sent up and saw the object but could not
+      close.
+    records:
+      - rpt-1954-06-01-boston-twa-crew
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+      - ref: doc-varmatin-1954-06-03
+        strength: verified_ocr_or_transcription
+  - when: 1 Jun 1954
+    start: '1954-06-01'
+    what: New York World-Telegram and New York Post stories appear (cited by McDonald).
+    sources:
+      - ref: doc-nywt-1954-06-01-twa-boston
+        strength: secondary_only
+      - ref: doc-nypost-1954-06-01-twa-boston
+        strength: secondary_only
+  - when: 1-2 Jun 1954
+    start: '1954-06-01'
+    what: After landing in New York the captain is told of the Grenier weather-balloon attribution; he is quoted in the press
+      with his remark about a balloon travelling against the wind.
+    records:
+      - rpt-1954-06-01-boston-twa-crew
+      - ana-usaf-1954-06-01-boston-grenier-balloon-statement
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+  - when: 1 Jun 1954, about 9:30 a.m. EDST
+    start: 1954-06-01T09:30-04:00
+    what: The TWA crew sees the object overhead near Boston and watches it for about 10 minutes, at times behind cloud.
+    records:
+      - rpt-1954-06-01-boston-twa-crew
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: secondary_only
+        text: McDonald's summary of press stories.
+      - ref: doc-nicap-avcat-540601boston
+        strength: secondary_only
+  - when: 2 Jun 1954
+    start: '1954-06-02'
+    what: New York Times and New York Daily News (p. 42, "Flying Saucer Seen by Pilots in Boston Area") carry the story.
+    sources:
+      - ref: doc-nyt-1954-06-02-twa-pilots-boston-disk
+        strength: located
+        text: Cited; not read.
+      - ref: doc-nydn-1954-06-02-flying-saucer-seen-by-pilots-boston-area
+        strength: secondary_only
+  - when: 3 Jun 1954
+    start: '1954-06-03'
+    what: The French paper Var-Matin prints a New York dispatch of 2 June on the sighting.
+    sources:
+      - ref: doc-varmatin-1954-06-03
+        strength: verified_ocr_or_transcription
+  - when: Mar 1955
+    start: 1955-03
+    what: Flying Saucer News vol. 1 no. 1, p. 8, listed as an item on the case (not seen).
+    sources:
+      - ref: doc-fsn-1955-03-v1n1-p8
+        strength: secondary_only
+  - when: 29 Jul 1968
+    start: '1968-07-29'
+    what: McDonald presents the case as Case 34 in his House symposium statement and argues against the balloon attribution.
+    records:
+      - ana-mcdonald-1968-case-34-boston
+    sources:
+      - ref: doc-hssa-1968-07-29-symposium
+        strength: verified_primary
+  - when: Mar-Apr 2012
+    start: 2012-03
+    what: NICAP posts its catalogue entry, a copy of McDonald's text and a list of links to Fold3 Blue Book pages.
+    sources:
+      - ref: doc-nicap-avcat-540601boston
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-540601boston-bluebook-links
+        strength: verified_ocr_or_transcription
+  - when: 1 Jun 2025
+    start: '2025-06-01'
+    what: A forum thread compiles the sources for the case.
+    sources:
+      - ref: doc-uapdiscovery-2025-06-01-kratovil-thread
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-bos54-duration
+    record: rpt-1954-06-01-boston-twa-crew
+    field: observed.duration
+    description: How long the object was in view.
+    status: open
+    candidates:
+      - value: about 10 minutes
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-varmatin-1954-06-03
+      - value: 5-8 minutes
+        refs:
+          - doc-nicap-avcat-540601boston
+  - id: cf-bos54-ground
+    record: rpt-1954-06-01-boston-twa-crew
+    field: details
+    description: Who on the ground saw the object.
+    status: open
+    candidates:
+      - value: The tower reportedly said jets saw it but could not close
+        refs:
+          - doc-hssa-1968-07-29-symposium
+      - value: The tower also saw it, and fighters were sent up
+        refs:
+          - doc-varmatin-1954-06-03
+open_questions:
+  - id: oq-bos54-3019
+    question: Is the Blue Book listing entry of 31 May 1954 (file 3019, observer column "New York Times", no evaluation) the
+      same story under another date? Nothing read says so; the newspapers ran it on 1-2 June.
+    records:
+      - bluebook-1954-05-31-boston-massachusetts
+      - bluebook-1954-06-01-boston-massachusetts
+    next_sources:
+      - doc-usaf-bb-case-listing-1947-1958
+  - id: oq-bos54-letter
+    question: What does the ATIC letter to a TWA captain in the Blue Book file say, and is it to the Boston crew?
+    next_sources:
+      - doc-usaf-bb-case-file-3028-boston-1954-06-01
+      - doc-nicap-540601boston-bluebook-links
+  - id: oq-bos54-accepted
+    question: Did the crew later accept the balloon explanation? A search snippet (not usable) suggested so; no text read
+      says it.
+    next_sources:
+      - doc-usaf-bb-case-file-3028-boston-1954-06-01
+  - id: oq-bos54-statement
+    question: Who issued the Grenier balloon statement, in what words, and was a balloon launch recorded?
+    next_sources:
+      - doc-nyt-1954-06-02-twa-pilots-boston-disk
+      - doc-nydn-1954-06-02-flying-saucer-seen-by-pilots-boston-area
+  - id: oq-bos54-pointers
+    question: What do the Flying Saucer News item, the Blue Book Unknowns Catalogue entry, UFO Evidence section V and the
+      Gross supplement say?
+    next_sources:
+      - doc-fsn-1955-03-v1n1-p8
+      - doc-sparks-2026-bluebook-unknowns-catalog
+      - doc-nicap-1964-the-ufo-evidence
+      - doc-gross-1954-fifth-horseman-jun-aug-supplement
+claims_ledger:
+  - claim: A TWA crew saw a large white disc-like object near Boston for about 10 minutes.
+    status_as_written: Four New York papers, per McDonald; French reprint of a dispatch; NICAP catalogue (5-8 minutes).
+    independent_sources: The newspapers' own sources not known; the crew were not interviewed by any source read.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-varmatin-1954-06-03
+      - doc-nicap-avcat-540601boston
+  - claim: The tower saw it and jets were sent up.
+    status_as_written: Reported via the crew and press; versions differ on who saw it.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-varmatin-1954-06-03
+  - claim: It was a weather balloon from Grenier Air Force Base.
+    status_as_written: Relayed to the captain after landing; Blue Book listing evaluates the entry "Balloon". Wording and
+      issuer not seen.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - ana-bluebook-1954-06-01-boston-massachusetts-af-evaluation
+  - claim: A balloon cannot fit the winds, the timing and the crew's view.
+    status_as_written: McDonald's own reasoning (1968), from press accounts and his check of the winds.
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - ana-mcdonald-1968-case-34-boston
+narrative_drift:
+  - topic: Duration
+    earliest: About 10 minutes (press as summarised by McDonald, 1968; Var-Matin 1954)
+    later: 5-8 minutes (NICAP catalogue, 2012)
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - doc-varmatin-1954-06-03
+      - doc-nicap-avcat-540601boston
+  - topic: Who saw it from the ground
+    earliest: The tower also saw it; fighters sent up (Var-Matin, 3 Jun 1954)
+    later: The tower said jets saw it but could not close (McDonald, 1968)
+    refs:
+      - doc-varmatin-1954-06-03
+      - doc-hssa-1968-07-29-symposium
+  - topic: Balloon attribution
+    earliest: Messages of a balloon launched from a nearby base (Var-Matin, 1954)
+    later: A Grenier Air Force Base weather balloon, told to the captain (McDonald, 1968)
+    refs:
+      - doc-varmatin-1954-06-03
+      - doc-hssa-1968-07-29-symposium
+  - topic: Date
+    earliest: 1 June 1954 (New York press; Blue Book entry 3028)
+    later: The Blue Book listing also carries a 31 May entry with "New York Times" as observer; whether related is unknown
+    refs:
+      - doc-hssa-1968-07-29-symposium
+      - bluebook-1954-06-01-boston-massachusetts
+      - bluebook-1954-05-31-boston-massachusetts
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)

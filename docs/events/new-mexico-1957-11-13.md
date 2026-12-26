@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-The core is the two patrols on 3 November, the base announcement and press of 4-5 November, the Air Force interview of 6 November, the telex of 7-8 November and the report of 13 November. Later retellings (APRO 1957, Gross 1997, NICAP, Randle 2015 and 2021) are members. Three neighbouring events are separate records: Levelland (`evt-levelland-texas-1957-11-02`), the Orogrande reports (`evt-new-mexico-1957-11-04`) and the Stokes report (`evt-white-sands-stokes-1957-11`).
+The core is the two patrols on 3 November, the base announcement and press of 4-5 November, the Air Force interview of 6 November, the telex of 7-8 November and the report of 13 November. Later retellings (APRO 1957, Gross 1997, NICAP, Randle 2015 and 2021) are members. Three neighbouring events are separate records: Levelland (`evt-levelland-texas-1957-11-02`), the Orogrande (Stokes) and Kirtland tower reports of 4 November (`evt-new-mexico-1957-11-04`).
 
 ## 2. Reports
 
@@ -70,4 +70,4 @@ These point in different directions and carry the same weight. The archive does 
 
 ## 8. Events nearby
 
-The Levelland, Texas reports of 2-3 November (`evt-levelland-texas-1957-11-02`) were in the news when the base announced the patrol reports; the Blue Book record card comments on that influence, and the Air Force interviewer's remarks are in the same direction. The Orogrande reports (`evt-new-mexico-1957-11-04`) and the Stokes report (`evt-white-sands-stokes-1957-11`) are separate events.
+The Levelland, Texas reports of 2-3 November (`evt-levelland-texas-1957-11-02`) were in the news when the base announced the patrol reports; the Blue Book record card comments on that influence, and the Air Force interviewer's remarks are in the same direction. The Orogrande (Stokes) and Kirtland tower reports of 4 November (`evt-new-mexico-1957-11-04`) are separate events.
