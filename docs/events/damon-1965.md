@@ -7,7 +7,7 @@ Reports say what was reported. The Air Force investigator's view, Blue Book's ch
 <!-- xenograph:counts evt-damon-texas-1965-09-03 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 6 | 0 Project Blue Book, 6 from other documents |
+| Reports | 7 | 1 Project Blue Book, 6 from other documents |
 | Documents | 38 | 31 verified, 5 known_unlocated, 2 verified_ocr |
 | People | 24 | 19 named (public role or publicly tied to the case), 2 groups, 3 pseudonymous individuals |
 | Analyses | 12 | 11 different authors |

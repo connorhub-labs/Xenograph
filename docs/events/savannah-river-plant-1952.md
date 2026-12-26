@@ -7,7 +7,7 @@ Three separate observations by workers at the Savannah River Plant, the Atomic E
 <!-- xenograph:counts evt-savannah-river-plant-1952 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 3 | 0 Project Blue Book, 3 from other documents |
+| Reports | 4 | 1 Project Blue Book, 3 from other documents |
 | Documents | 6 | 3 verified, 2 verified_ocr, 1 secondary_only |
 | People | 6 | 3 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |

@@ -7,7 +7,7 @@ Reports say what was reported. The Air Force's changing positions and the later 
 <!-- xenograph:counts evt-exeter-new-hampshire-1965-09-03 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 7 | 0 Project Blue Book, 7 from other documents |
+| Reports | 8 | 1 Project Blue Book, 7 from other documents |
 | Documents | 32 | 24 verified, 4 verified_ocr, 2 located, 2 known_unlocated |
 | People | 26 | 22 named (public role or publicly tied to the case), 4 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 15 different authors |

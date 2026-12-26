@@ -11,7 +11,7 @@ Reports say what was reported. The Air Force readings (known aircraft, mirage, n
 <!-- xenograph:counts evt-arnold-mount-rainier-1947-06 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 10 | 0 Project Blue Book, 10 from other documents |
+| Reports | 11 | 1 Project Blue Book, 10 from other documents |
 | Documents | 67 | 45 verified, 12 verified_ocr, 8 located, 1 sought, 1 known_unlocated |
 | People | 32 | 24 named (public role or publicly tied to the case), 1 groups, 7 pseudonymous individuals |
 | Analyses | 20 | 19 different authors |
