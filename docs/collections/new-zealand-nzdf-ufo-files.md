@@ -8,10 +8,10 @@ This is a collection (`col-new-zealand-nzdf-ufo-files`): the New Zealand Defence
 | Releases | 3 | 24 files in the publisher's counts |
 | Documents | 20 | 12 verified, 4 verified_ocr, 3 located, 1 secondary_only |
 | Events | 1 |  |
-| Analyses | 11 | 10 different authors |
-| Reports | 31 |  |
+| Analyses | 88 | 81 different authors |
+| Reports | 210 |  |
 | Conflicts | 3 | 3 open |
-| Open questions | 4 |  |
+| Open questions | 5 |  |
 | Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
