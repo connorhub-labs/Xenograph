@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 139 | 102 | 65 | 208 | 522 |
+| [Books](#books) | 3 | 5 | 140 | 102 | 65 | 208 | 523 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 73 | 112 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 22 | 7 | 5 | 70 |
-| **All** | 4 | 9 | 181 | 162 | 79 | 294 | **729** |
+| **All** | 4 | 9 | 182 | 162 | 79 | 294 | **730** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -420,6 +420,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Trinity: The Best-Kept Secret* (`doc-vallee-harris-2021-trinity`) | Jacques Vallee and Paola Harris | 2021 | Not located | Reported crash and recovery near San Antonio, New Mexico (`evt-san-antonio-new-mexico-1945`); [Crash retrievals](topics/crash-retrievals.md); An object was recovered near San Antonio, New Mexico, in August 1945 (`clm-san-antonio-1945-recovery`) |  |
 | *UFOs Before Roswell: European Foo Fighters 1940-1945* (`doc-rendall-2021-ufos-before-roswell`) | Graeme Rendall | 2021 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
 | *Chris Rutkowski, Canada's UFOs: Declassified (2022), p. 262* (`doc-rutkowski-2022-canadas-ufos-declassified`) | Chris Rutkowski | 2022 | Not located | [Goose AFB, Labrador, 1-2 May 1953: F-94 crew report a white light for about 30 minutes](events/goose-afb-labrador-1953-05-01.md); [Goose Bay, Labrador, green and red light circling an F-89D, radar contacts, 12 February 1956](events/goose-bay-labrador-1956-02-12.md) |  |
+| *Lockheed T-33. El inicio de la era jet en Colombia (Colección Ciencia y Poder Aéreo, No. 20), interview section "Un objeto volador no identificado"* (`doc-co-epfac-2022-lockheed-t33-apiay-sighting`) | Escuela de Postgrados de la Fuerza Aérea Colombiana (EPFAC) | 2022 | Pages or parts checked | - |  |
 | *Loose Threads (compilation, 241 pages)* (`doc-anomalyarchives-loose-threads`) | not stated | 2022 | Pointer only | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md) |  |
 | *Search for the Unknown: Canada's UFO Files and the Rise of Conspiracy Theory* (`doc-hayes-2022-search-for-the-unknown`) | Matthew Hayes | 2022 | Pointer only | [Project Magnet (Department of Transport) and Project Second Storey (Defence Research Board), Canada, 1950-1954](events/project-magnet-second-storey-1950-1954.md); [Canada's UFOs (Library and Archives Canada government records; "Canada - FOIA" scans on the Internet Archive)](collections/canada-government-ufo-files.md) |  |
 | *Beyond Reasonable Doubt: The Pascagoula Alien Abduction* (`doc-mantle-scott-2023-beyond-reasonable-doubt`) | Philip Mantle and Irena Scott | 2023 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
