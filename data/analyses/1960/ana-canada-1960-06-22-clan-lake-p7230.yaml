@@ -3,26 +3,63 @@ record_type: analysis
 kind: identification_hypothesis
 title: Remark on the Clan Lake report of 1960-06-22 (RCAF Director of Air Intelligence (letter of 23 Sep 1960))
 about:
+- evt-clan-lake-nwt-1960
 - canada-1960-06-22-clan-lake-p7230
 author:
   type: organization
   name: RCAF Director of Air Intelligence (letter of 23 Sep 1960)
 date:
-  status: not_stated
-method: A remark written on or about the report in the file, recorded as it stands; its basis, where given, is on the cited
-  page.
+  as_written: 23 Sep 1960
+  value: '1960-09-23'
+  precision: day
+  status: known
+  origin: source_text
+  ref: doc-clanlake-1960-rcaf-dai-letter-1960-09-23
+  pages: running p. 7241
+method: A letter from the Director of Air Intelligence to the RCMP after the space-tracking agencies were asked; the reasoning
+  is stated on the page.
 evidence_docs:
 - doc-lac-foia-part-25
+- doc-clanlake-1960-rcaf-dai-letter-1960-09-23
 points:
-- claim: 'As written in the file: "inclined to think here that the object was a meteorite"'
+- claim: 'As written in the file: "inclined to think here that the object was a meteorite"; disintegration in the air could
+    give an "illusion of rotating objects".'
   evidence:
-  - ref: doc-lac-foia-part-25
-    pages: running p. 7230-7234,7239-7258 (Part 25, PDF p. 30-34,39-58)
+  - ref: doc-clanlake-1960-rcaf-dai-letter-1960-09-23
+    pages: running p. 7241
+    verification: verified
+  bearing: supports
+  verification: verified
+  as_written: inclined to think here that the object was a meteorite
+- claim: Canadian and United States space-tracking agencies were asked and had no record of an impact in the area, so a space-research
+    link was not borne out.
+  evidence:
+  - ref: doc-clanlake-1960-rcaf-dai-letter-1960-09-23
+    pages: running p. 7241
     verification: verified
   bearing: neutral
   verification: verified
-  as_written: inclined to think here that the object was a meteorite
-limitations: Read from the page image; the writer's reasoning is seldom given and handwriting can be misread.
+- claim: Heat on striking the water would cause steam and could account for burnt reeds and grass; the witness statement says
+    he saw no steam when the object hit.
+  evidence:
+  - ref: doc-clanlake-1960-rcaf-dai-letter-1960-09-23
+    pages: running p. 7241
+    verification: verified
+  - ref: doc-clanlake-1960-yellowknife-reports-1960-07
+    pages: running p. 7258
+    verification: verified_ocr
+  bearing: complicates
+  verification: verified
+- claim: Probing may have missed an object that penetrated the clay layer; a magnetometer sweep is worth doing if not too
+    costly; the writer doubts the matter bears on National Defence.
+  evidence:
+  - ref: doc-clanlake-1960-rcaf-dai-letter-1960-09-23
+    pages: running p. 7241
+    verification: verified
+  bearing: neutral
+  verification: verified
+limitations: The letter was written from the RCMP papers and the tracking enquiry, without a visit; the reasoning on steam
+  and the probing is the writer's own.
 verification: verified
 record_meta:
   created: '2026-12-25'
@@ -30,3 +67,4 @@ record_meta:
   extractor: claude-sonnet-5-5@2026-12-25
   derived_from: page images of the Canada FOIA scans (Internet Archive item CanadaUFO), one row per sighting
 evaluation_as_written: inclined to think here that the object was a meteorite
+family: astronomical
