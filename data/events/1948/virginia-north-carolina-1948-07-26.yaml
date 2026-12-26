@@ -1,16 +1,186 @@
 id: evt-virginia-north-carolina-1948-07-26
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Virginia and North Carolina, evening of 26 July 1948 (lights and fiery-tailed objects)
 category: uap
 period:
   start: '1948-07-26'
-description: An Associated Press round-up in the Bristol Herald Courier of 27 July 1948 describes calls from Virginia (Bristol, Roanoke-Pulaski, Lynchburg, Danville) and North Carolina about a "mystery light" that burst into sparks and objects with fiery tails, about 9:45 p.m. EST on 26 July. Airline pilots and CAA radio operators are quoted as reporting a meteor; Air Force sources and the CAA are quoted as knowing of no planes that fit. Not compiled.
+  end: '1948-07-26'
+description: An Associated Press round-up in the Bristol Herald Courier of 27 July 1948 describes calls from Virginia (Bristol,
+  Roanoke-Pulaski, Lynchburg, Danville) and North Carolina about a "mystery light" that burst into sparks and objects with
+  fiery tails, about 9:45 p.m. EST on 26 July. Airline pilots and CAA radio operators are quoted as reporting a meteor; Air
+  Force sources and the CAA are quoted as knowing of no planes that fit; a planetarium curator is quoted on the Delta Aquarid
+  shower. The archive holds one press article for this evening and no official file; the account is correspondingly short.
 referenced_by:
   - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
   - evt-marion-virginia-1948-07
-members: {}
+members:
+  reports:
+    - rpt-1948-07-26-bristol-roanoke-pulaski-light
+    - rpt-1948-07-26-lynchburg
+    - rpt-1948-07-26-danville-flying-things
+    - rpt-1948-07-26-north-carolina-flying-cigars
+  analyses:
+    - ana-ap-1948-07-27-pilots-caa-meteor
+    - ana-ap-1948-07-27-air-force-caa-no-planes
+    - ana-coles-1948-07-27-delta-aquarid-flying-cigars
+  documents:
+    - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+  people:
+    - person:robert-coles-hayden-planetarium
+    - group:virginia-1948-07-26-eastern-airlines-pilots
+    - group:virginia-1948-07-26-caa-radio-operators
 record_meta:
   created: '2026-12-24'
   created_by: xenograph (claude)
+  updated: '2026-12-25'
+write_up: docs/events/virginia-north-carolina-1948-07-26.md
+region: Virginia and North Carolina (Bristol, Roanoke-Pulaski, Lynchburg, Danville; several parts of North Carolina)
+case_types:
+  - lights
+  - multiple_witness_wave
+witnesses_summary:
+  - count: 2
+    role: pilot
+    note: Two Eastern Airlines pilots, unnamed.
+    source: ana-ap-1948-07-27-pilots-caa-meteor
+  - role: official
+    note: CAA radio operators at Lynchburg, Pulaski and Roanoke, unnamed; number not given.
+    source: ana-ap-1948-07-27-pilots-caa-meteor
+  - role: civilian
+    note: Residents of Bristol, Roanoke-Pulaski, Lynchburg, Danville and North Carolina; no number given.
+    source: rpt-1948-07-26-bristol-roanoke-pulaski-light
+objects_summary:
+  source: rpt-1948-07-26-bristol-roanoke-pulaski-light
+  text: A light rising and bursting into sparks; a blue-and-red fiery tail moving north; "flying things" with coloured tails;
+    "flying cigars" in North Carolina; a meteor (pilots).
+explanation_families:
+  - id: meteor
+    label: Meteor or Delta Aquarid meteors (as quoted)
+  - id: no_matching_planes
+    label: No known planes with such exhaust flames (as quoted)
+  - id: unexplained_as_reported
+    label: Called unexplained in the AP article
+timeline:
+  - sources:
+      - ref: doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+        strength: verified_primary
+    records:
+      - rpt-1948-07-26-bristol-roanoke-pulaski-light
+    start: '1948-07-26'
+    what: About 9:45 p.m. EST a man at Bristol and people generally in the Roanoke-Pulaski area see a "mystery light" rise
+      in the southern sky and burst into sparks (AP).
+    when: 26 July 1948, about 9:45 p.m. EST
+  - sources:
+      - ref: doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+        strength: verified_primary
+    records:
+      - rpt-1948-07-26-lynchburg
+    start: '1948-07-26'
+    what: Lynchburg people describe an object with a fiery tail of blue and red fire moving northward (AP).
+    when: 26 July 1948 evening
+  - sources:
+      - ref: doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+        strength: verified_primary
+    records:
+      - rpt-1948-07-26-danville-flying-things
+    start: '1948-07-26'
+    what: Danville residents report "flying things" with varicoloured tails (AP).
+    when: 26 July 1948 evening
+  - sources:
+      - ref: doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+        strength: verified_primary
+    records:
+      - rpt-1948-07-26-north-carolina-flying-cigars
+    start: '1948-07-26'
+    what: '"Flying cigars" are reported in several parts of North Carolina at about 9:45 p.m. (AP).'
+    when: 26 July 1948, about 9:45 p.m.
+  - sources:
+      - ref: doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+        strength: verified_primary
+    records:
+      - ana-ap-1948-07-27-pilots-caa-meteor
+    start: '1948-07-26'
+    what: Two Eastern Airlines pilots and CAA radio operators at Lynchburg, Pulaski and Roanoke report a meteor falling with
+      a bright blue light (AP).
+    when: 26 July 1948
+  - sources:
+      - ref: doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+        strength: verified_primary
+    records:
+      - ana-ap-1948-07-27-air-force-caa-no-planes
+      - ana-coles-1948-07-27-delta-aquarid-flying-cigars
+    start: '1948-07-27'
+    what: The Associated Press round-up is printed in the Bristol Herald Courier, page 2, with the Air Force and CAA remarks
+      and the planetarium curator's Delta Aquarid comment.
+    when: 27 July 1948
+  - sources:
+      - ref: doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+        strength: verified_primary
+    start: '1948-07-28'
+    what: Date of the Delta Aquarid maximum, per the curator quoted in the article.
+    when: 28 July 1948
+conflicts:
+  - id: cf-vanc-one-or-many
+    record: rpt-1948-07-26-lynchburg
+    field: features
+    status: open
+    description: 'Whether the evening was one meteor or several different objects: the article reports a single meteor, calls
+      the varicoloured-tail "flying things" unexplained, and quotes two views that all or some of the objects were a meteor
+      or meteor-shower fragments.'
+    candidates:
+      - value: One meteor falling with a bright blue light (pilots and CAA operators)
+        refs:
+          - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+      - value: '"Flying things" with varicoloured tails, called unexplained in the article'
+        refs:
+          - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+      - value: All the objects might have been the meteor seen through dazzled eyes (Air Force sources and CAA)
+        refs:
+          - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+      - value: North Carolina "flying cigars" might be Delta Aquarid falling stars (Coles)
+        refs:
+          - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+open_questions:
+  - id: oq-vanc-other-press
+    question: Did other newspapers (Roanoke Times, Lynchburg News, Danville Bee, Charlotte Observer, News & Observer, 27-28
+      July 1948) print more detail or witness accounts? None has been read.
+  - id: oq-vanc-menzel
+    question: Does the "huge fireball" over North Carolina and Tennessee that Menzel (1963, as cited by Wikipedia on the Chiles-Whitted
+      case) places two days after 24 July refer to this evening? The book has not been read.
+  - id: oq-vanc-sky
+    question: What was the sky that night (Moon, meteor activity, any recorded fireball)? No fireball catalogue or almanac
+      was checked for 26 July 1948.
+  - id: oq-vanc-chamblee
+    question: Is the same-night Chamblee, Georgia report (about 8:45-9 p.m., Blue Book listing "Astro (Meteor)") connected?
+      No source ties them.
+    records:
+      - bluebook-1948-07-26-chamblee-georgia
+  - id: oq-vanc-word
+    question: Which word is missing from the sentence naming who thought all the objects might have been the meteor?
+  - id: oq-vanc-file
+    question: Is there a Blue Book or Project Sign file for Virginia or North Carolina on 26 July 1948? None was found.
+claims_ledger:
+  - claim: A meteor fell with a bright blue light.
+    refs:
+      - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+    status_as_written: Reported by two Eastern Airlines pilots and CAA radio operators (AP, "Meteor Probably").
+  - claim: The "flying things" with varicoloured tails are unexplained.
+    refs:
+      - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+    status_as_written: AP wording in the round-up; not a finding.
+  - claim: No planes in the area could give off such exhaust flames.
+    refs:
+      - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+    status_as_written: Air Force sources and the CAA, as quoted; the basis is not given.
+  - claim: The North Carolina "flying cigars" might be Delta Aquarid meteors.
+    refs:
+      - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
+    status_as_written: Robert Coles, Hayden Planetarium, as quoted; offered as a possibility.
+narrative_drift:
+  - topic: Printed versions
+    earliest: 'Only one printed version has been found: the AP round-up of 27 July 1948 (Bristol Herald Courier, p. 2).'
+    later: No later retelling has been read; Menzel (1963) may mention a fireball two days after 24 July, unread.
+    refs:
+      - doc-bristolheraldcourier-1948-07-27-dixie-version-flying-saucers-virginia
