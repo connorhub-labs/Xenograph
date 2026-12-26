@@ -20,8 +20,10 @@ summary: 'The New Zealand Defence Force''s files on unidentified flying objects,
   interdepartmental UFO committee, letters from civilian UFO groups and individual correspondents, civilian group magazines
   and press cuttings. Twelve volumes (more than 2,000 pages) were made public on 22 December 2010 and three more on 30
   March 2011; the National Library holds a 15-volume printed set. The copy used here is the Internet Archive item
-  NewZealandUFO: nine PDFs, 2,101 leaves, which hold the twelve volumes of 2010. Light reports are made from the page
-  images in batches of about 50 leaves (data/reports/nzdf/).'
+  NewZealandUFO: nine PDFs, 2,101 leaves, which hold the twelve volumes of 2010. Light reports (210 so far, from 1943
+  to 2001) are made from the page images in batches of about 50 leaves (data/reports/nzdf/); 86 analyses record what the
+  papers themselves said about them. Roughly 760 leaves have no record of being read, and the three 2011 volumes are
+  not online.'
 write_up: docs/collections/new-zealand-nzdf-ufo-files.md
 releases:
   - id: NZDF-2010-12
@@ -444,7 +446,13 @@ stats:
   withheld_notice_leaves_found_in_ocr: 22
   trial_leaves_read: 82
   trial_reports: 31
-  note: Leaves from the page-numbers file of each PDF (AIR 39/3/3 vol. 1 445, vol. 2 387, vol. 3 119, vol. 4 185; AIR 39/3/3A
+  light_reports: 210
+  analyses_for_reports: 86
+  reports_with_an_attributed_remark: 79
+  leaves_recorded_as_read: 1118
+  leaves_with_no_record_of_reading: 'about 760 of the 1,895 leaves of the eight volumes that hold sighting papers, almost all of AIR 39/3/3A vol. 1 (248 leaves) among them; AIR 1080/6/897 (206 leaves) is read in the Kaikoura event'
+  reports_by_year: '1943: 1; 1952: 26; 1953: 10; 1954: 29; 1955: 37; 1956: 7; 1957: 16; 1958: 1; 1959: 9; 1960: 4; 1961: 4; 1962: 2; 1963: 2; 1964: 1; 1965: 9; 1967: 1; 1968: 2; 1969: 1; 1970: 2; 1971: 2; 1972: 4; 1976: 1; 1978: 2; 1979: 4; 1980: 2; 1981: 4; 1982: 5; 1983: 3; 1994: 1; 1995: 1; 1997: 1; 1998: 3; 1999: 6; 2000: 4; 2001: 3'
+  note: Report and analysis counts from data/reports/nzdf and the ana-nzdf analyses after 13 reports filed twice were joined (a report with a conflicting date is counted under its first candidate year). Leaves from the page-numbers file of each PDF (AIR 39/3/3 vol. 1 445, vol. 2 387, vol. 3 119, vol. 4 185; AIR 39/3/3A
     248; AIR 244/10/1 225; AIR 1080/6/897 206; AIR 1630/2 vol. 1 133, vol. 2 153). Volumes from the National Library record
     and the press. The trial read AIR 39/3/3 vol. 1 leaves 410-445 and vol. 2 leaves 151-196, read on the page images. Withheld notices counted by searching the OCR text for "withheld"; a few hits may be false.
 timeline:
@@ -638,6 +646,13 @@ open_questions:
       New Zealand items hold them?
     next_sources:
       - doc-ufocusnz-2018-relinquishing-responsibility
+  - id: oq-nzdf-files-unread-leaves
+    question: Which sighting papers are in the leaves that no reading batch recorded as read (about 760 leaves, among them
+      nearly all of AIR 39/3/3A volume 1, AIR 39/3/3 volume 2 leaves 111-150 and 297-337, and AIR 244/10/1 leaves 17-62)?
+    next_sources:
+      - doc-nzdf-2010-air-39-3-3a-vol1
+      - doc-nzdf-2010-air-39-3-3-vol2
+      - doc-nzdf-2010-air-244-10-1-vol1
   - id: oq-nzdf-files-committee-origin
     question: When was the UFO committee set up, and where are its minutes before 1970?
     next_sources:
