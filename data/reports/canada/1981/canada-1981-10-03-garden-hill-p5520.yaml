@@ -2,22 +2,42 @@ id: canada-1981-10-03-garden-hill-p5520
 record_type: report
 source: canada
 source_ref:
-  document: doc-lac-foia-part-19
+  document: doc-garden-hill-1981-rcmp-report-81-2175
   pages: running p. 5520-5528 (Part 19, PDF p. 120-128)
   note: 'Light record: one row read from the page images; the OCR text was used as a guide only.'
 category: aerial
 observed:
   start:
-    as_written: '81-10-03 (telex: approx 2345 hrs; report and statements: 20:45, about 8:45 P.M., around 8:30 P.M.); time
-      about 2045 (report); times differ'
-    value: '1981-10-03'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-25
-    ref: doc-lac-foia-part-19
-    pages: running p. 5520-5528 (Part 19, PDF p. 120-128)
-    verification: verified
+    as_written: 'telex: approx 2345 hrs 81-10-03; report: 20:45 hrs; Witness A: about 8:45 P.M.; Witness B: around 8:30 P.M.'
+    status: conflicting
+    precision: approx_quarter_hour
+    origin: source_text
+    ref: doc-garden-hill-1981-rcmp-report-81-2175
+    candidates:
+    - value: 1981-10-03T23:45
+      as_written: approx 2345 hrs
+      origin: source_text
+      ref: doc-garden-hill-1981-rcmp-telex-nwh81-113
+      pages: running p. 5520
+      verification: verified
+    - value: 1981-10-03T20:45
+      as_written: 20:45 hrs
+      origin: source_text
+      ref: doc-garden-hill-1981-rcmp-report-81-2175
+      pages: running p. 5521
+      verification: verified
+    - value: 1981-10-03T20:45
+      as_written: about 8:45 P.M.
+      origin: source_text
+      ref: doc-garden-hill-1981-statement-a
+      pages: running p. 5523
+      verification: verified
+    - value: 1981-10-03T20:30
+      as_written: around 8:30 P.M.
+      origin: source_text
+      ref: doc-garden-hill-1981-statement-b
+      pages: running p. 5526
+      verification: verified
 location:
   as_written: Garden Hill, a bay on Island Lake about 7 miles north of the community, MB
   status: known
@@ -74,4 +94,10 @@ details:
   origin: extracted
   ref: doc-lac-foia-part-19
   pages: running p. 5520-5528 (Part 19, PDF p. 120-128)
+  verification: verified
+- text: 'Papers on the case: telex NWH81-113 (p. 5520), RCMP report 81-2175 of 10 Nov 1981 (pp. 5521-5522), statement of Witness
+    A (pp. 5523-5525) and of Witness B (pp. 5526-5528). The event record lists the eleven points on which they differ.'
+  origin: extracted
+  ref: doc-garden-hill-1981-rcmp-report-81-2175
+  pages: running pp. 5520-5528
   verification: verified
