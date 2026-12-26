@@ -24,7 +24,7 @@ Mellon's Substack of 21 May 2024, which the archive has read, lists "2019 | Guam
 
 ## 3. Mellon 2026
 
-At the Disclosure Forum of 25 June 2026, an opening statement lists "U.S. military facilities in Guam" among bases and ships with a repeated disruptive pattern; no year, and the speaker was not confirmed (`doc-disclosurefoundation-2026-06-25-livestream`).
+At the Disclosure Forum of 25 June 2026, an opening statement lists "U.S. military facilities in Guam" among bases and naval sites with a repeated disruptive pattern; no year, and the speaker was not confirmed (`doc-disclosurefoundation-2026-06-25-livestream`).
 
 On 30 June 2026, after saying the Air Force and Navy cannot defend the airspace around their bases, Mellon said "Guam in 2018": small, brightly lit objects went to the part of the base holding the theater high-altitude air defense system and shone lights down on consecutive nights, with no ability to track them (`rpt-2026-06-30-mellon-guam-2018-recollection`). That wording ties the remark to the same THAAD site as the 2019 reports. The text is machine-transcribed; the archive does not know whether 2018 is a slip, a different episode or a different count (`oq-guam-same-event`, `oq-guam-wording`). The analysis record notes the year and "consecutive nights" differ from his 2024 text and The War Zone (`ana-mellon-2026-06-30-guam-2018-recollection`, bearing: complicates).
 
