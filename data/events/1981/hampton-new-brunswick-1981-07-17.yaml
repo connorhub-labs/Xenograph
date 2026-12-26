@@ -1,0 +1,212 @@
+id: evt-hampton-nb-1981-07-17
+record_type: event
+event_kind: encounter
+title: Hampton, New Brunswick, 17 July 1981
+category: uap
+region: Kings County, New Brunswick, Canada
+period:
+  start: '1981-07-17'
+  end: '1981-07-17'
+description: At about 0827 on Friday 17 July 1981 a couple driving west on Highway 1 toward Saint John, with their young daughter,
+  saw a round white object low on the horizon near Hampton, New Brunswick. The RCMP Hampton Detachment telexed the National
+  Research Council on 19 July and took separate statements from the two adults on 27 July. The detachment report says air
+  traffic control had nothing unusual on radar and no plane in the area, and ends "The sighting remains unexplained". The
+  archive holds only these four papers; no press, UFO-research or sceptic account has been found.
+write_up: docs/events/hampton-new-brunswick-1981-07-17.md
+case_types:
+  - lights
+duration:
+  as_written: about 60 sec (telex, report); about 20 sec from first sighting to vanishing behind a tree (husband's statement)
+  source: doc-hampton-1981-rcmp-telex-nrc-n8161
+  note: The papers differ; see cf-hampton-1981-duration.
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A driver and his wife, who gave separate statements; their 5-year-old daughter was also in the car.
+    source: doc-hampton-1981-rcmp-detachment-report
+objects_summary:
+  text: One round, flat, white object, likened to a ping-pong or table-tennis ball, low in the sky; it vanished over the horizon
+    (telex) or behind trees (statements). No other lights.
+  source: doc-hampton-1981-rcmp-telex-nrc-n8161
+members:
+  reports:
+    - canada-1981-07-17-hampton-p5443
+  analyses:
+    - ana-hampton-1981-rcmp-detachment-unexplained
+    - ana-hampton-1981-witness-husband-considered-identifications
+  documents:
+    - doc-lac-foia-part-19
+    - doc-hampton-1981-rcmp-telex-nrc-n8161
+    - doc-hampton-1981-rcmp-detachment-report
+    - doc-hampton-1981-statement-husband
+    - doc-hampton-1981-statement-wife
+  people:
+    - witness:hampton-1981-husband
+    - witness:hampton-1981-wife
+    - person:pettipas-rcmp-hampton-1981
+timeline:
+  - when: 17 July 1981, about 08:26-08:30 (Atlantic; the papers say "Atlantic Std")
+    start: 1981-07-17T08:27
+    what: The couple, driving west on Highway 1 about 2 km from Hampton, see a round white object; the husband says about
+      8:26, the wife about 8:30, the telex and report about 0827. The husband then complains to the RCMP the same day.
+    records:
+      - canada-1981-07-17-hampton-p5443
+    sources:
+      - ref: doc-hampton-1981-rcmp-telex-nrc-n8161
+        strength: verified_primary
+      - ref: doc-hampton-1981-rcmp-detachment-report
+        strength: verified_primary
+      - ref: doc-hampton-1981-statement-husband
+        strength: verified_primary
+      - ref: doc-hampton-1981-statement-wife
+        strength: verified_primary
+  - when: 18 July 1981
+    start: '1981-07-18'
+    what: The detachment report records the complaint received on 17 July and the description, and the report is forwarded
+      to NRC under the RCMP operational manual.
+    sources:
+      - ref: doc-hampton-1981-rcmp-detachment-report
+        strength: verified_primary
+  - when: 19 July 1981
+    start: '1981-07-19'
+    what: Cst Pettipas's urgent telex goes to NRC, Ottawa (NRC file N81/61).
+    sources:
+      - ref: doc-hampton-1981-rcmp-telex-nrc-n8161
+        strength: verified_primary
+  - when: 27 July 1981, 10:23
+    start: 1981-07-27T10:23
+    what: Cst Pettipas takes separate statements from the husband and the wife, and the report records the air traffic control
+      reply and the line "remains unexplained".
+    records:
+      - ana-hampton-1981-rcmp-detachment-unexplained
+      - ana-hampton-1981-witness-husband-considered-identifications
+    sources:
+      - ref: doc-hampton-1981-rcmp-detachment-report
+        strength: verified_primary
+      - ref: doc-hampton-1981-statement-husband
+        strength: verified_primary
+      - ref: doc-hampton-1981-statement-wife
+        strength: verified_primary
+conflicts:
+  - id: cf-hampton-1981-time
+    record: canada-1981-07-17-hampton-p5443
+    field: observed.start
+    description: 'Time of the sighting: about 0827 in the telex and report, about 8:26 in the husband''s statement, about
+      8:30 in the wife''s.'
+    status: open
+    candidates:
+      - value: about 0827
+        refs:
+          - doc-hampton-1981-rcmp-telex-nrc-n8161
+          - doc-hampton-1981-rcmp-detachment-report
+      - value: about 8:26
+        refs:
+          - doc-hampton-1981-statement-husband
+      - value: approximately 8:30
+        refs:
+          - doc-hampton-1981-statement-wife
+    related_analyses:
+      - ana-hampton-1981-rcmp-detachment-unexplained
+    next_step: '"Lean: a spread of a few minutes, all from memory or from the first telex. Next: a press item or a later account,
+      if one is found."'
+  - id: cf-hampton-1981-duration
+    record: canada-1981-07-17-hampton-p5443
+    field: observed.duration
+    description: 'How long the object was in view: about 60 seconds in the telex and report, about 20 seconds from first sighting
+      to vanishing behind a tree in the husband''s statement; the wife gives none.'
+    status: open
+    candidates:
+      - value: about 60 sec
+        refs:
+          - doc-hampton-1981-rcmp-telex-nrc-n8161
+          - doc-hampton-1981-rcmp-detachment-report
+      - value: about 20 sec
+        refs:
+          - doc-hampton-1981-statement-husband
+    related_analyses:
+      - ana-hampton-1981-rcmp-detachment-unexplained
+      - ana-hampton-1981-witness-husband-considered-identifications
+    next_step: '"Lean: the 20 seconds may cover first sighting to the tree only. Next: none in the file."'
+  - id: cf-hampton-1981-disappearance
+    record: canada-1981-07-17-hampton-p5443
+    field: observed.ending
+    description: 'How it left view: "over the horizon" in the telex and report, behind a large tree (husband) or trees (wife)
+      in the statements.'
+    status: open
+    candidates:
+      - value: disappeared over the horizon
+        refs:
+          - doc-hampton-1981-rcmp-telex-nrc-n8161
+          - doc-hampton-1981-rcmp-detachment-report
+      - value: behind a large tree
+        refs:
+          - doc-hampton-1981-statement-husband
+      - value: lost sight behind trees
+        refs:
+          - doc-hampton-1981-statement-wife
+    related_analyses:
+      - ana-hampton-1981-rcmp-detachment-unexplained
+    next_step: '"Lean: both may describe the same low sight line. Next: none in the file."'
+open_questions:
+  - id: oq-hampton-1981-nrc
+    question: Did NRC reply or assess file N81/61? No NRC paper is in the four pages read.
+    records:
+      - canada-1981-07-17-hampton-p5443
+  - id: oq-hampton-1981-motorists
+    question: Did other motorists react to the object? Only the telex says so; the statements and report do not mention them.
+    records:
+      - canada-1981-07-17-hampton-p5443
+  - id: oq-hampton-1981-speed
+    question: How fast did it move? The telex and report say a steady rate, the husband compares it to a jet plane coming
+      into Saint John airport, the wife says quite slowly.
+    records:
+      - canada-1981-07-17-hampton-p5443
+  - id: oq-hampton-1981-timezone
+    question: Do the papers' "Atlantic Std" mean standard or daylight time? Not resolved.
+  - id: oq-hampton-1981-press
+    question: Did the New Brunswick press cover it? No newspaper, UFO-group or sceptic account has been found; a NICAP 1981
+      chronology checked has no entry.
+claims_ledger:
+  - claim: The couple saw a round white object that disappeared from view.
+    status_as_written: Reported by the husband and wife in separate statements and in the telex.
+    independent_sources: Two statements by the two adults; the telex and report are the constable's.
+    refs:
+      - doc-hampton-1981-rcmp-telex-nrc-n8161
+      - doc-hampton-1981-statement-husband
+      - doc-hampton-1981-statement-wife
+  - claim: Air traffic control had nothing unusual on radar and no plane was in the area.
+    status_as_written: Stated in the detachment report after a call to the district air traffic control office; no ATC document
+      is in the file.
+    independent_sources: The detachment report only.
+    refs:
+      - doc-hampton-1981-rcmp-detachment-report
+  - claim: The sighting remains unexplained.
+    status_as_written: The detachment report's closing line.
+    independent_sources: The detachment report only.
+    refs:
+      - doc-hampton-1981-rcmp-detachment-report
+narrative_drift:
+  - topic: Time
+    earliest: About 0827 (telex, 19 July 1981).
+    later: About 8:26 (husband) and approximately 8:30 (wife), 27 July 1981.
+    refs:
+      - doc-hampton-1981-rcmp-telex-nrc-n8161
+      - doc-hampton-1981-statement-husband
+      - doc-hampton-1981-statement-wife
+  - topic: Duration and ending
+    earliest: About 60 seconds, then disappeared over the horizon (telex).
+    later: About 20 seconds, vanished behind a large tree (husband); lost behind trees (wife).
+    refs:
+      - doc-hampton-1981-rcmp-telex-nrc-n8161
+      - doc-hampton-1981-statement-husband
+      - doc-hampton-1981-statement-wife
+  - topic: Motion
+    earliest: Steady rate across the horizon (telex).
+    later: Like a jet plane coming into Saint John airport (husband); quite slowly (wife).
+    refs:
+      - doc-hampton-1981-rcmp-telex-nrc-n8161
+      - doc-hampton-1981-statement-husband
+      - doc-hampton-1981-statement-wife
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude), Canada files reading
