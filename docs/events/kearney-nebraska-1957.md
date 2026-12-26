@@ -11,15 +11,15 @@ On Tuesday 5 November 1957, at about 2 p.m., a California grain buyer, Reinhold 
 <!-- xenograph:counts evt-kearney-nebraska-1957-11-05 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 2 | 1 Project Blue Book, 1 from other documents |
-| Documents | 22 | 7 verified, 5 verified_ocr, 5 known_unlocated, 3 sought, 1 secondary_only, 1 located |
-| People | 17 | 16 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
-| Analyses | 8 | 8 different authors |
+| Reports | 4 | 1 Project Blue Book, 3 from other documents |
+| Documents | 33 | 9 verified_ocr, 8 verified, 7 known_unlocated, 4 located, 3 sought, 2 secondary_only |
+| People | 19 | 18 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
+| Analyses | 12 | 10 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 9 | 9 open |
-| Open questions | 7 |  |
-| Timeline entries | 15 |  |
+| Conflicts | 16 | 16 open |
+| Open questions | 14 |  |
+| Timeline entries | 29 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

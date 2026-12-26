@@ -11,15 +11,15 @@ On 4 November 1957 the Air Force's 1006th Air Intelligence Service Squadron (100
 <!-- xenograph:counts evt-new-mexico-1957-11-04 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 5 | 3 Project Blue Book, 2 from other documents |
-| Documents | 22 | 7 known_unlocated, 6 verified, 3 verified_ocr, 3 located, 3 secondary_only |
-| People | 13 | 9 named (public role or publicly tied to the case), 0 groups, 4 pseudonymous individuals |
-| Analyses | 6 | 3 different authors |
+| Reports | 6 | 3 Project Blue Book, 3 from other documents |
+| Documents | 33 | 10 verified, 9 known_unlocated, 6 secondary_only, 5 verified_ocr, 3 located |
+| People | 16 | 11 named (public role or publicly tied to the case), 1 groups, 4 pseudonymous individuals |
+| Analyses | 9 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 10 | 10 open |
-| Open questions | 8 |  |
-| Timeline entries | 10 |  |
+| Conflicts | 16 | 16 open |
+| Open questions | 14 |  |
+| Timeline entries | 21 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

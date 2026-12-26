@@ -6,20 +6,22 @@ A witness described as a registered nurse and film witness told the photographer
 
 **Source mix:** official 0; press 0 found; UFO-research and proponent: one (Kitei's book, second-hand from the witness); skeptic 0; academic 0. This is a single-source account, and every side other than Kitei's is missing, not answered. The book was read once from screenshots and not rechecked against the page.
 
-> **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/2008/phoenix-nurse-boomerang-lights-undated.yaml`, `evt-phoenix-nurse-boomerang-lights-undated`). Where the two disagree, the records win. The event keeps its stub ID and its `referenced_by` link to `doc-kitei-2010-phoenix-lights-revised`.
+> **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/2008/phoenix-nurse-boomerang-lights-undated.yaml`, `evt-phoenix-nurse-boomerang-lights-undated`). Where the two disagree, the records win. The event keeps the ID it had as a stub and its `referenced_by` link to `doc-kitei-2010-phoenix-lights-revised`.
 
 <!-- xenograph:counts evt-phoenix-nurse-boomerang-lights-undated -->
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 2 | 1 verified, 1 located |
-| People | 2 | 1 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individual |
-| Analyses | 0 |  |
+| People | 2 | 1 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
+| Analyses | 0 | 0 different authors |
+| Links | 0 |  |
+| Context facts | 0 |  |
 | Conflicts | 0 |  |
 | Open questions | 4 |  |
 | Timeline entries | 1 |  |
 
-_Counts written by hand because the event is still a stub; `python build/tidy.py` leaves stub blocks alone._
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## 1. Scope
