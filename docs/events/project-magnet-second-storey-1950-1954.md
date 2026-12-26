@@ -6,7 +6,7 @@ This record (`evt-project-magnet-second-storey-1950-1954`) is a proceeding of ty
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 29 | 0 Project Blue Book, 29 from other documents |
-| Documents | 41 | 38 verified, 2 located, 1 verified_ocr |
+| Documents | 41 | 39 verified, 1 located, 1 verified_ocr |
 | People | 6 | 6 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 11 | 10 different authors |
 | Links | 0 |  |
