@@ -7,7 +7,7 @@ This is a collection (`col-argentina-ciae-cefae-cases`): the eleven annual "Info
 |---|---|---|
 | Releases | 11 | 11 files in the publisher's counts |
 | Documents | 21 | 18 verified, 2 located, 1 secondary_only |
-| Events | 3 | 2 stubs, 1 compiled |
+| Events | 3 | 1 stubs, 2 compiled |
 | Analyses | 46 | 6 different authors |
 | Reports | 42 |  |
 | People | 1 |  |
