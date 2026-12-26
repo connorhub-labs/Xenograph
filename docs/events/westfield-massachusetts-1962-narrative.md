@@ -42,12 +42,14 @@ The case appears in a 2015 list of Blue Book unknowns compiled by Patrick Gross 
 |---|---|---|
 | Witnesses and shape | File, 1962: four interviewed, seven in the car; round, slightly oval, bright red | Day-by-day list (date not read): seven teenagers, red diamond-shaped object, sparks |
 | What happened to the object | Teletype, 1962: descended slowly behind trees | Student questionnaire, Oct 1962: fell, then reappeared near where it began |
+| Month | March listing: 26 March 1962, index line only | File and May listing: 26 May 1962 (`cf-westfield-month`) |
 | Explanation | Record card, 1962: hot-air balloon suggested, listed unidentified | Teletype, 1962: no logical explanation offered; 2015 unknowns list repeats the unidentified listing |
 
 Where the case first appeared in print outside Air Force papers is unknown.
 
 ## Still open
 
+- The March line: the case listing dates a Westfield, Massachusetts entry 26 March 1962, index line only. The only 1962 Westfield file found is dated 26 May. Whether the March line is a misdated or second line of this case is not established (`cf-westfield-month`, `oq-westfield-march-line`).
 - Dates of the teletype and the interview; the local television documentary and whether the witnesses saw it.
 - The full text of the four questionnaires.
 - Moon and planet positions toward the south-south-west at 0345Z, not computed (`oq-westfield-sky`).
