@@ -1,0 +1,44 @@
+id: ctx-launches-1972-11-02-rigel-05-chamical
+record_type: context
+layer: launches
+about:
+  - evt-campo-de-mayo-1972-11-02
+  - ciae-1972-11-02-campo-de-mayo-gendarmeria
+site:
+  name: Chamical air base, La Rioja province, Argentina (launch site)
+  note: Launch site only; no ground track, visibility or geometry toward Campo de Mayo was computed.
+time_window:
+  start: 1972-11-02T23:28Z
+  end: 1972-11-02T23:30Z
+  timezone: UTC
+fact: The Air Force office's reports say a Rigel 05 experimental rocket was launched from Chamical on 2 November
+  1972 at 23:28 GMT (20:28 local), to release a barium cloud for ionospheric study about two minutes after liftoff
+  at an injection altitude of 170 km (2018 report); the 2017 report gives an apogee of 240 km and a sketch with
+  the cloud reaching about 300 km. The technical report EANI 1/72 is said to plan the release for 20:25 and a signatory
+  said by telephone it may have been 20:28. Heading 080 degrees. These figures come from the office's reports; the
+  EANI report was not seen.
+values:
+  launch_time_utc: '23:28'
+  launch_time_local: '20:28'
+  planned_time_local_per_eani: '20:25'
+  injection_altitude_km_2018_report: 170
+  apogee_km_2017_report: 240
+  cloud_height_km_sketch: 300
+method: Transcription from the Air Force office reports; nothing computed.
+inputs:
+  - doc-ciae-informe-2017
+  - doc-ciae-informe-2018
+  - doc-ciae-informe-2025
+data_source:
+  - name: CEFAe/CIAE case studies on Campo de Mayo
+    ref: doc-ciae-informe-2018
+limitations: States what the office's reports say about the launch; it does not say what the crew saw. Primary technical
+  report not seen; figures differ between the reports (see event conflicts).
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Campo de Mayo 1972 expansion
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-26'
+  note: Transcribed by hand from the text layer of the reports.
