@@ -1,26 +1,168 @@
 id: evt-yellow-sea-2025
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Yellow Sea, 2025 (unresolved UAP report)
+record_status: in_progress
+title: Yellow Sea, 2025 (unresolved UAP report, infrared clip PR104)
 category: uap
+region: Yellow Sea
+description: An 18-second infrared clip (15 seconds in the DVIDS metadata) from a U.S. military platform in the Yellow Sea in 2025, submitted by Indo-Pacific Command to AARO. The catalog says the sensor pans to track an area of contrast resembling a six-pointed star, keeping it generally centered. Released on 10 July 2026 in the fourth PURSUE release as DOW-UAP-PR104; the day and month on the page (1 January) look like a placeholder. Fox News reported it the same day as a star-shaped object. Forum posters on Metabunk attribute the shape to a diffraction artefact, with one disputing how well the spikes align and one noting the heat source itself is unidentified. No AARO assessment of this file was found. The sources are one official page, one press article and one forum thread, and the video was not viewed by the archive.
 period:
-  start:
-    as_written: '2025'
-    value: '2025'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr104
-description: 'An unresolved UAP report; the catalog says: "The United States Indo-Pacific Command submitted a report
-  of an unidentified anomalous phenomenon to the All-domain Anomaly Resolution Office (AARO) consisting of 18 seconds
-  of video footage from an infrared sensor aboard a U.S. military platform in 2025." Place: Yellow Sea. Covered
-  by 1 file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog
-  has been checked.'
+  start: '2025'
+  end: '2025'
+write_up: docs/events/yellow-sea-2025.md
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr104
-members: {}
+case_types:
+  - photo_film
+  - government_release
+duration:
+  as_written: 18 seconds of video footage
+  approx_minutes: 0.3
+  source: rpt-2025-yellow-sea-infrared-six-pointed-contrast
+  note: Length of the clip, not of the observation; DVIDS metadata says 00:00:15 and a forum poster measured 15.67 s (cf-ys-duration).
+witnesses_summary:
+  - role: military
+    note: Operators of a military platform; the number is not stated.
+    source: rpt-2025-yellow-sea-infrared-six-pointed-contrast
+objects_summary:
+  text: An area of contrast resembling a six-pointed star in an infrared sensor view, which the sensor pans to keep generally centered.
+  source: rpt-2025-yellow-sea-infrared-six-pointed-contrast
+explanation_families:
+  - id: optical_artefact
+    label: Camera or diffraction artefact
+members:
+  reports:
+    - rpt-2025-yellow-sea-infrared-six-pointed-contrast
+  documents:
+    - doc-pursue-dow-uap-pr104
+    - doc-foxnews-2026-07-10-pursue-star-shaped
+    - doc-foxnews-2026-07-10-video-star-shaped-uap-yellow-sea
+    - doc-metabunk-2026-07-uap-release-4
+    - doc-newsbytes-2026-07-fourth-pursue-release
+  analyses:
+    - ana-metabunk-2026-07-10-diffraction-artefact
+    - ana-metabunk-2026-07-14-exclusionzon-strut-simulation
+    - ana-metabunk-2026-07-14-fatphil-alignment-disputed
+timeline:
+  - when: "2025"
+    start: "2025"
+    what: "A U.S. military platform records the infrared clip in the Yellow Sea; only the year is given, and the date taken shown on DVIDS (1 January) looks like a placeholder."
+    records:
+      - rpt-2025-yellow-sea-infrared-six-pointed-contrast
+    sources:
+      - ref: doc-pursue-dow-uap-pr104
+        strength: verified_primary
+  - when: "2025 (date not stated)"
+    start: "2025"
+    what: "Indo-Pacific Command submits the report to AARO; the submission date is not given."
+    records:
+      - rpt-2025-yellow-sea-infrared-six-pointed-contrast
+    sources:
+      - ref: doc-pursue-dow-uap-pr104
+        strength: verified_primary
+  - when: "10 July 2026"
+    start: "2026-07-10"
+    what: "The clip is posted on DVIDS as DOW-UAP-PR104 in the fourth PURSUE release; Fox News reports it at 3:12 pm EDT; the Metabunk thread on the release opens, with the first posts proposing a camera artefact."
+    records:
+      - doc-pursue-dow-uap-pr104
+      - doc-foxnews-2026-07-10-pursue-star-shaped
+      - doc-metabunk-2026-07-uap-release-4
+      - ana-metabunk-2026-07-10-diffraction-artefact
+    sources:
+      - ref: doc-pursue-dow-uap-pr104
+        strength: verified_primary
+      - ref: doc-foxnews-2026-07-10-pursue-star-shaped
+        strength: located
+      - ref: doc-metabunk-2026-07-uap-release-4
+        strength: located
+  - when: "14 July 2026"
+    start: "2026-07-14"
+    what: "A Metabunk poster posts stacked-frame tests, a three-strut simulation and a measured clip length of 15.67 s; another poster agrees on diffraction but disputes the alignment."
+    records:
+      - ana-metabunk-2026-07-14-exclusionzon-strut-simulation
+      - ana-metabunk-2026-07-14-fatphil-alignment-disputed
+    sources:
+      - ref: doc-metabunk-2026-07-uap-release-4
+        strength: located
+conflicts:
+  - id: cf-ys-duration
+    record: rpt-2025-yellow-sea-infrared-six-pointed-contrast
+    field: observed.duration
+    description: How long the clip is.
+    status: open
+    candidates:
+      - value: 18 seconds (catalog text)
+        refs:
+          - doc-pursue-dow-uap-pr104
+      - value: 00:00:15 (DVIDS metadata length; the timed description ends at 00:15)
+        refs:
+          - doc-pursue-dow-uap-pr104
+      - value: 15.67 s (a forum poster's measurement of the posted file)
+        refs:
+          - doc-metabunk-2026-07-uap-release-4
+    related_analyses:
+      - ana-metabunk-2026-07-14-exclusionzon-strut-simulation
+    next_step: 'Lean: none; the clip may have been trimmed before posting. Next: view the posted file and the release page.'
+  - id: cf-ys-date
+    record: rpt-2025-yellow-sea-infrared-six-pointed-contrast
+    field: observed.start
+    description: When the clip was recorded.
+    status: open
+    candidates:
+      - value: in 2025 (catalog title and text)
+        refs:
+          - doc-pursue-dow-uap-pr104
+      - value: date taken 1 January 2025 (DVIDS field; matches the VIRIN prefix and looks like a placeholder)
+        refs:
+          - doc-pursue-dow-uap-pr104
+    next_step: 'Lean: none; only the year is recorded as the date. Next: the release page or a fuller AARO record.'
+open_questions:
+  - id: oq-ys-viewed
+    question: What does the posted video show? The archive has a downloaded copy but has not viewed it; every description here comes from catalog text and commentary.
+    records:
+      - doc-pursue-dow-uap-pr104
+  - id: oq-ys-redaction
+    question: Was the file redacted? The catalog Redaction column says yes; the DVIDS page lists no redaction notes.
+    records:
+      - doc-pursue-dow-uap-pr104
+  - id: oq-ys-platform
+    question: What platform, sensor, month and position produced the clip? None is stated.
+    records:
+      - doc-pursue-dow-uap-pr104
+  - id: oq-ys-assessment
+    question: Has AARO assessed this file? No file-specific assessment was found; the catalog disclaimer says the description is not an analytical judgment.
+    records:
+      - doc-pursue-dow-uap-pr104
+  - id: oq-ys-source
+    question: What is the heat source in the clip? The forum posters discuss the shape; one says the source itself remains unidentified.
+    records:
+      - ana-metabunk-2026-07-14-exclusionzon-strut-simulation
+claims_ledger:
+  - claim: The clip shows a star-shaped object.
+    status_as_written: Fox News's wording of 10 July 2026; the official text says only an area of contrast resembling a six-pointed star, and states that the description is not a judgment.
+    refs:
+      - doc-foxnews-2026-07-10-pursue-star-shaped
+      - doc-pursue-dow-uap-pr104
+  - claim: The six-pointed shape is a camera or diffraction artefact.
+    status_as_written: Forum opinions on Metabunk, 10-14 July 2026; one poster disputes the alignment of the spikes in the simulation, and one says the heat source is unidentified. Not an official finding.
+    refs:
+      - doc-metabunk-2026-07-uap-release-4
+narrative_drift:
+  - topic: What the clip shows
+    earliest: an area of contrast resembling a six-pointed star (official catalog, 10 Jul 2026)
+    later: a star-shaped object (Fox News, 10 Jul 2026); a six-pointed camera artefact (Metabunk, 10 Jul 2026)
+    refs:
+      - doc-pursue-dow-uap-pr104
+      - doc-foxnews-2026-07-10-pursue-star-shaped
+      - doc-metabunk-2026-07-uap-release-4
+  - topic: Length of the clip
+    earliest: 18 seconds (catalog text)
+    later: 00:00:15 (DVIDS metadata); 15.67 s (forum measurement, 14 Jul 2026)
+    refs:
+      - doc-pursue-dow-uap-pr104
+      - doc-metabunk-2026-07-uap-release-4
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+  updated: '2026-12-15'
