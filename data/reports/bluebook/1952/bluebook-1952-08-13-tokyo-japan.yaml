@@ -5,64 +5,181 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 66, August 1952 list, entry 15
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 75
-    item: file 1889
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
-      two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-14
-    item: file 1889
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
-      from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1889 Tokyo, Japan
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 75
+      item: file 1889
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number counted from
+        two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-14
+      item: file 1889
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number counted
+        from two numbered cases in the Gross list (the NARA margin was read differently or not at all; check the page).
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 1889 Tokyo, Japan
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      pages: PDF p. 6
+      note: 'The only paper found for this entry: a teletype from Iwakuni Air Base, not from Tokyo.'
+      verification: verified
+  note: Blue Book case listing entry (index) plus one teletype found behind another case in the National Archives case-file
+    series. No record card or evaluation page was found.
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for August 1952)
-    value: '1952-08-13'
+    as_written: 13 (listing); 102145I (teletype, hand-circled)
+    status: conflicting
+    origin: source_text
     precision: day
+    candidates:
+      - value: '1952-08-13'
+        as_written: 13 (under the heading for August 1952)
+        precision: day
+        origin: source_text
+        ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 66, August 1952 list, entry 15
+        verification: verified_ocr
+        note: Case listing; NICAP also gives 13 August. The teletype was received on 13 August, so this may be the message
+          date.
+      - value: 1952-08-10T21:45+09:00
+        as_written: 102145I
+        precision: minute
+        origin: source_text
+        ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+        pages: PDF p. 6
+        verification: verified
+        note: 'Item 2 of the teletype: day 10, 21:45, zone I (UTC+9); the digits are circled by hand.'
+    note: The listing date and the teletype date differ; nothing is picked.
+  duration:
+    as_written: stationary for 2 or 3 minutes
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 66, August 1952 list, entry 15
-    verification: verified_ocr
+    origin: source_text
+    ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    pages: PDF p. 6
+    verification: verified
 location:
-  as_written: Tokyo, Japan
-  status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 66, August 1952 list, entry 15).
+  as_written: Tokyo, Japan (listing); near Iwakuni, map grid YC3639 (teletype)
+  status: conflicting
+  origin: source_text
+  candidates:
+    - value: Tokyo, Japan
+      as_written: Tokyo, Japan
+      origin: source_text
+      ref: doc-usaf-bb-case-listing-1947-1958
+      pages: PDF p. 66, August 1952 list, entry 15
+      verification: verified_ocr
+      note: Also NICAP.
+    - value: Near Iwakuni Air Base, Honshu, Japan (grid YC3639)
+      as_written: YC3639
+      origin: source_text
+      ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      pages: PDF p. 6
+      verification: verified
+      note: The teletype originates at Iwakuni; FEAF Tokyo is only an information addressee.
+  note: The observing aircraft is placed at grid YC3639 by the teletype; the listing says Tokyo.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    pages: PDF p. 6
+    verification: verified
+    note: One observer; a flare aircraft (call sign Fat Face 1, VP-9) is said to have confirmed the sighting.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 13 August 1952 at Tokyo, Japan, Blue Book file 1889.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - pilot
+summary: The listing dates this entry 13 August 1952 at Tokyo; the one teletype found says the light was seen near Iwakuni
+  Air Base at 21:45 local on the 10th, and was reported on the 13th. A Marine Corps pilot saw an orange light that orbited
+  at about 8,000 ft, spiralled down to below 1,500 ft, stopped and stayed stationary two or three minutes, then went out.
+  A flare aircraft is said to have confirmed it, and an interception attempt had negative results. The Air Force listing rates
+  it unidentified; the card is marked missing.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The listing names a private observer; the name is left out. The pilot named in the teletype is an official in role
+    and has his own record.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  updated: '2026-12-26'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 66, August 1952 list, entry 15
-  verification: verified_ocr
-- text: The listing marks this entry 'CARDS MISSING'.
-  as_written: CARDS MISSING
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 66, August 1952 list, entry 15
-  verification: verified_ocr
+  - text: 'Observer column: a named private observer.'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 66, August 1952 list, entry 15
+    verification: verified_ocr
+  - text: The listing marks this entry 'CARDS MISSING'.
+    as_written: CARDS MISSING
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
+    pages: PDF p. 66, August 1952 list, entry 15
+    verification: verified_ocr
+  - text: 'Observer: a Marine Corps major of VMF(N)-513, ten years of flying and one month in the theater; the teletype adds
+      that he "seems stable, calm, and rational".'
+    origin: source_text
+    ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    pages: PDF p. 6
+    verification: verified
+  - text: 'Weather: ceiling unlimited, visibility 10 to 15 miles in haze. Item 7 of the teletype says no activity or conditions
+      that might explain the sighting were known; item 8, no physical evidence.'
+    origin: source_text
+    ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    pages: PDF p. 6
+    verification: verified
+  - text: Speed about 200 knots, by the teletype; NICAP gives 230 mph (the same figure converted).
+    origin: source_text
+    ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    pages: PDF p. 6
+    verification: verified
+  - text: The teletype says no aerodynamic features, trailing exhaust, drive system or sound were noted.
+    origin: source_text
+    ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    pages: PDF p. 6
+    verification: verified
+features:
+  object_count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    pages: PDF p. 6
+    verification: verified
+  light:
+    - color: orange
+      as_written: orange light
+      origin: source_text
+      ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      pages: PDF p. 6
+      verification: verified
+  motion:
+    - term: descending
+      as_written: spiralled down to below 1,500 ft
+      origin: source_text
+      ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      pages: PDF p. 6
+      verification: verified
+    - term: stationary
+      as_written: stopped in mid-air, stationary 2 or 3 minutes
+      origin: source_text
+      ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      pages: PDF p. 6
+      verification: verified
+  altitude:
+    as_written: 8,000 ft (object); observer 6,000 ft; flare aircraft 9,500 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    pages: PDF p. 6
+    verification: verified
+sensors:
+  - kind: radar
+    status: known
+    value: negative
+    detail: The observing aircraft tried to track the light on its APS-19 radar with negative results; the set is said to
+      have been inoperative before and after.
+    refs:
+      - ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+        pages: PDF p. 6
+        verification: verified

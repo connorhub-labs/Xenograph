@@ -1,0 +1,183 @@
+id: evt-iwakuni-japan-1952-08-10
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Iwakuni area, Japan, orange light, August 1952 (Blue Book "Tokyo" file 1889)
+category: uap
+period:
+  start: '1952-08-10'
+  end: '1952-08-13'
+region: Near Iwakuni Air Base, Honshu, Japan (listed by Blue Book as Tokyo)
+description: 'Also listed as Tokyo, Japan, 13 August 1952, Blue Book file 1889, BBU 1889. The Air Force case listing gives
+  Tokyo and 13 August and rates the entry unidentified, with the cards marked missing. The only paper found, a teletype from
+  the 3d Bomb Wing (Light) at Iwakuni Air Base, says a Marine Corps pilot saw an orange light near Iwakuni at 21:45 local
+  on the 10th: it orbited at about 8,000 ft, spiralled down to below 1,500 ft, stopped and stayed stationary two or three
+  minutes, then went out. A flare aircraft is said to have confirmed it; a radar tracking attempt had negative results. Tokyo
+  (FEAF headquarters) is only an information addressee. NICAP repeats the Tokyo place and 13 August date. No press, skeptic
+  or Air Force evaluation text was found.'
+members:
+  reports:
+    - bluebook-1952-08-13-tokyo-japan
+  documents:
+    - doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    - doc-nicap-1952-08-13-tokyo-report-page
+    - doc-nicap-1952-08-13-tokyo-report-wilson-email
+    - doc-stars-and-stripes-pacific-1952-08-14-leads
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nicap-casebook-1952-aug-dec
+    - doc-patrickgross-2015-bluebook-unknowns-list
+    - doc-nara-t1206-roll-14
+    - doc-nara-1976-t1206-roll-1-index
+  people:
+    - person:mcgough-james-d
+  analyses:
+    - ana-bluebook-1952-08-13-tokyo-japan-af-evaluation
+    - ana-bluebook-1952-08-13-tokyo-japan-teletype-remarks
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude)
+write_up: docs/events/iwakuni-japan-1952-08-10.md
+case_types:
+  - lights
+  - aircrew
+duration:
+  as_written: stationary for 2 or 3 minutes (whole sighting not stated)
+  approx_minutes: 3
+  source: bluebook-1952-08-13-tokyo-japan
+  note: Item 1 of the teletype.
+witnesses_summary:
+  - role: pilot
+    count: 1
+    note: One Marine Corps pilot; a flare aircraft crew is said to have confirmed it.
+    source: bluebook-1952-08-13-tokyo-japan
+objects_summary:
+  text: One orange light that orbited, spiralled down, stopped for two or three minutes and went out.
+  source: bluebook-1952-08-13-tokyo-japan
+timeline:
+  - when: date unknown
+    start: "1952"
+    what: Blue Book lists the case as Tokyo, 13 August 1952, file 1889, unidentified, cards missing.
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+      - ana-bluebook-1952-08-13-tokyo-japan-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 5 March 1952
+    start: '1952-03-05'
+    what: Date of the headquarters letter (AG 350.07) that the teletype says it reports under; the letter is not in the file.
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+    sources:
+      - ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+        strength: verified_primary
+  - when: 10 August 1952, 21:45 local (typed 102145I)
+    start: 1952-08-10T21:45+09:00
+    what: A Marine Corps pilot near Iwakuni (grid YC3639) sees an orange light that orbits, spirals down, stops and goes out;
+      a flare aircraft confirms it. The date is in conflict with the listing (cf-iwakuni-date).
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+    sources:
+      - ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+        strength: verified_primary
+  - when: 13 August 1952, 13:56 (receipt stamp)
+    start: '1952-08-13'
+    what: The teletype from the 3d Bomb Wing, Iwakuni, reaches its addressees (stamp 13 Aug 52 1356; end line 13/1430Z).
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+    sources:
+      - ref: doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+        strength: verified_primary
+claims_ledger:
+  - claim: The light stopped in mid-air and stayed stationary two or three minutes before going out.
+    refs:
+      - doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    status_as_written: Teletype item 1; one observer, confirmed by a flare aircraft per item 3; no Air Force evaluation text
+      found.
+  - claim: The sighting was at Tokyo on 13 August.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-1952-08-13-tokyo-report-page
+    status_as_written: Case listing and NICAP; the teletype gives another place and date.
+conflicts:
+  - id: cf-iwakuni-date
+    record: bluebook-1952-08-13-tokyo-japan
+    field: observed.start
+    description: 'Date of the sighting: the listing and NICAP give 13 August 1952; the teletype types 10 August, 21:45 local,
+      and was received on 13 August.'
+    status: open
+    candidates:
+      - value: 13 August 1952 (listing, NICAP)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-nicap-1952-08-13-tokyo-report-page
+      - value: 10 August 1952, 21:45 local (teletype item 2, digits circled by hand)
+        refs:
+          - doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    next_step: 'Lean: the teletype is the primary paper and the 13th matches its receipt date, so the listing may give the
+      message date. Next: find a record card or another page giving a date.'
+  - id: cf-iwakuni-place
+    record: bluebook-1952-08-13-tokyo-japan
+    field: location
+    description: 'Place: the listing and NICAP say Tokyo; the teletype comes from Iwakuni Air Base, places the observer at
+      grid YC3639 and lists FEAF Tokyo as an information addressee.'
+    status: open
+    candidates:
+      - value: Tokyo (listing, NICAP)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-nicap-1952-08-13-tokyo-report-page
+      - value: Near Iwakuni, grid YC3639 (teletype)
+        refs:
+          - doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+    next_step: 'Lean: Tokyo may come from the addressee line. Next: check the missing record card and any Marine squadron
+      report.'
+open_questions:
+  - id: oq-iwakuni-file
+    question: Is there more of the Blue Book file (a record card, evaluation, interview) than the one teletype? None was found
+      in the 25 files looked at.
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+  - id: oq-iwakuni-eval
+    question: Who evaluated the case as unidentified, and on what reasoning? The listing gives the label only.
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+  - id: oq-iwakuni-vp9
+    question: Did the VP-9 flare aircraft (Fat Face 1) or the Marine squadron file its own report?
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+  - id: oq-iwakuni-misawa
+    question: Is the 13 August North Honshu F-94 report (Misawa) related? Only the date is near; no link is claimed.
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+  - id: oq-iwakuni-press
+    question: Did Stars and Stripes (Pacific edition, 14-16 August 1952) carry an item? Not searched.
+    records:
+      - bluebook-1952-08-13-tokyo-japan
+narrative_drift:
+  - topic: Place
+    earliest: Near Iwakuni, grid YC3639; message from Iwakuni (teletype, 13 August 1952)
+    later: Tokyo (case listing; NICAP page)
+    refs:
+      - doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-1952-08-13-tokyo-report-page
+  - topic: Date
+    earliest: 10 August, 21:45 local (teletype)
+    later: 13 August (listing; NICAP); NICAP adds 9:45 p.m.
+    refs:
+      - doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-nicap-1952-08-13-tokyo-report-page
+  - topic: Speed
+    earliest: About 200 knots (teletype)
+    later: About 230 mph (NICAP, the same figure converted)
+    refs:
+      - doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      - doc-nicap-1952-08-13-tokyo-report-page
+  - topic: Observer
+    earliest: Maj. James D. McGough, USMC (teletype)
+    later: '"Maj. D. McGough" (NICAP casebook)'
+    refs:
+      - doc-bb-1952-08-13-tokyo-japan-file-1889-pdf-p6
+      - doc-nicap-casebook-1952-aug-dec
