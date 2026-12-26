@@ -1,25 +1,124 @@
 id: evt-east-china-sea-2024-pr103
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: East China Sea, 2024 (1 min 16 s infrared clip with tracking reticle, PR103)
 category: uap
+region: East China Sea
+description: "A 1 minute 16 second infrared clip from 2024, released with no reporter account: the sensor pans to track an area of contrast, and an auto-tracking reticle surrounds it from about 12 seconds in. The release lists it as unresolved and gives no judgment. Date within 2024, place within the East China Sea, platform and sensor are not stated. Released on 10 July 2026 as DOW-UAP-PR103; the footage was not viewed here."
 period:
-  start:
-    as_written: '2024'
-    value: '2024'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-pr103
-description: 'An unresolved UAP report; the catalog says INDOPACOM submitted 1 minute and 16 seconds of infrared video from
-  a U.S. military platform in 2024. Place: East China Sea. Covered by 1 file in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the catalog and clip page has been checked.'
+  start: '2024'
+  end: '2024'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-pr103
   - evt-east-china-sea-2024
-members: {}
+members:
+  reports:
+    - rpt-2024-east-china-sea-infrared-pr103-tracked-contrast
+  documents:
+    - doc-pursue-dow-uap-pr103
+    - doc-pursue-catalog-2026
+    - doc-dvids-2026-07-10-pr103-clip-page
+    - doc-pursueufotracker-2026-pr103-page
+    - doc-uapglobe-2026-east-china-sea-2024-pr102-pr103
+    - doc-metabunk-2026-07-10-pr103-triangle-thread
+  analyses:
+    - ana-dow-2026-east-china-sea-2024-pr103-unresolved
+    - ana-metabunk-2026-pr103-point-source-flare
+    - ana-uapglobe-2026-pr103-open-list
+timeline:
+  - when: '2024'
+    start: '2024'
+    what: The clip is recorded and Indo-Pacific Command submits it to AARO (year only; the release gives no date).
+    records:
+      - rpt-2024-east-china-sea-infrared-pr103-tracked-contrast
+    sources:
+      - ref: doc-pursue-dow-uap-pr103
+        strength: located
+  - when: 10 July 2026
+    start: '2026-07-10'
+    what: PURSUE Release 04 publishes the clip as DOW-UAP-PR103; the DVIDS page is posted the same day.
+    records:
+      - ana-dow-2026-east-china-sea-2024-pr103-unresolved
+    sources:
+      - ref: doc-dvids-2026-07-10-pr103-clip-page
+        strength: located
+      - ref: doc-pursue-catalog-2026
+        strength: verified_primary
+  - when: about 10 July 2026
+    start: '2026-07-10'
+    what: A Metabunk thread on the clip is opened; participants discuss a defocused point source and flare-like heat sources (known from snippets).
+    records:
+      - ana-metabunk-2026-pr103-point-source-flare
+    sources:
+      - ref: doc-metabunk-2026-07-10-pr103-triangle-thread
+        strength: secondary_only
+conflicts:
+  - id: cf-ecs2024pr103-date
+    record: rpt-2024-east-china-sea-infrared-pr103-tracked-contrast
+    field: observed.start
+    description: The date of the clip, as each source gives it.
+    status: open
+    candidates:
+      - value: '"2024" (catalog and clip description)'
+        refs:
+          - doc-pursue-dow-uap-pr103
+          - doc-pursue-catalog-2026
+      - value: 1 January 2024 (DVIDS "date taken", with an identifier beginning 240101; likely a placeholder)
+        refs:
+          - doc-dvids-2026-07-10-pr103-clip-page
+    next_step: "Lean: treat as the year 2024 only. Next: view the clip or the war.gov page."
+open_questions:
+  - id: oq-ecs2024pr103-view
+    question: What does the clip show? The footage was not viewed here, so the description and the reticle are unchecked.
+    records:
+      - rpt-2024-east-china-sea-infrared-pr103-tracked-contrast
+  - id: oq-ecs2024pr103-where
+    question: Where in the East China Sea and when in 2024 was it recorded, and from what platform and sensor? The release gives none of these.
+    records:
+      - rpt-2024-east-china-sea-infrared-pr103-tracked-contrast
+  - id: oq-ecs2024pr103-redaction
+    question: The catalog Redaction column says yes and the tracker page says redacted, while the DVIDS summary read does not mention it; what was redacted is not stated.
+    records:
+      - rpt-2024-east-china-sea-infrared-pr103-tracked-contrast
+  - id: oq-ecs2024pr103-related
+    question: Is the clip related to PR102 (36 seconds, DVIDS 1014098) and PR046, also listed as East China Sea 2024? No official record connects or separates them; an aggregator page suggests a possible link to PR046.
+    records:
+      - rpt-2024-east-china-sea-infrared-pr103-tracked-contrast
+  - id: oq-ecs2024pr103-contrast
+    question: What is the area of contrast, and does it stay fixed or move relative to the frame? The description says only that the sensor tracks it.
+    records:
+      - rpt-2024-east-china-sea-infrared-pr103-tracked-contrast
+claims_ledger:
+  - claim: 1 minute 16 seconds of infrared video from a U.S. military platform were submitted to AARO by INDOPACOM in 2024.
+    status_as_written: Official catalog description
+    refs:
+      - doc-pursue-dow-uap-pr103
+  - claim: The sensor pans to track an area of contrast and an auto-tracking reticle surrounds it from 00:12.
+    status_as_written: Official video description, no analytical judgment
+    refs:
+      - doc-pursue-dow-uap-pr103
+  - claim: The shape seems to open up and may be a defocused point source or flare-like heat sources.
+    status_as_written: Forum proposals, no conclusion seen (snippets)
+    refs:
+      - doc-metabunk-2026-07-10-pr103-triangle-thread
+  - claim: A vessel, bird, plane, sensor artefact or balloon are possible; none is confirmed.
+    status_as_written: Aggregator page, unsigned
+    refs:
+      - doc-uapglobe-2026-east-china-sea-2024-pr102-pr103
+narrative_drift:
+  - topic: Description of the tracked object
+    earliest: '"An area of contrast" tracked by the sensor (release text, 10 July 2026)'
+    later: '"Triangle that seems to open up" (forum thread title, about 10 July 2026, snippet)'
+    refs:
+      - doc-pursue-dow-uap-pr103
+      - doc-metabunk-2026-07-10-pr103-triangle-thread
+explanation_families:
+  - id: point_source_optics
+    label: A defocused point source or flare-like heat sources
+  - id: undetermined
+    label: Several possibilities, none confirmed, or no judgment
 record_meta:
   created: '2026-12-15'
   created_by: xenograph (claude)
