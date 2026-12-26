@@ -1,0 +1,169 @@
+id: evt-comox-campbell-river-denman-bc-1967-03-30
+record_type: event
+event_kind: encounter
+title: Comox, Campbell River and Denman Island, British Columbia, 30/31 March 1967
+category: uap
+period:
+  start: '1967-03-30'
+  end: '1967-03-31'
+description: 'A CFB Comox teletype of 31 March 1967 (1705Z) passes three UFO sightings to Canadian Forces Headquarters: a
+  45-minute report of an oblong object with red, green and white lights at Campbell River (0630Z), a bright red object on
+  Denman Island (0430Z) and a pink, red and orange object heading south east, also on Denman Island, seen by four people (no
+  time). The base adds that the night was black, with no moon or cloud, and says these conditions set the scene for optical
+  illusions created by any passing airline. The archive holds this one page from Canada''s government UFO files and nothing
+  else on the case.'
+region: Comox, Campbell River and Denman Island, British Columbia
+write_up: docs/events/comox-campbell-river-denman-island-1967-03-30.md
+case_types:
+  - lights
+duration:
+  as_written: 45 minutes (sighting 1; the others unknown)
+  source: canada-1967-03-31-campbell-river-p6721
+witnesses_summary:
+  - role: civilian
+    note: Three adult women named in the file, plus three other persons with one of them; ages not stated.
+    source: canada-1967-03-denman-island-p6721c
+objects_summary:
+  text: 'Sighting 1: oblong, red, green and white lights, within 100 ft when first spotted. Sighting 2: bright red object.
+    Sighting 3: pink, red and orange object heading south east.'
+  source: canada-1967-03-31-campbell-river-p6721
+explanation_families:
+  - id: airline_illusion
+    label: Airline optical illusions (CFB Comox remark)
+  - id: none_stated
+    label: No explanation stated in the file
+members:
+  reports:
+    - canada-1967-03-31-campbell-river-p6721
+    - canada-1967-03-31-denman-island-p6721b
+    - canada-1967-03-denman-island-p6721c
+  analyses:
+    - ana-canada-1967-03-31-campbell-river-p6721
+    - ana-canada-1967-03-31-denman-island-p6721b
+    - ana-canada-1967-03-denman-island-p6721c
+  documents:
+    - doc-lac-foia-part-23
+    - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+    - doc-lac-foia-1967-03-10-dops-place-on-ufo-files-memo
+  people:
+    - witness:comox-1967-campbell-river
+    - witness:comox-1967-denman-a
+    - witness:comox-1967-denman-b
+    - group:comox-1967-denman-companions
+timeline:
+  - when: Date and time not stated
+    start: "1967"
+    what: 'Sighting 3: a pink, red and orange object heading south east on Denman Island, seen by four people.'
+    records:
+      - canada-1967-03-denman-island-p6721c
+    sources:
+      - ref: doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+        strength: verified_primary
+  - when: 10 Mar 1967
+    start: '1967-03-10'
+    what: A D Ops memo on the neighbouring page says UFO reports are filed by headquarters without scientific evaluation.
+      Background; it does not mention this case.
+    records: []
+    sources:
+      - ref: doc-lac-foia-1967-03-10-dops-place-on-ufo-files-memo
+        strength: verified_primary
+  - when: 30 Mar 1967, about 20:30 PST (0430Z, 31 Mar)
+    start: 1967-03-31T04:30Z
+    what: 'Sighting 2: a bright red object on Denman Island. Local time computed; the zone is assumed.'
+    records:
+      - canada-1967-03-31-denman-island-p6721b
+    sources:
+      - ref: doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+        strength: computed
+  - when: 30 Mar 1967, about 22:30 PST (0630Z, 31 Mar)
+    start: 1967-03-31T06:30Z
+    what: 'Sighting 1: an oblong object with red, green and white lights at Campbell River, for 45 minutes; within 100 ft
+      when first spotted. Local time computed.'
+    records:
+      - canada-1967-03-31-campbell-river-p6721
+    sources:
+      - ref: doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+        strength: computed
+  - when: 31 Mar 1967, 1705Z
+    start: 1967-03-31T17:05Z
+    what: CFB Comox sends the priority teletype to CANFORCEHED for CFOC; an operations-centre receipt stamp of 31 March is
+      partly legible.
+    records:
+      - canada-1967-03-31-campbell-river-p6721
+      - canada-1967-03-31-denman-island-p6721b
+      - canada-1967-03-denman-island-p6721c
+    sources:
+      - ref: doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+        strength: verified_primary
+conflicts:
+  - id: cf-comox67-date
+    record: canada-1967-03-31-campbell-river-p6721
+    field: observed.start
+    description: 'Date of the sightings: 31 March (the Z-time groups 310430Z and 310630Z as typed) or 30 March (about 2030
+      and 2230 Pacific standard time, computed; the zone is our assumption). Both are the same instants in two zones.'
+    status: open
+    candidates:
+      - value: 31 March, 0430Z and 0630Z (as written)
+        refs:
+          - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+      - value: 30 March, about 20:30 and 22:30 Pacific (computed)
+        refs:
+          - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+    related_analyses: []
+    next_step: 'Lean: one instant in two zones; the local date is 30 March if Pacific time was used. Next: a press item or
+      base log giving its own date.'
+open_questions:
+  - id: oq-comox67-s3
+    question: When was sighting 3 seen? The message gives no time.
+    records:
+      - canada-1967-03-denman-island-p6721c
+    next_sources:
+      - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+  - id: oq-comox67-link
+    question: Are the three sightings connected? The file is silent; the message treats them as one item.
+    records:
+      - canada-1967-03-31-campbell-river-p6721
+      - canada-1967-03-31-denman-island-p6721b
+      - canada-1967-03-denman-island-p6721c
+    next_sources:
+      - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+  - id: oq-comox67-d
+    question: What does item D (unknown) refer to?
+    records:
+      - canada-1967-03-31-campbell-river-p6721
+      - canada-1967-03-31-denman-island-p6721b
+      - canada-1967-03-denman-island-p6721c
+    next_sources:
+      - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+  - id: oq-comox67-zone
+    question: Which time zone did the writer use for the Z groups, and were the aircraft movements near the sighting times?
+    records:
+      - canada-1967-03-31-campbell-river-p6721
+      - canada-1967-03-31-denman-island-p6721b
+      - canada-1967-03-denman-island-p6721c
+    next_sources:
+      - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+  - id: oq-comox67-press
+    question: Did local newspapers or UFO groups report the sightings? Searches so far found nothing; no follow-up page is
+      in the file.
+    records: []
+    next_sources: []
+claims_ledger:
+  - claim: Optical illusions created by any passing airline set the scene on a black, moonless, cloudless night
+    status_as_written: One remark by the base at the end of the message (item H); aircraft movements are listed without times
+      and the remark names no sighting.
+    refs:
+      - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+  - claim: The oblong object was within 100 ft when first spotted
+    status_as_written: One typed line for sighting 1; no other detail on how distance was judged.
+    refs:
+      - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+narrative_drift:
+  - topic: Date and time
+    earliest: 310430Z and 310630Z on the teletype (GMT, 31 March).
+    later: About 20:30 and 22:30 on 30 March local, computed here; no retelling exists.
+    refs:
+      - doc-lac-foia-1967-03-31-comox-three-sightings-teletype
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude)
