@@ -29,7 +29,283 @@ private magazine). Academic: none found. The critical and academic sides are thi
 
 ## 2. The issues on IAPSOP
 
-ISSUE_TABLE
+The table lists every file on the IAPSOP index page as read on 26 December 2026, in the page's order, with the size the server reports. "Era" is the editor by year, approximate at the changes (section 4). Page counts were checked only for the four issues read case by case; a file much smaller than its neighbours is flagged.
+
+| # | Vol. | No. | Date (IAPSOP label) | Size MB | Era (approx.) | Notes |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 1 | [Spring 1955](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v1_n1_spring_1955.pdf) | 3.6 | Dempster |  |
+| 2 | 1 | 2 | [May-Jun 1955](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v1_n2_may-jun_1955.pdf) | 6.8 | Dempster |  |
+| 3 | 1 | 3 | [Jul-Aug 1955](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v1_n3_jul-aug_1955.pdf) | 6.8 | Dempster |  |
+| 4 | 1 | 4 | [Sep-Oct 1955](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v1_n4_sep-oct_1955.pdf) | 7.1 | Dempster |  |
+| 5 | 1 | 5 | [Nov-Dec 1955](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v1_n5_nov-dec_1955.pdf) | 7.4 | Dempster |  |
+| 6 | 2 | 1 | [Jan-Feb 1956](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v2_n1_jan-feb_1956.pdf) | 7.4 | Trench / Girvan |  |
+| 7 | 2 | 2 | [Mar-Apr 1956](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v2_n2_mar-apr_1956.pdf) | 6.7 | Trench / Girvan |  |
+| 8 | 2 | 3 | [May-Jun 1956](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v2_n3_may-jun_1956.pdf) | 6.8 | Trench / Girvan |  |
+| 9 | 2 | 4 | [Jul-Aug 1956](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v2_n4_jul-aug_1956.pdf) | 6.8 | Trench / Girvan |  |
+| 10 | 2 | 5 | [Sep-Oct 1956](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v2_n5_sep-oct_1956.pdf) | 7.1 | Trench / Girvan |  |
+| 11 | 2 | 6 | [Nov-Dec 1956](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v2_n6_nov-dec_1956.pdf) | 7.3 | Trench / Girvan |  |
+| 12 | 3 | 2 | [Mar-Apr 1957](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v3_n2_mar-apr_1957.pdf) | 7.8 | Trench / Girvan |  |
+| 13 | 3 | 3 | [May-Jun 1957](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v3_n3_may-jun_1957.pdf) | 7.6 | Trench / Girvan |  |
+| 14 | 3 | 4 | [Jul-Aug 1957](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v3_n4_jul-aug_1957.pdf) | 7.6 | Trench / Girvan |  |
+| 15 | 3 | 5 | [Sep-Oct 1957](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v3_n5_sep-oct_1957.pdf) | 7.5 | Trench / Girvan |  |
+| 16 | 3 | 6 | [Nov-Dec 1957](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v3_n6_nov-dec_1957.pdf) | 7.7 | Trench / Girvan |  |
+| 17 | 4 | 1 | [Jan-Feb 1958](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v4_n1_jan-feb_1958.pdf) | 8.0 | Trench / Girvan | 37 PDF pages (p. 1 blank); page numbers on the scan; read case by case |
+| 18 | 4 | 2 | [Mar-Apr 1958](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v4_n2_mar-apr_1958.pdf) | 17.9 | Trench / Girvan |  |
+| 19 | 4 | 4 | [Jul-Aug 1958](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v4_n4_jul-aug_1958.pdf) | 7.7 | Trench / Girvan |  |
+| 20 | 4 | 5 | [Sep-Oct 1958](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v4_n5_sep-oct_1958.pdf) | 7.8 | Trench / Girvan |  |
+| 21 | 4 | 6 | [Nov-Dec 1958](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v4_n6_nov-dec_1958.pdf) | 8.1 | Trench / Girvan |  |
+| 22 | 5 | 1 | [Jan-Feb 1959](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v5_n1_jan-feb_1959.pdf) | 7.9 | Trench / Girvan |  |
+| 23 | 5 | 3 | [Mar-Apr 1959](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v5_n3_mar-apr_1959.pdf) | 7.4 | Trench / Girvan | File named n3 but dated Mar-Apr 1959; probably no. 2 (not checked) |
+| 24 | 5 | 3 | [May-Jun 1959](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v5_n3_may-jun_1959.pdf) | 7.5 | Trench / Girvan |  |
+| 25 | 5 | 4 | [Jul-Aug 1959](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v5_n4_jul-aug_1959.pdf) | 3.1 | Trench / Girvan | Small file for its period: pages may be missing (page count not checked) |
+| 26 | 5 | 6 | [Nov-Dec 1959](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v5_n6_nov-dec_1959.pdf) | 7.7 | Trench / Girvan |  |
+| 27 | 6 | 1 | [Jan-Feb 1960](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v6_n1_jan-feb_1960.pdf) | 7.5 | Girvan / Bowen |  |
+| 28 | 6 | 2 | [Mar-Apr 1960](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v6_n2_mar-apr_1960.pdf) | 7.4 | Girvan / Bowen |  |
+| 29 | 6 | 3 | [May-Jun 1960](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v6_n3_may-jun_1960.pdf) | 7.8 | Girvan / Bowen |  |
+| 30 | 6 | 4 | [Jul-Aug 1960](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v6_n4_jul-aug_1960.pdf) | 7.2 | Girvan / Bowen |  |
+| 31 | 6 | 5 | [Sep-Oct 1960](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v6_n5_sep-oct_1960.pdf) | 7.4 | Girvan / Bowen |  |
+| 32 | 6 | 6 | [Nov-Dec 1960](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v6_n6_nov-dec_1960.pdf) | 6.9 | Girvan / Bowen |  |
+| 33 | 7 | 1 | [Jan-Feb 1961](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v7_n1_jan-feb_1961.pdf) | 7.6 | Girvan / Bowen |  |
+| 34 | 7 | 2 | [Mar-Apr 1961](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v7_n2_mar-apr_1961.pdf) | 7.0 | Girvan / Bowen |  |
+| 35 | 7 | 3 | [May-Jun 1961](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v7_n3_may-jun_1961.pdf) | 7.3 | Girvan / Bowen |  |
+| 36 | 7 | 4 | [Jul-Aug 1961](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v7_n4_jul-aug_1961.pdf) | 7.4 | Girvan / Bowen |  |
+| 37 | 7 | 5 | [Sep-Oct 1961](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v7_n5_sep-oct_1961.pdf) | 7.8 | Girvan / Bowen |  |
+| 38 | 7 | 6 | [Nov-Dec 1961](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v7_n6_nov-dec_1961.pdf) | 7.7 | Girvan / Bowen |  |
+| 39 | 8 | 3 | [May-Jun 1962](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v8_n3_may-jun_1962.pdf) | 7.6 | Girvan / Bowen |  |
+| 40 | 8 | 6 | [Nov-Dec 1962](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v8_n6_nov-dec_1962.pdf) | 7.7 | Girvan / Bowen |  |
+| 41 | 8 | 6 | [Dec 1962](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v8_n6_dec_1962.pdf) | 7.7 | Girvan / Bowen | Second file labelled v8 n6 (Dec 1962); relation to the Nov-Dec 1962 file not checked |
+| 42 | 9 | 1 | [Jan-Feb 1963](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v9_n1_jan-feb_1963.pdf) | 7.4 | Girvan / Bowen |  |
+| 43 | 9 | 2 | [Mar-Apr 1963](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v9_n2_mar-apr_1963.pdf) | 8.2 | Girvan / Bowen |  |
+| 44 | 9 | 3 | [May-Jun 1963](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v9_n3_may-jun_1963.pdf) | 8.4 | Girvan / Bowen |  |
+| 45 | 9 | 4 | [Jul-Aug 1963](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v9_n4_jul-aug_1963.pdf) | 8.3 | Girvan / Bowen |  |
+| 46 | 9 | 5 | [Sep-Oct 1963](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v9_n5_sep-oct_1963.pdf) | 8.7 | Girvan / Bowen |  |
+| 47 | 9 | 6 | [Nov-Dec 1963](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v9_n6_nov-dec_1963.pdf) | 8.4 | Girvan / Bowen |  |
+| 48 | 10 | 1 | [Jan-Feb 1964](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v10_n1_jan-feb_1964.pdf) | 8.3 | Girvan / Bowen |  |
+| 49 | 10 | 2 | [Mar-Apr 1964](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v10_n2_mar-apr_1964.pdf) | 8.7 | Girvan / Bowen |  |
+| 50 | 10 | 3 | [May-Jun 1964](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v10_n3_may-jun_1964.pdf) | 8.2 | Girvan / Bowen |  |
+| 51 | 10 | 4 | [Jul-Aug 1964](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v10_n4_jul-aug_1964.pdf) | 8.4 | Girvan / Bowen |  |
+| 52 | 10 | 5 | [Sep-Oct 1964](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v10_n5_sep-oct_1964.pdf) | 8.2 | Girvan / Bowen |  |
+| 53 | 10 | 6 | [Nov-Dec 1964](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v10_n6_nov-dec_1964.pdf) | 8.3 | Girvan / Bowen |  |
+| 54 | 11 | 1 | [Jan-Feb 1965](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v11_n1_jan-feb_1965.pdf) | 7.9 | Bowen |  |
+| 55 | 11 | 2 | [Mar-Apr 1965](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v11_n2_mar-apr_1965.pdf) | 8.7 | Bowen |  |
+| 56 | 11 | 3 | [May-Jun 1965](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v11_n3_may-jun_1965.pdf) | 9.7 | Bowen |  |
+| 57 | 11 | 4 | [Jul-Aug 1965](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v11_n4_jul-aug_1965.pdf) | 9.0 | Bowen |  |
+| 58 | 11 | 6 | [Nov-Dec 1965](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v11_n6_nov-dec_1965.pdf) | 9.8 | Bowen |  |
+| 59 | 12 | 1 | [Jan-Feb 1966](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v12_n1_jan-feb_1966.pdf) | 8.6 | Bowen |  |
+| 60 | 12 | 2 | [Mar-Apr 1966](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v12_n2_mar-apr_1966.pdf) | 9.2 | Bowen |  |
+| 61 | 12 | 3 | [May-Jun 1966](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v12_n3_may-jun_1966.pdf) | 9.1 | Bowen |  |
+| 62 | 12 | 4 | [Jul-Aug 1966](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v12_n4_jul-aug_1966.pdf) | 8.8 | Bowen |  |
+| 63 | 12 | 5 | [Sep-Oct 1966](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v12_n5_sep-oct_1966.pdf) | 8.8 | Bowen |  |
+| 64 | 12 | 6 | [Nov-Dec 1966](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v12_n6_nov-dec_1966.pdf) | 9.1 | Bowen |  |
+| 65 | 13 | 1 | [Jan-Feb 1967](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v13_n1_jan-feb_1967.pdf) | 8.9 | Bowen |  |
+| 66 | 13 | 2 | [Mar-Apr 1967](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v13_n2_mar-apr_1967.pdf) | 8.9 | Bowen |  |
+| 67 | 13 | 3 | [May-Jun 1967](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v13_n3_may-jun_1967.pdf) | 8.8 | Bowen |  |
+| 68 | 13 | 4 | [Aug-Sep 1967](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v13_n4_aug-sep_1967.pdf) | 8.7 | Bowen | Labelled Aug-Sep 1967, between May-Jun and Sep-Oct; date label doubtful |
+| 69 | 13 | 5 | [Sep-Oct 1967](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v13_n5_sep-oct_1967.pdf) | 8.7 | Bowen |  |
+| 70 | 13 | 6 | [Nov-Dec 1967](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v13_n6_nov-dec_1967.pdf) | 9.5 | Bowen |  |
+| 71 | 14 | 1 | [Jan-Feb 1968](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v14_n1_jan-feb_1968.pdf) | 8.8 | Bowen | 36 PDF pages; page numbers on the scan; read case by case |
+| 72 | 14 | 2 | [Mar-Apr 1968](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v14_n2_mar-apr_1968.pdf) | 10.3 | Bowen |  |
+| 73 | 14 | 3 | [May-Jun 1968](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v14_n3_may-jun_1968.pdf) | 9.8 | Bowen |  |
+| 74 | 14 | 4 | [Jul-Aug 1968](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v14_n4_jul-aug_1968.pdf) | 10.5 | Bowen |  |
+| 75 | 14 | 5 | [Sep-Oct 1968](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v14_n5_sep-oct_1968.pdf) | 10.0 | Bowen |  |
+| 76 | 14 | 6 | [Nov-Dec 1968](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v14_n6_nov-dec_1968.pdf) | 9.0 | Bowen |  |
+| 77 | 15 | 1 | [Jan-Feb 1969](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v15_n1_jan-feb_1969.pdf) | 9.1 | Bowen |  |
+| 78 | 15 | 3 | [May-Jun 1969](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v15_n3_may-jun_1969.pdf) | 9.3 | Bowen |  |
+| 79 | 15 | 3 | [Special Issue](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v15_n3_special_issue.pdf) | 5.9 | Bowen | A special issue filed under v15 n3; which special issue not checked |
+| 80 | 15 | 4 | [Jul-Aug 1969](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v15_n4_jul-aug_1969.pdf) | 8.6 | Bowen |  |
+| 81 | 15 | 5 | [Sep-Oct 1969](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v15_n5_sep-oct_1969.pdf) | 10.1 | Bowen |  |
+| 82 | 15 | 6 | [Nov-Dec 1969](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v15_n6_nov-dec_1969.pdf) | 8.7 | Bowen |  |
+| 83 | 16 | 1 | [Jan-Feb 1970](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v16_n1_jan-feb_1970.pdf) | 9.2 | Bowen |  |
+| 84 | 16 | 2 | [Mar-Apr 1970](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v16_n2_mar-apr_1970.pdf) | 9.1 | Bowen |  |
+| 85 | 16 | 3 | [May-Jun 1970](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v16_n3_may-jun_1970.pdf) | 8.5 | Bowen |  |
+| 86 | 16 | 4 | [Jul-Aug 1970](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v16_n4_jul-aug_1970.pdf) | 9.1 | Bowen |  |
+| 87 | 16 | 5 | [Sep-Oct 1970](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v16_n5_sep-oct_1970.pdf) | 8.5 | Bowen | 36 PDF pages; page edges cropped, no page numbers; read case by case |
+| 88 | 16 | 6 | [Nov-Dec 1970](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v16_n6_nov-dec_1970.pdf) | 8.9 | Bowen |  |
+| 89 | 17 | 1 | [Jan-Feb 1971](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v17_n1_jan-feb_1971.pdf) | 9.4 | Bowen |  |
+| 90 | 17 | 2 | [Mar-Apr 1971](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v17_n2_mar-apr_1971.pdf) | 8.7 | Bowen |  |
+| 91 | 17 | 3 | [May-Jun 1971](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v17_n3_may-jun_1971.pdf) | 8.5 | Bowen |  |
+| 92 | 17 | 4 | [Jul-Aug 1971](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v17_n4_jul-aug_1971.pdf) | 8.6 | Bowen |  |
+| 93 | 17 | 5 | [Sep-Oct 1971](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v17_n5_sep-oct_1971.pdf) | 8.8 | Bowen |  |
+| 94 | 17 | 6 | [Nov-Dec 1971](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v17_n6_nov-dec_1971.pdf) | 9.0 | Bowen |  |
+| 95 | 18 | 1 | [Jan-Feb 1972](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v18_n1_jan-feb_1972.pdf) | 8.4 | Bowen |  |
+| 96 | ? | ? | [V18 Feb 1972 Supplement9](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v18_supplement9_feb_1972.pdf) | 4.9 | Bowen | Not a numbered issue in the file name: V18 Feb 1972 Supplement9 |
+| 97 | 18 | 2 | [Mar-Apr 1972](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v18_n2_mar-apr_1972.pdf) | 9.0 | Bowen |  |
+| 98 | 18 | 3 | [May-Jun 1972](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v18_n3_may-jun_1972.pdf) | 9.1 | Bowen | 36 PDF pages; page edges cropped, no page numbers; read case by case |
+| 99 | 18 | 4 | [Jul-Aug 1972](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v18_n4_jul-aug_1972.pdf) | 8.7 | Bowen |  |
+| 100 | 18 | 6 | [Nov-Dec 1972](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v18_n6_nov-dec_1972.pdf) | 9.1 | Bowen |  |
+| 101 | 19 | 1 | [Jan-Feb 1973](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v19_n1_jan-feb_1973.pdf) | 9.3 | Bowen |  |
+| 102 | 19 | 2 | [Mar-Apr 1973](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v19_n2_mar-apr_1973.pdf) | 9.2 | Bowen |  |
+| 103 | 19 | 3 | [May-Jun 1973](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v19_n3_may-jun_1973.pdf) | 8.7 | Bowen |  |
+| 104 | 19 | 4 | [Jul-Aug 1973](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v19_n4_jul-aug_1973.pdf) | 8.9 | Bowen |  |
+| 105 | 19 | 5 | [Sep-Oct 1973](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v19_n5_sep-oct_1973.pdf) | 8.4 | Bowen |  |
+| 106 | 19 | 6 | [Nov-Dec 1973](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v19_n6_nov-dec_1973.pdf) | 8.3 | Bowen |  |
+| 107 | 20 | 2 | [Oct 1974](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v20_n2_oct_1974.pdf) | 9.1 | Bowen |  |
+| 108 | 20 | 3 | [Dec 1974](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v20_n3_dec_1974.pdf) | 8.9 | Bowen |  |
+| 109 | 20 | 4 | [Jan 1975](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v20_n4_jan_1975.pdf) | 7.9 | Bowen |  |
+| 110 | 20 | 5 | [Mar 1975](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v20_n5_mar_1975.pdf) | 7.3 | Bowen |  |
+| 111 | 20 | 6 | [Apr 1975](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v20_n6_apr_1975.pdf) | 8.2 | Bowen |  |
+| 112 | 21 | 1 | [Jun 1975](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v21_n1_jun_1975.pdf) | 8.2 | Bowen |  |
+| 113 | 21 | 2 | [Aug 1975](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v21_n2_aug_1975.pdf) | 8.7 | Bowen |  |
+| 114 | 21 | 3-4 | [Nov 1975](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v21_n3-4_nov_1975.pdf) | 16.3 | Bowen |  |
+| 115 | 21 | 5 | [Feb 1976](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v21_n5_feb_1976.pdf) | 8.5 | Bowen |  |
+| 116 | 21 | 6 | [Apr 1976](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v21_n6_apr_1976.pdf) | 8.4 | Bowen |  |
+| 117 | 22 | 1 | [May 1976](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v22_n1_may_1976.pdf) | 10.6 | Bowen |  |
+| 118 | 22 | 2 | [Jul 1976](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v22_n2_jul_1976.pdf) | 12.8 | Bowen |  |
+| 119 | 22 | 3 | [Oct 1976](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v22_n3_oct_1976.pdf) | 11.9 | Bowen |  |
+| 120 | 22 | 4 | [Nov 1976](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v22_n4_nov_1976.pdf) | 11.6 | Bowen |  |
+| 121 | 22 | 5 | [Feb 1977](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v22_n5_feb_1977.pdf) | 12.8 | Bowen |  |
+| 122 | 22 | 6 | [Apr 1977](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v22_n6_apr_1977.pdf) | 12.7 | Bowen |  |
+| 123 | 23 | 1 | [Jun 1977](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v23_n1_jun_1977.pdf) | 12.1 | Bowen |  |
+| 124 | 23 | 2 | [Aug 1977](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v23_n2_aug_1977.pdf) | 12.6 | Bowen |  |
+| 125 | 23 | 3 | [Oct 1977](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v23_n3_oct_1977.pdf) | 12.5 | Bowen |  |
+| 126 | 23 | 4 | [Jan 1978](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v23_n4_jan_1978.pdf) | 13.1 | Bowen |  |
+| 127 | 23 | 5 | [Feb 1978](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v23_n5_feb_1978.pdf) | 12.3 | Bowen |  |
+| 128 | 23 | 6 | [Apr 1978](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v23_n6_apr_1978.pdf) | 12.7 | Bowen |  |
+| 129 | 24 | 1 | [Jun 1978](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v24_n1_jun_1978.pdf) | 12.4 | Bowen |  |
+| 130 | 24 | 2 | [Aug 1978](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v24_n2_aug_1978.pdf) | 12.8 | Bowen |  |
+| 131 | 24 | 3 | [Nov 1978](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v24_n3_nov_1978.pdf) | 11.6 | Bowen |  |
+| 132 | 24 | 4 | [Jan 1979](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v24_n4_jan_1979.pdf) | 11.7 | Bowen |  |
+| 133 | 24 | 5 | [Mar 1979](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v24_n5_mar_1979.pdf) | 12.2 | Bowen |  |
+| 134 | 24 | 6 | [Apr 1979](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v24_n6_apr_1979.pdf) | 12.2 | Bowen |  |
+| 135 | 25 | 2 | [Jul 1979](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v25_n2_jul_1979.pdf) | 12.7 | Bowen |  |
+| 136 | 25 | 3 | [Sep 1979](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v25_n3_sep_1979.pdf) | 12.6 | Bowen |  |
+| 137 | 25 | 4 | [Nov 1979](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v25_n4_nov_1979.pdf) | 13.2 | Bowen |  |
+| 138 | 25 | 5 | [Mar 1980](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v25_n5_mar_1980.pdf) | 13.5 | Bowen |  |
+| 139 | 26 | 1 | [Spring 1980](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v26_n1_spring_1980.pdf) | 12.0 | Bowen | Labelled v26 n1 Spring 1980 but listed before v25 n6 (Apr 1980); label doubtful |
+| 140 | 25 | 6 | [Apr 1980](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v25_n6_apr_1980.pdf) | 12.4 | Bowen |  |
+| 141 | 26 | 2 | [Aug 1980](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v26_n2_aug_1980.pdf) | 11.4 | Bowen |  |
+| 142 | 26 | 3 | [Sep 1980](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v26_n3_sep_1980.pdf) | 12.8 | Bowen |  |
+| 143 | 26 | 4 | [Nov 1980](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v26_n4_nov_1980.pdf) | 11.7 | Bowen |  |
+| 144 | 26 | 5 | [Jan 1981](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v26_n5_jan_1981.pdf) | 11.5 | Bowen |  |
+| 145 | 26 | 6 | [Mar 1981](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v26_n6_mar_1981.pdf) | 12.7 | Bowen |  |
+| 146 | 27 | 1 | [Jun 1981](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v27_n1_jun_1981.pdf) | 11.2 | Bowen |  |
+| 147 | 27 | 2 | [Aug 1981](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v27_n2_aug_1981.pdf) | 10.3 | Bowen |  |
+| 148 | 27 | 3 | [Nov 1981](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v27_n3_nov_1981.pdf) | 11.4 | Bowen |  |
+| 149 | 27 | 4 | [Jan 1982](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v27_n4_jan_1982.pdf) | 10.4 | Creighton |  |
+| 150 | 27 | 5 | [Mar 1982](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v27_n5_mar_1982.pdf) | 10.2 | Creighton |  |
+| 151 | 27 | 6 | [Jun 1982](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v27_n6_jun_1982.pdf) | 11.6 | Creighton |  |
+| 152 | 28 | 1 | [Aug 1982](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v28_n1_aug_1982.pdf) | 9.9 | Creighton |  |
+| 153 | 28 | 2 | [Nov 1982](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v28_n2_nov_1982.pdf) | 10.7 | Creighton |  |
+| 154 | 28 | 3 | [Jan 1983](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v28_n3_jan_1983.pdf) | 11.7 | Creighton |  |
+| 155 | 28 | 4 | [Mar 1983](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v28_n4_mar_1983.pdf) | 11.0 | Creighton |  |
+| 156 | 28 | 5 | [Jun 1983](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v28_n5_jun_1983.pdf) | 10.7 | Creighton |  |
+| 157 | 28 | 6 | [Aug 1983](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v28_n6_aug_1983.pdf) | 10.9 | Creighton |  |
+| 158 | 29 | 1 | [Oct 1983](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v29_n1_oct_1983.pdf) | 10.0 | Creighton |  |
+| 159 | 29 | 2 | [Dec 1983](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v29_n2_dec_1983.pdf) | 9.5 | Creighton |  |
+| 160 | 29 | 4 | [Apr 1984](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v29_n4_apr_1984.pdf) | 10.2 | Creighton |  |
+| 161 | 29 | 5 | [Jun 1984](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v29_n5_jun_1984.pdf) | 10.7 | Creighton |  |
+| 162 | 29 | 6 | [Aug 1984](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v29_n6_aug_1984.pdf) | 9.7 | Creighton |  |
+| 163 | 30 | 1 | [Oct 1984](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v30_n1_oct_1984.pdf) | 10.3 | Creighton |  |
+| 164 | 30 | 2 | [Dec 1984](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v30_n2_dec_1984.pdf) | 10.3 | Creighton |  |
+| 165 | 30 | 3 | [Feb 1985](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v30_n3_feb_1985.pdf) | 10.5 | Creighton |  |
+| 166 | 30 | 4 | [May 1985](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v30_n4_may_1985.pdf) | 10.9 | Creighton |  |
+| 167 | 30 | 5 | [Jun 1985](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v30_n5_jun_1985.pdf) | 10.6 | Creighton |  |
+| 168 | 30 | 6 | [Aug 1985](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v30_n6_aug_1985.pdf) | 9.4 | Creighton |  |
+| 169 | 31 | 1 | [Oct 1985](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v31_n1_oct_1985.pdf) | 10.9 | Creighton |  |
+| 170 | 31 | 2 | [Jan 1986](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v31_n2_jan_1986.pdf) | 10.6 | Creighton |  |
+| 171 | 31 | 3 | [Mar 1986](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v31_n3_mar_1986.pdf) | 10.5 | Creighton |  |
+| 172 | 31 | 4 | [May 1986](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v31_n4_may_1986.pdf) | 9.8 | Creighton |  |
+| 173 | 31 | 5 | [Jul 1986](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v31_n5_jul_1986.pdf) | 10.2 | Creighton |  |
+| 174 | 31 | 6 | [Oct 1986](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v31_n6_oct_1986.pdf) | 9.7 | Creighton |  |
+| 175 | 32 | 1 | [Dec 1986](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v32_n1_dec_1986.pdf) | 9.8 | Creighton |  |
+| 176 | 32 | 2 | [Feb 1987](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v32_n2_feb_1987.pdf) | 10.0 | Creighton |  |
+| 177 | 32 | 3 | [Apr 1987](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v32_n3_apr_1987.pdf) | 10.6 | Creighton |  |
+| 178 | 32 | 4 | [Jun 1987](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v32_n4_jun_1987.pdf) | 11.2 | Creighton |  |
+| 179 | 32 | 5 | [Aug 1987](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v32_n5_aug_1987.pdf) | 34.0 | Creighton |  |
+| 180 | 32 | 6 | [Nov 1987](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v32_n6_nov_1987.pdf) | 23.6 | Creighton |  |
+| 181 | 33 | 1 | [Mar 1988](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v33_n1_mar_1988.pdf) | 12.2 | Creighton |  |
+| 182 | 33 | 2 | [Jun 1988](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v33_n2_jun_1988.pdf) | 10.3 | Creighton |  |
+| 183 | 33 | 4 | [Sep 1988](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v33_n4_sep_1988.pdf) | 12.0 | Creighton |  |
+| 184 | 34 | 1 | [Mar 1989](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v34_n1_mar_1989.pdf) | 12.1 | Creighton |  |
+| 185 | 34 | 2 | [Jun 1989](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v34_n2_jun_1989.pdf) | 10.3 | Creighton |  |
+| 186 | 34 | 3 | [Sep 1989](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v34_n3_sep_1989.pdf) | 10.4 | Creighton |  |
+| 187 | 35 | 1 | [Mar 1990](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v35_n1_mar_1990.pdf) | 10.4 | Creighton |  |
+| 188 | 35 | 2 | [Jun 1990](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v35_n2_jun_1990.pdf) | 10.0 | Creighton |  |
+| 189 | 35 | 3 | [Sep 1990](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v35_n3_sep_1990.pdf) | 11.8 | Creighton |  |
+| 190 | 35 | 4 | [Dec 1990](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v35_n4_dec_1990.pdf) | 11.7 | Creighton |  |
+| 191 | 36 | 1 | [Mar 1991](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v36_n1_mar_1991.pdf) | 11.5 | Creighton |  |
+| 192 | 36 | 2 | [Summer 1991](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v36_n2_summer_1991.pdf) | 12.7 | Creighton |  |
+| 193 | 36 | 3 | [Autumn 1991](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v36_n3_autumn_1991.pdf) | 11.0 | Creighton |  |
+| 194 | 36 | 4 | [Winter 1991](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v36_n4_winter_1991.pdf) | 11.1 | Creighton |  |
+| 195 | 37 | 2 | [Summer 1992](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v37_n2_summer_1992.pdf) | 11.9 | Creighton |  |
+| 196 | 37 | 4 | [Winter 1992](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v37_n4_winter_1992.pdf) | 9.6 | Creighton |  |
+| 197 | 38 | 2 | [Summer 1993](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v38_n2_summer_1993.pdf) | 11.4 | Creighton |  |
+| 198 | 38 | 3 | [Autumn 1993](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v38_n3_autumn_1993.pdf) | 11.3 | Creighton |  |
+| 199 | 38 | 4 | [Winter 1993](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v38_n4_winter_1993.pdf) | 11.9 | Creighton |  |
+| 200 | 39 | 1 | [Spring 1994](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v39_n1_spring_1994.pdf) | 11.7 | Creighton |  |
+| 201 | 39 | 2 | [Summer 1994](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v39_n2_summer_1994.pdf) | 11.7 | Creighton |  |
+| 202 | 39 | 3 | [Autumn 1994](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v39_n3_autumn_1994.pdf) | 11.8 | Creighton |  |
+| 203 | 39 | 4 | [Winter 1994](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v39_n4_winter_1994.pdf) | 11.4 | Creighton |  |
+| 204 | 40 | 1 | [Spring 1995](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v40_n1_spring_1995.pdf) | 11.3 | Creighton |  |
+| 205 | 40 | 2 | [Summer 1995](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v40_n2_summer_1995.pdf) | 11.2 | Creighton |  |
+| 206 | 40 | 3 | [Autumn 1995](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v40_n3_autumn_1995.pdf) | 10.8 | Creighton |  |
+| 207 | 40 | 4 | [Winter 1995](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v40_n4_winter_1995.pdf) | 10.9 | Creighton |  |
+| 208 | 41 | 1 | [Spring 1996](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v41_n1_spring_1996.pdf) | 11.8 | Creighton |  |
+| 209 | 41 | 2 | [Summer 1996](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v41_n2_summer_1996.pdf) | 10.8 | Creighton |  |
+| 210 | 41 | 3 | [Autumn 1996](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v41_n3_autumn_1996.pdf) | 11.5 | Creighton |  |
+| 211 | 41 | 4 | [Winter 1996](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v41_n4_winter_1996.pdf) | 11.8 | Creighton |  |
+| 212 | 42 | 1 | [Spring 1997](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v42_n1_spring_1997.pdf) | 11.0 | Creighton |  |
+| 213 | 42 | 2 | [Summer 1997](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v42_n2_summer_1997.pdf) | 11.0 | Creighton |  |
+| 214 | 42 | 3 | [Autumn 1997](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v42_n3_autumn_1997.pdf) | 11.3 | Creighton |  |
+| 215 | 42 | 4 | [Winter 1997](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v42_n4_winter_1997.pdf) | 11.5 | Creighton |  |
+| 216 | 43 | 1 | [Spring 1998](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v43_n1_spring_1998.pdf) | 10.8 | Creighton |  |
+| 217 | 43 | 2 | [Summer 1998](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v43_n2_summer_1998.pdf) | 10.4 | Creighton |  |
+| 218 | 43 | 3 | [Autumn 1998](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v43_n3_autumn_1998.pdf) | 12.5 | Creighton |  |
+| 219 | 43 | 4 | [Winter 1998](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v43_n4_winter_1998.pdf) | 11.3 | Creighton |  |
+| 220 | 44 | 1 | [Spring 1999](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v44_n1_spring_1999.pdf) | 11.4 | Creighton |  |
+| 221 | 44 | 2 | [Summer 1999](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v44_n2_summer_1999.pdf) | 10.7 | Creighton |  |
+| 222 | 44 | 3 | [Autumn 1999](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v44_n3_autumn_1999.pdf) | 12.2 | Creighton |  |
+| 223 | 44 | 4 | [Winter 1999](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v44_n4_winter_1999.pdf) | 11.8 | Creighton |  |
+| 224 | 45 | 1 | [Spring 2000](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v45_n1_spring_2000.pdf) | 10.5 | Creighton |  |
+| 225 | 45 | 2 | [Summer 2000](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v45_n2_summer_2000.pdf) | 11.2 | Creighton |  |
+| 226 | 45 | 3 | [Autumn 2000](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v45_n3_autumn_2000.pdf) | 10.6 | Creighton |  |
+| 227 | 45 | 4 | [Winter 2000](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v45_n4_winter_2000.pdf) | 10.0 | Creighton |  |
+| 228 | 46 | 1 | [Spring 2001](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v46_n1_spring_2001.pdf) | 11.6 | Creighton |  |
+| 229 | 46 | 2 | [Summer 2001](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v46_n2_summer_2001.pdf) | 11.9 | Creighton |  |
+| 230 | 46 | 3 | [Autumn 2001](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v46_n3_autumn_2001.pdf) | 12.5 | Creighton |  |
+| 231 | 46 | 4 | [Winter 2001](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v46_n4_winter_2001.pdf) | 11.8 | Creighton |  |
+| 232 | 47 | 1 | [Spring 2002](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v47_n1_spring_2002.pdf) | 10.2 | Creighton |  |
+| 233 | 47 | 3 | [Autumn 2002](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v47_n3_autumn_2002.pdf) | 8.8 | Creighton |  |
+| 234 | 47 | 4 | [Winter 2002](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v47_n4_winter_2002.pdf) | 8.6 | Creighton |  |
+| 235 | 48 | 1 | [Spring 2003](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v48_n1_spring_2003.pdf) | 9.3 | Creighton |  |
+| 236 | 48 | 2 | [Summer 2003](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v48_n2_summer_2003.pdf) | 10.1 | Creighton |  |
+| 237 | 48 | 3 | [Autumn 2003](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v48_n3_autumn_2003.pdf) | 12.3 | Creighton |  |
+| 238 | 48 | 4 | [Winter 2003](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v48_n4_winter_2003.pdf) | 10.1 | Creighton |  |
+| 239 | 49 | 1 | [Spring 2004](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v49_n1_spring_2004.pdf) | 2.4 | after Creighton | Small file for its period: pages may be missing (page count not checked) |
+| 240 | 51 | 3 | [Autumn 2006](https://iapsop.com/archive/materials/flying_saucer_review/flying_saucer_review_v51_n3_autumn_2006.pdf) | 3.2 | after Creighton | Small file for its period: pages may be missing (page count not checked) |
+
+Numbers not on IAPSOP (expected six numbers a volume to vol. 32, four from vol. 33):
+
+- vol. 1: no. 6
+- vol. 3: no. 1
+- vol. 4: no. 3
+- vol. 5: no. 2, 5
+- vol. 8: no. 1, 2, 4, 5
+- vol. 11: no. 5
+- vol. 15: no. 2
+- vol. 18: no. 5
+- vol. 20: no. 1
+- vol. 25: no. 1
+- vol. 29: no. 3
+- vol. 33: no. 3
+- vol. 34: no. 4
+- vol. 37: no. 1, 3
+- vol. 38: no. 1
+- vol. 47: no. 2
+- vol. 49: no. 2, 3, 4
+- vol. 50: no. 1, 2, 3, 4 (whole volume)
+- vol. 51: no. 1, 2, 4
+
+Notes on the gaps:
+
+- Vol. 1 (1955) probably had only five numbers (Spring, then May-June to November-December); vol. 1 no. 6 may never have existed.
+- Two files are labelled vol. 5 no. 3; the Mar-Apr 1959 one is probably no. 2. Vol. 5 no. 5 is missing.
+- Vol. 8 (1962) is the thinnest stretch: only no. 3 and two files labelled no. 6.
+- Vol. 21 nos. 3 and 4 are one combined file (November 1975).
+- From vol. 20 (1974) the issues carry a single month, not two; from vol. 33 (1988) four numbers a year.
+- Supplements and special issues: only one special issue (filed under vol. 15 no. 3) and FSR Case Histories Supplement 9 (February 1972) are on IAPSOP. The other Case Histories supplements and special issues (The Humanoids and others) are not; at least Supplement 14 and Special Issue 4 are cited by existing records (`doc-fsr-1971-04-supplement-14-chasseigne-moll-draguignan`, `doc-fsr-1971-08-special-4-cruttwell-report`).
+- After vol. 49 no. 1 (Spring 2004) only vol. 51 no. 3 (Autumn 2006) is on IAPSOP.
+- Vol. 15 no. 2 (March-April 1969), missing here, has been read for this archive from a 1969 year volume at the Internet Archive (`doc-fsr-1969-03-rimes-baleia-entities-seen-again`).
 
 ## 3. Case index method
 
