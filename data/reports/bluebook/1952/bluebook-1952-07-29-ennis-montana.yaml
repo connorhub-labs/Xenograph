@@ -5,65 +5,175 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 60, July 1952 list, entry 18
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 70
-    item: file 1747
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-13
-    item: file 1747
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 1747 Ennis, Montana
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  - ref: doc-nara-t1206-roll-13
-    item: file 1747
-    note: Frame 0655 of roll 13 is an aeronautical chart annotated "first sighting" and "second sighting" near Ennis, Montana,
-      for a man blacked out and "1400 29 July 52" (as read); it is a map in a bundle of maps, not a case page, and no card
-      or report text for this case was found.
-  note: Light record from Blue Book's own case listing. The case file was looked for on the NARA catalog images; only one
-    annotated chart naming Ennis, Montana, was found, and it is cited here as a possible enclosure only.
-category: not_stated
+    - ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+      pages: scan pp. 70, 73-75, 80, 85
+      note: Case papers found in an archive.org scan labelled Albuquerque; read as OCR text.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 70
+      item: file 1747
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-13
+      item: file 1747
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read
+        in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 1747 Ennis, Montana
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+    - ref: doc-nara-t1206-roll-13
+      item: file 1747
+      note: Frame 0655 of roll 13 is an aeronautical chart annotated "first sighting" and "second sighting" near Ennis,
+        Montana, for a man blacked out and "1400 29 July 52" (as read); it is a map in a bundle of maps, not a case page,
+        and no card or report text for this case was found.
+  note: Index line from Blue Book's case listing, now with the case papers found in an archive.org scan (read as OCR text).
+    The Blue Book evaluation sheet was not found in them.
+category: aerial
 observed:
   start:
-    as_written: 29 (under the heading for July 1952)
-    value: '1952-07-29'
-    precision: day
+    as_written: Between the hours of 1400 and 1500 MST, 29 July 1952
+    value: 1952-07-29T14:00-07:00
+    precision: approx_hour
     status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-08
-    ref: doc-usaf-bb-case-listing-1947-1958
-    pages: PDF p. 60, July 1952 list, entry 18
+    origin: source_text
+    ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+    pages: scan pp. 73-74
+    verification: verified_ocr
+    attestations:
+      - value: 1952-07-29T14:00
+        as_written: about 2-3 pm MST
+        origin: secondary
+        ref: doc-nicap-ennis-1952-07-29-directory
+        verification: secondary_only
+  end:
+    as_written: 1500 MST
+    value: 1952-07-29T15:00-07:00
+    precision: approx_hour
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+    pages: scan p. 74
     verification: verified_ocr
 location:
-  as_written: Ennis, Montana
+  as_written: highway about 8 miles south of Ennis, Montana, about 115 miles south of Great Falls
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  note: Read from the page image by claude-haiku-5-5@2026-12-08 (PDF p. 60, July 1952 list, entry 18).
+  origin: source_text
+  ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+  note: Scan pp. 73-75. The statement says the Major drove from West Yellowstone toward Ennis.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    as_written: about a dozen
+    value: 12
+    status: known
+    origin: source_text
+    ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+    pages: scan p. 73
+    verification: verified_ocr
+    note: The Major's own estimate. The 29th Air Division message names the Major, other persons and the occupants of two
+      cars.
+    attestations:
+      - value: 12
+        as_written: Twelve Witnesses
+        origin: secondary
+        ref: doc-nicap-ennis-1952-07-29-directory
+        verification: secondary_only
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 July 1952 at Ennis, Montana, Blue Book file 1747.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - military
+summary: Between 1400 and 1500 MST on 29 July 1952 a reserve Air Force Major driving toward Ennis, Montana, stopped about
+  eight miles south of the town and, with others who stopped, watched a dark object over a mountain 3 to 4 miles away form
+  a white cloud. The case papers say three smaller disc-like objects burst out and returned, then five came in a V, each
+  forming a small cloud, and smoke-like trails ran to a cloud over the Madison Range. Eight-mm colour film and stills were
+  taken and sent on to ATIC; a teletype of 8 September 1952 says the film could not be analysed properly. Blue Book's case
+  listing carries the case as unidentified.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The papers name the Major and others; names are left out.
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-  updated: '2026-12-22'
+  updated: '2026-12-26'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 60, July 1952 list, entry 18
-  verification: verified_ocr
+  - text: Observed by naked eye and 7x50 binoculars (the statement says eight-power for the Major and fifty-power for a
+      man in a car). Undeveloped black-and-white stills and eight-mm colour movies were taken.
+    origin: source_text
+    ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+    pages: scan pp. 73-74, 85
+    verification: verified_ocr
+  - text: The 29th Air Division message says the Major stopped two cars of adults with Ohio and Idaho plates who confirmed
+      what he saw. It calls him reliable, of good character, and says he had been sceptical of "flying saucers" until now
+      and is convinced he saw something, "if only a natural phenomena". These are the message's own words about him, not
+      a finding about the sighting.
+    origin: source_text
+    ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+    pages: scan p. 85
+    verification: verified_ocr
+  - text: The objects trailed smoke like a jet, joined in trail formation, and returned to a cloud that formed over hills
+      in the Madison Range; the message says they seemed not jet planes. Weather CAVU, no other clouds, wind calm. The film
+      went to the 29th Air Division intelligence officer, then to Hamilton AFB, then ATIC.
+    origin: source_text
+    ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+    pages: scan pp. 74-75, 85
+    verification: verified_ocr
+features:
+  object_count:
+    as_written: from four (4) to nine (9)
+    status: conflicting
+    origin: source_text
+    ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+    pages: scan pp. 73-74
+    candidates:
+      - value: 4 to 9
+        as_written: from four (4) to nine (9) unidentified flying objects
+        origin: source_text
+        ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+        pages: scan p. 74
+        verification: verified_ocr
+      - value: '9'
+        as_written: one dark object, then three smaller, then five in a V
+        origin: source_text
+        ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+        pages: scan pp. 73-74
+        verification: verified_ocr
+    verification: verified_ocr
+  shape:
+    - term: not_stated
+      as_written: one indefinitely shaped object, non-transparent, dark color; three smaller disc-like objects
+      detail: The first object had no discernible shape; the three that burst from the cloud are called disc-like.
+      origin: source_text
+      ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+      pages: scan pp. 73-74
+      verification: verified_ocr
+  motion:
+    - term: hovering
+      as_written: hovering over the mountains
+      detail: The first dark object, about 1,000 ft above a summit 3 to 4 miles away.
+      origin: source_text
+      ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+      pages: scan p. 73
+      verification: verified_ocr
+    - term: splitting_reported
+      as_written: three smaller disc-like objects burst out of the cloud
+      detail: About 200 mph, each on an arc, accelerating at the peak and returning to a point behind the cloud.
+      origin: source_text
+      ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+      pages: scan pp. 73-74
+      verification: verified_ocr
+    - term: formation
+      as_written: five other objects approached from the right in a V formation
+      detail: Each formed a small cloud round itself in turn, then they changed from the V to single file and entered the
+        cloud.
+      origin: source_text
+      ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+      pages: scan pp. 73-74
+      verification: verified_ocr
+  sound:
+    - term: not_stated
+      as_written: no sound entry
+      origin: source_text
+      ref: doc-bb-1952-07-29-ennis-case-file-archiveorg
+      pages: scan pp. 73-74
+      verification: verified_ocr
