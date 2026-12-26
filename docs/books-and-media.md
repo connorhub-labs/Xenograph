@@ -34,8 +34,8 @@ claims and collections that hold or cite it.
 | [Books](#books) | 3 | 5 | 137 | 100 | 64 | 198 | 507 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 72 | 111 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 21 | 7 | 4 | 68 |
-| **All** | 4 | 9 | 179 | 159 | 78 | 282 | **711** |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 21 | 7 | 5 | 69 |
+| **All** | 4 | 9 | 179 | 159 | 78 | 283 | **712** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -762,6 +762,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Pentagon releases video of star-shaped UAP captured over Yellow Sea* (`doc-foxnews-2026-07-10-video-star-shaped-uap-yellow-sea`) | Fox News | 2026 | Online video | Pointer only | [Yellow Sea, 2025 (unresolved UAP report, infrared clip PR104)](events/yellow-sea-2025.md) |  |
 | *UFO Disclosure Forum 2026: Full Livestream \| Experts, Lawmakers & Scientists* (`doc-newsnation-2026-06-25-forum-livestream`) | NewsNation | 2026 | Online video | Pages or parts checked | [Disclosure Forum 2026, Kennedy Caucus Room, Washington, 25 June 2026](events/disclosure-forum-2026-06-25.md) |  |
 | *Washington talks UFO's at UAP Disclosure Forum* (`doc-hill-2026-06-25-forum-livestream`) | The Hill | 2026 | Online video | Pages or parts checked | [Disclosure Forum 2026, Kennedy Caucus Room, Washington, 25 June 2026](events/disclosure-forum-2026-06-25.md) |  |
+| *"The 1971 UFO Encounter That Baffled Canadian Police" (online video)* (`doc-campbellton-1971-video-1971-ufo-encounter-baffled-police`) | online video (channel not recorded) | n.d. | Online video | Not located | [Campbellton, New Brunswick, lights near Sugarloaf Mountain, August 1971 (Canadian government file)](events/campbellton-1971-08.md) |  |
 | *2013 Puerto Rico object reconstruction (AARO video)* (`doc-aaro-2025-dvids-2013-puerto-rico-object-reconstruction`) | All-domain Anomaly Resolution Office | n.d. | Online video | Pointer only | [Aguadilla, Puerto Rico thermal video, April 2013 (small warm object filmed from a CBP plane; AARO reads two lanterns)](events/aguadilla-puerto-rico-2013.md) |  |
 | *Injured by the UFO, part 2 (podcast page)* (`doc-podcastufo-injured-by-the-ufo-part-2`) | Podcast UFO (web page, drawing on a researcher's archive) | n.d. | Podcast | Known second-hand | [Beallsville, Ohio, 19 March 1968: a boy's burned jacket](events/beallsville-ohio-1968-03-19.md) |  |
 | *Joe Rogan Experience #1315 - Bob Lazar & Jeremy Corbell* (`doc-jre-2019-06-20-episode-1315`)<br>Episode of The Joe Rogan Experience | The Joe Rogan Experience | n.d. | Podcast | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); The 2017 search of Lazar's business as an attempt to seize element 115 (`clm-lazar-2017-search-element-115`); Element 115 as the fuel of the discs Lazar describes (`clm-lazar-element-115`); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
