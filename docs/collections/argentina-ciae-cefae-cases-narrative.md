@@ -28,9 +28,17 @@ The office describes its work in its closing statistics: every case analysed res
 
 Carlos Ferguson's 2020 critique makes several charges (`ana-ferguson-2020-ciae-selective`). He says the CIAE studies only what is e-mailed to it, mostly photographs of ordinary things. He says it ignored a widely reported pilots' and control-tower sighting at Neuquén in June 2020. He calls its Bariloche searchlight account weak because it rests on one testimony. He also says the civilian advisers of 2011 were replaced by the director's personal choices. A ufology blog's critique of the 2018 report was located but not read (`doc-cico-2019-cefae-2018-report-critique`). Agostinelli, by contrast, presented the identification-first approach as careful and well-founded (`ana-agostinelli-2016-cefae-method`). These analyses stand side by side; the archive does not rank them.
 
-## 5. Still open
+## 5. What the 447 case records show
+
+The archive now holds a record for each sighting printed in the eleven reports, 447 in all, each with one analysis carrying the office's own conclusion (`ana-ciae-...`). By report year they run 10, 40, 18, 21, 24, 76, 44, 68, 82, 36 and 28 from 2015 to 2025; the office's totals are a little higher because they include historic studies. In the office's wording the largest groups of conclusions are living things crossing the lens (131 reports), reflections and other effects in the camera (102), satellites and rocket parts (64), stars, planets and the Moon (56) and drones, balloons and lanterns (53). Planes, ground lights, a winged seed and a leaf account for most of the rest. One 2015 case from a witness who sent no photo is the only one the office calls not resolved (`ana-ciae-2015-03-03-quilmes-r2015p011`). Most identifications are matters of "compatibility": the office writes that a photo is compatible with a bird or that a light is consistent with a drone, and in the type B cases it adds that the explanation is probable, not certain (for example `ana-ciae-2024-12-25-bella-vista-buenos-aires-r2024p089`, where the Moon "could have been" the light). A critic reads this selection of cases and the uniform result differently (`ana-ferguson-2020-ciae-selective`). Neither reading is ranked here.
+
+What is not shown: no case from 2011-2014, the 9 and 11 cases not accepted in 2024 and 2025, and 161 PDF pages not yet read (`oq-argentina-ciae-2011-2014`, `oq-argentina-ciae-unshown-cases`, `oq-argentina-ciae-unread-pages`). A search for one sighting filed under two reports found none.
+
+## 6. Still open
 
 - What the commission did in 2011-2014, and whether any of its papers survive (`oq-argentina-ciae-2011-2014`).
 - Whether the Bariloche "final report" is the 2018 annual report's study (`oq-argentina-ciae-bariloche-final-report`).
 - What the cases not accepted for analysis were, and whether cases without a photo were left out before 2024 (`oq-argentina-ciae-unshown-cases`).
 - The 2018 report's index and statistics give 23 and 22 cases (`cf-argentina-ciae-2018-case-count`).
+- The 161 unread PDF pages, chiefly the historic studies (`oq-argentina-ciae-unread-pages`).
+- Whether the A/B typing began with the 2019 report or the 2022 report (`oq-argentina-ciae-typing-start`).

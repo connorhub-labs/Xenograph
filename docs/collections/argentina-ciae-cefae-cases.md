@@ -8,11 +8,11 @@ This is a collection (`col-argentina-ciae-cefae-cases`): the eleven annual "Info
 | Releases | 11 | 11 files in the publisher's counts |
 | Documents | 21 | 18 verified, 2 located, 1 secondary_only |
 | Events | 3 |  |
-| Analyses | 46 | 6 different authors |
-| Reports | 42 |  |
+| Analyses | 454 | 8 different authors |
+| Reports | 447 |  |
 | People | 1 |  |
 | Conflicts | 1 | 1 open |
-| Open questions | 3 |  |
+| Open questions | 5 |  |
 | Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -140,8 +140,64 @@ The El Sauce (Mendoza) case of 1968 is also Argentine but is not discussed in th
 
 ## 3. Reading method
 
-Batches of about 50 PDF pages are read case by case on the page images, with the PDF's own text layer as a guide. One light report per distinct sighting, in `data/reports/argentina-ciae/<yyyy>/`, with an ID made of the date, the place and a key of the report year and the PDF page where the case starts (`ciae-2015-12-15-mar-del-plata-r2016p005`). The office's conclusion becomes an analysis `ana-<report id>` authored by CEFAE or CIAE, with the conclusion's wording quoted. Witnesses are never named, although most cases are titled with the witness's name; the reports say this was done with consent, but the archive keeps private people unnamed. The source datasheet `argentina-ciae` summarises the method. A trial read 74 PDF pages from two periods (2016 report, PDF pp. 5-38; 2023 report, pp. 6-45) and made 42 reports; a second reading against the page images found 5 errors in about 600 checked facts (2 of them in wording or the seen flag, 3 dates given differently in the index), all corrected.
+Batches of about 50 PDF pages are read case by case on the page images, with the PDF's own text layer as a guide. One light report per distinct sighting, in `data/reports/argentina-ciae/<yyyy>/`, with an ID made of the date, the place and a key of the report year and the PDF page where the case starts (`ciae-2015-12-15-mar-del-plata-r2016p005`). The office's conclusion becomes an analysis `ana-<report id>` authored by CEFAE or CIAE, with the conclusion's wording quoted. Witnesses are never named, although most cases are titled with the witness's name; the reports say this was done with consent, but the archive keeps private people unnamed. The source datasheet `argentina-ciae` summarises the method. A trial read 74 PDF pages from two periods (2016 report, PDF pp. 5-38; 2023 report, pp. 6-45) and made 42 reports; a second reading against the page images found 5 errors in about 600 checked facts (2 of them in wording or the seen flag, 3 dates given differently in the index), all corrected. Twenty further batches then covered the rest: the archive now holds 447 reports and one analysis for each, listed as members of this collection together with the three events they cite.
+
+What was read: each report's `source_ref` and the pages in its values name the PDF pages it rests on, and each annual report's `availability.pages_read` is the union of those pages plus the index and closing-statistics pages. In all, 1,024 of the 1,185 PDF pages were read and 161 were not (cover pages; the historic studies of 2017 pp. 52-74, 2018 pp. 49-80 including the Bariloche study, 2021 pp. 88-108 and 2025 pp. 105-166; p. 98 of 2024). The open question `oq-argentina-ciae-unread-pages` lists them. No other record's reading status was changed. A search for one sighting filed twice (same date and place) found none: the pairs that share a date and a town are different cases (different times, witnesses and evidence), so all 447 reports stand.
 
 ## 4. Source mix
 
 Official: the eleven reports, the office's page, staff list and activity history. Press: La Nación (2016, `doc-lanacion-2016-05-24-cefae-resultados`); more press coverage is named in the activity history but not read. UFO-research side: a critique by the ufologist Carlos Ferguson, who says he was a civilian adviser in 2011 (`doc-ferguson-2020-10-19-ciae-ineficiente-selectivo`, `ana-ferguson-2020-ciae-selective`); a 2019 ufology blog critique located but not read (`doc-cico-2019-cefae-2018-report-critique`). Writers sympathetic to the office: the journalist Alejandro Agostinelli (`doc-agostinelli-2016-09-17-cefae-vallee`); several well-known skeptical analysts are listed as the office's foreign collaborators. Academic: none found. The press, academic and proponent sides are thin; the witnesses' own accounts appear only as the office prints them.
+
+## 5. Counts by year
+
+Two counts are given. "Report" is the annual report in which a case is printed (the archive's records, one per sighting; the office's own totals, which include historic studies, are in section 1). "Sighting" is the year of the sighting as the report prints it; 19 reports have no full date, and the oldest sightings are a few historic ones sent in late.
+
+| Year | Records by report year | Records by sighting year |
+|---|---|---|
+| 1972-2014 (historic or late) | 0 | 44 (1972: 1; 2000: 1; 2005: 1; 2008: 2; 2009: 5; 2010: 5; 2011: 6; 2012: 6; 2013: 8; 2014: 9) |
+| 2015 | 10 | 16 |
+| 2016 | 40 | 25 |
+| 2017 | 18 | 24 |
+| 2018 | 21 | 23 |
+| 2019 | 24 | 24 |
+| 2020 | 76 | 61 |
+| 2021 | 44 | 48 |
+| 2022 | 68 | 51 |
+| 2023 | 82 | 63 |
+| 2024 | 36 | 29 |
+| 2025 | 28 | 20 |
+| No full date | - | 19 |
+| Total | 447 | 447 |
+
+The archive holds fewer records than the office's totals in 2017 (18 of 19), 2018 (21 of 22) and 2021 (44 of 45), because historic studies and material investigations were not made into sighting reports. The office counts ten Starlink satellite trains among its 76 cases of 2020.
+
+## 6. What the reports identified the sightings as
+
+These are the office's identifications, recorded as attributed analyses (`ana-ciae-...`, author CEFAE or CIAE); the archive does not say whether any is right. For counting, each analysis carries a cause group, a label the archive derived from the office's own wording (`evaluation_as_written`); the wording stays in the record.
+
+| Cause group (archive label) | Reports | Examples of the office's wording, translated |
+|---|---|---|
+| biological | 131 | a bird, an insect, a moth or butterfly crossing in front of the lens |
+| optical | 102 | lens flare, a reflection, dust or a droplet on the lens |
+| astronautical | 64 | Starlink or other satellites, re-entering rocket parts |
+| astronomical | 56 | a planet, a star, the Moon |
+| airborne object | 53 | a drone with lights, a balloon, a lantern |
+| aeronautical | 25 | a plane or helicopter |
+| ground object | 8 | a searchlight or other light on the ground |
+| other | 4 | a winged seed, a leaf, hung objects |
+| meteorological | 1 | |
+| image edit | 1 | marks "consistent with" editing marks |
+| not resolved | 1 | 2015, Quilmes: no photo or video was sent |
+| no group (a recategorized case) | 1 | |
+
+From the 2019 report on, the analyses record a type on the French GEIPAN model: A (explained) or B (probably explained). Counts of A and B by report year: 2019, 17 A and 7 B; 2020, 56 and 20; 2021, 24 and 20; 2022, 38 and 30; 2023, 55 and 27; 2024, 23 and 13; 2025, 15 and 12 (one case untyped). The analyses of the 2015-2018 reports record no type. Earlier text of this write-up and the collection's summary placed the start of typing in 2022; the analyses cite 2019 pages, so the point is open until the 2019 pages are re-read (`oq-argentina-ciae-typing-start`). In its closing statistics each year the office reports every analysed case as resolved (`ana-ciae-2015-2025-annual-conclusions`), save the one 2015 case.
+
+A critic's view, side by side: Carlos Ferguson writes that the office studies only what is e-mailed to it (`ana-ferguson-2020-ciae-selective`).
+
+## 7. What is not published
+
+- **2011-2014.** The office dates from 6 May 2011, but no case report from 2011-2014 has been found; the first annual report appeared in December 2015 and covers cases from November 2014 (`oq-argentina-ciae-2011-2014`).
+- **Cases not accepted.** The 2024 report counts 9 cases not accepted for analysis and the 2025 report 11; the cases themselves are not shown and the reports' own statistics are the only record (`oq-argentina-ciae-unshown-cases`). Earlier reports do not say whether such cases were left out.
+- **Cases without evidence.** The method asks for a testimony and a photo, video or material evidence; one 2015 case without either is the only one called not resolved.
+- **Witnesses.** Most cases are titled with the witness's name in the PDFs, by the reports' own account with consent; the archive's records leave names out.
+- **Unread pages.** 161 PDF pages are not yet read (section 3).
