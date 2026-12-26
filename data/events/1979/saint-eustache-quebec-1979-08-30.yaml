@@ -1,0 +1,131 @@
+id: evt-saint-eustache-1979-08-30
+record_type: event
+event_kind: encounter
+record_status: complete
+title: Saint-Eustache, Quebec, circular object and helicopter-like noise, 30 August 1979
+category: uap
+period:
+  start: '1979-08-30'
+  end: '1979-08-30'
+description: "A handwritten phone note in the National Research Council file N79/69 (31 August 1979) records a caller's account: a circular object about 500 ft from a house at Saint-Eustache, said to have been seen by 15 witnesses at 11:15 on 30 August 1979 (clear sky, a little haze over Montreal). The note gives a terrible noise like a helicopter taking off for about 5 minutes, a stable low position, variable movement including an abrupt movement to avoid a DC-9, and a take-off in which it turned on itself faster and faster. It adds, as hearsay, that tower staff saw it on radar as it crossed the DC-9, and that five people of Saint-Eustache saw it lift off. The one-page note is the only source read; no press, research-side comment on this case, skeptic comment or official explanation has been found. A web compilation known only from search summaries gives a longer account (airport, plane, five hours); it was not read."
+region: Saint-Eustache, north of Montreal, Quebec, Canada
+write_up: docs/events/saint-eustache-quebec-1979-08-30.md
+case_types: [radar_visual]
+duration:
+  as_written: "(5 min)"
+  note: The 5 minutes is attached to the noise on the note. A web compilation known from summaries gives about five hours (not read).
+  source: doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69
+witnesses_summary:
+- role: civilian
+  note: Fifteen witnesses in all, by one caller; five people of Saint-Eustache are said to have seen the lift-off.
+  source: doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69
+objects_summary:
+  text: A circular object about 500 ft from a house, stable at low altitude, noisy like a helicopter taking off, then turning on itself faster and faster and lifting off.
+  source: doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69
+members:
+  reports: [canada-1979-08-30-saint-eustache-p4114]
+  documents: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69, doc-rune-galactic-ufoheal2-saint-eustache, doc-garpan-chronologie-ufologie-quebec, doc-lac-foia-part-14]
+  people: ['witness:saint-eustache-1979-08-30-caller', 'group:saint-eustache-1979-08-30-witnesses', 'anon:saint-eustache-1979-08-30-police-sergeant']
+timeline:
+  - when: 1979-08-30 11:15 as written (about 23:15 local, computed)
+    start: '1979-08-30'
+    what: Sighting at Saint-Eustache as given by the caller; time written 11:15, and the note's Z entry implies evening.
+    records: [canada-1979-08-30-saint-eustache-p4114]
+    sources: [{ref: doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69, strength: verified_primary}]
+  - when: 1979-08-31 04:15 Z as written
+    start: '1979-08-31'
+    what: The note gives the Z equivalent 04:15 on 31 August (23:15 daylight time would be 03:15 Z, computed).
+    records: [canada-1979-08-30-saint-eustache-p4114]
+    sources: [{ref: doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69, strength: verified_primary}]
+  - when: 1979-08-31
+    start: '1979-08-31'
+    what: The caller phones the National Research Council and a staff member writes the note (file N79/69). Nothing later is in the file.
+    records: [canada-1979-08-30-saint-eustache-p4114]
+    sources: [{ref: doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69, strength: verified_primary}]
+conflicts:
+- id: cf-saint-eustache-place
+  record: canada-1979-08-30-saint-eustache-p4114
+  field: location
+  description: The existing report record gives the place as near Mirabel; the page reads "Près de Mirabelle".
+  status: open
+  candidates:
+  - value: Report record summary
+    refs: [canada-1979-08-30-saint-eustache-p4114]
+  - value: Page wording "Près de Mirabelle"
+    refs: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69]
+  next_step: "Lean: the page wording stands as written. Next: check a map of the Saint-Eustache and Mirabel area and amend the report location wording."
+- id: cf-saint-eustache-time
+  record: canada-1979-08-30-saint-eustache-p4114
+  field: observed.start
+  description: The note writes 11:15 for the sighting and 04:15 Z on 31 August; 23:15 daylight time would be 03:15 Z (computed), so the two entries differ by an hour.
+  status: open
+  candidates:
+  - value: 11:15 as written
+    refs: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69]
+  - value: 04:15 Z as written
+    refs: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69]
+  next_step: "Lean: both are recorded as written. Next: look for a second copy of the time (press, police log)."
+- id: cf-saint-eustache-radar
+  record: canada-1979-08-30-saint-eustache-p4114
+  field: sensors
+  description: The note says, as hearsay, that tower staff saw it on radar as it crossed the DC-9. A web compilation known from summaries says the airport said it could see it (no radar mentioned). No tower, radar, informant or official confirmation is stated.
+  status: open
+  candidates:
+  - value: Tower staff saw it on radar (relayed)
+    refs: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69]
+  - value: Airport said it saw it too (summary, not read)
+    refs: [doc-rune-galactic-ufoheal2-saint-eustache]
+  next_step: "Lean: neither is confirmed. Next: look for Transport Canada, Mirabel or Dorval tower records."
+- id: cf-saint-eustache-duration
+  record: canada-1979-08-30-saint-eustache-p4114
+  field: duration
+  description: The note gives about 5 minutes for the noise before the lift-off; a web compilation known from summaries says it left about five hours later. The two may not describe the same quantity.
+  status: open
+  candidates:
+  - value: Noise about 5 min, then lift-off
+    refs: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69]
+  - value: About five hours (summary, not read)
+    refs: [doc-rune-galactic-ufoheal2-saint-eustache]
+  next_step: "Lean: not comparable until the web page is read. Next: read the compilation entry and find its source."
+open_questions:
+- id: oq-saint-eustache-tower
+  question: Which tower and radar are meant, and who told the caller? Is there any Transport Canada or Mirabel record?
+- id: oq-saint-eustache-dc9
+  question: Which DC-9 flight was it, and is "9 à 10,000 pi" its altitude or the object's? The page is ambiguous.
+- id: oq-saint-eustache-place
+  question: Is the place "Mirabelle" the Mirabel airport area, as the report record has it?
+- id: oq-saint-eustache-time
+  question: Is the time 11:15 in the evening, and why is the Z entry an hour off the computed value?
+- id: oq-saint-eustache-garpan
+  question: Is the "Cas RR3 de Saint-Eustache" listed in the GARPAN chronology this event? No date or description is given there.
+- id: oq-saint-eustache-compilation
+  question: What is the origin of the longer account in the web compilation, and does it describe this case?
+- id: oq-saint-eustache-follow-up
+  question: Did the National Research Council reply or evaluate? Nothing on pp. 4114-4115.
+- id: oq-saint-eustache-press
+  question: Did Montreal press report it between 31 August and 2 September 1979? Not searched (library or login needed).
+claims_ledger:
+- claim: Tower staff saw the object on radar as it crossed the DC-9, toward Quebec.
+  status_as_written: Relayed by the caller ("the guys of the tower"); no source named.
+  refs: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69]
+- claim: The object made an abrupt movement to avoid a DC-9.
+  status_as_written: In the caller's account on the note.
+  refs: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69]
+- claim: Five people of Saint-Eustache saw it lift off.
+  status_as_written: On the note (a digit written over a struck word).
+  refs: [doc-lac-foia-1979-08-31-saint-eustache-phone-note-n79-69]
+- claim: The object left about five hours later and left circular marks in the field.
+  status_as_written: Per search-result summaries of a web compilation; not read.
+  refs: [doc-rune-galactic-ufoheal2-saint-eustache]
+narrative_drift:
+- topic: Length of the event
+  earliest: "Note of 31 August 1979: noise about 5 minutes, then it turned on itself and lifted off."
+  later: "Undated web compilation (summaries only): the object left about five hours later, with marks in the field."
+  note: The two are not shown to describe the same quantity; the later text is undated and unread.
+- topic: Radar and the airport
+  earliest: "Note: tower staff reportedly saw it on radar as it crossed the DC-9."
+  later: "Web compilation (summaries only): the airport said it saw it too, a plane was sent, and the object went dark and returned twice."
+  note: The plane and the returns are not on the note.
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude)
