@@ -11,7 +11,7 @@ A United States Air Force night-fighter crew off Kyushu reported six radar inter
 <!-- xenograph:counts evt-fukuoka-japan-1948-10-15 -->
 | Kind | Count | Breakdown |
 |---|---|---|
-| Reports | 1 | 0 Project Blue Book, 1 from other documents |
+| Reports | 2 | 1 Project Blue Book, 1 from other documents |
 | Documents | 6 | 5 verified, 1 verified_ocr |
 | People | 6 | 6 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
