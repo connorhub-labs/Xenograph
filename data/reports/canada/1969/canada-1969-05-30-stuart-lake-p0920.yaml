@@ -8,15 +8,27 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: 10:45 PM 30 May 69 (telephone note of 5 Jun 69; the Kenora report says 31 May); time 10:45 pm
-    value: '1969-05-30'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-sonnet-5-5@2026-12-25
-    ref: doc-lac-foia-part-04
-    pages: running p. 920,923,924 (Part 04, PDF p. 20,23,24)
-    verification: verified
+    as_written: 10:45 PM 30 May 69 (telephone note, 5 Jun 69, and Winnipeg memo of 17 Jun 69); 31 MAY 69 (Kenora Detachment report of 23 Jun 69)
+    status: conflicting
+    candidates:
+      - value: '1969-05-30'
+        as_written: 10:45 PM 30 May 69
+        origin: extracted
+        ref: doc-lac-foia-part-04
+        pages: running p. 924 (Part 04, PDF p. 24)
+        verification: verified
+      - value: '1969-05-30'
+        as_written: 30 May 69 (Winnipeg memo of 17 Jun 69)
+        origin: extracted
+        ref: doc-lac-foia-p7896-7907-kenora-rabbit-lake-1969
+        pages: running pp. 7905, 7907
+        verification: verified
+      - value: '1969-05-31'
+        as_written: 31 MAY 69
+        origin: extracted
+        ref: doc-lac-foia-p7896-7907-kenora-rabbit-lake-1969
+        pages: running p. 7903
+        verification: verified
 location:
   as_written: Stuart Lake, 5 miles east, 100 feet north of Highway 17, ON
   status: known
