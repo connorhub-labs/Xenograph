@@ -31,7 +31,7 @@ How her own account has shifted between the 2004 press profile, the 2010 book an
 
 ### 6 February 1995 (ch. 2, pp. 24-25/347)
 
-About 8 p.m., on the eve of her birthday, she and her husband saw three amber oval lights in a pyramid near the house. She puts them at 3-6 ft across, 50-75 ft up and under 100 yards away. They faded one at a time without a sound. Only one of her 35 mm frames came out at first. Nothing more was seen for 23 months. Stub: `evt-phoenix-paradise-valley-1995-02-06`.
+About 8 p.m., on the eve of her birthday, she and her husband saw three amber oval lights in a pyramid near the house. She puts them at 3-6 ft across, 50-75 ft up and under 100 yards away. They faded one at a time without a sound. Only one of her 35 mm frames came out at first. Nothing more was seen for 23 months. Record and write-up: `evt-phoenix-paradise-valley-1995-02-06` ([write-up](../events/phoenix-paradise-valley-1995-02-06.md)).
 
 ### 22 January - 10 March 1997 (ch. 2, pp. 25-34/347)
 
