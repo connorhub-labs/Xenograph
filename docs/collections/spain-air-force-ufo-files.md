@@ -6,7 +6,7 @@ This is a collection (`col-spain-air-force-ufo-files`): the UFO case files of th
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 3 | 167 files in the publisher's counts |
-| Documents | 116 | 91 verified, 25 located |
+| Documents | 116 | 93 verified, 23 located |
 | Events | 0 |  |
 | Analyses | 15 | 8 different authors |
 | Reports | 23 |  |
