@@ -30,7 +30,8 @@
   }
   /* "Did you mean": a small list of the words in case, topic, claim and collection titles and places
      (/assets/search-words.json, most frequent first, written by build_site.py), loaded only when a search runs.
-     A query word that is not in the list (nor the start of a word in it) is matched against it by edit distance. */
+     A query word that is not in the list (nor the start of a word in it) is matched against it by edit distance.
+     A word no page holds is searched as that spelling straight away (smartSearch); otherwise the spelling is offered. */
   var wordsPromise = null;
   function words() {
     if (!wordsPromise) {
@@ -61,16 +62,17 @@
     }
     return prev[b.length];
   }
+  /* {text, parts: [{i, from, to}]} for a query with words that look misspelled (i: the word's place in it), or null */
   function suggestion(q) {
-    var toks = norm(q).toLowerCase().split(/\s+/).filter(Boolean);
-    if (!toks.length || ID_LIKE.test(norm(q)) && /\d/.test(q)) return Promise.resolve(null);
+    var raw = norm(q).split(/\s+/).filter(Boolean);
+    if (!raw.length || ID_LIKE.test(norm(q)) && /\d/.test(q)) return Promise.resolve(null);
     return words().then(function (W) {
       if (!W.list.length) return null;
-      var changed = false;
-      var out = toks.map(function (t) {
-        var w = t.replace(/[^a-zÀ-ɏ'-]/g, "");
-        if (w.length < 4 || W.set[w]) return t;
-        for (var k = 0; k < W.list.length; k++) { if (W.list[k].indexOf(w) === 0) return t; }   /* 'saucer' of 'saucers' */
+      var parts = [];
+      raw.forEach(function (orig, n) {
+        var w = orig.toLowerCase().replace(/[^a-z\u00c0-\u024f'-]/g, "");
+        if (w.length < 4 || W.set[w]) return;
+        for (var k = 0; k < W.list.length; k++) { if (W.list[k].indexOf(w) === 0) return; }   /* 'saucer' of 'saucers' */
         var max = w.length >= 7 ? 2 : 1, best = null, bestD = max + 1;
         for (var i = 0; i < W.list.length && bestD > 0; i++) {
           var c = W.list[i];
@@ -78,14 +80,42 @@
           var d = editDistance(w, c, max);
           if (d < bestD) { bestD = d; best = c; }       /* the list is most frequent first: ties keep the commoner */
         }
-        if (best) {
-          changed = true;
-          var orig = norm(q).split(/\s+/)[toks.indexOf(t)] || "";     /* keep the reader's capital: Roswell */
-          return /^[A-Z]/.test(orig) ? best.charAt(0).toUpperCase() + best.slice(1) : best;
-        }
-        return t;
+        /* keep the reader's capital: Roswell */
+        if (best) parts.push({ i: n, from: w, to: /^[A-Z]/.test(orig) ? best.charAt(0).toUpperCase() + best.slice(1) : best });
       });
-      return changed ? out.join(" ") : null;
+      return parts.length ? { text: swapWords(q, parts), parts: parts } : null;
+    });
+  }
+  function swapWords(q, parts) {
+    var t = norm(q).split(/\s+/);
+    parts.forEach(function (p) { t[p.i] = p.to; });
+    return t.join(" ");
+  }
+  function fold(s) { return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+  /* does any page really hold this word? Pagefind falls back to shorter words ('rosewell' finds 'rose'), so a result
+     alone says nothing: look for the word in the text of the best matches (a page that holds it ranks above those) */
+  function inArchive(pf, w) {
+    return pf.search(w).then(function (res) {
+      return Promise.all(res.results.slice(0, 12).map(function (x) { return x.data(); }));
+    }).then(function (data) {
+      var f = fold(w);
+      return data.some(function (d) { return fold((d.meta && d.meta.title) + " " + d.content).indexOf(f) >= 0; });
+    }).catch(function () { return true; });
+  }
+  /* the search both boxes run: {res, used, dym}. Words that are in no page are read as their nearest known spelling
+     (used: the query searched instead); a word that is in the archive is kept, with the other spelling offered (dym). */
+  function smartSearch(pf, q, opts, exact) {
+    var first = pf.search(q || null, opts || {});
+    if (!q) return first.then(function (res) { return { res: res }; });
+    return Promise.all([first, suggestion(q)]).then(function (x) {
+      var res = x[0], s = x[1];
+      if (!s || exact) return { res: res, dym: s && !exact ? s.text : null };
+      return Promise.all(s.parts.map(function (p) { return inArchive(pf, p.from); })).then(function (found) {
+        var absent = s.parts.filter(function (p, i) { return !found[i]; });
+        if (!absent.length) return { res: res, dym: s.text };
+        var used = swapWords(q, absent);
+        return pf.search(used, opts || {}).then(function (r2) { return r2.results.length ? { res: r2, used: used } : { res: res, dym: s.text }; });
+      });
     });
   }
   function dymNode(s, cls) {
@@ -93,6 +123,16 @@
     p.appendChild(doc.createTextNode("Did you mean "));
     var a = el("a", null, s); a.href = "/search/?q=" + encodeURIComponent(s);
     p.appendChild(a); p.appendChild(doc.createTextNode("?"));
+    return p;
+  }
+  /* "Showing results for Roswell": says plainly that the search was read as another spelling, with a way back */
+  function usedNode(q, used, tag) {
+    var p = el(tag, (tag === "li" ? "pop-note " : "") + "dym");
+    p.appendChild(doc.createTextNode("Showing results for "));
+    p.appendChild(el("strong", null, used));
+    p.appendChild(doc.createTextNode(". "));
+    var a = el("a", null, "Search for \u201c" + q + "\u201d instead"); a.href = "/search/?q=" + encodeURIComponent(q) + "&exact=1";
+    p.appendChild(a);
     return p;
   }
   /* among the first results, whole cases, topics, claims and collections come before their parts (rank kept otherwise) */
@@ -188,9 +228,9 @@
       Promise.all([ids(), pagefind().catch(function () { return null; })]).then(function (r) {
         var map = r[0], pf = r[1];
         var hit = exactId(map, q), pre = prefixIds(map, q, 5);
-        var p = pf ? pf.search(q).catch(function () { return null; }) : Promise.resolve(null);
-        return Promise.all([p, hit ? null : suggestion(q)]).then(function (rs) {
-          var res = rs[0], dym = rs[1];
+        var p = pf ? smartSearch(pf, q, null, !!hit || pre.length > 0).catch(function () { return {}; }) : Promise.resolve({});
+        return p.then(function (found) {
+          var res = found.res, dym = found.dym, used = found.used;
           var top = res ? Promise.all(res.results.slice(0, 14).map(function (x) { return x.data(); })) : Promise.resolve([]);
           return top.then(function (data) {
             if (my !== seq) return;
@@ -199,14 +239,15 @@
             pop.textContent = "";
             var ul = el("ul", "pop-list");
             ul.setAttribute("aria-label", "Search suggestions");
-            if (dym) ul.appendChild(dymNode(dym, "li"));
+            if (used) ul.appendChild(usedNode(q, used, "li"));
+            else if (dym) ul.appendChild(dymNode(dym, "li"));
             if (hit) ul.appendChild(idItem(map, hit, "Go to"));
             pre.forEach(function (k) { if (k !== hit) ul.appendChild(idItem(map, k)); });
             data.forEach(function (d) { ul.appendChild(fromData(d)); });
             if (!pf) ul.appendChild(el("li", "pop-note", "The search index is not available on this copy of the site."));
             else if (!data.length && !hit && !pre.length) ul.appendChild(el("li", "pop-note", "No matches."));
             pop.appendChild(ul);
-            var all = el("a", "pop-all", res ? "All " + res.results.length + " results for “" + q + "”" : "Search page");
+            var all = el("a", "pop-all", res ? "All " + res.results.length + " results for “" + (used || q) + "”" : "Search page");
             all.href = "/search/?q=" + encodeURIComponent(q);
             pop.appendChild(all);
             open();
@@ -254,7 +295,7 @@
     ["from", "to", "country", "kind", "source", "sort"].forEach(function (k) { if (params.get(k) && filters.elements[k]) filters.elements[k].value = params.get(k); });
     if (params.get("event")) { var r = filters.querySelector('input[name="event"][value="' + CSS.escape(params.get("event")) + '"]'); if (r) r.checked = true; }
 
-    var state = { list: [], shown: 0, seq: 0 };
+    var state = { list: [], shown: 0, seq: 0, exact: params.get("exact") === "1" };   /* exact: search the words as typed */
     function readFilters() {
       var f = {}, types = [];
       filters.querySelectorAll('input[name="type"]:checked').forEach(function (c) { types.push(c.value); });
@@ -279,6 +320,7 @@
     function syncUrl(q, r) {
       var p = new URLSearchParams();
       if (q) p.set("q", q);
+      if (q && state.exact) p.set("exact", "1");
       r.types.forEach(function (t) { p.append("type", t); });
       if (filters.elements.from.value) p.set("from", filters.elements.from.value);
       if (filters.elements.to.value) p.set("to", filters.elements.to.value);
@@ -323,15 +365,6 @@
       take();
     }
     var dymBox = doc.querySelector("[data-search-dym]");
-    function showSuggestion(q, my) {
-      if (!dymBox) return;
-      dymBox.textContent = ""; dymBox.hidden = true;
-      if (!q) return;
-      suggestion(q).then(function (s) {
-        if (my !== state.seq || !s) return;
-        dymBox.appendChild(dymNode(s)); dymBox.hidden = false;
-      });
-    }
     var run = debounce(function () {
       var q = norm(input.value), r = readFilters(), my = ++state.seq;
       syncUrl(q, r);
@@ -348,12 +381,15 @@
         var opts = { filters: r.filters };
         var sort = filters.elements.sort.value;
         if (sort) opts.sort = { year: sort };
-        return pf.search(q || null, opts).then(function (res) {
+        return smartSearch(pf, q, opts, state.exact || !!hit).then(function (found) {
           if (my !== state.seq) return;
+          var res = found.res;
           state.list = res.results; state.shown = 0;
           countLabels(res.filters);
           var n = res.results.length;
-          if (!hit) showSuggestion(q, my);
+          if (dymBox && (found.used || found.dym)) {
+            dymBox.appendChild(found.used ? usedNode(q, found.used, "p") : dymNode(found.dym)); dymBox.hidden = false;
+          }
           if (hit) results.appendChild(idItem(map, hit, "Go to"));
           prefixIds(map, q, 5).forEach(function (k) { if (k !== hit) results.appendChild(idItem(map, k)); });
           if (!n) {
@@ -365,7 +401,7 @@
             more.hidden = true;
             return;
           }
-          status.textContent = n + " result" + (n === 1 ? "" : "s") + (q ? " for “" + q + "”" : "") +
+          status.textContent = n + " result" + (n === 1 ? "" : "s") + (q ? " for “" + (found.used || q) + "”" : "") +
             ((r.from || r.to) ? " (year range applied as results load)" : "");
           showMore();
         });
@@ -373,7 +409,7 @@
         status.textContent = "The search index could not be loaded. Browse the cases or every record instead.";
       });
     }, 120);
-    input.addEventListener("input", run);
+    input.addEventListener("input", function () { state.exact = false; run(); });
     filters.addEventListener("input", run);
     filters.addEventListener("change", run);
     filters.addEventListener("reset", function () { setTimeout(run, 0); });
