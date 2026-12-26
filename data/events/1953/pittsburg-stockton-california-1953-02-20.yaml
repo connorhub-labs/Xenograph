@@ -1,0 +1,191 @@
+id: evt-pittsburg-stockton-california-1953-02-20
+record_type: event
+event_kind: encounter
+record_status: complete
+title: 'Pittsburg and Stockton, California, 20 February 1953: two light reports by B-25 pilots on one Blue Book card'
+category: uap
+region: Contra Costa and San Joaquin counties, California
+description: On 20 February 1953 Air Force pilots, described on Blue Book's record card as on a B-25 practice bombing run,
+  reported two lights. The first, at Pittsburg, was large and bright yellow, seen for 8 minutes and at first taken for a plane
+  with a landing light. The second, at Stockton at 0730Z on 21 February (2330 PST on 20 February, computed; NICAP gives 10:30
+  p.m.), approached the pilots' aircraft from the north on a collision course, turned east and climbed away fast. The card
+  concludes UNKNOWN with "no case in file". Blue Book's listing enters the two lines separately, so the Stockton entry is
+  the second line of the Pittsburg case. The record rests on one card and NICAP's list; no press, skeptic or case papers were
+  found.
+period:
+  start: '1953-02-20'
+  end: '1953-02-20'
+write_up: docs/events/pittsburg-stockton-california-1953-02-20.md
+case_types:
+  - aircrew
+  - lights
+duration:
+  as_written: 8 minutes (Pittsburg line); not given for Stockton
+  source: bluebook-1953-02-20-pittsburg-california
+witnesses_summary:
+  - role: pilot
+    note: Air Force pilots of a B-25; the card says "Both observers" had considerable flying experience. Number not stated;
+      whether the two lines were the same crew is not stated.
+    source: bluebook-1953-02-20-pittsburg-california
+objects_summary:
+  text: One bright yellow light seen for 8 minutes (Pittsburg); one bright light that approached on a collision course, dimmed,
+    turned east and climbed fast (Stockton).
+  source: bluebook-1953-02-stockton-california
+explanation_families:
+  - id: bluebook_unidentified
+    label: Left unidentified by Blue Book
+members:
+  reports:
+    - bluebook-1953-02-20-pittsburg-california
+    - bluebook-1953-02-stockton-california
+  documents:
+    - doc-bb-1953-02-20-pittsburg-stockton-card
+    - doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nara-1976-t1206-roll-1-index
+    - doc-nara-t1206-roll-17
+    - doc-gross-1953-ufos-history-jan-feb
+    - doc-sparks-2003-bluebook-unknowns-catalog
+  analyses:
+    - ana-bluebook-1953-02-20-pittsburg-stockton-record-card
+    - ana-bluebook-1953-02-stockton-california-af-evaluation
+timeline:
+  - when: Undated
+    start: '1953'
+    what: A check for balloon launches and aircraft in the area is made with negative results; the observers state the object
+      was not a planet or astronomical body.
+    records:
+      - ana-bluebook-1953-02-20-pittsburg-stockton-record-card
+    sources:
+      - ref: doc-bb-1953-02-20-pittsburg-stockton-card
+        strength: verified_primary
+  - when: Undated
+    start: '1953'
+    what: Blue Book concludes UNKNOWN on the record card ("no case in file"); its case listing enters Pittsburg (day 20, "CASE
+      MISSING") and Stockton (no day) as entries 11 and 12 of February 1953, the latter unidentified.
+    records:
+      - ana-bluebook-1953-02-20-pittsburg-stockton-record-card
+      - ana-bluebook-1953-02-stockton-california-af-evaluation
+    sources:
+      - ref: doc-bb-1953-02-20-pittsburg-stockton-card
+        strength: verified_primary
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 20 February 1953 (time not given), Pittsburg
+    start: '1953-02-20'
+    what: Pilots on a B-25 practice bombing run see a large bright yellow light for 8 minutes and first take it for a plane
+      with a landing light; the card gives the course as SSE.
+    records:
+      - bluebook-1953-02-20-pittsburg-california
+    sources:
+      - ref: doc-bb-1953-02-20-pittsburg-stockton-card
+        strength: verified_primary
+      - ref: doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+        strength: secondary_only
+  - when: 20 February 1953, about 2330 PST (0730Z on 21 February per card; 10:30 p.m. per NICAP), Stockton
+    start: 1953-02-20T23:30-08:00
+    what: A bright light approaches the pilots' aircraft from the north on a collision course, appears dimmer as it nears,
+      turns east and accelerates, climbing at about 30 degrees.
+    records:
+      - bluebook-1953-02-stockton-california
+    sources:
+      - ref: doc-bb-1953-02-20-pittsburg-stockton-card
+        strength: verified_primary
+      - ref: doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+        strength: secondary_only
+  - when: Undated (compiled 1970s onward)
+    start: '1976'
+    what: NICAP's list, compiled by Don Berliner from the Maxwell archive and NARA microfilm, prints the two lines as one
+      entry dated 20 February 1953.
+    records: []
+    sources:
+      - ref: doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+        strength: secondary_only
+conflicts:
+  - id: cf-pittsburg-stockton-1953-stockton-time
+    record: bluebook-1953-02-stockton-california
+    field: observed.start
+    status: open
+    description: The record card gives the Stockton line as 21/0730Z, which is 2330 PST on 20 February (computed); NICAP's
+      list gives 10:30 p.m. The two differ by one hour; no source says which is right.
+    candidates:
+      - value: 21/0730Z (2330 PST on 20 Feb, computed)
+        refs:
+          - doc-bb-1953-02-20-pittsburg-stockton-card
+      - value: 10:30 p.m.
+        refs:
+          - doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+    next_step: 'Lean: none. Next: find the case papers or a contemporary note giving the local time; check NICAP''s entry
+      against the NARA microfilm frame.'
+open_questions:
+  - id: oq-pittsburg-stockton-1953-crew
+    question: Were the two lines seen by one B-25 crew on one flight, or by two? The card says "Both observers" and "one"
+      object but does not say.
+    records:
+      - bluebook-1953-02-20-pittsburg-california
+      - bluebook-1953-02-stockton-california
+  - id: oq-pittsburg-stockton-1953-case-papers
+    question: Where are the case papers? The card says "no case in file", the listing marks Pittsburg "CASE MISSING", and
+      the NARA catalog number of the file was not identified.
+    records:
+      - bluebook-1953-02-20-pittsburg-california
+  - id: oq-pittsburg-stockton-1953-press
+    question: Did any newspaper report the lights? None was found; the Stockton, Sacramento and Contra Costa papers were not
+      searched.
+    records:
+      - bluebook-1953-02-stockton-california
+  - id: oq-pittsburg-stockton-1953-literature
+    question: What do Gross's chronology, Sparks's catalogue and a UFO Casebook page that lists a Stockton ground sighting
+      on the same date say? They were located but not read; the ground sighting may belong to another entry and nothing is
+      taken from it.
+    records:
+      - bluebook-1953-02-stockton-california
+  - id: oq-pittsburg-stockton-1953-base
+    question: Which unit and airfield flew the B-25 and where was the aircraft at each sighting? The card names neither.
+    records:
+      - bluebook-1953-02-20-pittsburg-california
+      - bluebook-1953-02-stockton-california
+claims_ledger:
+  - claim: The Pittsburg light was a large bright yellow light seen for 8 minutes and was at first taken for a plane with
+      a landing light.
+    status_as_written: Record card summary of the pilots' report; the card words it as "definitely not similar to an a/c"
+      (faint).
+    refs:
+      - doc-bb-1953-02-20-pittsburg-stockton-card
+  - claim: The Stockton light approached on a collision course, dimmed, turned east and climbed away fast.
+    status_as_written: Record card summary; NICAP's list repeats it.
+    refs:
+      - doc-bb-1953-02-20-pittsburg-stockton-card
+      - doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+  - claim: Balloon launches and aircraft in the area were checked with negative results.
+    status_as_written: Card comment; no records of the check are in the scanned file.
+    refs:
+      - doc-bb-1953-02-20-pittsburg-stockton-card
+  - claim: The object was not a planet or other astronomical body.
+    status_as_written: The observers' statement as recorded on the card.
+    refs:
+      - doc-bb-1953-02-20-pittsburg-stockton-card
+narrative_drift:
+  - topic: Date of the Stockton line
+    earliest: 'Blue Book listing: February 1953, no day'
+    later: 'Record card and NICAP: 20 February 1953 (card in Zulu time, 21 Feb 0730Z)'
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-bb-1953-02-20-pittsburg-stockton-card
+      - doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+  - topic: Time of the Stockton line
+    earliest: 'Card: 0730Z on 21 February (2330 PST on 20 February, computed)'
+    later: 'NICAP: 10:30 p.m.'
+    refs:
+      - doc-bb-1953-02-20-pittsburg-stockton-card
+      - doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+  - topic: Number of entries
+    earliest: 'Listing: two entries, Pittsburg (day 20) and Stockton (no day)'
+    later: 'Card and NICAP: one case with two lines'
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-bb-1953-02-20-pittsburg-stockton-card
+      - doc-nicap-berliner-bluebook-unknowns-list-pittsburg-stockton
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude)
