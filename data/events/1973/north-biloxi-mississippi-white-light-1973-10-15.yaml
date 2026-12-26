@@ -1,28 +1,149 @@
 id: evt-north-biloxi-mississippi-white-light-1973-10-15
 record_type: event
 event_kind: encounter
-record_status: stub
-title: "North Biloxi, Mississippi, white object with red and yellow lights, 15 October 1973"
+record_status: in_progress
+title: North Biloxi, Mississippi, white object with red and yellow lights, 15 October 1973
 category: uap
 period:
-  start:
-    as_written: '1973-10-15'
-    value: '1973-10-15'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
-region: Mississippi Gulf Coast
-description: 'An AP story of 16 October 1973 (Alexandria Town Talk, p. B14) says that on Monday 15 October a coast television
-  station received reports from residents who described a white object with red and yellow lights, that a resident of
-  D''Lo, Miss., said his car stalled when he tried to follow it, and that a North Biloxi woman said something flew low
-  over her home, causing television and telephone interference, and lit her yard like a floodlight. The Harrison County
-  sheriff''s office attributed two sightings to passing planes, and no radar contact was reported except a civil-defense
-  director''s note that a radar was briefly knocked out the night before. Not compiled yet: nothing beyond that one
-  article has been checked.'
+  start: '1973-10-15'
+  end: '1973-10-15'
+region: Mississippi Gulf Coast (D'Lo to North Biloxi)
+description: 'One AP story, printed on 16 October 1973, is the only account read. It says that on Monday night 15 October,
+  a few days after the Pascagoula abduction claim, reports came in from D''Lo to North Biloxi. A coast television station
+  said residents described nearly the same thing: a white object with red and yellow lights. A D''Lo man said his car quit
+  when he tried to follow it; a North Biloxi woman said something flew low over her home, interfered with television and telephone
+  and lit her yard like a floodlight. The Harrison County sheriff''s office put two sightings down to passing planes, Gulfport
+  police said calls came about one a minute for a short time and no new sighting was confirmed, and no radar contact was reported
+  for Monday. The sources are thin: one printing, press only, and no official file, research-group account or skeptic account
+  was found.'
+write_up: docs/events/north-biloxi-mississippi-white-light-1973-10-15.md
 referenced_by:
   - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
-members: {}
+members:
+  reports:
+    - rpt-1973-10-15-d-lo-car-stall-white-light
+    - rpt-1973-10-15-north-biloxi-low-flyover-floodlight
+  documents:
+    - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
+    - doc-ap-1973-10-16-experts-flock-to-ufo-site
+    - doc-dailyherald-1973-10-16-gulfport-more-ufo-sightings-reported
+  analyses:
+    - ana-harrison-county-sheriff-1973-10-16-passing-aircraft
+  people:
+    - witness:north-biloxi-1973-10-d-lo-man
+    - witness:north-biloxi-1973-10-north-biloxi-woman
+    - person:john-marshall-harrison-county-ms-deputy
+    - person:james-thornhill-columbia-ms
+case_types:
+  - lights
+  - other
+witnesses_summary:
+  - role: civilian
+    count: 2
+    note: A D'Lo man and a North Biloxi woman; unnamed here. A television station and Gulfport police also received calls
+      from others, number not stated.
+    source: doc-ap-1973-10-16-experts-flock-to-ufo-site
+objects_summary:
+  text: A white object with red and yellow lights (residents' calls, per a television station); one flew low over a house
+    and lit the yard like a floodlight.
+  source: rpt-1973-10-15-north-biloxi-low-flyover-floodlight
+explanation_families:
+  - id: passing_aircraft
+    label: Passing planes (sheriff's office remark)
+  - id: not_settled
+    label: Left open
+timeline:
+  - when: 14 October 1973 (Sunday night)
+    start: '1973-10-14'
+    what: A civil-defense official says his radar was knocked out for a time by what he believed was a UFO (AP; see the Columbia
+      radar record).
+    records:
+      - evt-columbia-mississippi-radar-1973-10
+    sources:
+      - ref: doc-ap-1973-10-16-experts-flock-to-ufo-site
+        strength: verified_primary
+  - when: 15 October 1973 (Monday night)
+    start: '1973-10-15'
+    what: 'Reports run from D''Lo to North Biloxi: the D''Lo car stall, the North Biloxi low pass, calls to a coast television
+      station and to Gulfport police (about one a minute for a short time). The sheriff''s office credits two sightings to
+      passing planes. The time of night is not stated.'
+    records:
+      - rpt-1973-10-15-d-lo-car-stall-white-light
+      - rpt-1973-10-15-north-biloxi-low-flyover-floodlight
+      - ana-harrison-county-sheriff-1973-10-16-passing-aircraft
+    sources:
+      - ref: doc-ap-1973-10-16-experts-flock-to-ufo-site
+        strength: verified_primary
+  - when: 16 October 1973
+    start: '1973-10-16'
+    what: The AP story is printed (Alexandria Town Talk, Section B p. 14). A Biloxi-Gulfport paper of the same date reports
+      an Ocean Springs girl who followed an object by car to North Biloxi.
+    records:
+      - ana-harrison-county-sheriff-1973-10-16-passing-aircraft
+    sources:
+      - ref: doc-ap-1973-10-16-experts-flock-to-ufo-site
+        strength: verified_primary
+      - ref: doc-dailyherald-1973-10-16-gulfport-more-ufo-sightings-reported
+        strength: verified_primary
+conflicts:
+  - id: cf-north-biloxi-sheriff-aircraft
+    record: evt-north-biloxi-mississippi-white-light-1973-10-15
+    field: what was seen
+    description: The sheriff's office attributes two sightings to passing planes; residents describe a white object with red
+      and yellow lights, a car that quit, and a floodlight-like light. Same article. It is not stated which two sightings
+      the sheriff's office meant.
+    status: open
+    candidates:
+      - value: two sightings were passing planes (sheriff's office)
+        refs:
+          - doc-ap-1973-10-16-experts-flock-to-ufo-site
+      - value: white object with red and yellow lights; car quit; floodlight-like light (residents' reports)
+        refs:
+          - doc-ap-1973-10-16-experts-flock-to-ufo-site
+    related_analyses:
+      - ana-harrison-county-sheriff-1973-10-16-passing-aircraft
+    next_step: 'Lean: no verdict; both statements stand. Next: the Biloxi-Gulfport Daily Herald of 16-18 October 1973 and
+      any sheriff log.'
+open_questions:
+  - id: oq-north-biloxi-time-place
+    question: At what time and exactly where did the D'Lo car stall and the North Biloxi low pass happen?
+    next_sources:
+      - doc-ap-1973-10-16-experts-flock-to-ufo-site
+  - id: oq-north-biloxi-station
+    question: Which coast television station took the calls, and what did it record?
+    next_sources:
+      - doc-ap-1973-10-16-experts-flock-to-ufo-site
+  - id: oq-north-biloxi-ocean-springs
+    question: Is the object an Ocean Springs girl followed by car to North Biloxi the same as the North Biloxi report?
+    next_sources:
+      - doc-dailyherald-1973-10-16-gulfport-more-ufo-sightings-reported
+  - id: oq-north-biloxi-aircraft
+    question: Which two sightings did the sheriff's office attribute to planes?
+    next_sources:
+      - doc-ap-1973-10-16-experts-flock-to-ufo-site
+  - id: oq-north-biloxi-local-press
+    question: Do the Biloxi-Gulfport Daily Herald (16-18 Oct 1973) and other AP printings add detail?
+    next_sources:
+      - doc-dailyherald-1973-10-16-gulfport-more-ufo-sightings-reported
+claims_ledger:
+  - claim: A D'Lo man's car quit when he tried to follow the object.
+    status_as_written: The man's own statement as printed by AP; no second witness or repair record found.
+    refs:
+      - doc-ap-1973-10-16-experts-flock-to-ufo-site
+  - claim: Something flew low over a North Biloxi home, interfered with television and telephone and lit the yard like a floodlight.
+    status_as_written: The woman's own statement as printed by AP; no other source read.
+    refs:
+      - doc-ap-1973-10-16-experts-flock-to-ufo-site
+  - claim: Two sightings were passing planes.
+    status_as_written: The sheriff's office as quoted by AP; which sightings is not stated.
+    refs:
+      - doc-ap-1973-10-16-experts-flock-to-ufo-site
+narrative_drift:
+  - topic: Later retellings
+    earliest: AP story printed 16 October 1973 (Town Talk)
+    later: No later retelling of this report was found; the only source found is one 1973 printing.
+    refs:
+      - doc-ap-1973-10-16-experts-flock-to-ufo-site
 record_meta:
   created: '2026-12-24'
   created_by: xenograph (claude)
