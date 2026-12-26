@@ -1,0 +1,270 @@
+id: evt-long-island-buffalo-radar-1957-09-20
+record_type: event
+event_kind: encounter
+title: Radar track from Long Island to Buffalo, New York, 20 September 1957
+category: uap
+period:
+  start: '1957-09-20'
+  end: '1957-09-20'
+description: On 20 September 1957 Air Defense Command radars were reported to have tracked an unidentified flying object westward
+  from the eastern tip of Long Island toward Buffalo at 50,000 feet and 2,000 knots, with "jamming" reported by several radars
+  as far west as Chicago. A CIA memo of 21 September relays the report and an Air Force briefing that named an 11-minute break,
+  weather and a SAC electronic countermeasures flight; Blue Book listed equipment malfunction and chaff-drop ECM. UFO-research
+  writers (Ridge, Wilson, Sparks) describe a national air defense alert with much higher speeds. No press of the time was
+  found.
+region: Montauk Point, Long Island, to the Buffalo area (Benton, Pennsylvania radar)
+case_types:
+  - radar_visual
+  - government_release
+duration:
+  as_written: Not given in the memo; Sparks describes tracking for about half an hour from 3:05 p.m. EDT, and the NICAP page
+    lists one-minute and nine-minute radar tracks.
+  source: doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+witnesses_summary:
+  - role: military
+    note: Radar stations of Air Defense Command (Montauk and Benton are named by Sparks and the NICAP page); no operators
+      are named.
+    source: doc-nicap-1957-09-20-montauk-radar-case-page
+objects_summary:
+  text: One unidentified radar track on a straight westward course at 50,000 feet and 2,000 knots, per the CIA memo; Sparks
+    describes two or three tracks at far higher and varying speeds.
+  source: doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+explanation_families:
+  - id: weather_ecm_equipment
+    label: Weather, electronic countermeasures or equipment (Air Force, CIA)
+  - id: tracks_of_objects
+    label: Radar tracks of objects (Sparks, NICAP page)
+members:
+  reports:
+    - rpt-cia-1957-09-20-long-island-buffalo-radar
+    - bluebook-1957-09-20-montauk-n-y-benson-pennsylvania
+  documents:
+    - doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+    - doc-usaf-bb-case-listing-1947-1958
+    - doc-nicap-1957-09-20-montauk-radar-case-page
+    - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+    - doc-norad-1957-09-25-evaluation-of-air-defense-incident-20-sept-1957
+    - doc-up-1958-02-03-dispatch-air-defense-alert-20-sept-1957
+  people:
+    - person:herbert-scoville-jr
+  analyses:
+    - ana-usaf-1957-09-iac-briefing-long-island-buffalo-radar
+    - ana-scoville-1957-09-21-long-island-buffalo-radar
+    - ana-sparks-2023-long-island-buffalo-radar-alert
+    - ana-bluebook-1957-09-20-montauk-n-y-benson-pennsylvania-af-evaluation
+timeline:
+  - when: Undated
+    start: 1957-09
+    what: Blue Book's case listing records the case (file 4960) as 'Montauk, N.Y./Benson, Pennsylvania', radar, evaluated
+      as equipment malfunction and ECM (chaff drop).
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+    records:
+      - bluebook-1957-09-20-montauk-n-y-benson-pennsylvania
+      - ana-bluebook-1957-09-20-montauk-n-y-benson-pennsylvania-af-evaluation
+  - when: 20 Sep 1957
+    start: '1957-09-20'
+    what: Air Defense Command components report an unidentified flying object tracked by radars from the eastern tip of Long
+      Island to the vicinity of Buffalo, with jamming reported as far as Chicago (memo wording).
+    sources: &id002
+      - ref: doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+        strength: verified_primary
+    records:
+      - rpt-cia-1957-09-20-long-island-buffalo-radar
+  - when: 20 Sep 1957, about 15:05 EDT
+    start: 1957-09-20T15:05-04:00
+    what: Per Sparks, an air defense alert begins at Montauk; the NICAP page quoting Sparks says about 4 p.m. instead.
+    sources: &id001
+      - ref: doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+        strength: secondary_only
+    records:
+      - rpt-cia-1957-09-20-long-island-buffalo-radar
+  - when: 20 Sep 1957, about 15:10 EDT
+    start: 1957-09-20T15:10-04:00
+    what: Per Sparks (and Wilson on the NICAP page), F-102s are scrambled from Kinross, Michigan, and later from Truax, Wisconsin.
+    sources: *id001
+  - when: 20 Sep 1957, about 15:17 to 15:34 EDT
+    start: 1957-09-20T15:17-04:00
+    what: Per Sparks, Benton radar follows one or two tracks of about 10 minutes each that end over Ontario west of Buffalo.
+    sources: *id001
+    records:
+      - rpt-cia-1957-09-20-long-island-buffalo-radar
+  - when: 21 Sep 1957
+    start: '1957-09-21'
+    what: Scoville sends the Acting Director of Central Intelligence a memo summarising the report and the Air Force briefing,
+      rating a Soviet operation highly improbable and recommending no IAC meeting.
+    sources: *id002
+    records:
+      - ana-usaf-1957-09-iac-briefing-long-island-buffalo-radar
+      - ana-scoville-1957-09-21-long-island-buffalo-radar
+  - when: 24 Sep 1957
+    start: '1957-09-24'
+    what: Per Sparks, the IAC meets in executive session on the incident (his account of a 21 September Watch Committee meeting
+      also appears).
+    sources: *id001
+  - when: 25 Sep 1957
+    start: '1957-09-25'
+    what: Per Sparks, NORAD issues a roughly 31-page evaluation of the incident (not seen).
+    sources:
+      - ref: doc-norad-1957-09-25-evaluation-of-air-defense-incident-20-sept-1957
+        strength: secondary_only
+  - when: 3 Feb 1958
+    start: '1958-02-03'
+    what: Per Sparks, a United Press dispatch carries news of the alert (not seen).
+    sources:
+      - ref: doc-up-1958-02-03-dispatch-air-defense-alert-20-sept-1957
+        strength: secondary_only
+  - when: '1978'
+    start: '1978'
+    what: The memo is released in a FOIA lawsuit for UFO documents, per Fran Ridge on the NICAP page.
+    sources:
+      - ref: doc-nicap-1957-09-20-montauk-radar-case-page
+        strength: secondary_only
+  - when: 2 May 2023
+    start: '2023-05-02'
+    what: Sparks's revised article is posted on Christopher Mellon's site.
+    sources: *id001
+    records:
+      - ana-sparks-2023-long-island-buffalo-radar-alert
+conflicts:
+  - id: cf-long-island-buffalo-end-place
+    record: rpt-cia-1957-09-20-long-island-buffalo-radar
+    field: location
+    description: The memo ends the track 'in the vicinity of Buffalo'; Blue Book's listing names the place 'Montauk, N.Y./Benson,
+      Pennsylvania'; Sparks names a radar at Benton, Pennsylvania, and ends the track over Ontario about 70 miles west of
+      Buffalo. 'Benson' may be a slip for Benton; no source says so.
+    status: open
+    candidates:
+      - value: vicinity of Buffalo
+        refs:
+          - doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+      - value: Benson, Pennsylvania (listing)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+      - value: Benton radar, track ends over Ontario west of Buffalo
+        refs:
+          - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+    related_analyses:
+      - ana-usaf-1957-09-iac-briefing-long-island-buffalo-radar
+      - ana-sparks-2023-long-island-buffalo-radar-alert
+    next_step: 'Lean: none; the listing wording is kept as written. Next: open Blue Book file 4960 (NARA T1206 roll 28).'
+  - id: cf-long-island-buffalo-time
+    record: rpt-cia-1957-09-20-long-island-buffalo-radar
+    field: observed.start
+    description: The memo gives no clock time. Sparks (Mellon text) starts the alert at 3:05:48 p.m. EDT; the NICAP page quoting
+      Sparks says about 4 p.m.
+    status: open
+    candidates:
+      - value: 3:05:48 p.m. EDT (Sparks, Mellon text)
+        refs:
+          - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+      - value: about 4 p.m. (NICAP page quoting Sparks)
+        refs:
+          - doc-nicap-1957-09-20-montauk-radar-case-page
+    related_analyses:
+      - ana-sparks-2023-long-island-buffalo-radar-alert
+    next_step: 'Lean: none. Next: the NORAD evaluation of 25 September 1957.'
+  - id: cf-long-island-buffalo-montauk-radar
+    record: rpt-cia-1957-09-20-long-island-buffalo-radar
+    field: sensors
+    description: The NICAP page names an FPS-3 at Montauk Point; the Mellon text names an FPS-20 described as a modified FPS-3.
+    status: open
+    candidates:
+      - value: FPS-3
+        refs:
+          - doc-nicap-1957-09-20-montauk-radar-case-page
+      - value: FPS-20 (a modified FPS-3)
+        refs:
+          - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+    related_analyses:
+      - ana-sparks-2023-long-island-buffalo-radar-alert
+    next_step: 'Lean: possibly the same set described two ways. Next: the NORAD evaluation.'
+  - id: cf-long-island-buffalo-speed-count
+    record: rpt-cia-1957-09-20-long-island-buffalo-radar
+    field: features.speed
+    description: The memo gives one object at 2,000 knots and 50,000 feet. The NICAP page gives 1,500 to 4,500 mph (2,300
+      mph in the Sparks line). The Mellon text gives two or three objects at about 800 to 19,000 mph and 50,000 to over 135,000
+      feet.
+    status: open
+    candidates:
+      - value: one object, 2,000 knots, 50,000 ft (memo)
+        refs:
+          - doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+      - value: 1,500 to 4,500 mph (NICAP page)
+        refs:
+          - doc-nicap-1957-09-20-montauk-radar-case-page
+      - value: two or three objects, 800 to 19,000 mph (Sparks, Mellon text)
+        refs:
+          - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+    related_analyses:
+      - ana-usaf-1957-09-iac-briefing-long-island-buffalo-radar
+      - ana-sparks-2023-long-island-buffalo-radar-alert
+    next_step: 'Lean: none. Next: the NORAD plot maps Sparks cites.'
+open_questions:
+  - id: oq-long-island-buffalo-bb-file
+    question: What does Blue Book file 4960 hold, and why does a 1958 Blue Book memo (per Sparks) say the case was not reported
+      to Blue Book?
+    records:
+      - bluebook-1957-09-20-montauk-n-y-benson-pennsylvania
+  - id: oq-long-island-buffalo-norad
+    question: Can the NORAD evaluation of 25 September 1957 be found, and what track data does it hold?
+    records:
+      - rpt-cia-1957-09-20-long-island-buffalo-radar
+  - id: oq-long-island-buffalo-press
+    question: Did newspapers of 21 to 25 September 1957 or the 1958 United Press items carry the alert? None found; needs
+      a newspaper archive.
+    records:
+      - rpt-cia-1957-09-20-long-island-buffalo-radar
+  - id: oq-long-island-buffalo-benson
+    question: Is Benson, Pennsylvania, in the listing a radar site or a slip for Benton?
+    records:
+      - bluebook-1957-09-20-montauk-n-y-benson-pennsylvania
+claims_ledger:
+  - claim: US radars tracked an unidentified flying object from eastern Long Island toward Buffalo at 50,000 feet and 2,000
+      knots.
+    status_as_written: Air Defense Command components' report, relayed in a CIA memo; the Air Force said the original reports
+      were degraded and the investigation was incomplete.
+    refs:
+      - doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+  - claim: The 20 September alert involved two or three objects at speeds up to about 19,000 mph and a White House alert.
+    status_as_written: Sparks's reading of NORAD and CIA papers, not seen here; the memo does not give these figures.
+    refs:
+      - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+      - doc-nicap-1957-09-20-montauk-radar-case-page
+  - claim: The case was evaluated as equipment malfunction and ECM (chaff drop).
+    status_as_written: Blue Book's case listing, no reasons given.
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: Speed
+    earliest: 'Memo, 21 Sep 1957: 2,000 knots'
+    later: 'NICAP page: 1,500 to 4,500 mph; Sparks 2023: about 800 to 19,000 mph'
+    refs:
+      - doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+      - doc-nicap-1957-09-20-montauk-radar-case-page
+      - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+  - topic: Number of objects
+    earliest: 'Memo: one object'
+    later: 'Sparks 2023: two or three'
+    refs:
+      - doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+      - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+  - topic: Explanation
+    earliest: 'Memo: 11-minute break, weather, B-47 ECM flight near Chicago'
+    later: 'Blue Book listing: equipment malfunction and ECM (chaff drop); Sparks 2023 disputes these'
+    refs:
+      - doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+  - topic: End of track
+    earliest: 'Memo: vicinity of Buffalo'
+    later: 'Listing: ''Benson, Pennsylvania''; Sparks: over Ontario west of Buffalo'
+    refs:
+      - doc-cia-1957-09-21-unidentified-flying-object-reported-on-20-september-1957
+      - doc-usaf-bb-case-listing-1947-1958
+      - doc-sparks-2023-norad-air-defense-ufo-alert-20-sept-1957
+write_up: docs/events/long-island-buffalo-radar-1957-09-20.md
+record_meta:
+  created: '2026-12-25'
+  created_by: xenograph (claude)
