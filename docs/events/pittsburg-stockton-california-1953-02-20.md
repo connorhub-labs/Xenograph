@@ -45,7 +45,7 @@ No one is named. The witnesses are two or more Air Force pilots in their role (t
 
 ## 5. Analyses
 
-- `ana-bluebook-1953-02-20-pittsburg-stockton-record-card`: Blue Book's card concludes UNKNOWN, records a negative check for balloon launches and aircraft, and the observers' statement that the object was not a planet. The card does not say who checked or on what records.
+- `ana-bluebook-1953-02-20-pittsburg-stockton-record-card`: Blue Book's card concludes UNKNOWN, records a negative check for balloon launches and planes, and the observers' statement that the object was not a planet. The card does not say who checked or on what records.
 - `ana-bluebook-1953-02-stockton-california-af-evaluation`: the listing's "unidentified" for the Stockton line.
 
 No UFO-research commentary beyond NICAP's one-line entry, no skeptic comment and no press report was found.

@@ -4,7 +4,7 @@
 
 ## Summary
 
-On 20 February 1953 Air Force pilots on a B-25 practice bombing run reported two lights over northern California, according to Project Blue Book's record card (`doc-bb-1953-02-20-pittsburg-stockton-card`). The first, at Pittsburg, was a large, bright yellow light seen for 8 minutes; the pilots first took it for a plane with a landing light, and the card words their impression as "definitely not similar to an a/c" (faint on the scan). The second, at Stockton, was a bright light that came toward the pilots' plane from the north on a collision course, looked dimmer the nearer it came, turned east, accelerated and climbed at about 30 degrees. The card gives the Stockton time as 21/0730Z (2330 PST on 20 February, computed); NICAP's list says 10:30 p.m. The card records a check for balloon launches and aircraft with negative results and the observers' statement that the object was not a planet or other astronomical body. Blue Book's conclusion is "UNKNOWN", with "(NO CASE IN FILE)" beneath. Blue Book's listing carries the two lines as separate entries; NICAP and the card treat them as one case. No press report, skeptic comment or case papers were found.
+On 20 February 1953 Air Force pilots on a B-25 practice bombing run reported two lights over northern California, according to Project Blue Book's record card (`doc-bb-1953-02-20-pittsburg-stockton-card`). The first, at Pittsburg, was a large, bright yellow light seen for 8 minutes; the pilots first took it for a plane with a landing light, and the card words their impression as "definitely not similar to an a/c" (faint on the scan). The second, at Stockton, was a bright light that came toward the pilots' plane from the north on a collision course, looked dimmer the nearer it came, turned east, accelerated and climbed at about 30 degrees. The card gives the Stockton time as 21/0730Z (2330 PST on 20 February, computed); NICAP's list says 10:30 p.m. The card records a check for balloon launches and planes with negative results and the observers' statement that the object was not a planet or other astronomical body. Blue Book's conclusion is "UNKNOWN", with "(NO CASE IN FILE)" beneath. Blue Book's listing carries the two lines as separate entries; NICAP and the card treat them as one case. No press report, skeptic comment or case papers were found.
 
 ## 1. The sources
 
@@ -28,7 +28,7 @@ The second summary says a bright light approached the observers' plane from the 
 
 ## 3. Blue Book's treatment
 
-The card concludes "UNKNOWN" and adds "(NO CASE IN FILE)" (`ana-bluebook-1953-02-20-pittsburg-stockton-record-card`). Under comments it says a check for balloon launches and for aircraft in the area was made with negative results, that the observers stated the object was not a planet or other astronomical body, and that both had considerable flying experience. The card does not say who made the checks or on what records, and the case papers it points to are not in the scanned file, so the checks cannot be reviewed. The listing's own mark for the Stockton line is "unidentified" (`ana-bluebook-1953-02-stockton-california-af-evaluation`) and for Pittsburg "CASE MISSING".
+The card concludes "UNKNOWN" and adds "(NO CASE IN FILE)" (`ana-bluebook-1953-02-20-pittsburg-stockton-record-card`). Under comments it says a check for balloon launches and for planes in the area was made with negative results, that the observers stated the object was not a planet or other astronomical body, and that both had considerable flying experience. The card does not say who made the checks or on what records, and the case papers it points to are not in the scanned file, so the checks cannot be reviewed. The listing's own mark for the Stockton line is "unidentified" (`ana-bluebook-1953-02-stockton-california-af-evaluation`) and for Pittsburg "CASE MISSING".
 
 ## 4. Other sides
 
@@ -49,7 +49,7 @@ UFO-research: NICAP's list, above, is the only entry found; it adds the 10:30 p.
 2. The case papers and the file's catalog number (`oq-pittsburg-stockton-1953-case-papers`).
 3. Contemporary press (`oq-pittsburg-stockton-1953-press`).
 4. Gross, Sparks and the UFO Casebook page (`oq-pittsburg-stockton-1953-literature`).
-5. The unit, airfield and aircraft positions (`oq-pittsburg-stockton-1953-base`).
+5. The unit, airfield and plane positions (`oq-pittsburg-stockton-1953-base`).
 6. The Stockton time (`cf-pittsburg-stockton-1953-stockton-time`).
 
 ## 7. Source mix
