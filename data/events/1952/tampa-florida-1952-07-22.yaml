@@ -1,26 +1,301 @@
 id: evt-tampa-florida-1952-07-22
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: in_progress
 title: Tampa, Florida, 22 July 1952 (yellowish-orange discs over MacDill)
 category: uap
 period:
-  start:
-    as_written: Tuesday night (Associated Press story printed 24 July 1952)
-    value: '1952-07-22'
-    precision: day
-    status: known
-    origin: press
-    ref: doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
-    pages: Section B, p. 3
-    verification: verified
-    note: The story says Tuesday night, with the base investigation on Wednesday.
-description: 'A wire story of 24 July 1952 says about twenty Tampa residents reported flying saucers on the night of 22 July, calls reached MacDill Air Force Base between 10 p.m. and 3 a.m., and three planes were sent up; the base spokesman would not give their report. One man described two yellowish-orange discs going south over the city, arcing over MacDill Field and leaving east, and a third later seen through binoculars. Not compiled yet: these details come only from the one press page that mentions it.'
+  start: '1952-07-22'
+  end: '1952-07-23'
+description: 'On the night of 22 July 1952 about twenty Tampa residents phoned MacDill Air Force Base about lights and discs;
+  one man described two yellowish-orange discs that crossed south over the city, arced over the field and left east. A wire
+  story of 24 July says three planes were sent up and the base gave no conclusions. A NICAP radar-catalogue entry for the
+  same night describes a tower sighting, a radar track after midnight and a B-29 crew sighting; it is a secondary summary
+  and is not shown to describe the same objects as the civilian callers. Blue Book lists a 23 July McDill entry evaluated
+  "AIRCRAFT" (case file not read). Sources are thin: one wire story in two copies, one catalogue entry and an index listing.'
 referenced_by:
   - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
 members:
+  reports:
+    - rpt-1952-07-22-tampa-civilian-discs
+    - rpt-1952-07-22-macdill-tower-radar-b29
+    - bluebook-1952-07-23-mcdill-afb-florida
   documents:
     - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+    - doc-news-herald-1952-07-24-tampans-report-seeing-saucers
+    - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+    - doc-tampa-tribune-1952-07-23-25-macdill-saucer-coverage
+    - doc-tampa-times-1952-07-23-25-macdill-saucer-coverage
+    - doc-bb-1952-07-23-mcdill-afb-file-1574
+    - doc-nicap-chronology-1952-summer-b29-colonel-lead
+    - doc-usaf-bb-case-listing-1947-1958
+  people:
+    - witness:tampa-1952-a
+    - group:tampa-1952-07-22-residents
+    - person:mitchell-macdill-pio-1952
+    - anon:macdill-tower-operator-1952-07-22
+    - group:macdill-det21-3944th-rbs-1952-07-22
+    - group:364th-bomb-sq-b29-crew-1952-07-23
+    - group:macdill-radar-site-airmen-1952-07-22
+  analyses:
+    - ana-macdill-pio-1952-07-24-no-conclusions
+    - ana-nicap-radcat-1952-07-22-macdill-radar-category
+    - ana-bluebook-1952-07-23-mcdill-afb-florida-af-evaluation
 record_meta:
   created: '2026-12-25'
   created_by: xenograph (claude, Sonnet 5.5)
+write_up: docs/events/tampa-florida-1952-07-22.md
+case_types:
+  - lights
+  - radar_visual
+  - multiple_witness_wave
+witnesses_summary:
+  - role: civilian
+    note: About twenty callers to the base, one quoted.
+    source: rpt-1952-07-22-tampa-civilian-discs
+  - role: military
+    note: A tower operator, radar operators and a bomber crew, per a catalogue entry.
+    source: rpt-1952-07-22-macdill-tower-radar-b29
+objects_summary:
+  text: Yellowish-orange discs crossing south then east (civilian callers); a coloured light, a radar target near 41,000 ft
+    and a faster object seen from a bomber (catalogue entry).
+  source: rpt-1952-07-22-tampa-civilian-discs
+timeline:
+  - when: 22 Jul, about 10 p.m.
+    start: 1952-07-22T22:00
+    what: Calls about objects begin to reach MacDill from Tampa residents; they continue to 3 a.m.
+    records:
+      - rpt-1952-07-22-tampa-civilian-discs
+    sources:
+      - ref: doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+        strength: verified_primary
+      - ref: doc-news-herald-1952-07-24-tampans-report-seeing-saucers
+        strength: secondary_only
+  - when: 22 Jul, about 10:30 p.m.
+    start: 1952-07-22T22:30
+    what: A MacDill tower operator watches a red, greenish-blue object to the west-southwest for about half an hour (NICAP
+      summary).
+    records:
+      - rpt-1952-07-22-macdill-tower-radar-b29
+    sources:
+      - ref: doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+        strength: secondary_only
+  - when: 22 Jul, about 11:30 p.m.
+    start: 1952-07-22T23:30
+    what: The tower operator sees another object to the south-southeast (NICAP summary).
+    records:
+      - rpt-1952-07-22-macdill-tower-radar-b29
+    sources:
+      - ref: doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+        strength: secondary_only
+  - when: 23 Jul
+    start: '1952-07-23'
+    what: MacDill begins an investigation (Wednesday); Blue Book lists a McDill AFB entry for this date, file 1574, evaluated
+      "AIRCRAFT", reasons not read.
+    records:
+      - bluebook-1952-07-23-mcdill-afb-florida
+      - ana-bluebook-1952-07-23-mcdill-afb-florida-af-evaluation
+    sources:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        strength: verified_ocr_or_transcription
+  - when: 23 Jul, 12:03 a.m.
+    start: 1952-07-23T00:03
+    what: Det. 21 of the 3944th Radar Bomb-scoring Squadron tracks an object at 41,200 ft, heading 310 degrees, 462 knots
+      (NICAP summary).
+    records:
+      - rpt-1952-07-22-macdill-tower-radar-b29
+    sources:
+      - ref: doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+        strength: secondary_only
+  - when: 23 Jul, 12:08 a.m.
+    start: 1952-07-23T00:08
+    what: A 364th Bomb Squadron B-29 on landing approach is vectored by the tower and its crew reports a faster object near
+      40,000 ft (NICAP summary).
+    records:
+      - rpt-1952-07-22-macdill-tower-radar-b29
+    sources:
+      - ref: doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+        strength: secondary_only
+  - when: 23 Jul, about 12:15 a.m.
+    start: 1952-07-23T00:15
+    what: Radar loses the object at 145,000 yards (NICAP summary).
+    records:
+      - rpt-1952-07-22-macdill-tower-radar-b29
+    sources:
+      - ref: doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+        strength: secondary_only
+  - when: 23 Jul, to 3 a.m.
+    start: 1952-07-23T03:00
+    what: Calls to the base continue until 3 a.m.; three planes are sent up at a time the story does not give.
+    records:
+      - rpt-1952-07-22-tampa-civilian-discs
+    sources:
+      - ref: doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+        strength: verified_primary
+  - when: 24 Jul
+    start: '1952-07-24'
+    what: The Associated Press story appears in the Miami Herald and the Panama City News-Herald; the base spokesman gives
+      no conclusions.
+    records:
+      - ana-macdill-pio-1952-07-24-no-conclusions
+    sources:
+      - ref: doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+        strength: verified_primary
+      - ref: doc-news-herald-1952-07-24-tampans-report-seeing-saucers
+        strength: secondary_only
+  - when: '1998'
+    start: '1998'
+    what: A 1998 account by the B-29 pilot, summarised by NICAP, says the plane's fire-control radar locked on and the object
+      vanished.
+    records:
+      - rpt-1952-07-22-macdill-tower-radar-b29
+    sources:
+      - ref: doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+        strength: secondary_only
+conflicts:
+  - id: cf-tampa-bb-match
+    record: bluebook-1952-07-23-mcdill-afb-florida
+    field: event identity
+    description: Whether the Blue Book listing entry for McDill AFB on 23 July 1952 (file 1574, "AIRCRAFT") is this event.
+      The listing gives no description; the NICAP entry cites "BB files" without naming the file.
+    status: open
+    candidates:
+      - value: Same night as the Tampa calls and the radar track (date fits)
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+          - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+      - value: Not stated by any source read
+        refs:
+          - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+    related_analyses:
+      - ana-bluebook-1952-07-23-mcdill-afb-florida-af-evaluation
+    next_step: 'Lean: probably the same night, unconfirmed. Next: open Blue Book file 1574 (NARA T1206 roll 12).'
+  - id: cf-tampa-date
+    record: rpt-1952-07-22-macdill-tower-radar-b29
+    field: observed.start
+    description: 'Date of the event: the NICAP entry is headed 22 July (the radar track falls after midnight, on 23 July);
+      Blue Book lists 23 July; the press says Tuesday night, 22 July.'
+    status: open
+    candidates:
+      - value: 22 July 1952
+        refs:
+          - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+          - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+      - value: 23 July 1952
+        refs:
+          - doc-usaf-bb-case-listing-1947-1958
+    related_analyses: []
+    next_step: 'Lean: one night crossing midnight; no source says so. Next: Blue Book file 1574.'
+  - id: cf-tampa-tower-duration
+    record: rpt-1952-07-22-macdill-tower-radar-b29
+    field: tower sighting duration
+    description: The directory page text reads "for ? hour" with a garbled symbol; read here as half an hour, which fits the
+      case lasting about 1 hour 45 minutes but is not certain.
+    status: open
+    candidates:
+      - value: about half an hour
+        refs:
+          - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+      - value: about an hour
+        refs:
+          - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+    related_analyses:
+      - ana-nicap-radcat-1952-07-22-macdill-radar-category
+    next_step: 'Lean: half an hour. Next: read the linked Sparks and Wilson reports.'
+  - id: cf-tampa-speed
+    record: rpt-1952-07-22-macdill-tower-radar-b29
+    field: speed
+    description: Radar speed 462 knots in the catalogue entry against "4,000 knots" in the 1998 pilot account quoted on the
+      same page (possibly a typing slip).
+    status: open
+    candidates:
+      - value: 462 knots (radar track, 12:03 a.m.)
+        refs:
+          - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+      - value: 4,000 knots (1998 account, speed as it vanished)
+        refs:
+          - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+    related_analyses:
+      - ana-nicap-radcat-1952-07-22-macdill-radar-category
+    next_step: 'Lean: the two may describe different moments. Next: the 1998 account itself.'
+  - id: cf-tampa-civilians-vs-radar
+    record: rpt-1952-07-22-tampa-civilian-discs
+    field: object identity
+    description: The press describes low discs arcing over the field from south to east; the catalogue describes a radar object
+      near 41,000 ft heading 310 degrees. No source says they are the same.
+    status: open
+    candidates:
+      - value: Discs crossing south, arc over the field, leaving east
+        refs:
+          - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+      - value: Radar object at 41,200 ft heading 310 degrees
+        refs:
+          - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+    related_analyses:
+      - ana-nicap-radcat-1952-07-22-macdill-radar-category
+    next_step: 'Lean: not equated here. Next: local 23 July papers and file 1574.'
+open_questions:
+  - id: oq-tampa-file
+    question: What does Blue Book file 1574 contain, and why was the McDill entry evaluated "AIRCRAFT"?
+    records:
+      - bluebook-1952-07-23-mcdill-afb-florida
+      - ana-bluebook-1952-07-23-mcdill-afb-florida-af-evaluation
+  - id: oq-tampa-planes
+    question: Were the three planes sent up the B-29 on approach, or other planes, and what did they report?
+    records:
+      - rpt-1952-07-22-tampa-civilian-discs
+  - id: oq-tampa-local-press
+    question: What did the Tampa Tribune and Tampa Times print on 23-25 July 1952?
+    records:
+      - rpt-1952-07-22-tampa-civilian-discs
+  - id: oq-tampa-radcat-basis
+    question: On what reports and date does the NICAP RADCAT entry rest (Sparks, Wilson, the linked document file)?
+    records:
+      - rpt-1952-07-22-macdill-tower-radar-b29
+  - id: oq-tampa-colonel
+    question: Is the undated NICAP chronology entry on a former B-29 colonel this case?
+    records:
+      - rpt-1952-07-22-macdill-tower-radar-b29
+claims_ledger:
+  - claim: About twenty Tampa residents reported flying saucers on Tuesday night, 22 July 1952.
+    status_as_written: Associated Press, 24 July 1952
+    refs:
+      - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+      - doc-news-herald-1952-07-24-tampans-report-seeing-saucers
+  - claim: Three planes were sent up to check; the base would not disclose their report.
+    status_as_written: Base public information officer, quoted by the Associated Press
+    refs:
+      - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+      - doc-news-herald-1952-07-24-tampans-report-seeing-saucers
+  - claim: Most reports concerned colours rather than physical description; no definite conclusions.
+    status_as_written: Base public information officer, quoted by the Associated Press
+    refs:
+      - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+  - claim: Ground radar tracked an object at about 41,000 ft that a B-29 crew also saw.
+    status_as_written: NICAP / Project 1947 RADCAT entry (secondary summary; sources cited, not seen)
+    refs:
+      - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+  - claim: Blue Book evaluated its 23 July McDill AFB entry "AIRCRAFT".
+    status_as_written: Blue Book case listing, no reasons given; tie to this event unconfirmed
+    refs:
+      - doc-usaf-bb-case-listing-1947-1958
+narrative_drift:
+  - topic: What was seen
+    earliest: Two yellowish-orange discs, then another through binoculars; colours rather than form (AP, 24 July 1952)
+    later: A coloured light to the west-southwest, a radar target at about 41,000 ft, a B-29 crew sighting; B-29 pilot in
+      1998 says radar lock and a vanishing object (NICAP, date unknown)
+    refs:
+      - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+      - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+  - topic: Scale of the case
+    earliest: About twenty callers, a base investigation, three planes sent up (AP, 24 July 1952)
+    later: Ten or more witnesses over about 1 hour 45 minutes with radar from several services (NICAP entry; 1998 account)
+    refs:
+      - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+      - doc-nicap-radcat-1952-07-22-macdill-radar-bomber
+  - topic: Official view
+    earliest: No definite conclusions, study continuing (base spokesman, 24 July 1952)
+    later: '"AIRCRAFT" in Blue Book listing for 23 July (reasons not read; tie to this event unconfirmed)'
+    refs:
+      - doc-miami-herald-1952-07-24-p3b-tampa-macdill-3-planes-are-sent-up-to-check
+      - doc-usaf-bb-case-listing-1947-1958
