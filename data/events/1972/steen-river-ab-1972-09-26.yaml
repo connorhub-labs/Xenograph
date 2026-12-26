@@ -1,0 +1,190 @@
+id: evt-steen-river-ab-1972
+record_type: event
+event_kind: encounter
+title: Light like a burning plane near Steen River, Alberta, 26 September 1972
+category: uap
+region: Steen River, Alberta, Canada
+period:
+  start: '1972-09-26'
+  end: '1972-10-31'
+description: "At about 9:45 pm on 26 September 1972, four people at Steen River, Alberta, saw a light that looked to them like a plane or helicopter on fire, with a green light at the back, travelling north-west at constant speed and descending until it was lost over the trees. A telex went to the NRC Meteor Centre the next day; the RCMP High Level Detachment took statements on 2 and 17 October and reported on 18 October, and the Ministry of Transport and flight-plan checks found no known flying. The file holds no evaluation, and no source beyond the file was found."
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: about 30 seconds (report, telex, joint statement); "a good minute" (one statement)
+  source: doc-lac-steen-river-1972-rcmp-report
+  note: The sources differ; see cf-steen-river-1972-duration.
+witnesses_summary:
+  - role: civilian
+    count: 4
+    note: A man, his wife and two others, adults; the constable's report says the main witness flies his own plane.
+    source: doc-lac-steen-river-1972-rcmp-report
+objects_summary:
+  text: A flame-like light, white then reddish yellow then light green, with a small green light behind it, pieces or sparks coming off, travelling north-west at constant speed and descending until lost over the tree line.
+  source: doc-lac-steen-river-1972-statement-a
+explanation_families:
+  - id: witness_plane_on_fire
+    label: The witnesses' own comparison with a plane or helicopter on fire
+  - id: no_analysis_in_file
+    label: No evaluation in the file (flight-plan check only)
+members:
+  reports:
+    - canada-1972-09-26-steen-river-p8332
+  documents:
+    - doc-lac-foia-part-28
+    - doc-lac-steen-river-1972-rcmp-report
+    - doc-lac-steen-river-1972-statement-b
+    - doc-lac-steen-river-1972-statement-a
+    - doc-lac-steen-river-1972-telex-hl75
+  people:
+    - person:smith-rcmp-high-level-1972
+    - person:stair-rcmp-high-level-1972
+    - witness:steen-river-1972-main-witness
+    - group:steen-river-1972-other-observers
+  analyses:
+    - ana-canada-1972-09-26-steen-river-p8332
+    - ana-steen-river-1972-witness-own-comparisons
+    - ana-steen-river-1972-flight-plan-check
+timeline:
+  - when: "26 September 1972, about 9:45 pm (zone not stated)"
+    start: '1972-09-26'
+    what: "Four people at Steen River see a light like a burning plane with a green light behind it; about 30 seconds in most accounts, \"a good minute\" in one. It seems to crash beyond the trees. The witnesses go to the forestry tower and look with binoculars."
+    sources:
+      - {ref: doc-lac-steen-river-1972-rcmp-report, strength: verified_primary}
+      - {ref: doc-lac-steen-river-1972-statement-b, strength: verified_primary}
+      - {ref: doc-lac-steen-river-1972-statement-a, strength: verified_primary}
+      - {ref: doc-lac-steen-river-1972-telex-hl75, strength: verified_primary}
+  - when: "26-27 September 1972 (dates of the calls and checks not stated)"
+    start: '1972-09-26'
+    what: "The main witness telephones the High Level Detachment; the Ministry of Transport knows of no one flying in the area; flight plans from Edmonton and Hay River, N.W.T., are checked with negative results."
+    sources:
+      - {ref: doc-lac-steen-river-1972-rcmp-report, strength: verified_primary}
+  - when: "27 September 1972, 7:01 PM (received stamp)"
+    start: '1972-09-27'
+    what: "Telex HL75 from High Level reaches RCMP Headquarters in Ottawa for the NRC Meteor Centre, with the Canadian Forces Headquarters and the Commissioner as information addressees."
+    sources:
+      - {ref: doc-lac-steen-river-1972-telex-hl75, strength: verified_primary}
+  - when: "2 October 1972"
+    start: '1972-10-02'
+    what: "Cst Stair witnesses the statement of one witness at Steen River (Appendix B)."
+    sources:
+      - {ref: doc-lac-steen-river-1972-statement-b, strength: verified_primary}
+  - when: "17 October 1972"
+    start: '1972-10-17'
+    what: "Cst Smith witnesses the joint statement of two witnesses (Appendix A)."
+    sources:
+      - {ref: doc-lac-steen-river-1972-statement-a, strength: verified_primary}
+  - when: "18 October 1972"
+    start: '1972-10-18'
+    what: "Cst Smith reports on the sighting, the checks and the main witness."
+    sources:
+      - {ref: doc-lac-steen-river-1972-rcmp-report, strength: verified_primary}
+  - when: "24 October 1972"
+    start: '1972-10-24'
+    what: "The report is stamped as forwarded by the Edmonton officer in charge of the C.I.B."
+    sources:
+      - {ref: doc-lac-steen-river-1972-rcmp-report, strength: verified_primary}
+  - when: "31 October 1972"
+    start: '1972-10-31'
+    what: "Pages 8332-8334 carry the line \"Copy Sent to Meteor Centre on 31 OCT 72\"."
+    sources:
+      - {ref: doc-lac-steen-river-1972-rcmp-report, strength: verified_primary}
+      - {ref: doc-lac-steen-river-1972-statement-b, strength: verified_primary}
+      - {ref: doc-lac-steen-river-1972-statement-a, strength: verified_primary}
+conflicts:
+  - id: cf-steen-river-1972-observer-place
+    record: canada-1972-09-26-steen-river-p8332
+    field: location
+    description: "Where the observers stood."
+    status: open
+    candidates:
+      - value: "In front of a service station (telex of 27 Sep)"
+        refs: ["doc-lac-steen-river-1972-telex-hl75"]
+      - value: "By the school (statement of 2 Oct); outside the school (statement of 17 Oct)"
+        refs: ["doc-lac-steen-river-1972-statement-b", "doc-lac-steen-river-1972-statement-a"]
+    next_step: "Lean: the two places may be close together, not a clear contradiction. Next: a map of Steen River in 1972."
+  - id: cf-steen-river-1972-direction
+    record: canada-1972-09-26-steen-river-p8332
+    field: features.motion
+    description: "Where the light was and how it moved."
+    status: open
+    candidates:
+      - value: "About 5 miles north-west, came into view from the south-east and went north-west; 3,000-4,000 ft at first sighting (telex)"
+        refs: ["doc-lac-steen-river-1972-telex-hl75"]
+      - value: "First seen north of Steen River about over the highway, 2-5 miles, then continued north-west (statement of 2 Oct)"
+        refs: ["doc-lac-steen-river-1972-statement-b"]
+      - value: "Travelling north, north-west, about 5 miles \"but could have been farther\" (statement of 17 Oct)"
+        refs: ["doc-lac-steen-river-1972-statement-a"]
+    next_step: "Lean: all end north-west; the start point differs. Next: the original telex text, if a clearer copy exists."
+  - id: cf-steen-river-1972-duration
+    record: canada-1972-09-26-steen-river-p8332
+    field: observed.duration
+    description: "How long it was in view."
+    status: open
+    candidates:
+      - value: "About 30 seconds (report, telex, joint statement)"
+        refs: ["doc-lac-steen-river-1972-rcmp-report", "doc-lac-steen-river-1972-telex-hl75", "doc-lac-steen-river-1972-statement-a"]
+      - value: "A good minute (statement of 2 Oct)"
+        refs: ["doc-lac-steen-river-1972-statement-b"]
+    next_step: "Lean: the report and telex rest on the first telephone account. Next: none in the file."
+  - id: cf-steen-river-1972-after
+    record: canada-1972-09-26-steen-river-p8332
+    field: features.after
+    description: "What was seen afterwards."
+    status: open
+    candidates:
+      - value: "Bright lights seen in the sky shortly afterwards; no smoke seen from the forestry tower (telex)"
+        refs: ["doc-lac-steen-river-1972-telex-hl75"]
+      - value: "What looked like sparks after it vanished (statement of 2 Oct)"
+        refs: ["doc-lac-steen-river-1972-statement-b"]
+      - value: "Nothing seen from the tower with binoculars (statement of 17 Oct)"
+        refs: ["doc-lac-steen-river-1972-statement-a"]
+    next_step: "Lean: the three describe different moments and may be compatible. Next: none in the file."
+open_questions:
+  - id: oq-steen-river-1972-telex-date
+    question: Which sighting date does the telex give? The digit is unclear on the page image; the report and statements say 26 September.
+    records:
+      - doc-lac-steen-river-1972-telex-hl75
+  - id: oq-steen-river-1972-search
+    question: Was any search made for a crashed plane or a ground site? The pages record none beyond the Ministry of Transport and flight-plan checks.
+    records:
+      - doc-lac-steen-river-1972-rcmp-report
+  - id: oq-steen-river-1972-nrc
+    question: Did the NRC Meteor Centre or the Canadian Forces reply or evaluate? None is among the pages found; the OCR text of the rest of Part 28 was searched and has no other mention of Steen River.
+  - id: oq-steen-river-1972-satellite
+    question: Was a rocket stage, satellite re-entry or fireball seen in the region that evening? No source here links one to the case and none was checked.
+  - id: oq-steen-river-1972-press
+    question: Did an Alberta newspaper, a UFO group or any other source outside the file report the case? None was found.
+claims_ledger:
+  - claim: The light was a plane or helicopter on fire.
+    status_as_written: The witnesses' comparison (a helicopter on fire at first; a plane on fire in the joint statement and report), qualified by the joint statement as too fast for a helicopter. The Ministry of Transport knew of no one flying and flight-plan checks were negative.
+    independent_sources: The witnesses only; the four were together.
+    refs: [doc-lac-steen-river-1972-rcmp-report, doc-lac-steen-river-1972-statement-b, doc-lac-steen-river-1972-statement-a]
+  - claim: The main witness is reliable.
+    status_as_written: The constable writes that he felt the witness reliable and that it was "not just his imagination" (attributed to the writer).
+    refs: [doc-lac-steen-river-1972-rcmp-report]
+narrative_drift:
+  - topic: Where the observers were
+    earliest: In front of a service station (telex, 27 Sep 1972).
+    later: By or outside the school (statements, 2 and 17 Oct 1972).
+    refs: [doc-lac-steen-river-1972-telex-hl75, doc-lac-steen-river-1972-statement-b, doc-lac-steen-river-1972-statement-a]
+  - topic: Direction
+    earliest: Came into view from the south-east and went north-west (telex).
+    later: First seen north over the highway (2 Oct); travelling north, north-west (17 Oct).
+    refs: [doc-lac-steen-river-1972-telex-hl75, doc-lac-steen-river-1972-statement-b, doc-lac-steen-river-1972-statement-a]
+  - topic: Duration
+    earliest: About 30 seconds (telex).
+    later: A good minute (statement of 2 Oct).
+    refs: [doc-lac-steen-river-1972-telex-hl75, doc-lac-steen-river-1972-statement-b]
+  - topic: What it looked like
+    earliest: A plane that burst into flames, green lights (telex).
+    later: A helicopter on fire, a small green light behind the main body, a frame or shadow of a frame between them (2 Oct).
+    refs: [doc-lac-steen-river-1972-telex-hl75, doc-lac-steen-river-1972-statement-b]
+  - topic: Afterwards
+    earliest: Bright lights seen shortly afterwards, no smoke from the tower (telex).
+    later: Nothing seen from the tower with binoculars (17 Oct).
+    refs: [doc-lac-steen-river-1972-telex-hl75, doc-lac-steen-river-1972-statement-a]
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude, Sonnet 5.5)
