@@ -2,61 +2,230 @@ id: bluebook-1964-06-13-toledo-ohio
 record_type: report
 source: bluebook
 source_ref:
-  document: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 104, June 1964 list, entry 19
+  document: doc-bb-1964-06-13-toledo-file-8870
+  pages: PDF pp. 1-13
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 309
-    item: file 8870
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number as read in NARA's
-      margin by a model; not cross-checked, may be off by one entry.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-51
-    item: file 8870
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
-      in NARA's margin by a model; not cross-checked, may be off by one entry.
-  - ref: doc-patrickgross-2015-bluebook-unknowns-list
-    item: 8870 Toledo, Ohio
-    note: Listed among the cases Blue Book left unexplained (cross-check).
-    verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
-category: not_stated
+    - ref: doc-usaf-bb-case-listing-1959-1965
+      pages: PDF p. 104, June 1964 list, entry 19
+      note: Blue Book's case listing; evaluation Unidentified.
+      verification: verified_ocr
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 309
+      item: file 8870
+      note: NARA's copy of the listing with the file number written in the margin; read by a model, not cross-checked.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-51
+      item: file 8870
+      note: Case file on this roll, by file number.
+    - ref: doc-nicap-1964-chronology-toledo-entry
+      pages: 13 June 1964 entry
+      note: 'NICAP chronology line: 9:15 p.m., three white spheres with red on the sides.'
+      verification: secondary_only
+    - ref: doc-patrickgross-2015-bluebook-unknowns-list
+      item: 8870 Toledo, Ohio
+      note: Listed among the cases Blue Book left unexplained (cross-check).
+      verification: secondary_only
+  note: Case file read on the 13 page images (record card, the witness's letters and five consultant letters). The file number
+    8870 is not on the card page; the match to the listing rests on date, place and the Unidentified conclusion.
+category: aerial
 observed:
   start:
-    as_written: 13 (under the heading for June 1964)
-    value: '1964-06-13'
-    precision: day
-    status: known
-    origin: extracted
-    extractor: claude-haiku-5-5@2026-12-09
-    ref: doc-usaf-bb-case-listing-1959-1965
-    pages: PDF p. 104, June 1964 list, entry 19
-    verification: verified_ocr
+    status: conflicting
+    as_written: 2115 local (card); about 9:15 (witness); 14/021_Z (card GMT group)
+    candidates:
+      - value: 1964-06-13T21:15
+        as_written: 2115 (local time on the record card)
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-bb-1964-06-13-toledo-file-8870
+        pages: PDF p. 1
+        verification: verified
+        note: Card local time; a Saturday.
+      - value: 1964-06-13T21:15
+        as_written: about 9:15, one hour after sign-off
+        precision: approx_quarter_hour
+        origin: source_text
+        ref: doc-bb-1964-06-13-toledo-file-8870
+        pages: PDF pp. 2, 10
+        verification: verified
+        note: Witness letters of 21-22 June 1964; the station signed off at 8:15 by the 21 June letter.
+      - value: 1964-06-14T02
+        as_written: 14/021_Z (card GMT group)
+        precision: approx_hour
+        origin: source_text
+        ref: doc-bb-1964-06-13-toledo-file-8870
+        pages: PDF p. 1
+        verification: verified
+        note: Last digit unclear. 2115 local daylight time would be 0115Z on the 14th, so the card's two time entries differ.
+      - value: 1964-06-13T21:15
+        as_written: 9:15 p.m., 13 June 1964
+        precision: approx_quarter_hour
+        origin: secondary
+        ref: doc-nicap-1964-chronology-toledo-entry
+        pages: 13 June 1964 entry
+        verification: secondary_only
+        note: NICAP chronology.
+  duration:
+    status: conflicting
+    as_written: not reported (card); about five minutes (witness)
+    candidates:
+      - value: not reported
+        as_written: not reported
+        origin: source_text
+        ref: doc-bb-1964-06-13-toledo-file-8870
+        pages: PDF p. 1
+        verification: verified
+      - value: about 5 min
+        as_written: about five minutes
+        origin: source_text
+        ref: doc-bb-1964-06-13-toledo-file-8870
+        pages: PDF p. 10
+        verification: verified
+        note: Witness, in his letter of 10 Nov 1964 quoting his 21 Jun 1964 letter.
 location:
-  as_written: Toledo, Ohio
+  as_written: Toldeo [sic], Ohio
   status: known
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  note: Read from the page image by claude-haiku-5-5@2026-12-09 (PDF p. 104, June 1964 list, entry 19).
+  origin: source_text
+  ref: doc-bb-1964-06-13-toledo-file-8870
+  note: Card, PDF p. 1. Fields next to the radio station and across a road from a barn on the grounds of a state hospital,
+    by the witness's letters (PDF pp. 2, 10); no street addresses are recorded here.
 witnesses:
   count:
-    status: not_stated
-    note: The listing gives an observer category, not a number.
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-06-13-toledo-file-8870
+    pages: PDF pp. 2, 10
+    verification: verified
+    note: One man, alone. A drive-in restaurant nearby is mentioned for an insect cloud, not as a second witness.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 13 June 1964 at Toledo, Ohio, Blue Book file 8870. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+    - civilian
+summary: On Saturday 13 June 1964, about 9:15 p.m., a 22-year-old radio-station employee walking home alone across fields
+  at Toledo, Ohio, reported three lit objects about 300 ft up over a wheat field, each about the size and shape of a helicopter
+  cockpit, lit by their own white light with a red light on the side blinking about once a second. They moved away slowly,
+  made a low rumbling at first, crossed a road and seemed to hover over a barn; as he approached they began to circle a common
+  point very fast and were gone when he reached the barn. Blue Book's card concludes Unidentified. A Dearborn Observatory
+  consultant corresponded with the witness through 1965, who also sent photographs of the site.
 privacy:
   names_removed: true
-  note: The listing names a private observer; the name is left out.
+  note: The witness is a private man and stays unnamed; the file names him and gives his addresses, and none is repeated.
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: enriched from the case file page images (PDF pp. 1-13) on 2026-12-26
+  updated: '2026-12-26'
 details:
-- text: 'Observer column: a named private observer.'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1959-1965
-  pages: PDF p. 104, June 1964 list, entry 19
-  verification: verified_ocr
+  - text: The record card is ground-visual, photographs No, source civilian; its summary matches the witness's letter. Its
+      comment says Air National Guard helicopters might have been in the area but do not usually fly at night near high-tension
+      wires and transmitting stations, nor land in a farmer's wheat field. The conclusion box "Other" is ticked with "UNIDENTIFIED".
+    origin: source_text
+    ref: doc-bb-1964-06-13-toledo-file-8870
+    pages: PDF p. 1
+    verification: verified
+  - text: The witness wrote to the Air Force on 22 June 1964; the envelope is postmarked Toledo, 23 June 1964. He was 22,
+      a University of Detroit graduate working at radio station WTOD, and left the station alone about an hour after it signed
+      off, walking home across fields because of car trouble.
+    origin: source_text
+    ref: doc-bb-1964-06-13-toledo-file-8870
+    pages: PDF pp. 2, 3, 10
+    verification: verified
+  - text: In his 10 November 1964 letter the witness added that a nearby drive-in restaurant was troubled by a cloud of tiny
+      light-green flying insects at about the same time; he drew no connection.
+    origin: source_text
+    ref: doc-bb-1964-06-13-toledo-file-8870
+    pages: PDF p. 11
+    verification: verified
+  - text: NICAP's chronology calls the objects three white spheres, red on the sides, that moved slowly, hovered and then
+      circled fast with a low rumble, and says the witness was a station announcer; the file letters do not use "spheres".
+    origin: secondary
+    ref: doc-nicap-1964-chronology-toledo-entry
+    pages: 13 June 1964 entry
+    verification: secondary_only
+features:
+  object_count:
+    status: conflicting
+    note: The card says one or three; the witness says three and allows that they might be parts of one object.
+    candidates:
+      - value: 3
+        origin: source_text
+        ref: doc-bb-1964-06-13-toledo-file-8870
+        pages: PDF pp. 2, 10
+        verification: verified
+      - value: 1 or 3
+        origin: source_text
+        ref: doc-bb-1964-06-13-toledo-file-8870
+        pages: PDF p. 1
+        verification: verified
+  shape:
+    - term: not_stated
+      as_written: size and shape of a helicopter cockpit
+      detail: Seen only by their own light; the witness first took them for helicopters and later gave that up.
+      origin: source_text
+      ref: doc-bb-1964-06-13-toledo-file-8870
+      pages: PDF pp. 1, 2, 10
+      verification: verified
+  light:
+    - color: white
+      behavior: glow
+      as_written: white light diffusing from the interior
+      origin: source_text
+      ref: doc-bb-1964-06-13-toledo-file-8870
+      pages: PDF p. 2
+      verification: verified
+    - color: red
+      behavior: flashing
+      as_written: red light on the side blinking about once a second
+      detail: No green light was seen. In February 1965 the consultant noted that the red light blinked in step with the blinking
+        lights on the station's television tower, by the witness's own account (PDF p. 8).
+      origin: source_text
+      ref: doc-bb-1964-06-13-toledo-file-8870
+      pages: PDF pp. 1, 2, 8
+      verification: verified
+  motion:
+    - term: slow_steady
+      as_written: moving away slowly, about 10 mph
+      detail: Estimated height about 300 ft, about as high as the station towers. In a 16 Dec 1964 addendum the witness called
+        these figures rough and revised distances by measurement (PDF p. 12).
+      origin: source_text
+      ref: doc-bb-1964-06-13-toledo-file-8870
+      pages: PDF pp. 1, 2, 10, 12
+      verification: verified
+    - term: hovering
+      as_written: seemed to hover over a barn
+      origin: source_text
+      ref: doc-bb-1964-06-13-toledo-file-8870
+      pages: PDF pp. 1, 2, 10
+      verification: verified
+    - term: circling_other_reported
+      as_written: began to circle around a common point in a horizontal plane, extreme rapidity
+      detail: When he was about 500 ft away (22 Jun letter) or 100 to 150 yards away (21 Jun letter); the lights did not blur
+        into one.
+      origin: source_text
+      ref: doc-bb-1964-06-13-toledo-file-8870
+      pages: PDF pp. 2, 10
+      verification: verified
+    - term: disappearing_reappearing_reported
+      as_written: gone when he reached the barn
+      detail: He searched the hospital grounds and found nothing.
+      origin: source_text
+      ref: doc-bb-1964-06-13-toledo-file-8870
+      pages: PDF pp. 1, 2, 10
+      verification: verified
+  sound:
+    - term: other
+      as_written: low rumbling as from a reciprocating engine; none at about 1,000 ft
+      detail: The witness thought the rumble might be road traffic.
+      origin: source_text
+      ref: doc-bb-1964-06-13-toledo-file-8870
+      pages: PDF pp. 1, 2, 10
+      verification: verified
+  altitude:
+    as_written: about 300 ft
+    value: 300 ft
+    status: known
+    origin: source_text
+    ref: doc-bb-1964-06-13-toledo-file-8870
+    pages: PDF pp. 1, 2
+    verification: verified
+    note: Witness estimate, later called rough.
