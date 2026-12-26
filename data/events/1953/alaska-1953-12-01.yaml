@@ -1,26 +1,161 @@
 id: evt-alaska-1953-12-01
 record_type: event
 event_kind: encounter
-record_status: stub
-title: Alaska, 1 December 1953 (air intelligence report)
+record_status: in_progress
+title: 'Gambell, St. Lawrence Island, Alaska, 1 December 1953: a stationary light west of the village'
 category: uap
 period:
-  start:
-    as_written: 12/1/53
-    value: '1953-12-01'
-    precision: day
-    status: known
-    origin: source_text
-    ref: doc-pursue-dow-uap-d162
-description: 'An air intelligence report; the catalog says: "This AIIR records a December 1, 1953, incident near
-  St. Lawrence Island, Alaska, in which an Alaska National Guard sergeant residing on the island reported observing
-  a stationary light on the horizon west of Gambell for approximately five minutes." Place: Alaska. Covered by 1
-  file in the Department of War''s 2026 PURSUE release. Not compiled yet: nothing beyond the PURSUE catalog has
-  been checked.'
+  start: '1953-12-01'
+  end: '1953-12-01'
+  note: 1110Z-1115Z on 1 Dec 1953; local time is not given in the source.
+description: 'At about 1110Z on 1 December 1953 an adult Alaska National Guard sergeant at Gambell on St. Lawrence Island
+  reported a light on the western horizon, which he said did not move and was similar in colour to a flashlight, and which
+  went out about five minutes later as though switched off. The only source is Air Intelligence Information Report IR 5004-42-53,
+  prepared by the 5004th Air Intelligence Service Squadron on 8 December 1953 and released by the Department of War in 2026.
+  A unit airman took a compass bearing of 283 degrees true; no other villager had seen the light. The preparing officer found
+  no land on that bearing, drew no conclusion and said a ship at sea of unknown identity was a possibility. The sources are
+  thin: no press, Blue Book file, UFO-research or skeptic text was found.'
 referenced_by:
   - col-pursue
   - doc-pursue-dow-uap-d162
-members: {}
+members:
+  reports:
+    - rpt-1953-12-01-gambell-light
+  documents:
+    - doc-pursue-dow-uap-d162
+  people:
+    - witness:alaska-1953-12-01-guard-sergeant
+    - person:john-v-wright
+  analyses:
+    - ana-pursue-1953-12-01-5004th-aiss-comments
+  context:
+    - ctx-wx-1953-12-01-gambell
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
+region: Alaska
+write_up: docs/events/alaska-1953-12-01.md
+case_types:
+  - lights
+  - government_release
+duration:
+  as_written: approximately 1110Z to 1115Z (five minutes)
+  source: rpt-1953-12-01-gambell-light
+witnesses_summary:
+  - role: military
+    count: 1
+    note: One National Guard sergeant, an adult resident; no other observer is recorded and the village inquiry found none.
+    source: rpt-1953-12-01-gambell-light
+objects_summary:
+  text: One light on the western horizon, flashlight-coloured, with no beam, said not to move and to go out as though switched
+    off.
+  source: rpt-1953-12-01-gambell-light
+explanation_families:
+  - id: ship_at_sea
+    label: Light from a ship at sea (official file, as a possibility)
+  - id: not_identified
+    label: Not identified in the file
+timeline:
+  - when: 1 Dec 1953 or after (date and time not stated)
+    start: '1953-12-01'
+    what: An airman of Flight A takes a lensatic-compass bearing of 283 degrees true and the village is asked; no other resident
+      had seen the light.
+    records:
+      - rpt-1953-12-01-gambell-light
+      - ana-pursue-1953-12-01-5004th-aiss-comments
+    sources:
+      - ref: doc-pursue-dow-uap-d162
+        strength: verified_ocr_or_transcription
+  - when: 1 Dec 1953, about 1110Z
+    start: 1953-12-01T11:10+00:00
+    what: The observer sees a light on the western horizon from in front of the Gambell School.
+    records:
+      - rpt-1953-12-01-gambell-light
+    sources:
+      - ref: doc-pursue-dow-uap-d162
+        strength: verified_ocr_or_transcription
+  - when: 1 Dec 1953, 1115Z
+    start: 1953-12-01T11:15+00:00
+    what: The light disappears, as though someone had turned it off.
+    records:
+      - rpt-1953-12-01-gambell-light
+    sources:
+      - ref: doc-pursue-dow-uap-d162
+        strength: verified_ocr_or_transcription
+  - when: 8 Dec 1953
+    start: '1953-12-08'
+    what: The 5004th Air Intelligence Service Squadron prepares report IR 5004-42-53 and distributes it to Alaskan and Pacific
+      commands.
+    records:
+      - rpt-1953-12-01-gambell-light
+      - ana-pursue-1953-12-01-5004th-aiss-comments
+    sources:
+      - ref: doc-pursue-dow-uap-d162
+        strength: verified_ocr_or_transcription
+  - when: 23 Oct 2026
+    start: '2026-10-23'
+    what: The Department of War posts the report in PURSUE release 07 (file D162).
+    sources:
+      - ref: doc-pursue-dow-uap-d162
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-light-size
+    record: rpt-1953-12-01-gambell-light
+    field: features.size
+    description: The observer's two estimates of the light's apparent size, both on page 2; the preparing officer comments
+      on page 3 that the second is apparently in error.
+    status: open
+    candidates:
+      - value: about 10 inches in diameter (first estimate)
+        refs:
+          - doc-pursue-dow-uap-d162
+      - value: covered by a 5 1/2-inch disc at arm's length (later estimate)
+        refs:
+          - doc-pursue-dow-uap-d162
+    next_step: 'Lean: none. Next: page images of the form.'
+open_questions:
+  - id: oq-gambell-identity
+    question: What was the light? The file gives no conclusion; the unit comment offers a ship at sea as a possibility and
+      nothing independent was found.
+    next_sources:
+      - doc-pursue-dow-uap-d162
+  - id: oq-gambell-time
+    question: What was the local clock time? The form gives Zulu only.
+    next_sources:
+      - doc-pursue-dow-uap-d162
+  - id: oq-gambell-map
+    question: What does the map page (Incl. 1, Cape Chaplina and St. Lawrence Island, 1 in = 13.7 NM) show? Only the text
+      layer was read.
+    next_sources:
+      - doc-pursue-dow-uap-d162
+  - id: oq-gambell-files
+    question: Is there a Blue Book, ATIC or unit-history file on it? None was located.
+    next_sources:
+      - doc-pursue-dow-uap-d162
+  - id: oq-gambell-other-gambell
+    question: Are the Blue Book index entry for Gambell on 25 Mar 1952 and a Mar 1953 Gambell report listed by a UFO-records
+      site the same case, and do they relate to this one? Not established; they are different dates.
+    next_sources:
+      - bluebook-1952-03-25-gambell-st-lawrence-island-alaska
+  - id: oq-gambell-press
+    question: Did Alaska newspapers (Anchorage, Fairbanks, Nome), 1-10 December 1953, mention it? None read.
+    next_sources:
+      - doc-pursue-dow-uap-d162
+claims_ledger:
+  - claim: The observer saw a stationary flashlight-coloured light west of Gambell for about five minutes.
+    status_as_written: His account as relayed in the form; source evaluation C-3; no second observer.
+    refs:
+      - doc-pursue-dow-uap-d162
+  - claim: The light may have come from a ship at sea.
+    status_as_written: Stated by the preparing officer as a possibility with no conclusion on origin or type; no further evidence
+      in the file.
+    refs:
+      - doc-pursue-dow-uap-d162
+      - ana-pursue-1953-12-01-5004th-aiss-comments
+narrative_drift:
+  - topic: Account of the light
+    earliest: '8 Dec 1953 form: stationary light on the horizon, flashlight-like, disappeared as though turned off, about
+      five minutes'
+    later: 2026 PURSUE catalog paraphrases the form in the same terms; no other retelling was found
+    refs:
+      - doc-pursue-dow-uap-d162

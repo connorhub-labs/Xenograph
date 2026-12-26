@@ -1,0 +1,35 @@
+id: ctx-wx-1953-12-01-gambell
+record_type: context
+layer: weather
+about:
+  - rpt-1953-12-01-gambell-light
+site:
+  name: Gambell, St. Lawrence Island, as reported in the AIIR (no station named)
+time_window:
+  start: 1953-12-01T11:10+00:00
+  end: 1953-12-01T11:15+00:00
+  timezone: UTC
+  as_written: 1110Z-1115Z
+fact: The form gives wind from the northeast about 20 mph, visibility about 20 miles, ceiling about 2,000 ft and a very dark
+  night, with slush ice west of the village (no heavy ice) and a calm sea.
+values:
+  wind: NE about 20 mph
+  visibility_miles: 20
+  ceiling_ft: 2000
+  sea: calm; slush ice west of Gambell, no heavy ice
+method: Transcribed from page 2 (part IV) of the AIIR text layer.
+inputs:
+  - doc-pursue-dow-uap-d162 p. 2
+data_source:
+  - name: Air Intelligence Information Report IR 5004-42-53
+    identifier: doc-pursue-dow-uap-d162
+    license: public domain (U.S. government work)
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-15'
+limitations: Observer or squadron estimates, not station data; no weather station was consulted. No Moon or planet context
+  was computed.
+record_meta:
+  created: '2026-12-15'
+  created_by: xenograph (claude)
