@@ -15,6 +15,7 @@ description: On 5 November 1957 the radar of the Coast Guard cutter Sebago, in t
   read.
 referenced_by:
   - doc-beaumontenterprise-2026-09-15-texas-ufo-files
+  - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
 members:
   reports:
     - bluebook-1957-11-05-gulf-of-mexico
@@ -32,6 +33,7 @@ members:
     - doc-beaumontenterprise-2026-09-15-texas-ufo-files
     - doc-ap-1957-11-07-air-force-study-3-of-46
     - doc-usaf-bb-case-listing-1947-1958
+    - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
   people:
     - person:waring-uscg-sebago-1957
     - person:schrader-uscg-new-orleans-1957
@@ -44,7 +46,7 @@ members:
 record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude)
-  updated: '2026-12-24'
+  updated: '2026-12-25'
 region: Gulf of Mexico off Louisiana
 case_types:
   - radar_visual
@@ -138,6 +140,14 @@ timeline:
     sources:
       - ref: doc-condon-1969-sec3-ch5-case-156b-sebago
         strength: verified_primary
+  - start: '1973-10-16'
+    when: 16 October 1973
+    what: "An AP story printed in the Alexandria Daily Town Talk (section B, p. 14) has a Coast Guard captain recall commanding the cutter \"Seabago\" in 1957 when radar and a visual sighting were reported. The date is given as 1957 only. The archive treats it as a retelling of this case, a judgement and not a confirmed identification (see cf-sebago-1973-date)."
+    records:
+      - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
+    sources:
+      - ref: doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
+        strength: verified_primary
   - start: '2007'
     when: 2004 and 2007
     what: The radarman writes to NICAP with times and his missile-test suggestion.
@@ -216,6 +226,63 @@ conflicts:
       - ana-nicap-2007-sebago-radar-speeds
     next_step: 'Lean: no record decides it. Next: the Blue Book case file and any Eglin or Gulf missile-test schedule
       for 5 November 1957.'
+  - id: cf-sebago-1973-speed
+    record: rpt-sebago-radar-1957-11-05
+    field: details
+    description: "Speed of the target: about 650 to 660 mph in the NICAP summary and the radarman email; over 1,000 mph in the 1973 AP recollection."
+    status: open
+    candidates:
+      - refs:
+          - doc-nicap-1957-11-05-sebago-case-directory
+          - doc-nicap-sebago-update-kirk-emails
+        value: "about 650 to 660 mph"
+      - refs:
+          - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
+        value: "over 1,000 miles per hour"
+    related_analyses: []
+    next_step: "Lean: no record decides it. Next: the full 1973 AP text and the Blue Book file."
+  - id: cf-sebago-1973-motion
+    record: rpt-sebago-radar-1957-11-05
+    field: details
+    description: "Motion of the target: stopped or paused over the cutter in the quoted commander statement; reported circling the cutter in the 1973 AP recollection."
+    status: open
+    candidates:
+      - refs:
+          - doc-noufors-sebago-1957-waring-quote
+        value: "stationary or paused"
+      - refs:
+          - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
+        value: "circling the cutter"
+    related_analyses: []
+    next_step: "Lean: no record decides it. Next: the full 1973 AP text."
+  - id: cf-sebago-1973-debrief
+    record: rpt-sebago-radar-1957-11-05
+    field: details
+    description: "Who debriefed the crew: a Navy debriefing at Pensacola in the radarman recollection; the Air Force interviewing the crew at Pensacola in the 1973 AP recollection."
+    status: open
+    candidates:
+      - refs:
+          - doc-nicap-sebago-update-kirk-emails
+        value: "Navy debriefing at Pensacola"
+      - refs:
+          - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
+        value: "Air Force interviewed the crew at Pensacola"
+    related_analyses: []
+    next_step: "Lean: no record decides it. Next: the Blue Book file and the full 1973 AP text."
+  - id: cf-sebago-1973-date
+    record: rpt-sebago-radar-1957-11-05
+    field: details
+    description: "Date: 5 November 1957 in NICAP, Blue Book and press sources; 1957 only in the 1973 AP recollection, whose identification with this case is an archive judgement."
+    status: open
+    candidates:
+      - refs:
+          - doc-nicap-1957-11-05-sebago-case-directory
+        value: "5 November 1957"
+      - refs:
+          - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
+        value: "1957 (no day or month)"
+    related_analyses: []
+    next_step: "Lean: the identification rests on cutter name, year, radar plus visual report and the Pensacola debrief. Next: the full 1973 AP text and the speaker name."
 open_questions:
   - id: oq-sebago-ampm
     question: Were the times 5:10 to 5:37 morning or evening? The sources read do not say.
@@ -242,6 +309,10 @@ open_questions:
     question: Was a Regulus or other missile test under way in the Gulf on 5 November 1957? No schedule was read.
     records:
       - ana-kirk-2007-sebago-missile-test
+  - id: oq-sebago-1973-captain
+    question: Who is the Coast Guard captain in the 1973 AP story, is he the commander quoted in 1957, and which date did he mean? The full text on the page was not rechecked.
+    records:
+      - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
 claims_ledger:
   - claim: Radar tracked targets from 5:10 to 5:37, about 27 minutes.
     refs:
@@ -278,4 +349,11 @@ narrative_drift:
     later: 'NICAP summary: stationary about a minute at 7 miles north.'
     refs:
       - doc-fbi-62-83894-1957-11-06-ap-radar-27-minutes
+      - doc-nicap-1957-11-05-sebago-case-directory
+  - topic: Speed, motion and who debriefed (1973 recollection)
+    earliest: '1957 and 2004-2007 sources: about 650 to 660 mph, a target that stopped or paused, a Navy debriefing at Pensacola (radarman)'
+    later: '16 Oct 1973 (AP, Town Talk p. B14): over 1,000 mph, circling the cutter, the Air Force interviewing the crew at Pensacola, dated 1957 only.'
+    refs:
+      - doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo
+      - doc-nicap-sebago-update-kirk-emails
       - doc-nicap-1957-11-05-sebago-case-directory
