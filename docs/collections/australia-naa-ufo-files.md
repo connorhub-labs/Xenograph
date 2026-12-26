@@ -6,7 +6,7 @@ This is a collection (`col-australia-naa-ufo-files`): the Australian Commonwealt
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 3 | 199 files in the publisher's counts |
-| Documents | 175 | 103 located, 52 verified, 15 verified_ocr, 2 secondary_only, 2 sought, 1 known_unlocated |
+| Documents | 175 | 102 located, 53 verified, 15 verified_ocr, 2 secondary_only, 2 sought, 1 known_unlocated |
 | Events | 15 |  |
 | Analyses | 8 | 8 different authors |
 | Reports | 21 |  |
@@ -38,7 +38,7 @@ The originals are NAA items; many were digitised at researchers' request (Baster
 - The head-office file 580/1/1 runs in 35 parts from 1953 to 1974 (7,147 pages); a minute of 7 May 1982 reclassified all its folios UNCLASSIFIED (Part 1, PDF p. 3). (`doc-naa-a703-580-1-1-pt1`)
 - The 1983 Amberley base file holds the Orderly Officer report forms used for telephone reports, and a monthly count of investigations sent to Operational Command in August 1983. (`doc-naa-a9755-15`)
 
-- **Records listed (files and documents about the release):** 120 (103 located, 12 verified, 3 verified_ocr, 2 secondary_only)
+- **Records listed (files and documents about the release):** 120 (102 located, 13 verified, 3 verified_ocr, 2 secondary_only)
 - **Events with files in this release (12):** `evt-nowra-australia-1954-09`, `evt-boianai-new-guinea-1959-06-26`, `evt-willow-grove-victoria-1963-02-15`, `evt-vaucluse-beach-1965-07-19`, `evt-mount-mackay-1965-11-29`, `evt-machans-beach-1966-01-13`, `evt-tully-reed-nest-1966`, `evt-westall-victoria-1966`, `evt-bungawalbyn-flattened-crop-1969`, `evt-nsw-north-coast-nests-1969`, `evt-roleystone-photograph-1969-07-05`, `evt-valentich-bass-strait-1978-10-21`
 
 ### Further releases
