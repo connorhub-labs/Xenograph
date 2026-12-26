@@ -10,7 +10,7 @@ The case rests on one six-page official file (`doc-bb-1952-08-07-san-antonio-fil
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 3 located, 2 verified_ocr, 2 secondary_only, 1 verified, 1 known_unlocated |
+| Documents | 9 | 3 verified_ocr, 2 secondary_only, 2 located, 1 verified, 1 known_unlocated |
 | People | 2 | 0 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
