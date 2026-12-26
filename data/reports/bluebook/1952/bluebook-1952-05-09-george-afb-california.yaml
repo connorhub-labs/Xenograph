@@ -5,16 +5,16 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 41, May 1952 list, entry 20
   also:
-  - ref: doc-nara-1976-t1206-roll-1-index
-    pages: PDF p. 51
-    item: file 1193
-    note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
-      margin and confirmed by counting case entries between two numbered cases in the Gross list.
-    verification: verified_ocr
-  - ref: doc-nara-t1206-roll-10
-    item: file 1193
-    note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
-      NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
+    - ref: doc-nara-1976-t1206-roll-1-index
+      pages: PDF p. 51
+      item: file 1193
+      note: NARA's copy of the same listing, with the Blue Book file number written in the margin. File number read in NARA's
+        margin and confirmed by counting case entries between two numbered cases in the Gross list.
+      verification: verified_ocr
+    - ref: doc-nara-t1206-roll-10
+      item: file 1193
+      note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read
+        in NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
   note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
 category: not_stated
 observed:
@@ -40,8 +40,8 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - military
-  - civilian
+    - military
+    - civilian
 summary: Index-only record. Blue Book's case listing has a case dated 9 May 1952 at George AFB, California, Blue Book file
   1193. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
 privacy:
@@ -52,17 +52,24 @@ record_meta:
   extractor: claude-haiku-5-5@2026-12-08
   derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
 details:
-- text: 'Observer column: Military-Civilian (RADAR).'
-  origin: extracted
-  ref: doc-usaf-bb-case-listing-1947-1958
-  pages: PDF p. 41, May 1952 list, entry 20
-  verification: verified_ocr
-  as_written: Military-Civilian (RADAR)
-sensors:
-- kind: radar
-  status: known
-  detail: The observer column marks radar.
-  refs:
-  - ref: doc-usaf-bb-case-listing-1947-1958
+  - text: 'Observer column: Military-Civilian (RADAR).'
+    origin: extracted
+    ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 41, May 1952 list, entry 20
     verification: verified_ocr
+    as_written: Military-Civilian (RADAR)
+  - text: File 1193 as bundled by the archive.org copy holds one photograph of blank sky with a hand-drawn circle and no caption
+      or text; no radar paper is in it. The listing's "RADAR" observer mark has no matching paper in that file. The 9 May
+      case papers are described in the event for 9 May 1952.
+    origin: source_text
+    ref: doc-bb-1952-05-09-george-afb-file-1193
+    pages: scans 1-2
+    verification: verified
+sensors:
+  - kind: radar
+    status: known
+    detail: The observer column marks radar.
+    refs:
+      - ref: doc-usaf-bb-case-listing-1947-1958
+        pages: PDF p. 41, May 1952 list, entry 20
+        verification: verified_ocr
