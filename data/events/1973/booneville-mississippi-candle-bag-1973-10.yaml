@@ -1,26 +1,151 @@
 id: evt-booneville-mississippi-candle-bag-1973-10
 record_type: event
 event_kind: encounter
-record_status: stub
-title: "Booneville, Mississippi, object shot at, October 1973"
+record_status: in_progress
+title: Booneville, Mississippi, object shot at, October 1973
 category: uap
 period:
-  start:
-    as_written: '1973-10'
-    value: '1973-10'
-    precision: month
-    status: known
-    origin: press
-    ref: doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
-region: Booneville, Prentiss County, Mississippi
-description: 'An AP item of 19 October 1973 (Biloxi-Gulfport Daily Herald, p. 8) says that in Booneville a ''UFO'' was shot down
-  with a .38 pistol and turned out to be a large plastic bag carrying 14 lit candles. The item says authorities were
-  finding that some of the stories did not hold up, and that other UFO reports were blamed on high-altitude balloons,
-  pranksters and rockets launched in north Florida. Not compiled yet: nothing beyond that one wire paragraph has been
-  checked, and the date of the Booneville event is not given there.'
+  start: '1973-10-18'
+  end: '1973-10-19'
+  note: No source gives the date. 18 October is inferred from "previous night" in a roundup printed 19 October (the AP item
+    gives no day); kept for sorting only. See cf-booneville-date.
+region: Booneville, Prentiss County, Mississippi, USA
+description: An Associated Press item printed on 19 October 1973 (Biloxi-Gulfport Daily Herald, p. 8) says that in Booneville,
+  Mississippi, a "UFO" that was shot at turned out to be a large plastic bag carrying lit candles. A Leaf Chronicle (Clarksville,
+  Tennessee) roundup of the same date, known only through a 2020 blog post that shows the clipping, adds that police used
+  a .38-caliber pistol, that the object was a "large plastic balloon" carrying 14 birthday candles whose hot air lifted it
+  over Prentiss County, and that it "proved harmless". The date is not given; the roundup covers reports from the previous
+  night, so about 18 October is an inference. No names, police record or follow-up were found, and no UFO-research or skeptic
+  account of the case turned up. The sources are thin and are press only.
+write_up: docs/events/booneville-mississippi-candle-bag-1973-10.md
 referenced_by:
   - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
-members: {}
+members:
+  documents:
+  - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+  - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+  - doc-strangecompany-2020-12-09-clipping-booneville-candles
+  - doc-cincinnatipost-1973-10-19-ufo-reports-and-pranks-continuing
+  analyses:
+  - ana-ap-1973-booneville-object-was-candle-bag
 record_meta:
   created: '2026-12-24'
   created_by: xenograph (claude)
+case_types:
+  - other
+witnesses_summary:
+  - role: police
+    count: 1
+    note: At least one police officer who fired at the object, per the Leaf Chronicle roundup; unnamed.
+    source: doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+objects_summary:
+  text: A large plastic bag or balloon carrying lit candles that drifted over the county and was shot at.
+  source: doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+explanation_families:
+  - id: candle_bag
+    label: Candle-lit plastic bag or balloon (wire reports)
+  - id: not_settled
+    label: Left open
+conflicts:
+  - id: cf-booneville-date
+    record: evt-booneville-mississippi-candle-bag-1973-10
+    field: period.start
+    description: When the object was shot at.
+    status: open
+    candidates:
+    - value: October 1973, no day (AP item, 19 Oct)
+      refs:
+      - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+    - value: '"the previous night", so about 18 October (inferred from a 19 Oct roundup)'
+      refs:
+      - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+    next_step: Mississippi papers of 19-20 October 1973 and the original wire text.
+  - id: cf-booneville-shooter
+    record: evt-booneville-mississippi-candle-bag-1973-10
+    field: claims_ledger
+    description: Who fired at the object.
+    status: open
+    candidates:
+    - value: Booneville police, with a .38-caliber pistol (Leaf Chronicle roundup, via blog)
+      refs:
+      - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+    - value: Shot at, shooter not stated (AP item, 19 Oct)
+      refs:
+      - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+    next_step: Original wire text or a Booneville or Tupelo paper.
+open_questions:
+  - id: oq-booneville-date
+    question: On what date was the object shot at, and who saw it before the shots?
+    next_sources:
+    - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+    - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+  - id: oq-booneville-wire
+    question: What is the original wire text and byline, and does the AP item also give the 14-candle detail?
+    next_sources:
+    - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+    - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+  - id: oq-booneville-who
+    question: Who made and launched the bag, and why did police fire? Did a sheriff, the FAA or the Air Force comment?
+    next_sources:
+    - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+  - id: oq-booneville-research
+    question: Did a UFO-research group or a skeptic write up the case?
+    next_sources:
+    - doc-cincinnatipost-1973-10-19-ufo-reports-and-pranks-continuing
+claims_ledger:
+  - claim: The object was a plastic bag or balloon carrying lit candles.
+    status_as_written: Stated flatly in the AP item; the roundup gives 14 birthday candles and hot air. No second source, no
+      named witness.
+    refs:
+    - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+    - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+  - claim: The object was shot at with a .38-caliber pistol.
+    status_as_written: Roundup via blog (police); the AP item says "shot at" only.
+    refs:
+    - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+    - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+  - claim: The object was called a "UFO".
+    status_as_written: Quotation marks in the AP item; no witness account of what it looked like before the shots is given.
+    refs:
+    - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+narrative_drift:
+  - topic: What the object was
+    earliest: a large plastic bag carrying lit candles (AP item, 19 Oct 1973)
+    later: a "large plastic balloon" with 14 birthday candles, lifted by hot air (Leaf Chronicle roundup, same date); the 2020
+      blog repeats the clipping
+    refs:
+    - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+    - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+    - doc-strangecompany-2020-12-09-clipping-booneville-candles
+  - topic: Who fired
+    earliest: '"shot at", no shooter stated (AP item)'
+    later: police with a .38-caliber pistol (roundup)
+    refs:
+    - doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+    - doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+timeline:
+  - when: about 18 October 1973 (inferred)
+    start: '1973-10-18'
+    what: An object over Prentiss County is shot at by police, per the roundup, and found to be a plastic bag or balloon carrying
+      candles. The day is inferred from "previous night".
+    sources:
+    - ref: doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+      strength: secondary_only
+  - when: 19 October 1973
+    start: '1973-10-19'
+    what: The AP item prints the story on p. 8 of the Biloxi-Gulfport Daily Herald; a Leaf Chronicle roundup carries it the
+      same day. Indiana papers the same week report candle bags in New Albany and Clarksville, Indiana, which this record does
+      not tie to Booneville.
+    sources:
+    - ref: doc-dailyherald-1973-10-19-gulfport-cab-driver-joke-backfired
+      strength: verified_primary
+    - ref: doc-leafchronicle-1973-10-19-ufo-roundup-booneville-candles
+      strength: secondary_only
+    - ref: doc-cincinnatipost-1973-10-19-ufo-reports-and-pranks-continuing
+      strength: located
+  - when: 9 December 2020
+    start: '2020-12-09'
+    what: A blog shows the Leaf Chronicle clipping as a "Newspaper Clipping of the Day" (later retelling).
+    sources:
+    - ref: doc-strangecompany-2020-12-09-clipping-booneville-candles
+      strength: secondary_only
