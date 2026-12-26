@@ -9,6 +9,18 @@ Being in this collection says only that an article appeared in the magazine. Vie
 analyses, side by side.
 
 <!-- xenograph:counts col-flying-saucer-review -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Releases | 6 | 240 files in the publisher's counts |
+| Documents | 70 | 42 verified_ocr, 15 known_unlocated, 8 verified, 3 secondary_only, 2 located |
+| Events | 32 |  |
+| Analyses | 3 | 3 different authors |
+| People | 4 |  |
+| Conflicts | 2 | 2 open |
+| Open questions | 3 |  |
+| Timeline entries | 7 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## 1. What it is
@@ -346,15 +358,113 @@ and officials acting in their role are named.
 ## 4. The issues grouped by editor
 
 <!-- xenograph:releases col-flying-saucer-review -->
+### E1-DEMPSTER: Under Derek Dempster (1955), 1955 (5 files in the publisher's count)
+
+Grouped by editor by this archive; the magazine had no releases in the archival sense. Count is the IAPSOP files of vol. 1 (1955). The year of the change of editor is approximate; mastheads not checked in this period.
+
+- **Records listed (files and documents about the release):** 0
+
+### E2-TRENCH: Under Brinsley le Poer Trench (1956-1959), 1956 (21 files in the publisher's count)
+
+IAPSOP files of vols. 2-5 (1956-1959). The masthead of vol. 4 no. 1 (January-February 1958) names le Poer Trench as editor. Girvan took over late in 1959 by Rogerson's account.
+
+- **Records listed (files and documents about the release):** 8 (6 verified_ocr, 1 located, 1 known_unlocated)
+- **Events with files in this release (3):** `evt-boianai-new-guinea-1959-06-26`, `evt-gravatai-air-base-1954-10-24`, `evt-rouen-france-1954-03`
+
+### E3-GIRVAN: Under Waveney Girvan (1959-1964), 1960 (27 files in the publisher's count)
+
+IAPSOP files of vols. 6-10 (1960-1964), including two files labelled vol. 8 no. 6. When Bowen's editorship began is in dispute (cf-fsr-bowen-start).
+
+- **Records listed (files and documents about the release):** 4 (2 verified_ocr, 1 secondary_only, 1 known_unlocated)
+- **Events with files in this release (4):** `evt-bauru-higgins-1947-07-23`, `evt-campinas-brazil-1954-12-14`, `evt-kearney-nebraska-1957-11-05`, `evt-kilimanjaro-1951-02-19`
+
+### E4-BOWEN: Under Charles Bowen (to 1982), 1965 (98 files in the publisher's count)
+
+IAPSOP files of vols. 11-27 (1965 to mid-1982), with the vol. 15 no. 3 special issue and the February 1972 Case Histories Supplement 9. The mastheads of vol. 14 no. 1 (1968), vol. 16 no. 5 (1970) and vol. 18 no. 3 (1972) name Charles Bowen as editor and Dan Lloyd as assistant editor.
+
+- **Records listed (files and documents about the release):** 49 (33 verified_ocr, 12 known_unlocated, 2 verified, 1 secondary_only, 1 located)
+- **Events with files in this release (25):** `evt-airship-wave-1896-1897`, `evt-bauru-higgins-1947-07-23`, `evt-boianai-new-guinea-1959-06-26`, `evt-botucatu-rubiao-junior-1968-07-01`, `evt-del-rio-texas-1950`, `evt-draguignan-1968-03`, `evt-draguignan-malmont-1973`, `evt-draguignan-n555-1966-07-18`, `evt-el-sauce-mendoza-1968`, `evt-france-wave-1954-autumn`, `evt-kingman-arizona-1953`, `evt-la-baleia-1967-09-14`, `evt-lakenheath-bentwaters-1956-08-13`, `evt-les-nourradons-1971`, `evt-lins-sioani-1968-1969`, `evt-mansfield-ohio-helicopter-1973-10-18`, `evt-new-mexico-1957-11-04`, `evt-presque-isle-erie-1966-07-31`, `evt-rb47-1957-07-17`, `evt-santa-ana-california-1965-08-03`, `evt-temple-oklahoma-1966-03-23`, `evt-tully-horseshoe-lagoon-nests-1968-1969`, `evt-tully-reed-nest-1966`, `evt-ussr-crescents-1967-09-04`, `evt-westall-victoria-1966`
+
+### E5-CREIGHTON: Under Gordon Creighton (1982-2003), 1982 (87 files in the publisher's count)
+
+IAPSOP files of vols. 28-48 (August 1982 to Winter 2003). Quarterly from vol. 33 (1988). Mastheads not checked.
+
+- **Records listed (files and documents about the release):** 2 (1 secondary_only, 1 verified)
+- **Events with files in this release (2):** `evt-magenta-1933`, `evt-mestre-venice-1936`
+
+### E6-LATER: After Creighton (2004-2006 on IAPSOP), 2004 (2 files in the publisher's count)
+
+Vol. 49 no. 1 (Spring 2004) and vol. 51 no. 3 (Autumn 2006) only. UFO-Sverige names Edwin Joyce as a later editor; Rogerson's readers name Harry Challenger as the last editor. Neither checked on a masthead.
+
+- **Records listed (files and documents about the release):** 0
+
+### Further releases
+
+Status: unknown (checked 2026-12-26). The IAPSOP run ends with vol. 51 no. 3 (Autumn 2006). UFO-Sverige calls the magazine still published, and comments under Rogerson's 2017 review mention a small revival in 2015-2017; no later issues were found online.
+
+- **How a new release is caught:** Check the IAPSOP index page when a batch of issues is read; new files there would be added to the issue table.
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:releases -->
 
 ## 5. Trial: four issues read case by case
 
-TRIAL_SECTION
+Four issues were read case by case to test the method: one from before 1960 and three from the Bowen years.
+
+| Issue | PDF pages | Page numbers | Case rows | In substance | Exact | Possible | None | Article records |
+|---|---|---|---|---|---|---|---|---|
+| vol. 4 no. 1 (January/February 1958) | 37 | on the scan (printed = PDF - 2) | 67 | 6 | 5 | 7 | 55 | 5 |
+| vol. 14 no. 1 (January/February 1968) | 36 | on the scan (printed = PDF - 1) | 41 | 10 | 8 | 5 | 28 | 10 |
+| vol. 16 no. 5 (September/October 1970) | 36 | cropped; from the contents list | 65 | 7 | 4 | 7 | 54 | 6 |
+| vol. 18 no. 3 (May/June 1972) | 36 | cropped; from the contents list | 74 | 7 | 4 | 12 | 58 | 5 |
+| **Total** | | | **247** | **30** | **21** | **31** | **195** | **26** |
+
+All four text layers were clear enough to read; one page image was checked to settle where an article ended. How
+the cases are treated differs by period: the 1958 issue is mostly retold press reports (43 of 67 rows), with
+contact claims beside them; the 1968-1972 issues carry more first-hand articles and translations, and long lists
+of back-references and catalogue entries (45 of 65 and 46 of 74 rows are mentions in passing).
+
+**Second check.** Every row was checked again against the page text. Before correction, 16 of the 247 rows (6.5%)
+had an error in date, place, author or pages: in vol. 18 no. 3, 14 consecutive entries of a numbered catalogue
+carried the previous entry's page (one page late); in vol. 14 no. 1, one article's page range stopped a page short,
+and one date worked out from "last Thursday" in a weekly paper had two readings and was set to the month. No error
+in author or place was found; one place was given in modern spelling (Stornoway for the printed "Stornaway").
+
+**Article records linked to existing events.** Two articles add something to an event already in the archive:
+Ralph Rankow's piece on the Heflin photographs gives 11.30 a.m., one of the conflicting times in
+`rpt-1965-08-03-santa-ana-heflin-photos` (`doc-fsr-1968-01-rankow-heflin-photographs`, now a source of
+`evt-santa-ana-california-1965-08-03`); James E. McDonald's article on Kirtland AFB reports his interviews with both
+tower operators and his reading of the 21-page Blue Book file (`doc-fsr-1970-09-mcdonald-kirtland-airfield-ufo`, now
+a source of `evt-new-mexico-1957-11-04`). Retold press items on cases the archive already covers well (Levelland,
+White Sands, the Sebago, Shag Harbour, Portland 1947) were not added.
+
+**Cases the archive lacks** that the trial issues treat in substance, in rough order of how much a full write-up
+would add (each would need sources beyond the magazine):
+
+| Rank | Case | Date | In the trial | Records |
+|---|---|---|---|---|
+| 1 | Valensole, Alpes-de-Haute-Provence, France (landing reported in a lavender field) | 1 Jul 1965 | first-hand revisit by Michel and Bowen (visit 1967, printed 1968); only a Blue Book index row exists here | `doc-fsr-1968-01-michel-bowen-visit-to-valensole` |
+| 2 | São Francisco de Sales, Minas Gerais, Brazil (the farmer's 1957 encounter and medical report) | Oct 1957 | translations of the medical report (1968) and of the 1971 Brazilian account (1972) | `doc-fsr-1968-01-creighton-even-more-amazing-6`, `doc-fsr-1972-05-creighton-brazil-learns-avb` |
+| 3 | Imjärvi, near Heinola, Finland (two skiers, a light, a small figure) | 7 Jan 1970 | third report, with a reporter's interviews, the doctor and soil test | `doc-fsr-1970-09-fredrickson-humanoid-seen-at-imjarvi` |
+| 4 | Moigne Downs, Dorset, England (cross-shaped object hovering 22 minutes) | 26 Oct 1967 | the witness's own signed report and a consultant's comment | `doc-fsr-1968-01-brooks-remarkable-sighting-dorset`, `doc-fsr-1968-01-winder-comment-brooks-sighting` |
+| 5 | Delphos, Kansas, USA (glowing ring on the ground) | 2 Nov 1971 | mention in passing only (vol. 18 no. 3, p. 29); the case needs the issues of late 1971 and 1972 | none yet |
+| 6 | Ririe, Idaho, USA (two men say a disc landed on their car) | 2 Nov 1967 | UPI story reprinted in World Round-up (vol. 14 no. 1, cover iii) | none yet |
+| 7 | Aveyron, France (luminous balls round a farm, 1966-1967) | 15 Jun 1966 | Lumières dans la Nuit inquiry with taped interviews, part 1 | `doc-fsr-1970-09-lagarde-aveyron-enquiry-1` |
+| 8 | Funil Dam, Itatiaia, Rio de Janeiro state, Brazil (watchman blinded after firing at lights) | 30 Aug 1970 | translated press report | `doc-fsr-1970-09-unsigned-man-shoots-at-ufo` |
+| 9 | Lachapelle, Lot-et-Garonne, France (row of lights over a night ploughman) | 14 Nov 1971 | translation of Colonel Berton's inquiry | `doc-fsr-1972-05-creighton-ufos-multiple-beams-light` |
+| 10 | Near Sheridan, Indiana, USA (object with an occupant beside a road) | 11 Dec 1965 | the witness's own account through Janet Bord | `doc-fsr-1972-05-bord-psychic-people-see-ufos` |
+| 11 | Goodenough Bay, Papua (luminous object rising from the sea) | Apr 1970 | Cruttwell's interview and sighting form | `doc-fsr-1972-05-cruttwell-unidentified-submarine-object-papua` |
+| 12 | Hurtwood Common (Winterfold), Surrey, England (figure at a car window, foul smell) | 13 Nov 1967 | Bowen's interview | `doc-fsr-1968-01-bowen-spectre-of-winterfold` |
+| 13 | Boardman, Ohio, USA (figure in a silver suit) | 18 Jul 1967 | Keel's inquiry | `doc-fsr-1968-01-keel-unusual-contact-claim-ohio` |
+| 14 | St. Michel Observatory, Alpes-de-Haute-Provence, France (astronomers see an orange-red object) | 17/18 Sep 1965 | told by Michel from an astronomer's account | `doc-fsr-1968-01-michel-bowen-visit-to-valensole` |
+| 15 | Istanbul, Turkey (twelve objects over the Princes' Islands) | 7 Jul 1963 | translated account | `doc-fsr-1972-05-arikdal-turkish-report-istanbul` |
+| 16 | Newlands Corner, Surrey, England (white object moving along the ground) | 27 Jun 1967 | the witness's own account | `doc-fsr-1968-01-shipwright-sighting-newlands-corner` |
+| 17 | Edinburgh, Scotland (potato pickers' lorry followed by a green light) | 8 Nov 1957 | the magazine's investigator interviewed a passenger | `doc-fsr-1958-01-unsigned-two-new-space-contacts` |
+| 18 | Yerecoin, Western Australia (landing reported on a farm) | 15 Nov 1967 | press reprint (vol. 14 no. 1, p. 32) | none yet |
 
 ## 6. Still open
 
 - Mastheads: when each editor's name first and last appears (`oq-fsr-editors-mastheads`).
 - Missing numbers and the supplements and special issues not on IAPSOP (`oq-fsr-missing-issues`).
 - Four doubtful IAPSOP labels (`oq-fsr-doubtful-labels`).
-- The 236 issues not yet read case by case.
+- The 236 issues not yet read case by case, including the late-1971 and 1972 issues that should carry the Delphos case.

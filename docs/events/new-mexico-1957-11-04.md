@@ -12,7 +12,7 @@ On 4 November 1957 the Air Force's 1006th Air Intelligence Service Squadron (100
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 3 Project Blue Book, 3 from other documents |
-| Documents | 33 | 10 verified, 9 known_unlocated, 6 secondary_only, 5 verified_ocr, 3 located |
+| Documents | 34 | 10 verified, 9 known_unlocated, 6 verified_ocr, 6 secondary_only, 3 located |
 | People | 16 | 11 named (public role or publicly tied to the case), 1 groups, 4 pseudonymous individuals |
 | Analyses | 9 | 6 different authors |
 | Links | 0 |  |

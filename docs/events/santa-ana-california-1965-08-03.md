@@ -10,7 +10,7 @@ Reports say what was reported. The Air Force, Condon, NICAP, JPL and later analy
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
-| Documents | 14 | 8 located, 4 known_unlocated, 1 verified, 1 verified_ocr |
+| Documents | 15 | 8 located, 4 known_unlocated, 2 verified_ocr, 1 verified |
 | People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |

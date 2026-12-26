@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 137 | 100 | 64 | 198 | 507 |
+| [Books](#books) | 3 | 5 | 137 | 100 | 64 | 199 | 508 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 72 | 111 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 32 | 21 | 7 | 4 | 68 |
-| **All** | 4 | 9 | 179 | 159 | 78 | 282 | **711** |
+| **All** | 4 | 9 | 179 | 159 | 78 | 283 | **712** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -388,6 +388,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *MO41: The Bombshell Before Roswell* (`doc-smith-2016-mo41`) | Paul Blake Smith | 2016 | Not located | [Reported crash and recovery near Cape Girardeau, Missouri, 1941](events/cape-girardeau-missouri-1941.md); [Crash retrievals](topics/crash-retrievals.md) |  |
 | *The Aztec UFO Incident: The Case, Evidence, and Elaborate Cover-up of One of the Most Perplexing Crashes in History* (`doc-ramsey-thayer-2016-aztec-ufo-incident`) | Scott Ramsey, Suzanne Ramsey and Frank Thayer | 2016 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md) |  |
 | *No Return (book on the Gerry Irwin case)* (`doc-booher-2017-no-return`) | Booher | 2017 | Not located | [Cedar City, Utah, 28 February 1959: soldier found unconscious (the Gerry Irwin case)](events/cedar-city-utah-1959-02-28.md) |  |
+| *The Men Behind the Flying Saucer Review* (`doc-holland-perry-2017-men-behind-flying-saucer-review`) | Steve Holland and Roger Perry | 2017 | Not located | [Flying Saucer Review](collections/flying-saucer-review.md) |  |
 | *When They Appeared: Falcon Lake 1967 - The Inside Story of a Close Encounter* (`doc-michalak-rutkowski-2017-when-they-appeared`) | Stan Michalak and Chris Rutkowski | 2017 | Pointer only | [Falcon Lake (Stefan Michalak), Manitoba, 20 May 1967](events/falcon-lake-1967.md) |  |
 | *Pascagoula - The Closest Encounter: My Story* (`doc-parker-2018-closest-encounter`) | Calvin Parker | 2018 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *A History of Canada's UFO Investigation, 1950-1995* (`doc-hayes-2019-history-canadas-ufo-investigation`) | Matthew Hayes | 2019 | Pages or parts checked | [Government Point / Shelburne Harbour underwater search claim, October 1967 (later claim)](events/government-point-1967.md); [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md); [Canada's UFOs (Library and Archives Canada government records; "Canada - FOIA" scans on the Internet Archive)](collections/canada-government-ufo-files.md) |  |
