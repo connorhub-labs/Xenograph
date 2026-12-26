@@ -1,24 +1,237 @@
 id: evt-alamogordo-1957-11-07-speedometer
 record_type: event
 event_kind: encounter
-record_status: stub
-title: 'Alamogordo area, 7 November 1957: family reports a speedometer jumping'
+record_status: in_progress
+title: 'Alamogordo area, 7 November 1957: a family reports a speedometer jumping and a silvery object'
 category: uap
 period:
-  start:
-    as_written: 7 November 1957 (reported 8 November)
-    value: '1957-11-07'
-    precision: day
-    status: known
-    origin: secondary
-    ref: doc-alamogordo-daily-news-1957-11-08-runaway-speedometer
-description: 'A family reported that a car speedometer jumped and that an object followed a path like the one James Stokes
-  described three days earlier, "about 10 miles" south of Orogrande. Known only from a blog transcription of an Alamogordo
-  Daily News item. Not compiled yet: these details come only from the records that mention it.'
+  start: '1957-11-07'
+  end: '1957-11-07'
+description: 'Three adults in one car, driving from Alamogordo toward El Paso on US 54 between Escondida and Orogrande on
+  the morning of 7 November 1957, told the Alamogordo Daily News (8 November) that the speedometer began jumping and skipping
+  between 60 and 110, and that a silvery, cylindrical object moved southwest for about three minutes before going out of sight
+  over the Organ Mountains. The driver thought the two were coincidental and that such reports are probably explainable; the
+  mother and son were less sure. A garage mechanic told the driver that poor lubrication could do this. The article compares
+  the course with the Stokes report of 4 November (about 10 miles south of Orogrande, a separate episode). NICAP lists it
+  among car-interference cases. The time is given as 9:20 and as 10:20 a.m. The sources are thin: one newspaper article read
+  through a NICAP reprint, plus short UFO-research entries. No official file was found.'
 referenced_by:
   - doc-alamogordo-daily-news-1957-11-08-runaway-speedometer
   - evt-new-mexico-1957-11-04
-members: {}
+members:
+  reports:
+    - rpt-1957-11-07-orogrande-family-speedometer
+  analyses:
+    - ana-alamogordo-1957-11-08-father-coincidence
+    - ana-alamogordo-1957-11-08-mechanic-lubrication
+    - ana-alamogordo-1957-11-08-mother-son-less-sure
+    - ana-nicap-stokes-page-1957-11-07-corroboration-of-stokes
+  documents:
+    - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+    - doc-alamogordo-daily-news-1957-11-08-runaway-speedometer
+    - doc-nicap-stokes-story-gross-ridge-aldrich-hatch
+    - doc-nicap-coufo-appendix-e-1957-11-07-orogrande-speedometer
+    - doc-nicap-ufoe-section-8-1957-11-07-orogrande-entry-71
+    - doc-rullan-iur-31-3-southwestern-wave-1957-entry-21
+    - doc-gross-1957-ufos-history-nov-7-12-fifth-horseman
+    - doc-clarke-1957-12-writers-digest-day-all-roads
+  people:
+    - witness:alamogordo-1957-11-07-father
+    - witness:alamogordo-1957-11-07-mother
+    - witness:alamogordo-1957-11-07-son
+    - person:terry-clarke-kalg
+    - person:loren-gross
+    - person:james-w-stokes
 record_meta:
   created: '2026-12-15'
   created_by: xenograph (claude)
+case_types:
+  - multiple_witness_wave
+  - other
+duration:
+  as_written: about three minutes
+  approx_minutes: 3
+  source: rpt-1957-11-07-orogrande-family-speedometer
+witnesses_summary:
+  - role: civilian
+    count: 3
+    note: 'Three adults in one car: driver, his wife and their adult son.'
+    source: rpt-1957-11-07-orogrande-family-speedometer
+objects_summary:
+  text: A silvery, cylindrical (also called oval) object moving southwest at height, with no ordinary plane outline, seen
+    for about three minutes; the car speedometer jumped meanwhile.
+  source: rpt-1957-11-07-orogrande-family-speedometer
+explanation_families:
+  - id: coincidence
+    label: Coincidence; most such reports explainable (the driver)
+  - id: mechanical_fault
+    label: Speedometer lubrication fault (garage mechanic, via the driver)
+  - id: linked_to_object
+    label: Not sure the two were unrelated (mother and son)
+  - id: corroborates_stokes
+    label: Seen as supporting the Stokes report (NICAP page)
+timeline:
+  - when: 4 Nov 1957
+    start: '1957-11-04'
+    what: Stokes reports an egg-shaped object about 10 miles south of Orogrande (separate episode, see evt-new-mexico-1957-11-04);
+      the Daily News later compares the 7 Nov course with it.
+    records: []
+    sources:
+      - ref: doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+        strength: secondary_only
+  - when: 7 Nov, morning (9:20 or 10:20 a.m.)
+    start: 1957-11-07T09:20-07:00
+    what: On US 54 between Escondida and Orogrande the speedometer jumps and skips between 60 and 110; the father points to
+      an object to the southwest, seen about three minutes and lost over the Organ Mountains.
+    records:
+      - rpt-1957-11-07-orogrande-family-speedometer
+    sources:
+      - ref: doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+        strength: secondary_only
+      - ref: doc-rullan-iur-31-3-southwestern-wave-1957-entry-21
+        strength: verified_ocr_or_transcription
+  - when: 7 or 8 Nov
+    start: '1957-11-08'
+    what: The father asks an Alamogordo garage mechanic, who says poor lubrication could cause such needle action.
+    records:
+      - ana-alamogordo-1957-11-08-mechanic-lubrication
+    sources:
+      - ref: doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+        strength: secondary_only
+  - when: 8 Nov
+    start: '1957-11-08'
+    what: Al Wegemer's article "Runaway Speedometer Heralds UFO Sighting" appears in the Alamogordo Daily News.
+    records:
+      - ana-alamogordo-1957-11-08-father-coincidence
+      - ana-alamogordo-1957-11-08-mother-son-less-sure
+    sources:
+      - ref: doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+        strength: secondary_only
+  - when: Dec 1957
+    start: 1957-12
+    what: Terry Clark's Writers Digest article (p. 30), cited by the NICAP page for his being convinced by this sighting;
+      not seen.
+    records: []
+    sources:
+      - ref: doc-clarke-1957-12-writers-digest-day-all-roads
+        strength: located
+  - when: Later (undated)
+    start: '1964'
+    what: NICAP's electromagnetic-effects lists (Appendix E; Section 8, entry 71) and the CUFOS table by Rullan carry one-line
+      entries; the Gross booklet and the NICAP Stokes page reproduce the article.
+    records: []
+    sources:
+      - ref: doc-nicap-coufo-appendix-e-1957-11-07-orogrande-speedometer
+        strength: verified_ocr_or_transcription
+      - ref: doc-nicap-ufoe-section-8-1957-11-07-orogrande-entry-71
+        strength: verified_ocr_or_transcription
+      - ref: doc-rullan-iur-31-3-southwestern-wave-1957-entry-21
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-alam1107-time
+    record: rpt-1957-11-07-orogrande-family-speedometer
+    field: observed.start
+    description: 'Hour of the sighting: the Daily News quotes the son for 9:20 a.m.; the CUFOS table lists 10:20 a.m.'
+    status: open
+    candidates:
+      - refs:
+          - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+        value: 9:20 a.m. (the son, in the article)
+      - refs:
+          - doc-rullan-iur-31-3-southwestern-wave-1957-entry-21
+        value: 10:20 a.m. (Rullan table, row 21)
+    related_analyses: []
+    next_step: 'Lean: the first-hand quote in the paper. Next: the newspaper page itself and the Hall source of the 10:20
+      entry.'
+  - id: cf-alam1107-shape
+    record: rpt-1957-11-07-orogrande-family-speedometer
+    field: features.shape
+    description: The article's lead calls it a "silvery oval object"; the son's quoted words say "cylindrical in shape, silvery".
+    status: open
+    candidates:
+      - refs:
+          - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+        value: oval (reporter's lead)
+      - refs:
+          - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+        value: cylindrical (son's quote)
+    related_analyses: []
+    next_step: 'Lean: both from one article, so a wording difference. Next: the newspaper page.'
+open_questions:
+  - id: oq-alam1107-time
+    question: 'What was the hour: 9:20 or 10:20 a.m., and does the 10:20 figure come from the paper or from Gross?'
+    next_sources:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+      - doc-rullan-iur-31-3-southwestern-wave-1957-entry-21
+  - id: oq-alam1107-up
+    question: Does the United Press "very interested" line cited by Gross concern this sighting? The cited Optic issue is
+      dated 7 November, before the article.
+    next_sources:
+      - doc-nicap-stokes-story-gross-ridge-aldrich-hatch
+  - id: oq-alam1107-clark
+    question: What does Clark's Writers Digest article say about this sighting?
+    next_sources:
+      - doc-clarke-1957-12-writers-digest-day-all-roads
+  - id: oq-alam1107-page
+    question: The Daily News page and the Gross booklet pp. 7-8 have not been seen; does the full text differ from the NICAP
+      reprint?
+    next_sources:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+      - doc-gross-1957-ufos-history-nov-7-12-fifth-horseman
+  - id: oq-alam1107-official
+    question: Did the Air Force record this sighting? No official file was found; the 10 Nov ATIC message on Stokes does not
+      mention it.
+    next_sources:
+      - doc-usaf-1957-11-10-atic-message-stokes
+claims_ledger:
+  - claim: The speedometer went erratic as an object was seen near Orogrande.
+    refs:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+      - doc-nicap-coufo-appendix-e-1957-11-07-orogrande-speedometer
+    status_as_written: The son describes the needle jumping past 110 and skipping between 60 and 110; Hall's lists say it
+      waved wildly and the UFO was then sighted. The article puts the needle trouble before and during the sighting.
+  - claim: The speedometer behaviour and the sighting were related.
+    refs:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+    status_as_written: The father thought them coincidental; the mother and son were less sure; a mechanic said poor lubrication
+      could do it.
+  - claim: This sighting made the Stokes report more believable.
+    refs:
+      - doc-nicap-stokes-story-gross-ridge-aldrich-hatch
+      - doc-clarke-1957-12-writers-digest-day-all-roads
+    status_as_written: The NICAP page says Clark was convinced by it (Writers Digest footnote, not seen) and that the military
+      saw it as supporting Stokes.
+narrative_drift:
+  - topic: Distance and place
+    earliest: US 54 between Escondida and Orogrande, about 35 miles from Alamogordo (Daily News, 8 Nov 1957, via NICAP reprint)
+    later: '"north of Orogrande" (NICAP caption); "near Orogrande" (Hall); the blog stub text gave "about 10 miles south of
+      Orogrande", which in the article is the Stokes distance'
+    refs:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+      - doc-nicap-coufo-appendix-e-1957-11-07-orogrande-speedometer
+      - doc-alamogordo-daily-news-1957-11-08-runaway-speedometer
+  - topic: Time
+    earliest: 9:20 a.m. (the son, Daily News 8 Nov 1957)
+    later: 10:20 a.m. (CUFOS table)
+    refs:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+      - doc-rullan-iur-31-3-southwestern-wave-1957-entry-21
+  - topic: Order of events
+    earliest: Speedometer erratic before the object was seen and until it left view (the article)
+    later: UFO "sighted a few minutes later" / "then sighted" (Hall, Appendix E and Section 8)
+    refs:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+      - doc-nicap-coufo-appendix-e-1957-11-07-orogrande-speedometer
+      - doc-nicap-ufoe-section-8-1957-11-07-orogrande-entry-71
+  - topic: Speedometer type and speed
+    earliest: 1954 Mercury, no earlier trouble; needle skipping between 60 and 110 (article)
+    later: Travelling about 60 mph; "magnetic speedometer" (Hall; not in the article as reprinted)
+    refs:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
+      - doc-nicap-coufo-appendix-e-1957-11-07-orogrande-speedometer
+      - doc-nicap-ufoe-section-8-1957-11-07-orogrande-entry-71
+  - topic: Shape
+    earliest: oval in the reporter's lead; cylindrical in the son's quote (same article)
+    later: not repeated in the one-line entries
+    refs:
+      - doc-alamogordodailynews-1957-11-08-lindsey-sighting-wegemer
