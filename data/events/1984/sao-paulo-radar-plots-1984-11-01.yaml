@@ -1,32 +1,338 @@
 id: evt-sao-paulo-radar-plots-1984-11-01
 record_type: event
 event_kind: encounter
-record_status: stub
+record_status: complete
 title: Radar plots and a tower sighting over São Paulo, 1 November 1984
 category: uap
 period:
-  start:
-    as_written: 01/11/84, from 0330Z
-    value: 1984-11-01T03:30Z
-    precision: approx_minute
-    status: known
-    origin: source_text
-    ref: doc-cindacta-1984-11-01-gravacao-029
-    verification: verified
-    pages: PDF p.1
+  start: 1984-11-01T03:30Z
+  end: 1984-11-01T04:36Z
+  note: Tape stamps 0330'50" to 0436'18" (UTC); 0330Z is the first call.
 region: São Paulo and the São Paulo-Rio coast, Brazil
-description: 'In the early hours of 1 November 1984 the Brasília area-control centre, São Paulo approach and Galeão approach
-  radars showed up to seven primary plots near São Paulo and along the coast that appeared, vanished and reappeared, mostly
-  at about 13-15 knots with quoted jumps to several hundred; the Congonhas tower saw a white-yellowish point with binoculars
-  after three telephone calls, while the São José dos Campos tower and two airliners saw nothing. No plane was launched.
-  Two dossiers (ARX.0.0.237 and 239) hold the operations timeline and the tape transcript; they are the same unit''s record
-  of the night. Stub: compiled from those dossiers in the Arquivo Nacional file; no outside sources checked.'
+description: In the early hours of 1 November 1984 (times in UTC), Brasília area control, São Paulo approach and Galeão approach
+  followed primary radar plots near São Paulo and along the coast. They appeared, vanished and reappeared, mostly at about
+  13-15 knots, with jumps quoted at several hundred; São Paulo approach counted up to seven at once. After three telephone
+  calls, the Congonhas tower operator saw a white-yellowish point with binoculars at about 0340Z; the São José dos Campos
+  tower and two airliners saw nothing. No plane was launched on the tape. Two Air Force dossiers in the Arquivo Nacional hold
+  an operations summary (ARX.0.0.237) and the tape transcript (ARX.0.0.239); a 2020 web retelling dates the night 11 November.
+  No press, investigator or skeptic account has been found, and the Air Force papers state no conclusion.
 referenced_by:
-- col-brazil-arquivo-nacional-ovni
+  - col-brazil-arquivo-nacional-ovni
 members:
+  reports:
+    - rpt-1984-11-01-sao-paulo-radar-plots
+    - rpt-1984-11-01-congonhas-tower-light
+    - rpt-1984-11-01-sao-paulo-no-sighting
   documents:
-  - doc-copm-1984-arx-0237-resumo-sao-paulo
-  - doc-cindacta-1984-11-01-gravacao-029
+    - doc-copm-1984-arx-0237-resumo-sao-paulo
+    - doc-cindacta-1984-11-01-gravacao-029
+    - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+    - doc-schramm-2016-fab-ovnis-1969-1986
+  analyses:
+    - ana-cindacta-1984-11-01-operators-remarks
+    - ana-copm-1984-12-06-suggestions
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
+write_up: docs/events/sao-paulo-radar-plots-1984-11-01.md
+case_types:
+  - radar_visual
+  - government_release
+duration:
+  as_written: about 66 minutes of tape (0330'50" to 0436'18")
+  approx_minutes: 66
+  source: doc-cindacta-1984-11-01-gravacao-029
+  note: Radar plots from about 0331Z to about 0432Z; the tower light about 0340Z.
+witnesses_summary:
+  - role: military
+    note: Controllers at Brasília area control, São Paulo approach and Galeão approach, and the operations-centre duty officer,
+      all Air Force.
+    source: rpt-1984-11-01-sao-paulo-radar-plots
+  - role: civilian
+    count: 3
+    note: Three telephone callers to the Congonhas tower (two women and a man, unnamed).
+    source: rpt-1984-11-01-congonhas-tower-light
+  - role: official
+    note: Congonhas tower operator (saw a light) and São José dos Campos tower operator (saw nothing).
+    source: rpt-1984-11-01-congonhas-tower-light
+  - role: aircrew
+    count: 2
+    note: Two airliner crews who saw nothing.
+    source: rpt-1984-11-01-sao-paulo-no-sighting
+objects_summary:
+  text: Primary radar plots without identification, up to seven at São Paulo approach, moving slowly and changing heading,
+    vanishing and reappearing; one white-yellowish point seen from Congonhas tower.
+  source: rpt-1984-11-01-sao-paulo-radar-plots
+explanation_families:
+  - id: not_identified
+    label: Not identified in the files
+timeline:
+  - when: 1 Nov 1984, 0330'50"-0332'54"Z
+    start: '1984-11-01T03:30:50Z'
+    what: Brasília area control and São Paulo approach talk; the area controller reports a track 5 NM south-east of São Paulo
+      at 13 kt, constantly changing heading, then 15 kt; São Paulo approach has no detection at first. The operations-centre
+      duty officer also sees the track.
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+    sources:
+      - ref: doc-copm-1984-arx-0237-resumo-sao-paulo
+        strength: verified_primary
+      - ref: doc-cindacta-1984-11-01-gravacao-029
+        strength: verified_primary
+  - when: 1 Nov 1984, 0333'10"-0336'50"Z
+    start: '1984-11-01T03:33:10Z'
+    what: Area control calls the Congonhas tower, which has had three telephone calls about a light; quoted speeds jump from
+      13 kt to about 500; the primary returns at 0336'50".
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+      - rpt-1984-11-01-congonhas-tower-light
+    sources:
+      - ref: doc-copm-1984-arx-0237-resumo-sao-paulo
+        strength: verified_primary
+      - ref: doc-cindacta-1984-11-01-gravacao-029
+        strength: verified_primary
+  - when: 1 Nov 1984, about 0340Z
+    start: '1984-11-01T03:40:00Z'
+    what: Two plots at area control, one south-east of Itanhaém and one over São Paulo; Congonhas tower sees a white-yellowish
+      point with binoculars about 17 miles out; São Paulo approach has contacts on radial 155 at 8-9 NM and over Santana,
+      and up to four large plots in its north sector.
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+      - rpt-1984-11-01-congonhas-tower-light
+    sources:
+      - ref: doc-copm-1984-arx-0237-resumo-sao-paulo
+        strength: verified_primary
+      - ref: doc-cindacta-1984-11-01-gravacao-029
+        strength: verified_primary
+  - when: 1 Nov 1984, 0346Z
+    start: '1984-11-01T03:46:00Z'
+    what: São Paulo approach counts seven plots around São Paulo, São José dos Campos, Itanhaém and Santos. The summary has
+      a hand sketch map and, beneath it, a handwritten list of planets, left unexplained.
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+    sources:
+      - ref: doc-copm-1984-arx-0237-resumo-sao-paulo
+        strength: verified_primary
+  - when: 1 Nov 1984, 0349'34"-0359'42"Z
+    start: '1984-11-01T03:49:34Z'
+    what: São José dos Campos tower sees nothing; by 0355Z only two contacts remain at São Paulo and the summary says the
+      others vanished; an airliner at 66 NM reports CAVOK and sees nothing.
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+      - rpt-1984-11-01-sao-paulo-no-sighting
+    sources:
+      - ref: doc-copm-1984-arx-0237-resumo-sao-paulo
+        strength: verified_primary
+      - ref: doc-cindacta-1984-11-01-gravacao-029
+        strength: verified_primary
+  - when: 1 Nov 1984, 0401'27"-0432'36"Z
+    start: '1984-11-01T04:01:27Z'
+    what: Galeão approach and area control compare displays; Galeão sees two to four plots toward Ubatuba and Maricá and mentions
+      mirroring; area control says São Paulo saw eight primaries; the area controller says air defence does not act at night.
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+    sources:
+      - ref: doc-cindacta-1984-11-01-gravacao-029
+        strength: verified_primary
+  - when: 1 Nov 1984, 0433Z-0436'18"Z
+    start: '1984-11-01T04:33:00Z'
+    what: Area control passes an unidentified-traffic call to an airliner, whose crew does not sight it; the tape ends.
+    records:
+      - rpt-1984-11-01-sao-paulo-no-sighting
+    sources:
+      - ref: doc-cindacta-1984-11-01-gravacao-029
+        strength: verified_primary
+  - when: 6 Dec 1984
+    start: '1984-12-06'
+    what: 'COpM / CINDACTA I suggestions: centralise information, adopt a standard questionnaire, do not erase tapes marked
+      as unidentified objects.'
+    records:
+      - ana-copm-1984-12-06-suggestions
+    sources:
+      - ref: doc-copm-1984-arx-0237-resumo-sao-paulo
+        strength: verified_primary
+  - when: 13 Jul 2020
+    start: '2020-07-13'
+    what: A web post retells the tape, dating it 11 November 1984.
+    records: []
+    sources:
+      - ref: doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+        strength: secondary_only
+conflicts:
+  - id: cf-sp-date
+    record: rpt-1984-11-01-sao-paulo-radar-plots
+    field: observed.start
+    description: Date of the night.
+    status: open
+    candidates:
+      - value: 1 November 1984 (heading and tape header)
+        refs:
+          - doc-copm-1984-arx-0237-resumo-sao-paulo
+          - doc-cindacta-1984-11-01-gravacao-029
+      - value: 11 November 1984 (web retelling)
+        refs:
+          - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+      - value: 28/10/84 (a partly stamped date on the tape's first page, as read by one reader)
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+    next_step: 'Lean: none picked. The 11 November date appears only in the 2020 retelling.'
+  - id: cf-sp-first-call
+    record: rpt-1984-11-01-sao-paulo-radar-plots
+    field: details
+    description: Who opened the first call.
+    status: open
+    candidates:
+      - value: Area control called São Paulo approach (summary)
+        refs:
+          - doc-copm-1984-arx-0237-resumo-sao-paulo
+      - value: The transcript opens with São Paulo approach speaking at 0330'50"
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+  - id: cf-sp-plot-count
+    record: rpt-1984-11-01-sao-paulo-radar-plots
+    field: features.object_count
+    description: How many plots São Paulo approach had.
+    status: open
+    candidates:
+      - value: Seven at 0346Z (summary)
+        refs:
+          - doc-copm-1984-arx-0237-resumo-sao-paulo
+      - value: Six (tape, printed p. 14)
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+      - value: About eight "primaries" (area control, tape pp. 16, 25; web retelling)
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+          - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+  - id: cf-sp-speed
+    record: rpt-1984-11-01-sao-paulo-radar-plots
+    field: details
+    description: Speed of the track.
+    status: open
+    candidates:
+      - value: 13 then 15 kt
+        refs:
+          - doc-copm-1984-arx-0237-resumo-sao-paulo
+          - doc-cindacta-1984-11-01-gravacao-029
+      - value: 500 or 527 kt (tape quotes)
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+      - value: 15 to 500 kt (web retelling)
+        refs:
+          - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+      - value: 40 to 800 kt (controller, tape p. 21)
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+  - id: cf-sp-flight-ids
+    record: rpt-1984-11-01-sao-paulo-no-sighting
+    field: details
+    description: Airliner flight identifications.
+    status: open
+    candidates:
+      - value: Varig 956 / VG-956 / BG-956 / RG 956
+        refs:
+          - doc-copm-1984-arx-0237-resumo-sao-paulo
+          - doc-cindacta-1984-11-01-gravacao-029
+          - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+      - value: TR 921D in the body, TR491D in the header
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+    next_step: The same flights are probably meant; not decided.
+  - id: cf-sp-air-defence
+    record: rpt-1984-11-01-sao-paulo-radar-plots
+    field: details
+    description: Whether air defence was alerted.
+    status: open
+    candidates:
+      - value: Area control says early on it will alert air defence and calls the operations centre
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+          - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+      - value: Later the area controller says air defence does not act at night; no launch appears on any of the 27 pages
+        refs:
+          - doc-cindacta-1984-11-01-gravacao-029
+open_questions:
+  - id: oq-sp-conclusion
+    question: Did the Air Force reach any conclusion about the plots? None appears in the two dossiers.
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+      - ana-copm-1984-12-06-suggestions
+    next_sources:
+      - doc-copm-1984-arx-0237-resumo-sao-paulo
+  - id: oq-sp-press
+    question: Did São Paulo or Rio newspapers of 1-5 November 1984 report the telephone calls or the plots? None has been
+      found.
+    records:
+      - rpt-1984-11-01-congonhas-tower-light
+  - id: oq-sp-planets
+    question: What does the handwritten list of planets under the sketch map in the summary (page 3) mean?
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+    next_sources:
+      - doc-copm-1984-arx-0237-resumo-sao-paulo
+  - id: oq-sp-stamp
+    question: What does the partly stamped date on the first tape page refer to?
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+    next_sources:
+      - doc-cindacta-1984-11-01-gravacao-029
+  - id: oq-sp-schramm
+    question: Does the 2016 thesis on the Air Force and unidentified objects cover this night?
+    records: []
+    next_sources:
+      - doc-schramm-2016-fab-ovnis-1969-1986
+  - id: oq-sp-zone
+    question: Which local time applies to 0330Z in Brazil on that date? The zone was not checked.
+    records:
+      - rpt-1984-11-01-sao-paulo-radar-plots
+claims_ledger:
+  - claim: Up to seven radar plots were seen at São Paulo approach at one time.
+    status_as_written: Seven in the operations summary at 0346Z; six and about eight in the tape.
+    refs:
+      - doc-copm-1984-arx-0237-resumo-sao-paulo
+      - doc-cindacta-1984-11-01-gravacao-029
+  - claim: The Congonhas tower saw a light.
+    status_as_written: A white-yellowish point seen with binoculars after three telephone calls; the operator said he could
+      not say what it was.
+    refs:
+      - doc-cindacta-1984-11-01-gravacao-029
+      - doc-copm-1984-arx-0237-resumo-sao-paulo
+  - claim: The night was 11 November 1984.
+    status_as_written: Given only by a 2020 web retelling; the files give 1 November.
+    refs:
+      - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+      - doc-copm-1984-arx-0237-resumo-sao-paulo
+      - doc-cindacta-1984-11-01-gravacao-029
+  - claim: Air defence was alerted.
+    status_as_written: Area control says it will alert it, then says it does not act at night; the web retelling says it was
+      alerted.
+    refs:
+      - doc-cindacta-1984-11-01-gravacao-029
+      - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+narrative_drift:
+  - topic: Date
+    earliest: 1 November 1984 (operations summary and tape header, 1984)
+    later: 11 November 1984 (web retelling, 2020)
+    refs:
+      - doc-copm-1984-arx-0237-resumo-sao-paulo
+      - doc-cindacta-1984-11-01-gravacao-029
+      - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+  - topic: Number of plots
+    earliest: Seven at São Paulo approach (summary); six and about eight on the tape
+    later: '"8 primary" at São Paulo (web retelling, 2020)'
+    refs:
+      - doc-copm-1984-arx-0237-resumo-sao-paulo
+      - doc-cindacta-1984-11-01-gravacao-029
+      - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+  - topic: Speed
+    earliest: 13 then 15 kt, with quoted jumps to 500, 527 and 800 kt (tape, 1984)
+    later: 13 kt then 15-500 kt (web retelling, 2020)
+    refs:
+      - doc-cindacta-1984-11-01-gravacao-029
+      - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
+  - topic: Air defence
+    earliest: Alerted early, then said not to act at night (tape)
+    later: Alerted (web retelling)
+    refs:
+      - doc-cindacta-1984-11-01-gravacao-029
+      - doc-brazilianufoarchives-2020-07-13-surrounding-sao-paulo
