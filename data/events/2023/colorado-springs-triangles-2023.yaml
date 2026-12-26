@@ -1,28 +1,186 @@
 id: evt-colorado-springs-triangles-2023
 record_type: event
 event_kind: encounter
-record_status: stub
 title: Triangle reports, Colorado Springs, 2023
 category: uap
 period:
-  start:
-    as_written: '2023'
-    value: '2023'
-    precision: year
-    status: known
-    origin: source_text
-    ref: doc-pursue-fbi-uap-d026
-    note: 'Date taken from the catalog''s title or description of the files (catalog incident date: ''2023'').'
-description: 'FBI FD-302 interviews and a rendering about a dark translucent triangle and a large triangle with
-  red lights. Place: Colorado Springs, Colorado. Covered by 4 files in the Department of War''s 2026 PURSUE release.
-  Not compiled yet: nothing beyond the PURSUE catalog has been checked.'
+  start: 2023-10
+  end: 2023-10
+description: Two men told FBI interviewers about separate triangle sightings in Colorado Springs, both on an October 2023
+  night whose day is redacted. One, on a back porch, saw a near-transparent triangle pass low and silent for about four seconds;
+  the other, in a parking lot, saw a large black triangle with a red light at each corner come out of a cloud-like patch.
+  The two FD-302 interview forms (interviews in January 2026 and October 2025) and two FBI renderings were released in PURSUE
+  Release 05 on 7 August 2026. No source says the two sightings were the same night or linked.
 referenced_by:
   - col-pursue
   - doc-pursue-fbi-uap-d026
   - doc-pursue-fbi-uap-d027
   - doc-pursue-fbi-uap-d030
   - doc-pursue-fbi-uap-d031
-members: {}
+members:
+  reports:
+    - rpt-2023-10-coloradosprings-porch
+    - rpt-2023-10-coloradosprings-parking-lot
+  documents:
+    - doc-pursue-fbi-uap-d026
+    - doc-pursue-fbi-uap-d027
+    - doc-pursue-fbi-uap-d030
+    - doc-pursue-fbi-uap-d031
+    - doc-kktv-2026-08-07-pursue-colorado-springs
+    - doc-denver7-2026-08-07-colorado-springs-ufo-files
+    - doc-kygo-2026-10-26-former-pentagon-worker-porch
+    - doc-disclosurearchives-colorado-springs-triangles-2023
+  people:
+    - witness:coloradosprings-2023-porch
+    - witness:coloradosprings-2023-parking-lot
+  analyses:
+    - ana-denver7-2026-denn-second-hand-accounts
 record_meta:
   created: '2026-12-06'
+  updated: '2026-12-15'
   created_by: xenograph (claude)
+region: Colorado Springs, Colorado, United States (exact places redacted in the files)
+write_up: docs/events/colorado-springs-triangles-2023.md
+case_types:
+  - close_encounter
+  - lights
+  - government_release
+duration:
+  as_written: about four seconds (porch witness)
+  approx_minutes: 0.07
+  source: rpt-2023-10-coloradosprings-porch
+  note: The parking-lot witness gives a time window of 8:00-9:30 PM and no length of sighting.
+witnesses_summary:
+  - role: civilian
+    note: 'Two men interviewed separately: one on a back porch with his wife, one in a parking lot near a co-worker.'
+    source: rpt-2023-10-coloradosprings-porch
+objects_summary:
+  text: 'Two triangles: a near-transparent one with a blue band, and a large black one with red corner lights.'
+  source: rpt-2023-10-coloradosprings-porch
+explanation_families:
+  - id: second_hand_account
+    label: Accounts only; no imagery or second observer in the files
+timeline:
+  - when: An October 2023 night, about 10:50 PM (day redacted)
+    start: 2023-10
+    what: Porch witness and his wife see a near-transparent triangle pass over the house for about four seconds.
+    records:
+      - rpt-2023-10-coloradosprings-porch
+    sources:
+      - ref: doc-pursue-fbi-uap-d026
+        strength: verified_ocr_or_transcription
+  - when: An October 2023 night, between 8:00 and 9:30 PM (day redacted)
+    start: 2023-10
+    what: Parking-lot witness sees a black triangle with red corner lights come out of a cloud-like patch; he phones his wife
+      about a minute later. Whether this is the same night as the porch sighting is not stated.
+    records:
+      - rpt-2023-10-coloradosprings-parking-lot
+    sources:
+      - ref: doc-pursue-fbi-uap-d030
+        strength: verified_ocr_or_transcription
+  - when: October 2025
+    start: 2025-10
+    what: FBI interviews the parking-lot witness; the form is later released as FBI-UAP-D030.
+    sources:
+      - ref: doc-pursue-fbi-uap-d030
+        strength: verified_ocr_or_transcription
+  - when: '2026'
+    start: '2026'
+    what: The FBI prepares digital renderings of both accounts, by the catalog text; not viewed here.
+    sources:
+      - ref: doc-pursue-fbi-uap-d027
+        strength: located
+      - ref: doc-pursue-fbi-uap-d031
+        strength: located
+  - when: January 2026
+    start: 2026-01
+    what: FBI interviews the porch witness; the form is later released as FBI-UAP-D026.
+    sources:
+      - ref: doc-pursue-fbi-uap-d026
+        strength: verified_ocr_or_transcription
+  - when: 7 August 2026
+    start: '2026-08-07'
+    what: PURSUE Release 05 publishes the four files; local television and Denver7 report on them the same day.
+    sources:
+      - ref: doc-kktv-2026-08-07-pursue-colorado-springs
+        strength: secondary_only
+      - ref: doc-denver7-2026-08-07-colorado-springs-ufo-files
+        strength: secondary_only
+  - when: 26-28 October 2026
+    start: '2026-10-26'
+    what: A radio-station feature retells the porch account.
+    sources:
+      - ref: doc-kygo-2026-10-26-former-pentagon-worker-porch
+        strength: secondary_only
+conflicts:
+  - id: cf-coloradosprings-description-of-witness
+    record: rpt-2023-10-coloradosprings-porch
+    field: witnesses.people
+    status: open
+    description: 'How the porch witness is described: the FBI file text read gives no employer; the catalog calls him a former
+      Department of War employee; the radio feature calls him a former Pentagon worker.'
+    candidates:
+      - value: No employer in the text read (pages 1-2)
+        refs:
+          - doc-pursue-fbi-uap-d026
+      - value: Former employee of the Department of War
+        refs:
+          - doc-pursue-fbi-uap-d026
+          - doc-pursue-fbi-uap-d027
+      - value: Former Pentagon worker
+        refs:
+          - doc-kygo-2026-10-26-former-pentagon-worker-porch
+open_questions:
+  - id: oq-coloradosprings-day
+    question: On which days did the two sightings happen, and were they the same night? Both files give October 2023 with
+      the day redacted, the times differ (about 10:50 PM; 8:00-9:30 PM) and the release links them in no way. One secondary
+      web page gives 7 October 2023, which the file text read does not contain; it is not relied on.
+    records:
+      - rpt-2023-10-coloradosprings-porch
+      - rpt-2023-10-coloradosprings-parking-lot
+  - id: oq-coloradosprings-renderings
+    question: What do the two FBI renderings show? One PDF is image-only and was not viewed; the other was not downloaded.
+    records:
+      - doc-pursue-fbi-uap-d027
+      - doc-pursue-fbi-uap-d031
+  - id: oq-coloradosprings-page3
+    question: What is on page 3 of each FD-302? It gave no text and was not read.
+    records:
+      - doc-pursue-fbi-uap-d026
+      - doc-pursue-fbi-uap-d030
+  - id: oq-coloradosprings-others
+    question: Were the wife (porch) or the co-worker (parking lot) interviewed? None of their accounts is in the release.
+  - id: oq-coloradosprings-checks
+    question: Were any date-based checks (aircraft, satellites, weather) made? No source describes any, and the day is redacted,
+      so none can be run from the files.
+claims_ledger:
+  - claim: A near-transparent triangle with a silverish-blue band passed low and silent over a Colorado Springs home in October
+      2023.
+    status_as_written: One man's account to the FBI, January 2026; his wife's account is not in the release.
+    refs:
+      - rpt-2023-10-coloradosprings-porch
+      - doc-pursue-fbi-uap-d026
+  - claim: A black triangle with red corner lights came out of a stationary cloud-like patch, then accelerated and banked
+      90 degrees.
+    status_as_written: One man's account to the FBI, October 2025; the co-worker's account is not in the release.
+    refs:
+      - rpt-2023-10-coloradosprings-parking-lot
+      - doc-pursue-fbi-uap-d030
+  - claim: The released files are mostly second-hand accounts with no photographic evidence.
+    status_as_written: Opinion of a physics teacher, as paraphrased by Denver7.
+    refs:
+      - ana-denver7-2026-denn-second-hand-accounts
+      - doc-denver7-2026-08-07-colorado-springs-ufo-files
+narrative_drift:
+  - topic: Date of the sightings
+    earliest: '7 August 2026: catalog says only "2023"; the FD-302 text read says October 2023 with the day redacted.'
+    later: A secondary web page (not relied on) gives 7 October 2023; the file text read does not.
+    refs:
+      - doc-pursue-fbi-uap-d026
+      - doc-pursue-fbi-uap-d030
+  - topic: Who the porch witness was
+    earliest: '7 August 2026: the catalog calls him a former Department of War employee.'
+    later: '26 October 2026: a radio feature calls him a former Pentagon worker.'
+    refs:
+      - doc-pursue-fbi-uap-d026
+      - doc-kygo-2026-10-26-former-pentagon-worker-porch
