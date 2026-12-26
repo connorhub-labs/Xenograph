@@ -4,7 +4,7 @@
 
 ## Summary
 
-On 5 November 1957 the radar of the Coast Guard cutter Sebago, in the Gulf of Mexico south of New Orleans, followed targets for about 27 minutes, and a brief planet-like object was reported at about 5:21. The most detailed figures come from NICAP pages: a first target at about 650 mph and a later one stationary for about a minute, with the radarman's own recalled times running from 5:10 to 5:37. The press quoted the cutter's commander saying a target paused over the cutter, and a New Orleans Coast Guard spokesman gave a figure of 33 miles in 2 minutes. Project Blue Book listed the case as a meteor and spurious radar returns; the Condon committee (1969) proposed a plane, anomalous propagation and a meteor; the radarman wrote in 2004 and 2007 that he now thinks it was a Regulus missile test; NICAP presents the track as unresolved. No Blue Book case file and no full 1957 newspaper text was read, and the sources read do not say whether the times are morning or evening. The archive gives no verdict.
+On 5 November 1957 the radar of the Coast Guard cutter Sebago, in the Gulf of Mexico south of New Orleans, followed targets for about 27 minutes, and a brief planet-like object was reported at about 5:21. The most detailed figures come from NICAP pages: a first target at about 650 mph and a later one stationary for about a minute, with the radarman's own recalled times running from 5:10 to 5:37. The press quoted the cutter's commander saying a target paused over the cutter, and a New Orleans Coast Guard spokesman gave a figure of 33 miles in 2 minutes. Project Blue Book listed the case as a meteor and spurious radar returns; the Condon committee (1969) proposed a plane, anomalous propagation and a meteor; the radarman wrote in 2004 and 2007 that he now thinks it was a Regulus missile test; NICAP presents the track as unresolved. No Blue Book case file and no full 1957 newspaper text was read, and the sources read do not say whether the times are morning or evening. The archive gives no verdict. A 1973 AP recollection by a Coast Guard captain, which spells the cutter "Seabago" and gives only the year, is treated as a later retelling of this case; that is an archive judgement and not a confirmed identification.
 
 ## 1. What was reported
 
@@ -30,24 +30,34 @@ The Condon report (`doc-condon-1969-sec3-ch5-case-156b-sebago`) treats it as cas
 
 NICAP's summary presents the 650 mph target and the stationary target as not matched by a meteor or spurious returns, and disagrees with both official readings (`ana-nicap-2007-sebago-radar-speeds`). Kirk, in 2007, wrote that he thinks the radar showed a test firing of a Regulus missile (`ana-kirk-2007-sebago-missile-test`), disagreeing with the Condon plane-and-propagation reading; he cites the debriefing, and no test schedule was read. These readings differ in kind: an agency index, a committee assessment, a participant's memory and a proponent group's summary. They carry equal weight here.
 
-## 5. What changed between first report and retelling
+## 5. The 1973 recollection
+
+The Alexandria Daily Town Talk of 16 October 1973 (section B, p. 14) printed an AP story in which a Coast Guard captain recalls commanding the cutter, spelled "Seabago", in 1957 when it reported radar contact and a visual sighting (`doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo`). As summarised in the archive, the contact was reported circling the cutter at over 1,000 mph; the bridge officer and several seamen saw "a point of light" where the radar showed it; the captain was not on the bridge; and the Air Force interviewed the crew at Pensacola and discounted it as natural phenomena. The speaker is not named in the record and is not confirmed as Cmdr. Waring. This summary comes from the archive's stub text; the page was not re-read for this account.
+
+The archive links the story to the 5 November 1957 case on the cutter's name, the year, the radar-plus-visual pairing and the Pensacola debriefing that the radarman also recalls (`doc-nicap-sebago-update-kirk-emails`). The details differ: speed (`cf-sebago-1973-speed`), motion (`cf-sebago-1973-motion`), which service debriefed the crew (`cf-sebago-1973-debrief`) and the date (`cf-sebago-1973-date`). The differences may be drift in a 16-year-old memory or may point to a different incident; no source read settles it (`oq-sebago-1973-captain`).
+
+**Source mix.** Official and press: as in the write-up; the 1973 item adds one press retelling. UFO-research and proponent: NICAP pages only, with no 1973 material. Skeptic: the Condon report only. Academic: none. The 1973 side is thin: no captain's name and no free reprint.
+
+## 6. What changed between first report and retelling
 
 | Detail | Earliest found | Later | Records |
 |---|---|---|---|
 | Duration | 6 Nov 1957 AP headline: 27 minutes | Times 5:10 to 5:37 in the 2004/2007 emails; consistent | `doc-fbi-62-83894-1957-11-06-ap-radar-27-minutes`, `doc-nicap-sebago-update-kirk-emails` |
 | What it was | 7 Nov 1957 NORAD statement mentions the report beside a meteor | Blue Book: meteor, spurious returns; 1969 Condon: plane, propagation, meteor; 2007 Kirk: missile test | `doc-ap-1957-11-07-air-force-study-3-of-46`, `doc-condon-1969-sec3-ch5-case-156b-sebago` |
+| Speed and motion | 1957 NICAP and 2004/2007 emails: about 650 to 660 mph, a target stopped or paused; Navy debriefing at Pensacola | 16 Oct 1973 AP: over 1,000 mph, circling the cutter, Air Force interview at Pensacola, dated 1957 only | `doc-towntalk-1973-10-16-pine-washington-parish-deputies-chase-ufo`, `doc-nicap-sebago-update-kirk-emails` |
 | Position of target | Press (headline and snippet only): paused over the cutter | NICAP: stationary about a minute at 7 miles north | `doc-nicap-1957-11-05-sebago-case-directory` |
 
-## 6. Conflicts
+## 7. Conflicts
 
-`cf-sebago-speed` (650 against 660 mph), `cf-sebago-visual-duration` (3 against 5 seconds), `cf-sebago-distance` (33 miles in 2 minutes against 22 to 55 miles and 175 miles; possibly different legs), `cf-sebago-explanation` (four readings). All four are open.
+Eight, all open: `cf-sebago-speed` (650 against 660 mph), `cf-sebago-visual-duration` (3 against 5 seconds), `cf-sebago-distance` (33 miles in 2 minutes against 22 to 55 miles and 175 miles; possibly different legs), `cf-sebago-explanation` (four readings), and the four 1973 conflicts `cf-sebago-1973-speed`, `-motion`, `-debrief`, `-date` described in section 5.
 
-## 7. Still open
+## 8. Still open
 
 - Are the times morning or evening (`oq-sebago-ampm`)?
 - What does the Blue Book file say, and what is its number (`oq-sebago-file`)?
 - What did the full AP story and Waring's statement say, and which paper printed the clipping (`oq-sebago-press`)?
 - Is the Blue Book entry for a report south-south-west of New Orleans (file 5138) related (`oq-sebago-ssw`)?
 - Was a missile test under way in the Gulf that day (`oq-sebago-test`)?
+- Who was the 1973 captain, and which date did he mean (`oq-sebago-1973-captain`)?
 
 Not read: the thirteen documents linked from the NICAP directory, and Loren Gross's pp. 50-52 and 64-68 (index only, `doc-gross-ufos-a-history-1957-nov-3-5`).
