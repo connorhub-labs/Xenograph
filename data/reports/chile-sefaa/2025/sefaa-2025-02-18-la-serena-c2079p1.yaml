@@ -1,0 +1,135 @@
+id: sefaa-2025-02-18-la-serena-c2079p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/08/CASO-N%C2%B0-2079-18022025.pdf
+source_ref:
+  document: doc-sefaa-casos-2025-08
+  pages: CASO N° 2079 file, PDF pp. 1-8
+  note: 'Light record: case file CASO N° 2079 (8 PDF pages), listed in the post doc-sefaa-casos-2025-08; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: a la 01:00 horas del 18 de febrero de 2025; el relato dice que la percepción inicia a las 00:34 y dura hasta
+      aproximadamente las 01:26
+    status: conflicting
+    precision: day
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+    candidates:
+    - value: 2025-02-18T01:00
+      as_written: 01:00 horas
+      origin: source_text
+      ref: doc-sefaa-casos-2025-08
+      pages: CASO N° 2079 file, PDF pp. 1-8
+      verification: verified
+      note: Time in the summary of the report; the office reads the same time (01:00 am) in the metadata of one video.
+    - value: 2025-02-18T00:34
+      as_written: inicia percepción de fenómeno a las 00:34, dura hasta aproximadamente las 01:26
+      origin: source_text
+      ref: doc-sefaa-casos-2025-08
+      pages: CASO N° 2079 file, PDF pp. 1-8
+      verification: verified
+      note: Time in the reporter's own description.
+    note: The summary gives 01:00 and the reporter's description gives a start at 00:34 with an end around 01:26; nothing
+      is picked. Local time in Chile.
+location:
+  as_written: La Serena, Coquimbo
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2025-08
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 2079 file, PDF pp. 1-8; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+  kind:
+  - civilian
+summary: A person on the edge of the city saw white lights that sometimes turned red, spreading from one fixed white light,
+  then forming pairs that blinked together, some in lines or circles and some turning like clock hands, then fading slowly;
+  they were put at 300 to 500 metres away, and the reporter heard shouting from other people.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 2079, report received 2025-02-18, resolved 2025-08-27; class printed: Posiblemente resuelto.'
+  origin: extracted
+  ref: doc-sefaa-casos-2025-08
+  pages: CASO N° 2079 file, PDF pp. 1-8
+  verification: verified
+- text: The class box prints "Posiblemente resuelto" (a class not seen in the trial files). The reporter wrote that something
+    similar happened on 30 January between 10:45 and 23:10 and that a disc had first settled below the antennas on the hill;
+    that earlier episode has no file of its own here and is not recorded as a second report.
+  origin: extracted
+  ref: doc-sefaa-casos-2025-08
+  pages: CASO N° 2079 file, PDF pp. 1-8
+  verification: verified
+- text: The office put the lights at the top of, or a few metres below, Cerro Grande, about 0.6 km from the observer in the
+    direction 136°.
+  origin: extracted
+  ref: doc-sefaa-casos-2025-08
+  pages: CASO N° 2079 file, PDF pp. 1-8
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: Four photos and five videos sent with the report; the office examined one 2:13 video of 2,872 frames.
+  refs:
+  - ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+features:
+  shape:
+  - term: point_light
+    origin: extracted
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+  motion:
+  - term: formation
+    origin: extracted
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+  - term: dispersing_reported
+    origin: extracted
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+  light:
+  - color: white
+    origin: extracted
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+  - color: red
+    origin: extracted
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+  - behavior: color_change
+    origin: extracted
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
+  - behavior: flashing
+    origin: extracted
+    ref: doc-sefaa-casos-2025-08
+    pages: CASO N° 2079 file, PDF pp. 1-8
+    verification: verified
