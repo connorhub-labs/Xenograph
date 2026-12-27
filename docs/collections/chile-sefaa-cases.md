@@ -152,37 +152,37 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 10 case files, 31 pages; case N° 884-976; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-09: Casos Septiembre 2019, 2020-01-01 (5 files in the publisher's count)
 
 5 case files, 11 pages; case N° 902-978; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-10: Casos Octubre 2019, 2020-01-01 (5 files in the publisher's count)
 
 5 case files, 10 pages; case N° 981-992; report dates 2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-11: Casos Noviembre 2019, 2020-01-01 (7 files in the publisher's count)
 
 7 case files, 17 pages; case N° 972-1003; report dates 2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-12: Casos Diciembre 2019, 2020-01-01 (11 files in the publisher's count)
 
 11 case files, 25 pages; case N° 780-1026; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2020-02: Casos Febrero 2020, 2020-02-28 (1 file in the publisher's count)
 
 1 case files, 3 pages; case N° 1014-1014; report dates 2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2020-04: Casos Abril 2020, 2021-11-22 (15 files in the publisher's count)
 

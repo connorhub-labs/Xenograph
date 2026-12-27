@@ -1,0 +1,117 @@
+id: sefaa-2019-12-17-punta-arenas-c1014p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2026/06/CASO-N%C2%B01014-17122019.pdf
+source_ref:
+  document: doc-sefaa-casos-2020-02
+  pages: CASO N° 1014 file, PDF pp. 1-3
+  note: 'Light record: case file CASO N° 1014 (3 PDF pages), listed in the post doc-sefaa-casos-2020-02; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: a las 1:35 hora local (4:35 GMT) / las 1:55 hora local
+    status: conflicting
+    precision: approx_quarter_hour
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2020-02
+    pages: CASO N° 1014 file, PDF pp. 1-3
+    verification: verified
+    candidates:
+      - value: 2019-12-17T01:35
+        as_written: a las 1:35 hora local (4:35 GMT)
+        origin: source_text
+        ref: doc-sefaa-casos-2020-02
+        pages: CASO N° 1014 file, PDF pp. 1-3
+        verification: verified
+        note: Time in the first report by the air traffic office at the airport.
+      - value: 2019-12-17T01:55
+        as_written: a las 1:55 hora local
+        origin: source_text
+        ref: doc-sefaa-casos-2020-02
+        pages: CASO N° 1014 file, PDF pp. 1-3
+        verification: verified
+        note: Time in the captain's own form, as the office reports it.
+    note: The file gives two times; nothing is picked.
+location:
+  as_written: Punta Arenas, Magallanes y la Antártica Chilena
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2020-02
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 1014 file, PDF pp. 1-3; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2020-02
+    pages: CASO N° 1014 file, PDF pp. 1-3
+    verification: verified
+  kind:
+    - pilot
+summary: The crew of a night airliner from Santiago to Punta Arenas asked the tower about other traffic and reported an object
+  with intermittent flashes, first at their one o'clock, later at twelve, that crossed their field of view and was lost to
+  the east toward Argentina.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: 'Paper: case file CASO N° 1014, report received 2019-12-17, resolved 2020-02-20; class printed: Resuelto.'
+    origin: extracted
+    ref: doc-sefaa-casos-2020-02
+    pages: CASO N° 1014 file, PDF pp. 1-3
+    verification: verified
+  - text: 'The file notes differences between the first report and the captain''s later form: position 8 nautical miles east
+      of a named waypoint against 40 nautical miles north of it, and altitude 31,000 against 33,000 ft. The captain wrote
+      that it was highly probable that it was a satellite or space station reflecting light.'
+    origin: extracted
+    ref: doc-sefaa-casos-2020-02
+    pages: CASO N° 1014 file, PDF pp. 1-3
+    verification: verified
+  - text: The captain is named in the file; the name is not copied.
+    origin: extracted
+    ref: doc-sefaa-casos-2020-02
+    pages: CASO N° 1014 file, PDF pp. 1-3
+    verification: verified
+  - text: The file's letterhead is SEFAA but its text speaks of the CEFAA.
+    origin: extracted
+    ref: doc-sefaa-casos-2020-02
+    pages: CASO N° 1014 file, PDF pp. 1-3
+    verification: verified
+sensors:
+  - kind: other
+    status: known
+    detail: An audio file of the crew's radio conversation with the tower, sent by the airport's air traffic office.
+    refs:
+      - ref: doc-sefaa-casos-2020-02
+        pages: CASO N° 1014 file, PDF pp. 1-3
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2020-02
+      pages: CASO N° 1014 file, PDF pp. 1-3
+      verification: verified
+  light:
+    - behavior: flashing
+      origin: extracted
+      ref: doc-sefaa-casos-2020-02
+      pages: CASO N° 1014 file, PDF pp. 1-3
+      verification: verified
+  motion:
+    - term: transit
+      origin: extracted
+      ref: doc-sefaa-casos-2020-02
+      pages: CASO N° 1014 file, PDF pp. 1-3
+      verification: verified
