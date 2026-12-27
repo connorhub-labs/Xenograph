@@ -8,8 +8,8 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Releases | 105 | 1583 files in the publisher's counts |
 | Documents | 112 | 107 verified, 3 located, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
-| Analyses | 34 | 2 different authors |
-| Reports | 34 |  |
+| Analyses | 1318 | 2 different authors |
+| Reports | 1314 |  |
 | People | 3 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 3 |  |
