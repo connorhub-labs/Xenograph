@@ -1,0 +1,56 @@
+id: ctx-astro-1974-05-31-umvuma-moon
+record_type: context
+layer: astronomy
+about:
+  - evt-umvuma-beit-bridge-1974
+  - rpt-1974-05-31-umvuma-beit-bridge-light-escort
+site:
+  name: Umvuma, Rhodesia
+  lat: -19.28
+  lon: 30.5
+  uncertainty_mi: 30
+  note: Hand-set town position; Fort Victoria (20.07 S, 30.83 E) and Beitbridge (22.22 S, 30.0 E) give moonset within about
+    5 minutes.
+time_window:
+  start: 1974-05-30T22:00+02:00
+  end: 1974-05-31T08:30+02:00
+  timezone: Rhodesian time (UTC+2)
+fact: On the night of 30-31 May 1974 the Moon was a waxing gibbous, roughly three-quarters lit (first quarter 28 May 1974,
+  full Moon 6 June). At Umvuma it set at about 02:10 local time, about 20 minutes before the 02:30 the wife gave for the first
+  light, and was about 6 degrees below the horizon at 02:30, 31 degrees below at 04:30 and 57 degrees below at 07:00. The
+  witnesses' statement that there was no Moon at 02:30 is consistent with this computation, within its few-minute accuracy.
+rows:
+  - site: Umvuma
+    date: '1974-05-31'
+    time_local: 02:30
+    moon_alt: -5.6
+    moon_illum_pct: 76
+  - site: Umvuma
+    date: '1974-05-31'
+    time_local: 04:30
+    moon_alt: -31.5
+    moon_illum_pct: 76
+  - site: Umvuma
+    date: '1974-05-31'
+    time_local: 07:00
+    moon_alt: -57.2
+    moon_illum_pct: 76
+method: Low-precision lunar series (about 0.3 degree) with a standard sidereal-time formula, topocentric parallax approximated;
+  moonset taken as altitude -0.83 degrees. Moon phase dates cross-checked against Moongiant.
+inputs:
+  - Site 19.28 S 30.5 E (hand-set)
+  - Clock times as the witnesses gave them, read as UTC+2
+  - Moongiant phase page for May 1974 (phase dates only)
+data_source:
+  - name: Moongiant moon-phase calendar, May 1974
+    url: https://www.moongiant.com/moonphases/may/1974/
+generated_by:
+  script: context/sky_umvuma1974.py
+  script_status: in_repo
+  run_on: '2026-12-27'
+limitations: 'Says where the Moon was, not what anyone saw. Low-precision series: moonset could be off by several minutes.
+  Planets, fireballs and satellite re-entries for the night have not been checked; weather is only what the witnesses said
+  (cloudless).'
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude, Sonnet 5.5)
