@@ -1,0 +1,244 @@
+id: evt-atacama-air-ambulance-2022
+record_type: event
+event_kind: encounter
+record_status: in_progress
+title: Air ambulance crew's light query near waypoint REBEP1, Atacama, 30 January 2022
+category: uap
+period:
+  start: '2022-01-30'
+  end: '2022-01-30'
+description: During a night flight of an air ambulance over the Atacama Region of Chile in the early hours
+  of 30 January 2022, the pilot asked an air-traffic controller three times about a very luminous, fast
+  light near the route waypoint REBEP1. The controller, who reported it to the Chilean civil aviation
+  office (SEFAA), says no traffic showed on radar. The only source found is the office's own published
+  file, which could not confirm the occurrence and closed it as an account without images; its times do
+  not fit together. No press, police, military, research or skeptic account was found.
+region: Atacama Region, Chile (near the route waypoint REBEP1)
+case_types:
+  - aircrew
+  - radar_visual
+witnesses_summary:
+  - role: aircrew
+    note: The commander and first officer of an air ambulance; the controller who reported the case relays
+      the commander's radio calls.
+    source: sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+objects_summary:
+  text: A very luminous, fast light near a route waypoint, described by the controller as moving in a
+    holding pattern from east to west and by the first officer as flying horizontally from west to east;
+    no size or colour given.
+  source: sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+write_up: docs/events/atacama-air-ambulance-2022-01-30.md
+members:
+  reports:
+    - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+  documents:
+    - doc-sefaa-1752-2022-case-file
+    - doc-sefaa-casos-2022-09
+    - doc-dgac-2022-02-01-x-post-emergency-landing-caldera
+  people:
+    - anon:sefaa1752-acci-controller
+    - anon:sefaa1752-accs-controller
+    - anon:sefaa1752-commander
+    - anon:sefaa1752-first-officer
+    - anon:sefaa1752-atc-adviser
+    - anon:sefaa1752-investigation-chief
+  analyses:
+    - ana-sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+timeline:
+  - when: 29 Jan 2022, 23:43 local
+    start: 2022-01-29T23:43
+    what: The air ambulance (a Beechcraft 200 of Aero Transportes Araucanía Limitada per the file) takes
+      off from Iquique; the flight plan the office consulted gives 02:43 UTC on 30 January.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: &id001
+      - ref: doc-sefaa-1752-2022-case-file
+        strength: verified_ocr_or_transcription
+  - when: 30 Jan 2022, 02:58 local
+    start: 2022-01-30T02:58
+    what: Flight-plan landing at Santiago, 05:58 UTC; this is before the 04:24 given as the time of the
+      first radio query.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: *id001
+  - when: 30 Jan 2022, "04:24"
+    start: 2022-01-30T04:24
+    what: The pilot asks the Iquique controller whether there is other traffic at 12 or 1 o'clock, 40
+      miles; told none (time as printed, header 'hora local').
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: *id001
+  - when: 30 Jan 2022, "04:29"
+    start: 2022-01-30T04:29
+    what: The pilot asks again and is told he is the only traffic in flight and on frequency.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: *id001
+  - when: 30 Jan 2022, "04:34"
+    start: 2022-01-30T04:34
+    what: The pilot reports traffic between Vallenar and La Serena in a holding pattern from east to west,
+      very luminous and fast, at about 50 thousand feet, per the controller. Radar shows nothing; the
+      Santiago centre confirms no traffic.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: *id001
+  - when: 31 Jan 2022, 16:01
+    start: 2022-01-31T16:01
+    what: The Iquique controller reports the case to the office.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: *id001
+  - when: 3 Feb 2022
+    start: '2022-02-03'
+    what: First of five emails to the commander asking for his account, the medical team and phone footage
+      he reportedly took; later ones 7 and 24 Feb, 19 Jul and 14 Sep 2022; no reply.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: *id001
+  - when: 9 Feb 2022
+    start: '2022-02-09'
+    what: 'The first officer emails the office a position and a sketch: plane 40 nautical miles north
+      of Caldera and 22 from REBEP1, light flying horizontally west to east.'
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: *id001
+  - when: 3 Oct 2022
+    start: '2022-10-03'
+    what: The office publishes the case file in its monthly post; it closes the case as an account that
+      could not be confirmed (class Relato).
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    sources: *id001
+conflicts:
+  - id: cf-atacama-time
+    record: sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    field: observed.start
+    description: The header gives 04:24 local time for the first radio query, but the flight plan in the
+      same file puts the landing at Santiago at 02:58 local time. The file does not reconcile them; 04:24
+      UTC would be 01:24 local, in flight.
+    status: open
+    candidates:
+      - value: 04:24 local (header and controller's account)
+        refs:
+          - doc-sefaa-1752-2022-case-file
+      - value: landing at 02:58 local (flight plan)
+        refs:
+          - doc-sefaa-1752-2022-case-file
+    next_step: 'Lean: none. Next: the radio recordings and the control centre logbook the office awaited.'
+  - id: cf-atacama-direction
+    record: sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    field: features.motion
+    description: The controller's account has the light in a holding-pattern-like path from east to west;
+      the first officer says it flew horizontally from west to east.
+    status: open
+    candidates:
+      - value: east to west, in a holding pattern (controller's account of the commander's call)
+        refs:
+          - doc-sefaa-1752-2022-case-file
+      - value: west to east, horizontal (first officer)
+        refs:
+          - doc-sefaa-1752-2022-case-file
+    next_step: 'Lean: none. Next: the recordings, and the first officer''s sketch as an image.'
+  - id: cf-atacama-position
+    record: sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    field: location
+    description: The controller's account places the traffic between Vallenar and La Serena at about 50,000
+      ft; the first officer places the plane 40 nautical miles north of Caldera and 22 nautical miles
+      from REBEP1. The plane levelled at 17,000 ft per the adviser's radar review; the file gives no height
+      for the light from the crew.
+    status: open
+    candidates:
+      - value: between Vallenar and La Serena, about 50,000 ft
+        refs:
+          - doc-sefaa-1752-2022-case-file
+      - value: plane 40 nm N of Caldera, 22 nm from REBEP1
+        refs:
+          - doc-sefaa-1752-2022-case-file
+    next_step: 'Lean: none. Next: the recordings; the basis for 50,000 ft.'
+  - id: cf-atacama-number
+    record: sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    field: features.count
+    description: The controller speaks of one light; the office's reading of the first officer's sketch
+      does not exclude several luminous objects crossing west to east.
+    status: open
+    candidates:
+      - value: one light
+        refs:
+          - doc-sefaa-1752-2022-case-file
+      - value: several lights not excluded
+        refs:
+          - doc-sefaa-1752-2022-case-file
+    next_step: 'Lean: none. Next: view the sketch.'
+open_questions:
+  - id: oq-atacama-time
+    question: On what time scale are the radio times (04:24, 04:29, 04:34) printed, and how do they fit
+      a flight that landed at 02:58 local time?
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    next_sources:
+      - doc-sefaa-1752-2022-case-file
+  - id: oq-atacama-recordings
+    question: Were the radio recordings and the control centre logbook (Libro de Novedades) ever supplied?
+      The file says they were awaited and does not report them later.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    next_sources:
+      - doc-sefaa-1752-2022-case-file
+  - id: oq-atacama-sketch
+    question: What does the first officer's sketch show, and does it show several lights? The figures
+      were not viewed as images.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    next_sources:
+      - doc-sefaa-1752-2022-case-file
+  - id: oq-atacama-50000
+    question: What is the basis for 'about 50,000 feet' for the light, given a plane at 17,000 ft and
+      no stated range method?
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    next_sources:
+      - doc-sefaa-1752-2022-case-file
+  - id: oq-atacama-caldera-post
+    question: Does the DGAC post of 1 February 2022 about an air ambulance emergency landing at Caldera
+      concern this flight? It was not opened.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    next_sources:
+      - doc-dgac-2022-02-01-x-post-emergency-landing-caldera
+  - id: oq-atacama-launches
+    question: Which rocket launches, re-entries, planets, meteors or boat lights were present that night?
+      The file addresses eleven satellite passes only; launch and re-entry records were not checked here.
+    records:
+      - sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+    next_sources:
+      - doc-sefaa-1752-2022-case-file
+claims_ledger:
+  - claim: The pilot asked three times about a very luminous, fast light near REBEP1.
+    status_as_written: The controller's account as printed in the office's file; the commander gave the
+      office no account.
+    refs:
+      - doc-sefaa-1752-2022-case-file
+  - claim: Radar showed no other traffic near the plane.
+    status_as_written: The office's external adviser reviewed 14 radar images and saw none; the Santiago
+      centre confirmed none.
+    refs:
+      - doc-sefaa-1752-2022-case-file
+  - claim: Eleven satellites were potentially visible during the flight; none matched the first officer's
+      report.
+    status_as_written: The office's reading, from Stellarium and Heavens-Above.
+    refs:
+      - doc-sefaa-1752-2022-case-file
+narrative_drift:
+  - topic: Direction and path
+    earliest: East to west, holding-pattern-like (controller's account, 31 Jan 2022)
+    later: West to east, horizontal (first officer's email, 9 Feb 2022)
+    refs:
+      - doc-sefaa-1752-2022-case-file
+  - topic: Number
+    earliest: One light (controller's account)
+    later: Several luminous objects crossing not excluded (office's reading of the sketch)
+    refs:
+      - doc-sefaa-1752-2022-case-file
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude)
