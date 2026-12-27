@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 70 | 237 | 558 |
+| [Books](#books) | 3 | 5 | 140 | 103 | 71 | 237 | 559 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 84 | 324 | **767** |
+| **All** | 4 | 9 | 183 | 163 | 85 | 324 | **768** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -478,6 +478,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Brad Sparks, Blue Book Unknowns, case 1447, p. 284* (`doc-sparks-2013-blue-book-unknowns-red-bluff`) | Brad Sparks | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
 | *Brad Sparks, The Blue Book Unknowns, Case 23 (Emmett, Idaho)* (`doc-sparks-blue-book-unknowns-case-23`) | Brad Sparks | n.d. | Not located | [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md) |  |
 | *Chance Encounters in the Valley of Lights* (`doc-todmorden-1980-moran-chance-encounters-valley-of-lights`) | Rik Moran | n.d. | Not located | [Todmorden, West Yorkshire, 28 November 1980: constable, dome-shaped object over Burnley Road, lapse in time](events/todmorden-west-yorkshire-1980-11-28.md) |  |
+| *Charles Fort, The Works of Charles Fort (collected edition), p. 632: the Caerphilly passage* (`doc-fort-works-p632-caerphilly-1909`) | Charles Fort | n.d. | Known second-hand | [Caerphilly Mountain, Wales, 18 May 1909: tube-shaped object and two fur-coated men](events/caerphilly-mountain-1909.md) |  |
 | *Clark, encyclopedia entry on the Gwinner landing (3rd ed. p. 950; 4th ed. p. 1064)* (`doc-clark-ufo-encyclopedia-gwinner`) | Jerome Clark | n.d. | Not located | [Gwinner, North Dakota, 13 September 1966 (a boy reports a domed object landing in a field; three ground impressions)](events/gwinner-1966.md) |  |
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
 | *Contactees (Redfern), discussion of Schmidt, p. 120* (`doc-redfern-contactees-schmidt`) | Nick Redfern | n.d. | Not located | [Kearney, Nebraska (Reinhold Schmidt), 5 November 1957](events/kearney-nebraska-1957.md) |  |
