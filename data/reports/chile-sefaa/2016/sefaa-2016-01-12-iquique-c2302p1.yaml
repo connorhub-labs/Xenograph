@@ -1,0 +1,112 @@
+id: sefaa-2016-01-12-iquique-c2302p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2026/12/CASO-N%C2%B02302-28102026.pdf
+source_ref:
+  document: doc-sefaa-casos-2026-11
+  pages: CASO N° 2302 file, PDF pp. 1-3
+  note: 'Light record: case file CASO N° 2302 (3 PDF pages), listed in the post doc-sefaa-casos-2026-11; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: el 12 de enero del 2016 a las 22:24 horas
+    status: conflicting
+    precision: day
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-11
+    pages: CASO N° 2302 file, PDF pp. 1-3
+    verification: verified
+    candidates:
+    - value: 2016-01-12T22:24
+      as_written: a las 22:24 horas
+      origin: source_text
+      ref: doc-sefaa-casos-2026-11
+      pages: CASO N° 2302 file, PDF pp. 1-3
+      verification: verified
+      note: Time in the reporter's summary.
+    - value: 2016-01-12T21:24
+      as_written: 12 de enero 2016 a las 21:24 hora local
+      origin: source_text
+      ref: doc-sefaa-casos-2026-11
+      pages: CASO N° 2302 file, PDF pp. 1-3
+      verification: verified
+      note: Capture time in the video's metadata, as read by the office.
+    note: The reporter's time and the video file's time differ by one hour; nothing is picked. The sighting was reported about
+      ten years later.
+location:
+  as_written: Iquique, Tarapacá
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2026-11
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 2302 file, PDF pp. 1-3; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-11
+    pages: CASO N° 2302 file, PDF pp. 1-3
+    verification: verified
+  kind:
+  - civilian
+summary: Ten years later the reporter sent a video of several lights over the centre of the city that appeared and disappeared
+  at different heights and distances for about 15 to 20 minutes during an urban celebration; they thought it might be drones.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- origin: extracted
+  ref: doc-sefaa-casos-2026-11
+  pages: CASO N° 2302 file, PDF pp. 1-3
+  verification: verified
+  text: 'Paper: case file CASO N° 2302, report received 2026-10-28, resolved 2026-11-05; class printed: Probablemente resuelto.'
+- origin: extracted
+  ref: doc-sefaa-casos-2026-11
+  pages: CASO N° 2302 file, PDF pp. 1-3
+  verification: verified
+  text: The summary says more than three lights seen for 15 minutes, rising and vanishing, appearing and disappearing in the
+    north; the testimony says about 20 minutes, starting about 5 minutes before the recording and ending about 10 minutes
+    after.
+sensors:
+- kind: video
+  status: known
+  detail: One 1 min 57 s video (1280 x 720, 2,791 frames) was studied; its sound shows a celebration.
+  refs:
+  - ref: doc-sefaa-casos-2026-11
+    pages: CASO N° 2302 file, PDF pp. 1-3
+    verification: verified
+features:
+  shape:
+  - origin: extracted
+    ref: doc-sefaa-casos-2026-11
+    pages: CASO N° 2302 file, PDF pp. 1-3
+    verification: verified
+    term: point_light
+  light:
+  - origin: extracted
+    ref: doc-sefaa-casos-2026-11
+    pages: CASO N° 2302 file, PDF pp. 1-3
+    verification: verified
+    behavior: pulsing
+  motion:
+  - origin: extracted
+    ref: doc-sefaa-casos-2026-11
+    pages: CASO N° 2302 file, PDF pp. 1-3
+    verification: verified
+    term: disappearing_reappearing_reported
+  - origin: extracted
+    ref: doc-sefaa-casos-2026-11
+    pages: CASO N° 2302 file, PDF pp. 1-3
+    verification: verified
+    term: ascending
