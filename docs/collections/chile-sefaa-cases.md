@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 102 located, 8 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 97 located, 13 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -500,31 +500,31 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 8 case files, 33 pages; case N° 1432-2000; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-07: Casos Julio 2024, 2024-08-16 (7 files in the publisher's count)
 
 7 case files, 26 pages; case N° 1580-2005; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-08: Casos Agosto 2024, 2024-10-04 (6 files in the publisher's count)
 
 6 case files, 24 pages; case N° 1650-2008; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-09: Casos Septiembre 2024, 2024-10-04 (10 files in the publisher's count)
 
 10 case files, 33 pages; case N° 1545-2012; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-10: Casos Octubre 2024, 2025-01-07 (8 files in the publisher's count)
 
 8 case files, 35 pages; case N° 1459-2016; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-11: Casos Noviembre 2024, 2025-01-07 (7 files in the publisher's count)
 

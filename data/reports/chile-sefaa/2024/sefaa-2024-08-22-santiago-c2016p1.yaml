@@ -1,0 +1,101 @@
+id: sefaa-2024-08-22-santiago-c2016p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/01/CASO-N%C2%B0-2016-17102024.pdf
+source_ref:
+  document: doc-sefaa-casos-2024-10
+  pages: "CASO N° 2016 file, PDF pp. 1-8"
+  note: "Light record: case file CASO N° 2016 (8 PDF pages), listed in the post doc-sefaa-casos-2024-10; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "a las 24:00 horas del 21 de agosto de 2024"
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2016 file, PDF pp. 1-8"
+    verification: verified
+    candidates:
+      - value: 2024-08-22T00:00
+        as_written: "24:00 horas del 21 de agosto de 2024"
+        origin: source_text
+        ref: doc-sefaa-casos-2024-10
+        pages: "CASO N° 2016 file, PDF pp. 1-8"
+        verification: verified
+        note: "Time in the summary as entered by the reporter (midnight at the end of 21 August)."
+      - value: 2024-08-22T00:30
+        as_written: "desde las 00:30 (HL) del jueves 22 de agosto de 2024"
+        origin: source_text
+        ref: doc-sefaa-casos-2024-10
+        pages: "CASO N° 2016 file, PDF pp. 1-8"
+        verification: verified
+        note: "Start of the video by the office's forensic reading (photos at 00:29)."
+    note: The file gives more than one date or time; nothing is picked. Local time in Chile unless marked UTC.
+location:
+  as_written: "Santiago, Metropolitana"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2024-10
+  note: "As printed in the \"Lugar\" and \"Región\" boxes of the case file, CASO N° 2016 file, PDF pp. 1-8; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2016 file, PDF pp. 1-8"
+    verification: verified
+  kind:
+    - civilian
+summary: "From a window the reporter saw roundish objects tied to a big cloud bank near a building: one still, then a second approached, then three more, moving as if linked, with the first appearing to lead; a video and two photos were taken."
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 2016, report received 2024-10-17, resolved 2024-10-30; class printed: Explicado."
+    origin: extracted
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2016 file, PDF pp. 1-8"
+    verification: verified
+  - text: "The form gives 24:00 on 21 August 2024 (midnight); the office's forensic reading gives photos at 00:29 and video from 00:30 local time on Thursday 22 August 2024. Both are printed."
+    origin: extracted
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2016 file, PDF pp. 1-8"
+    verification: verified
+  - text: "The \"Lugar\" box says Santiago, while the summary says the commune of Providencia."
+    origin: extracted
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2016 file, PDF pp. 1-8"
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: "One video (9,470 frames) sent with the report."
+    refs:
+      - ref: doc-sefaa-casos-2024-10
+        pages: "CASO N° 2016 file, PDF pp. 1-8"
+        verification: verified
+  - kind: photo
+    status: known
+    detail: "Two photos sent, taken nine seconds apart."
+    refs:
+      - ref: doc-sefaa-casos-2024-10
+        pages: "CASO N° 2016 file, PDF pp. 1-8"
+        verification: verified
+features:
+  shape:
+    - term: round
+      origin: extracted
+      ref: doc-sefaa-casos-2024-10
+      pages: "CASO N° 2016 file, PDF pp. 1-8"
+      verification: verified
