@@ -1,0 +1,104 @@
+id: sefaa-2021-09-17-nunoa-c1678p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2022/01/INFORME-CASO-N%C2%B0-1678-1.pdf
+source_ref:
+  document: doc-sefaa-casos-2021-11
+  pages: CASO N° 1678 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 1678 (4 PDF pages), listed in the post doc-sefaa-casos-2021-11; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: 'Fecha: 17 de septiembre de 2021; Hora aproximada: 0:30, hora local'
+    precision: minute
+    status: conflicting
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2021-11
+    pages: CASO N° 1678 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+    - value: 2021-09-17T00:30
+      as_written: a las "0.30 am" del 17 de septiembre de 2021
+      note: The reporter's own time.
+      origin: source_text
+      ref: doc-sefaa-casos-2021-11
+      pages: CASO N° 1678 file, PDF pp. 1-4
+      verification: verified
+      precision: minute
+    - value: 2021-09-17T09:17
+      as_written: captadas entre las 09:17 y 09:42 del 17 de septiembre de 2021
+      note: Window in which the office says the three recordings were captured; the start of the window is given as the value.
+      origin: source_text
+      ref: doc-sefaa-casos-2021-11
+      pages: CASO N° 1678 file, PDF pp. 1-4
+      verification: verified
+      precision: range
+    note: Local time in Chile as printed. The reporter's time and the recordings' time are both kept.
+location:
+  as_written: Ñuñoa, Región Metropolitana de Santiago
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2021-11
+  note: From the description of the case file (this layout has no "Lugar" and "Región" boxes); the file places the reporter
+    outside a hospital in the municipality; no coordinates are copied, CASO N° 1678 file, PDF pp. 1-4.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2021-11
+    pages: CASO N° 1678 file, PDF pp. 1-4
+    verification: verified
+    note: 'Not seen directly: found when the reporter reviewed a video of a police helicopter taking off, together with family.'
+  kind:
+  - civilian
+summary: On reviewing a video of a police helicopter taking off, the reporter found in two frames two black, elongated, oval
+  shapes, one on each side of the helicopter, said to be 30 m away, motionless and gone in under a second.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 1678, report received 2021-09-26 (from the date string after the case number in the heading;
+    this layout has no "Fecha Reporte" box), resolution date not printed; class printed: Explicado.'
+  origin: extracted
+  ref: doc-sefaa-casos-2021-11
+  pages: CASO N° 1678 file, PDF pp. 1-4
+  verification: verified
+- text: The sighting date and time are those of the "Fecha" and "Hora aproximada" lines and the description; the heading's
+    date string is when the report came in.
+  origin: extracted
+  ref: doc-sefaa-casos-2021-11
+  pages: CASO N° 1678 file, PDF pp. 1-4
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: Three recordings, the third of 1,630 frames with the shapes in frames 248 and 249; examined in the file, no sign
+    of alteration.
+  refs:
+  - ref: doc-sefaa-casos-2021-11
+    pages: CASO N° 1678 file, PDF pp. 1-4
+    verification: verified
+features:
+  shape:
+  - term: oval
+    origin: extracted
+    ref: doc-sefaa-casos-2021-11
+    pages: CASO N° 1678 file, PDF pp. 1-4
+    verification: verified
+  motion:
+  - term: stationary
+    origin: extracted
+    ref: doc-sefaa-casos-2021-11
+    pages: CASO N° 1678 file, PDF pp. 1-4
+    verification: verified
