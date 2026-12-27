@@ -1,0 +1,107 @@
+id: sefaa-2024-11-10-mina-escondida-c2024p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2026/02/CASO-N%C2%B0-2024-11112024.pdf
+source_ref:
+  document: doc-sefaa-casos-2026-01
+  pages: "CASO N° 2024 file, PDF pp. 1-7"
+  note: "Light record: case file CASO N° 2024 (7 PDF pages), listed in the post doc-sefaa-casos-2026-01; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "el 10 de noviembre de 2024 a las “11:45 horas”"
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2024 file, PDF pp. 1-7"
+    verification: verified
+    candidates:
+      - value: 2024-11-10T11:45
+        as_written: "a las “11:45 horas”"
+        origin: source_text
+        ref: doc-sefaa-casos-2026-01
+        pages: "CASO N° 2024 file, PDF pp. 1-7"
+        verification: verified
+        note: "Time in the summary, as entered by the reporter."
+      - value: 2024-11-10T23:39
+        as_written: "2024:11:10 23:39:29 (HL)"
+        origin: source_text
+        ref: doc-sefaa-casos-2026-01
+        pages: "CASO N° 2024 file, PDF pp. 1-7"
+        verification: verified
+        note: "Creation time of the first of seven videos (the others run to 23:57:11), as the office reads the file data."
+    note: "The file gives two times; nothing is picked. Local time in Chile."
+location:
+  as_written: "Mina Escondida, Antofagasta"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2026-01
+  note: "As printed in the \"Lugar\" and \"Región\" boxes of the case file, CASO N° 2024 file, PDF pp. 1-7; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 3
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2024 file, PDF pp. 1-7"
+    verification: verified
+  kind:
+    - civilian
+summary: "More than three lights, white and able to change colour, came in groups of three \"haciendo un barrido\" and passed about ten times, seen for over a minute by more than three people in a clear sky, from the east toward the south. The reporter sent seven videos and three photos."
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-26'
+  created_by: "xenograph (claude), Chile SEFAA case files reading"
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 2024, report received 2024-11-11, resolved 2026-01-23; class printed: Resuelto."
+    origin: extracted
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2024 file, PDF pp. 1-7"
+    verification: verified
+  - text: "The form gives sizes of 2 to 5 metres; the office studied 22,803 video frames and three photos dated the following evening (11 November 2024, about 20:32)."
+    origin: extracted
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2024 file, PDF pp. 1-7"
+    verification: verified
+  - text: "The video file times (23:39 to 23:57) and the summary's 11:45 differ."
+    origin: extracted
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2024 file, PDF pp. 1-7"
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: "Seven videos sent after the report and examined in the file."
+    refs:
+      - ref: doc-sefaa-casos-2026-01
+        pages: "CASO N° 2024 file, PDF pp. 1-7"
+        verification: verified
+  - kind: photo
+    status: known
+    detail: "Three photos taken the next evening, from the same camera and place."
+    refs:
+      - ref: doc-sefaa-casos-2026-01
+        pages: "CASO N° 2024 file, PDF pp. 1-7"
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2026-01
+      pages: "CASO N° 2024 file, PDF pp. 1-7"
+      verification: verified
+  light:
+    - behavior: color_change
+      origin: extracted
+      ref: doc-sefaa-casos-2026-01
+      pages: "CASO N° 2024 file, PDF pp. 1-7"
+      verification: verified
