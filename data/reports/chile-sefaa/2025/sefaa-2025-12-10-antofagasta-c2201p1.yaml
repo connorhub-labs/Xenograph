@@ -1,0 +1,115 @@
+id: sefaa-2025-12-10-antofagasta-c2201p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2026/05/CASO-N%C2%B0-2201-08012026.pdf
+source_ref:
+  document: doc-sefaa-casos-2026-04
+  pages: CASO N° 2201 file, PDF pp. 1-17
+  note: 'Light record: case file CASO N° 2201 (17 PDF pages), listed in the post doc-sefaa-casos-2026-04; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: a las 23:00 horas del 10 de diciembre de 2025
+    value: 2025-12-10T23:00
+    precision: minute
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2201 file, PDF pp. 1-17
+    verification: verified
+    note: Local time in Chile as printed; the UTC offset is not given in the file.
+location:
+  as_written: Antofagasta, Antofagasta
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2026-04
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 2201 file, PDF pp. 1-17; no street address
+    or coordinates are copied.
+witnesses:
+  count:
+    value: 4
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2201 file, PDF pp. 1-17
+    verification: verified
+  kind:
+    - official
+summary: A person on duty at the Antofagasta airport reported four or five red lights toward the south-west (azimuth about
+  240°), seen for about two hours by more than three people, some rising and vanishing; the reporter says the approach radar
+  had no traffic there and that a Chilean Air Force helicopter pilot sent to look described 4-5 stationary lights moving suddenly
+  at about 10,000 ft. Four phone videos (3,642 frames) were sent.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: 'Paper: case file CASO N° 2201, report received 2026-01-08, resolved 2026-04-22; class printed: Resuelto.'
+    origin: extracted
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2201 file, PDF pp. 1-17
+    verification: verified
+  - text: The office's reading of the four videos' metadata gives creation times from 23:00:37 to 23:16:49 local time on 10
+      December 2025 (the table gives 11 December for the last clip, its text 10 December); the reporter's 23:00 and the two
+      hours reported agree with this start.
+    origin: extracted
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2201 file, PDF pp. 1-17
+    verification: verified
+  - text: 'The office could not tell where the camera in the first clip pointed: it shows a boarding bridge and a parked plane
+      to the north of the tower, while the reporter said south-west; it asked for photos from the tower and had no answer.'
+    origin: extracted
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2201 file, PDF pp. 1-17
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: Four phone videos (iPhone 16 Pro Max, 1920 x 1080), two from the control tower windows and two outdoors about
+      455 m north of the tower, sent with the report and examined in the file.
+    refs:
+      - ref: doc-sefaa-casos-2026-04
+        pages: CASO N° 2201 file, PDF pp. 1-17
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2201 file, PDF pp. 1-17
+      verification: verified
+  light:
+    - color: red
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2201 file, PDF pp. 1-17
+      verification: verified
+  motion:
+    - term: ascending
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2201 file, PDF pp. 1-17
+      verification: verified
+    - term: disappearing_reappearing_reported
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2201 file, PDF pp. 1-17
+      verification: verified
+  object_count:
+    value: 4
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2201 file, PDF pp. 1-17
+    verification: verified

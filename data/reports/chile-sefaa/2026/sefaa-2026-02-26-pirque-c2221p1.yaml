@@ -1,0 +1,138 @@
+id: sefaa-2026-02-26-pirque-c2221p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2026/05/CASO-N%C2%B0-2221-16032026.pdf
+source_ref:
+  document: doc-sefaa-casos-2026-04
+  pages: CASO N° 2221 file, PDF pp. 1-17
+  note: 'Light record: case file CASO N° 2221 (17 PDF pages), listed in the post doc-sefaa-casos-2026-04; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: a las 00:45 horas del 26 de febrero de 2026
+    status: conflicting
+    precision: day
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2221 file, PDF pp. 1-17
+    verification: verified
+    candidates:
+      - value: 2026-02-26T00:45
+        as_written: 00:45 horas del 26 de febrero de 2026
+        origin: source_text
+        ref: doc-sefaa-casos-2026-04
+        pages: CASO N° 2221 file, PDF pp. 1-17
+        verification: verified
+        note: Date and time in the summary of the case file (the reporter's own entry).
+      - value: 2026-02-15T00:28
+        as_written: 2026:02:15 00:28:53 ... 2026:02:17 00:08:55
+        precision: day
+        origin: source_text
+        ref: doc-sefaa-casos-2026-04
+        pages: CASO N° 2221 file, PDF pp. 1-17
+        verification: verified
+        note: The office's corrected creation times of the 11 photos, from 15 February 00:28 to 17 February 00:08 (HL); the
+          first value is the earliest of the eleven.
+    note: The reporter put the sighting at 00:45 on 26 February 2026 (and also describes three consecutive nights from 23:00
+      to 02:00); the photos' metadata, corrected by the office for a camera clock offset of 56 min 11 s, date from 15 to 17
+      February. Nothing is picked. Local time in Chile.
+location:
+  as_written: Pirque, Metropolitana
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2026-04
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 2221 file, PDF pp. 1-17; no street address
+    or coordinates are copied.
+witnesses:
+  count:
+    value: 2
+    precision: exact
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2221 file, PDF pp. 1-17
+    verification: verified
+  kind:
+    - civilian
+summary: Two witnesses photographed, on three consecutive nights between 23:00 and 02:00, more than three amorphous lights
+  of changing colour that appeared and disappeared, moved in straight lines, brightened and dimmed and sometimes changed direction
+  near the horizon of the hills (reported to the south-east; the office places the scene at azimuth 218° to 251°, south-west).
+  Eleven of more than 150 photos, taken with a 300 mm zoom, were sent.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: 'Paper: case file CASO N° 2221, report received 2026-03-16, resolved 2026-04-02; class printed: Resuelto.'
+    origin: extracted
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2221 file, PDF pp. 1-17
+    verification: verified
+  - text: The office found the photos' dates (15 to 17 February) did not match the reported 26 February; a test photo with
+      a known date showed the camera clock was off, and all eleven times were corrected by 56 min 11 s. The file also writes
+      "marzo" in places where February is meant.
+    origin: extracted
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2221 file, PDF pp. 1-17
+    verification: verified
+  - text: Several photos were long exposures (15 or 30 s) and the rest 0.3 s exposures at high zoom; the office notes slight
+      camera movement in them.
+    origin: extracted
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2221 file, PDF pp. 1-17
+    verification: verified
+sensors:
+  - kind: photo
+    status: known
+    detail: Eleven photos from a Nikon D3300 with a zoom lens, sent after the report and examined in the file (one of them,
+      a photo of a screen, was sent to test the camera clock).
+    refs:
+      - ref: doc-sefaa-casos-2026-04
+        pages: CASO N° 2221 file, PDF pp. 1-17
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2221 file, PDF pp. 1-17
+      verification: verified
+  light:
+    - behavior: color_change
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2221 file, PDF pp. 1-17
+      verification: verified
+    - behavior: pulsing
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2221 file, PDF pp. 1-17
+      verification: verified
+  motion:
+    - term: course_change_reported
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2221 file, PDF pp. 1-17
+      verification: verified
+    - term: disappearing_reappearing_reported
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2221 file, PDF pp. 1-17
+      verification: verified
+  object_count:
+    value: 4
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2221 file, PDF pp. 1-17
+    verification: verified
