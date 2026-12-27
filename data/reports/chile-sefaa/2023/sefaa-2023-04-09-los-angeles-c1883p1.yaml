@@ -1,0 +1,119 @@
+id: sefaa-2023-04-09-los-angeles-c1883p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/05/Informe-de-Publicacion-de-caso-N%C2%B01883-09042023.pdf
+source_ref:
+  document: doc-sefaa-casos-2023-04
+  pages: CASO N° 1883 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 1883 (4 PDF pages), listed in the post doc-sefaa-casos-2023-04; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: 11 de abril de 2023; 15:27, hora local; 15:11:07 (HL) del día 09 de abril de 2023
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2023-04
+    pages: CASO N° 1883 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+    - value: 2023-04-11T15:27
+      as_written: 'Fecha: 11 de abril de 2023; Hora aproximada: 15:27, hora local'
+      precision: minute
+      origin: source_text
+      ref: doc-sefaa-casos-2023-04
+      pages: CASO N° 1883 file, PDF pp. 1-4
+      verification: verified
+      note: The form's Fecha and Hora boxes, local time.
+    - value: '2023-04-09T15:11:07'
+      as_written: captada ... a las 15:11:07 (HL) del día 09 de abril de 2023
+      precision: exact
+      origin: source_text
+      ref: doc-sefaa-casos-2023-04
+      pages: CASO N° 1883 file, PDF pp. 1-4
+      verification: verified
+      note: The office's reading of the original video's metadata, local time; the reporter's file names also carry 9 April
+        2023.
+    note: The form's date is two days after the video's; the report id uses 9 April, the date of the video and of the traffic
+      the office checked.
+location:
+  as_written: Los Ángeles, Región del Biobío
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2023-04
+  note: As printed in the case file (CASO N° 1883 file, PDF pp. 1-4); no street address or coordinates are copied.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2023-04
+    pages: CASO N° 1883 file, PDF pp. 1-4
+    verification: verified
+  kind:
+  - civilian
+summary: After a plane crossed the city from south to north, a white round object was seen moving the same way at about the
+  same speed, a minute behind it, as if following it, for 1 to 5 seconds; it vanished among the planes' trails.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 1883, report received 2023-04-09 (from the number after the case number in the form''s heading;
+    the form has no "Fecha Reporte" box), no resolution date printed; class printed: none.'
+  origin: extracted
+  ref: doc-sefaa-casos-2023-04
+  pages: CASO N° 1883 file, PDF pp. 1-4
+  verification: verified
+- text: The form says the object flew from the east toward the north; the reporter's text says the plane and then the object
+    moved south to north.
+  origin: extracted
+  ref: doc-sefaa-casos-2023-04
+  pages: CASO N° 1883 file, PDF pp. 1-4
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: Two videos sent, one of 235 frames taken as the original and examined in the file.
+  refs:
+  - ref: doc-sefaa-casos-2023-04
+    pages: CASO N° 1883 file, PDF pp. 1-4
+    verification: verified
+- kind: photo
+  status: known
+  detail: Three photographs sent with the report.
+  refs:
+  - ref: doc-sefaa-casos-2023-04
+    pages: CASO N° 1883 file, PDF pp. 1-4
+    verification: verified
+features:
+  shape:
+  - term: sphere
+    detail: The reporter's wording was a white sphere, under 5 m.
+    origin: extracted
+    ref: doc-sefaa-casos-2023-04
+    pages: CASO N° 1883 file, PDF pp. 1-4
+    verification: verified
+  light:
+  - color: white
+    origin: extracted
+    ref: doc-sefaa-casos-2023-04
+    pages: CASO N° 1883 file, PDF pp. 1-4
+    verification: verified
+  motion:
+  - term: transit
+    detail: The form's summary says east toward north; the reporter's text says south to north, at about the speed of a plane
+      that had passed a minute earlier.
+    origin: extracted
+    ref: doc-sefaa-casos-2023-04
+    pages: CASO N° 1883 file, PDF pp. 1-4
+    verification: verified
