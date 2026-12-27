@@ -482,19 +482,19 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 15 case files, 56 pages; case N° 1393-1979; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-04: Casos Abril 2024, 2024-08-13 (12 files in the publisher's count)
 
 12 case files, 43 pages; case N° 1577-1987; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-05: Casos Mayo 2024, 2024-08-13 (13 files in the publisher's count)
 
 13 case files, 52 pages; case N° 1563-1994; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-06: Casos Junio 2024, 2024-08-13 (8 files in the publisher's count)
 
