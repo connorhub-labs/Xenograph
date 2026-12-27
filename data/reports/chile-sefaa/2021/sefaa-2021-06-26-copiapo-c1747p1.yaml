@@ -6,7 +6,9 @@ source_ref:
   document: doc-sefaa-casos-2022-01
   pages: CASO N° 1747 file, PDF pp. 1-2
   note: 'Light record: case file CASO N° 1747 (2 PDF pages), listed in the post doc-sefaa-casos-2022-01; read on the page
-    images, with the PDF text layer as a guide.'
+    images, with the PDF text layer as a guide. The office published this case twice: this 2-page file (class printed
+    "Falso") and a 6-page file listed in the post doc-sefaa-casos-2022-07 (class printed "Explicado"). Both carry the same
+    case number and the same heading; the longer file is cited below as doc-sefaa-casos-2022-07.'
 category: aerial
 observed:
   start:
@@ -20,14 +22,42 @@ observed:
     pages: CASO N° 1747 file, PDF pp. 1-2
     verification: verified
     note: Heading line and description agree.
+    attestations:
+    - ref: doc-sefaa-casos-2022-07
+      pages: Caso N° 1747 file, PDF pp. 1-6
+      origin: source_text
+      note: The 6-page file prints the same date and "8:00, hora local" and the same description wording.
+      verification: verified
 location:
   as_written: Copiapó, Región de Atacama (place not specified)
-  status: known
+  status: conflicting
   precision: locality
   origin: extracted
   ref: doc-sefaa-casos-2022-01
-  note: As printed in the description of the case file, CASO N° 1747 file, PDF pp. 1-2 (the form has no "Lugar" or "Región"
-    box); no street address or coordinates are copied.
+  pages: CASO N° 1747 file, PDF pp. 1-2
+  verification: verified
+  note: Both files print the same description ("un lugar no especificado de Copiapó, en la Región de Atacama"; the form has
+    no place box). They differ in where the office put its place of study; nothing is picked, and no coordinates are copied.
+  candidates:
+  - as_written: una localización de estudio en Copiapó
+    origin: extracted
+    ref: doc-sefaa-casos-2022-01
+    pages: CASO N° 1747 file, PDF pp. 1-2
+    verification: verified
+    note: 2-page file (class Falso); a study location set in Copiapó, defined only for statistical analysis.
+  - as_written: una localización de estudio en el sector de la Hacienda Valle Fértil
+    origin: extracted
+    ref: doc-sefaa-casos-2022-07
+    pages: Caso N° 1747 file, PDF pp. 1-6
+    verification: verified
+    note: 6-page file (class Explicado), early text, while awaiting audiovisual material; the file gives an elevation of 269 m.
+  - as_written: a 1,5 kilómetros al suroeste de la Plaza de Peaje Puerto Viejo
+    origin: extracted
+    ref: doc-sefaa-casos-2022-07
+    pages: Caso N° 1747 file, PDF pp. 1-6
+    verification: verified
+    note: 6-page file, after the case was reopened; the place the office gave for the filming, from the visible scene and terrain
+      (175 m elevation).
 witnesses:
   count:
     value: 1
@@ -38,10 +68,17 @@ witnesses:
     ref: doc-sefaa-casos-2022-01
     pages: CASO N° 1747 file, PDF pp. 1-2
     verification: verified
+    attestations:
+    - ref: doc-sefaa-casos-2022-07
+      pages: Caso N° 1747 file, PDF pp. 1-6
+      origin: source_text
+      note: 'The 6-page file prints "Testigos" with one person, the same count.'
+      verification: verified
   kind:
   - civilian
 summary: In a clear sky the reporter saw and filmed, for over a minute, more than three white circular objects of 20 cm to
-  1 m; no file was attached.
+  1 m; no file was attached. The longer file of the same case adds that an edited video was sent on 26 January 2022 and
+  seven daytime photos and three screenshots on 7 March 2022, and gives the office's later reading of the lights.
 privacy:
   names_removed: true
   note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
@@ -57,6 +94,15 @@ details:
   ref: doc-sefaa-casos-2022-01
   pages: CASO N° 1747 file, PDF pp. 1-2
   verification: verified
+- text: The same case number was published twice. The 6-page file (doc-sefaa-casos-2022-07) has the same heading, date, hour
+    and description as the 2-page file, then adds that the Falso closing was told to the reporter on 25 January 2022, that
+    the reporter replied the next day and sent an edited mp4 (9,133 frames, no usable time stamp), that seven photos and three
+    screenshots followed on 7 March 2022, and that the case was reopened and classed Explicado. Where the files differ is
+    the class printed and the place of study (see location). Neither file says it replaces the other.
+  origin: extracted
+  ref: doc-sefaa-casos-2022-07
+  pages: Caso N° 1747 file, PDF pp. 1-6
+  verification: verified
 - text: The file dates its e-mails January 2021, which cannot be right as the case is dated June 2021; recorded as printed.
   origin: extracted
   ref: doc-sefaa-casos-2022-01
@@ -70,9 +116,20 @@ features:
     ref: doc-sefaa-casos-2022-01
     pages: CASO N° 1747 file, PDF pp. 1-2
     verification: verified
+  - term: point_light
+    detail: In the longer file, the lights in the edited video are described as very small; one changed from white to red between frames 198 and 199.
+    origin: extracted
+    ref: doc-sefaa-casos-2022-07
+    pages: Caso N° 1747 file, PDF pp. 1-6
+    verification: verified
   light:
   - color: white
     origin: extracted
     ref: doc-sefaa-casos-2022-01
     pages: CASO N° 1747 file, PDF pp. 1-2
+    verification: verified
+  - color: red
+    origin: extracted
+    ref: doc-sefaa-casos-2022-07
+    pages: Caso N° 1747 file, PDF pp. 1-6
     verification: verified

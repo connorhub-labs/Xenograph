@@ -1,0 +1,111 @@
+id: sefaa-2022-01-30-atacama-punto-rebep1-c1752p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2022/10/Informe-de-Publicacion-de-caso-N%C2%B0-1752-31012022.pdf
+source_ref:
+  document: doc-sefaa-casos-2022-09
+  pages: Caso N° 1752 file, PDF pp. 1-6
+  note: 'Light record: case file Caso N° 1752 (6 PDF pages), listed in the post doc-sefaa-casos-2022-09; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: 'Hora aproximada: 4:24, hora local'
+    value: 2022-01-30T04:24
+    precision: minute
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1752 file, PDF pp. 1-6
+    verification: verified
+    note: Local time as printed in the header box (the first radio query); the controller's account gives radio calls at 04:24,
+      04:29 and 04:34. The flight left at 23:43 local time the night before and landed at 02:58 local time according to the
+      flight plan the office consulted, which is before the 04:24 of the account; the file does not reconcile this.
+location:
+  as_written: cerca del Punto de Recorrido (WPT) REBEP1, en la Región de Atacama
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2022-09
+  note: 'As printed in the description (the form has no place box): an air-route waypoint in the desert, seen from an air
+    ambulance at about 17,000 ft; no coordinates are copied.'
+witnesses:
+  count:
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1752 file, PDF pp. 1-6
+    verification: verified
+  kind:
+  - pilot
+summary: The air ambulance's pilot asked an air-traffic controller three times about a very luminous, fast light seen near
+  a route waypoint, said to move in a holding-pattern way from east to west at about 50,000 ft; the first officer later described
+  it as a light flying horizontally west to east. The report reached the office through the controller on duty.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file Caso N° 1752, report received 2022-01-31 (from the date code in the form''s heading and the file
+    name; the form has no "Fecha Reporte" box), no resolution date printed; class printed: Relato.'
+  origin: extracted
+  ref: doc-sefaa-casos-2022-09
+  pages: Caso N° 1752 file, PDF pp. 1-6
+  verification: verified
+- text: The file gives no resolution date; its name carries the date 31012022, read here as the day the report came in (the
+    controller's report to the office was at 16:01 on 31 January 2022).
+  origin: extracted
+  ref: doc-sefaa-casos-2022-09
+  pages: Caso N° 1752 file, PDF pp. 1-6
+  verification: verified
+- text: The "Testigos" box is left with initials only; the report was made by an air-traffic controller acting in that role,
+    relaying the aircrew's radio calls.
+  origin: extracted
+  ref: doc-sefaa-casos-2022-09
+  pages: Caso N° 1752 file, PDF pp. 1-6
+  verification: verified
+sensors:
+- kind: radar
+  status: known
+  detail: The office's adviser reviewed 14 images of radar records of the whole flight; the area control centre saw no other
+    traffic in the area and its neighbour confirmed none.
+  refs:
+  - ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1752 file, PDF pp. 1-6
+    verification: verified
+features:
+  shape:
+  - term: point_light
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1752 file, PDF pp. 1-6
+    verification: verified
+  light:
+  - behavior: glow
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1752 file, PDF pp. 1-6
+    verification: verified
+  motion:
+  - term: fast_steady
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1752 file, PDF pp. 1-6
+    verification: verified
+  - term: transit
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1752 file, PDF pp. 1-6
+    verification: verified

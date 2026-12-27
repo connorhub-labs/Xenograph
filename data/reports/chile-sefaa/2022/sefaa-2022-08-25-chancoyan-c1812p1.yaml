@@ -1,0 +1,111 @@
+id: sefaa-2022-08-25-chancoyan-c1812p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2022/10/Informe-de-Publicacion-de-caso-N%C2%B0-1812-28082022.pdf
+source_ref:
+  document: doc-sefaa-casos-2022-09
+  pages: Caso N° 1812 file, PDF pp. 1-5
+  note: 'Light record: case file Caso N° 1812 (5 PDF pages), listed in the post doc-sefaa-casos-2022-09; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: 'a las “04:00” del 25 de agosto de 2022; Hora aproximada: 16:00, hora local'
+    precision: day
+    status: conflicting
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1812 file, PDF pp. 1-5
+    verification: verified
+    candidates:
+    - value: 2022-08-25T16:00
+      as_written: 'Hora aproximada: 16:00, hora local'
+      note: The header box of the form; the office's reading of the drone video gives 15:57 the same day.
+      origin: source_text
+      ref: doc-sefaa-casos-2022-09
+      pages: Caso N° 1812 file, PDF pp. 1-5
+      verification: verified
+    - value: 2022-08-25T04:00
+      as_written: a las “04:00” del 25 de agosto de 2022
+      note: The time in the description's first sentence.
+      origin: source_text
+      ref: doc-sefaa-casos-2022-09
+      pages: Caso N° 1812 file, PDF pp. 1-5
+      verification: verified
+    note: The header box says 16:00 and the description says 04:00; the office's reading of the video file says it was captured
+      at 15:57 on 25 August 2022. Local time; nothing is picked.
+location:
+  as_written: el sector de Chancoyán, en la Región de Los Ríos
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2022-09
+  note: As printed in the description (the form has no place box); the office placed the filming over a river in the Cayumapu
+    area; no coordinates are copied.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1812 file, PDF pp. 1-5
+    verification: verified
+  kind:
+  - civilian
+summary: During drone filming of a plot of land, the operator saw on the controller screen three cloud-shaped white objects,
+  like fuzz, move fast in a set direction from north to south for 1 to 5 seconds, one apparently dodging a hill; the video
+  lasts 50 seconds.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file Caso N° 1812, report received 2022-08-28 (from the date code in the form''s heading and the file
+    name; the form has no "Fecha Reporte" box), no resolution date printed; class printed: Explicado.'
+  origin: extracted
+  ref: doc-sefaa-casos-2022-09
+  pages: Caso N° 1812 file, PDF pp. 1-5
+  verification: verified
+- text: The file gives no resolution date; its name carries the date 28082022, read here as the day the report came in. No
+    flight authorisation was requested for the drone, which flew within restrictions of a nearby airfield.
+  origin: extracted
+  ref: doc-sefaa-casos-2022-09
+  pages: Caso N° 1812 file, PDF pp. 1-5
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: One drone video (mp4) from a small camera drone, studied frame by frame.
+  refs:
+  - ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1812 file, PDF pp. 1-5
+    verification: verified
+features:
+  shape:
+  - term: cloud_like
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1812 file, PDF pp. 1-5
+    verification: verified
+  light:
+  - color: white
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1812 file, PDF pp. 1-5
+    verification: verified
+  motion:
+  - term: fast_steady
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-09
+    pages: Caso N° 1812 file, PDF pp. 1-5
+    verification: verified
