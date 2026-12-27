@@ -1,0 +1,127 @@
+id: sefaa-2025-01-29-calama-c2066p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/05/CASO-N%C2%B0-2066-08022025-2.pdf
+source_ref:
+  document: doc-sefaa-casos-2025-04
+  pages: CASO N° 2066 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 2066 (4 PDF pages), listed in the post doc-sefaa-casos-2025-04; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: 29 enero 2025 a las 12:45 (HL)
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2025-04
+    pages: CASO N° 2066 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+    - value: 2025-01-29T12:45
+      as_written: 29 enero 2025 a las 12:45 (HL)
+      origin: source_text
+      ref: doc-sefaa-casos-2025-04
+      pages: CASO N° 2066 file, PDF pp. 1-4
+      verification: verified
+      note: Date and time the reporter entered in the form, as the office summarises it; the video is a night scene.
+    - value: 2024-01-29T00:45
+      as_written: 29 de enero de 2024 a las 00:45
+      origin: source_text
+      ref: doc-sefaa-casos-2025-04
+      pages: CASO N° 2066 file, PDF pp. 1-4
+      verification: verified
+      note: The reporter's reply by e-mail on 11 February 2025, after first answering 29 February at 00:45 (a date that does
+        not exist in 2025); the video's metadata gives a capture on 29 January 2024 at 03:45:06 UTC.
+    - value: '2025-01-29T03:35:07Z'
+      as_written: A las 03:35:07 UTC
+      origin: source_text
+      ref: doc-sefaa-casos-2025-04
+      pages: CASO N° 2066 file, PDF pp. 1-4
+      verification: verified
+      note: The time of the air-traffic scene the office judged closest to the video; the video file also says it was created
+        at 17:27 on 29 January 2025.
+    note: The file gives several dates and times that do not agree; nothing is picked. Times are local in Chile unless marked
+      UTC.
+location:
+  as_written: Calama, Antofagasta
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2025-04
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 2066 file, PDF pp. 1-4; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2025-04
+    pages: CASO N° 2066 file, PDF pp. 1-4
+    verification: verified
+  kind:
+  - civilian
+summary: The reporter saw lights south of the city that appeared and vanished, sometimes two or more at once, from 1 January
+  2025 to about the first week of February, and sent one video in which a light stayed over a hill for about 10 seconds; the
+  summary box describes a white light seen for 21 to 30 seconds, moving always to the south.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 2066, report received 2025-02-08, resolved 2025-04-07; class printed: Posiblemente Resuelto.'
+  origin: extracted
+  ref: doc-sefaa-casos-2025-04
+  pages: CASO N° 2066 file, PDF pp. 1-4
+  verification: verified
+- text: The reporter's account covers many evenings from 1 January 2025; the file studies one video of 27.9 seconds shot with
+    a camera and edited on a phone, with frames 1626 x 588. The reporter first wrote 29 February, a date that does not exist
+    in 2025, then 29 January 2024.
+  origin: extracted
+  ref: doc-sefaa-casos-2025-04
+  pages: CASO N° 2066 file, PDF pp. 1-4
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: Sent with the report and examined in the file.
+  refs:
+  - ref: doc-sefaa-casos-2025-04
+    pages: CASO N° 2066 file, PDF pp. 1-4
+    verification: verified
+features:
+  shape:
+  - term: point_light
+    origin: extracted
+    ref: doc-sefaa-casos-2025-04
+    pages: CASO N° 2066 file, PDF pp. 1-4
+    verification: verified
+  light:
+  - color: white
+    origin: extracted
+    ref: doc-sefaa-casos-2025-04
+    pages: CASO N° 2066 file, PDF pp. 1-4
+    verification: verified
+  motion:
+  - term: transit
+    origin: extracted
+    ref: doc-sefaa-casos-2025-04
+    pages: CASO N° 2066 file, PDF pp. 1-4
+    verification: verified
+  - term: disappearing_reappearing_reported
+    origin: extracted
+    ref: doc-sefaa-casos-2025-04
+    pages: CASO N° 2066 file, PDF pp. 1-4
+    verification: verified
+  - term: stationary
+    origin: extracted
+    ref: doc-sefaa-casos-2025-04
+    pages: CASO N° 2066 file, PDF pp. 1-4
+    verification: verified
