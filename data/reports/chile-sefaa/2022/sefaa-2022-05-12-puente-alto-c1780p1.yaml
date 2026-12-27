@@ -1,0 +1,88 @@
+id: sefaa-2022-05-12-puente-alto-c1780p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2022/06/Informe-de-Publicacion-de-caso-N%C2%B0-1780-14052022.pdf
+source_ref:
+  document: doc-sefaa-casos-2022-05
+  pages: CASO N° 1780 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 1780 (4 PDF pages), listed in the post doc-sefaa-casos-2022-05; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: 12 de mayo de 2022; 19:31, hora local; 20:32 horas (office)
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-05
+    pages: CASO N° 1780 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+    - value: 2022-05-12T19:31
+      as_written: 19:31, hora local
+      origin: source_text
+      ref: doc-sefaa-casos-2022-05
+      pages: CASO N° 1780 file, PDF pp. 1-4
+      verification: verified
+      note: The reporter's time, in the box and the description.
+    - value: 2022-05-12T20:32
+      as_written: volando a las 20:32 horas del 12 de mayo de 2022
+      origin: source_text
+      ref: doc-sefaa-casos-2022-05
+      pages: CASO N° 1780 file, PDF pp. 1-4
+      verification: verified
+      note: The office's reading, in its conclusion and its air-traffic check; the file does not explain the hour's difference.
+    note: The reporter's 19:31 and the office's 20:32 differ by an hour; nothing is picked. Local time in Chile.
+location:
+  as_written: Puente Alto, Región Metropolitana de Santiago
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2022-05
+  note: As given in the case file's description (CASO N° 1780 file, PDF pp. 1-4); the form has no place box; no street address
+    or coordinates are copied.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-05
+    pages: CASO N° 1780 file, PDF pp. 1-4
+    verification: verified
+  kind:
+  - civilian
+summary: During a power cut, the reporter saw from their door an orange light, under 5 cm by their estimate, that changed
+  to white, moved horizontally from right to left for over a minute with no navigation lights and no beam, and then left sight.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 1780, report received 2022-05-14 (from the file name; the form has no "Fecha Reporte" box),
+    no resolution date printed; class printed: Explicado.'
+  origin: extracted
+  ref: doc-sefaa-casos-2022-05
+  pages: CASO N° 1780 file, PDF pp. 1-4
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: One film of 2,347 frames, with no signs of alteration.
+  refs:
+  - ref: doc-sefaa-casos-2022-05
+    pages: CASO N° 1780 file, PDF pp. 1-4
+    verification: verified
+features:
+  shape:
+  - term: point_light
+    origin: extracted
+    ref: doc-sefaa-casos-2022-05
+    pages: CASO N° 1780 file, PDF pp. 1-4
+    verification: verified
