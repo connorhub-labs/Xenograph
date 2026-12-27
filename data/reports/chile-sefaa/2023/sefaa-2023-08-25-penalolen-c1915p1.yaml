@@ -1,0 +1,109 @@
+id: sefaa-2023-08-25-penalolen-c1915p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/10/CASO-N%C2%B01915-31082023.pdf
+source_ref:
+  document: doc-sefaa-casos-2023-09
+  pages: CASO N° 1915 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 1915 (4 PDF pages), listed in the post doc-sefaa-casos-2023-09; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: las “05:30” horas del 25 de agosto de 2023; las 12:44 (HL) del 25 de agosto de 2023
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2023-09
+    pages: CASO N° 1915 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+      - value: 2023-08-25T05:30
+        as_written: las “05:30” horas del 25 de agosto de 2023
+        precision: minute
+        origin: source_text
+        ref: doc-sefaa-casos-2023-09
+        pages: CASO N° 1915 file, PDF pp. 1-4
+        verification: verified
+        note: The summary box, from the reporter.
+      - value: 2023-08-25T12:44
+        as_written: las 12:44 (HL) del 25 de agosto de 2023
+        precision: minute
+        origin: source_text
+        ref: doc-sefaa-casos-2023-09
+        pages: CASO N° 1915 file, PDF pp. 1-4
+        verification: verified
+        note: The office's forensic reading of the metadata of the original video.
+    note: Two times on the same day in one file; nothing is picked. The summary gives “05:30”; the office's reading of the
+      metadata of the original video gives 12:44 local time.
+location:
+  as_written: Peñalolén, Metropolitana
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2023-09
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 1915 file, PDF pp. 1-4; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 3
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2023-09
+    pages: CASO N° 1915 file, PDF pp. 1-4
+    verification: verified
+  kind:
+    - civilian
+summary: More than three people saw to the east, for over a minute, three white dots or circles that lined up and then formed
+  a triangle, with the snow-capped Andean slope in the background; a video and four pictures were sent.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: 'Paper: case file CASO N° 1915, report received 2023-08-31, resolved 2023-09-08; class printed: Resuelto.'
+    origin: extracted
+    ref: doc-sefaa-casos-2023-09
+    pages: CASO N° 1915 file, PDF pp. 1-4
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: A phone video received in its original form on 4 September 2023, examined in the file.
+    refs:
+      - ref: doc-sefaa-casos-2023-09
+        pages: CASO N° 1915 file, PDF pp. 1-4
+        verification: verified
+  - kind: photo
+    status: known
+    detail: Four pictures sent through a messaging app with the report.
+    refs:
+      - ref: doc-sefaa-casos-2023-09
+        pages: CASO N° 1915 file, PDF pp. 1-4
+        verification: verified
+features:
+  shape:
+    - term: round
+      origin: extracted
+      ref: doc-sefaa-casos-2023-09
+      pages: CASO N° 1915 file, PDF pp. 1-4
+      verification: verified
+  light:
+    - color: white
+      origin: extracted
+      ref: doc-sefaa-casos-2023-09
+      pages: CASO N° 1915 file, PDF pp. 1-4
+      verification: verified
+  motion:
+    - term: formation
+      origin: extracted
+      ref: doc-sefaa-casos-2023-09
+      pages: CASO N° 1915 file, PDF pp. 1-4
+      verification: verified
