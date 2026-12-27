@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 102 | 65 | 208 | 523 |
+| [Books](#books) | 3 | 5 | 140 | 102 | 65 | 210 | 525 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 73 | 112 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 162 | 79 | 294 | **731** |
+| **All** | 4 | 9 | 183 | 162 | 79 | 297 | **734** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -239,6 +239,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The UFO Conspiracy* (`doc-randles-1987-ufo-conspiracy`) | Jenny Randles | 1987 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *Time-Life Books, The UFO Phenomenon (Mysteries of the Unknown), 1987, p. 97* (`doc-timelife-1987-ufo-phenomenon`) | Time-Life Books | 1987 | Not located | [Salem, Massachusetts (Coast Guard Air Station photograph), 16 July 1952](events/salem-massachusetts-1952-07-16.md) |  |
 | *UFO Crash at Aztec: A Well Kept Secret* (`doc-steinman-stevens-1987-ufo-crash-at-aztec`) | William S. Steinman and Wendelle C. Stevens | 1987 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md); [Sir! story of a disc and seven bodies on Heligoland, 1954](events/heligoland-1954.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md) |  |
+| *UFOs 1947-1987* (`doc-evans-spencer-ufos-1947-1987`) | Hilary Evans and John Spencer (eds.) | 1987 | Not located | Imjärvi, Finland, 7 January 1970 (`evt-imjarvi-finland-1970-01-07`) |  |
 | *Above Top Secret: The Worldwide UFO Cover-up* (`doc-good-1988-above-top-secret`) | Timothy Good | 1988 | Pages or parts checked | [Admiralty Bay, Antarctica, 16 March 1961](events/admiralty-bay-antarctica-1961.md); [MJ-12: the papers are made public and first reported, 1987](events/mj12-public-release-1987.md); Reported crash and recovery near San Antonio, New Mexico (`evt-san-antonio-new-mexico-1945`); [Frederick Valentich and Cessna VH-DSJ, Bass Strait, 21 October 1978](events/valentich-1978.md); [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md) |  |
 | *Ghost Rockets and Phantom Aircraft* (`doc-liljegren-svahn-1988-ghost-rockets-phantom-aircraft`) | Anders Liljegren and Clas Svahn | 1988 | Pointer only | [Ghost rockets (spökraketer) over Sweden and Scandinavia, 1946](events/ghost-rockets-1946.md) |  |
 | *Loren E. Gross, UFOs: A History, 1947, pp. 14-15* (`doc-gross-1988-ufos-a-history-1947`) | Loren E. Gross | 1988 | Not located | [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md) |  |
@@ -530,6 +531,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Timothy Good, Need to Know, p. 166 (cited for George AFB, 1952)* (`doc-good-need-to-know-p166`) | Timothy Good | n.d. | Not located | [Five white discs seen by Air Force personnel at and near George AFB, California, 1 May 1952](events/george-afb-california-1952-05-01.md) |  |
 | *Touching Space: the Story of Project Manhigh* (`doc-kennedy-touching-space`) | Gregory P. Kennedy | n.d. | Not located | [Manned balloon training mishap north-west of Roswell, New Mexico, 21 May 1959](events/holloman-balloon-mishap-1959.md) |  |
 | *Trent University thesis, "A History of Canada's UFO Investigation 1950-1995" (digital collections)* (`doc-truro-lead-trent-history-canada-ufo-investigation`) | Trent University (thesis) | n.d. | Pointer only | [Truro district, Nova Scotia, October 1967 and July-August 1968: lights reported to the RCMP](events/truro-district-1967-1968.md) |  |
+| *Ufoja Suomen taivaalla* (`doc-kuningas-ufoja-suomen-taivaalla`) | Tapani Kuningas | n.d. | Not located | Imjärvi, Finland, 7 January 1970 (`evt-imjarvi-finland-1970-01-07`) |  |
 | *UFOs and Government (Michael Swords et al.), entry 'July 17, over Louisiana and Texas'* (`doc-swords-ufos-and-government-rb47`)<br>Section of UFOs and Government (Swords et al.) | Michael Swords et al. | n.d. | Pages or parts checked | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |
 | *UFOs Over Africa* (`doc-hind-1996-ufos-over-africa`) | Cynthia Hind | n.d. | Not located | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *UFOs Over Arizona (Preston Dennett)* (`doc-dennett-ufos-over-arizona`) | Preston Dennett | n.d. | Known second-hand | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md) |  |
@@ -612,6 +614,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *GTV-9 evening news item on the Westall sighting, April 1966* (`doc-gtv9-1966-04-06-news-westall`) | GTV-9 (Nine Network), Melbourne | 1966 | Television | Not located | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Object in the Woods (WHJB radio documentary)* (`doc-whjb-1966-object-in-the-woods`) | John Murphy (WHJB, Greensburg) | 1966 | Radio | Not located | [Kecksburg, Pennsylvania, and the Great Lakes fireball, 9 December 1965](events/kecksburg-1965.md) |  |
 | *C-FRY radio broadcast about the light, 28 April 1969* (`doc-cfry-1969-04-28-ufo-light-broadcast-lead`) | not stated | 1969 | Radio | Not located | [Portage la Prairie, Manitoba, 27 April 1969](events/portage-la-prairie-1969-04-27.md) |  |
+| *Interview with one of the Imjärvi skiers (Yle television, 1971)* (`doc-yle-1971-porkka-interview-skier-a`) | Eero Porkka (interviewer) | 1971 | Television | Not located | Imjärvi, Finland, 7 January 1970 (`evt-imjarvi-finland-1970-01-07`) |  |
 | *Channel 7 UFO documentary with Roger Climpson (about 1972; title as given second-hand)* (`doc-climpson-1972-ufos-fact-or-fiction`) | Roger Climpson | 1972 | Television | Not located | [Greenacre, Sydney, 25 April 1969: object with figures seen from a taxi](events/greenacre-sydney-1969-04-25.md) |  |
 | *CBS Evening News report on UFO sightings, 17 October 1973* (`doc-cbs-1973-10-17-cronkite-ufo-report`) | CBS News | 1973 | Television | Pointer only | [Ohio Governor John Gilligan's UFO sighting](events/gilligan-ohio-governor-1973-10.md) |  |
 | *UFOs Discussed by Spaulding and Zackle of Ground Saucer Watch (Today Show)* (`doc-rtvr-1979-01-24-today-show-gsw`) | Radio TV Reports, Inc. | 1979 | Television | Pages or parts checked | [Ground Saucer Watch FOIA lawsuit against the CIA, 1977-1981](events/gsw-v-cia-foia-1977.md) |  |
