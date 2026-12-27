@@ -26,16 +26,16 @@ All the files are born-digital PDFs with a text layer (the publisher's text, not
 
 | Posts for | Posts | Files linked | Pages | Posted on | Kind of paper | Sighting reports, share of pages |
 |---|---|---|---|---|---|---|
-| 2018 (`doc-sefaa-casos-2018-01` ... `-12`) | 10 | 81 | 126 | 1 Jan 2020 (all) | One- or two-page forms, class "Resuelto" | about 90% (some requests and items outside the remit) |
-| 2019 | 12 | 95 | 223 | 1 Jan 2020 (all) | Short forms | not read yet |
-| 2020 | 10 | 175 | 553 | 28 Feb 2020 - 22 Nov 2021 | Forms with figures | not read yet |
-| 2021 | 12 | 224 | 872 | 22 Nov 2021 - 6 Jan 2022 | Forms with figures | not read yet |
-| 2022 | 12 | 152 | 644 | Apr 2022 - Jan 2023 | Forms with figures | not read yet |
-| 2023 | 12 | 178 | 844 | Jan 2023 - Jan 2024 | Forms with figures | not read yet |
-| 2024 | 12 | 120 | 492 | Feb 2024 - Jan 2025 | Forms with figures, classes "Explicado", "Probablemente explicado", "Relato" | about 100% in the trial posts |
-| 2025 | 12 | 159 | 891 | Feb 2025 - Jan 2026 | Forms with figures | not read yet |
-| 2026 | 11 | 163 | 972 | Feb - Dec 2026 | Forms with figures | not read yet |
-| Year compilations 2018 and 2019 (`doc-sefaa-casos-ano-2018`, `-2019`) | 2 | 236 | 553 | 26 Sep 2023 | 182 files identical to the monthly ones, 54 other renderings | repeats |
+| 2018 (`doc-sefaa-casos-2018-01` ... `-12`) | 10 | 81 | 126 | 1 Jan 2020 (all) | One- or two-page forms, class "Resuelto" | read in full (some requests and items outside the remit) |
+| 2019 | 12 | 95 | 223 | 1 Jan 2020 (all) | Short forms | read in full |
+| 2020 | 10 | 175 | 553 | 28 Feb 2020 - 22 Nov 2021 | Forms with figures | read in full |
+| 2021 | 12 | 224 | 872 | 22 Nov 2021 - 6 Jan 2022 | Forms with figures | read in full |
+| 2022 | 12 | 152 | 644 | Apr 2022 - Jan 2023 | Forms with figures | read in full |
+| 2023 | 12 | 178 | 844 | Jan 2023 - Jan 2024 | Forms with figures | read in full |
+| 2024 | 12 | 120 | 492 | Feb 2024 - Jan 2025 | Forms with figures, classes "Explicado", "Probablemente explicado", "Relato" | read in full |
+| 2025 | 12 | 159 | 891 | Feb 2025 - Jan 2026 | Forms with figures | read in full |
+| 2026 | 11 | 163 | 972 | Feb - Dec 2026 | Forms with figures | read in full |
+| Year compilations 2018 and 2019 (`doc-sefaa-casos-ano-2018`, `-2019`) | 2 | 236 | 553 | 26 Sep 2023 | 182 files identical to the monthly ones, 54 other renderings | not read (repeats, 54 files differ) |
 
 Posts and links were counted on the official post pages; pages come from an independent index of the files and were checked on the 35 trial files (all matched). The month in a post's title is how the files were grouped, not a sighting date: the 2018-2020 posts group by report month, give or take, while recent posts hold cases resolved in that month, some reported years before. The date in each file name is the report date, not the sighting date.
 
@@ -43,7 +43,7 @@ Other records: the DGAC's 2019 booklet on the official study of the phenomena in
 
 Events already in the archive that touch the office: the Lan 045 approach to Puerto Montt on 1 June 1988 (`evt-puerto-montt-chile-1988`), first written up by the controller who later became the CEFAA's investigator, and the Army Cessna Citation crew sighting of 27 March 2000 (`evt-chile-army-plane-santiago-2000`), a CEFAA case. Both appear in the 2019 booklet; neither is in the published case files. Two older Chilean events (`evt-santiago-chile-1950-03-28`, `evt-santiago-chile-1965`) predate the office and are not linked here.
 
-**Source mix.** Official: all of the material read so far (the case files, the booklet, the office's pages). Press: none read yet. UFO-research and proponent: one page, through the Puerto Montt event. Skeptic and academic: none found yet. The outside view of the office's work is the thinnest side; see the narrative's section 5.
+**Source mix.** Official: all of the material read so far (the case files, the booklet, the office's pages). Press: none found. UFO-research and proponent: one page, through the Puerto Montt event. Skeptic and academic: none found. The outside view of the office's work is the thinnest side; see the narrative's section 5.
 
 <!-- xenograph:releases col-chile-sefaa-cases -->
 ### M2018-01: Casos Enero 2018, 2020-01-01 (2 files in the publisher's count)
@@ -692,6 +692,46 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 A report cites the post (`source_ref.document`), names the case file and its PDF pages (`source_ref.pages`, for example "CASO N° 816 file, PDF pp. 1-2"), and gives the file's official address in `source_url`. When a whole post has been read, its document is `verified` with `depth: read_in_full`; when only some files of a post have been read, it is `verified` with `depth: pages_checked` and `pages_read` naming the files, and every citation of it carries its own `verification` and `pages`.
 
-## 3. The trial
+## 3. The light reports
 
-Four posts were read in full on the page images in the setup: March and April 2018 (21 files, 28 pages) and November and December 2024 (14 files, 53 pages). They gave 34 light reports and 34 analyses (one file, a request about an object on a web sky atlas, has no report). See the reports in `data/reports/chile-sefaa/`.
+The 103 monthly posts (5,617 pages) have all been read in full on the page images, in batches of whole posts. They gave **1,314 light reports** (one per distinct sighting, `data/reports/chile-sefaa/`) and **1,318 analyses**, each the office's own conclusion for a case, attributed to the CEFAA or SEFAA and never a finding of the archive. The year compilations are not among them (section 8). The collection record lists every one of these reports and analyses as a member. No event record cites any of them yet.
+
+**By year of the sighting** (the folder of each report): before 2018, 145 reports (the earliest sighting is from 1950); 2018, 126; 2019, 97; 2020, 177; 2021, 259; 2022, 97; 2023, 93; 2024, 83; 2025, 144; 2026, 93. The date in a file name is the day the report was received, not the sighting; some sightings were reported years later (a 2014 sighting reported in 2024, a 1992 satellite image sent in 2018).
+
+**By the class the office printed** (as printed, counted from the reports' details; wording varies in capitals and spelling): "Resuelto" 447; "Explicado" 199; "Relato" 158; "Falso" 105; "Cerrado" 76; "Probablemente explicado" 70; "Extranjero" 66; "Posiblemente resuelto" 45; no class printed 90; a handful of other words ("Fuera de Ámbito", "No concluyente", "de origen biológico" and similar) 14; 46 reports whose class could not be taken from the recorded details. By the year of the post: "Resuelto" is the only class in the 2018 and 2019 posts and returns in 2023-2026; "Relato", "Falso" and "Extranjero" are most common in the 2020-2022 posts; "Explicado" and "Probablemente explicado" fill 2021-2024; "Cerrado" and "Posiblemente resuelto" appear in the 2025 and 2026 posts. The classes are the office's labels and changed over time.
+
+**What the office named most often.** In the 1,318 analyses the cause groups, always the office's own reading, are: an insect, bird or other animal, 131; a satellite, satellite train or space debris, 130; a plane, helicopter or glider or its lights, 128; a lens reflection, sensor effect or other camera artefact, 112; a drone, 70; a star, planet, the Moon or a meteor, 54; a balloon or radiosonde, 26; lights on the ground or projected on cloud, 26; a rocket launch or its payload, 19. The rest are not identifications: closed as an account without images ("Relato"), 199; closed for lack of material or information, 130; closed as outside the office's remit, 88; the photo or video judged altered or unreliable, 48. Some analyses name two causes and are counted in their own group, so the groups do not add up to 1,318.
+
+## 4. Two posts, one case number
+
+A case number can appear in two posts. The office reopens a case when new images arrive and issues a second file (numbered, for example, "2250-1" or with a "-1" in the file name), and one sighting can be filed twice with the place spelled differently. The archive keeps one report per sighting and puts the other file in its details. Cases 1747, 1210 and 1214, 1910 (Colbún, August 2023, and Armerillo, reopened in November 2023) and 2250 (Tiltil, closed as "Cerrado" in the June 2026 post, and Til-Til, reopened and "Posiblemente resuelto" in the August post) were joined this way. Case 1206 is one file about three sightings and has three reports. Case 1918 holds the reports of two crews and stays as two reports; case 1967 stays apart from it. Pairs with the same place and day but different times, witnesses or content stayed apart: for example cases 870 and 910 (Buenos Aires), 1440 and 1443 (Cañete), 1439 and 1441 (Temuco), 2030 and 2031 (Chillán), 2169 and 2170 (Copiapó), 2172 and 2177 (Litueche), 1352 and 2212 (Melipilla), 1699 and 2218 (Peñaflor), 2248 and 2260, and 850 and 1346 (Calama). Cases 2131 and 2132 (Punta Arenas) may be one light sent twice; in doubt both are kept. Seventeen reports of one evening at Iquique (21 December 2021) and six at Cartagena (23-26 December 2021) are many submissions in similar wording, all "Falso"; each stays a report.
+
+The titles of two posts were exchanged in the first setup: "Casos Junio 2026" (posted 6 July 2026) lists 16 files, cases 1467-2250, and "Casos Julio 2026" (posted 3 August 2026) lists 15 files, cases 2251-2267. The document records and the references of 60 reports and analyses have been corrected to the live posts.
+
+## 5. Two clocks
+
+The time on a form and the time in a photo or video file often differ, by 12 hours (a 06:46 entry against 18:46 in the file) or by the offset from UTC. The reports keep the witness's own time as the value and the file's time beside it, as a candidate or an attestation, and say which is which. Nothing is corrected.
+
+## 6. Many towns, one sky event
+
+Several sky events were reported from many places. Counted from the reports' times and places, with the office's own reading where it gave one:
+
+- **22 December 2020, about 02:25, Long March 8 launch:** cases 1365, 1367, 1368, 1369, 1452 and 1768, and also 1650 and 1370 (Angol, Puerto Montt, La Florida, Los Ángeles, Molina, Longaví, Sagrada Familia, Villarrica).
+- **4 February 2021, evening, satellite train:** cases 1439 to 1444 and 1446, and also 1445 (just after midnight) and 2243 (Valdivia), from Temuco, Cañete, Purranque, Puerto Montt and Talca among other places.
+- **29 April 2021:** cases 1532 to 1535 (La Pintana, Linares, Alcohuaz, Chacabuco); two have a stated time, 18:55 and 19:00, and two have conflicting times.
+- **6 January 2022:** cases 1745, 1754, 2083 and also 1767 (Puente Alto, San Joaquín, Lago Caburgua, Futrono). Case 1746 is a 10:00 account in Santiago that the office does not link to them.
+- **29 March 2023:** cases 1874, 1875 and 1876 only (Las Rojas, Caleu, Alcones).
+- **1 February 2025:** cases 2056, 2057, 2058 and 2065 (Constitución, Temuco, Angol, Algarrobo).
+
+No event records were made for these groups.
+
+## 7. How the files are cited
+
+A report cites the post (`source_ref.document`), names the case file and its PDF pages (`source_ref.pages`, for example "CASO N° 816 file, PDF pp. 1-2"), and gives the file's official address in `source_url`. All 103 monthly post documents are `verified` with `depth: read_in_full`, and their page counts match the counts of the reading batches.
+
+## 8. Not published, not read
+
+- The year compilations `doc-sefaa-casos-ano-2018` and `doc-sefaa-casos-ano-2019` (236 files, 54 not identical to a monthly file) are located but not read.
+- About 190 case numbers between 780 and 2316 have no published file, and nothing below 780 except case 510 (counted from the file names).
+- The posts for June and July 2026 were described the wrong way round in the first setup; the 31 files may be worth a second look if their order matters.
+- No press, UFO-research or skeptic coverage of the series was found. Source mix: official only, the case files and the office's own pages.
