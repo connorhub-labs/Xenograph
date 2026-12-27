@@ -1,0 +1,117 @@
+id: sefaa-2020-08-07-colina-c1203p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-No-1203.pdf
+source_ref:
+  document: doc-sefaa-casos-2020-08
+  pages: CASO N° 1203 file, PDF pp. 1-3
+  note: 'Light record: case file CASO N° 1203 (3 PDF pages), listed in the post doc-sefaa-casos-2020-08; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: aproximadamente entre las 20:00 y las 22:00 horas del 7 de agosto de 2020
+    status: conflicting
+    precision: day
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2020-08
+    pages: CASO N° 1203 file, PDF pp. 1-3
+    verification: verified
+    candidates:
+    - value: 2020-08-07T21:00
+      as_written: 21:00, hora local
+      precision: minute
+      origin: source_text
+      ref: doc-sefaa-casos-2020-08
+      pages: CASO N° 1203 file, PDF pp. 1-3
+      verification: verified
+      note: The form's Hora aproximada box.
+    - value: 2020-08-07T20:00
+      as_written: aproximadamente entre las 20:00 y las 22:00 horas
+      precision: approx_hour
+      origin: source_text
+      ref: doc-sefaa-casos-2020-08
+      pages: CASO N° 1203 file, PDF pp. 1-3
+      verification: verified
+      note: The reporter's own window, with "No recuerdo bien la hora"; it runs to 22:00.
+    - value: 2020-08-07T19:00
+      as_written: entre las 19:00 y las 19:23, hora local
+      precision: minute
+      origin: source_text
+      ref: doc-sefaa-casos-2020-08
+      pages: CASO N° 1203 file, PDF pp. 1-3
+      verification: verified
+      note: The window the office checked for satellite passes; the file does not say why it differs from the reporter's.
+    note: Three times in one file; nothing is picked. Local time in Chile.
+location:
+  as_written: Colina, Provincia de Chacabuco, Región Metropolitana
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2020-08
+  note: As printed in the case file (CASO N° 1203 file, PDF pp. 1-3); no street address or coordinates are copied.
+witnesses:
+  count:
+    value: 2
+    precision: exact
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2020-08
+    pages: CASO N° 1203 file, PDF pp. 1-3
+    verification: verified
+    note: The reporter and a sibling, who was interviewed.
+  kind:
+  - civilian
+summary: Two witnesses saw many very small white points of light, each giving a bright flash about every ten seconds, with
+  fast crossing motions at about the height of satellites; one counted four or five moving from the sea towards the mountains
+  and another north to south, a little above the Southern Cross.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 1203, report received 2020-08-07 (from the number after the case number in the form''s heading;
+    the form has no "Fecha Reporte" box), no resolution date printed; class printed: none.'
+  origin: extracted
+  ref: doc-sefaa-casos-2020-08
+  pages: CASO N° 1203 file, PDF pp. 1-3
+  verification: verified
+sensors:
+- kind: drawing
+  status: known
+  detail: A drawing and an approximate image of the night sky where it was seen.
+  refs:
+  - ref: doc-sefaa-casos-2020-08
+    pages: CASO N° 1203 file, PDF pp. 1-3
+    verification: verified
+features:
+  shape:
+  - term: point_light
+    origin: extracted
+    ref: doc-sefaa-casos-2020-08
+    pages: CASO N° 1203 file, PDF pp. 1-3
+    verification: verified
+  light:
+  - color: white
+    behavior: flashing
+    origin: extracted
+    ref: doc-sefaa-casos-2020-08
+    pages: CASO N° 1203 file, PDF pp. 1-3
+    verification: verified
+  motion:
+  - term: fast_steady
+    origin: extracted
+    ref: doc-sefaa-casos-2020-08
+    pages: CASO N° 1203 file, PDF pp. 1-3
+    verification: verified
+  - term: transit
+    origin: extracted
+    ref: doc-sefaa-casos-2020-08
+    pages: CASO N° 1203 file, PDF pp. 1-3
+    verification: verified
