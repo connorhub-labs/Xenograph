@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 80 located, 30 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 75 located, 35 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -98,31 +98,31 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 6 case files, 9 pages; case N° 843-897; report dates 2018.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2018-12: Casos Diciembre 2018, 2020-01-01 (12 files in the publisher's count)
 
 12 case files, 18 pages; case N° 859-905; report dates 2018.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-01: Casos Enero 2019, 2020-01-01 (9 files in the publisher's count)
 
 9 case files, 21 pages; case N° 808-921; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-02: Casos Febrero 2019, 2020-01-01 (6 files in the publisher's count)
 
 6 case files, 14 pages; case N° 826-928; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-03: Casos Marzo 2019, 2020-01-01 (8 files in the publisher's count)
 
 8 case files, 13 pages; case N° 853-935; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-04: Casos Abril 2019, 2020-01-01 (9 files in the publisher's count)
 
