@@ -10,14 +10,14 @@ On a winter evening with the city's power out, the crew of Aerolíneas Argentina
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 15 | 10 verified, 3 secondary_only, 2 verified_ocr |
+| Documents | 16 | 10 verified, 3 verified_ocr, 3 secondary_only |
 | People | 16 | 13 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 7 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

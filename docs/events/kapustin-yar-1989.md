@@ -6,14 +6,14 @@ Record: `evt-kapustin-yar-1989-07-28`.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 6 | 4 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 7 | 4 verified, 2 verified_ocr, 1 known_unlocated |
 | People | 3 | 1 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 1 | launches 1 |
 | Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 7 |  |
+| Timeline entries | 8 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

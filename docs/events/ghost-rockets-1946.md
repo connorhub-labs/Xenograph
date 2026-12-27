@@ -8,14 +8,14 @@ Reports say what was reported. The Soviet-missile, meteor, "scare" and unknown-o
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 10 | 0 Project Blue Book, 10 from other documents |
-| Documents | 41 | 27 verified_ocr, 9 verified, 2 known_unlocated, 2 located, 1 secondary_only |
+| Documents | 42 | 28 verified_ocr, 9 verified, 2 known_unlocated, 2 located, 1 secondary_only |
 | People | 32 | 22 named (public role or publicly tied to the case), 7 groups, 3 pseudonymous individuals |
 | Analyses | 19 | 17 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 17 | 17 open |
 | Open questions | 9 |  |
-| Timeline entries | 42 |  |
+| Timeline entries | 43 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

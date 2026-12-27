@@ -8,14 +8,14 @@ About 23:30 one night in mid-March 1968 a 16-year-old walking home in Draguignan
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 4 | 2 verified, 2 known_unlocated |
+| Documents | 5 | 2 verified, 2 known_unlocated, 1 verified_ocr |
 | People | 3 | 2 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 1 | 1 open |
+| Conflicts | 2 | 2 open |
 | Open questions | 7 |  |
-| Timeline entries | 4 |  |
+| Timeline entries | 5 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

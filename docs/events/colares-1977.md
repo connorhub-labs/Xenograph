@@ -10,14 +10,14 @@ From mid-1977 people along the coast of Pará reported lights at night, and from
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 21 | 0 Project Blue Book, 21 from other documents |
-| Documents | 36 | 23 verified, 7 secondary_only, 4 verified_ocr, 2 known_unlocated |
+| Documents | 38 | 23 verified, 7 secondary_only, 6 verified_ocr, 2 known_unlocated |
 | People | 15 | 9 named (public role or publicly tied to the case), 3 groups, 3 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 27 |  |
+| Timeline entries | 29 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
