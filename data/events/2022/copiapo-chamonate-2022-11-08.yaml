@@ -1,0 +1,134 @@
+id: evt-copiapo-chamonate-2022-11-08
+record_type: event
+event_kind: encounter
+title: Airline crews, near Copiapó (Chamonate), Chile, 8 November 2022
+category: uap
+region: Near Chamonate aerodrome, Copiapó, Atacama, Chile
+period: {start: 2022-11-08, end: 2022-11-08}
+description: "Crews of three scheduled flights bound for Santiago, at 35,000 to 39,000 ft, asked Iquique area control about traffic to the south and reported two slowly moving white lights. The aviation office's case file (SEFAA case 1838, closed as an account in 2024) gives its own reading: a rocket launched on 7 November 2022 and its cargo capsule. One official file is the only substantial source found; no press, UFO-research or skeptic item was found."
+write_up: docs/events/copiapo-chamonate-2022-11-08.md
+case_types:
+- aircrew
+- lights
+duration:
+  as_written: not stated
+  source: doc-sefaa-caso-1838-2022-11-08
+  note: One crew had the lights in view "desde hacía un rato" (for a while); no length is given.
+witnesses_summary:
+- role: pilot
+  count: 3
+  note: Crews of three flights; the number of people is not given.
+  source: sefaa-2022-11-08-chamonate-c1838p1
+objects_summary:
+  text: Two white lights seen south of the airliners, moving slowly; one crew called them very large. No images.
+  source: sefaa-2022-11-08-chamonate-c1838p1
+explanation_families:
+- id: rocket_launch
+  label: Rocket launch and capsule
+members:
+  reports: [sefaa-2022-11-08-chamonate-c1838p1]
+  documents: [doc-sefaa-caso-1838-2022-11-08, doc-nasa-station-blog-2022-11-07-ng18-launch, doc-wikipedia-launches-2022-h2-ng18]
+  analyses: [ana-sefaa-2022-11-08-chamonate-c1838p1]
+timeline:
+  - when: 7 November 2022, 10:32 UTC
+    start: '2022-11-07T10:32'
+    what: Antares rocket with the Cygnus NG-18 cargo capsule launched from Wallops, Virginia, as given by NASA's blog and a launch list; the office's file also cites a launch on the 7th.
+    sources: [{ref: doc-nasa-station-blog-2022-11-07-ng18-launch, strength: located}, {ref: doc-wikipedia-launches-2022-h2-ng18, strength: secondary_only}, {ref: doc-sefaa-caso-1838-2022-11-08, strength: verified_ocr_or_transcription}]
+  - when: 8 November 2022, 03:27 UTC
+    start: '2022-11-08T03:27'
+    what: A crew asks Iquique control about traffic south, reports two slowly moving lights about 40 miles south, in view for a while; told there is none.
+    records: [sefaa-2022-11-08-chamonate-c1838p1]
+    sources: [{ref: doc-sefaa-caso-1838-2022-11-08, strength: verified_ocr_or_transcription}]
+  - when: 8 November 2022, 03:30-04:09 UTC
+    start: '2022-11-08T03:30'
+    what: Span of the synchronized radar video the office examined.
+    sources: [{ref: doc-sefaa-caso-1838-2022-11-08, strength: verified_ocr_or_transcription}]
+  - when: 8 November 2022, 03:57 UTC
+    start: '2022-11-08T03:57'
+    what: Another crew reports the same lights, very large and at the height of Santiago, and a third has them in view about 60 miles north-east of Chamonate; the file's air picture is for 03:56 UTC.
+    records: [sefaa-2022-11-08-chamonate-c1838p1]
+    sources: [{ref: doc-sefaa-caso-1838-2022-11-08, strength: verified_ocr_or_transcription}]
+  - when: 9 November 2022
+    start: '2022-11-09'
+    what: Cygnus reaches the space station, per the office's file.
+    sources: [{ref: doc-sefaa-caso-1838-2022-11-08, strength: verified_ocr_or_transcription}]
+  - when: 22 April 2023
+    start: '2023-04-22'
+    what: Cygnus re-enters, per the office's file.
+    sources: [{ref: doc-sefaa-caso-1838-2022-11-08, strength: verified_ocr_or_transcription}]
+  - when: 20 August 2024
+    start: '2024-08-20'
+    what: The office resolves the case as an account (Relato); the file is posted on 4 October 2024.
+    records: [ana-sefaa-2022-11-08-chamonate-c1838p1]
+    sources: [{ref: doc-sefaa-caso-1838-2022-11-08, strength: verified_ocr_or_transcription}]
+conflicts:
+- id: cf-copiapo-2022-time
+  record: evt-copiapo-chamonate-2022-11-08
+  field: period
+  description: Time of the sighting; the file does not reconcile local and UTC times.
+  status: open
+  candidates:
+  - {value: 'a las 01:27 (HL), summary box', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  - {value: '03:27 UTC, first call in the account', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  - {value: '03:57 UTC, later report in the account', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  next_step: "Lean: none; no pick. Next: find the Chile local-time offset in force on 8 November 2022 from a dated public record, and the air control tapes."
+- id: cf-copiapo-2022-lights
+  record: evt-copiapo-chamonate-2022-11-08
+  field: features.number
+  description: How many lights.
+  status: open
+  candidates:
+  - {value: 'una a tres luces (summary box)', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  - {value: 'dos luces blancas (description)', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  - {value: 'two lights (first crew in the account)', refs: [doc-sefaa-caso-1838-2022-11-08]}
+- id: cf-copiapo-2022-flight-ids
+  record: evt-copiapo-chamonate-2022-11-08
+  field: witnesses
+  description: Flight identifiers differ inside the file.
+  status: open
+  candidates:
+  - {value: 'JAT011 (account) / JAT111 (investigation)', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  - {value: 'JAT 029 (account) / JAT209 (investigation, a flight north of Copiapó)', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  - {value: 'SKU FL390 (account) / SKY253 (investigation)', refs: [doc-sefaa-caso-1838-2022-11-08]}
+- id: cf-copiapo-2022-position
+  record: evt-copiapo-chamonate-2022-11-08
+  field: location
+  description: Where the lights were.
+  status: open
+  candidates:
+  - {value: 'about 40 miles south (first crew)', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  - {value: 'at the height of Santiago (second crew)', refs: [doc-sefaa-caso-1838-2022-11-08]}
+- id: cf-copiapo-2022-launch-timing
+  record: evt-copiapo-chamonate-2022-11-08
+  field: analyses
+  description: The office's reading ties the lights to a launch on 7 November 10:32 UTC; the first call is about 17 hours later. The file gives no mechanism for visibility then; orbital data were not checked here.
+  status: open
+  candidates:
+  - {value: 'launch 2022-11-07 10:32 UTC', refs: [doc-nasa-station-blog-2022-11-07-ng18-launch, doc-wikipedia-launches-2022-h2-ng18]}
+  - {value: 'first call 2022-11-08 03:27 UTC', refs: [doc-sefaa-caso-1838-2022-11-08]}
+  related_analyses: [ana-sefaa-2022-11-08-chamonate-c1838p1]
+  next_step: "Lean: none. Next: check orbital data for the rocket stage and capsule at 03:27 UTC on 8 November."
+open_questions:
+- id: oq-copiapo-2022-timing
+  question: Why a sighting about 17 hours after the launch the office cites; where were the Antares stage and Cygnus then?
+  records: [ana-sefaa-2022-11-08-chamonate-c1838p1]
+- id: oq-copiapo-2022-other
+  question: What do records of other launches, re-entries, satellite passes, planets, meteors or boats show for that hour? None was checked.
+- id: oq-copiapo-2022-offset
+  question: What local-time offset applied in Chile on 8 November 2022, and which time in the file is the sighting?
+  records: [doc-sefaa-caso-1838-2022-11-08]
+- id: oq-copiapo-2022-recordings
+  question: Do air control recordings or crew reports exist beyond the office's summary?
+- id: oq-copiapo-2022-press
+  question: Did any press, police, military or UFO-research source report it? None was found.
+claims_ledger:
+- claim: Three crews saw two slowly moving white lights south of their route and no air traffic matched.
+  status_as_written: One official file; no images; radar showed nothing in that direction, per the office.
+  refs: [doc-sefaa-caso-1838-2022-11-08]
+- claim: The lights may have been the rocket and the cargo capsule of the 7 November launch, above radar range.
+  status_as_written: The office's reading, closed as Relato for lack of images.
+  refs: [doc-sefaa-caso-1838-2022-11-08, ana-sefaa-2022-11-08-chamonate-c1838p1]
+narrative_drift: []
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Copiapo 2022 event record
