@@ -36,7 +36,7 @@ Where one sighting appeared in two parts of the same file, or in two files, the 
 
 ## 6. Reports by year
 
-Of the 188 reports, 1979 has the most (44, most of them the evening of 5 March 1979 over the Canary Islands, from one 234-page file), then 1968 (31, many from the wave of September and December 1968) and 1976 (19, the Canary Islands nights of 22 June and 19 November). The other years have between one and ten each: 1962 (3), 1965 (1), 1966 (2), 1967 (6), 1969 (10), 1970 (1), 1971 (7), 1973 (1), 1974 (9), 1975 (6), 1977 (1), 1978 (7), 1980 (5), 1981 (1), 1982 (1), 1983 (6), 1984 (3), 1985 (4), 1986 (8), 1988 (1), 1989 (3), 1991 (2), 1993 (4), 1995 (2). The counts show how many sightings the files cover, not how many sightings happened.
+Of the 190 reports, 1979 has the most (46, most of them the evening of 5 March 1979 over the Canary Islands, from one 234-page file), then 1968 (31, many from the wave of September and December 1968) and 1976 (19, the Canary Islands nights of 22 June and 19 November). The other years have between one and ten each: 1962 (3), 1965 (1), 1966 (2), 1967 (6), 1969 (10), 1970 (1), 1971 (7), 1973 (1), 1974 (9), 1975 (6), 1977 (1), 1978 (7), 1980 (5), 1981 (1), 1982 (1), 1983 (6), 1984 (3), 1985 (4), 1986 (8), 1988 (1), 1989 (3), 1991 (2), 1993 (4), 1995 (2). The counts show how many sightings the files cover, not how many sightings happened.
 
 ## 7. What the papers themselves identified
 
@@ -44,7 +44,7 @@ Most files open with a summary written in the 1990s by an intelligence officer o
 
 ## 8. What is not published or not read
 
-- File 770213 (Gallarta) and pages 52-148 of file 791111 (Manises, 11 to 28 November 1979) are not read: no complete copy was found. Only pages 2-51 of 791111 are read, and the detailed papers of the Manises case that its summary lists lie beyond them. Another attempt to find a copy is under way.
+- File 770213 (Gallarta) is not read: no complete copy was found. Another attempt to find a copy is under way. File 791111 (Manises, 11 to 28 November 1979) is now read in full, in its two part records (PDF pp. 52-101 and 102-150) as well as pages 2-51.
 - The rules file (`doc-ea-exp-normativa`) and the lists file (`doc-ea-exp-listado`) are not read.
 - Four files are known only by title and have no PDF copy found: San Javier 1965, Villa Cisneros 1968, Constantina 1968 and EVA-21 Canarias 1992. The GRUCEMAC NOV92 file is missing from the BVD by the adviser's account, and file 81 was added after 2016 (not located).
 - The adviser counts more than 200 Air Force cases outside the released files.
