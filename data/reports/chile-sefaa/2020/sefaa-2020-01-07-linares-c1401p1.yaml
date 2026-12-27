@@ -1,0 +1,75 @@
+id: sefaa-2020-01-07-linares-c1401p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/01/Informe-de-Publicacion-de-caso-N%C2%B0-1401-07012021.pdf
+source_ref:
+  document: doc-sefaa-casos-2022-12
+  pages: "CASO N° 1401 file, PDF pp. 1-5"
+  note: "Light record: case file CASO N° 1401 (5 PDF pages), listed in the post doc-sefaa-casos-2022-12; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "martes 7 de enero de 2020; 22:00, hora local"
+    value: 2020-01-07T22:00
+    precision: minute
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-12
+    pages: "CASO N° 1401 file, PDF pp. 1-5"
+    verification: verified
+    note: "Local time in Chile as printed; the UTC offset is not given in the file."
+location:
+  as_written: "Linares, Región del Maule"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2022-12
+  note: "Taken from the description text, CASO N° 1401 file, PDF pp. 1-5; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-12
+    pages: "CASO N° 1401 file, PDF pp. 1-5"
+    verification: verified
+  kind:
+    - civilian
+summary: "Two bright white round flashes, small like a star, flew in a straight line with erratic movements at great height from north to east under a clear Moonless sky as the reporter described it; one was said to give off the other, with very intense rapid white flashes. A video was sent."
+privacy:
+  names_removed: true
+  note: "The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied."
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 1401, report received 2021-01-07 (from the number in the form's heading; the form has no \"Fecha Reporte\" box), no resolution date printed; class printed: Probablemente Explicado."
+    origin: extracted
+    ref: doc-sefaa-casos-2022-12
+    pages: "CASO N° 1401 file, PDF pp. 1-5"
+    verification: verified
+  - text: "The reporter wrote the sky was without Moon; the file's astronomical check puts the Moon in its first quarter, about 91% lit, at the reported time."
+    origin: extracted
+    ref: doc-sefaa-casos-2022-12
+    pages: "CASO N° 1401 file, PDF pp. 1-5"
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: "Phone video sent with the report, examined in the file (a single point of light marked on frame 42)."
+    refs:
+      - ref: doc-sefaa-casos-2022-12
+        pages: "CASO N° 1401 file, PDF pp. 1-5"
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2022-12
+      pages: "CASO N° 1401 file, PDF pp. 1-5"
+      verification: verified

@@ -1,0 +1,89 @@
+id: sefaa-2020-01-02-la-serena-c1390p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/01/Informe-de-Publicacion-de-caso-N%C2%B0-1390-04012021.pdf
+source_ref:
+  document: doc-sefaa-casos-2022-12
+  pages: "CASO N° 1390 file, PDF pp. 1-7"
+  note: "Light record: case file CASO N° 1390 (7 PDF pages), listed in the post doc-sefaa-casos-2022-12; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "2 de enero de 2020; 22:08, hora local"
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-12
+    pages: "CASO N° 1390 file, PDF pp. 1-7"
+    verification: verified
+    candidates:
+      - value: 2020-01-02T22:08
+        as_written: "2 de enero de 2020, a las 22:08, hora local"
+        origin: source_text
+        ref: doc-sefaa-casos-2022-12
+        pages: "CASO N° 1390 file, PDF pp. 1-7"
+        verification: verified
+        note: "The \"Fecha\" and \"Hora aproximada\" boxes and the reporter's account."
+      - value: 2021-01-02T22:08
+        as_written: "2 de enero de 2021 ... 22:08 horas"
+        origin: source_text
+        ref: doc-sefaa-casos-2022-12
+        pages: "CASO N° 1390 file, PDF pp. 1-7"
+        verification: verified
+        note: "The office's reading: the video supplied is from the following year, and the file's air-traffic check for 22:08 on 2 January 2021 is the one the office used; the reporter did not confirm the date when asked."
+    note: "The file gives more than one date or time; nothing is picked. Local time in Chile unless marked UTC."
+location:
+  as_written: "La Serena, Región de Coquimbo"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2022-12
+  note: "Taken from the description text, CASO N° 1390 file, PDF pp. 1-7; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-12
+    pages: "CASO N° 1390 file, PDF pp. 1-7"
+    verification: verified
+  kind:
+    - civilian
+summary: "A bright star-like light, said to be larger than the morning star, crossed from east to north lower than a plane for about 30 seconds; the reporter and a partner saw it and a phone video was sent."
+privacy:
+  names_removed: true
+  note: "The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied."
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 1390, report received 2021-01-04 (from the number in the form's heading; the form has no \"Fecha Reporte\" box), no resolution date printed; class printed: Explicado."
+    origin: extracted
+    ref: doc-sefaa-casos-2022-12
+    pages: "CASO N° 1390 file, PDF pp. 1-7"
+    verification: verified
+  - text: "The reporter gave 2 January 2020; the video supplied is dated a year later, and the office worked with both years (a flight check for 2020 and one for 2021). The file also prints \"20:08\" in its flight check for 2 January 2020 against 22:08 elsewhere."
+    origin: extracted
+    ref: doc-sefaa-casos-2022-12
+    pages: "CASO N° 1390 file, PDF pp. 1-7"
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: "Phone video sent with the report and examined frame by frame in the file (925 frames)."
+    refs:
+      - ref: doc-sefaa-casos-2022-12
+        pages: "CASO N° 1390 file, PDF pp. 1-7"
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2022-12
+      pages: "CASO N° 1390 file, PDF pp. 1-7"
+      verification: verified
