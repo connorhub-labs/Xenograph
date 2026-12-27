@@ -1,0 +1,124 @@
+id: sefaa-2020-12-16-cauquenes-c1356p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/10/CASO-N%C2%B01356-17122020.pdf
+source_ref:
+  document: doc-sefaa-casos-2023-08
+  pages: CASO N° 1356 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 1356 (4 PDF pages), listed in the post doc-sefaa-casos-2023-08; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: el 16 de diciembre 2020 a las 21:45; las 22:04 UTC del 16 de diciembre 2020
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2023-08
+    pages: CASO N° 1356 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+      - value: 2020-12-16T21:45
+        as_written: el 16 de diciembre 2020 a las 21:45
+        precision: minute
+        origin: source_text
+        ref: doc-sefaa-casos-2023-08
+        pages: CASO N° 1356 file, PDF pp. 1-4
+        verification: verified
+        note: The summary box, from the reporter; local time in Chile.
+      - value: 2020-12-16T22:04Z
+        as_written: las 22:04 UTC del 16 de diciembre 2020
+        precision: minute
+        origin: source_text
+        ref: doc-sefaa-casos-2023-08
+        pages: CASO N° 1356 file, PDF pp. 1-4
+        verification: verified
+        note: The office's forensic reading of the video metadata, printed in UTC.
+    note: Two times in one file; nothing is picked. The summary gives 21:45 (local time, as the reporter gave it); the office's
+      reading of the video metadata gives 22:04 UTC, and the file does not state the local equivalent.
+location:
+  as_written: Cauquenes, Maule
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2023-08
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 1356 file, PDF pp. 1-4; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2023-08
+    pages: CASO N° 1356 file, PDF pp. 1-4
+    verification: verified
+  kind:
+    - civilian
+summary: The reporter filmed for 13 seconds what they called an unidentified flying object, circular, white and red, about
+  100 m across and 30 km away, that twice appeared in the south-east, stayed still, then moved off suddenly at great speed
+  while showing orange and red lights, without any sound.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: 'Paper: case file CASO N° 1356, report received 2020-12-17, resolved 2023-08-09; class printed: Resuelto.'
+    origin: extracted
+    ref: doc-sefaa-casos-2023-08
+    pages: CASO N° 1356 file, PDF pp. 1-4
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: A 13-second phone video (411 frames) sent with the report and examined in the file.
+    refs:
+      - ref: doc-sefaa-casos-2023-08
+        pages: CASO N° 1356 file, PDF pp. 1-4
+        verification: verified
+features:
+  shape:
+    - term: round
+      origin: extracted
+      ref: doc-sefaa-casos-2023-08
+      pages: CASO N° 1356 file, PDF pp. 1-4
+      verification: verified
+  light:
+    - color: white
+      origin: extracted
+      ref: doc-sefaa-casos-2023-08
+      pages: CASO N° 1356 file, PDF pp. 1-4
+      verification: verified
+    - color: red
+      origin: extracted
+      ref: doc-sefaa-casos-2023-08
+      pages: CASO N° 1356 file, PDF pp. 1-4
+      verification: verified
+    - color: orange
+      origin: extracted
+      ref: doc-sefaa-casos-2023-08
+      pages: CASO N° 1356 file, PDF pp. 1-4
+      verification: verified
+  motion:
+    - term: stationary
+      origin: extracted
+      ref: doc-sefaa-casos-2023-08
+      pages: CASO N° 1356 file, PDF pp. 1-4
+      verification: verified
+    - term: rapid_departure
+      origin: extracted
+      ref: doc-sefaa-casos-2023-08
+      pages: CASO N° 1356 file, PDF pp. 1-4
+      verification: verified
+  sound:
+    - term: none_reported
+      origin: extracted
+      ref: doc-sefaa-casos-2023-08
+      pages: CASO N° 1356 file, PDF pp. 1-4
+      verification: verified
