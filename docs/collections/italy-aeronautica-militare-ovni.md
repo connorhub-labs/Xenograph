@@ -8,8 +8,8 @@ This is a collection (`col-italy-aeronautica-militare-ovni`): the case lists of 
 | Releases | 4 | 33 files in the publisher's counts |
 | Documents | 39 | 37 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 0 |  |
-| Analyses | 42 | 1 different authors |
-| Reports | 42 |  |
+| Analyses | 501 | 1 different authors |
+| Reports | 501 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 3 |  |
 | Timeline entries | 10 |  |
@@ -108,11 +108,48 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 None yet. The Italian events already in the archive are all older than the first case in these files (August 1972): `evt-magenta-1933`, `evt-mestre-venice-1936`, `evt-italy-1950-03-28` (stub), `evt-italy-1952-08-27`, `evt-florence-1954` and `evt-milan-italy-1957-06-12`. The archive file's case of 6 November 1990 (airline crews on the Ancona-Bolzano route, "oggetti sferici") falls the day after the evening of 5 November 1990 discussed in `evt-raf-tornado-1990-11-05`, whose open questions mention Italy; it has not been compared with that event.
 
-## 4. Reading method
+## 4. What the 501 reports show
 
-Batches of about 40 cases are read on the page images; the PDF text layer is used only to help spell names and numbers, and in the 2010-2013 lists it also holds hidden text of other cases, so the image always wins. One light report is made per case; a case printed in two files (the two versions of the 2008 and 2026 lists) makes one report citing both. Each report's ID carries the ISO date, a place slug, a file key and the PDF page (`italy-1972-08-16-cervia-a72-p002`), with a letter added for a second case on the same page. The remark under each case ("RISCONTRI") becomes an attributed analysis of the Air Force (`ana-italy-...`): kind `other` when it says the case was catalogued as an OVNI, `identification_hypothesis` when it names a likely cause. The tables name no private person. The source datasheet `italy` summarises the method.
+Every published case has one light report and one analysis holding the Air Force's own remark: 501 of each (208 cases of 1972-1990, 112 of 1991-2000, 181 of 2001 to May 2026). The reports record only what the card prints. They are not checked against any other paper, because the papers behind the cards are not published.
 
-A trial read 47 pages from two periods: the archive file's 1972-1977 cases (PDF pp. 1-27, 21 cases) and the whole 2001 and 2008 lists (21 cases), making 42 reports and 42 remark analyses. A second check of every case against the page images found no error in dates, places, numbers of witnesses or the numbers in the summaries, and four smaller faults (a misprinted word not copied as printed, a height called "not given" that the card calls "imprecisata", and two unclear Italian phrases given a definite meaning), all corrected.
+**Cases by year** (report dates, not the year of the list):
+
+| Years | Cases per year |
+|---|---|
+| 1972-1977 | 1972: 2; 1973: 11; 1974: 5; 1975: 1; 1976: none; 1977: 2 |
+| 1978-1983 | 1978: 69; 1979: 10; 1980: 32; 1981: 4; 1982: 2; 1983: 12 |
+| 1984-1990 | 1984: 14; 1985: 8; 1986: 9; 1987: 2; 1988: 9; 1989: 6; 1990: 10 |
+| 1991-2000 | 1991: 4; 1992: 9; 1993: 8; 1994: 12; 1995: 18; 1996: 12; 1997: 22; 1998: 11; 1999: 7; 2000: 9 |
+| 2001-2010 | 2001: 12; 2002: 6; 2003: 5; 2004: 2; 2005: 4; 2006: 3; 2007: 3; 2008: 9; 2009: 12; 2010: 27 |
+| 2011-2020 | 2011: 17; 2012: 10; 2013: 7; 2014: 8; 2015: 2; 2016: 4; 2017: none (the list says "NESSUNA SEGNALAZIONE" every month); 2018: 5; 2019: 6; 2020: 2 |
+| 2021-2026 | 2021: 11; 2022: 12; 2023: 3; 2024: 4; 2025: 4; 2026 (to May): 3 |
+
+**Evenings with several cards from different towns.** The Air Force prints one card per place, so one evening can fill several pages. Each card is its own report here; the archive does not say the cards belong together, and these notes do not say what caused any of them.
+
+- 14 September 1978: 9 cards, archive file 1972-1990, PDF pp. 39-47.
+- 9 to 15 December 1978: 28 cards, pp. 54-81 (11 December: pp. 58-62; 14 December: pp. 69-76; 15 December: pp. 77-81).
+- 11 November 1980: 6 cards, pp. 126-131.
+- 16 and 17 November 1980: 8 cards, pp. 132-139.
+- 6 June 1983: 5 cards, pp. 156-160.
+- Smaller groups: 21 April 1992 (4 cards, archive file 1991-2000, pp. 8-11) and, in 1997, the evening of 7 September (cards in pp. 85-86, with a find reported the next day on p. 87).
+
+**What the papers themselves say.** The remark under each case ("RISCONTRI") is the Air Force's own wording, kept as an attributed analysis. It falls into three groups:
+
+1. 472 remarks say, in slightly varying words, that the case was catalogued as an OVNI (for the archive cases "on the basis of the examination of the data in the archive"), or that data collected from the Air Force's offices could not tie the event to known flights, radiosonde launches or natural phenomena. Two of them add that other bodies were asked: the national astrophysics institute (Padua observatory, `ana-italy-2009-01-25-tenna-y2009-p003`) found no unusual phenomena at the time, and the national geophysics and volcanology institute (`ana-italy-2008-10-15-isole-eolie-y2008-p009`) found no seismic activity of interest.
+2. 10 remarks give an identification and do not class the case as an OVNI. By the Air Force's wording, the offices of the time reached these views: a very bright star (Otranto, 20 July 1973, p. 6, "with reasonable certainty"); a civil airliner preparing to land at Linate (Pavia, 10 July 1974, p. 19, "probability"); a large sounding balloon at about 2,500 m (Mortara, 13 September 1979, p. 107, "with reasonable certainty"); a "meteoric phenomenon" for two cards of 11 November 1980 (Pisa p. 130 and Grosseto p. 131, the remark adds that the true nature could not be established); a probable sounding balloon (Monte San Vicino, 16 November 1980, p. 137); the probable re-entry of space debris (Asciano, 20 December 1986, p. 196); a meteorite find handed to the national research council (Fermo, 25 September 1996, file 1991-2000 p. 69); five meteorite fragments, linked to the sighting of 7 September 1997 (Cinigiano, 8 September 1997, p. 87); and a radar track of a military plane on a training mission (Corio, 6 June 2018, 2018 list p. 7; this remark does not mention the OVNI class).
+3. 19 remarks name a possible cause or a coincident event and still class the case as an OVNI or say no link was established: a scheduled flight's radar track (Pomigliano d'Arco, 12 December 1992, p. 15); a reported firework rocket (Fiumicino, 6 January 1997, p. 71); a documented meteoritic fireball of unusual brightness (two cards of 7 September 1997, pp. 85-86); a shape like a Navy military plane in the photos sent (Palermo, 16 November 1997, p. 92); a military plane in the Grosseto control zone (Roccastrada, 11 February 1998, p. 95); the conjunction of Jupiter and Venus (Castelferro, 23 February 1999, p. 108); a "parhelion" judged probable from the photos (Terrasini, 2 March 2008, 2008 list p. 3); a possible meteorite fall (Conversano, 12 June 2009); Chinese lanterns reported by a witness to the Carabinieri (Cicciano, 19 March 2014); the re-entry of a Soyuz rocket stage, which open sources suggest and the Air Force says it could not confirm (Atrani, 25 March 2018); a radar track and two airliners that "do not suffice" to settle a link (Maleo, 25 January 2019, and Castellone, 25 November 2019); strong similarity with the "Starlink effect" (two cards of 6 May 2021); a radiosonde launched from San Pietro Capofiume (Pesaro, 2 February 2023); and possible Starlink satellites in formation (Mazzarino 15 February 2025, Borgo Piave 28 September 2025, Pino Torinese 15 October 2025).
+
+Witnesses on the cards are given only by group: private citizens, Air Force, Carabinieri, Navy or Army personnel, airline crews, radar controllers.
+
+**Not published, not read.** The forms, Carabinieri reports, radar and flight checks behind each case are not published. It is not known whether reports with a found cause were left out. The 19 pages of the 1972-1990 file and the 10 pages of the 1991-2000 file without a case are year title pages (images with no text layer); they were not read as cases. Not read: the 2002-2005 old-site HTML captures, the first version of the 2008 list and the June 2026 version. The private scan of 1980s Air Force papers was read as OCR text only. No press report, skeptic or other UFO-research study of the individual cards has been collected.
+
+**How the reading was checked.** After the reading, 15 cards from 13 reading batches (archive files 1972-1990 and 1991-2000 and the 2004, 2010, 2012, 2019 and 2024 lists) were compared with the page images on date, time, place, witnesses, every number and every quoted phrase: no error was found.
+
+## 5. Reading method
+
+Thirteen batches of about 40 cases each were read on the page images; the PDF text layer is used only to help spell names and numbers, and in the 2010-2013 lists it also holds hidden text of other cases, so the image always wins. One light report is made per case; a case printed in two files (the two versions of the 2008 and 2026 lists) makes one report citing both. Each report's ID carries the ISO date, a place slug, a file key and the PDF page (`italy-1972-08-16-cervia-a72-p002`), with a letter added for a second case on the same page. The remark under each case ("RISCONTRI") becomes an attributed analysis of the Air Force (`ana-italy-...`): kind `other` when it says the case was catalogued as an OVNI, `identification_hypothesis` when it names a likely cause. The tables name no private person. The source datasheet `italy` summarises the method.
+
+A trial read 47 pages from two periods: the archive file's 1972-1977 cases (PDF pp. 1-27, 21 cases) and the whole 2001 and 2008 lists (21 cases), making 42 reports and 42 remark analyses. A second check of every case against the page images found no error in dates, places, numbers of witnesses or the numbers in the summaries, and four smaller faults (a misprinted word not copied as printed, a height called "not given" that the card calls "imprecisata", and two unclear Italian phrases given a definite meaning), all corrected. The other twelve batches followed the same method and were sampled afterwards (section 4); no cases were found filed twice (a check of cards from the same place within a day of each other turned up six pairs, all with different times, heights or witnesses, so all stay separate).
 
 ## 5. Source mix
 
