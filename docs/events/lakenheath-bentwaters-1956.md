@@ -13,14 +13,14 @@ Full account: [narrative](lakenheath-bentwaters-1956-narrative.md).
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 17 | 7 verified, 5 secondary_only, 3 known_unlocated, 1 verified_ocr, 1 located |
+| Documents | 18 | 7 verified, 5 secondary_only, 3 known_unlocated, 2 verified_ocr, 1 located |
 | People | 13 | 10 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 12 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 7 | 7 open |
+| Conflicts | 8 | 8 open |
 | Open questions | 5 |  |
-| Timeline entries | 15 |  |
+| Timeline entries | 16 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

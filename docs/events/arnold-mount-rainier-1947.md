@@ -12,14 +12,14 @@ Reports say what was reported. The Air Force readings (known aircraft, mirage, n
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 11 | 1 Project Blue Book, 10 from other documents |
-| Documents | 67 | 45 verified, 12 verified_ocr, 8 located, 1 sought, 1 known_unlocated |
+| Documents | 68 | 45 verified, 13 verified_ocr, 8 located, 1 sought, 1 known_unlocated |
 | People | 32 | 24 named (public role or publicly tied to the case), 1 groups, 7 pseudonymous individuals |
 | Analyses | 20 | 19 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 19 | 16 open, 3 resolved_by_primary |
 | Open questions | 12 |  |
-| Timeline entries | 35 |  |
+| Timeline entries | 36 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

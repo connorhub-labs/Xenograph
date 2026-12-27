@@ -12,8 +12,8 @@ analyses, side by side.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 240 files in the publisher's counts |
-| Documents | 70 | 42 verified_ocr, 15 known_unlocated, 8 verified, 3 secondary_only, 2 located |
-| Events | 32 |  |
+| Documents | 1302 | 1275 verified_ocr, 13 known_unlocated, 9 verified, 3 secondary_only, 2 located |
+| Events | 67 |  |
 | Analyses | 3 | 3 different authors |
 | People | 4 |  |
 | Conflicts | 2 | 2 open |
@@ -41,7 +41,7 @@ private magazine). Academic: none found. The critical and academic sides are thi
 
 ## 2. The issues on IAPSOP
 
-The table lists every file on the IAPSOP index page as read on 26 December 2026, in the page's order, with the size the server reports. "Era" is the editor by year, approximate at the changes (section 4). Page counts were checked only for the four issues read case by case; a file much smaller than its neighbours is flagged.
+**All 240 files in this table have been read**, three issues at a time, and each article that reports a case or a sighting has its own record (section 7). The table lists every file on the IAPSOP index page as read on 26 December 2026, in the page's order, with the size the server reports. "Era" is the editor by year, approximate at the changes (section 4). Page counts were checked only for the four issues read case by case; a file much smaller than its neighbours is flagged.
 
 | # | Vol. | No. | Date (IAPSOP label) | Size MB | Era (approx.) | Notes |
 |---|---|---|---|---|---|---|
@@ -362,47 +362,48 @@ and officials acting in their role are named.
 
 Grouped by editor by this archive; the magazine had no releases in the archival sense. Count is the IAPSOP files of vol. 1 (1955). The year of the change of editor is approximate; mastheads not checked in this period.
 
-- **Records listed (files and documents about the release):** 0
+- **Records listed (files and documents about the release):** 14 (14 verified_ocr)
+- **Events with files in this release (3):** `evt-eclipse-flight-photographs-1954-06-30`, `evt-mantell-kentucky-1948-01-07`, `evt-spitsbergen-1947`
 
 ### E2-TRENCH: Under Brinsley le Poer Trench (1956-1959), 1956 (21 files in the publisher's count)
 
 IAPSOP files of vols. 2-5 (1956-1959). The masthead of vol. 4 no. 1 (January-February 1958) names le Poer Trench as editor. Girvan took over late in 1959 by Rogerson's account.
 
-- **Records listed (files and documents about the release):** 8 (6 verified_ocr, 1 located, 1 known_unlocated)
-- **Events with files in this release (3):** `evt-boianai-new-guinea-1959-06-26`, `evt-gravatai-air-base-1954-10-24`, `evt-rouen-france-1954-03`
+- **Records listed (files and documents about the release):** 65 (63 verified_ocr, 1 located, 1 known_unlocated)
+- **Events with files in this release (5):** `evt-boianai-new-guinea-1959-06-26`, `evt-campinas-brazil-1954-12-14`, `evt-eclipse-flight-photographs-1954-06-30`, `evt-gravatai-air-base-1954-10-24`, `evt-rouen-france-1954-03`
 
 ### E3-GIRVAN: Under Waveney Girvan (1959-1964), 1960 (27 files in the publisher's count)
 
 IAPSOP files of vols. 6-10 (1960-1964), including two files labelled vol. 8 no. 6. When Bowen's editorship began is in dispute (cf-fsr-bowen-start).
 
-- **Records listed (files and documents about the release):** 4 (2 verified_ocr, 1 secondary_only, 1 known_unlocated)
-- **Events with files in this release (4):** `evt-bauru-higgins-1947-07-23`, `evt-campinas-brazil-1954-12-14`, `evt-kearney-nebraska-1957-11-05`, `evt-kilimanjaro-1951-02-19`
+- **Records listed (files and documents about the release):** 92 (90 verified_ocr, 1 secondary_only, 1 known_unlocated)
+- **Events with files in this release (9):** `evt-bark-river-michigan-1961`, `evt-bauru-higgins-1947-07-23`, `evt-boianai-new-guinea-1959-06-26`, `evt-campinas-brazil-1954-12-14`, `evt-kearney-nebraska-1957-11-05`, `evt-kilimanjaro-1951-02-19`, `evt-la-madera-new-mexico-1964-04-26`, `evt-schmidt-oakland-trial-1961-10`, `evt-socorro-new-mexico-1964-04-24`
 
 ### E4-BOWEN: Under Charles Bowen (to 1982), 1965 (98 files in the publisher's count)
 
 IAPSOP files of vols. 11-27 (1965 to mid-1982), with the vol. 15 no. 3 special issue and the February 1972 Case Histories Supplement 9. The mastheads of vol. 14 no. 1 (1968), vol. 16 no. 5 (1970) and vol. 18 no. 3 (1972) name Charles Bowen as editor and Dan Lloyd as assistant editor.
 
-- **Records listed (files and documents about the release):** 49 (33 verified_ocr, 12 known_unlocated, 2 verified, 1 secondary_only, 1 located)
-- **Events with files in this release (25):** `evt-airship-wave-1896-1897`, `evt-bauru-higgins-1947-07-23`, `evt-boianai-new-guinea-1959-06-26`, `evt-botucatu-rubiao-junior-1968-07-01`, `evt-del-rio-texas-1950`, `evt-draguignan-1968-03`, `evt-draguignan-malmont-1973`, `evt-draguignan-n555-1966-07-18`, `evt-el-sauce-mendoza-1968`, `evt-france-wave-1954-autumn`, `evt-kingman-arizona-1953`, `evt-la-baleia-1967-09-14`, `evt-lakenheath-bentwaters-1956-08-13`, `evt-les-nourradons-1971`, `evt-lins-sioani-1968-1969`, `evt-mansfield-ohio-helicopter-1973-10-18`, `evt-new-mexico-1957-11-04`, `evt-presque-isle-erie-1966-07-31`, `evt-rb47-1957-07-17`, `evt-santa-ana-california-1965-08-03`, `evt-temple-oklahoma-1966-03-23`, `evt-tully-horseshoe-lagoon-nests-1968-1969`, `evt-tully-reed-nest-1966`, `evt-ussr-crescents-1967-09-04`, `evt-westall-victoria-1966`
+- **Records listed (files and documents about the release):** 699 (685 verified_ocr, 10 known_unlocated, 2 verified, 1 secondary_only, 1 located)
+- **Events with files in this release (36):** `evt-airship-wave-1896-1897`, `evt-aztec-new-mexico-1948`, `evt-bauru-higgins-1947-07-23`, `evt-boianai-new-guinea-1959-06-26`, `evt-botucatu-rubiao-junior-1968-07-01`, `evt-del-rio-texas-1950`, `evt-draguignan-1968-03`, `evt-draguignan-area-sightings-1972-1974`, `evt-draguignan-malmont-1973`, `evt-draguignan-n555-1966-07-18`, `evt-eclipse-flight-photographs-1954-06-30`, `evt-el-sauce-mendoza-1968`, `evt-exeter-new-hampshire-1965-09-03`, `evt-falcon-lake-manitoba-1967-05-20`, `evt-france-wave-1954-autumn`, `evt-kaikoura-new-zealand-1978-12`, `evt-kingman-arizona-1953`, `evt-la-baleia-1967-09-14`, `evt-lakenheath-bentwaters-1956-08-13`, `evt-les-nourradons-1971`, `evt-lins-sioani-1968-1969`, `evt-mansfield-ohio-helicopter-1973-10-18`, `evt-new-mexico-1957-11-04`, `evt-odessa-delaware-1967-02-09`, `evt-petrozavodsk-1977-09-20` and 11 more
 
 ### E5-CREIGHTON: Under Gordon Creighton (1982-2003), 1982 (87 files in the publisher's count)
 
 IAPSOP files of vols. 28-48 (August 1982 to Winter 2003). Quarterly from vol. 33 (1988). Mastheads not checked.
 
-- **Records listed (files and documents about the release):** 2 (1 secondary_only, 1 verified)
-- **Events with files in this release (2):** `evt-magenta-1933`, `evt-mestre-venice-1936`
+- **Records listed (files and documents about the release):** 406 (403 verified_ocr, 2 verified, 1 secondary_only)
+- **Events with files in this release (23):** `evt-ariel-school-1994`, `evt-arnold-mount-rainier-1947-06`, `evt-bariloche-argentina-1995-07-31`, `evt-belgian-wave-1989-1990`, `evt-colares-1977`, `evt-crab-island-1977-04`, `evt-eclipse-flight-photographs-1954-06-30`, `evt-france-reentry-1990-11-05`, `evt-hudson-valley-1982-1986`, `evt-kapustin-yar-1989-07-28`, `evt-kecksburg-pennsylvania-1965-12-09`, `evt-lightning-f6-crash-1970-09-08`, `evt-magenta-1933`, `evt-mantell-kentucky-1948-01-07`, `evt-mestre-venice-1936`, `evt-pereslavl-zalessky-1990-03-21`, `evt-petrozavodsk-1977-09-20`, `evt-raf-tornado-1990-11-05`, `evt-roswell-1947`, `evt-sweden-ghost-rockets-1946`, `evt-valentich-bass-strait-1978-10-21`, `evt-vandenberg-big-sur-1964`, `evt-willow-grove-victoria-1963-02-15`
 
 ### E6-LATER: After Creighton (2004-2006 on IAPSOP), 2004 (2 files in the publisher's count)
 
 Vol. 49 no. 1 (Spring 2004) and vol. 51 no. 3 (Autumn 2006) only. UFO-Sverige names Edwin Joyce as a later editor; Rogerson's readers name Harry Challenger as the last editor. Neither checked on a masthead.
 
-- **Records listed (files and documents about the release):** 0
+- **Records listed (files and documents about the release):** 19 (19 verified_ocr)
 
 ### Further releases
 
 Status: unknown (checked 2026-12-26). The IAPSOP run ends with vol. 51 no. 3 (Autumn 2006). UFO-Sverige calls the magazine still published, and comments under Rogerson's 2017 review mention a small revival in 2015-2017; no later issues were found online.
 
-- **How a new release is caught:** Check the IAPSOP index page when a batch of issues is read; new files there would be added to the issue table.
+- **How a new release is caught:** Check the IAPSOP index page for new files; all 240 present on 26 December 2026 have been read.
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:releases -->
@@ -467,4 +468,16 @@ would add (each would need sources beyond the magazine):
 - Mastheads: when each editor's name first and last appears (`oq-fsr-editors-mastheads`).
 - Missing numbers and the supplements and special issues not on IAPSOP (`oq-fsr-missing-issues`).
 - Four doubtful IAPSOP labels (`oq-fsr-doubtful-labels`).
-- The 236 issues not yet read case by case, including the late-1971 and 1972 issues that should carry the Delphos case.
+- The 236 issues not read case by case in the trial were later read article by article for records (section 7); the case-by-case index, with an exact or possible match of every case to the archive's events, exists only for the four trial issues.
+
+## 7. What the articles are
+
+**How many.** The magazine's pages are summarised in 1,295 article records (`doc-fsr-...`, plus a few older records filed under the writer's name). By the date printed on the issue: about 79 from the 1950s, 297 from the 1960s, 412 from the 1970s, 234 from the 1980s, 196 from the 1990s and 77 from 2000 on. The counts follow the number of issues read and the number of articles each carried; they say nothing about how many cases were reported.
+
+**What kinds of article.** The counts below come from the wording of the summaries, so they overlap and are approximate. About 650 summaries describe an investigation, interview or inquiry by the writer or a named investigator; about 400 are translations (French, Spanish, Portuguese, Italian, Russian and others); about 360 retell newspaper or wire stories; about 210 are readers' letters; about 100 are short "World Round-up" items. Many articles belong to more than one group: a translated investigation, for instance. Essays and theory with no dated case are mostly not recorded.
+
+**A private magazine.** Flying Saucer Review was published by a private company, not by any government body or learned society. Every article is the account or opinion of its writer, passed by the editors. When a record says an article reports a sighting, it says what the writer reported; it does not say what was seen. Where the archive already holds the case from other sources, the article is listed among that event's sources, and the two are not merged.
+
+**What is missing.** The 240 files are not the whole magazine. The numbers not on IAPSOP are listed in section 2 (among them all of vol. 50 and most of vols. 49 and 51); most Case Histories supplements and special issues are not there, and the issues after 2006 are not there. Two files, both labelled vol. 8 no. 6 (November/December 1962 and December 1962), carry the same articles under different page numbers; both were read, so four letters and articles have two records each (see `oq-fsr-doubtful-labels`). The three Stringfield "Retrievals of the Third Kind" records (`doc-stringfield-1979-fsr-retrievals-pt1`, `doc-stringfield-1979-fsr-retrievals-third-kind-pt1` and the part 2 record) were made from copies at the Internet Archive and are kept as they are; they probably overlap, and none has been merged with another. Page numbers are printed numbers where the scan shows them and are worked out from the contents list where the page edges were cropped.
+
+**Checks.** Twenty article records from twenty different issues (1956 to 2006) were compared again with the scans for title, author, printed pages, date and the numbers in the summary. One of the twenty had a wrong value (a count of drawings) and was corrected; a second record of the same letter gave its writer wrongly and was corrected too.

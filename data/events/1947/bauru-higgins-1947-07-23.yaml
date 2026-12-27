@@ -25,6 +25,7 @@ members:
     - doc-press-1954-11-13-o-cruzeiro-martins-higgins
     - doc-book-martins-chaves-do-misterio
     - doc-fsr-1961-11-fontes-higgins
+    - doc-fsr-1961-11-unsigned-spacemen-threw-stones
     - doc-lorenzen-1966-higgins
     - doc-web-vigilia-2004-o-fantastico-caso-higgins
     - doc-suenaga-2007-contatados
@@ -44,9 +45,12 @@ members:
     - ana-creighton-higgins-comparison
 timeline:
   - when: 23 Jul 1947
-    what: Date given by Rimes for the reported encounter; no other source read confirms it.
+    what: Date given by Rimes (1969) and in the 1961 Flying Saucer Review printing of the APRO Bulletin text for the reported
+      encounter; neither cites a source.
     sources:
       - ref: doc-fsr-1969-01-rimes-another-hospital-visited
+        strength: verified_ocr_or_transcription
+      - ref: doc-fsr-1961-11-unsigned-spacemen-threw-stones
         strength: verified_ocr_or_transcription
     start: '1947-07-23'
     records:
@@ -87,6 +91,20 @@ timeline:
       - ref: doc-fsr-1961-11-fontes-higgins
         strength: secondary_only
     start: '1961'
+  - when: Nov-Dec 1961
+    start: 1961-11
+    what: 'Flying Saucer Review (vol. 7 no. 6, pp. 30-31) prints "The Spacemen Threw Stones", taken from the APRO Bulletin of
+      May 1961, with an editors'' note that they cannot say whether the account is true. It gives the date as 23 July 1947
+      and the place as west of the Goio-Bang Colony, north-east of Pitanga; says the account was first printed on 8 August
+      1947 in Diário da Tarde and Correio do Noroeste (Bauru) and reviewed with a sketch in O Cruzeiro in 1954; and gives
+      the object as about 150 ft wide, not counting edges about 3 ft wide, and about 15 ft high. It retells the account
+      without new facts. The closing comment on "Saturn-shape" objects is the commentator''s. No translator is named in this
+      printing.'
+    records:
+      - rpt-1947-higgins-landed-object-three-beings
+    sources:
+      - ref: doc-fsr-1961-11-unsigned-spacemen-threw-stones
+        strength: verified_ocr_or_transcription
   - when: '1966'
     what: Lorenzen treats the account (pp. 156-157).
     sources:
@@ -130,6 +148,9 @@ conflicts:
         refs:
           - doc-web-ptwikipedia-caso-higgins
           - doc-web-blomqvist-2017-jose-higgins
+      - value: West of the Goio-Bang Colony, north-east of Pitanga (APRO Bulletin text, Flying Saucer Review, Nov-Dec 1961)
+        refs:
+          - doc-fsr-1961-11-unsigned-spacemen-threw-stones
       - value: Bauru, São Paulo
         refs:
           - doc-fsr-1969-01-rimes-another-hospital-visited
@@ -144,6 +165,9 @@ conflicts:
       - value: 5 Aug 1947, p. 6
         refs:
           - doc-press-1947-08-05-diario-da-tarde-higgins
+      - value: 8 Aug 1947, in Diário da Tarde and Correio do Noroeste (editors' introduction, Flying Saucer Review, Nov-Dec 1961)
+        refs:
+          - doc-fsr-1961-11-unsigned-spacemen-threw-stones
       - value: 8 Aug 1947
         refs:
           - doc-web-blomqvist-2017-jose-higgins
@@ -158,16 +182,20 @@ conflicts:
       - value: about 30 m
         refs:
           - doc-web-ptwikipedia-caso-higgins
+      - value: about 150 ft wide (about 46 m), not counting edges about 3 ft wide; about 15 ft high (Flying Saucer Review, 1961)
+        refs:
+          - doc-fsr-1961-11-unsigned-spacemen-threw-stones
       - value: 45 m
         refs:
           - doc-web-vigilia-2004-o-fantastico-caso-higgins
     next_step: '"Lean: none. Next: read the 1947 letter for the figure."'
 open_questions:
   - id: oq-higgins-date
-    question: Where does 23 July 1947 come from? Only Rimes (1969) gives it among the sources read; it may be the date of
-      the encounter or only his date.
+    question: Where does 23 July 1947 come from? Only Rimes (1969) and the 1961 Flying Saucer Review printing of the APRO Bulletin
+      text give it among the sources read; neither cites a source.
     records:
       - doc-fsr-1969-01-rimes-another-hospital-visited
+      - doc-fsr-1961-11-unsigned-spacemen-threw-stones
   - id: oq-higgins-bauru
     question: Does Rimes's "Bauru" reflect a source that placed the account there (one secondary source suggests the Correio
       do Noroeste), or a mix-up with Pitanga? He cites nothing.
@@ -190,9 +218,11 @@ claims_ledger:
       - doc-web-blomqvist-2017-jose-higgins
       - doc-web-vigilia-2004-o-fantastico-caso-higgins
   - claim: The encounter took place on 23 July 1947.
-    status_as_written: Rimes (Flying Saucer Review, Jan 1969, p. 4) says "reportedly"; no other source read gives the date.
+    status_as_written: Rimes (Flying Saucer Review, Jan 1969, p. 4) says "reportedly"; the 1961 printing from the APRO Bulletin
+      (Flying Saucer Review, Nov-Dec 1961, p. 30) also gives 23 July 1947, without a source; no other source read gives the date.
     refs:
       - doc-fsr-1969-01-rimes-another-hospital-visited
+      - doc-fsr-1961-11-unsigned-spacemen-threw-stones
 narrative_drift:
   - topic: Place
     earliest: 'Letter headline: "northwest of Pitanga" (Diário da Tarde, 1947, per Wikipedia pt)'

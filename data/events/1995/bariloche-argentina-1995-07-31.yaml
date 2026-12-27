@@ -67,6 +67,7 @@ members:
     - doc-faa-2018-informe-final-bariloche
     - doc-mindef-2020-09-bariloche-release
     - doc-kitei-2010-phoenix-lights-revised
+    - doc-fsr-1995-09-guma-argentine-jet-near-miss
   people:
     - person:jorge-polanco
     - person:jorge-allende
@@ -144,6 +145,19 @@ timeline:
     sources:
       - ref: doc-francesoir-1995-08-03-bariloche
         strength: verified_ocr_or_transcription
+  - when: Autumn 1995
+    start: 1995-09
+    what: 'Flying Saucer Review prints Jane Guma''s translation (August 1995) of La Nación of 2 August 1995: a reporter on
+      board, the airport chief''s statement that an object was seen from the tower and that all radio support was cut at
+      about 5,500 ft, and the captain''s report of an inverted-saucer shape as large as a Boeing 727 that stopped about 100 m
+      away, kept pace with the plane and went off behind a mountain, with the tower''s instruments disturbed. It adds two
+      Agence France-Presse texts (a short one in a British daily of 3 August and a longer one datelined 1 August, which has the
+      jet approaching at around midnight) and the editor''s comment. The times, the flight number (734) and the wire text differ
+      from the event''s other sources; all are statements of the reporters, the captain and the airport chief as relayed.'
+    sources:
+      - ref: doc-fsr-1995-09-guma-argentine-jet-near-miss
+        text: 'Flying Saucer Review vol. 40 no. 3, printed pp. 20-22'
+        strength: verified_ocr_or_transcription
   - when: Sep 5 1995
     start: '1995-09-05'
     what: The Air Force writes that no conventional plane was involved and that optical causes are not excluded.
@@ -202,6 +216,27 @@ conflicts:
       - value: 23:47 UTC, which is 20:47 local (controller's written statement as transcribed)
         refs:
           - doc-ferguson-2011-bariloche-parte8
+      - value: 8.10 p.m., the estimated landing time and the time of the sudden manoeuvre; a 10-minute blackout; descent
+          authorised a few minutes before 8.30 p.m.; landing at 9.10 p.m. (La Nación of 2 August 1995, translated in FSR
+          September 1995, printed pp. 20-21)
+        refs:
+          - doc-fsr-1995-09-guma-argentine-jet-near-miss
+      - value: around midnight (AFP wire text of 1 August 1995, as printed in the same FSR issue, printed p. 22)
+        refs:
+          - doc-fsr-1995-09-guma-argentine-jet-near-miss
+  - id: cf-bariloche-flight-number
+    record: rpt-1995-07-31-ar674-cockpit
+    field: flight number
+    description: The airline's flight number.
+    status: open
+    candidates:
+      - value: 674 (the number in the cockpit report's identifier)
+        refs:
+          - rpt-1995-07-31-ar674-cockpit
+      - value: Flight No. 734 (La Nación's reporter on board, translated in FSR September 1995, printed p. 20)
+        refs:
+          - doc-fsr-1995-09-guma-argentine-jet-near-miss
+    next_step: Check the schedule or the airline's report for the flight number.
   - id: cf-bariloche-blackout-cause
     record: evt-bariloche-argentina-1995-07-31
     field: cause of the city power cut
@@ -245,6 +280,11 @@ conflicts:
       - value: A light; no outline or form made out (operations chief)
         refs:
           - doc-ferguson-2011-bariloche-parte8
+      - value: A shape like an inverted saucer as large as a Boeing 727, with blinding illumination, seen from the cockpit,
+          the tower and a Gendarmerie plane; the airport chief spoke of a mass of light seen from the tower (the captain
+          and the airport chief, La Nación of 2 August 1995, translated in FSR September 1995, printed pp. 20-21)
+        refs:
+          - doc-fsr-1995-09-guma-argentine-jet-near-miss
       - value: A large round light and smaller lights (passenger)
         refs:
           - doc-c5n-2024-bariloche-29-anos

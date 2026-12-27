@@ -8,14 +8,14 @@ Reports say what was reported. The fireball, aircraft and tanker interpretations
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 47 | 30 verified, 9 known_unlocated, 5 verified_ocr, 2 sought, 1 located |
+| Documents | 48 | 30 verified, 8 known_unlocated, 7 verified_ocr, 2 sought, 1 located |
 | People | 14 | 11 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 8 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 13 | 13 open |
+| Conflicts | 15 | 15 open |
 | Open questions | 10 |  |
-| Timeline entries | 30 |  |
+| Timeline entries | 32 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

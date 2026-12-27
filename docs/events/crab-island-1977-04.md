@@ -12,14 +12,14 @@ Four men who had gone to an uninhabited island in São Marcos Bay, near São Lu�
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 9 | 4 verified, 2 secondary_only, 2 known_unlocated, 1 verified_ocr |
+| Documents | 10 | 4 verified, 2 verified_ocr, 2 secondary_only, 2 known_unlocated |
 | People | 7 | 5 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 6 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

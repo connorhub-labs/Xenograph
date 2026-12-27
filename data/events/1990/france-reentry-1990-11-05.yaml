@@ -60,6 +60,7 @@ members:
     - doc-satobs-oberg-1990-11-05-french-wave
     - doc-openpr-2015-11-05-cenap-reentry
     - doc-ufos-scientificresearch-2017-12-08-tornado-1990
+    - doc-fsr-1991-06-whitehead-special-report-pilots-report-ufos
   people:
     - group:france-1990-11-05-ground-observers
     - group:france-1990-11-05-aircrews
@@ -141,6 +142,21 @@ timeline:
     sources:
       - ref: doc-lemonde-1990-11-14-les-debris-d-un-mystere
         strength: verified_ocr_or_transcription
+  - when: Jun 1991 (reporting an account of 5 Nov 1990)
+    start: 1991-06
+    what: 'Flying Saucer Review prints Paul Whitehead''s special report (dated May 1991) of a British Airways captain''s
+      account, passed on through an unnamed airline pilot at the request of the Surrey Investigation Group on Aerial
+      Phenomena. The captain, flying over the Alps at 31,000 ft toward London at about 6.15 p.m. local time, is quoted as seeing,
+      ahead, to the right and higher, a leading light brighter and almost disc-like followed by three in a V, moving right
+      to left; he heard a Lufthansa crew query "traffic ahead" and another crew report lights from France, which led him to
+      judge the lights were far off. He is quoted as saying it did not look like a re-entry he had seen before. Whitehead notes
+      that the press at the time put the lights down to satellite debris.'
+    records:
+      - rpt-1990-11-05-france-aircrews
+    sources:
+      - ref: doc-fsr-1991-06-whitehead-special-report-pilots-report-ufos
+        text: 'Flying Saucer Review vol. 36 no. 2, printed p. 10'
+        strength: secondary_only
   - when: 22 Mar 2007
     start: '2007-03-22'
     what: AFP reports that about 800 statements were grouped into one case file.
@@ -186,6 +202,21 @@ conflicts:
       - value: about 20 pilots
         refs:
           - doc-lemonde-1990-11-14-les-debris-d-un-mystere
+  - id: cf-fr90-aircrew-time
+    record: rpt-1990-11-05-france-aircrews
+    field: observed.start
+    description: When the airline crews saw the lights.
+    status: open
+    candidates:
+      - value: about 19:00 local, the time of the first reports (SEPRA note)
+        refs:
+          - doc-sepra-un-cas-remarquable-1990
+      - value: about 6.15 p.m. local time, the zone not stated, over the Alps (a British Airways captain, via Whitehead,
+          FSR June 1991, printed p. 10)
+        refs:
+          - doc-fsr-1991-06-whitehead-special-report-pilots-report-ufos
+    next_step: Establish which clock the captain meant (UK time would be 18:15 UT, Central European time 17:15 UT) and
+      compare with the re-entry time of about 18:00 UT.
   - id: cf-fr90-launch-date
     record: evt-france-reentry-1990-11-05
     field: launch date

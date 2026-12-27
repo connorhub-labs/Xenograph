@@ -23,6 +23,7 @@ members:
     - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
     - doc-noufors-draguignan-1971-nourradons
     - doc-fsr-1971-04-supplement-14-chasseigne-moll-draguignan
+    - doc-fsr-1973-v19n3-dufour-nourradons
     - doc-garreau-soucoupes-volantes-20-ans-d-enquetes
   people:
     - witness:draguignan-1968-03-youth
@@ -76,6 +77,17 @@ timeline:
     sources:
       - ref: doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
         strength: verified_primary
+  - when: May-Jun 1973
+    start: 1973-05
+    what: 'In Flying Saucer Review (vol. 19 no. 3, p. 5), a translator''s note by Gordon Creighton to Dufour''s Les Nourradons
+      article says the witness of a November 1965 sighting near Draguignan is the same person as the witness in this case
+      (Case No. 4 of Chasseigne and Moll''s Supplement 14, given there as April 1973). The identity is the translator''s statement;
+      the magazine does not say how it was established.'
+    records:
+      - rpt-1968-03-draguignan-glow-cigar-lens
+    sources:
+      - ref: doc-fsr-1973-v19n3-dufour-nourradons
+        strength: verified_ocr_or_transcription
 conflicts:
   - id: cf-draguignan-1968-witness-identity
     record: rpt-1968-03-draguignan-glow-cigar-lens
@@ -89,6 +101,24 @@ conflicts:
       - value: The 1971 item gives the Nourradons witnesses as 23 and 25; a 16-year-old in 1968 would be about 19 in 1971.
         refs:
           - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: 'The translator''s note in Flying Saucer Review (vol. 19 no. 3, May-June 1973, p. 5) ties the 1968 case, Case No.
+          4 in Chasseigne and Moll''s Supplement 14, to the witness of a November 1965 sighting near Draguignan, a 17-year-old
+          student in the Le Provençal item that Dufour quotes, and not to a Nourradons musician.'
+        refs:
+          - doc-fsr-1973-v19n3-dufour-nourradons
+  - id: cf-draguignan-1968-supplement-date
+    record: doc-fsr-1971-04-supplement-14-chasseigne-moll-draguignan
+    field: date
+    description: The date of Flying Saucer Review Case Histories Supplement 14.
+    status: open
+    candidates:
+      - value: April 1971 (as the archive's record of the supplement is dated)
+        refs:
+          - doc-fsr-1971-04-supplement-14-chasseigne-moll-draguignan
+      - value: April 1973 (as the translator's note in Flying Saucer Review, May-June 1973, cites it)
+        refs:
+          - doc-fsr-1973-v19n3-dufour-nourradons
+    next_step: 'Lean: none; nothing is picked. Next: the supplement itself.'
 open_questions:
   - id: oq-draguignan-1968-day
     question: On which night in mid-March 1968 did it happen? The item gives no day.

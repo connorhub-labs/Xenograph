@@ -15,14 +15,14 @@ Between January 1972 and March 1974 people within about 12 km of Trans-en-Proven
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 10 | 5 verified, 4 verified_ocr, 1 known_unlocated |
+| Documents | 11 | 5 verified_ocr, 5 verified, 1 known_unlocated |
 | People | 11 | 4 named (public role or publicly tied to the case), 5 groups, 2 pseudonymous individuals |
 | Analyses | 7 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 4 | astronomy 4 |
 | Conflicts | 3 | 3 open |
 | Open questions | 7 |  |
-| Timeline entries | 22 |  |
+| Timeline entries | 23 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

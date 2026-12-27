@@ -14,7 +14,7 @@ start, an influential middle period under Bowen, and a slide toward speculation 
 Those are attributed judgements about the magazine (`ana-eop-fsr-editorial-phases`,
 `ana-rogerson-2017-fsr-golden-age-and-decline`, `ana-ufosverige-fsr-more-speculative`), not findings about any case it
 printed. IAPSOP, an online archive of spiritualist and occult periodicals, publishes 240 scanned issues from 1955 to 2006
-(`doc-iapsop-flying-saucer-review-index`).
+(`doc-iapsop-flying-saucer-review-index`). All 240 files have been read, and 1,295 articles have records of their own: about 79 from the 1950s, 297 from the 1960s, 412 from the 1970s, 234 from the 1980s, 196 from the 1990s and 77 from 2000 on. Roughly half the summaries describe an investigation or interview by the writer, about a third are translations, and a quarter retell press stories. The numbers missing from the IAPSOP run stay listed as missing.
 
 ## 1. What it was
 
@@ -82,10 +82,12 @@ issue table. The files are scans with a text layer made by OCR. In the 1970 and 
 cropped and no page numbers survive; the printed page numbers given in this archive's records for those issues are
 worked out from the contents list.
 
+**Read in full.** Every file in the run was read, including the two files both labelled vol. 8 no. 6, which carry the same articles under different page numbers and so have two records each for four items. What the articles report is each writer's account; where the archive holds the same case from other sources, the article is a source of that event and nothing is merged. The articles reached the archive in batches of three issues; twenty records from twenty issues were checked again against the scans and one needed a correction.
+
 ## 5. Still open
 
 - When each editor's name first and last appears on the masthead (`oq-fsr-editors-mastheads`).
 - Whether the missing numbers exist, and which Case Histories supplements and special issues were published
   (`oq-fsr-missing-issues`).
-- Whether four doubtful IAPSOP labels are right (`oq-fsr-doubtful-labels`).
+- Whether four doubtful IAPSOP labels are right, and whether the two vol. 8 no. 6 files are one issue scanned twice (`oq-fsr-doubtful-labels`).
 - What Jerome Clark's encyclopedia entry and John Rimmer's 1984 critique say in their own words.

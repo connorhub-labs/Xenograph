@@ -8,14 +8,14 @@ Reports say what was reported. The Venus, balloon and Skyhook explanations, the 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 17 | 0 Project Blue Book, 17 from other documents |
-| Documents | 47 | 25 verified, 11 verified_ocr, 8 known_unlocated, 3 sought |
+| Documents | 49 | 25 verified, 13 verified_ocr, 8 known_unlocated, 3 sought |
 | People | 57 | 43 named (public role or publicly tied to the case), 10 groups, 4 pseudonymous individuals |
 | Analyses | 24 | 23 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 18 | 17 open, 1 resolved_by_primary |
+| Conflicts | 19 | 18 open, 1 resolved_by_primary |
 | Open questions | 10 |  |
-| Timeline entries | 40 |  |
+| Timeline entries | 42 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

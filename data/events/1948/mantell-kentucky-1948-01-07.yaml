@@ -78,6 +78,8 @@ members:
     - rpt-1948-01-07-wingmen-clements-hammond
     - rpt-1948-01-08-godman-west
   documents:
+    - doc-fsr-1955-11-leslie-captain-mantell-no-further-doubts
+    - doc-fsr-1984-06-crain-mantell-oberg-and-balloons
     - doc-bb-1948-01-07-godman-incident-33
     - doc-amc-1948-01-07-report-of-unusual-incident
     - doc-bb-1948-01-09-blackwell-statement
@@ -604,6 +606,19 @@ timeline:
     sources:
       - ref: doc-limanews-1952-08-21-saucer-pursuit-report
         strength: verified_primary
+  - when: Nov-Dec 1955
+    start: 1955-11
+    what: 'Desmond Leslie (Flying Saucer Review vol. 1 no. 5, pp. 7 and 30) reports a talk, at the end of September 1955 on
+      a trip to the United States, with an engineer he does not name, who says he was at Godman Field on 7 January 1948.
+      As Leslie relays it, the engineer says the object was 250-350 ft across, that Mantell''s radio report, in a part cut from
+      the official version, mentioned a ring of portholes round the rim, and that the wreckage lay over about six square
+      miles. Leslie says he saw the man''s income-tax papers for the year; the account is second-hand and not otherwise
+      documented, and the conclusions drawn from it are Leslie''s.'
+    records:
+      - rpt-1948-01-07-mantell-radio-reports
+    sources:
+      - ref: doc-fsr-1955-11-leslie-captain-mantell-no-further-doubts
+        strength: verified_ocr_or_transcription
   - when: '1956'
     start: '1956'
     what: 'Ruppelt''s book: it could have been a Skyhook launched from Clinton County.'
@@ -620,6 +635,16 @@ timeline:
     sources:
       - ref: doc-bb-1948-01-07-godman-incident-33
         strength: verified_primary
+  - when: Jun 1984
+    start: 1984-06
+    what: 'Flying Saucer Review (vol. 29 no. 5, pp. 27-28) prints an excerpt from T. Scott Crain Jr. (Search, Summer 1983)
+      disputing a balloon explanation, quoting a NASA scientist''s December 1982 letter that his documentation was an anonymous
+      note on the case file plus circumstantial evidence, and citing Leslie''s 1955 engineer. An editor''s footnote by Gordon
+      Creighton quotes a letter from Leslie of 23 March 1984 saying he met the engineer in 1955 or 1956 on a liner and that
+      the man said he had heard the Mantell-tower dialogue, in the tower or from a recording.'
+    sources:
+      - ref: doc-fsr-1984-06-crain-mantell-oberg-and-balloons
+        strength: verified_ocr_or_transcription
   - when: March-June 1994
     start: 1994-06
     what: 'Just Cause (Greenwood and Todd): a General Mills Skyhook from Camp Ripley, Minnesota, launched 6 January 1948.'
@@ -651,6 +676,21 @@ timeline:
       - ref: doc-ridge-2010-mantell-anatomy
         strength: verified_ocr_or_transcription
 conflicts:
+  - id: cf-mantell-leslie-engineer
+    record: rpt-1948-01-07-mantell-radio-reports
+    field: details
+    description: How and when Leslie's unnamed engineer came to know Mantell's radio talk, as Leslie told it in 1955 and 1984.
+    status: open
+    candidates:
+      - value: Met in mid-Atlantic at the end of September 1955; heard the report "direct from friends in the radio section"
+          (Leslie, 1955)
+        refs:
+          - doc-fsr-1955-11-leslie-captain-mantell-no-further-doubts
+      - value: Met around 1955-56 on a liner; claimed to have heard the dialogue either in the tower or from a recording
+          (Leslie's letter of 23 March 1984, in an editor's footnote)
+        refs:
+          - doc-fsr-1984-06-crain-mantell-oberg-and-balloons
+    next_step: 'Lean: none; nothing is picked, and the engineer is not named in the 1955 article. Next: Leslie''s papers.'
   - id: cf-mantell-first-report-time
     record: rpt-1948-01-07-kentucky-police-reports
     field: observed.start
