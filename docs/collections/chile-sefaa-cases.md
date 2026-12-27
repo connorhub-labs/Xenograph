@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 95 verified, 15 located, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 101 verified, 9 located, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -596,19 +596,19 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 20 case files, 119 pages; case N° 794-2167; report dates 2018-2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2025-11: Casos Noviembre 2025, 2025-12-03 (13 files in the publisher's count)
 
 13 case files, 65 pages; case N° 2168-2181; report dates 2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2025-12: Casos Diciembre 2025, 2026-01-08 (11 files in the publisher's count)
 
 11 case files, 88 pages; case N° 2133-2191; report dates 2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2026-01: Casos Enero 2026, 2026-02-05 (18 files in the publisher's count)
 
@@ -620,13 +620,13 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 13 case files, 60 pages; case N° 923-2214; report dates 2019-2026.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2026-03: Casos Marzo 2026, 2026-04-02 (9 files in the publisher's count)
 
 9 case files, 48 pages; case N° 2207-2224; report dates 2026.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2026-04: Casos Abril 2026, 2026-05-07 (10 files in the publisher's count)
 
