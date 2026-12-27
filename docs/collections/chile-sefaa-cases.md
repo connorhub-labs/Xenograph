@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 100 located, 10 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 97 located, 13 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -230,13 +230,13 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 21 case files, 80 pages; case N° 1186-1340; report dates 2020.
 
-- **Records listed (files and documents about the release):** 1 (1 verified)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
 ### M2020-12: Casos Diciembre 2020, 2021-11-22 (17 files in the publisher's count)
 
 17 case files, 74 pages; case N° 1259-1368; report dates 2020.
 
-- **Records listed (files and documents about the release):** 1 (1 verified)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
 ### M2021-01: Casos Enero 2021, 2021-11-22 (26 files in the publisher's count)
 
@@ -290,13 +290,13 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 27 case files, 78 pages; case N° 1409-1676; report dates 2021.
 
-- **Records listed (files and documents about the release):** 1 (1 verified)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
 ### M2021-10: Casos Octubre 2021, 2022-01-03 (14 files in the publisher's count)
 
 14 case files, 54 pages; case N° 1058-1687; report dates not read.
 
-- **Records listed (files and documents about the release):** 1 (1 verified)
+- **Records listed (files and documents about the release):** 1 (1 located)
 
 ### M2021-11: Casos Noviembre 2021, 2022-01-03 (14 files in the publisher's count)
 
@@ -500,31 +500,31 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 8 case files, 33 pages; case N° 1432-2000; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-07: Casos Julio 2024, 2024-08-16 (7 files in the publisher's count)
 
 7 case files, 26 pages; case N° 1580-2005; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-08: Casos Agosto 2024, 2024-10-04 (6 files in the publisher's count)
 
 6 case files, 24 pages; case N° 1650-2008; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-09: Casos Septiembre 2024, 2024-10-04 (10 files in the publisher's count)
 
 10 case files, 33 pages; case N° 1545-2012; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-10: Casos Octubre 2024, 2025-01-07 (8 files in the publisher's count)
 
 8 case files, 35 pages; case N° 1459-2016; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-11: Casos Noviembre 2024, 2025-01-07 (7 files in the publisher's count)
 

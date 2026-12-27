@@ -1,0 +1,89 @@
+id: sefaa-2024-07-29-maipu-c2006p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2024/10/CASO-N%C2%B0-2006-30072024.pdf
+source_ref:
+  document: doc-sefaa-casos-2024-08
+  pages: "CASO N° 2006 file, PDF pp. 1-6"
+  note: "Light record: case file CASO N° 2006 (6 PDF pages), listed in the post doc-sefaa-casos-2024-08; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "a las “10:15” horas del 29 de julio de 2024"
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2024-08
+    pages: "CASO N° 2006 file, PDF pp. 1-6"
+    verification: verified
+    candidates:
+      - value: 2024-07-29T10:15
+        as_written: "“10:15” horas"
+        origin: source_text
+        ref: doc-sefaa-casos-2024-08
+        pages: "CASO N° 2006 file, PDF pp. 1-6"
+        verification: verified
+        note: "Time in the summary as entered by the reporter."
+      - value: 2024-07-29T10:17
+        as_written: "entre las 10:17 y 10:25 (HL)"
+        origin: source_text
+        ref: doc-sefaa-casos-2024-08
+        pages: "CASO N° 2006 file, PDF pp. 1-6"
+        verification: verified
+        note: "Start of the recording window by the office's forensic reading (to 10:25)."
+    note: The file gives more than one date or time; nothing is picked. Local time in Chile unless marked UTC.
+location:
+  as_written: "Maipú, Metropolitana"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2024-08
+  note: "As printed in the \"Lugar\" and \"Región\" boxes of the case file, CASO N° 2006 file, PDF pp. 1-6; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2024-08
+    pages: "CASO N° 2006 file, PDF pp. 1-6"
+    verification: verified
+  kind:
+    - civilian
+summary: "The reporter saw a black, shapeless object, far and very small compared with the planes that usually pass, to the north-west in a clear sky; it hung in place for about 20 minutes, seemed to change from black to silver as if turning, and was photographed and filmed."
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 2006, report received 2024-07-30, resolved 2024-08-08; class printed: Explicado."
+    origin: extracted
+    ref: doc-sefaa-casos-2024-08
+    pages: "CASO N° 2006 file, PDF pp. 1-6"
+    verification: verified
+  - text: "The form gives 10:15; the office's forensic reading puts the recordings between 10:17 and 10:25 local time on 29 July 2024. Both are printed."
+    origin: extracted
+    ref: doc-sefaa-casos-2024-08
+    pages: "CASO N° 2006 file, PDF pp. 1-6"
+    verification: verified
+sensors:
+  - kind: photo
+    status: known
+    detail: "Three photos sent with the report."
+    refs:
+      - ref: doc-sefaa-casos-2024-08
+        pages: "CASO N° 2006 file, PDF pp. 1-6"
+        verification: verified
+  - kind: video
+    status: known
+    detail: "Four videos sent afterwards (8,972 frames in all)."
+    refs:
+      - ref: doc-sefaa-casos-2024-08
+        pages: "CASO N° 2006 file, PDF pp. 1-6"
+        verification: verified
