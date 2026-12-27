@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 73 verified, 37 located, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 88 verified, 22 located, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -416,13 +416,13 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 17 case files, 84 pages; case N° 844-1895; report dates 2018-2023.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2023-07: Casos Julio 2023, 2023-07-28 (16 files in the publisher's count)
 
 16 case files, 78 pages; case N° 849-1900; report dates 2018-2023.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### Y2018: Casos año 2018, 2023-09-26 (125 files in the publisher's count)
 
@@ -440,43 +440,43 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 19 case files, 77 pages; case N° 961-1912; report dates 2019-2023.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2023-09: Casos Septiembre 2023, 2023-10-04 (13 files in the publisher's count)
 
 13 case files, 58 pages; case N° 782-1920; report dates 2018-2023.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2023-10: Casos Octubre 2023, 2023-10-31 (13 files in the publisher's count)
 
 13 case files, 49 pages; case N° 1099-1927; report dates 2020-2023.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2023-11: Casos Noviembre 2023, 2023-12-27 (8 files in the publisher's count)
 
 8 case files, 38 pages; case N° 1910-1938; report dates 2023.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2023-12: Casos Diciembre 2023, 2024-01-03 (7 files in the publisher's count)
 
 7 case files, 28 pages; case N° 1372-1947; report dates 2020-2023.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-01: Casos Enero 2024, 2024-02-01 (20 files in the publisher's count)
 
 20 case files, 82 pages; case N° 1650-1966; report dates 2021-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-02: Casos Febrero 2024, 2024-03-05 (7 files in the publisher's count)
 
 7 case files, 55 pages; case N° 1918-1970; report dates 2023-2024.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2024-03: Casos Marzo 2024, 2024-04-04 (15 files in the publisher's count)
 
