@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 70 located, 40 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 65 located, 45 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -188,31 +188,31 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 15 case files, 29 pages; case N° 1079-1097; report dates 2020.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2020-05: Casos Mayo 2020, 2021-11-22 (10 files in the publisher's count)
 
 10 case files, 19 pages; case N° 1008-1115; report dates 2019-2020.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2020-06: Casos Junio 2020, 2021-11-22 (10 files in the publisher's count)
 
 10 case files, 19 pages; case N° 1008-1115; report dates 2019-2020.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2020-07: Casos Julio 2020, 2021-11-22 (23 files in the publisher's count)
 
 23 case files, 65 pages; case N° 1016-1171; report dates not read.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2020-08: Casos Agosto 2020, 2021-11-22 (31 files in the publisher's count)
 
 31 case files, 67 pages; case N° 1125-1249; report dates not read.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2020-09: Casos Septiembre 2020, 2021-11-22 (28 files in the publisher's count)
 
