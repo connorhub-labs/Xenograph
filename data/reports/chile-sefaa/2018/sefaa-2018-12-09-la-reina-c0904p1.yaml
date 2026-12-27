@@ -1,0 +1,126 @@
+id: sefaa-2018-12-09-la-reina-c0904p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/04/CASO-N%C2%B0904-11122018.pdf
+source_ref:
+  document: doc-sefaa-casos-2019-04
+  pages: CASO N° 904 file, PDF pp. 1-3
+  note: 'Light record: case file CASO N° 904 (3 PDF pages), listed in the post doc-sefaa-casos-2019-04; read on the page images,
+    with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: en torno a las 23:24 (HL) del domingo 9 de diciembre de 2018
+    status: conflicting
+    precision: approx_quarter_hour
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2019-04
+    pages: CASO N° 904 file, PDF pp. 1-3
+    verification: verified
+    candidates:
+    - value: 2018-12-09T23:24
+      as_written: en torno a las 23:24 (HL) del domingo 9 de diciembre de 2018
+      precision: approx_quarter_hour
+      origin: source_text
+      ref: doc-sefaa-casos-2019-04
+      pages: CASO N° 904 file, PDF pp. 1-3
+      verification: verified
+      note: The reporter's time, local time in Chile.
+    - value: '2018-12-10T14:00:39'
+      as_written: el 10 de diciembre de 2018, a las 14:00:39 UTC
+      precision: exact
+      origin: source_text
+      ref: doc-sefaa-casos-2019-04
+      pages: CASO N° 904 file, PDF pp. 1-3
+      verification: verified
+      note: The office's reading of the video's metadata, in UTC as printed (not local time); the file calls the gap from
+        the account 12 hours.
+    note: The file gives two times; nothing is picked.
+location:
+  as_written: La Reina, Metropolitana
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2019-04
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 904 file, PDF pp. 1-3; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2019-04
+    pages: CASO N° 904 file, PDF pp. 1-3
+    verification: verified
+    note: The file records testimony from two witnesses.
+  kind:
+  - civilian
+summary: The reporter saw several lights with vertical movements that came together and vanished, described as orange and
+  white points and rectangles, and one that looked to them like a flying saucer; a 1 min 13 s phone video shows individual
+  point lights and then one or two horizontal lines higher up.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 904, report received 2018-12-11, resolved 2019-04-30; class printed: Resuelto.'
+  origin: extracted
+  ref: doc-sefaa-casos-2019-04
+  pages: CASO N° 904 file, PDF pp. 1-3
+  verification: verified
+- text: The case was closed and reported on 30 April 2019 and reopened on 8 May 2019, when the reporter was interviewed and
+    supplied the video; the "Fecha Resolución" box still reads 30-04-2019.
+  origin: extracted
+  ref: doc-sefaa-casos-2019-04
+  pages: CASO N° 904 file, PDF pp. 1-3
+  verification: verified
+- text: The office took the 12-hour gap between the account and the metadata to be a matter of time-zone convention rather
+    than intent, and searched air traffic over Santiago for 01:00 to 03:30 UTC on 10 December 2018.
+  origin: extracted
+  ref: doc-sefaa-casos-2019-04
+  pages: CASO N° 904 file, PDF pp. 1-3
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: A 1 min 13 s phone video, examined in the file.
+  refs:
+  - ref: doc-sefaa-casos-2019-04
+    pages: CASO N° 904 file, PDF pp. 1-3
+    verification: verified
+features:
+  shape:
+  - term: point_light
+    origin: extracted
+    ref: doc-sefaa-casos-2019-04
+    pages: CASO N° 904 file, PDF pp. 1-3
+    verification: verified
+  - term: rectangular
+    origin: extracted
+    ref: doc-sefaa-casos-2019-04
+    pages: CASO N° 904 file, PDF pp. 1-3
+    verification: verified
+  light:
+  - color: orange
+    origin: extracted
+    ref: doc-sefaa-casos-2019-04
+    pages: CASO N° 904 file, PDF pp. 1-3
+    verification: verified
+  - color: white
+    origin: extracted
+    ref: doc-sefaa-casos-2019-04
+    pages: CASO N° 904 file, PDF pp. 1-3
+    verification: verified
+  motion:
+  - term: joining_reported
+    origin: extracted
+    ref: doc-sefaa-casos-2019-04
+    pages: CASO N° 904 file, PDF pp. 1-3
+    verification: verified
