@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 102 | 65 | 208 | 523 |
+| [Books](#books) | 3 | 5 | 140 | 102 | 66 | 208 | 524 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 73 | 112 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 162 | 79 | 294 | **731** |
+| **All** | 4 | 9 | 183 | 162 | 80 | 294 | **732** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -142,6 +142,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Наблюдения НЛО в СССР (Observations of UFOs in the USSR), issues 1-3* (`doc-zigel-nablyudeniya-nlo-v-sssr-1-3`) | Feliks Zigel | 1968 | Pointer only | [Daylight disc over Kherson, 20 October 1966](events/kherson-1966-10-20.md) |  |
 | *Dean Acheson, Present at the Creation (1969), passage on the 6 December 1950 radar report* (`doc-acheson-1969-present-at-the-creation`) | Dean Acheson | 1969 | Known second-hand | [Northeastern U.S. air-defense alert, 6 December 1950](events/air-defense-alert-1950-12-06.md) |  |
 | *Jacques Vallée, Passport to Magonia (1969), p. 209 and his case 144, on Quarouble* (`doc-vallee-1969-passport-to-magonia-quarouble`) | Jacques Vallée | 1969 | Not located | Quarouble railway-line report, France, 10 September 1954 (`evt-quarouble-france-1954-09-10`) |  |
+| *Passport to Magonia* (`doc-vallee-1969-passport-to-magonia`) | Jacques Vallée | 1969 | Known second-hand | [Trancas, Tucumán, Argentina, 21 October 1963](events/trancas-tucuman-1963-10-21.md) |  |
 | *Passport to Magonia, case 327 (Jacques Vallée, 1969)* (`doc-vallee-1969-magonia-327`) | Jacques Vallee | 1969 | Known second-hand | Pontal, São Paulo landing report, 4 November 1954 (`evt-pontal-sao-paulo-1954-11-04`) |  |
 | *Passport to Magonia, pp. 87-89 (the Irwin case)* (`doc-vallee-1969-magonia-irwin-87-89`) | Jacques Vallee | 1969 | Known second-hand | [Cedar City, Utah, 28 February 1959: soldier found unconscious (the Gerry Irwin case)](events/cedar-city-utah-1959-02-28.md) |  |
 | *Scientific Study of Unidentified Flying Objects (Condon Report), Odessa passage* (`doc-condon-1969-scientific-study-of-ufos`) | University of Colorado UFO project (Condon committee) | 1969 | Not located | [Beaver County, Pennsylvania, photographs (8 August 1965)](events/beaver-county-pennsylvania-photograph.md); [Coast Guard cutter Sebago radar contact, Gulf of Mexico](events/coast-guard-sebago-gulf-of-mexico-1957-11-05.md); [Donnybrook, North Dakota: domed disc over a reservoir reported by a Border Patrol employee, 19 August 1966](events/donnybrook-nd-1966.md); [Duhamel (near Camrose), Alberta, August 1967 (ground rings; Defence file)](events/duhamel-quebec-1967.md); [Odessa, Washington, 10 December 1952](events/odessa-washington-1952-12-10.md) |  |
