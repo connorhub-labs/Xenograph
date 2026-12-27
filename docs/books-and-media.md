@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 102 | 65 | 208 | 523 |
+| [Books](#books) | 3 | 5 | 140 | 102 | 66 | 209 | 525 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 73 | 112 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 162 | 79 | 294 | **731** |
+| **All** | 4 | 9 | 183 | 162 | 80 | 295 | **733** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -285,6 +285,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Ovni : Les vérités cachées de l'enquête officielle* (`doc-roussel-1994-ovni-verites-cachees`) | Robert Roussel | 1994 | Known second-hand | [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *The Truth About the UFO Crash at Roswell* (`doc-randle-schmitt-1994-truth-about`) | Kevin D. Randle and Donald R. Schmitt | 1994 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [KC-97G crash south of Walker AFB, New Mexico, 26 June 1956](events/walker-afb-kc97-crash-1956.md); [Roswell](topics/roswell.md); Bodies were recovered with the Roswell object (`clm-roswell-alien-bodies`); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`); A second crash with bodies on the Plains of San Agustin (`clm-roswell-plains-san-agustin`) |  |
 | *The UFO Mystery - Solved* (`doc-campbell-1994-ufo-mystery-solved`) | Steuart Campbell | 1994 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Newport News, Virginia: Pan American DC-4 crew sees glowing disc shapes over Chesapeake Bay, 14 July 1952](events/newport-news-virginia-1952-07-14.md) |  |
+| *The UFO Mystery Solved (Steuart Campbell, Explicit Books, 1994), pp. 150-158* (`doc-livingston-1979-campbell-ufo-mystery-solved-1994`) | Steuart Campbell | 1994 | Known second-hand | [Dechmont Woods, Livingston, Scotland, 9 November 1979](events/livingston-dechmont-1979-11-09.md) |  |
 | *Vague d'OVNI sur la Belgique 2 : une enigme non resolue* (`doc-sobeps-1994-vague-ovni-belgique-2`)<br>Volume of Vague d'OVNI sur la Belgique (SOBEPS) | SOBEPS | 1994 | Pointer only | [Belgian UFO wave, 1989-1990: Eupen (29 November 1989) and the F-16 night (30-31 March 1990)](events/belgian-wave-1989-1990.md) |  |
 | *Watch the Skies! A Chronicle of the Flying Saucer Myth* (`doc-peebles-1994-watch-the-skies`) | Curtis Peebles | 1994 | Pointer only | [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); [Crash retrievals](topics/crash-retrievals.md); [MJ-12 (the Majestic 12 documents)](topics/mj-12.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *Area 51 Viewer's Guide (version 4.01)* (`doc-campbell-1995-area-51-viewers-guide`) | Glenn Campbell | 1995 | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md) |  |
@@ -408,6 +409,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Dreamland: An Autobiography* (`doc-lazar-2019-dreamland`) | Bob Lazar | 2019 | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Hayes (2019), study of the Canadian government UFO files (lead)* (`doc-parksville-1972-lead-hayes-2019`) | Hayes | 2019 | Not located | Parksville, British Columbia, 26 September to 2 December 1972 (eight evenings of lights over the Strait of Georgia) (`evt-parksville-bc-1972`) |  |
 | *Pascagoula - The Story Continues: New Evidence & New Witnesses* (`doc-parker-2019-story-continues`) | Calvin Parker | 2019 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
+| *The Dechmont Woods UFO Incident (Malcolm Robinson, 2019)* (`doc-livingston-1979-robinson-dechmont-woods-ufo-incident-2019`) | Malcolm Robinson | 2019 | Not located | [Dechmont Woods, Livingston, Scotland, 9 November 1979](events/livingston-dechmont-1979-11-09.md) |  |
 | *Magyar ufó-akták (László Miskolci; title as given second-hand)* (`doc-miskolci-magyar-ufo-akta-book`) | Miskolci László | 2020 | Not located | [Hungary, June 1947: silvery balls reported](events/hungary-silver-balls-1947-06.md) |  |
 | *Marilyn Hudson, Sooner Saucers (2020)* (`doc-hudson-2020-sooner-saucers`) | Marilyn Hudson | 2020 | Not located | [Reports over Oklahoma, Texas, Kansas and New Mexico, 31 July - 5 August 1965](events/southwest-wave-1965-08-01.md) |  |
 | *Roswell: The Ultimate Cold Case* (`doc-carey-schmitt-2020-ultimate-cold-case`) | Thomas J. Carey and Donald R. Schmitt | 2020 | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`) |  |
