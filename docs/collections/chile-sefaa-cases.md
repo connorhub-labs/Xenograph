@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 56 verified, 54 located, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 64 verified, 46 located, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -314,37 +314,37 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 24 case files, 75 pages; case N° 1458-1747; report dates not read.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2022-02: Casos Febrero 2022, 2022-04-01 (6 files in the publisher's count)
 
 6 case files, 32 pages; case N° 1286-1756; report dates not read.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2022-03: Casos Marzo 2022, 2022-04-01 (11 files in the publisher's count)
 
 11 case files, 44 pages; case N° 1046-1768; report dates not read.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2022-04: Casos Abril 2022, 2022-05-25 (9 files in the publisher's count)
 
 9 case files, 41 pages; case N° 1707-1772; report dates 2021-2022.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2022-05: Casos Mayo 2022, 2022-06-01 (11 files in the publisher's count)
 
 11 case files, 49 pages; case N° 1107-1784; report dates 2020-2022.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2022-06: Casos Junio 2022, 2022-07-01 (13 files in the publisher's count)
 
 13 case files, 51 pages; case N° 1591-1792; report dates 2021-2022.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2022-07: Casos Julio 2022, 2022-08-01 (15 files in the publisher's count)
 
@@ -368,13 +368,13 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 18 case files, 68 pages; case N° 820-1830; report dates 2018-2022.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2022-11: Casos Noviembre 2022, 2022-11-30 (20 files in the publisher's count)
 
 20 case files, 94 pages; case N° 1383-1842; report dates 2021-2022.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2022-12: Casos Diciembre 2022, 2023-01-02 (8 files in the publisher's count)
 
