@@ -1,0 +1,116 @@
+id: sefaa-2022-03-05-alto-biobio-c1763p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2022/04/INFORME-CASO-N%C2%B0-1763.pdf
+source_ref:
+  document: doc-sefaa-casos-2022-03
+  pages: CASO N° 1763 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 1763 (4 PDF pages), listed in the post doc-sefaa-casos-2022-03; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: '5 de marzo de 2022: 18:50 (heading); "06:50" (description); 15:00 to 19:00 (reporter''s later e-mail)'
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-03
+    pages: CASO N° 1763 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+    - value: 2022-03-05T18:50
+      as_written: 18:50, hora local
+      origin: source_text
+      ref: doc-sefaa-casos-2022-03
+      pages: CASO N° 1763 file, PDF pp. 1-4
+      verification: verified
+      note: The heading line's time.
+    - value: 2022-03-05T06:50
+      as_written: '"06:50"'
+      origin: source_text
+      ref: doc-sefaa-casos-2022-03
+      pages: CASO N° 1763 file, PDF pp. 1-4
+      verification: verified
+      note: The time in the description, in quotation marks.
+    - value: 2022-03-05T15:00
+      as_written: entre las 15:00 y 19:00
+      origin: source_text
+      ref: doc-sefaa-casos-2022-03
+      pages: CASO N° 1763 file, PDF pp. 1-4
+      verification: verified
+      note: 'The reporter''s e-mail of 9 March 2022: it may have happened in that window.'
+    note: The file gives more than one date or time; nothing is picked. Local time in Chile unless marked UTC.
+location:
+  as_written: laguna La Mula, Alto Biobío, Región del Biobío
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2022-03
+  note: As printed in the description of the case file, CASO N° 1763 file, PDF pp. 1-4 (the form has no "Lugar" or "Región"
+    box); no street address or coordinates are copied.
+witnesses:
+  count:
+    value: 2
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2022-03
+    pages: CASO N° 1763 file, PDF pp. 1-4
+    verification: verified
+    note: The reporter and a friend.
+  kind:
+  - civilian
+summary: While camping, two people saw for under five seconds two white thread-like objects, which the reporter put at about
+  3 km and 40 m across, moving and vanishing in waves behind a hill to the south-east, in a clear sky; no photo of the event,
+  only a drawing over a reference photo.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 1763, heading number 08032022 (read as the report date, 2022-03-08); no resolution date
+    printed; class printed: Relato.'
+  origin: extracted
+  ref: doc-sefaa-casos-2022-03
+  pages: CASO N° 1763 file, PDF pp. 1-4
+  verification: verified
+- text: The reporter corrected the place and direction in an e-mail of 9 March 2022.
+  origin: extracted
+  ref: doc-sefaa-casos-2022-03
+  pages: CASO N° 1763 file, PDF pp. 1-4
+  verification: verified
+sensors:
+- kind: drawing
+  status: known
+  detail: White lines drawn over a reference photo taken the same day.
+  refs:
+  - ref: doc-sefaa-casos-2022-03
+    pages: CASO N° 1763 file, PDF pp. 1-4
+    verification: verified
+features:
+  shape:
+  - term: thin_line
+    detail: '"Hilos blancos" (white threads).'
+    origin: extracted
+    ref: doc-sefaa-casos-2022-03
+    pages: CASO N° 1763 file, PDF pp. 1-4
+    verification: verified
+  light:
+  - color: white
+    origin: extracted
+    ref: doc-sefaa-casos-2022-03
+    pages: CASO N° 1763 file, PDF pp. 1-4
+    verification: verified
+  motion:
+  - term: disappearing_reappearing_reported
+    detail: Vanished in waves behind a hill.
+    origin: extracted
+    ref: doc-sefaa-casos-2022-03
+    pages: CASO N° 1763 file, PDF pp. 1-4
+    verification: verified
