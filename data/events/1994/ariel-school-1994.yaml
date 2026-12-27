@@ -104,6 +104,7 @@ members:
     - doc-smith-2023-sunlite-dust-devil
     - doc-sundaymail-2014-09-21-chara-day-the-aliens-landed
     - doc-telegraph-1994-09-16-ufo-spy-rocket-debris
+    - doc-fsr-1995-06-hind-report-from-africa
     - doc-ufo-afrinews-1995-11-hind-children-of-ariel
     - doc-ufo-afrinews-1995-12-hind-ariel-follow-up
     - doc-wikipedia-en-ariel-school-ufo-incident
@@ -162,6 +163,25 @@ members:
     - ctx-wx-1994-09-16-harare
     - ctx-launches-1994-09-14-cosmos-2290-rocket-body
 timeline:
+  - when: Summer 1995 (letters of Sept 1994)
+    start: 1995-06
+    what: 'Flying Saucer Review prints Cynthia Hind''s report from Africa, written as letters soon after the events. For 14
+      September 1994 she gives about 20:50 to 21:10 and says that about 50 reports led her to doubt the visiting geologist''s
+      meteorite-shower reading, that most reports were of a silent light in level flight at tree-top level (two people said it
+      had a flat belly), that nine to fourteen smaller lights were reported, that she heard an explosion at 21.04 in central
+      Harare and five were heard near Bulawayo, and that reports of a nose cone with three bright lights made a Russian satellite
+      stage seem the more likely identification (a press suggestion, from a launch she gives as 27 August). For Ruwa she gives
+      about 10.15 on 16 September, 62 pupils, three silver balls, one landing or hovering on rough ground about 100 m away
+      and a small figure in a shiny black suit; on 20 September she visited with a BBC reporter, her son and a man with a Geiger
+      counter, a metal detector and a magnetometer, interviewed 10 or 12 older pupils, saw 30 to 40 drawings, got no reaction on
+      the equipment, found no landing mark and records the headmaster as not a believer. These are Hind''s accounts.'
+    records:
+      - rpt-1994-09-14-southern-africa-bright-object
+      - rpt-1994-09-20-ariel-school-site-examination
+    sources:
+      - ref: doc-fsr-1995-06-hind-report-from-africa
+        text: 'Flying Saucer Review vol. 40 no. 2, printed pp. 21-22'
+        strength: verified_ocr_or_transcription
   - when: 26 Aug 1994
     start: '1994-08-26'
     what: Cosmos 2290 launched from Tyuratam; its SL-16 second stage is left in a low orbit (about 113 x 120 km by its last
@@ -708,9 +728,11 @@ conflicts:
       - value: Hind suggested it to the headmaster 'on the Friday' (BUFORA 1995)
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
-      - value: Hind suggested it before her visit and before the children were interviewed (Hind, MUFON UFO Journal)
+      - value: Hind suggested it before her visit and before the children were interviewed (Hind, MUFON UFO Journal; the
+          FSR June 1995 letter says the same, printed p. 22, with 30 to 40 drawings)
         refs:
           - doc-mufon-ufo-journal-1994-12-320-hind
+          - doc-fsr-1995-06-hind-report-from-africa
       - value: Hind asked by phone over the weekend (Hind 1996, via Wiser)
         refs:
           - doc-hind-1996-ufos-over-africa
@@ -919,6 +941,20 @@ conflicts:
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
           - doc-mg-2014-09-04-christie-remembering
+  - id: cf-ariel94-launch-date
+    record: rpt-1994-09-14-southern-africa-bright-object
+    field: launch date of the rocket said to have been seen
+    description: When the Russian rocket stage some press reports linked to the 14 September lights was launched.
+    status: open
+    candidates:
+      - value: 26 August 1994 (Cosmos 2290 launch, the event's context record)
+        refs:
+          - ctx-launches-1994-09-14-cosmos-2290-rocket-body
+      - value: 27 August 1994, with Hind unable to account for the 18 days to the stage's release (South African and British
+          press as relayed by Hind, FSR June 1995, printed p. 21)
+        refs:
+          - doc-fsr-1995-06-hind-report-from-africa
+    next_step: Check the launch date in a launch catalogue.
   - id: cf-ariel94-14sep-identity
     record: rpt-1994-09-14-southern-africa-bright-object
     field: description
@@ -939,6 +975,10 @@ conflicts:
       - value: mostly the nose-cone, but some reports conflict; perhaps 'someone else' watching (Hind)
         refs:
           - doc-bufora-1995-hind-recent-ufo-sightings-africa
+      - value: a meteorite shower (the visiting geologist), a rocket stage (press), with Hind doubting the first after about 50
+          reports and noting the explosions heard (Hind, FSR June 1995, printed p. 21)
+        refs:
+          - doc-fsr-1995-06-hind-report-from-africa
       - value: unexplained, 'none of it made any sense' (Leach in Ariel Phenomenon, via Reid)
         refs:
           - doc-nickerson-2022-ariel-phenomenon
