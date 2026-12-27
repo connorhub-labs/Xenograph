@@ -1,0 +1,89 @@
+id: sefaa-2024-09-19-santiago-c2013p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/01/CASO-N%C2%B0-2013-30092024.pdf
+source_ref:
+  document: doc-sefaa-casos-2024-10
+  pages: "CASO N° 2013 file, PDF pp. 1-6"
+  note: "Light record: case file CASO N° 2013 (6 PDF pages), listed in the post doc-sefaa-casos-2024-10; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "a las “08:44” horas del 19 de septiembre de 2024"
+    status: conflicting
+    precision: day
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2013 file, PDF pp. 1-6"
+    verification: verified
+    candidates:
+      - value: 2024-09-19T08:44
+        as_written: "“08:44” horas del 19 de septiembre de 2024"
+        origin: source_text
+        ref: doc-sefaa-casos-2024-10
+        pages: "CASO N° 2013 file, PDF pp. 1-6"
+        verification: verified
+        note: "Date and time in the summary as entered by the reporter."
+      - value: 2024-09-26T20:44
+        as_written: "entre las 20:44 y 20:46 (HL) del 26 de septiembre de 2024"
+        origin: source_text
+        ref: doc-sefaa-casos-2024-10
+        pages: "CASO N° 2013 file, PDF pp. 1-6"
+        verification: verified
+        note: "Start of the capture window of the four photos by the office's forensic reading (to 20:46)."
+    note: The file gives more than one date or time; nothing is picked. Local time in Chile unless marked UTC.
+location:
+  as_written: "Santiago, Metropolitana"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2024-10
+  note: "As printed in the \"Lugar\" and \"Región\" boxes of the case file, CASO N° 2013 file, PDF pp. 1-6; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2013 file, PDF pp. 1-6"
+    verification: verified
+  kind:
+    - civilian
+summary: "Four phone photos of a city view showed five small star-like points in different places from photo to photo, read by the reporter as moving north; the points were never visible to the naked eye, and the form says 1 to 5 seconds, west to north, under cloud."
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 2013, report received 2024-09-30, resolved 2024-10-02; class printed: Explicado."
+    origin: extracted
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2013 file, PDF pp. 1-6"
+    verification: verified
+  - text: "The form gives 08:44 on 19 September 2024; the office's forensic reading gives capture between 20:44 and 20:46 local time on 26 September 2024, a week later and in the evening. Both are printed."
+    origin: extracted
+    ref: doc-sefaa-casos-2024-10
+    pages: "CASO N° 2013 file, PDF pp. 1-6"
+    verification: verified
+sensors:
+  - kind: photo
+    status: known
+    detail: "Four photos sent after the report."
+    refs:
+      - ref: doc-sefaa-casos-2024-10
+        pages: "CASO N° 2013 file, PDF pp. 1-6"
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2024-10
+      pages: "CASO N° 2013 file, PDF pp. 1-6"
+      verification: verified
