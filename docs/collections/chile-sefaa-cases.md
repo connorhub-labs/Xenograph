@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 80 located, 30 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 76 located, 34 verified, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -128,25 +128,25 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 9 case files, 19 pages; case N° 812-943; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-05: Casos Mayo 2019, 2020-01-01 (10 files in the publisher's count)
 
 10 case files, 20 pages; case N° 825-954; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-06: Casos Junio 2019, 2020-01-01 (8 files in the publisher's count)
 
 8 case files, 21 pages; case N° 838-963; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-07: Casos Julio 2019, 2020-01-01 (7 files in the publisher's count)
 
 7 case files, 21 pages; case N° 899-967; report dates 2018-2019.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2019-08: Casos Agosto 2019, 2020-01-01 (10 files in the publisher's count)
 
