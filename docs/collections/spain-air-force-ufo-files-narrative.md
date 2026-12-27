@@ -30,7 +30,26 @@ Two press reports, not read because the site refused automated access, concern t
 
 ## 5. Reading the files here
 
-On 25 December 2026 the BVD answered every address with a maintenance page. The survey therefore rests on Internet Archive captures of the BVD's title index and 74 catalogue records (`doc-bvd-exp-ovni-catalogue`), and the trial on the complete PDF captures found there. Each file has a document record (`doc-ea-exp-<key>`), with part records for files of more than 75 pages. The trial read 74 page images from 1968-1969 and 1979-1983 and made one light report per distinct sighting (`data/reports/spain/`).
+On 25 December 2026 the BVD answered every address with a maintenance page. The survey therefore rests on Internet Archive captures of the BVD's title index and 74 catalogue records (`doc-bvd-exp-ovni-catalogue`), and on the complete PDF copies of 73 files found on the Internet Archive item SpanishUFOFiles. Each file has a document record (`doc-ea-exp-<key>`), with part records for files of more than 75 pages. The files were read on the page images and one light report was made per distinct sighting (`data/reports/spain/`): 188 reports and 179 analyses in all. Each document record now lists, under `pages_read`, the pages that the reports and analyses cite (or, for three parts of the Noya file and one file of photographs, the pages the reader went through), so a file shown as "pages checked" is not claimed to be read beyond those pages.
+
+Where one sighting appeared in two parts of the same file, or in two files, the two rows were merged into the fuller one: the radar echo and the airliner crew's light of 24 November 1974 over the Canary Islands (three pairs), the corvette off Fuerteventura on 22 June 1976, and the night of 28 November 1979 over Madrid, which is described in both the 791111 file and its second file 791111ii. File 690124bis repeats papers of other files and adds no report.
+
+## 6. Reports by year
+
+Of the 190 reports, 1979 has the most (46, most of them the evening of 5 March 1979 over the Canary Islands, from one 234-page file), then 1968 (31, many from the wave of September and December 1968) and 1976 (19, the Canary Islands nights of 22 June and 19 November). The other years have between one and ten each: 1962 (3), 1965 (1), 1966 (2), 1967 (6), 1969 (10), 1970 (1), 1971 (7), 1973 (1), 1974 (9), 1975 (6), 1977 (1), 1978 (7), 1980 (5), 1981 (1), 1982 (1), 1983 (6), 1984 (3), 1985 (4), 1986 (8), 1988 (1), 1989 (3), 1991 (2), 1993 (4), 1995 (2). The counts show how many sightings the files cover, not how many sightings happened.
+
+## 7. What the papers themselves identified
+
+Most files open with a summary written in the 1990s by an intelligence officer of the Air Operations Command, and many carry earlier remarks by the commanders and investigating officers of the time. These are kept as attributed analyses; 135 of the 188 reports have at least one. A text search of their wording (so a remark saying "not a balloon" is counted too) finds the following named in the remarks, with some remarks naming more than one: a plane or air traffic in about 50 reports, a meteorite or meteor in about 40, a weather balloon in about 37, a rocket, re-entry or satellite in about 20, a planet, the Moon or a star in about 18 and an atmospheric or optical effect in about 9. Some remarks say only that no unusual aspect is seen that would keep a file classified; others say that the lack of data prevents any hypothesis, and a few say that no explanation was found. Examples in the offices' own words: the 1992 summary of the Lerida case of 17 May 1968 says "se trata de un globo estratosférico" (`ana-spain-1968-05-17-lerida-e680517-p002`); the general commanding the Mando Aéreo del Centro judged in 1994 that the Noya sighting of 1993 "puede tratarse de un fenómeno natural" (`ana-spain-1993-11-23-noya-eva-10-e01macen93-p002-2`); the telex on Villanubla of 11 January 1984 ends "probable globo sonda" (`ana-spain-1984-01-11-villanubla-e840111-p002`). One remark in the Sacedón file of 1969 says "no se encuentra ninguna explicación a este fenómeno" (`ana-spain-1969-02-08-sacedon-e690208-p002-2`). The archive ranks none of these.
+
+## 8. What is not published or not read
+
+- File 770213 (Gallarta) is not read: no complete copy was found. Another attempt to find a copy is under way. File 791111 (Manises, 11 to 28 November 1979) is now read in full, in its two part records (PDF pp. 52-101 and 102-150) as well as pages 2-51.
+- The rules file (`doc-ea-exp-normativa`) and the lists file (`doc-ea-exp-listado`) are not read.
+- Four files are known only by title and have no PDF copy found: San Javier 1965, Villa Cisneros 1968, Constantina 1968 and EVA-21 Canarias 1992. The GRUCEMAC NOV92 file is missing from the BVD by the adviser's account, and file 81 was added after 2016 (not located).
+- The adviser counts more than 200 Air Force cases outside the released files.
+- Names of witnesses and officers are blanked or left out; handwritten pages and faded typescript are marked as unread where a line could not be made out.
+- Three parts of the Noya and Boiro file of 23 November 1993 (about 125 pages) describe one sighting and make one report.
 
 ## What changed between first report and retelling
 
