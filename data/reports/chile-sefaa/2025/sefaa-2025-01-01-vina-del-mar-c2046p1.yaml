@@ -1,0 +1,112 @@
+id: sefaa-2025-01-01-vina-del-mar-c2046p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/07/CASO-N%C2%B0-2046-04012025.pdf
+source_ref:
+  document: doc-sefaa-casos-2025-06
+  pages: "CASO N° 2046 file, PDF pp. 1-6"
+  note: "Light record: case file CASO N° 2046 (6 PDF pages), listed in the post doc-sefaa-casos-2025-06; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "a las “12:10” horas del 01 de enero de 2025"
+    precision: minute
+    status: conflicting
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2025-06
+    pages: "CASO N° 2046 file, PDF pp. 1-6"
+    verification: verified
+    candidates:
+      - value: 2025-01-01T12:10
+        as_written: "a las “12:10” horas del 01 de enero de 2025"
+        origin: source_text
+        ref: doc-sefaa-casos-2025-06
+        pages: "CASO N° 2046 file, PDF pp. 1-6"
+        verification: verified
+        note: "The summary box, which gives the reporter's entry. The e-mail text quoted in the file says the sighting was filmed on the night of 31 December 2024."
+      - value: 2025-01-01T00:19
+        as_written: "2025:01:01 00:19:11 (HL); 03:19:11 (UTC)"
+        precision: minute
+        origin: source_text
+        ref: doc-sefaa-casos-2025-06
+        pages: "CASO N° 2046 file, PDF pp. 1-6"
+        verification: verified
+        note: "The office's reading of the video's creation time, used for its sky chart at 00:19 local."
+    note: "The file gives more than one time; nothing is picked. Local time in Chile unless marked UTC. The id uses 1 January 2025, the date in the summary."
+location:
+  as_written: "Viña del Mar, Valparaíso"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2025-06
+  note: "As printed in the \"Lugar\" and \"Región\" boxes of the case file, CASO N° 2046 file, PDF pp. 1-6; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: exact
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2025-06
+    pages: "CASO N° 2046 file, PDF pp. 1-6"
+    verification: verified
+  kind:
+    - civilian
+summary: "One white light, steady and without blinking, reported as making abrupt turns and changes of direction, seen by one witness for over a minute in a clear sky, moving from the north-west towards the north; a video was sent."
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: "xenograph (claude), Chile SEFAA case files reading"
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 2046, report received 2025-01-04, resolved 2025-06-19; class printed: Posiblemente resuelto."
+    origin: extracted
+    ref: doc-sefaa-casos-2025-06
+    pages: "CASO N° 2046 file, PDF pp. 1-6"
+    verification: verified
+  - text: "The web report came with no file; the video (54 s, 1,608 frames) was supplied on 6 January 2025. The reporter wrote that a conventional drone also appears in the same video and called the light a possible \"foofighter\" in a later e-mail."
+    origin: extracted
+    ref: doc-sefaa-casos-2025-06
+    pages: "CASO N° 2046 file, PDF pp. 1-6"
+    verification: verified
+  - text: "The office's file notes New Year fireworks launched from several points along the coast and the brightest sky bodies then (Canopus, Sirius and Jupiter), a radar check with no large transponder-equipped plane, and reflections from a street light in three frames."
+    origin: extracted
+    ref: doc-sefaa-casos-2025-06
+    pages: "CASO N° 2046 file, PDF pp. 1-6"
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: "A 54-second video of 1,608 frames, examined in the file."
+    refs:
+      - ref: doc-sefaa-casos-2025-06
+        pages: "CASO N° 2046 file, PDF pp. 1-6"
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2025-06
+      pages: "CASO N° 2046 file, PDF pp. 1-6"
+      verification: verified
+  light:
+    - color: white
+      origin: extracted
+      ref: doc-sefaa-casos-2025-06
+      pages: "CASO N° 2046 file, PDF pp. 1-6"
+      verification: verified
+    - behavior: steady
+      origin: extracted
+      ref: doc-sefaa-casos-2025-06
+      pages: "CASO N° 2046 file, PDF pp. 1-6"
+      verification: verified
+  motion:
+    - term: erratic
+      origin: extracted
+      ref: doc-sefaa-casos-2025-06
+      pages: "CASO N° 2046 file, PDF pp. 1-6"
+      verification: verified
