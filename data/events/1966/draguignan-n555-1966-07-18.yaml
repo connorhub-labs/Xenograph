@@ -32,6 +32,7 @@ members:
     - doc-muforg-1966-12-bulletin-draguignan
     - doc-gepa-1966-09-phenomenes-spatiaux-draguignan
     - doc-gendarmerie-1967-revue-etudes-information-draguignan
+    - doc-fsr-1967-03-world-roundup-rebouillon-draguignan
   analyses:
     - ana-ldln-1971-n555-shepherd-balloon-question
   people:
@@ -101,6 +102,21 @@ timeline:
     sources:
       - ref: doc-muforg-1966-12-bulletin-draguignan
         strength: located
+  - when: Mar-Apr 1967
+    start: 1967-03
+    what: 'Flying Saucer Review (vol. 13 no. 2, pp. 30-31) prints in its World Round-up, translated by Gordon Creighton from
+      Lumières dans la Nuit of November-December 1966, a Nice-Matin item of 19 July 1966: three men driving at 3.45 a.m. from
+      Rebouillon towards La Granegone saw lights about 70 m up over the valley, then an oval object of dull grey metal hanging
+      silent, with downward beams that went out when their car stopped, three or four portholes and a bent pipe-like part
+      ending in a glowing mass; after about 20 minutes it made half-circles and stopped 150-200 m off, and its lights came on
+      again as they drove away. The French editor adds a report of a round red object crossing the sky towards Rebouillon at
+      about 10 p.m. that night (18-19 July). Whether this is the same case as the six musicians'' is not established here:
+      the number of men, the road and some details differ.'
+    records:
+      - rpt-1966-07-18-draguignan-n555-musicians-object
+    sources:
+      - ref: doc-fsr-1967-03-world-roundup-rebouillon-draguignan
+        strength: verified_ocr_or_transcription
   - when: '1967'
     start: '1967'
     what: The gendarmerie review is given as the source of the item later paraphrased by LDLN (not read).
@@ -148,6 +164,9 @@ conflicts:
       - value: 16 July 1966 (listed on p. 5, link unchecked)
         refs:
           - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: Early hours reported in Nice-Matin of 19 July 1966, with an editor's note dating a second report 18-19 July (as printed in Flying Saucer Review, Mar-Apr 1967; the same case is not established)
+        refs:
+          - doc-fsr-1967-03-world-roundup-rebouillon-draguignan
     next_step: Read the French original of the 25 August article and the 1967 gendarmerie review.
   - id: cf-n555-time
     record: rpt-1966-07-18-draguignan-n555-musicians-object
@@ -162,6 +181,9 @@ conflicts:
       - value: about 4 a.m.
         refs:
           - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - value: 3.45 a.m. (Nice-Matin item as printed in Flying Saucer Review, Mar-Apr 1967; the same case is not established)
+        refs:
+          - doc-fsr-1967-03-world-roundup-rebouillon-draguignan
   - id: cf-n555-shape
     record: rpt-1966-07-18-draguignan-n555-musicians-object
     field: features.shape
@@ -174,6 +196,9 @@ conflicts:
       - value: egg-shaped
         refs:
           - doc-intcat-1966-jul-dec
+      - value: oval, dull grey metal, three or four portholes in the middle part, a bent pipe-like part ending in a glowing mass (Nice-Matin item as printed in Flying Saucer Review, Mar-Apr 1967; the same case is not established)
+        refs:
+          - doc-fsr-1967-03-world-roundup-rebouillon-draguignan
       - value: a kind of sphere
         refs:
           - doc-varmatin-1966-08-25-nartuby-flying-saucer
@@ -201,6 +226,9 @@ conflicts:
       - value: at least 15 minutes (driver and two companions)
         refs:
           - doc-varmatin-1966-08-25-nartuby-flying-saucer
+      - value: about 20 minutes before it made half-circles (Nice-Matin item as printed in Flying Saucer Review, Mar-Apr 1967; three men; the same case is not established)
+        refs:
+          - doc-fsr-1967-03-world-roundup-rebouillon-draguignan
   - id: cf-n555-shepherd
     record: rpt-1966-07-18-draguignan-n555-shepherd-oval
     field: witnesses.people
@@ -226,7 +254,25 @@ conflicts:
         refs:
           - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
           - doc-intcat-1966-jul-dec
+  - id: cf-n555-witness-count
+    record: rpt-1966-07-18-draguignan-n555-musicians-object
+    field: witnesses.count
+    status: open
+    description: How many men were in the car and where they were driving.
+    candidates:
+      - value: six young musicians in two cars, on the N555 from La Martre
+        refs:
+          - doc-ldln-1971-11-contact-lecteurs-4-chasseigne-moll
+      - value: three men driving from Rebouillon to La Granegone (Nice-Matin item as printed in Flying Saucer Review, Mar-Apr 1967)
+        refs:
+          - doc-fsr-1967-03-world-roundup-rebouillon-draguignan
+    next_step: 'Lean: none; nothing is picked. Next: the Nice-Matin of 19 July 1966.'
 open_questions:
+  - id: oq-n555-same-case
+    question: Is the Nice-Matin item of 19 July 1966 (three men, Rebouillon to La Granegone, 3.45 a.m.), printed in Flying Saucer
+      Review in 1967, the same case as the six musicians' report, or a separate one?
+    records:
+      - doc-fsr-1967-03-world-roundup-rebouillon-draguignan
   - id: oq-n555-date
     question: What date does the French original of the 25 August 1966 article give, and is the "16 juillet 1966" listed on
       p. 5 of the 1971 issue this case?
