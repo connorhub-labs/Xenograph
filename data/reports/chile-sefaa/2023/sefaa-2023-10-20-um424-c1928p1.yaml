@@ -1,0 +1,114 @@
+id: sefaa-2023-10-20-um424-c1928p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2023/12/CASO-N%C2%B01928-27102023.pdf
+source_ref:
+  document: doc-sefaa-casos-2023-11
+  pages: CASO N° 1928 file, PDF pp. 1-9
+  note: 'Light record: case file CASO N° 1928 (9 PDF pages), listed in the post doc-sefaa-casos-2023-11; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: a las "01:30" horas del 20 de octubre de 2023
+    precision: minute
+    status: conflicting
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2023-11
+    pages: CASO N° 1928 file, PDF pp. 1-9
+    verification: verified
+    candidates:
+    - value: 2023-10-20T01:30
+      as_written: a las "01:30" horas del 20 de octubre de 2023
+      precision: minute
+      origin: source_text
+      ref: doc-sefaa-casos-2023-11
+      pages: CASO N° 1928 file, PDF pp. 1-9
+      verification: verified
+      note: The summary box (the reporter's own entry).
+    - value: 2023-10-20T02:34
+      as_written: 02:34 (HL) del 20 de octubre de 2023
+      precision: minute
+      origin: source_text
+      ref: doc-sefaa-casos-2023-11
+      pages: CASO N° 1928 file, PDF pp. 1-9
+      verification: verified
+      note: The office's position of the flight at the time of the filming (05:34:58 UTC), in the caption of its Figure 3.
+    note: The reporter's 01:30 and the office's 02:34 local time for the filming differ; nothing is picked. The flight was
+      said to leave Santiago at 01:50.
+location:
+  as_written: UM424, Argentina
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2023-11
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 1928 file, PDF pp. 1-9; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 2
+    precision: exact
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2023-11
+    pages: CASO N° 1928 file, PDF pp. 1-9
+    verification: verified
+  kind:
+  - civilian
+summary: A passenger on a night flight from Santiago to Buenos Aires saw for about 40 minutes, to the south over the Andes,
+  more than three spheres whose lights changed colour and made triangular patterns; the reporter says that viewing the video
+  frame by frame shows the light change colour and break up and re-form.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 1928, report received 2023-10-27, resolved 2023-11-02; class printed: Resuelto.'
+  origin: extracted
+  ref: doc-sefaa-casos-2023-11
+  pages: CASO N° 1928 file, PDF pp. 1-9
+  verification: verified
+- text: 'The place box reads "UM424" (the airway) and the region box "Argentina": the office says the filming took place over
+    Argentine territory, so radar records could not be had.'
+  origin: extracted
+  ref: doc-sefaa-casos-2023-11
+  pages: CASO N° 1928 file, PDF pp. 1-9
+  verification: verified
+- text: Seat positions were corrected by the reporter and confirmed to be on the right side of the plane, looking south.
+  origin: extracted
+  ref: doc-sefaa-casos-2023-11
+  pages: CASO N° 1928 file, PDF pp. 1-9
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: A phone video (a first dark stretch and then a haloed light from frame 814) and two screenshots.
+  refs:
+  - ref: doc-sefaa-casos-2023-11
+    pages: CASO N° 1928 file, PDF pp. 1-9
+    verification: verified
+features:
+  shape:
+  - origin: extracted
+    ref: doc-sefaa-casos-2023-11
+    pages: CASO N° 1928 file, PDF pp. 1-9
+    verification: verified
+    term: sphere
+  light:
+  - origin: extracted
+    ref: doc-sefaa-casos-2023-11
+    pages: CASO N° 1928 file, PDF pp. 1-9
+    verification: verified
+    behavior: color_change
+  motion:
+  - origin: extracted
+    ref: doc-sefaa-casos-2023-11
+    pages: CASO N° 1928 file, PDF pp. 1-9
+    verification: verified
+    term: disintegration_reported
