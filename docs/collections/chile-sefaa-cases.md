@@ -638,7 +638,7 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 23 case files, 125 pages; case N° 971-2240; report dates 2019-2026.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2026-06: Casos Junio 2026, 2026-07-06 (16 files in the publisher's count)
 
