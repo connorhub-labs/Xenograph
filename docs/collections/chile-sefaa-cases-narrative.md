@@ -30,6 +30,10 @@ On 18 October 2021 the 1997 resolution was repealed and the office became the Se
 
 The files changed with the team. The 2018 forms read in the trial are a page or two long. All carry the class "Resuelto", including cases closed because the reporter sent nothing or because the request fell outside the office's remit (`doc-sefaa-casos-2018-03`, `doc-sefaa-casos-2018-04`). By late 2024 a form runs three to six pages, with geolocation, forensic reading of the photo or video files, sky charts, flight-tracking and radar plots. It ends with one of three classes: "Explicado", "Probablemente explicado", or "Relato" for an account without images (`doc-sefaa-casos-2024-11`, `doc-sefaa-casos-2024-12`). Several 2024 forms record a gap between the time the witness entered and the time in the file's metadata, often twelve hours. Each such report keeps both times.
 
+All 103 monthly posts have now been read, and they give 1,314 light reports with 1,318 analyses of the office's conclusions (`col-chile-sefaa-cases`). By year of the sighting the reports run: 145 before 2018, then 126, 97, 177, 259, 97, 93, 83, 144 and 93 for 2018 to 2026. The office's most frequent readings are an animal (insects and birds, 131 analyses), a satellite or space debris (130), a plane or helicopter (128) and a lens reflection or camera artefact (112), followed by drones (70) and stars, planets, the Moon or meteors (54); rocket launches are 19. About 200 cases are closed as accounts without images, 130 for lack of material and 88 as outside the remit. These are the office's readings, recorded as its analyses.
+
+Case numbers are not always unique. When new images arrive the office reopens a case and issues a second file, so one sighting can sit in two posts months apart; the archive keeps one report and notes the other file (cases 1910 and 2250 are examples). Times are the second trap: the form's time and the photo file's time often differ by twelve hours or by the offset from UTC, and both are kept. Several sky events were reported from many towns, among them the Long March 8 launch of 22 December 2020 (cases 1365, 1367, 1368, 1369, 1452, 1768, 1650, 1370), the satellite train of 4 February 2021 (1439 to 1446 and 2243), 29 April 2021 (1532 to 1535), 6 January 2022 (1745, 1754, 1767, 2083), 29 March 2023 (1874 to 1876) and 1 February 2025 (2056 to 2058, 2065); no events were made for them.
+
 ## 5. Reception, and what is missing
 
 This setup found no outside study of the published files: no press coverage, UFO-research critique or skeptic review of the series was read. The CEFAA's earlier cases, such as the 2000 Army plane case, are discussed in UFO literature and the press, as the linked events show. Coverage of the 2014 Chilean Navy helicopter video, which press reports tie to the CEFAA, is a lead not yet recorded. This side of the record is the thinnest, and later work should look for Chilean press, UFO-research periodicals and skeptic writing on the SEFAA's case files.
@@ -38,5 +42,8 @@ This setup found no outside study of the published files: no press coverage, UFO
 
 - When the 2018 and 2019 case files were first published (`oq-chile-sefaa-first-publication`).
 - What happened to the unpublished case numbers and to the CEFAA's case papers of 1997-2017 (`oq-chile-sefaa-unpublished-cases`).
+- The year compilations for 2018 and 2019 (236 files, 54 not identical to a monthly file) are not read.
+- Whether the site listings of the June and July 2026 posts changed after the first reading (the two were first described the wrong way round).
+- Whether cases 2131 and 2132 (Punta Arenas) are one light sent twice.
 - How the classes changed over time and what the written procedure says (`oq-chile-sefaa-classification`).
 - Which satellite the 1992 image came from, GOES-7 or GOES-8 (`cf-chile-sefaa-goes-image`), and the time of the Lan 045 approach (`cf-chile-sefaa-lan045-time`).
