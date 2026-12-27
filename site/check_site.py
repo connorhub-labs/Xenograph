@@ -5,7 +5,7 @@ Checks:
   * every internal link (href/src, including #fragments) resolves to a generated file / element id
   * every HTML page has the "For developers and AI agents" links (footer), the llms.txt alternate link, a meta description
     and the AI-agent comment at the top of <body>
-  * every HTML page has a canonical link and an og:url on the base URL (--base-url), and the two agree; no
+  * every HTML page has a canonical link on the base URL (--base-url), and an og:url, if any, agrees with it; no
     in-page link (<a>, <img>, <form>...) points at the base URL, so a copy served elsewhere still works
   * llms.txt, robots.txt, sitemap.xml, favicon.svg, the stylesheet, the collections index and one JSON file
     per event and per collection exist; every sitemap URL maps to a generated page
@@ -25,8 +25,8 @@ Checks:
     label, they have no name field in the data, and every link to them reads as their label
   * search engines and AI crawlers (site/site_seo.py): robots.txt allows every named crawler and links the
     sitemap index; every child sitemap is within the limits, every URL in it is a page and every page (but 404)
-    is in one; every page has a unique <title> and meta description, Open Graph and Twitter tags with the card
-    image, JSON-LD that parses (BreadcrumbList with a breadcrumb trail, Event on event pages, Article on
+    is in one; every page has a unique <title> and meta description, Open Graph tags (title, description, the card
+    image) and twitter:card summary_large_image, JSON-LD that parses (BreadcrumbList with a breadcrumb trail, Event on event pages, Article on
     narratives, Person only on public people's pages, never ClaimReview); the home page has Dataset (licence,
     distribution to GitHub and Hugging Face), WebSite and SearchAction; llms.txt links llms-full.txt and the
     API; llms-full.txt holds AGENTS.md, SOURCING.md, citing and every compiled event, topic, claim, collection
@@ -243,7 +243,7 @@ def page_findings(out, rel, p, base, exists):
         items.append(f"{rel}: no <h1>")
     if not (p.canonical or "").startswith(base + "/"):
         items.append(f"{rel}: canonical link {p.canonical!r} is not on {base}")
-    elif p.og_url != p.canonical:
+    elif p.og_url is not None and p.og_url != p.canonical:   # og:url is left out (the canonical link is the address)
         items.append(f"{rel}: og:url {p.og_url!r} differs from the canonical link {p.canonical!r}")
     for tag, href in p.links:
         if tag != "link" and href.startswith(base):
@@ -277,9 +277,12 @@ def seo_page_findings(rel, p, base, private):
         return errors, None, None, False
     if not p.title:
         errors.append(f"{rel}: no <title>")
-    for k in ("og:type", "og:title", "og:description", "og:image", "twitter:card", "twitter:title"):
+    # the link preview: og:type defaults to website, and X reads twitter:title / description / image from og:
+    for k in ("og:title", "og:description", "og:image", "twitter:card"):
         if not p.meta.get(k):
             errors.append(f"{rel}: no {k}")
+    if p.meta.get("twitter:card") and p.meta["twitter:card"] != "summary_large_image":
+        errors.append(f"{rel}: twitter:card is not summary_large_image")
     if (p.meta.get("og:image") or "") != base + build_site.OG_IMAGE:
         errors.append(f"{rel}: og:image is not {base}{build_site.OG_IMAGE}")
     types = []
@@ -1068,7 +1071,7 @@ def check_seo(out, site, pages, found):
     return errors
 
 
-SEARCH_FORM = re.compile(r'<form class="search-form[^"]*" role="search" action="/search/" method="get">.*?name="q"', re.S)
+SEARCH_FORM = re.compile(r'<form class="search-form[^"]*" role="search" action="/search/"(?: method="get")?>.*?name="q"', re.S)
 CRUMBS = re.compile(r'<nav class="crumbs" aria-label="Breadcrumb"[^>]*><ol>(.*?)</ol></nav>', re.S)
 MAIN_NAV = re.compile(r'<nav class="site-nav" id="site-nav" aria-label="Main"><ul>(.*?)</ul></nav>', re.S)
 

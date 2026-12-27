@@ -106,7 +106,7 @@ SEARCH_TYPES = ["Full case", "Short entry", "Hearing or briefing", "Topic", "Cla
 HUB_TYPES = ("Full case", "Short entry", "Hearing or briefing", "Topic", "Claim", "File collection")
 EVENT_SUBDIRS = ("decades", "countries")       # /events/<subdir>/ browse pages; no event slug may use these
 
-# (The header logo is site/templates/partials/logo.svg.)
+# (The header logo is site/logo.svg, copied to /assets/logo.svg and shown with an <img>.)
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" '
            'fill="#0F6E6A"/><path d="M19 19 L45 45 M45 19 L19 45" stroke="#F4F5F2" stroke-width="5" '
            'stroke-linecap="round"/><circle cx="32" cy="32" r="6" fill="#0F6E6A" stroke="#F4F5F2" '
@@ -393,9 +393,29 @@ def avail_badge(status):
     return badge(AVAIL_LABEL.get(status, status or "status not given"), kind)
 
 
+# Whitespace between two tags of these elements never shows: they are block boxes (or not rendered at all) everywhere
+# on the site. Lists (ul, ol, li: .in-list is inline), dt / dd, inline elements and text are left alone.
+_WS_SAFE = (r"html|head|body|meta|link|title|base|main|header|footer|section|article|nav|aside|details|summary|"
+            r"h[1-6]|p|div|table|thead|tbody|tfoot|tr|form|fieldset|figure|figcaption|hr|br")
+_WS_BETWEEN = re.compile(r"(<(?:/?)(?:" + _WS_SAFE + r")\b[^<>]*>)\s+(?=</?(?:" + _WS_SAFE + r")\b)", re.I)
+_WS_KEEP = re.compile(r"(<(pre|textarea|script|style)\b.*?</\2\s*>)", re.I | re.S)
+
+
+def trim_whitespace(doc):
+    """Drop whitespace-only text between two block-level tags (_WS_SAFE); never inside pre, textarea, script or
+    style, and never in running text (a space between inline elements or words is kept)."""
+    parts = _WS_KEEP.split(doc)
+    out = []
+    for i in range(0, len(parts), 3):        # split() gives text, kept element, its tag name, text, ...
+        out.append(_WS_BETWEEN.sub(r"\1", parts[i]))
+        if i + 1 < len(parts):
+            out.append(parts[i + 1])
+    return "".join(out)
+
+
 def jsonld_json(obj):
     """JSON for a <script type="application/ld+json"> block (base.html writes the tag)."""
-    return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
 # One shared Jinja environment (site/templating.py); Site.__init__ adds the Site itself as the global `site`.
@@ -1346,14 +1366,36 @@ class Site(BR.BrowsePages):
         seen.setdefault(text, path)
         return text
 
-    def ld_json(self, path, ld, crumbs):
-        """The page's JSON-LD (a JSON string): its own node(s) plus a BreadcrumbList, as one @graph."""
+    def ld_json(self, path, ld, crumbs, description=None):
+        """The page's JSON-LD (a JSON string): its own node(s) plus a BreadcrumbList, as one @graph.
+        Left out because the page already says it: a node's "url" when it is the page's own address (the canonical
+        link), "version" when "citation" names the release, a "description" that is the meta description, the YAML
+        copy among "encoding" (the page's <link rel=alternate type=application/yaml>), and the last breadcrumb's
+        "item" (the current page; schema.org and Google allow it to be omitted)."""
         nodes = [] if not ld else list(ld) if isinstance(ld, list) else [ld]
         nodes = [{k: v for k, v in n.items() if k != "@context"} for n in nodes]
+        here = self.base + path
+        for n in nodes:
+            if n.get("url") == here and "@id" not in n:
+                del n["url"]
+            if "version" in n and str(n.get("citation", "")).endswith("@" + str(n["version"])):
+                del n["version"]
+            if description and isinstance(n.get("description"), str) and \
+                    SEO.short(n["description"], 200) == description:
+                del n["description"]
+            if isinstance(n.get("encoding"), list):
+                enc = [e for e in n["encoding"] if e.get("encodingFormat") != "application/yaml"]
+                if enc:
+                    n["encoding"] = enc[0] if len(enc) == 1 else enc
+                else:
+                    del n["encoding"]
         if crumbs:
             items = []
             for i, (t, h, *_k) in enumerate(crumbs, 1):
-                items.append({"@type": "ListItem", "position": i, "name": t, "item": self.base + (h or path)})
+                item = {"@type": "ListItem", "position": i, "name": t}
+                if h or i < len(crumbs):
+                    item["item"] = self.base + (h or path)
+                items.append(item)
             nodes.append({"@type": "BreadcrumbList", "itemListElement": items})
         if not nodes:
             return ""
@@ -1394,9 +1436,9 @@ class Site(BR.BrowsePages):
             site_name=SITE_NAME, page_title=page_title, title=title, description=description, url=url,
             og_type=og_type, og_image=self.base + OG_IMAGE, robots=robots, fonts_url=FONTS,
             verification_meta=SEO.verification_pairs(self.verify) if path == "/" else [],
-            alternates=[("application/yaml", self.gh_raw(p), f"Source record: {p}") for p in yaml_paths]
+            alternates=[("application/yaml", self.gh_raw(p), "Source record") for p in yaml_paths]
             + list(extra_alt),
-            ld_json=self.ld_json(path, ld, crumbs), release=self.release, agents_url=self.gh_blob("AGENTS.md"),
+            ld_json=self.ld_json(path, ld, crumbs, description), release=self.release, agents_url=self.gh_blob("AGENTS.md"),
             repo_url=self.repo, hf_url=HF_URL, cc_by_url=CC_BY, license_url=self.gh_blob("LICENSE"),
             nav=nav, hide_header_search=(path == "/search/"), sidebar=Html(sidebar) if sidebar else None, side_cls=side_cls,
             crumbs_html=self.macro("ui", "crumbs", crumb_items) if crumbs else "",
@@ -1405,7 +1447,7 @@ class Site(BR.BrowsePages):
             hub=hub, search=search)
         ctx.update(page_ctx or {})
         doc = self.tpl.render(template, **ctx)
-        self.write(path, str(doc) + "\n")
+        self.write(path, trim_whitespace(str(doc)) + "\n")
         if path != "/404.html" and not robots:
             self.pages.append(path)
 
@@ -2189,7 +2231,7 @@ class Site(BR.BrowsePages):
                    "event": clean(ev), "referenced_by": refs,
                    "members": {g: [clean(self.by_id[m][1]) for m in lst or [] if m in self.by_id]
                                for g, lst in (ev.get("members") or {}).items()}}
-        self.write(f"/data/events/{slug}.json", json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + "\n")
+        self.write(f"/data/events/{slug}.json", json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n")
 
     def stub_table(self, stubs):
         rows = []
@@ -2421,7 +2463,7 @@ class Site(BR.BrowsePages):
         if self.pictures_for.get(ev["id"]):
             payload["pictures"] = [dict(clean(p), **({"file_url": self.picture_src(p)} if self.picture_src(p) else {}))
                                    for p in self.pictures_for[ev["id"]]]
-        self.write(f"/data/events/{slug}.json", json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + "\n")
+        self.write(f"/data/events/{slug}.json", json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n")
 
     # ---- pictures (data/pictures/): hosted figures and credited links
     @staticmethod
@@ -2789,7 +2831,7 @@ class Site(BR.BrowsePages):
                            "Events are listed by id and page; their own JSON files hold their records.",
                    "collection": clean(col), "members": members}
         self.write(f"/data/collections/{slug}.json",
-                   json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + "\n")
+                   json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n")
 
     # ------------------------------------------------------------------ claims and topics
     def claim_card(self, cl):
@@ -2849,7 +2891,7 @@ class Site(BR.BrowsePages):
                    "note": "Generated from the YAML records; the records in the repository win if they differ. A claim "
                            "or topic holds no verdict: official and research answers are attributed, like the claim.",
                    kind: clean(rec), "members": members}
-        self.write(f"/data/{kind}s/{slug}.json", json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=False) + "\n")
+        self.write(f"/data/{kind}s/{slug}.json", json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n")
 
     def build_topics_index(self):
         lead = ("Topics are the big subjects as UFO and encounter literature uses them: a hub for each, with the claims "
@@ -3434,7 +3476,7 @@ class Site(BR.BrowsePages):
                                   write_up_page=(f"{self.base}/media/sources/{self.source_slug(r['write_up'])}/"
                                                  if r["write_up"] else None))
                              for r in rows]}
-        self.write("/data/media.json", json.dumps(payload, ensure_ascii=False, indent=1) + "\n")
+        self.write("/data/media.json", json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n")
 
     def build_source_writeup(self, rel, rows):
         """A docs/sources/ write-up as a page under /media/sources/<file name>/."""
@@ -3535,7 +3577,7 @@ class Site(BR.BrowsePages):
         self.write("/favicon.svg", FAVICON)
         self.flush_writes()
         os.makedirs(os.path.join(self.out, "assets"), exist_ok=True)
-        for fn in ("site.css", "search.js", "browse.js"):
+        for fn in ("site.css", "search.js", "browse.js", "logo.svg"):   # logo.svg: the header logo, one shared file
             shutil.copyfile(os.path.join(HERE, fn), os.path.join(self.out, "assets", fn))
         # hosted pictures (public domain / open licence; the validator checks rights, size and checksum)
         for pic in self.recs.get("picture") or []:

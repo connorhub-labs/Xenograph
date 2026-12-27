@@ -15,7 +15,7 @@ stubs = [e for e in events if e.get("record_status") == "stub"]
 procs = [e for e in events if kind(e) == "proceeding"]
 full = [e for e in events if e not in stubs and e not in procs]
 pick = []
-pick += random.sample(stubs, 6) + random.sample(procs, min(5, len(procs)))
+pick += random.sample(stubs, min(6, len(stubs))) + random.sample(procs, min(5, len(procs)))
 cats = {}
 for e in full:
     cats.setdefault(e.get("category"), []).append(e)
