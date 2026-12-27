@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 102 | 65 | 208 | 523 |
+| [Books](#books) | 3 | 5 | 140 | 102 | 65 | 210 | 525 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 73 | 112 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 162 | 79 | 294 | **731** |
+| **All** | 4 | 9 | 183 | 162 | 79 | 296 | **733** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -217,6 +217,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *UFOs and Outer Space Mysteries* (`doc-oberg-1982-ufos-and-outer-space-mysteries`) | James Oberg | 1982 | Known second-hand | [Tunguska event, Central Siberia, 30 June 1908](events/tunguska-1908.md) |  |
 | *MUFON 1983 UFO Symposium Proceedings (Richard F. Haines, aircrew sightings)* (`doc-haines-1983-mufon-symposium`) | Richard F. Haines | 1983 | Not located | [Odessa, Washington, 10 December 1952](events/odessa-washington-1952-12-10.md) |  |
 | *O Livro Branco dos Discos Voadores (Bulher and Pereira)* (`doc-bulher-pereira-1983-livro-branco-dos-discos-voadores`) | not stated | 1983 | Not located | [La Baleia hospital, Belo Horizonte (Minas Gerais), 14 September 1967](events/la-baleia-1967-09-14.md) |  |
+| *The Pennine UFO Mystery* (`doc-todmorden-1980-randles-pennine-ufo-mystery-1983`) | Jenny Randles | 1983 | Not located | Todmorden, West Yorkshire, 28 November 1980: constable, dome-shaped object over Burnley Road, lapse in time (`evt-todmorden-west-yorkshire-1980-11-28`) |  |
 | *UFO Contact at Pascagoula* (`doc-hickson-mendez-1983-ufo-contact-at-pascagoula`) | Charles Hickson and William Mendez | 1983 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
 | *UFOs: A History, 1950 January-March (Farmington entries, pp. 56-65, 72)* (`doc-gross-1983-ufos-a-history-vol5-1950-jan-mar`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | 1983 | Pointer only | [Farmington, New Mexico, 17 March 1950](events/farmington-new-mexico-1950-03-17.md); [Stuttgart, Arkansas, 20 March 1950](events/stuttgart-arkansas-1950.md) |  |
 | *UFOs: The Case for Scientific Myopia* (`doc-seers-1983-case-for-scientific-myopia`) | Stanley Seers | 1983 | Not located | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
@@ -446,6 +447,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Brad Sparks, Blue Book Unknowns Catalogue, case 913, p. 189* (`doc-sparks-bb-unknowns-catalogue-913`) | Brad Sparks | n.d. | Not located | [Sonoma, California, 10 January 1953: a small silvery object that turned, stopped and climbed, seen by two men](events/sonoma-california-1953-01-10.md) |  |
 | *Brad Sparks, Blue Book Unknowns, case 1447, p. 284* (`doc-sparks-2013-blue-book-unknowns-red-bluff`) | Brad Sparks | n.d. | Not located | [Red Bluff, California, 1960 (two policemen)](events/red-bluff-california-1960.md) |  |
 | *Brad Sparks, The Blue Book Unknowns, Case 23 (Emmett, Idaho)* (`doc-sparks-blue-book-unknowns-case-23`) | Brad Sparks | n.d. | Not located | [Boise to Emmett, Idaho / Ontario, Oregon, 4 July 1947 (United Air Lines crew)](events/boise-idaho-1947-07-04.md) |  |
+| *Chance Encounters in the Valley of Lights* (`doc-todmorden-1980-moran-chance-encounters-valley-of-lights`) | Rik Moran | n.d. | Not located | Todmorden, West Yorkshire, 28 November 1980: constable, dome-shaped object over Burnley Road, lapse in time (`evt-todmorden-west-yorkshire-1980-11-28`) |  |
 | *Clark, encyclopedia entry on the Gwinner landing (3rd ed. p. 950; 4th ed. p. 1064)* (`doc-clark-ufo-encyclopedia-gwinner`) | Jerome Clark | n.d. | Not located | [Gwinner, North Dakota, 13 September 1966 (a boy reports a domed object landing in a field; three ground impressions)](events/gwinner-1966.md) |  |
 | *Cobras Criadas* (`doc-maklouf-carvalho-cobras-criadas`) | Luiz Maklouf Carvalho | n.d. | Known second-hand | [Barra da Tijuca photographs, Brazil, 7 May 1952](events/barra-da-tijuca-1952.md) |  |
 | *Contactees (Redfern), discussion of Schmidt, p. 120* (`doc-redfern-contactees-schmidt`) | Nick Redfern | n.d. | Not located | [Kearney, Nebraska (Reinhold Schmidt), 5 November 1957](events/kearney-nebraska-1957.md) |  |
