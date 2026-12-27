@@ -41,7 +41,7 @@ private magazine). Academic: none found. The critical and academic sides are thi
 
 ## 2. The issues on IAPSOP
 
-The table lists every file on the IAPSOP index page as read on 26 December 2026, in the page's order, with the size the server reports. "Era" is the editor by year, approximate at the changes (section 4). Page counts were checked only for the four issues read case by case; a file much smaller than its neighbours is flagged.
+**All 240 files in this table have been read**, three issues at a time, and each article that reports a case or a sighting has its own record (section 7). The table lists every file on the IAPSOP index page as read on 26 December 2026, in the page's order, with the size the server reports. "Era" is the editor by year, approximate at the changes (section 4). Page counts were checked only for the four issues read case by case; a file much smaller than its neighbours is flagged.
 
 | # | Vol. | No. | Date (IAPSOP label) | Size MB | Era (approx.) | Notes |
 |---|---|---|---|---|---|---|
@@ -467,4 +467,16 @@ would add (each would need sources beyond the magazine):
 - Mastheads: when each editor's name first and last appears (`oq-fsr-editors-mastheads`).
 - Missing numbers and the supplements and special issues not on IAPSOP (`oq-fsr-missing-issues`).
 - Four doubtful IAPSOP labels (`oq-fsr-doubtful-labels`).
-- The 236 issues not yet read case by case, including the late-1971 and 1972 issues that should carry the Delphos case.
+- The 236 issues not read case by case in the trial were later read article by article for records (section 7); the case-by-case index, with an exact or possible match of every case to the archive's events, exists only for the four trial issues.
+
+## 7. What the articles are
+
+**How many.** The magazine's pages are summarised in 1,295 article records (`doc-fsr-...`, plus a few older records filed under the writer's name). By the date printed on the issue: about 79 from the 1950s, 297 from the 1960s, 412 from the 1970s, 234 from the 1980s, 196 from the 1990s and 77 from 2000 on. The counts follow the number of issues read and the number of articles each carried; they say nothing about how many cases were reported.
+
+**What kinds of article.** The counts below come from the wording of the summaries, so they overlap and are approximate. About 650 summaries describe an investigation, interview or inquiry by the writer or a named investigator; about 400 are translations (French, Spanish, Portuguese, Italian, Russian and others); about 360 retell newspaper or wire stories; about 210 are readers' letters; about 100 are short "World Round-up" items. Many articles belong to more than one group: a translated investigation, for instance. Essays and theory with no dated case are mostly not recorded.
+
+**A private magazine.** Flying Saucer Review was published by a private company, not by any government body or learned society. Every article is the account or opinion of its writer, passed by the editors. When a record says an article reports a sighting, it says what the writer reported; it does not say what was seen. Where the archive already holds the case from other sources, the article is listed among that event's sources, and the two are not merged.
+
+**What is missing.** The 240 files are not the whole magazine. The numbers not on IAPSOP are listed in section 2 (among them all of vol. 50 and most of vols. 49 and 51); most Case Histories supplements and special issues are not there, and the issues after 2006 are not there. Two files, both labelled vol. 8 no. 6 (November/December 1962 and December 1962), carry the same articles under different page numbers; both were read, so four letters and articles have two records each (see `oq-fsr-doubtful-labels`). The three Stringfield "Retrievals of the Third Kind" records (`doc-stringfield-1979-fsr-retrievals-pt1`, `doc-stringfield-1979-fsr-retrievals-third-kind-pt1` and the part 2 record) were made from copies at the Internet Archive and are kept as they are; they probably overlap, and none has been merged with another. Page numbers are printed numbers where the scan shows them and are worked out from the contents list where the page edges were cropped.
+
+**Checks.** Twenty article records from twenty different issues (1956 to 2006) were compared again with the scans for title, author, printed pages, date and the numbers in the summary. One of the twenty had a wrong value (a count of drawings) and was corrected; a second record of the same letter gave its writer wrongly and was corrected too.
