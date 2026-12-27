@@ -35,6 +35,7 @@ members:
     - rpt-1955-05-23-kilgallen-british-wreckage
   documents:
     - doc-kilgallen-1955-05-23-ins-british-saucer-wreckage
+    - doc-fsr-1955-07-unsigned-ufo-crash-in-britain
     - doc-pgross-1955-05-23-kilgallen-affair
     - doc-pgross-spitzberg47
     - doc-stringfield-1978-08-muj-retrievals-pt2
@@ -96,6 +97,17 @@ timeline:
       - ref: doc-pgross-1955-05-23-kilgallen-affair
         strength: secondary_only
       - ref: doc-stringfield-1978-08-muj-retrievals-pt2
+        strength: verified_ocr_or_transcription
+  - when: Jul-Aug 1955
+    start: 1955-07
+    what: Flying Saucer Review (vol. 1 no. 3, p. 6) prints the dispatch from a Los Angeles paper under the title "U.F.O. Crash
+      in Britain?", with a London dateline of 22 May; it names no place or date for the wreckage. The magazine says it tried
+      without success to trace the source, and quotes the news agency's London news editor saying they "drew a blank".
+      This printing is earlier than the 1978 quotation.
+    records:
+      - rpt-1955-05-23-kilgallen-british-wreckage
+    sources:
+      - ref: doc-fsr-1955-07-unsigned-ufo-crash-in-britain
         strength: verified_ocr_or_transcription
   - when: August 1978
     start: 1978-08
@@ -203,6 +215,21 @@ conflicts:
       - ana-clark-1992-kilgallen-text-differs
       - ana-gross-2007-kilgallen-no-spitsbergen
     next_step: 'Lean: the quoted text, which is the only wording read. Next: the original INS or Journal-American print.'
+  - id: cf-kilgallen-dateline
+    record: rpt-1955-05-23-kilgallen-british-wreckage
+    field: start
+    description: The London dateline of the dispatch.
+    status: open
+    candidates:
+      - value: London, 23 May 1955 (the date the report records)
+        refs:
+          - doc-pgross-1955-05-23-kilgallen-affair
+          - doc-stringfield-1978-08-muj-retrievals-pt2
+      - value: London, 22 May (the Flying Saucer Review printing of July-August 1955, taken from a Los Angeles paper; the
+          year is not printed in the item)
+        refs:
+          - doc-fsr-1955-07-unsigned-ufo-crash-in-britain
+    next_step: 'Lean: none; nothing is picked. Next: the Los Angeles print and the original agency text.'
   - id: cf-doolittle-place
     record: evt-spitsbergen-1947
     field: details
@@ -260,6 +287,11 @@ claims_ledger:
     refs:
       - doc-stringfield-1978-08-muj-retrievals-pt2
       - doc-pgross-1955-05-23-kilgallen-affair
+  - claim: The magazine could not trace the dispatch's unnamed source.
+    status_as_written: 'Flying Saucer Review, July-August 1955, p. 6: it says it made big efforts without success, and
+      cites the agency''s London news editor ("drew a blank"). Verification: verified_ocr.'
+    refs:
+      - doc-fsr-1955-07-unsigned-ufo-crash-in-britain
   - claim: Doolittle went to Sweden in 1946 to inspect a saucer crashed in Spitzbergen.
     status_as_written: Lear's statement, no source; the Gazette records Doolittle in Stockholm in August 1946 on Shell business.
     refs:

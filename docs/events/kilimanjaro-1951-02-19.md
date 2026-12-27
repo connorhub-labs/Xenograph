@@ -12,14 +12,14 @@ On the morning of 19 February 1951 the captain, the radio officer and passengers
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 19 | 7 secondary_only, 7 known_unlocated, 3 verified_ocr, 2 located |
+| Documents | 19 | 7 secondary_only, 6 known_unlocated, 4 verified_ocr, 2 located |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 10 | 10 open |
 | Open questions | 6 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

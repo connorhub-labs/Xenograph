@@ -15,14 +15,14 @@ At about 9 a.m. on Wednesday 19 January 1966 a 28-year-old banana grower, George
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 43 | 28 verified, 8 known_unlocated, 5 secondary_only, 2 verified_ocr |
+| Documents | 43 | 28 verified, 7 known_unlocated, 5 secondary_only, 3 verified_ocr |
 | People | 18 | 17 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 15 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 17 | 15 open, 2 resolved_by_primary |
 | Open questions | 12 |  |
-| Timeline entries | 33 |  |
+| Timeline entries | 34 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

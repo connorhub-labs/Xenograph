@@ -10,14 +10,14 @@ On the evening of 21 March 1990 Soviet air-defence units in the Pereslavl-Zaless
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 13 | 6 located, 4 known_unlocated, 3 verified_ocr |
+| Documents | 14 | 6 located, 4 verified_ocr, 4 known_unlocated |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 6 |  |
-| Timeline entries | 14 |  |
+| Timeline entries | 15 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

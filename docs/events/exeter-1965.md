@@ -8,14 +8,14 @@ Reports say what was reported. The Air Force's changing positions and the later 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 8 | 1 Project Blue Book, 7 from other documents |
-| Documents | 32 | 24 verified, 4 verified_ocr, 2 located, 2 known_unlocated |
+| Documents | 33 | 24 verified, 5 verified_ocr, 2 located, 2 known_unlocated |
 | People | 26 | 22 named (public role or publicly tied to the case), 4 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 15 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 18 | 17 open, 1 resolved_by_primary |
 | Open questions | 7 |  |
-| Timeline entries | 32 |  |
+| Timeline entries | 33 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

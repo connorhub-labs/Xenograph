@@ -51,6 +51,9 @@ members:
     - rpt-1967-07-27-falcon-lake-site-trace
     - rpt-1968-05-21-falcon-lake-metal-pieces
   documents:
+    - doc-fsr-1981-06-rutkowski-falcon-lake-incident-part-1
+    - doc-fsr-1981-08-rutkowski-falcon-lake-incident-part-2
+    - doc-fsr-1981-11-rutkowski-falcon-lake-incident-part-3
     - doc-lac-foia-p24-rcmp-file-hq-400-q-5-michalak-drawing-1969
     - doc-calgary-herald-1967-05-23-heat-from-saucer-burns-shirt
     - doc-hayes-2020-canadian-encyclopedia-ufos-in-canada
@@ -534,6 +537,39 @@ timeline:
     sources:
       - ref: doc-rutkowski-1980-falcon-lake-incident
         strength: verified_ocr_or_transcription
+  - when: Jun 1981 (Flying Saucer Review)
+    start: 1981-06
+    what: 'Chris Rutkowski (Flying Saucer Review vol. 27 no. 1, pp. 14-16, Part 1, "Prologue: 1967") retells the day as Michalak
+      reported it: he left the motel at 5.30 a.m., found a quartz vein by 9 a.m., and at 12.15 p.m. saw two red oval objects
+      descend, one landing about 160 ft away; he approached to within 60 ft, was burned, walked to the highway where a police
+      officer heard him and left, and reached the motel coffee shop at about 4.00 p.m., took a bus at about 8.45 p.m. and
+      reached hospital at about 10.15 p.m. Rutkowski says he found no statement of how long Michalak stayed at the site and
+      assumes slightly over an hour. The clock times are Michalak''s as Rutkowski gives them.'
+    records:
+      - rpt-1967-05-20-falcon-lake-michalak
+    sources:
+      - ref: doc-fsr-1981-06-rutkowski-falcon-lake-incident-part-1
+        strength: verified_ocr_or_transcription
+  - when: Aug 1981 (Flying Saucer Review)
+    start: 1981-08
+    what: 'Rutkowski (Flying Saucer Review vol. 27 no. 2, pp. 15-18, Part 2) surveys the site finding, the radiation (Hunt''s
+      smear about 0.5 x 8 in. and under 100 square inches; Whiteshell results as natural uranium ore; a June 1979 re-analysis at
+      the University of Manitoba he reads as natural uranium decay; a CAPRO investigator''s claim of much higher readings), the
+      two W-shaped silver bars found a year later and their differing analyses, and the burns, blood counts and later
+      allergic-type episodes. The readings are his and those he cites.'
+    records:
+      - rpt-1967-07-27-falcon-lake-site-trace
+    sources:
+      - ref: doc-fsr-1981-08-rutkowski-falcon-lake-incident-part-2
+        strength: verified_ocr_or_transcription
+  - when: Nov 1981 (Flying Saucer Review)
+    start: 1981-11
+    what: 'Part 3 (vol. 27 no. 3, pp. 21-25) is the same survey as the 1980 essay below, here in print: Mayo Clinic findings, the
+      21 May 1967 interview, the RCAF inquiry, Commons questions, the radium and metal samples and theories that it was
+      staged, with Rutkowski''s own view that something unusual happened but no evaluation is possible.'
+    sources:
+      - ref: doc-fsr-1981-11-rutkowski-falcon-lake-incident-part-3
+        strength: verified_ocr_or_transcription
   - when: '1999'
     start: '1999'
     what: Stefan Michalak dies, aged 83 (CBC 2017).
@@ -611,6 +647,10 @@ conflicts:
       - value: more than half an hour (DND initial report)
         refs:
           - doc-dnd-1967-05-falcon-lake-initial-report-annex-f
+      - value: about half an hour sitting on a rock sketching after the hatch opened, the whole stay assumed to be slightly over an hour (Rutkowski, Flying Saucer Review, Jun 1981, Part 1); landed for at least 45 minutes (Part 2, Aug 1981)
+        refs:
+          - doc-fsr-1981-06-rutkowski-falcon-lake-incident-part-1
+          - doc-fsr-1981-08-rutkowski-falcon-lake-incident-part-2
       - value: a good 45 minutes, hatch open after about 10 (interview)
         refs:
           - doc-rcmp-1967-05-24-michalak-interview-transcript
@@ -653,9 +693,10 @@ conflicts:
       - value: about 100 ft (interview)
         refs:
           - doc-rcmp-1967-05-24-michalak-interview-transcript
-      - value: 160 ft (Condon)
+      - value: 160 ft (Condon; Rutkowski, Flying Saucer Review, Jun 1981, who adds an approach to within 60 ft)
         refs:
           - doc-condon-1968-scientific-study-ufos
+          - doc-fsr-1981-06-rutkowski-falcon-lake-incident-part-1
       - value: a few hundred feet (CFHQ)
         refs:
           - doc-cfhq-1967-12-19-letter-university-of-toronto
@@ -832,6 +873,9 @@ conflicts:
       - value: he tried to tell the RCMP at Falcon but they said they could do nothing (Tribune)
         refs:
           - doc-winnipeg-tribune-1967-05-22-i-was-burned-by-ufo
+      - value: an RCMP car passed, turned and an officer heard his story, said he had other duties and left (Rutkowski, Flying Saucer Review, Jun 1981, Part 1)
+        refs:
+          - doc-fsr-1981-06-rutkowski-falcon-lake-incident-part-1
       - value: a policeman drove past or turned back and left (Iron Skeptic's summary of supporters' accounts)
         refs:
           - doc-ironskeptic-michalak-no-aliens-required
@@ -860,6 +904,20 @@ conflicts:
       - value: irregular round burns the size of a silver dollar; the grid photo dates from 1968 (Wikipedia)
         refs:
           - doc-wikipedia-2026-falcon-lake-incident
+  - id: cf-falcon67-afternoon-times
+    record: rpt-1967-05-20-falcon-lake-michalak
+    field: observed.start
+    description: Clock times of the sighting and of the afternoon and evening after it.
+    status: open
+    candidates:
+      - value: about 12:00 for the sighting (12:12 CDT in Condon); motel about 13:30, highway patrol about 15:00, detachment about 15:30, and the 8:10 p.m. bus (RCMP reports, as in the timeline)
+        refs:
+          - doc-condon-1968-scientific-study-ufos
+          - doc-rcmp-1967-06-18-solotki-highway-patrol-report
+      - value: 12.15 p.m. for the sighting; motel coffee shop about 4.00 p.m., after the police officer had left; bus about 8.45 p.m.; hospital about 10.15 p.m. (Rutkowski, Flying Saucer Review, Jun 1981; he notes no time at the site was found)
+        refs:
+          - doc-fsr-1981-06-rutkowski-falcon-lake-incident-part-1
+    next_step: 'Lean: none; nothing is picked. Next: the RCMP detachment log and the bus company schedule.'
   - id: cf-falcon67-site-location
     record: rpt-1967-05-20-falcon-lake-michalak
     field: location
@@ -953,6 +1011,9 @@ conflicts:
       - value: possible old disposal of clinic material (Radiation Protection Division theory, HQ memo)
         refs:
           - doc-rcmp-1967-08-10-davis-report-case-reopened
+      - value: natural uranium decay, from a June 1979 re-analysis at the University of Manitoba and the 1968 Whiteshell results (Rutkowski, Flying Saucer Review, Aug 1981); a CAPRO investigator claims Hunt's check found much higher levels
+        refs:
+          - doc-fsr-1981-08-rutkowski-falcon-lake-incident-part-2
       - value: finely crushed uranium ore (Millman; Traill for the metal)
         refs:
           - doc-nrc-1969-02-04-millman-letter-radioactivity
@@ -973,6 +1034,9 @@ conflicts:
       - value: two W-shaped bars about 4.5 in (Condon)
         refs:
           - doc-condon-1968-scientific-study-ufos
+      - value: two W-shaped silver bars about 4.5 in. long, high purity with low copper and cadmium, like sterling or sheet silver (Craig, as quoted by Rutkowski from Condon); silver concentration much higher than in commercial silver (Cannon, 1969, as quoted by Rutkowski) (Flying Saucer Review, Aug 1981)
+        refs:
+          - doc-fsr-1981-08-rutkowski-falcon-lake-incident-part-2
       - value: 93 and 96 per cent silver, not itself radioactive (Traill)
         refs:
           - doc-nrc-1968-06-13-traill-memo-metal-specimens

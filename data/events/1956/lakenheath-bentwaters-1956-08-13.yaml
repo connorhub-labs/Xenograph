@@ -51,6 +51,7 @@ members:
     - rpt-1956-08-14-neatishead-radar-controller-account
   documents:
     - doc-condon-1968-scientific-study-ufos
+    - doc-fsr-1978-06-controller-ufos-over-lakenheath-letter
     - doc-usaf-1956-08-16-boi-485-lakenheath-teletype
     - doc-usaf-1956-08-31-ir-1-56-bentwaters
     - doc-bluebook-1956-lakenheath-bentwaters-case-file
@@ -217,6 +218,23 @@ timeline:
         strength: secondary_only
       - ref: doc-lakenheath-collaboration-archive-2002
         strength: secondary_only
+  - when: Jun 1978 (issue cover date)
+    start: 1978-06
+    what: 'Flying Saucer Review (vol. 24 no. 1, p. 31) prints, in its Mail Bag, a letter from a retired RAF fighter controller
+      (name withheld at his request, known to the editor) who says he was chief controller on duty at the main RAF radar
+      station in East Anglia from 23.00 on 13/14 August 1956. He disputes four points of later reports: that the Venom was
+      under Lakenheath''s control, that the pilot said his guns were locked on, that the first Venom returned short of fuel,
+      and that the two pilots'' radio talk was monitored at Lakenheath. He says he scrambled a Venom from the Battle Flight, his
+      interception team of four saw the object on the scopes, the navigator called "Contact" then "Judy", the object then
+      appeared behind the fighter within one or two sweeps, a second Venom found nothing, and at least nine RAF ground
+      personnel and two aircrew were aware of an object giving returns; he is suspicious of early ground-radar reports at
+      Lakenheath and Bentwaters because of known false returns, and says a senior Air Ministry officer interrogated them.
+      The statements are the letter-writer''s, made from memory, as he says, after a long interval.'
+    records:
+      - rpt-1956-08-14-lakenheath-venom-intercept
+    sources:
+      - ref: doc-fsr-1978-06-controller-ufos-over-lakenheath-letter
+        strength: verified_ocr_or_transcription
   - when: 1995 onward
     start: '1995'
     what: RAF aircrews are traced; the Collaboration's archive follows.
@@ -251,9 +269,25 @@ conflicts:
         refs:
           - doc-usaf-1956-08-16-boi-485-lakenheath-teletype
           - ana-wimbledon-1978-lakenheath-raf-view
+      - value: the object appeared behind the fighter within one or two sweeps and the pilot called "Lost Contact, more help" (the retired chief controller's letter, Flying Saucer Review, Jun 1978)
+        refs:
+          - doc-fsr-1978-06-controller-ufos-over-lakenheath-letter
       - value: no chase; contact unimpressive; nothing seen (23 Squadron crews)
         refs:
           - doc-wikipedia-lakenheath-bentwaters-incident
+  - id: cf-lak56-pilot-talk
+    record: rpt-1956-08-14-lakenheath-venom-intercept
+    field: details
+    description: What the pilot said and whether his radio talk was monitored at Lakenheath, as the retired controller disputes it.
+    status: open
+    candidates:
+      - value: the pilot said he had his guns locked on, the first Venom returned short of fuel, and the pilots' talk was monitored by Lakenheath watch supervisors (the later reports the controller cites, as he summarises them)
+        refs:
+          - doc-fsr-1978-06-controller-ufos-over-lakenheath-letter
+      - value: at no time did the pilot say that, the first Venom did not return short of fuel, and the pilots held no airborne conversation that Lakenheath could monitor, because only the controller's team knew the frequency (the retired chief controller's letter, Flying Saucer Review, Jun 1978)
+        refs:
+          - doc-fsr-1978-06-controller-ufos-over-lakenheath-letter
+    next_step: 'Lean: none; nothing is picked. The letter is an unnamed writer''s account from memory. Next: the 1956 teletype and the Wimbledon reply.'
   - id: cf-lak56-venom-origin
     record: rpt-1956-08-14-lakenheath-venom-intercept
     field: location
@@ -275,6 +309,9 @@ conflicts:
       - value: Lakenheath RATCC (BOI-485, Perkins)
         refs:
           - doc-usaf-1956-08-16-boi-485-lakenheath-teletype
+      - value: the main RAF radar station in East Anglia, whose interception controller vectored the Venom; never Lakenheath RTCC (the retired chief controller's letter, Flying Saucer Review, Jun 1978; the station is not named)
+        refs:
+          - doc-fsr-1978-06-controller-ufos-over-lakenheath-letter
       - value: RAF Neatishead, with Lakenheath listening on its frequency (Wimbledon)
         refs:
           - doc-lakenheath-collaboration-archive-2002

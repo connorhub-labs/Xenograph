@@ -178,6 +178,18 @@ timeline:
     sources:
       - ref: doc-outspan-1954-01-01-marais-are-we-being-watched
         strength: verified_ocr_or_transcription
+  - when: May-Jun 1963
+    start: 1963-05
+    what: 'Flying Saucer Review (vol. 9 no. 3, pp. 11-12) reprints, from the Australian Flying Saucer Magazine of May 1953,
+      "The Mount Kilimanjaro Enigma": 7 a.m. take-off, sighting at 7.20 a.m., an object over 200 ft long hanging 17 minutes,
+      then moving east and rising, with the captain''s estimate of 1,000 m.p.h. It adds that the only known photograph shows
+      a blurred spot and that the passenger who held a cine film is "supposed to have disappeared". These statements are the
+      1953 item''s and were not checked here.'
+    records:
+      - rpt-1951-02-19-kilimanjaro-lodestar-crew-passengers
+    sources:
+      - ref: doc-fsr-1963-v9n3-kilimanjaro
+        strength: verified_ocr_or_transcription
   - when: '1964'
     start: '1964-01-01'
     what: Hall lists the case in The UFO Evidence (p. 124, as cited).
@@ -201,6 +213,7 @@ conflicts:
     candidates:
       - value: Nairobi to Mombasa
         refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
           - doc-outspan-1954-01-01-marais-are-we-being-watched
           - doc-gross-patrick-kilimandjaro-1951
       - value: Nairobi to Dar es Salaam
@@ -216,8 +229,9 @@ conflicts:
       - value: 7 a.m.
         refs:
           - doc-outspan-1954-01-01-marais-are-we-being-watched
-      - value: about 07:20
+      - value: about 07:20 (take-off 7 a.m.; Flying Saucer Review 1963, reprinting a 1953 Australian item)
         refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
           - doc-nicap-lodestar-crew-kilimanjaro
           - doc-gross-patrick-kilimandjaro-1951
   - id: cf-kili51-altitude
@@ -229,8 +243,9 @@ conflicts:
       - value: about 25,000 ft
         refs:
           - doc-outspan-1954-01-01-marais-are-we-being-watched
-      - value: about 10,000 ft
+      - value: about 10,000 ft (as in the Flying Saucer Review reprint, "easily 10,000 ft. above Mount Kilimanjaro")
         refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
           - doc-nicap-lodestar-crew-kilimanjaro
           - doc-gross-patrick-kilimandjaro-1951
   - id: cf-kili51-duration
@@ -242,8 +257,9 @@ conflicts:
       - value: about 15 minutes
         refs:
           - doc-outspan-1954-01-01-marais-are-we-being-watched
-      - value: 17 minutes (captain)
+      - value: 17 minutes (captain; also the Flying Saucer Review reprint)
         refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
           - doc-nicap-lodestar-crew-kilimanjaro
       - value: about 10 minutes (Fussell)
         refs:
@@ -260,8 +276,9 @@ conflicts:
       - value: bullet-shaped, metallic
         refs:
           - doc-mombasa-clipping-flying-saucer-snapped-1951-02
-      - value: dull silver with a square-cut fin (captain)
+      - value: dull silver with a square-cut fin (captain; also the Flying Saucer Review reprint, which adds vertical dark bands)
         refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
           - doc-gross-patrick-kilimandjaro-1951
   - id: cf-kili51-direction
     field: features.motion
@@ -269,8 +286,9 @@ conflicts:
     status: open
     description: Direction of departure.
     candidates:
-      - value: eastward
+      - value: eastward (also the Flying Saucer Review reprint, rising as it went)
         refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
           - doc-nicap-lodestar-crew-kilimanjaro
           - doc-gross-patrick-kilimandjaro-1951
       - value: westward
@@ -288,6 +306,9 @@ conflicts:
       - value: 2 crew and 9 passengers (7 men, 2 women)
         refs:
           - doc-gross-patrick-kilimandjaro-1951
+      - value: nine passengers and a crew of two (Flying Saucer Review reprint)
+        refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
       - value: 9 men and 2 women
         refs:
           - doc-sunday-dispatch-1951-02-25
@@ -297,8 +318,9 @@ conflicts:
     status: open
     description: How big it was.
     candidates:
-      - value: over 200 ft
+      - value: over 200 ft (captain's estimate, as in the Flying Saucer Review reprint)
         refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
           - doc-gross-patrick-kilimandjaro-1951
       - value: two or three times an airliner
         refs:
@@ -319,6 +341,9 @@ conflicts:
       - value: photographs "non existent"
         refs:
           - doc-eaa-letter-1952-10-25
+      - value: two passengers began taking photographs; the only known public photograph shows a blurred spot, and a passenger's cine film was "quite clear" but its owner is "supposed to have disappeared" (Flying Saucer Review reprint of 1953 Australian item)
+        refs:
+          - doc-fsr-1963-v9n3-kilimanjaro
   - id: cf-kili51-sunday-post-page
     field: source_ref.pages
     record: doc-nairobi-sunday-post-1951-02-25
@@ -359,8 +384,8 @@ open_questions:
       - doc-sunday-dispatch-1951-02-25
       - doc-natal-mercury-1951-03-14
   - id: oq-kili51-research
-    question: What do the CUFOS case file, Loren Gross vol. 8 pp. 13-16 and 20, Hall p. 124 and Flying Saucer Review 9/3 add?
-      None was read.
+    question: What do the CUFOS case file, Loren Gross vol. 8 pp. 13-16 and 20 and Hall p. 124 add? None was read. Flying
+      Saucer Review 9/3 (pp. 11-12) has been read; it reprints an Australian item of May 1953.
     records:
       - doc-cufos-baller-kilimanjaro
       - doc-gross-ufos-a-history-v8-1951

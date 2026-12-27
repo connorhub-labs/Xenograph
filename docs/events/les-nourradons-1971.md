@@ -8,14 +8,14 @@ On the evening of 29 March 1971 two dance-band musicians arriving at a house by 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 7 | 6 verified, 1 known_unlocated |
+| Documents | 7 | 6 verified, 1 verified_ocr |
 | People | 6 | 5 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 6 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 12 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

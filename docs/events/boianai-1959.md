@@ -18,14 +18,14 @@ The case exercises:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 54 | 26 verified, 13 known_unlocated, 10 located, 5 verified_ocr |
+| Documents | 57 | 26 verified, 13 known_unlocated, 10 located, 8 verified_ocr |
 | People | 35 | 26 named (public role or publicly tied to the case), 5 groups, 4 pseudonymous individuals |
 | Analyses | 27 | 25 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 25 | 23 open, 2 resolved_by_primary |
+| Conflicts | 26 | 24 open, 2 resolved_by_primary |
 | Open questions | 10 |  |
-| Timeline entries | 49 |  |
+| Timeline entries | 54 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

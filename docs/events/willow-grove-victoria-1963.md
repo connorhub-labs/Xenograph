@@ -10,14 +10,14 @@ At about 7 a.m. on 15 February 1963 a farmer milking at Willow Grove, near Moe i
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 14 | 6 verified, 3 secondary_only, 3 known_unlocated, 2 verified_ocr |
+| Documents | 15 | 6 verified, 3 secondary_only, 3 known_unlocated, 3 verified_ocr |
 | People | 10 | 8 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 6 | 6 open |
 | Open questions | 6 |  |
-| Timeline entries | 14 |  |
+| Timeline entries | 15 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

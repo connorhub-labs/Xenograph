@@ -49,6 +49,11 @@ members:
     - doc-xenologist-2015-04-camera-mystery-flying-saucers
     - doc-svahn-2006-10-06-eclipse-photographs-norway
     - doc-ballesterolmos-2006-10-27-eclipse-reflection-note
+    - doc-fsr-1955-07-creighton-ukraine-sighting
+    - doc-fsr-1956-01-unsigned-scandinavian-eclipse-expedition-films-ufos
+    - doc-fsr-1972-01-bowen-doubts-about-lifjell-film
+    - doc-fsr-1991-06-densham-ministry-of-supply-film-of-two-ufos
+    - doc-fsr-1991-06-girvan-scandinavian-eclipse-expedition-films-ufos
     - doc-fotocat-1954-project-catalogue
     - doc-nicap-1964-ufo-evidence
     - doc-nicap-1954-chronology
@@ -127,6 +132,28 @@ timeline:
     sources:
       - ref: doc-svahn-2006-10-06-eclipse-photographs-norway
         strength: secondary_only
+  - when: Jul-Aug 1955
+    start: 1955-07
+    what: 'Flying Saucer Review (vol. 1 no. 3, p. 7), in an item from G. W. Creighton on a Ukrainian sighting of 30 June 1954,
+      adds one sentence: a similar object was photographed in colour by a Norwegian cameraman from a plane sent over the
+      Arctic during the eclipse, and a still was reproduced in the Daily Mail. The Ukrainian sighting itself is a different
+      place and is not part of this event.'
+    sources:
+      - ref: doc-fsr-1955-07-creighton-ukraine-sighting
+        strength: verified_ocr_or_transcription
+  - when: Jan-Feb 1956
+    start: 1956-01
+    what: 'Flying Saucer Review (vol. 2 no. 1, pp. 6-7) prints a passage from the eclipse report of a Swedish Travel Bureau
+      press officer who was one of the observers: at 2.17 p.m. over Lifjell, Telemark, at 15,000 ft and 340 mph, a fellow
+      passenger pointed out two shiny discs on the northern horizon, seen from all three planes, and the cameraman named
+      in the press, Bjornulf, filmed them. Waveney Girvan adds his account of a private London showing and of the sceptics''
+      replies (window reflections, sea-gulls, Russian planes); he says the participant had stated that the window glass
+      had been removed.'
+    records:
+      - rpt-1954-06-30-eclipse-flight-white-objects
+    sources:
+      - ref: doc-fsr-1956-01-unsigned-scandinavian-eclipse-expedition-films-ufos
+        strength: verified_ocr_or_transcription
   - when: '1964'
     start: '1964-01-01'
     what: NICAP lists the case in The UFO Evidence (summary only).
@@ -135,6 +162,30 @@ timeline:
     sources:
       - ref: doc-nicap-1964-ufo-evidence
         strength: located
+  - when: Mar-Apr 1970
+    start: 1970-03
+    what: 'Letters written in 1970 to a NICAP representative in Britain, as summarised by Charles Bowen (Flying Saucer Review
+      vol. 18 no. 1, Jan-Feb 1972, pp. 22-23): members of the eclipse party say Bjornulf filmed through a closed window, that
+      the pattern was reproduced with a similar plane on the ground at Fornebu, and that the film was shot by Conradi, not
+      Bjornulf; a signed article to that effect is said to have run in Aftenposten on 14 October 1954. Bowen says the second
+      version casts serious doubt on the film but does not prove the first one wrong. The letters themselves were not seen.'
+    sources:
+      - ref: doc-fsr-1972-01-bowen-doubts-about-lifjell-film
+        strength: verified_ocr_or_transcription
+  - when: Summer 1991
+    start: 1991-06
+    what: 'Flying Saucer Review (vol. 36 no. 2, pp. 11-13) prints Denny Densham''s recollection, from a date he places in 1958
+      or 1959, of a 16 mm roll brought to him as a film adviser to the Ministry of Supply, said to have been shot from a plane
+      by a member of a party flying from Scandinavia to watch an eclipse; he describes two rotating objects with portholes
+      passing about 20 ft above the plane. He says it was analysed at Farnborough and released to newsreels, and that he
+      does not know where the master went. The editor''s footnotes give 30 June 1954, Lifjell, and reprint the 1956 item
+      (pp. 12-13). Densham''s account of the analysis and release is his own and second-hand to the eclipse flight; no
+      record of that film was found here.'
+    sources:
+      - ref: doc-fsr-1991-06-densham-ministry-of-supply-film-of-two-ufos
+        strength: verified_ocr_or_transcription
+      - ref: doc-fsr-1991-06-girvan-scandinavian-eclipse-expedition-films-ufos
+        strength: verified_ocr_or_transcription
   - when: 6-27 October 2006
     start: '2006-10-06'
     what: Svahn and Ballester Olmos publish notes naming the camera holder and giving window reflections.
@@ -159,6 +210,9 @@ conflicts:
       - value: 4,500 m, Aftenposten via CIA digest
         refs:
           - doc-cia-1954-07-fbis-aftenposten-eclipse-film-norway
+      - value: 15,000 ft at 340 mph (box in the 1956 Flying Saucer Review item, also in the 1972 and 1991 printings)
+        refs:
+          - doc-fsr-1956-01-unsigned-scandinavian-eclipse-expedition-films-ufos
     next_step: 'Lean: the two are about 400 m apart and may be rounded differently. Next: read the Aftenposten item of 6 July
       1954.'
   - id: cf-eclipse-1954-description
@@ -188,6 +242,12 @@ conflicts:
       - value: Raun Conradi (Svahn, 2006, from later Norwegian press)
         refs:
           - doc-svahn-2006-10-06-eclipse-photographs-norway
+      - value: Bjornulf filmed the discs (report quoted in Flying Saucer Review, 1956)
+        refs:
+          - doc-fsr-1956-01-unsigned-scandinavian-eclipse-expedition-films-ufos
+      - value: Conradi shot the film, not Bjornulf (1970 letters as summarised in Flying Saucer Review, 1972)
+        refs:
+          - doc-fsr-1972-01-bowen-doubts-about-lifjell-film
     next_step: 'Lean: Conradi may have operated a camera while Bjornulf was named by the press. Next: read the Aftenposten
       report of 14 October 1954.'
   - id: cf-eclipse-1954-place
@@ -202,7 +262,37 @@ conflicts:
       - value: Near Lifjell, Norway (Svahn, 2006)
         refs:
           - doc-svahn-2006-10-06-eclipse-photographs-norway
+      - value: Lifjell, Telemark (Flying Saucer Review, 1956, from the press officer's report)
+        refs:
+          - doc-fsr-1956-01-unsigned-scandinavian-eclipse-expedition-films-ufos
     next_step: 'Lean: the later account gives a place. Next: check the Norwegian press.'
+  - id: cf-eclipse-1954-windows
+    record: rpt-1954-06-30-eclipse-flight-white-objects
+    field: details
+    description: Whether the plane windows were glazed where the film was taken.
+    status: open
+    candidates:
+      - value: Window glass had been removed (the press officer's statement, as Girvan reports it, 1956)
+        refs:
+          - doc-fsr-1956-01-unsigned-scandinavian-eclipse-expedition-films-ufos
+      - value: Bjornulf filmed through a closed window (a 1970 letter from a member of the party, as Bowen summarises it,
+          1972)
+        refs:
+          - doc-fsr-1972-01-bowen-doubts-about-lifjell-film
+    next_step: 'Lean: none; nothing is picked. Next: the Aftenposten article of 14 October 1954 and the 1970 letters.'
+  - id: cf-eclipse-1954-distance
+    record: rpt-1954-06-30-eclipse-flight-white-objects
+    field: features.distance
+    description: How far from the plane the filmed objects were, and which plane.
+    status: open
+    candidates:
+      - value: About 15-20 miles away, from one of three Scandinavian airliners (the press officer's report, 1956)
+        refs:
+          - doc-fsr-1956-01-unsigned-scandinavian-eclipse-expedition-films-ufos
+      - value: About 20 ft above a Constellation, from a roll of 16 mm film seen in 1958 or 1959 (Densham, 1991)
+        refs:
+          - doc-fsr-1991-06-densham-ministry-of-supply-film-of-two-ufos
+    next_step: 'Lean: none; Densham may describe a different film. Next: the Ministry and BBC records.'
 open_questions:
   - id: oq-eclipse-1954-who
     question: Who held the camera, and are catalogue entries 28 and 32 one event?

@@ -15,14 +15,14 @@ The best-known UFO case in the world, built in four phases, each a release:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 13 | 0 Project Blue Book, 13 from other documents |
-| Documents | 134 | 66 verified, 25 verified_ocr, 16 located, 14 secondary_only, 13 known_unlocated |
+| Documents | 139 | 66 verified, 30 verified_ocr, 16 located, 14 secondary_only, 13 known_unlocated |
 | People | 65 | 59 named (public role or publicly tied to the case), 2 groups, 4 pseudonymous individuals |
 | Analyses | 48 | 41 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 1, weather 1 |
 | Conflicts | 16 | 15 open, 1 resolved_by_primary |
 | Open questions | 11 |  |
-| Timeline entries | 62 |  |
+| Timeline entries | 65 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

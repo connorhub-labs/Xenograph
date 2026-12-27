@@ -70,6 +70,7 @@ members:
     - doc-faa-1973-coyne-near-midair-report
     - doc-fawcett-greenwood-1984-clear-intent
     - doc-fsr-22-4-ufo-helicopter-close-encounter-ohio
+    - doc-fsr-1978-01-zeidman-more-on-the-coyne-helicopter-case
     - doc-fufor-coyne-ufo-beams-green-light
     - doc-huffpost-2013-10-18-army-helicopter-ufo-scare
     - doc-iur-1988-11-coyne
@@ -332,6 +333,18 @@ timeline:
     sources:
       - ref: doc-parabunk-2018-04-02-coyne-mansfield-explained
         strength: secondary_only
+  - when: Nov 1976
+    start: 1976-11
+    what: 'Jennie Zeidman (Flying Saucer Review vol. 22 no. 4, pp. 15-19), writing for the Center for UFO Studies, gives the
+      time as 11.05 p.m., the uninterrupted observation as about 5.5 minutes and the lowest height as about 500 feet above
+      the ground (plus or minus 100), from her taped interviews with the commander, and answers Klass''s meteor reading;
+      she says a family of four and one other person who seem to have seen the event are known. The reading of the object
+      is hers.'
+    records:
+      - rpt-1973-10-18-mansfield-coyne-helicopter
+    sources:
+      - ref: doc-fsr-22-4-ufo-helicopter-close-encounter-ohio
+        strength: verified_ocr_or_transcription
   - when: 31 Dec 1976
     start: '1976-12-31'
     what: Klass writes up his January 1974 call with Coyne.
@@ -348,6 +361,18 @@ timeline:
     sources:
       - ref: doc-parabunk-2018-04-02-coyne-mansfield-explained
         strength: secondary_only
+  - when: Jan 1978
+    start: 1978-01
+    what: 'Zeidman (Flying Saucer Review vol. 23 no. 4, pp. 16-18) revises the observation time to about five minutes and, after
+      interviewing a mother and four children who watched from a car near a reservoir, fixes the site about a mile and a half
+      west of the helicopter''s projected path and puts the helicopter''s lowest height at about 700 feet, not 400. She
+      sets nine reported features against objections to a plane or helicopter in a table and criticises casual interviewing.
+      The objections and the criticism are hers.'
+    records:
+      - rpt-1973-10-18-charles-mill-ground-witnesses
+    sources:
+      - ref: doc-fsr-1978-01-zeidman-more-on-the-coyne-helicopter-case
+        strength: verified_ocr_or_transcription
   - when: 27 Nov 1978
     start: '1978-11-27'
     what: Lt. Col. Coyne describes the encounter to the UN Special Political Committee for Grenada.
@@ -466,6 +491,10 @@ conflicts:
         refs:
           - doc-zeidman-cufos-coyne-helicopter-summary
           - doc-randle-2015-06-22-coyne-and-klass
+      - value: 11.05 p.m. (Zeidman, Flying Saucer Review, Nov 1976 and Jan 1978)
+        refs:
+          - doc-fsr-22-4-ufo-helicopter-close-encounter-ohio
+          - doc-fsr-1978-01-zeidman-more-on-the-coyne-helicopter-case
       - value: about 11 p.m. (Jezzi 2003; FUFOR for Healey's light)
         refs:
           - doc-newsjournal-2003-10-18-ufo-still-puzzles
@@ -548,6 +577,12 @@ conflicts:
       - value: horizon to helicopter in about 10 s (UPI)
         refs:
           - doc-upi-1973-11-04-incident-named-after-pilot
+      - value: about 5.5 minutes of uninterrupted observation (Zeidman, Flying Saucer Review, Nov 1976)
+        refs:
+          - doc-fsr-22-4-ufo-helicopter-close-encounter-ohio
+      - value: approximately 5 minutes, a revision downward from 5.5 (Zeidman, Flying Saucer Review, Jan 1978)
+        refs:
+          - doc-fsr-1978-01-zeidman-more-on-the-coyne-helicopter-case
       - value: watched 60-90 s, then 30 s more; stopped 10-12 s; at least 300 s in view (Zeidman)
         refs:
           - doc-zeidman-cufos-coyne-helicopter-summary
@@ -769,6 +804,32 @@ conflicts:
           - doc-ohiomagazine-2023-coyne-best-documented-ufo
     next_step: 'Ranks may reflect later promotion. Only Ohio Magazine calls Coyne a police officer; the AP (22 Oct
       1973) and Zeidman say Healey was a Cleveland police officer. Next: a contemporary profile.'
+  - id: cf-coyne-lowest-height
+    record: rpt-1973-10-18-mansfield-coyne-helicopter
+    field: details
+    description: How high above the ground the helicopter was at its lowest and closest to the object, in Zeidman's two articles.
+    status: open
+    candidates:
+      - value: about 500 feet above the ground, plus or minus 100 (last altitude noted 1,700 feet above sea level), Flying Saucer Review, Nov 1976
+        refs:
+          - doc-fsr-22-4-ufo-helicopter-close-encounter-ohio
+      - value: about 700 feet, not 400, once the site was fixed about a mile and a half west of the projected course at a reservoir shore (997 ft above sea level), Flying Saucer Review, Jan 1978
+        refs:
+          - doc-fsr-1978-01-zeidman-more-on-the-coyne-helicopter-case
+    next_step: 'Lean: none; nothing is picked. Both are Zeidman''s. Next: her 1979 timeline.'
+  - id: cf-coyne-ground-witness-count
+    record: rpt-1973-10-18-charles-mill-ground-witnesses
+    field: witnesses.count
+    description: Who the ground witnesses were, in Zeidman's two articles.
+    status: open
+    candidates:
+      - value: a family of four and another lone person (Flying Saucer Review, Nov 1976)
+        refs:
+          - doc-fsr-22-4-ufo-helicopter-close-encounter-ohio
+      - value: a mother and four children in a car (Flying Saucer Review, Jan 1978)
+        refs:
+          - doc-fsr-1978-01-zeidman-more-on-the-coyne-helicopter-case
+    next_step: 'Lean: none; the two may count the same car differently. Next: Zeidman''s interview notes.'
   - id: cf-coyne-faa-visit
     record: doc-faa-1973-coyne-near-midair-report
     field: date

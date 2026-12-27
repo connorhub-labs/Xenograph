@@ -8,14 +8,14 @@ Reports say what was reported. The polygraph results, the 1976 dispute between A
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 58 | 33 verified, 13 verified_ocr, 8 known_unlocated, 4 located |
+| Documents | 60 | 33 verified, 15 verified_ocr, 8 known_unlocated, 4 located |
 | People | 34 | 34 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 18 | 16 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 23 | 20 open, 3 resolved_by_primary |
+| Conflicts | 24 | 21 open, 3 resolved_by_primary |
 | Open questions | 12 |  |
-| Timeline entries | 43 |  |
+| Timeline entries | 45 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
