@@ -7,6 +7,19 @@ At about 4.45 p.m. on 7 January 1970 two men skiing in a forest glade near Imjä
 Reports say what was reported. The Chalmers, Uppsala, physics and doctors' remarks, the Gothenburg group's view and the later Finnish web comments are attributed analyses, not facts about the event.
 
 <!-- xenograph:counts evt-imjarvi-finland-1970-01-07 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 4 | 0 Project Blue Book, 4 from other documents |
+| Documents | 20 | 7 located, 6 verified_ocr, 4 known_unlocated, 3 sought |
+| People | 7 | 2 named (public role or publicly tied to the case), 0 groups, 5 pseudonymous individuals |
+| Analyses | 10 | 9 different authors |
+| Links | 0 |  |
+| Context facts | 0 |  |
+| Conflicts | 7 | 6 open, 1 resolved_by_primary |
+| Open questions | 7 |  |
+| Timeline entries | 15 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## 1. Reports and documents
