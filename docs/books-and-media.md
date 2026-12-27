@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 102 | 67 | 230 | 547 |
+| [Books](#books) | 3 | 5 | 140 | 102 | 67 | 231 | 548 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 162 | 81 | 317 | **756** |
+| **All** | 4 | 9 | 183 | 162 | 81 | 318 | **757** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -329,6 +329,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The UFO Book: Encyclopedia of the Extraterrestrial (Jerome Clark, 1997), p. 333, Loch Raven Dam entry* (`doc-clark-1997-ufo-book-loch-raven`) | Jerome Clark | 1997 | Not located | [Lock Raven (Loch Raven) Dam, Maryland, 26 October 1958: egg-shaped glowing object over a bridge, car electrics failed](events/lock-raven-dam-maryland-1957.md) |  |
 | *UFO Crash at Roswell: The Genesis of a Modern Myth* (`doc-saler-ziegler-moore-1997-ufo-crash-at-roswell`) | Benson Saler, Charles A. Ziegler and Charles B. Moore | 1997 | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Crash retrievals](topics/crash-retrievals.md); [Roswell](topics/roswell.md); The Roswell debris came from a Project Mogul balloon train (Flight 4) (`clm-roswell-mogul-flight-4`) |  |
 | *Alfred Loedding and the Great Flying Saucer Wave of 1947, chapter 6, "The Birth of Project Sign"* (`doc-hall-connors-1998-loedding-ch6-birth-of-project-sign`)<br>Chapter of Alfred Loedding and the Great Flying Saucer Wave of 1947 | Wendy Connors and Michael D. Hall | 1998 | Pages or parts checked | [Near Cave Creek, Arizona, 14 October 1947 (Sign Incident 37)](events/cave-creek-arizona-1947-10-14.md) |  |
+| *Bartholomew 1998 book on UFO reports (discussion of the 1988 Nullarbor case)* (`doc-bartholomew-1998-ufo-book-nullarbor`) | Robert Bartholomew | 1998 | Not located | [Car encounter on the Eyre Highway at Mundrabilla, Nullarbor Plain, Western Australia, 20 January 1988](events/mundrabilla-nullarbor-1988-01-20.md) |  |
 | *Dreamland: Travels Inside the Secret World of Roswell and Area 51* (`doc-patton-1998-dreamland`) | Phil Patton | 1998 | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md) |  |
 | *Jerome Clark, The UFO Book, RB-47 entry* (`doc-clark-1998-ufo-book-rb47`)<br>Section of The UFO Book (Clark, 1998) | Jerome Clark | 1998 | Pointer only | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |
 | *Maritime UFO Files* (`doc-ledger-1998-maritime-ufo-files`) | Don Ledger | 1998 | Not located | [Air Canada flight 305 crew sighting near Sherbrooke, Quebec, 4 October 1967 (later accounts)](events/air-canada-305-quebec-1967.md); [Bear Point and Smithville, Nova Scotia, 25 November 1970](events/bear-point-nova-scotia-1970-11-25.md); Clarenville, Newfoundland: lights over Random Island, 26 October 1978 (`evt-clarenville-random-island-1978-10-26`); [Harbour Grace and Bell Island, Newfoundland, 9 January 1969: a bright orange-to-red light watched by RCMP members for about 40 minutes](events/harbour-grace-bell-island-1969-01-09.md); [Eastern Kings County, Prince Edward Island, 15-22 January 1977](events/kings-county-pei-1977-01-15.md); [Newfoundland and Labrador, 1-14 November 1978: police and radar-squadron reports of lights, and a burnt bog at Black Tickle](events/newfoundland-labrador-1978-11-01.md); [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md) |  |
