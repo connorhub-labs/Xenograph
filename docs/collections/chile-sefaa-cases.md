@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 88 verified, 22 located, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 94 verified, 16 located, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -560,37 +560,37 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 11 case files, 75 pages; case N° 2041-2100; report dates 2024-2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2025-05: Casos Mayo 2025, 2025-06-01 (13 files in the publisher's count)
 
 13 case files, 68 pages; case N° 2090-2112; report dates 2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2025-06: Casos Junio 2025, 2025-07-07 (15 files in the publisher's count)
 
 15 case files, 70 pages; case N° 2046-2127; report dates 2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2025-07: Casos Julio 2025, 2025-08-01 (24 files in the publisher's count)
 
 24 case files, 130 pages; case N° 2060-2144; report dates 2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2025-08: Casos Agosto 2025, 2025-09-01 (19 files in the publisher's count)
 
 19 case files, 95 pages; case N° 2048-2150; report dates 2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2025-09: Casos Septiembre 2025, 2025-10-01 (8 files in the publisher's count)
 
 8 case files, 50 pages; case N° 2049-2158; report dates 2025.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2025-10: Casos Octubre 2025, 2025-11-03 (20 files in the publisher's count)
 
