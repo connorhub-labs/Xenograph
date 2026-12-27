@@ -13,6 +13,8 @@ python site/check_site.py --checked-build build/site   # checks the build you al
 python site/check_site.py --changed-since origin/main  # seconds: only the pages of what you changed, one-page checks
 ```
 
+The full check also prints the size of the build by kind (record pages, other pages, search index, API, data JSON, pictures) and warns, without failing, when the total passes 850 MB or the average record page passes 16 KB: GitHub Pages allows 1 GB per site.
+
 `check_site.py` spreads the page checks over every CPU (`--jobs N` to choose; the output is the same for any N) and
 runs Pagefind while it checks the pages. `--changed-since REF` (or `--files PATH...`) is the quick check to run before
 each commit: it renders only the pages of the records changed since the merge base with REF (committed, uncommitted

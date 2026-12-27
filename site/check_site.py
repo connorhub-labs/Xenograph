@@ -49,6 +49,8 @@ Checks:
   * internal_notes: no output file has the field or its wording
   * hidden categories (no compiled events): no page links to them, their pages are noindex and they are not in
     any sitemap or llms.txt; shown categories are linked from the home page
+  * size (full check only): prints the site's size by kind; warns (never fails) when the total passes 850 MB or the
+    average record page passes SIZE_WARN_RECORD_AVG (GitHub Pages allows 1 GB per site)
 
 Usage: python site/check_site.py [--keep DIR | --checked-build DIR] [--base-url URL] [--jobs N]   (exit 1 on any failure)
        python site/check_site.py --changed-since origin/main    the quick check before a commit: only the pages of the
@@ -1216,6 +1218,49 @@ def check_nav_search(out, site, pages, raw, found):
     return errors
 
 
+# ---------------------------------------------------------------- size of the published site
+# GitHub Pages allows 1 GB per published site. These are warnings, never failures: a hard stop would block a release.
+SIZE_WARN_TOTAL = 850 * 10**6          # bytes, the whole output folder, uncompressed
+SIZE_WARN_RECORD_AVG = 16 * 1000       # bytes, the average record page (records/<id>/index.html); ~14 KB in v0.231
+SIZE_KINDS = (("record pages", lambda r: r.startswith("records/") and r.endswith(".html")),
+              ("other pages", lambda r: r.endswith(".html") and not r.startswith("pagefind/")),
+              ("search index", lambda r: r.startswith("pagefind/")),
+              ("API", lambda r: r.startswith("api/")),
+              ("data JSON", lambda r: r.startswith("data/")),
+              ("pictures and video", lambda r: r.startswith("assets/pictures/")),
+              ("everything else", lambda r: True))
+
+
+def size_report(out):
+    """Lines saying how big the build is, by kind, with a WARN line when the total passes SIZE_WARN_TOTAL or the
+    average record page passes SIZE_WARN_RECORD_AVG."""
+    tot = {k: [0, 0] for k, _f in SIZE_KINDS}
+    for dirpath, _d, files in os.walk(out):
+        for f in files:
+            full = os.path.join(dirpath, f)
+            rel = os.path.relpath(full, out).replace(os.sep, "/")
+            size = os.path.getsize(full)
+            for k, test in SIZE_KINDS:
+                if test(rel):
+                    tot[k][0] += 1
+                    tot[k][1] += size
+                    break
+    total = sum(s for _n, s in tot.values())
+    lines = [f"Site size: {total / 1e6:,.1f} MB in {sum(n for n, _s in tot.values()):,} files (uncompressed; "
+             f"GitHub Pages allows 1 GB)"]
+    lines += [f"  {k:20} {n:8,} files {s / 1e6:9,.1f} MB" for k, (n, s) in tot.items() if n]
+    n_rec, s_rec = tot["record pages"]
+    if n_rec:
+        lines.append(f"  average record page {s_rec / n_rec / 1000:.1f} KB")
+    if total > SIZE_WARN_TOTAL:
+        lines.append(f"WARN site size {total / 1e6:,.1f} MB is over {SIZE_WARN_TOTAL / 1e6:,.0f} MB "
+                     "(GitHub Pages allows 1 GB per site)")
+    if n_rec and s_rec / n_rec > SIZE_WARN_RECORD_AVG:
+        lines.append(f"WARN average record page {s_rec / n_rec / 1000:.1f} KB is over "
+                     f"{SIZE_WARN_RECORD_AVG / 1000:.0f} KB: page furniture may have grown (site/templates)")
+    return lines
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--keep", help="build into this folder instead of a temporary one (kept afterwards)")
@@ -1271,8 +1316,10 @@ def main():
             if proc is not None and proc.poll() is None:     # check() stopped early: do not leave Pagefind running
                 proc.kill()
                 proc.communicate()
+        sizes = size_report(out)
     for e in errors:
         print("FAIL", e)
+    print("\n" + "\n".join(sizes))
     print(f"\n{n} pages checked; {len(errors)} problems")
     return 1 if errors else 0
 
