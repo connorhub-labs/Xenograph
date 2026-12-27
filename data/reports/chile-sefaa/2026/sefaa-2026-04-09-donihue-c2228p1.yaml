@@ -1,0 +1,109 @@
+id: sefaa-2026-04-09-donihue-c2228p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2026/05/CASO-N%C2%B0-2228-09042026.pdf
+source_ref:
+  document: doc-sefaa-casos-2026-04
+  pages: CASO N° 2228 file, PDF pp. 1-5
+  note: 'Light record: case file CASO N° 2228 (5 PDF pages), listed in the post doc-sefaa-casos-2026-04; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: a las 18:53 horas del 09 de abril de 2028
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2228 file, PDF pp. 1-5
+    verification: verified
+    candidates:
+      - value: 2028-04-09T18:53
+        as_written: 18:53 horas del 09 de abril de 2028
+        origin: source_text
+        ref: doc-sefaa-casos-2026-04
+        pages: CASO N° 2228 file, PDF pp. 1-5
+        verification: verified
+        note: Date and time in the summary of the case file, with the year as printed (the report was received on 9 April
+          2026, so 2028 looks like a slip in the file).
+      - value: 2026-04-08T18:53
+        as_written: 2026:04:08 18:53:56
+        origin: source_text
+        ref: doc-sefaa-casos-2026-04
+        pages: CASO N° 2228 file, PDF pp. 1-5
+        verification: verified
+        note: Creation time of the first photo in the office's table (HL); the office's flight map is dated 8 April 2026,
+          22:53 UTC.
+    note: The summary gives 9 April 2028; the photos' metadata and the office's flight map give 8 April 2026, at the same
+      clock time. Nothing is picked. Local time in Chile.
+location:
+  as_written: Doñihue, O’Higgins
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2026-04
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 2228 file, PDF pp. 1-5; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 2
+    precision: exact
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2228 file, PDF pp. 1-5
+    verification: verified
+  kind:
+    - civilian
+summary: Two witnesses on a cycle path at dusk saw a white light, put at "10 metros", resting on a hilltop to the north-west
+  for about 2 minutes in a clear sky; it then moved slowly north-west and vanished behind the hills. Two phone photos, one
+  with the light and one after it had gone, were sent.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: 'Paper: case file CASO N° 2228, report received 2026-04-09, resolved 2026-04-14; class printed: Resuelto.'
+    origin: extracted
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2228 file, PDF pp. 1-5
+    verification: verified
+  - text: The date as printed in the summary (9 April 2028) differs from the report date (9 April 2026) and from the photos'
+      metadata (8 April 2026); the report ID uses the 9 April of the summary and the report date.
+    origin: extracted
+    ref: doc-sefaa-casos-2026-04
+    pages: CASO N° 2228 file, PDF pp. 1-5
+    verification: verified
+sensors:
+  - kind: photo
+    status: known
+    detail: Two phone photos taken at 30x digital zoom, sent with the report and examined in the file.
+    refs:
+      - ref: doc-sefaa-casos-2026-04
+        pages: CASO N° 2228 file, PDF pp. 1-5
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2228 file, PDF pp. 1-5
+      verification: verified
+  light:
+    - color: white
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2228 file, PDF pp. 1-5
+      verification: verified
+  motion:
+    - term: slow_steady
+      origin: extracted
+      ref: doc-sefaa-casos-2026-04
+      pages: CASO N° 2228 file, PDF pp. 1-5
+      verification: verified
