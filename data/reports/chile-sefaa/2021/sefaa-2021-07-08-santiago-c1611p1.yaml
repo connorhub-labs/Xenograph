@@ -1,0 +1,118 @@
+id: sefaa-2021-07-08-santiago-c1611p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-N%C2%B0-1611.pdf
+source_ref:
+  document: doc-sefaa-casos-2021-08
+  pages: "CASO N° 1611 file, PDF pp. 1-2"
+  note: "Light record: case file CASO N° 1611 (2 PDF pages), listed in the post doc-sefaa-casos-2021-08; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "a las 01:30 (HL) del jueves 8 de julio de 2021"
+    status: conflicting
+    precision: approx_minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2021-08
+    pages: "CASO N° 1611 file, PDF pp. 1-2"
+    verification: verified
+    candidates:
+      - value: 2021-07-08T18:30
+        as_written: "Hora aproximada: 18:30, hora local"
+        origin: source_text
+        ref: doc-sefaa-casos-2021-08
+        pages: "CASO N° 1611 file, PDF pp. 1-2"
+        verification: verified
+        note: "The \"Hora aproximada\" box; the reporter's own text also says it appeared at \"18:35 pm\"."
+      - value: 2021-07-08T01:30
+        as_written: "a las 01:30 (HL) del jueves 8 de julio de 2021"
+        origin: source_text
+        ref: doc-sefaa-casos-2021-08
+        pages: "CASO N° 1611 file, PDF pp. 1-2"
+        verification: verified
+        note: "The description."
+    note: "The file gives more than one date or time; nothing is picked. Local time in Chile unless marked otherwise."
+location:
+  as_written: "Santiago, Región Metropolitana"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2021-08
+  note: "As given in the description of the case file (this layout has no \"Lugar\" and \"Región\" boxes), CASO N° 1611 file, PDF pp. 1-2; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2021-08
+    pages: "CASO N° 1611 file, PDF pp. 1-2"
+    verification: verified
+  kind:
+    - civilian
+summary: "For over two hours the reporter watched from Santiago an oval or round light, mostly green turning red with strong white flashes, that appeared in the north, stayed still for more than 30 minutes and then moved north-east to north-west with abrupt climbs and drops; a second light later appeared in the north-west. She says she took photos and videos."
+privacy:
+  names_removed: true
+  note: "The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied."
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 1611, report received 2021-08-08 (from the number in the form's heading; the form has no \"Fecha Reporte\" box), no resolution date printed; class printed: Probablemente Explicado."
+    origin: extracted
+    ref: doc-sefaa-casos-2021-08
+    pages: "CASO N° 1611 file, PDF pp. 1-2"
+    verification: verified
+  - text: "The box gives 18:30, the description 01:30, and the reporter's quoted text 18:35 for the first appearance."
+    origin: extracted
+    ref: doc-sefaa-casos-2021-08
+    pages: "CASO N° 1611 file, PDF pp. 1-2"
+    verification: verified
+features:
+  shape:
+    - term: oval
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1611 file, PDF pp. 1-2"
+      verification: verified
+    - term: round
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1611 file, PDF pp. 1-2"
+      verification: verified
+  light:
+    - color: green
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1611 file, PDF pp. 1-2"
+      verification: verified
+    - color: red
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1611 file, PDF pp. 1-2"
+      verification: verified
+    - color: white
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1611 file, PDF pp. 1-2"
+      verification: verified
+    - behavior: color_change
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1611 file, PDF pp. 1-2"
+      verification: verified
+  motion:
+    - term: erratic
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1611 file, PDF pp. 1-2"
+      verification: verified
+    - term: stationary
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1611 file, PDF pp. 1-2"
+      verification: verified

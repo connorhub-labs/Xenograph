@@ -1,0 +1,82 @@
+id: sefaa-2021-07-18-vitacura-c1588p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/INFORME-CASO-N%C2%B0-1588.pdf
+source_ref:
+  document: doc-sefaa-casos-2021-08
+  pages: "CASO N° 1588 file, PDF pp. 1-4"
+  note: "Light record: case file CASO N° 1588 (4 PDF pages), listed in the post doc-sefaa-casos-2021-08; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "aproximadamente a las 18:00 (HL) del 18 de julio de 2021"
+    value: 2021-07-18T18:00
+    precision: approx_quarter_hour
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2021-08
+    pages: "CASO N° 1588 file, PDF pp. 1-4"
+    verification: verified
+    note: "The video's metadata holds no capture time, so the time is the reporter's approximation."
+location:
+  as_written: "comuna de Vitacura, Región Metropolitana de Santiago"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2021-08
+  note: "As given in the description of the case file (this layout has no \"Lugar\" and \"Región\" boxes), CASO N° 1588 file, PDF pp. 1-4; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2021-08
+    pages: "CASO N° 1588 file, PDF pp. 1-4"
+    verification: verified
+  kind:
+    - civilian
+summary: "On a clear day the reporter filmed a white line above the Cerro San Cristóbal, about 20 km away, moving east to west like a plane, with no shape visible."
+privacy:
+  names_removed: true
+  note: "The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied."
+record_meta:
+  created: '2026-12-26'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 1588, report received 2021-07-18 (from the number in the form's heading; the form has no \"Fecha Reporte\" box), no resolution date printed; class printed: Probablemente Explicado."
+    origin: extracted
+    ref: doc-sefaa-casos-2021-08
+    pages: "CASO N° 1588 file, PDF pp. 1-4"
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: "Sent with the report and examined in the file (2 min 24 s)."
+    refs:
+      - ref: doc-sefaa-casos-2021-08
+        pages: "CASO N° 1588 file, PDF pp. 1-4"
+        verification: verified
+features:
+  shape:
+    - term: thin_line
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1588 file, PDF pp. 1-4"
+      verification: verified
+  light:
+    - color: white
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1588 file, PDF pp. 1-4"
+      verification: verified
+  motion:
+    - term: transit
+      origin: extracted
+      ref: doc-sefaa-casos-2021-08
+      pages: "CASO N° 1588 file, PDF pp. 1-4"
+      verification: verified
