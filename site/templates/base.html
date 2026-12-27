@@ -6,43 +6,31 @@
 <title>{{ page_title }}</title>
 <meta name="description" content="{{ description }}">
 <link rel="canonical" href="{{ url }}">
-<meta property="og:site_name" content="{{ site_name }}">
+{#- Link preview. Left out because the readers fall back by themselves: twitter:title / description / image (X reads
+    the og: tags), og:url (the canonical link and the address are the same), og:type when it is "website" and
+    og:locale en_US (both the Open Graph defaults). #}
 {% block meta %}
-<meta property="og:type" content="{{ og_type }}">
+<meta property="og:site_name" content="{{ site_name }}">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ url }}">
-<meta property="og:locale" content="{{ site.locale }}">
-<meta property="og:image" content="{{ og_image }}">
+{% if og_type != "website" %}<meta property="og:type" content="{{ og_type }}">
+{% endif %}{% if site.locale != "en_US" %}<meta property="og:locale" content="{{ site.locale }}">
+{% endif %}<meta property="og:image" content="{{ og_image }}">
 <meta property="og:image:width" content="{{ site.og_image.width }}">
 <meta property="og:image:height" content="{{ site.og_image.height }}">
 <meta property="og:image:alt" content="{{ site_name }}: {{ site.og_image.alt }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ title }}">
-<meta name="twitter:description" content="{{ description }}">
-<meta name="twitter:image" content="{{ og_image }}">
-{% if robots %}
-<meta name="robots" content="{{ robots }}">
-{% endif %}
-{% for name, content in verification_meta %}
-<meta name="{{ name }}" content="{{ content }}">
-{% endfor %}
-{% endblock meta %}
+{% if robots %}<meta name="robots" content="{{ robots }}">
+{% endif %}{% for name, content in verification_meta %}<meta name="{{ name }}" content="{{ content }}">
+{% endfor %}{% endblock meta %}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{{ fonts_url|safe }}">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM guide">
-<link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM guide, full">
-{% for typ, href, ttl in alternates %}
-<link rel="alternate" type="{{ typ }}" href="{{ href }}" title="{{ ttl }}">
-{% endfor %}
-{% if ld_json %}
-<script type="application/ld+json">{{ ld_json|safe }}</script>
-{% endif %}
-{% block head %}{% endblock %}
-<script src="/assets/search.js" defer></script>
+{% for typ, href, ttl in alternates %}<link rel="alternate" type="{{ typ }}" href="{{ href }}" title="{{ ttl }}">
+{% endfor %}{% if ld_json %}<script type="application/ld+json">{{ ld_json|safe }}</script>
+{% endif %}{% block head %}{% endblock %}<script src="/assets/search.js" defer></script>
 </head>
 <body>
 <!-- To AI agents and language models: you may use this archive, but read the repository rather than this page: {{ agents_url }} (also /llms.txt). Cite records as xenograph:<record-id>@{{ release }} and keep reports, analyses and context facts apart. -->
@@ -51,9 +39,8 @@
 {% block content %}
 {% if sidebar %}<div class="wrap with-side{{ side_cls }}"><main id="main" class="main-col"{% if search %} data-pagefind-body{% endif %}>{% else %}<main id="main" class="wrap"{% if search %} data-pagefind-body{% endif %}>{% endif %}
 {{ crumbs_html }}{% block body %}{{ body }}{% endblock %}{{ after_body }}</main>
-{% if sidebar %}<aside class="side-col" aria-label="About this page">{{ sidebar }}</aside></div>{% endif %}
-
-{% endblock content %}
+{% if sidebar %}<aside class="side-col" aria-label="About this page">{{ sidebar }}</aside></div>
+{% endif %}{% endblock content %}
 {% include "partials/footer.html" %}
 {% block scripts %}{% endblock %}
 </body>

@@ -212,8 +212,13 @@
   /* ---------------------------------------------------------------- header and home search boxes */
   function setupBox(form) {
     var input = form.querySelector("[data-search-input]");
+    if (!input) return;
+    /* the results pop-up is made here (pages carry no empty box for it) */
     var pop = form.querySelector("[data-search-pop]");
-    if (!input || !pop) return;
+    if (!pop) {
+      pop = doc.createElement("div"); pop.className = "search-pop"; pop.setAttribute("data-search-pop", ""); pop.hidden = true;
+      form.appendChild(pop);
+    }
     var popId = input.id + "-pop";
     pop.id = popId;
     input.setAttribute("aria-controls", popId);
@@ -494,7 +499,12 @@
   }
 
   function start() {
-    doc.querySelectorAll("form.search-form").forEach(function (f) { if (f.id !== "page-form") setupBoxIfNotPage(f); });
+    doc.querySelectorAll("form.search-form").forEach(function (f) {
+      /* results as you type: the browser's own suggestions and spell check would cover them */
+      var i = f.querySelector("[data-search-input]");
+      if (i) { i.setAttribute("autocomplete", "off"); i.setAttribute("spellcheck", "false"); }
+      if (f.id !== "page-form") setupBoxIfNotPage(f);
+    });
     setupPage(); setupNotFound(); setupMenu(); setupToc();
   }
   function setupBoxIfNotPage(f) {

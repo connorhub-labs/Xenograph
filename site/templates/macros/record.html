@@ -4,11 +4,11 @@
 {% macro value(v, key=none, parent=none, self_id=none) -%}
 {%- if v is mapping -%}
 {%- if not v -%}<span class="muted">none</span>
-{%- else -%}<dl class="kv">{% for k, x in v.items() %}<div><dt>{{ py.humanize(k) }}</dt> <dd>{{ value(x, k, v, self_id) }}</dd></div> {% endfor %}</dl>
+{%- else -%}<dl class="kv">{% for k, x in v.items() %}<dt>{{ py.humanize(k) }}</dt><dd>{{ value(x, k, v, self_id) }}</dd>{% endfor %}</dl>
 {%- endif -%}
 {%- elif v is sequence and v is not string -%}
 {%- if not v -%}<span class="muted">none</span>
-{%- elif py.all_scalar(v) -%}<span class="inline-list">{% for x in v %}{{ value(x, key, parent, self_id) }}{% if not loop.last %}, {% endif %}{% endfor %}</span>
+{%- elif py.all_scalar(v) -%}{% for x in v %}{{ value(x, key, parent, self_id) }}{% if not loop.last %}, {% endif %}{% endfor %}
 {%- else -%}<ul class="kv-list">{% for x in v %}<li>{{ value(x, key, parent, self_id) }}</li>{% endfor %}</ul>
 {%- endif -%}
 {%- elif v is boolean -%}{{ "yes" if v else "no" }}

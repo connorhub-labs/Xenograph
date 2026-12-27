@@ -48,7 +48,7 @@ cite { font-style: italic; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8) var(--space-16); flex-wrap: wrap; padding-top: var(--space-12); padding-bottom: var(--space-12); }
 .brand { display: inline-flex; align-items: center; gap: var(--space-12); min-height: 44px; color: var(--ink); text-decoration: none; }
 .brand:hover { color: var(--ink); }
-.brand svg { width: 38px; height: 38px; flex: none; }
+.brand img { width: 38px; height: 38px; flex: none; }
 .wordmark { font: 600 var(--fs-19)/var(--lh-100) var(--f-head); letter-spacing: .01em; }
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .site-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-12); border-radius: var(--r);
@@ -181,10 +181,10 @@ ul.grid, ul.event-list, ul.rep-list, ul.plain-list, ul.doc-list, ul.oq-list, ul.
 .plain-list li:last-child, .doc-list li:last-child { border-bottom: 0; }
 .rep-list { display: grid; gap: var(--space-12); }
 .oq-list li { padding: var(--space-12) 0; border-bottom: 1px solid var(--line); }
-.rlink { text-decoration: none; }
-.rlink:hover .rtitle, .rlink:hover cite, .rlink:hover code { text-decoration: underline; }
+.rlink { text-decoration: none; color: var(--body); }
+.rlink:hover { text-decoration: underline; color: var(--body); }   /* shorthand: thickness back to auto */
 .rid { color: var(--teal-ink); background: var(--teal-tint); border-radius: 4px; padding: 1px 5px; }
-.rtitle, .rlink cite { color: var(--body); }
+.rlink cite { color: var(--body); }
 /* links that sit in lists, not running text, get a 44px tap height */
 .plain-list a, .doc-list a, .refs a, .tl-sources a, .tl-recs a, .oq-list a, .ana-card .rlink, .cf-body .rlink,
 .kv a, .event-meta a, .rep-card .rlink { display: inline-block; padding: 11px 0; line-height: var(--lh-160); }
@@ -367,9 +367,11 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 
 /* record pages */
 .fields { overflow-x: auto; }
-.kv { margin: 0; display: grid; gap: 0; }
-.kv > div { display: grid; grid-template-columns: minmax(120px, 200px) minmax(0, 1fr); gap: var(--space-12); padding: var(--space-8) 0; border-bottom: 1px solid var(--line); }
-.kv > div:last-child { border-bottom: 0; }
+/* .kv: <dt><dd> pairs straight inside the <dl> (no row <div>), one grid row each */
+.kv { margin: 0; display: grid; grid-template-columns: minmax(120px, 200px) minmax(0, 1fr); }
+.kv > dt, .kv > dd { padding: var(--space-8) 0; border-bottom: 1px solid var(--line); }
+.kv > dd { padding-left: var(--space-12); }
+.kv > dt:nth-last-child(2), .kv > dd:last-child { border-bottom: 0; }
 .kv dt { font: 600 var(--fs-13_5)/var(--lh-160) var(--f-body); color: var(--muted); overflow-wrap: anywhere; }
 .kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
 .kv .kv { background: var(--ground); border-radius: 6px; padding: 0 var(--space-10); }
@@ -474,7 +476,9 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .crumbs .crumb-here { display: none; }
   .crumbs li:nth-last-child(2)::after { content: ""; }
   .wrap { padding: 0 var(--space-16); }
-  .kv > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
+  .kv { grid-template-columns: minmax(0, 1fr); }
+  .kv > dt { padding-bottom: 0; border-bottom: 0; }
+  .kv > dd { padding: var(--space-2) 0 var(--space-8); }
   .ai-band { padding: var(--space-28) var(--space-20); }
   .prev-next { grid-template-columns: minmax(0, 1fr); }
   .pn-next { text-align: left; }

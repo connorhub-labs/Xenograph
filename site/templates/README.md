@@ -16,7 +16,7 @@ JSON-LD, JSON, CSV, XML and text files are data, not pages.
 | what a page contains, the order of its sections, which elements wrap what | the page's template (table below) |
 | something on every page (`<head>`, header, footer, cite panel) | `base.html`, `partials/header.html`, `partials/footer.html`, `partials/cite_panel.html` |
 | a small piece used in many places (badge, record link, card) | its macro in `macros/` |
-| the logo | `partials/logo.svg` |
+| the logo | `site/logo.svg` (one shared file, copied to `/assets/logo.svg` and shown with an `<img>`; the share image is drawn separately by `site/make_og_image.py`) |
 | the dot between items in a line | `formats.separator` in `site_config.yaml`; markup in `partials/dot.html` |
 
 Class names are the contract between templates and CSS: keep them when you move markup around.
@@ -88,6 +88,11 @@ Page-type templates start with `{% extends "base.html" %}` and fill `{% block bo
 - Undefined variables are an error (`StrictUndefined`), so a typo fails the build instead of printing nothing. For optional
   keys of a record use `rec.get("key")`.
 - Whitespace between inline elements shows on the page (`</a> <span>` is a space). Keep it when you reformat.
+- Page size matters (GitHub Pages allows 1 GB per site, and there are 60,000 record pages): markup on every page costs
+  about 60 MB per kilobyte. `Site.page()` drops whitespace between block-level tags (`trim_whitespace`), never inside
+  `pre`, `textarea`, `script`, `style` or running text. Keep the space in `<dt>X</dt> <dd>` in pages that are indexed
+  for search: Pagefind runs a `dt` and its `dd` together without it. `check_site.py` prints the size and warns past
+  850 MB or a 16 KB average record page.
 
 ## Worked examples
 

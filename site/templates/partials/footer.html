@@ -1,13 +1,7 @@
-<footer class="site-footer"><div class="wrap foot-grid">
-<div class="foot-col">
-<p class="foot-h">{{ site.name }}</p>
-{% for para in site.footer.about %}
-<p>{% for seg in para %}{% if seg is string %}{{ seg|expand }}{% else %}<a href="{{ seg.href|expand }}">{{ seg.text }}</a>{% endif %}{% endfor %}</p>
-{% endfor %}
+<footer class="site-footer"><div class="wrap foot-grid"><div><p class="foot-h">{{ site.name }}</p>
+{%- for para in site.footer.about %}<p>{% for seg in para %}{% if seg is string %}{{ seg|expand }}{% else %}<a href="{{ seg.href|expand }}">{{ seg.text }}</a>{% endif %}{% endfor %}</p>{% endfor -%}
 </div>
-{% for col in site.footer.columns %}
-<nav class="foot-col foot-nav{% if col.get('ai_box') %} foot-dev{% endif %}" aria-label="{{ col.label }}"{% if col.get('ai_box') %} data-ai-box{% endif %}><p class="foot-h">{{ col.heading }}</p><ul>
-{% for l in col.links %}<li><a href="{{ l.href|expand }}">{{ l.label }}</a></li>{% endfor %}
-</ul></nav>
-{% endfor %}
+{%- for col in site.footer.columns %}<nav class="foot-nav" aria-label="{{ col.label }}"{% if col.get('ai_box') %} data-ai-box{% endif %}><p class="foot-h">{{ col.heading }}</p><ul>
+{%- for l in col.links %}<li><a href="{{ l.href|expand }}">{{ l.label }}</a></li>{% endfor -%}
+</ul></nav>{% endfor -%}
 </div></footer>

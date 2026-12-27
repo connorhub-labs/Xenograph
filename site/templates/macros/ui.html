@@ -2,7 +2,8 @@
    Inside templates the Site object is available as `py` (py.rec_link(id), py.rec_url(id), py.doc_badge(id)...). #}
 
 {% macro search_form(cls, autofocus=false, ident="q", placeholder="Search cases, places, people") %}
-<form class="search-form {{ cls }}" role="search" action="/search/" method="get"><label class="vh" for="{{ ident }}">Search the archive</label><input id="{{ ident }}" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="{{ placeholder }}"{% if autofocus %} autofocus{% endif %} data-search-input enterkeyhint="search"><button type="submit" class="search-btn">Search</button><div class="search-pop" data-search-pop hidden></div></form>
+{#- autocomplete="off", spellcheck="false" and the results pop-up are added by search.js, which is what needs them #}
+<form class="search-form {{ cls }}" role="search" action="/search/"><label class="vh" for="{{ ident }}">Search the archive</label><input id="{{ ident }}" type="search" name="q" placeholder="{{ placeholder }}"{% if autofocus %} autofocus{% endif %} data-search-input enterkeyhint="search"><button class="search-btn">Search</button></form>
 {%- endmacro %}
 
 {# crumbs: list of {text, href, cite}. The last one (empty href) is the current page. #}
@@ -22,7 +23,7 @@
 
 {# A link to a record page; documents read as <cite>. #}
 {% macro rec_link(href, text, cite=false) -%}
-<a class="rlink" href="{{ href }}">{% if cite %}<cite>{{ text }}</cite>{% else %}<span class="rtitle">{{ text }}</span>{% endif %}</a>
+<a class="rlink" href="{{ href }}">{% if cite %}<cite>{{ text }}</cite>{% else %}{{ text }}{% endif %}</a>
 {%- endmacro %}
 
 {# The stand-in for a record that is not in this release. #}
