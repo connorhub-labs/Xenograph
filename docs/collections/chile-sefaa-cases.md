@@ -290,13 +290,13 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 27 case files, 78 pages; case N° 1409-1676; report dates 2021.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2021-10: Casos Octubre 2021, 2022-01-03 (14 files in the publisher's count)
 
 14 case files, 54 pages; case N° 1058-1687; report dates not read.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2021-11: Casos Noviembre 2021, 2022-01-03 (14 files in the publisher's count)
 
