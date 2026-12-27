@@ -1,0 +1,38 @@
+id: ctx-launches-2014-12-31-fengyun-2g-cz3a
+record_type: context
+layer: launches
+about:
+  - sefaa-2014-12-31-la-serena-c0510p1
+site:
+  name: Xichang Satellite Launch Center, Sichuan, China (launch site)
+  note: Launch site only; no pass geometry for northern Chile was computed here.
+time_window:
+  start: 2014-12-31T01:02Z
+  end: 2014-12-31T01:02Z
+  timezone: UTC
+fact: A Long March 3A (CZ-3A) launched the Chinese weather satellite Fengyun-2G (Fengyun-2 08; NORAD 40367, 2014-090A) from
+  Xichang on 31 December 2014 at 01:02 UTC, about 22:02 on 30 December in Chile (UTC-3, the offset printed on the CEFAA sky
+  chart). The case file lists a final geostationary orbit at 86.5 E. One blog post calls it the last space launch of 2014.
+  The record says what was launched and when; it does not say what the crews saw.
+method: Read the CEFAA case file table (PDF p. 6) and one space-news blog post; no element sets, tracking data or stage decay
+  data were consulted. The Chile local time is computed.
+inputs:
+  - CEFAA case 510 file, PDF pp. 5-7
+  - Daniel Marín, Eureka (Naukas), 2 January 2015
+data_source:
+  - name: CEFAA case 510 file
+    url: https://sefaa.dgac.gob.cl/wp-content/uploads/2021/11/CASO-No-510-31122014.pdf
+    retrieved: '2026-12-27'
+    ref: doc-sefaa-caso-510-pdf
+  - name: Naukas, Eureka
+    url: http://danielmarin.naukas.com/2015/01/02/lanzamiento-del-satelite-fengyun-2-08-larga-marcha-cz-3a/
+    retrieved: '2026-12-27'
+    ref: doc-naukas-2015-01-02-fengyun-2-08
+generated_by:
+  script: null
+  script_status: manual
+limitations: No stage trajectory over Chile is given in either source. It does not test whether any part of the launch was
+  visible from a plane near La Serena.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude)
