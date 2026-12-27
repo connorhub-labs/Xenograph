@@ -1,0 +1,100 @@
+id: sefaa-2024-11-10-santiago-c2014p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2026/02/CASO-N%C2%B0-2014-11102024.pdf
+source_ref:
+  document: doc-sefaa-casos-2026-01
+  pages: "CASO N° 2014 file, PDF pp. 1-4"
+  note: "Light record: case file CASO N° 2014 (4 PDF pages), listed in the post doc-sefaa-casos-2026-01; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "las “08:35” horas del 10 de noviembre de 2024"
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2014 file, PDF pp. 1-4"
+    verification: verified
+    candidates:
+      - value: 2024-11-10T08:35
+        as_written: "a las “08:35” horas del 10 de noviembre de 2024"
+        origin: source_text
+        ref: doc-sefaa-casos-2026-01
+        pages: "CASO N° 2014 file, PDF pp. 1-4"
+        verification: verified
+        note: "The summary box. The office's own weather and air-traffic checks in the file are for the evening of 10 November (19:00-21:00 and 20:00-21:00) and its map is stamped 20:35."
+      - value: '2024-10-10'
+        as_written: "ayer 10 de octubre"
+        origin: source_text
+        ref: doc-sefaa-casos-2026-01
+        pages: "CASO N° 2014 file, PDF pp. 1-4"
+        verification: verified
+        note: "The reporter's own text; the file name and the form's \"Fecha Reporte\" box give 11 October 2024, and the sketch file is named for 10 October. No time is attached to this reading."
+    note: "The file gives two dates and nothing is picked. Local time in Chile."
+location:
+  as_written: "Santiago, Metropolitana"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2026-01
+  note: "As printed in the \"Lugar\" and \"Región\" boxes of the case file, CASO N° 2014 file, PDF pp. 1-4; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: exact
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-26
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2014 file, PDF pp. 1-4"
+    verification: verified
+  kind:
+    - civilian
+summary: "From the street below a 21-storey tower the reporter saw a white circular formation turning on its axis above the roof; it moved on and was lost to the north. The form gives 6 to 10 seconds and 20 to 100 metres. A sketch came with the report."
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-26'
+  created_by: "xenograph (claude), Chile SEFAA case files reading"
+  extractor: claude-sonnet-5-5@2026-12-26
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 2014, report received 2024-10-11, resolved 2026-01-16; class printed: Cerrado."
+    origin: extracted
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2014 file, PDF pp. 1-4"
+    verification: verified
+  - text: "The form's \"Fecha Reporte\" box reads 11-10-2024, that is 11 October 2024; the summary box places the sighting on 10 November 2024 and the reporter's text on 10 October. The report id uses the summary's date."
+    origin: extracted
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2014 file, PDF pp. 1-4"
+    verification: verified
+  - text: "The office asked the air-traffic services whether there had been medical helicopter traffic near the hospital helipad about 224 metres away; the answer printed is that there was none associated."
+    origin: extracted
+    ref: doc-sefaa-casos-2026-01
+    pages: "CASO N° 2014 file, PDF pp. 1-4"
+    verification: verified
+sensors:
+  - kind: drawing
+    status: known
+    detail: "A sketch (a mock-up) sent with the report and shown in the file."
+    refs:
+      - ref: doc-sefaa-casos-2026-01
+        pages: "CASO N° 2014 file, PDF pp. 1-4"
+        verification: verified
+features:
+  shape:
+    - term: round
+      origin: extracted
+      ref: doc-sefaa-casos-2026-01
+      pages: "CASO N° 2014 file, PDF pp. 1-4"
+      verification: verified
+  light:
+    - color: white
+      origin: extracted
+      ref: doc-sefaa-casos-2026-01
+      pages: "CASO N° 2014 file, PDF pp. 1-4"
+      verification: verified
