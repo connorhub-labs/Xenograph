@@ -48,6 +48,8 @@ members:
     - rpt-1975-11-11-heber-phone-call
     - rpt-1975-11-walton-account
   documents:
+    - doc-fsr-1976-02-bowen-snowflake-story-commentary
+    - doc-fsr-1976-07-walton-mail-bag-reply
     - doc-ap-1975-11-08-arizona-daily-sun-walton
     - doc-ap-1975-11-12-5-of-6-pass-test
     - doc-ap-1975-11-13-sheriff-skeptical-of-story
@@ -415,6 +417,19 @@ timeline:
     sources:
       - ref: doc-nicap-1976-01-ufo-investigator-walton
         strength: verified_primary
+  - when: Feb 1976 (Flying Saucer Review)
+    start: 1976-02
+    what: 'Charles Bowen (Flying Saucer Review vol. 21 no. 5, pp. 3-6) retells the case from press cuttings (Dublin Evening
+      Herald, Daily Express, Chicago Tribune, Phoenix Gazette) and a letter of 22 November 1975 from the secretary of Ground
+      Saucer Watch: five of the six crew passed the polygraph and one was inconclusive; the group''s director, it says, was
+      called in at 10 a.m. on 9 November, reached the site about 1 p.m., found residual magnetism readings of 10 gauss after
+      more than four days, and the group withdrew after spending about $900 when Walton did not appear for more tests.
+      Bowen adds his own puzzlement that six men left a companion behind. The group''s account is its secretary''s as relayed.'
+    records:
+      - rpt-1975-11-05-turkey-springs-crew-sighting
+    sources:
+      - ref: doc-fsr-1976-02-bowen-snowflake-story-commentary
+        strength: verified_ocr_or_transcription
   - when: Feb 1976
     start: 1976-02
     what: APRO corrects its first account with details from Walton.
@@ -451,6 +466,19 @@ timeline:
       - doc-nicap-1976-06-walton-cover-up-revealed
     sources:
       - ref: doc-nicap-1976-06-walton-cover-up-revealed
+        strength: verified_ocr_or_transcription
+  - when: Jul 1976 (Flying Saucer Review)
+    start: 1976-07
+    what: 'Flying Saucer Review (vol. 22 no. 2, p. 32 and cover page iii) prints Walton''s letter of 12 April 1976 answering
+      Bowen: his brother was in Phoenix, 180 miles away, not on the crew; he says he understands why the crew fled after
+      the blue beam and was stopped by the ray as he turned back; he says Hynek, not the police, sent for the group''s
+      director. Bowen adds an extract of a letter from the crew boss and reprints a Phoenix Gazette item of 23 March 1976 in
+      which Hynek says he interviewed Walton and believes he is "not hoaxing", and that the case "isn''t open-and-shut". The
+      statements are the writers'' own.'
+    records:
+      - rpt-1975-11-walton-account
+    sources:
+      - ref: doc-fsr-1976-07-walton-mail-bag-reply
         strength: verified_ocr_or_transcription
   - when: Jul 1976
     start: 1976-07
@@ -694,6 +722,9 @@ conflicts:
       - value: about 100 ft across, 20 ft wide, 8 ft high (Clark 2000, as read in the OCR text)
         refs:
           - doc-clark-2000-extraordinary-encounters
+      - value: about 15 ft across and 8 ft high, hovering about 15 ft up, about 25 yards from the road (crew boss as quoted from the Chicago Tribune of 26 Nov 1975 in Flying Saucer Review, Feb 1976)
+        refs:
+          - doc-fsr-1976-02-bowen-snowflake-story-commentary
       - value: about 15 ft across, 8-10 ft thick (Goulette, AP, 11 Nov 1975)
         refs:
           - doc-casagrandedispatch-1975-11-11-ray-of-bluish-light-victim-found
@@ -945,6 +976,25 @@ conflicts:
         refs:
           - doc-klass-1988-ufo-abductions-a-dangerous-game
           - doc-sun-1993-03-newsletter-20
+      - value: told Ground Saucer Watch's director, crying, that her son was "with God in a UFO" (the group's secretary's letter, as in Flying Saucer Review, Feb 1976)
+        refs:
+          - doc-fsr-1976-02-bowen-snowflake-story-commentary
+      - value: did not say that, and was terribly upset (a letter from the crew boss of 11 April 1976, as relayed in Flying Saucer Review, Jul 1976)
+        refs:
+          - doc-fsr-1976-07-walton-mail-bag-reply
+  - id: cf-walton-gsw-call
+    record: rpt-1975-11-05-navajo-sheriff-search
+    field: details
+    description: Who called Ground Saucer Watch's director to the site.
+    status: open
+    candidates:
+      - value: called in by the law enforcement agencies at 10 a.m. on Sunday 9 November (the group's secretary's letter, as in Flying Saucer Review, Feb 1976)
+        refs:
+          - doc-fsr-1976-02-bowen-snowflake-story-commentary
+      - value: sent for by Hynek, not the police, because he was closer in Arizona (Walton's letter of 12 April 1976, Flying Saucer Review, Jul 1976)
+        refs:
+          - doc-fsr-1976-07-walton-mail-bag-reply
+    next_step: 'Lean: none; nothing is picked. Next: the group''s own report and Hynek''s correspondence.'
   - id: cf-walton-radiation
     record: rpt-1975-11-05-navajo-sheriff-search
     field: details
@@ -958,14 +1008,18 @@ conflicts:
       - value: a forest service man tested; two hardhats read four times background (APRO Feb 1976)
         refs:
           - doc-apro-1976-02-bulletin
+      - value: Ground Saucer Watch's director at the site from about 1 p.m. on 9 November, too late for radiation readings after more than four days; residual magnetism at 10 gauss at the spot, blanks around it (the group's secretary's letter, as in Flying Saucer Review, Feb 1976)
+        refs:
+          - doc-fsr-1976-02-bowen-snowflake-story-commentary
   - id: cf-walton-test-tally
     record: ana-gilson-1975-walton-crew-polygraph
     field: points
     description: How many crewmen were counted as witnesses and how many passed.
     status: resolved_by_primary
     candidates:
-      - value: five of six passed, the sixth inconclusive (Gilson; Arizona Republic 12 and 14 November)
+      - value: five of six passed, the sixth inconclusive (Gilson; Arizona Republic 12 and 14 November; Chicago Tribune of 26 Nov 1975 as quoted in Flying Saucer Review, Feb 1976)
         refs:
+          - doc-fsr-1976-02-bowen-snowflake-story-commentary
           - doc-azdps-1975-11-gilson-letter-to-gillespie
           - doc-azrepublic-1975-11-12-snowflake-ufo-rider
           - doc-azrepublic-1975-11-14-captive-fails-to-convince-sheriff
