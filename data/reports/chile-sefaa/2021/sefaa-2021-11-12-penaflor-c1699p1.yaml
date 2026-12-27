@@ -1,0 +1,91 @@
+id: sefaa-2021-11-12-penaflor-c1699p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2022/01/INFORME-CASO-N%C2%B0-1699-1.pdf
+source_ref:
+  document: doc-sefaa-casos-2021-11
+  pages: CASO N° 1699 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 1699 (4 PDF pages), listed in the post doc-sefaa-casos-2021-11; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: 'Fecha: 12 de noviembre de 2021; Hora aproximada: 20:08, hora local'
+    precision: minute
+    status: conflicting
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2021-11
+    pages: CASO N° 1699 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+    - value: 2021-11-12T20:08
+      as_written: 'Hora aproximada: 20:08, hora local'
+      note: The form's time box; the photograph's metadata gives 20:08 the same day.
+      origin: source_text
+      ref: doc-sefaa-casos-2021-11
+      pages: CASO N° 1699 file, PDF pp. 1-4
+      verification: verified
+      precision: minute
+    - value: 2021-11-12T08:08
+      as_written: a las 08:08 del 12 de noviembre de 2021
+      note: The time in the description of the case.
+      origin: source_text
+      ref: doc-sefaa-casos-2021-11
+      pages: CASO N° 1699 file, PDF pp. 1-4
+      verification: verified
+      precision: minute
+    note: Local time in Chile as printed. The two times in the file differ by twelve hours; the photograph's metadata and
+      a sunset scene go with 20:08.
+location:
+  as_written: el sector de San Javier, en Peñaflor, Región Metropolitana de Santiago
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2021-11
+  note: From the description of the case file (this layout has no "Lugar" and "Región" boxes); the reporter stopped on a bridge
+    over a motorway; no coordinates are copied, CASO N° 1699 file, PDF pp. 1-4.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2021-11
+    pages: CASO N° 1699 file, PDF pp. 1-4
+    verification: verified
+    note: 'Not seen at the time: noticed in the photograph and not in the sky.'
+  kind:
+  - civilian
+summary: In one phone photograph of a sunset, taken while stopped on a bridge, the reporter found a small white, shapeless
+  mark high in the sky above the sun; looking up they saw nothing there.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 1699, report received 2021-11-18 (from the date string after the case number in the heading;
+    this layout has no "Fecha Reporte" box), resolution date not printed; class printed: Explicado.'
+  origin: extracted
+  ref: doc-sefaa-casos-2021-11
+  pages: CASO N° 1699 file, PDF pp. 1-4
+  verification: verified
+- text: The sighting date and time are those of the "Fecha" and "Hora aproximada" lines and the description; the heading's
+    date string is when the report came in.
+  origin: extracted
+  ref: doc-sefaa-casos-2021-11
+  pages: CASO N° 1699 file, PDF pp. 1-4
+  verification: verified
+sensors:
+- kind: photo
+  status: known
+  detail: One phone photograph (Samsung), examined in the file, no sign of alteration.
+  refs:
+  - ref: doc-sefaa-casos-2021-11
+    pages: CASO N° 1699 file, PDF pp. 1-4
+    verification: verified
