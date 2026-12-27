@@ -12,7 +12,7 @@ analyses, side by side.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 6 | 240 files in the publisher's counts |
-| Documents | 1302 | 1274 verified_ocr, 13 known_unlocated, 9 verified, 3 secondary_only, 2 located, 1 ? |
+| Documents | 1302 | 1275 verified_ocr, 13 known_unlocated, 9 verified, 3 secondary_only, 2 located |
 | Events | 67 |  |
 | Analyses | 3 | 3 different authors |
 | People | 4 |  |
@@ -390,7 +390,7 @@ IAPSOP files of vols. 11-27 (1965 to mid-1982), with the vol. 15 no. 3 special i
 
 IAPSOP files of vols. 28-48 (August 1982 to Winter 2003). Quarterly from vol. 33 (1988). Mastheads not checked.
 
-- **Records listed (files and documents about the release):** 406 (402 verified_ocr, 2 verified, 1 secondary_only, 1 ?)
+- **Records listed (files and documents about the release):** 406 (403 verified_ocr, 2 verified, 1 secondary_only)
 - **Events with files in this release (23):** `evt-ariel-school-1994`, `evt-arnold-mount-rainier-1947-06`, `evt-bariloche-argentina-1995-07-31`, `evt-belgian-wave-1989-1990`, `evt-colares-1977`, `evt-crab-island-1977-04`, `evt-eclipse-flight-photographs-1954-06-30`, `evt-france-reentry-1990-11-05`, `evt-hudson-valley-1982-1986`, `evt-kapustin-yar-1989-07-28`, `evt-kecksburg-pennsylvania-1965-12-09`, `evt-lightning-f6-crash-1970-09-08`, `evt-magenta-1933`, `evt-mantell-kentucky-1948-01-07`, `evt-mestre-venice-1936`, `evt-pereslavl-zalessky-1990-03-21`, `evt-petrozavodsk-1977-09-20`, `evt-raf-tornado-1990-11-05`, `evt-roswell-1947`, `evt-sweden-ghost-rockets-1946`, `evt-valentich-bass-strait-1978-10-21`, `evt-vandenberg-big-sur-1964`, `evt-willow-grove-victoria-1963-02-15`
 
 ### E6-LATER: After Creighton (2004-2006 on IAPSOP), 2004 (2 files in the publisher's count)

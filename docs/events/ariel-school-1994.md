@@ -15,7 +15,7 @@ At mid-morning break on Friday 16 September 1994, at about 10:15, pupils of Arie
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 53 | 28 verified, 14 located, 5 secondary_only, 4 known_unlocated, 1 verified_ocr, 1 ? |
+| Documents | 53 | 28 verified, 14 located, 5 secondary_only, 4 known_unlocated, 2 verified_ocr |
 | People | 24 | 18 named (public role or publicly tied to the case), 3 groups, 3 pseudonymous individuals |
 | Analyses | 20 | 14 different authors |
 | Links | 0 |  |
