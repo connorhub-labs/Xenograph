@@ -1,0 +1,124 @@
+id: sefaa-2025-01-03-santiago-c2045p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/03/CASO-N%C2%B0-2045-03012025.pdf
+source_ref:
+  document: doc-sefaa-casos-2025-02
+  pages: CASO N° 2045 file, PDF pp. 1-16
+  note: 'Light record: case file CASO N° 2045 (16 PDF pages), listed in the post doc-sefaa-casos-2025-02; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: a las “12:00” horas del 03 de enero de 2025
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2025-02
+    pages: CASO N° 2045 file, PDF pp. 1-16
+    verification: verified
+    candidates:
+    - value: 2025-01-03T12:00
+      as_written: a las “12:00” horas del 03 de enero de 2025
+      origin: source_text
+      ref: doc-sefaa-casos-2025-02
+      pages: CASO N° 2045 file, PDF pp. 1-16
+      verification: verified
+      note: The summary box. The reporter's own text describes night sightings and the videos are night recordings. Local
+        time in Chile.
+    - value: '2025-01-03'
+      as_written: desde la medianoche y hasta la 01:40 de la madrugada
+      origin: source_text
+      ref: doc-sefaa-casos-2025-02
+      pages: CASO N° 2045 file, PDF pp. 1-16
+      verification: verified
+      note: The reporter's account of repeated lights on the nights of 1 to 3 January, from about midnight to 01:40, about
+        every five minutes.
+      precision: day
+    - value: 2025-01-03T00:29
+      as_written: entre las 00:29 y 01:00 del día 03 de enero
+      origin: source_text
+      ref: doc-sefaa-casos-2025-02
+      pages: CASO N° 2045 file, PDF pp. 1-16
+      verification: verified
+      note: The office's reading of the metadata of the eight videos (four from 2 January, four from 3 January); the value
+        given is the start of the 3 January set.
+      precision: minute
+    note: The file gives more than one time and nothing is picked. Local time in Chile.
+location:
+  as_written: Santiago, Metropolitana de Santiago
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2025-02
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 2045 file, PDF pp. 1-16; no street address
+    or coordinates are copied.
+witnesses:
+  count:
+    value: 2
+    precision: exact
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2025-02
+    pages: CASO N° 2045 file, PDF pp. 1-16
+    verification: verified
+  kind:
+  - civilian
+summary: Two witnesses reported white lights that crossed the night sky over a city for a few seconds at a time, about every
+  five minutes, on the nights of 1 to 3 January, from about midnight to 01:40, travelling west to east and later appearing
+  further to the south-west. Eight videos (four from 3 January) were sent later; the form calls the first light white, flying
+  west to south for over a minute in a clear sky.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 2045, report received 2025-01-03, resolved 2025-02-07; class printed: Probablemente Explicado.'
+  origin: extracted
+  ref: doc-sefaa-casos-2025-02
+  pages: CASO N° 2045 file, PDF pp. 1-16
+  verification: verified
+- text: The summary box gives 12:00 on 3 January; the reporter's account and the office's metadata reading give night hours
+    on 2 and 3 January. The report id uses the summary's date.
+  origin: extracted
+  ref: doc-sefaa-casos-2025-02
+  pages: CASO N° 2045 file, PDF pp. 1-16
+  verification: verified
+- text: The file studies eight recordings in turn (2045-1 to 2045-8) and reaches one conclusion for all.
+  origin: extracted
+  ref: doc-sefaa-casos-2025-02
+  pages: CASO N° 2045 file, PDF pp. 1-16
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: Eight video files sent after the report (2,354 frames in all); four are from 3 January.
+  refs:
+  - ref: doc-sefaa-casos-2025-02
+    pages: CASO N° 2045 file, PDF pp. 1-16
+    verification: verified
+features:
+  shape:
+  - term: point_light
+    origin: extracted
+    ref: doc-sefaa-casos-2025-02
+    pages: CASO N° 2045 file, PDF pp. 1-16
+    verification: verified
+  light:
+  - color: white
+    origin: extracted
+    ref: doc-sefaa-casos-2025-02
+    pages: CASO N° 2045 file, PDF pp. 1-16
+    verification: verified
+  motion:
+  - term: transit
+    origin: extracted
+    ref: doc-sefaa-casos-2025-02
+    pages: CASO N° 2045 file, PDF pp. 1-16
+    verification: verified
