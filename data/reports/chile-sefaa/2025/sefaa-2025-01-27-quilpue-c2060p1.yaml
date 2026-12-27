@@ -1,0 +1,90 @@
+id: sefaa-2025-01-27-quilpue-c2060p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2025/07/CASO-N%C2%B0-2060-05022025.pdf
+source_ref:
+  document: doc-sefaa-casos-2025-07
+  pages: "CASO N° 2060 file, PDF pp. 1-7"
+  note: "Light record: case file CASO N° 2060 (7 PDF pages), listed in the post doc-sefaa-casos-2025-07; read on the page images, with the PDF text layer as a guide."
+category: aerial
+observed:
+  start:
+    as_written: "a las 01:25 horas del 27 de enero de 2025"
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2025-07
+    pages: "CASO N° 2060 file, PDF pp. 1-7"
+    verification: verified
+    candidates:
+      - value: 2025-01-27T01:25
+        as_written: "\"01:25 horas del 27 de enero de 2025\""
+        origin: source_text
+        ref: doc-sefaa-casos-2025-07
+        pages: "CASO N° 2060 file, PDF pp. 1-7"
+        verification: verified
+        note: "Date and time as entered by the reporter."
+      - value: 2025-02-05T05:36
+        as_written: "05:36 (HL) del 05 de febrero de 2025"
+        origin: source_text
+        ref: doc-sefaa-casos-2025-07
+        pages: "CASO N° 2060 file, PDF pp. 1-7"
+        verification: verified
+        note: "Creation time in the video files' metadata, as the office reads it; the office found it more likely than the reported date."
+    note: "The file gives two times and dates; nothing is picked. Local time in Chile."
+location:
+  as_written: "Quilpué, Valparaíso"
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2025-07
+  note: "As printed in the \"Lugar\" and \"Región\" boxes of the case file, CASO N° 2060 file, PDF pp. 1-7; no street address or coordinates are copied."
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2025-07
+    pages: "CASO N° 2060 file, PDF pp. 1-7"
+    verification: verified
+  kind:
+    - civilian
+summary: "Three lights that changed colour were seen for 6 to 10 seconds in a clear sky, always to the north-west of the reporter, who says the lights recur and vanish at the same spot, as if passing through a portal. Two short phone videos came with the report."
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+  - text: "Paper: case file CASO N° 2060, report received 2025-02-05, resolved 2025-07-22; class printed: Resuelto."
+    origin: extracted
+    ref: doc-sefaa-casos-2025-07
+    pages: "CASO N° 2060 file, PDF pp. 1-7"
+    verification: verified
+sensors:
+  - kind: video
+    status: known
+    detail: Sent with the report and examined in the file.
+    refs:
+      - ref: doc-sefaa-casos-2025-07
+        pages: "CASO N° 2060 file, PDF pp. 1-7"
+        verification: verified
+features:
+  shape:
+    - term: point_light
+      origin: extracted
+      ref: doc-sefaa-casos-2025-07
+      pages: "CASO N° 2060 file, PDF pp. 1-7"
+      verification: verified
+  motion:
+    - term: disappearing_reappearing_reported
+      origin: extracted
+      ref: doc-sefaa-casos-2025-07
+      pages: "CASO N° 2060 file, PDF pp. 1-7"
+      verification: verified
