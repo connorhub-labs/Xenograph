@@ -6,7 +6,7 @@ This is a collection (`col-chile-sefaa-cases`): the resolved-case files that the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 105 | 1583 files in the publisher's counts |
-| Documents | 112 | 94 verified, 16 located, 1 verified_ocr, 1 known_unlocated |
+| Documents | 112 | 95 verified, 15 located, 1 verified_ocr, 1 known_unlocated |
 | Events | 2 |  |
 | Analyses | 34 | 2 different authors |
 | Reports | 34 |  |
@@ -656,7 +656,7 @@ Events already in the archive that touch the office: the Lan 045 approach to Pue
 
 11 case files, 83 pages; case N° 1478-2275; report dates 2021-2026.
 
-- **Records listed (files and documents about the release):** 1 (1 located)
+- **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### M2026-09: Casos Septiembre 2026, 2026-10-08 (18 files in the publisher's count)
 
