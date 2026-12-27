@@ -1,0 +1,107 @@
+id: sefaa-2026-10-07-puente-alto-c2292p1
+record_type: report
+source: chile-sefaa
+source_url: https://sefaa.dgac.gob.cl/wp-content/uploads/2026/11/CASO-N%C2%B02292-08102026.pdf
+source_ref:
+  document: doc-sefaa-casos-2026-10
+  pages: CASO N° 2292 file, PDF pp. 1-4
+  note: 'Light record: case file CASO N° 2292 (4 PDF pages), listed in the post doc-sefaa-casos-2026-10; read on the page
+    images, with the PDF text layer as a guide.'
+category: aerial
+observed:
+  start:
+    as_written: a las 16:00 horas del 07 de octubre de 2026
+    status: conflicting
+    precision: minute
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-10
+    pages: CASO N° 2292 file, PDF pp. 1-4
+    verification: verified
+    candidates:
+    - value: 2026-10-07T16:00
+      as_written: a las 16:00 horas del 07 de octubre de 2026
+      origin: source_text
+      ref: doc-sefaa-casos-2026-10
+      pages: CASO N° 2292 file, PDF pp. 1-4
+      verification: verified
+      note: The reporter's time, in the summary box.
+    - value: 2026-10-07T11:26
+      as_written: 2026:10:07 11:26:15 (HL)
+      origin: source_text
+      ref: doc-sefaa-casos-2026-10
+      pages: CASO N° 2292 file, PDF pp. 1-4
+      verification: verified
+      note: The video's metadata as read by the office (UTC 14:26:15); the reporter later wrote that the drone's clock was
+        not set and that the clip was taken between 11:25 and 11:30. The original file name carries a camera-clock time of
+        22:26:15.
+    note: The file gives more than one date or time; nothing is picked. Local time in Chile unless marked UTC.
+location:
+  as_written: Puente Alto, Metropolitana
+  status: known
+  precision: locality
+  origin: extracted
+  ref: doc-sefaa-casos-2026-10
+  note: As printed in the "Lugar" and "Región" boxes of the case file, CASO N° 2292 file, PDF pp. 1-4; no street address or
+    coordinates are copied.
+witnesses:
+  count:
+    value: 1
+    precision: lower_bound
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-27
+    ref: doc-sefaa-casos-2026-10
+    pages: CASO N° 2292 file, PDF pp. 1-4
+    verification: verified
+  kind:
+  - civilian
+summary: While filming a landscape with a new drone, the reporter later found a silvery sphere crossing the picture very fast
+  from north to south for about one second, at second 38 of the video, under a fully clouded sky.
+privacy:
+  names_removed: true
+  note: The case files may print the reporter's name, e-mail, file names or a street corner; none of it is copied.
+record_meta:
+  created: '2026-12-27'
+  created_by: xenograph (claude), Chile SEFAA case files reading
+  extractor: claude-sonnet-5-5@2026-12-27
+  derived_from: page images of the CEFAA/SEFAA case files (sefaa.dgac.gob.cl), one row per sighting
+details:
+- text: 'Paper: case file CASO N° 2292, report received 2026-10-08, resolved 2026-10-14; class printed: Resuelto.'
+  origin: extracted
+  ref: doc-sefaa-casos-2026-10
+  pages: CASO N° 2292 file, PDF pp. 1-4
+  verification: verified
+- text: The summary box gives 16:00; the metadata of the original file and the reporter's own later e-mail point to about
+    11:26, because the drone's clock was not set. Both are kept as candidates.
+  origin: extracted
+  ref: doc-sefaa-casos-2026-10
+  pages: CASO N° 2292 file, PDF pp. 1-4
+  verification: verified
+sensors:
+- kind: video
+  status: known
+  detail: A 17-second drone video (1,034 frames) was sent and then the original file; the office studied it.
+  refs:
+  - ref: doc-sefaa-casos-2026-10
+    pages: CASO N° 2292 file, PDF pp. 1-4
+    verification: verified
+features:
+  shape:
+  - term: sphere
+    origin: extracted
+    ref: doc-sefaa-casos-2026-10
+    pages: CASO N° 2292 file, PDF pp. 1-4
+    verification: verified
+  light:
+  - color: silver
+    origin: extracted
+    ref: doc-sefaa-casos-2026-10
+    pages: CASO N° 2292 file, PDF pp. 1-4
+    verification: verified
+  motion:
+  - term: fast_steady
+    origin: extracted
+    ref: doc-sefaa-casos-2026-10
+    pages: CASO N° 2292 file, PDF pp. 1-4
+    verification: verified
