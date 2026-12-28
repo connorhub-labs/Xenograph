@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 72 | 240 | 563 |
+| [Books](#books) | 3 | 5 | 140 | 103 | 72 | 241 | 564 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 86 | 327 | **772** |
+| **All** | 4 | 9 | 183 | 163 | 86 | 328 | **773** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -221,6 +221,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The Roswell Incident* (`doc-berlitz-moore-1980-roswell-incident`) | Charles Berlitz and William L. Moore | 1980 | Known second-hand | [Cape Kamenny IL-18 plane sighting, 3 December 1967](events/cape-kamenny-1967-12-03.md); [Reported crash on the Texas-Mexico border near Del Rio (Willingham account; El Indio-Guerrero entry), 1948-1955](events/del-rio-texas-1950.md); [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md); [MJ-12: the Cutler-Twining memo reported found at the National Archives](events/mj12-cutler-twining-find-1985-07.md); [MJ-12: undeveloped film with the 'Eisenhower briefing' reaches Jaime Shandera](events/mj12-film-shandera-1984-12.md); [MJ-12: the papers are made public and first reported, 1987](events/mj12-public-release-1987.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md); [Roswell](topics/roswell.md); Bodies were recovered with the Roswell object (`clm-roswell-alien-bodies`); The balloon shown in Ramey's office was a cover (`clm-roswell-balloon-cover-story`); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`); A second crash with bodies on the Plains of San Agustin (`clm-roswell-plains-san-agustin`) |  |
 | *The UFO Encyclopedia* (`doc-sachs-1980-ufo-encyclopedia`) | Margaret Sachs | 1980 | Not located | [Charles Moody, New Mexico, disc report of 13 August 1975](events/moody-holloman-1975.md) |  |
 | *UFO in Italia, vol. II: L'ondata 1954* (`doc-tedeschi-1980-ufo-in-italia-vol2`)<br>Volume of UFO in Italia | AA. VV. (Boncompagni et al.) | 1980 | Known second-hand | [Florence, October 1954: objects over the Comunale stadium and the 'glass fluff'](events/florence-1954.md) |  |
+| *Ufojen arvoitus* (`doc-kyrolainen-teerikorpi-1980-ufojen-arvoitus`) | Juhani Kyrölainen and Pekka Teerikorpi | 1980 | Not located | [Rauma, Finland: domed object and two small beings reported by a couple, 19 June 1979](events/rauma-1979-06-19.md) |  |
 | *Casebook of a UFO Investigator* (`doc-fowler-1981-casebook-ufo-investigator`) | Raymond E. Fowler | 1981 | Pointer only | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md) |  |
 | *Project Identification: The First Scientific Field Study of UFO Phenomena* (`doc-rutledge-1981-project-identification`) | Harley D. Rutledge | 1981 | Pointer only | [Jackson, Missouri, truck driver and a turnip-shaped object, 3 October 1973](events/missouri-truck-driver-turnip-object-1973-10.md) |  |
 | *The Great Airship Mystery: A UFO of the 1890s* (`doc-cohen-1981-great-airship-mystery`) | Daniel Cohen | 1981 | Pages or parts checked | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
