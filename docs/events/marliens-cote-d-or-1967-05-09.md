@@ -7,6 +7,19 @@ In early May 1967 a farm worker at Marliens, a village near Genlis, east of Dijo
 Reports say what was reported. The lightning reading, the landing reading and the laboratory statements are attributed analyses, not facts about the field.
 
 <!-- xenograph:counts evt-marliens-cote-d-or-1967-05-09 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 1 | 0 Project Blue Book, 1 from other documents |
+| Documents | 16 | 8 known_unlocated, 3 verified, 3 secondary_only, 2 verified_ocr |
+| People | 6 | 5 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
+| Analyses | 9 | 9 different authors |
+| Links | 0 |  |
+| Context facts | 0 |  |
+| Conflicts | 9 | 9 open |
+| Open questions | 8 |  |
+| Timeline entries | 12 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## 1. Scope and time
