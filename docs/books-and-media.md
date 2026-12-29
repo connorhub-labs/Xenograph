@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 249 | 573 |
+| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 250 | 574 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 87 | 336 | **782** |
+| **All** | 4 | 9 | 183 | 163 | 87 | 337 | **783** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -143,6 +143,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Наблюдения НЛО в СССР (Observations of UFOs in the USSR), issues 1-3* (`doc-zigel-nablyudeniya-nlo-v-sssr-1-3`) | Feliks Zigel | 1968 | Pointer only | [Daylight disc over Kherson, 20 October 1966](events/kherson-1966-10-20.md) |  |
 | *Dean Acheson, Present at the Creation (1969), passage on the 6 December 1950 radar report* (`doc-acheson-1969-present-at-the-creation`) | Dean Acheson | 1969 | Known second-hand | [Northeastern U.S. air-defense alert, 6 December 1950](events/air-defense-alert-1950-12-06.md) |  |
 | *Jacques Vallée, Passport to Magonia (1969), p. 209 and his case 144, on Quarouble* (`doc-vallee-1969-passport-to-magonia-quarouble`) | Jacques Vallée | 1969 | Not located | Quarouble railway-line report, France, 10 September 1954 (`evt-quarouble-france-1954-09-10`) |  |
+| *K. Gösta Rehn, UFO! Nya fakta om de flygande tefaten (Zindermans, 1969)* (`doc-rehn-1969-ufo-nya-fakta-mariannelund`) | K. Gösta Rehn | 1969 | Not located | [Mariannelund, Småland, Sweden: light with two figures in a window, September or October 1959](events/mariannelund-sweden-1959.md) |  |
 | *Passport to Magonia* (`doc-vallee-1969-passport-to-magonia`) | Jacques Vallée | 1969 | Known second-hand | [Trancas, Tucumán, Argentina, 21 October 1963](events/trancas-tucuman-1963-10-21.md) |  |
 | *Passport to Magonia (mention of the Valensole case)* (`doc-valensole-1969-vallee-passport-to-magonia`) | Jacques Vallee | 1969 | Not located | [Valensole, France, 1 July 1965 (a farmer, a lavender field, a machine on legs)](events/valensole-1965-07-01.md) |  |
 | *Passport to Magonia, case 327 (Jacques Vallée, 1969)* (`doc-vallee-1969-magonia-327`) | Jacques Vallee | 1969 | Known second-hand | Pontal, São Paulo landing report, 4 November 1954 (`evt-pontal-sao-paulo-1954-11-04`) |  |
