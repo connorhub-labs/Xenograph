@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 249 | 573 |
+| [Books](#books) | 3 | 5 | 140 | 104 | 73 | 249 | 574 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 87 | 336 | **782** |
+| **All** | 4 | 9 | 183 | 164 | 87 | 336 | **783** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -141,6 +141,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Warnings from Flying Friends (Arthur Shuttlewood)* (`doc-shuttlewood-1968-warnings-from-flying-friends`) | Arthur Shuttlewood | 1968 | Known second-hand | [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md) |  |
 | *Zigel, Наблюдения НЛО в СССР (Observations of UFOs in the USSR), issues 1-3* (`doc-zigel-1968-nablyudeniya-nlo-v-sssr`) | Feliks Zigel | 1968 | Pointer only | [Luminous body over a geophysical camp, Kazakhstan, 16 August 1960](events/kazakhstan-1960-08-16.md) |  |
 | *Наблюдения НЛО в СССР (Observations of UFOs in the USSR), issues 1-3* (`doc-zigel-nablyudeniya-nlo-v-sssr-1-3`) | Feliks Zigel | 1968 | Pointer only | [Daylight disc over Kherson, 20 October 1966](events/kherson-1966-10-20.md) |  |
+| *Catoe, UFOs and Related Subjects: an annotated bibliography (Library of Congress, 1969), entry for Fontes* (`doc-catoe-1969-ufos-related-subjects-ne-brazil-entry`) | Lloyd E. Catoe | 1969 | Pointer only | North-east Brazil, about 33 towns reporting lights and discs, 13 May 1960 (`evt-ne-brazil-1960-05-13`) |  |
 | *Dean Acheson, Present at the Creation (1969), passage on the 6 December 1950 radar report* (`doc-acheson-1969-present-at-the-creation`) | Dean Acheson | 1969 | Known second-hand | [Northeastern U.S. air-defense alert, 6 December 1950](events/air-defense-alert-1950-12-06.md) |  |
 | *Jacques Vallée, Passport to Magonia (1969), p. 209 and his case 144, on Quarouble* (`doc-vallee-1969-passport-to-magonia-quarouble`) | Jacques Vallée | 1969 | Not located | Quarouble railway-line report, France, 10 September 1954 (`evt-quarouble-france-1954-09-10`) |  |
 | *Passport to Magonia* (`doc-vallee-1969-passport-to-magonia`) | Jacques Vallée | 1969 | Known second-hand | [Trancas, Tucumán, Argentina, 21 October 1963](events/trancas-tucuman-1963-10-21.md) |  |
