@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 104 | 73 | 255 | 581 |
+| [Books](#books) | 3 | 5 | 141 | 104 | 73 | 256 | 582 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 164 | 87 | 342 | **790** |
+| **All** | 4 | 9 | 184 | 164 | 87 | 343 | **791** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -252,6 +252,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Crashed Saucers: Evidence in Search of Proof* (`doc-moore-1985-mufon-crashed-saucers`) | William L. Moore | 1985 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md) |  |
 | *Kelly: More Than My Share of It All* (`doc-johnson-1985-kelly-more-than-my-share`) | Clarence L. Johnson | 1985 | Not located | [Agoura and Point Mugu, California, 16 December 1953 (Lockheed personnel sighting)](events/california-1953-12-16.md) |  |
 | *Loren E. Gross, UFOs: A History, 1952: September-October (Inyokern entry, pp. 55-56, and note 209)* (`doc-gross-ufos-a-history-1952-sept-oct-inyokern`)<br>Volume of UFOs: A History | Loren E. Gross | 1986 | Pages or parts checked | [Inyokern, California, 27 September 1952: colour-changing round object seen from a car](events/inyokern-california-1952-09-27.md) |  |
+| *Max Sussol, "Nao Existem Discos Voadores" (1986)* (`doc-sussol-1986-nao-existem-discos-voadores`) | Max Sussol | 1986 | Not located | [Ponta Negra, Saquarema, Rio de Janeiro, Brazil, 15 October 1979 (lights over the sea, car effects, missing time)](events/saquarema-ponta-negra-1979.md) |  |
 | *UFO Chronicle 1947-1948 (Piechota)* (`doc-emilcin-lead-piechota-1986-ufo-chronicle`) | Piechota | 1986 | Not located | [Emilcin, Poland, 10 May 1978](events/emilcin-1978.md) |  |
 | *UFOs: A History, 1952 September-October (Loren E. Gross), PDF pp. 5-9: Yaak, Montana and Midway Airport, Chicago* (`doc-gross-1952-ufos-history-sep-oct-chicago-midway`) | Loren E. Gross | 1986 | Pages or parts checked | [Chicago Midway Airport radar targets, 2 September 1952](events/chicago-illinois-1952-09-02.md) |  |
 | *UFOs: A History, 1952 September-October (Loren E. Gross, privately published 1986)* (`doc-gross-1952-ufos-history-sep-oct-olmsted`) | Loren E. Gross | 1986 | Pages or parts checked | [Olmsted AFB, Middletown, Pennsylvania, 14 September 1952 (two men at the west gate report a blue watermelon-sized light and a hum)](events/olmsted-afb-pennsylvania-1952-09-14.md) |  |
