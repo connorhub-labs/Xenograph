@@ -1,12 +1,7 @@
-# v0.255.0
+# v0.256.0
 
-6 build branches merged. New write-ups: 6.
+1 build branch merged. New write-ups: 1.
 
-- **`e-cw-fsr-abbiateguazzone19500424`.** New write-up: Abbiate Guazzone, near Varese, Italy, 24 April 1950 (`evt-abbiate-guazzone-1950`): 1 report, 15 documents, 1 person, 6 analyses, 9 conflicts (9 open), 5 open questions. Record files: 21 added, 0 changed. Commits: Add Abbiate Guazzone (Varese, 24 April 1950) records; Abbiate Guazzone 1950: event write-up and narrative; April 1952 press reference, Novara/Vesco note, page numbers.
-- **`e-cw-fsr-nemingha19760322`.** New write-up: Nemingha, near Tamworth, New South Wales, 22 March 1976 (`evt-nemingha-1976-03-22`): 2 reports, 11 documents, 7 people, 2 analyses, 2 conflicts (2 open), 6 open questions. Record files: 17 added, 0 changed. Commits: Add Nemingha (NSW) 22 March 1976: event, reports, analyses, documents, people; Nemingha 1976: event write-up and narrative; Nemingha 1976: shorten duration wording.
-- **`e-cw-fsr-broadhaven19770204`.** New write-up: Broad Haven, Pembrokeshire: school pupils report a silvery object and a figure in a field, 4 February 1977 (`evt-broad-haven-1977`): 4 reports, 16 documents, 6 people, 9 analyses, 5 conflicts (5 open), 7 open questions. Record files: 33 added, 0 changed. Commits: Add Broad Haven school sighting, 4 February 1977 (records); Add Broad Haven write-up and narrative; correct three record details.
-- **`e-cw-fsr-rainford19780102`.** New write-up: Rainford, Merseyside, England, 2 January 1978 (`evt-rainford-merseyside-1978-01-02`): 2 reports, 7 documents, 8 people, 3 analyses, 4 conflicts (4 open), 6 open questions. Record files: 18 added, 0 changed. Commits: Add Rainford, Merseyside 2 January 1978: event, reports, analyses, documents, people; Rainford 1978: event write-up and narrative.
-- **`e-cw-fsr-okayama19780211`.** New write-up: All Nippon Airways flight 257 over Okayama, 11 February 1978 (`evt-okayama-ana257-1978-02-11`): 1 report, 7 documents, 5 people, 4 analyses, 3 conflicts (3 open), 4 open questions. Record files: 18 added, 0 changed. Commits: Add Okayama, 11 February 1978 (All Nippon Airways flight 257) records; Add Okayama 1978 write-up and narrative.
-- **`e-cw-fsr-fencehouses19760903`.** New write-up: Fencehouses, Tyne and Wear, England, 3 September 1976 (`evt-fencehouses-1976-09-03`): 1 report, 10 documents, 8 people, 4 analyses, 5 conflicts (5 open), 6 open questions. Record files: 19 added, 0 changed. Commits: Add Fencehouses (3 September 1976) event records; Add Fencehouses (3 September 1976) write-up and narrative; Fencehouses: shorten the size wording on the report.
+- **`e-cw-fsr-westcott19820417`.** New write-up: Westcott, Surrey, England, 17 April 1982 (`evt-westcott-1982`): 1 report, 8 documents, 7 people, 4 analyses, 6 conflicts (6 open), 7 open questions. Record files: 17 added, 0 changed. Commits: Add records: Westcott, Surrey, 17 April 1982; Write up Westcott, Surrey, 17 April 1982; Westcott write-up: refresh counts.
 
 These notes were assembled by script from the merged changes and commit messages; the sources behind them were not re-read for the release.
