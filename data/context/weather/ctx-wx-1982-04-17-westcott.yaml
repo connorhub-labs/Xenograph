@@ -1,0 +1,36 @@
+id: ctx-wx-1982-04-17-westcott
+record_type: context
+layer: weather
+about:
+  - evt-westcott-1982
+  - rpt-1982-04-17-westcott-dorking-couple
+site:
+  name: Gatwick Airport (EGKK), about 15 km (9.5 mi) south-east of the site
+  lat: 51.148
+  lon: -0.19
+time_window:
+  start: 1982-04-17T23:00+01:00
+  end: 1982-04-17T23:30+01:00
+  timezone: BST (UTC+1)
+fact: 'Routine Gatwick observations: 22:00 UTC (23:00 BST) wind 050 at 5 kt, visibility 16 miles, 6 C, dew point
+  4 C; 22:20 UTC wind 050 at 2 kt, visibility 6 miles, 5/3 C; 22:50 UTC wind 020 at 3 kt, 6 miles. No cloud groups
+  are given.'
+values:
+  wind_kt: 2-5
+  visibility_miles: 6-16
+  temperature_c: 5-6
+method: Copied from the METAR archive; the distance to the site was computed from coordinates.
+inputs:
+  - https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=EGKK&data=metar&sts=1982-04-17T18:00:00Z&ets=1982-04-18T01:00:00Z&tz=UTC&format=onlycomma
+data_source:
+  - name: Iowa Environmental Mesonet ASOS/METAR archive
+    license: public data
+generated_by:
+  script: null
+  script_status: manual
+  note: Transcribed by hand.
+limitations: An airfield some distance from the site; missing cloud groups do not establish a clear sky. The couple
+  are reported to have described a clear, cool night.
+record_meta:
+  created: '2026-12-29'
+  created_by: xenograph (claude)
