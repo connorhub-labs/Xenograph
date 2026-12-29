@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 104 | 73 | 255 | 581 |
+| [Books](#books) | 3 | 5 | 141 | 104 | 73 | 256 | 582 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 164 | 87 | 342 | **790** |
+| **All** | 4 | 9 | 184 | 164 | 87 | 343 | **791** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -395,6 +395,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: A History, 1952 August, Supplemental Notes (Loren E. Gross, 2002), Lake Charles entry* (`doc-gross-1952-aug-supplemental-notes`) | Loren E. Gross | 2002 | Pages or parts checked | [Lake Charles AFB, Louisiana, 9 August 1952: airman sees a disc-like object hover about two seconds](events/lake-charles-afb-1952.md) |  |
 | *Firestorm: Dr. James E. McDonald's Fight for UFO Science* (`doc-druffel-2003-firestorm`) | Ann Druffel | 2003 | Known second-hand | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
 | *Mango Country: a journey beyond the brochures of tropical Queensland* (`doc-vantiggelen-2003-mango-country`) | John van Tiggelen | 2003 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
+| *Antonio Chiumiento, 2004 book (Italian title "Alieni tra noi"), chapter on the Varzi case (lead)* (`doc-chiumiento-2004-book-varzi`) | Antonio Chiumiento | 2004 | Not located | [Cà Bianca di Varzi, Pavia, Italy: a rotating dome above an alfalfa field and a man who ran away, 5 June 1983](events/varzi-pavia-1983.md) |  |
 | *Lynne D. Kitei, The Phoenix Lights: A Skeptic's Discovery That We Are Not Alone (2004)* (`doc-kitei-2004-phoenix-lights-book`) | Lynne D. Kitei | 2004 | Pointer only | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md); [Air National Guard flare drop near the third anniversary, Arizona](events/phoenix-flare-reenactment-2000-03.md); [Amber lights south of Phoenix seen from Paradise Valley, 2001-2006](events/phoenix-kitei-sightings-2001-2006.md); [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md); [Red lights over north Phoenix (Deer Valley), 21 April 2008](events/phoenix-lights-2008-04.md); [Amber lights south of Phoenix during Michigan ANG flare training, 12-14 January 1998](events/phoenix-lights-january-1998.md); [Amber lights south of Phoenix, 22 January - 10 March 1997](events/phoenix-lights-january-march-1997.md); [Boomerang of lights before the Sierra Estrella, date not given](events/phoenix-nurse-boomerang-lights-undated.md); [Amber lights over Paradise Valley, Arizona, 6 February 1995](events/phoenix-paradise-valley-1995-02-06.md); [Daytime video of amber balls from Rainbow Valley, Arizona, 12 April 1997](events/rainbow-valley-daytime-lights-1997-04-12.md); [St. Petersburg, Russia, lights, 19 February 1997](events/st-petersburg-russia-1997-02-19.md); [Tinley Park, Illinois, lights, 2004-2006](events/tinley-park-2004-2006.md) |  |
 | *Ovnis : l'évidence* (`doc-velasco-2004-ovnis-evidence`) | Jean-Jacques Velasco | 2004 | Known second-hand | [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
 | *The Braxton County Monster: The Cover-Up of the Flatwoods Monster Revealed* (`doc-feschino-2004-braxton-county-monster`) | Frank C. Feschino Jr. | 2004 | Pointer only | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
