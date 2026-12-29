@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 249 | 573 |
+| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 250 | 574 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 87 | 336 | **782** |
+| **All** | 4 | 9 | 183 | 163 | 87 | 337 | **783** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -176,6 +176,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Philip J. Klass, UFOs Explained (Random House, 1974), discussion of the Lakenheath-Bentwaters case, pp. 214-215* (`doc-klass-1974-ufos-explained-lakenheath-pages`) | Philip Klass | 1974 | Known second-hand | [Lakenheath and Bentwaters, England, radar and visual reports, 13-14 August 1956](events/lakenheath-bentwaters-1956.md) |  |
 | *UFOs, Past, Present and Future* (`doc-emenegger-1974-ufos-past-present-future`) | Robert Emenegger | 1974 | Known second-hand | [Skylab crew observations, 1973](events/skylab-1973.md) |  |
 | *Delphos in The Invisible College* (`doc-delphos-vallee-1975-invisible-college`) | Jacques Vallee | 1975 | Not located | [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md) |  |
+| *Jerome Clark and Loren Coleman, The Unidentified (1975), chapter 5* (`doc-bebedouro-1975-clark-coleman-the-unidentified`) | Jerome Clark and Loren Coleman | 1975 | Not located | Bebedouro, Matozinhos, Minas Gerais, Brazil, 4-9 May 1969 (`evt-bebedouro-matozinhos-1969-05-04`) |  |
 | *OVNI, dimension autre* (`doc-lob-gigi-1975-ovni-dimension-autre`) | Jacques Lob and Robert Gigi | 1975 | Not located | [Le Malmont, Draguignan: ball of light, glow and figures reported, 19 October 1973](events/draguignan-malmont-1973.md) |  |
 | *Phillips, Physical Traces Associated with UFO Sightings (1975), cases 589 and 590* (`doc-phillips-1975-physical-traces-cases-589-590`) | Ted Phillips | 1975 | Not located | [Griffin, Georgia, claimed landing and soil sampling, 11 September 1973](events/griffin-georgia-1973-09-11.md) |  |
 | *Physical Traces Associated with UFO Sightings: A Preliminary Catalogue* (`doc-phillips-1975-physical-traces-catalogue`) | Ted Phillips | 1975 | Not located | [Columbia, Missouri, 27-28 June 1973: glowing oval and ground marks at a mobile home](events/columbia-missouri-1973-06-28.md); [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md); [Gwinner, North Dakota, 13 September 1966 (a boy reports a domed object landing in a field; three ground impressions)](events/gwinner-1966.md); [South Johnstone, Queensland: sugar-mill locomotive crew and a bright light, 5 November 1971](events/south-johnstone-1971-11-05.md) |  |
