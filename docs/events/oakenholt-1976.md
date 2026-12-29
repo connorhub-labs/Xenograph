@@ -24,7 +24,7 @@ The family are not named here. The magazine sources print their names; the child
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix:** official none (only the authors' account of telephone calls to RAF Sealand); press none read (three leads); UFO-research and proponent: the fullest side; claimants' own side: the mother in 1988, and the girl's account as printed by Nigel Watson; skeptic and psychological: Peter Rogerson, with Watson and the later Randles; academic none.
+**Source mix:** official none (only the authors' account of telephone calls to RAF Sealand); press none read (two newspaper leads and one radio programme); UFO-research and proponent: the fullest side; claimants' own side: the mother in 1988, and the girl's account as printed by Nigel Watson; skeptic and psychological: Peter Rogerson, with Watson and the later Randles; academic none.
 
 ## 1. Scope
 
