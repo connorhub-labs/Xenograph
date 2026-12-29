@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 104 | 75 | 270 | 598 |
+| [Books](#books) | 3 | 5 | 141 | 104 | 75 | 271 | 599 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 164 | 89 | 358 | **808** |
+| **All** | 4 | 9 | 184 | 164 | 89 | 359 | **809** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -167,6 +167,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Data Net VI, vol. 11 (UFO catalogue; lead)* (`doc-lydiatt-1972-lead-data-net-vi`) | unknown | 1972 | Not located | Lydiatt and Beausejour, Manitoba, 7 September 1972 (a light followed a family car, 20 to 25 minutes) (`evt-lydiatt-beausejour-1972-09-07`) |  |
 | *Donald H. Menzel, 'UFOs - The Modern Myth', in Sagan and Page (eds.), UFOs: A Scientific Debate (Cornell, 1972)* (`doc-sagan-page-1972-menzel-ufos-modern-myth`)<br>Chapter of UFOs: A Scientific Debate (Sagan and Page, eds., 1972) | Donald H. Menzel | 1972 | Pointer only | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Salt Lake City, Utah, 2 October 1961](events/salt-lake-city-utah-1961-10-03.md) |  |
 | *Manitoba UFO Survey data table and "The M-Files: UFOs in Manitoba" (lead)* (`doc-lydiatt-1972-lead-manitoba-ufo-survey`) | unknown | 1972 | Not located | Lydiatt and Beausejour, Manitoba, 7 September 1972 (a light followed a family car, 20 to 25 minutes) (`evt-lydiatt-beausejour-1972-09-07`) |  |
+| *Operazione Plenilunio* (`doc-vesco-1972-operazione-plenilunio`) | Renato Vesco | 1972 | Not located | Abbiate Guazzone, Italy, 24 April 1950 (`evt-abbiate-guazzone-1950`) |  |
 | *Patrick Moore, Can You Speak Venusian? (1972) pp. 88-89, and his autobiography (2003) pp. 25-27 (pointer)* (`doc-charlton1963-book-moore`) | Patrick Moore | 1972 | Not located | [Charlton, Wiltshire, July 1963: the crater in a farm field](events/charlton-wiltshire-1963-07-16.md) |  |
 | *Soini Lax, Pudasjärven ufot (Kirjayhtymä, 1972)* (`doc-lax-1972-pudasjarven-ufot`) | not stated | 1972 | Not located | [Saapunki, Kuusamo, Finland, 3 January 1971: a light along the lake at 6 a.m. and a melted green patch on the ice](events/saapunki-kuusamo-1971.md) |  |
 | *Tapani Kuningas, Operaatio Ufo (Jaanes, 1972)* (`doc-kuningas-1972-operaatio-ufo`) | not stated | 1972 | Not located | [Saapunki, Kuusamo, Finland, 3 January 1971: a light along the lake at 6 a.m. and a melted green patch on the ice](events/saapunki-kuusamo-1971.md) |  |
