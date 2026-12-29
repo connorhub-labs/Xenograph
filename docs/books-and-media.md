@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 249 | 573 |
+| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 250 | 574 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 87 | 336 | **782** |
+| **All** | 4 | 9 | 183 | 163 | 87 | 337 | **783** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -522,6 +522,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Jacques Vallee, Passport to Magonia, catalogue entry 776 (lead for Burnsville, North Carolina)* (`doc-vallee-1969-magonia-776-burnsville-lead`) | Jacques Vallee | n.d. | Not located | [Burnsville and Mount Mitchell, North Carolina, 18-19 June 1966: three red lights over a Boy Scout camp](events/burnsville-north-carolina-1966-06-18.md) |  |
 | *James Paton, The Book of Ghosts, UFOs and the Unexplained (book; Guam F-86D account)* (`doc-paton-book-of-ghosts-ufos-unexplained`) | James Paton | n.d. | Not located | [Guam, 31 December 1956: F-86D pilot and a blinking white light](events/guam-1956-12-31.md) |  |
 | *Jay Rath, The M-Files: True Reports of Minnesota's Unexplained Phenomena (book)* (`doc-rath-m-files-minnesota-unexplained`) | Jay Rath | n.d. | Not located | [Minneapolis, Minnesota, 1 June 1954 (aircrew, first seen 400 nautical miles south)](events/minneapolis-minnesota-1954-06-01.md) |  |
+| *Jean-Claude Bourret, Le nouveau défi des OVNI (reported to reprint the Petite-Île gendarmerie report)* (`doc-bourret-nouveau-defi-des-ovni-pv-reprint-petite-ile`) | Jean-Claude Bourret | n.d. | Not located | [Petite-Île, Réunion, 14 February 1975](events/petite-ile-reunion-1975-02-14.md) |  |
 | *Jerome Clark, encyclopedia entry on the George AFB sightings of 1952 (3rd ed. p. 376; 4th ed. p. 420, as cited)* (`doc-clark-ufo-encyclopedia-george-afb-1952`) | Jerome Clark | n.d. | Not located | [Five white discs seen by Air Force personnel at and near George AFB, California, 1 May 1952](events/george-afb-california-1952-05-01.md) |  |
 | *Jimmy Guieu, Black-Out sur les soucoupes volantes (pp. 130-133 on Quarouble)* (`doc-guieu-black-out-sur-les-soucoupes-volantes`) | Jimmy Guieu | n.d. | Not located | Quarouble railway-line report, France, 10 September 1954 (`evt-quarouble-france-1954-09-10`) |  |
 | *Journées d'études (CNES/GEPAN), 24-25 juin: résumés et textes des intervenants* (`doc-gepan-1985-06-journees-etudes`) | CNES, GEPAN (foreword by J.-J. Velasco) | n.d. | Pages or parts checked | [Air France flight 3532: crew sighting and radar track near Paris, 28 January 1994](events/air-france-3532-1994-01-28.md); [Rocket-stage re-entry seen across France, 5 November 1990](events/france-reentry-1990.md); [Trans-en-Provence, Var, France, 8 January 1981](events/trans-en-provence-1981.md) |  |
