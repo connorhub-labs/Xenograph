@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 104 | 73 | 255 | 581 |
+| [Books](#books) | 3 | 5 | 141 | 104 | 73 | 257 | 583 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 164 | 87 | 342 | **790** |
+| **All** | 4 | 9 | 184 | 164 | 87 | 344 | **792** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -232,6 +232,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Ufojen arvoitus* (`doc-kyrolainen-teerikorpi-1980-ufojen-arvoitus`) | Juhani Kyrölainen and Pekka Teerikorpi | 1980 | Not located | [Rauma, Finland: domed object and two small beings reported by a couple, 19 June 1979](events/rauma-1979-06-19.md) |  |
 | *Casebook of a UFO Investigator* (`doc-fowler-1981-casebook-ufo-investigator`) | Raymond E. Fowler | 1981 | Pointer only | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md) |  |
 | *Project Identification: The First Scientific Field Study of UFO Phenomena* (`doc-rutledge-1981-project-identification`) | Harley D. Rutledge | 1981 | Pointer only | [Jackson, Missouri, truck driver and a turnip-shaped object, 3 October 1973](events/missouri-truck-driver-turnip-object-1973-10.md) |  |
+| *Secuestrados por extraterrestres* (`doc-ribera-1981-secuestrados-por-extraterrestres`) | Antonio Ribera | 1981 | Not located | [Between Medinaceli and Barahona, Soria, Spain, 5 February 1978](events/soria-medinaceli-barahona-1978.md) |  |
 | *The Great Airship Mystery: A UFO of the 1890s* (`doc-cohen-1981-great-airship-mystery`) | Daniel Cohen | 1981 | Pages or parts checked | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *The UFO Verdict: Examining the Evidence* (`doc-sheaffer-1981-ufo-verdict`) | Robert Sheaffer | 1981 | Pages or parts checked | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md) |  |
 | *UFOs: The Image Hypothesis* (`doc-basterfield-1981-ufos-image-hypothesis`) | Keith Basterfield | 1981 | Known second-hand | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
@@ -268,6 +269,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Time-Life Books, The UFO Phenomenon (Mysteries of the Unknown), 1987, p. 97* (`doc-timelife-1987-ufo-phenomenon`) | Time-Life Books | 1987 | Not located | [Salem, Massachusetts (Coast Guard Air Station photograph), 16 July 1952](events/salem-massachusetts-1952-07-16.md) |  |
 | *Timothy Good, Above Top Secret (1987), p. 52: London Airport 1959* (`doc-good-1987-above-top-secret-london-airport-1959`) | Timothy Good | 1987 | Known second-hand | [London Airport, England, 25 or 26 February 1959: a pale yellow light over a runway for about 20 minutes](events/london-airport-england-1959-02-26.md) |  |
 | *Timothy Good, Above Top Secret (1987), pp. 144-145: the Aviano case* (`doc-good-1987-above-top-secret-aviano`) | Timothy Good | 1987 | Not located | [Aviano air base, Italy, night of 30 June to 1 July 1977](events/aviano-nato-base-1977.md) |  |
+| *UFO Abductions: The Measure of a Mystery (case 143, Soria 1978)* (`doc-bullard-1987-ufo-abductions-measure-of-a-mystery-case-143`) | Thomas E. Bullard | 1987 | Not located | [Between Medinaceli and Barahona, Soria, Spain, 5 February 1978](events/soria-medinaceli-barahona-1978.md) |  |
 | *UFO Crash at Aztec: A Well Kept Secret* (`doc-steinman-stevens-1987-ufo-crash-at-aztec`) | William S. Steinman and Wendelle C. Stevens | 1987 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md); [Sir! story of a disc and seven bodies on Heligoland, 1954](events/heligoland-1954.md); [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md) |  |
 | *UFOs 1947-1987* (`doc-evans-spencer-ufos-1947-1987`) | Hilary Evans and John Spencer (eds.) | 1987 | Not located | [Imjärvi, Finland, 7 January 1970](events/imjarvi-finland-1970-01-07.md) |  |
 | *Abduction (Jenny Randles, Robert Hale, 1988)* (`doc-aveley-randles-1988-abduction`) | Jenny Randles | 1988 | Known second-hand | [Aveley, Essex, 27 October 1974: a family's drive, a pale-blue light, a green mist and three hours missing](events/aveley-essex-1974-10-27.md) |  |
