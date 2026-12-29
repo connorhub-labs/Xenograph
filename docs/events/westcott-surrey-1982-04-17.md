@@ -7,6 +7,19 @@ Late on Saturday 17 April 1982 an engaged couple driving on the A25 at Westcott,
 > **Records are authoritative.** This page is the readable companion to `evt-westcott-1982` (`data/events/1982/westcott-surrey-1982-04-17.yaml`). Where the two disagree, the records win. Times are British Summer Time (UTC+1).
 
 <!-- xenograph:counts evt-westcott-1982 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 1 | 0 Project Blue Book, 1 from other documents |
+| Documents | 8 | 3 verified_ocr, 3 verified, 2 located |
+| People | 7 | 5 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
+| Analyses | 4 | 3 different authors |
+| Links | 0 |  |
+| Context facts | 2 | astronomy 1, weather 1 |
+| Conflicts | 6 | 6 open |
+| Open questions | 7 |  |
+| Timeline entries | 11 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 **Source mix:** official none read / press none found / UFO-research and proponent: all the accounts of the sighting / skeptic: no dedicated study (only the Harrier and inbound-aircraft suggestions) / academic none.
