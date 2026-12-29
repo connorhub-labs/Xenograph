@@ -1,0 +1,195 @@
+id: evt-okayama-ana257-1978-02-11
+record_type: event
+event_kind: encounter
+title: All Nippon Airways flight 257 over Okayama, 11 February 1978
+description: According to an account published in Flying Saucer Review in 2001, the flight-deck crew of an All Nippon
+  Airways Boeing 727 flying from Tokyo to Fukuoka saw at dusk on 11 February 1978, over the Kojima Peninsula in
+  Okayama Prefecture, a long cloud-like object that then appeared as a very large silver-grey cigar shape, kept
+  pace with the plane, gave out smoke-like plumes and moved away. Area control reported no traffic there and the
+  weather radar showed nothing. The article is the only account found; no contemporary press or official record
+  was located.
+period:
+  start: '1978-02-11'
+  end: '1978-02-11'
+region: Okayama Prefecture, Japan
+category: uap
+case_types:
+  - aircrew
+  - close_encounter
+duration:
+  as_written: for a few minutes
+  source: doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+  note: The time the object kept pace with the plane; no total is given.
+witnesses_summary:
+  - role: pilot
+    count: 2
+    note: Captain and co-pilot.
+    source: rpt-1978-02-11-ana257-crew
+  - role: aircrew
+    count: 1
+    note: Flight engineer.
+    source: rpt-1978-02-11-ana257-crew
+objects_summary:
+  text: A very large silver-grey cigar shape without wings or windows, keeping pace with the airliner and giving
+    out smoke-like plumes.
+  source: rpt-1978-02-11-ana257-crew
+explanation_families:
+  - id: cigar_object
+    label: A large cigar-shaped object
+  - id: plane_or_cloud
+    label: A distant plane's trail or a cloud
+members:
+  reports:
+    - rpt-1978-02-11-ana257-crew
+  documents:
+    - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+    - doc-uwyo-soundings-1978-02-11-western-japan
+    - doc-jma-surface-1978-02-11-okayama-fukuoka
+    - doc-tocana-2024-matsumura-cba-profile
+    - doc-jawiki-2026-cba-background-okayama
+    - doc-narcap-tr4-1978-entries-okayama-check
+    - doc-nicap-cat11-2012-1978-entries-okayama-check
+  analyses:
+    - ana-matsumura-2001-ana257-cigar-smoke-trail
+    - ana-creighton-2001-ana257-editor-note
+    - ana-xenograph-2026-ana257-figures
+    - ana-xenograph-2026-ana257-sky-and-air
+  context:
+    - ctx-astro-1978-02-11-okayama-sun
+    - ctx-wx-1978-02-11-western-japan-upper-air
+  people:
+    - witness:ana257-captain
+    - witness:ana257-copilot
+    - witness:ana257-flight-engineer
+    - person:yusuke-matsumura
+    - person:gordon-creighton
+timeline:
+  - when: 1978-02-11, 16:40
+    start: 1978-02-11T16:40+09:00
+    what: Flight 257 leaves Tokyo Haneda for Fukuoka, said to be ten minutes late.
+    records:
+      - rpt-1978-02-11-ana257-crew
+    sources:
+      - ref: doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+        strength: secondary_only
+  - when: 1978-02-11, from shortly before 18:03 (only that time is given)
+    start: 1978-02-11T18:03+09:00
+    what: After passing Osaka the captain sees a long cloud-like object ahead. At about 18:03 there is turbulence
+      and a request to descend early is not approved; he reports what he takes for a DC-8 and area control says
+      it has no such traffic. The crew then describe the object closing to about 500 m, keeping pace and giving
+      out plumes, with no radar return, before it moves away, looks like stratus over Iwakuni and vanishes off southern
+      Kyushu.
+    records:
+      - rpt-1978-02-11-ana257-crew
+    sources:
+      - ref: doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+        strength: secondary_only
+  - when: 1978-02-11, 18:03 JST (computed)
+    start: 1978-02-11T18:03+09:00
+    what: The Sun is a few degrees below the geometric horizon, only just set as seen from flight height.
+    records:
+      - ctx-astro-1978-02-11-okayama-sun
+    sources:
+      - ref: ctx-astro-1978-02-11-okayama-sun
+        strength: computed
+  - when: 2001-12
+    start: 2001-12
+    what: Flying Saucer Review publishes Matsumura's account and the editor's note; the interviews are not dated.
+    records:
+      - ana-matsumura-2001-ana257-cigar-smoke-trail
+      - ana-creighton-2001-ana257-editor-note
+    sources:
+      - ref: doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+        strength: secondary_only
+conflicts:
+  - id: cf-okayama-first-altitude
+    record: rpt-1978-02-11-ana257-crew
+    field: features.altitude
+    description: 'Where the object stood when first seen: at the plane''s height 10-20 nautical miles ahead, or
+      about 3,000 ft below (same page).'
+    status: open
+    candidates:
+      - value: Same altitude, 10-20 nautical miles ahead (p.12, first column)
+        refs:
+          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+      - value: At first about 3,000 ft below, stationary (p.12, second column)
+        refs:
+          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+    related_analyses:
+      - ana-xenograph-2026-ana257-figures
+    next_step: 'Lean: none; both are on one page. Next: look for an earlier Japanese printing of the account.'
+  - id: cf-okayama-bearing
+    record: rpt-1978-02-11-ana257-crew
+    field: details
+    description: 'Direction of the object: first seen ahead, or at 10 o''clock throughout.'
+    status: open
+    candidates:
+      - value: Ahead at first sight (p.12; first cockpit view, p.16)
+        refs:
+          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+      - value: 10 o'clock unchanged from beginning to end (caption of the plan view, p.15)
+        refs:
+          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+    related_analyses:
+      - ana-xenograph-2026-ana257-figures
+    next_step: 'Lean: ahead at first, 10 o''clock once close. Next: find the original sketches or notes.'
+  - id: cf-okayama-distance-size
+    record: rpt-1978-02-11-ana257-crew
+    field: features.size
+    description: 'Distance against apparent size: about 500 m off, or an apparent size like a Boeing 727 seen at
+      10 and later 7 miles.'
+    status: open
+    candidates:
+      - value: About 500 m away and much larger than a DC-8 (pp.12, 14)
+        refs:
+          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+      - value: Apparent size of a Boeing 727 at 10, later 7 miles (flight engineer, p.12)
+        refs:
+          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+    related_analyses:
+      - ana-xenograph-2026-ana257-figures
+    next_step: 'Lean: not resolved; the figures may come from different moments or from translation. Next: the interview
+      notes, if they survive.'
+open_questions:
+  - id: oq-okayama-1978-record
+    question: 'Is there any record made in 1978: a captain''s report to the airline, an area control log, a civil
+      aviation filing or a newspaper item? None was found; Japanese newspaper archives were not searched.'
+    records:
+      - rpt-1978-02-11-ana257-crew
+  - id: oq-okayama-interview-date
+    question: When were the three interviews held, and did the account appear in Japanese before 2001?
+    records:
+      - rpt-1978-02-11-ana257-crew
+  - id: oq-okayama-flight-time
+    question: Why was the plane only over Okayama 83 minutes after the stated departure time?
+    records:
+      - rpt-1978-02-11-ana257-crew
+  - id: oq-okayama-traffic
+    question: Was other civil or military traffic, for instance from Japanese or United States bases, flying south
+      or south-west of the route at the time?
+    records:
+      - rpt-1978-02-11-ana257-crew
+claims_ledger:
+  - claim: Three flight-deck crew saw a very large cigar-shaped object close to their airliner.
+    refs:
+      - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+    status_as_written: Rests on one article of 2001 based on interviews by a UFO group; no earlier or independent
+      record was found.
+  - claim: Area control had no traffic at the position and the weather radar showed no return.
+    refs:
+      - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+    status_as_written: Reported by the article from the crew; no air traffic log or radar record was located.
+  - claim: The smoke-trail case is unique, or the first of its kind in Japan.
+    refs:
+      - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+    status_as_written: The author calls it unique and the first in Japan; the editor disputes uniqueness with a
+      Voronezh report.
+narrative_drift:
+  - topic: How rare a cigar with a smoke trail is
+    earliest: Unique in the world (author, p.12)
+    later: 'Not unique: a Voronezh cigar is cited (editor''s note, p.14, same issue)'
+    refs:
+      - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
+record_meta:
+  created: '2026-12-29'
+  created_by: xenograph (claude)

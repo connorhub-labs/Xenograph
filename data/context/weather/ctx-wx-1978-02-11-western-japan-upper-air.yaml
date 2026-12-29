@@ -1,0 +1,66 @@
+id: ctx-wx-1978-02-11-western-japan-upper-air
+record_type: context
+layer: weather
+about:
+  - rpt-1978-02-11-ana257-crew
+site:
+  name: 'Western Japan: Shionomisaki, Yonago and Fukuoka sounding stations; Okayama and Fukuoka surface stations'
+time_window:
+  start: 1978-02-11T09:00+09:00
+  end: 1978-02-11T21:00+09:00
+  timezone: JST (UTC+9)
+fact: 'A strong westerly jet stream crossed western Japan: at 300 hPa (near the reported 31,000 ft) the wind was
+  from about 255-280 deg at 50-69 m/s and the temperature -43 to -49 C, with stronger winds just above. At the ground
+  Okayama had a cloudy day (mean cloud 10.0 of 10) and Fukuoka 6 of 10 at 18:00.'
+rows:
+  - station: Shionomisaki
+    time_utc: 00Z
+    wind_from_deg: 265
+    wind_ms: 61
+    temp_c: -43
+  - station: Shionomisaki
+    time_utc: 12Z
+    wind_from_deg: 280
+    wind_ms: 50
+    temp_c: -45
+  - station: Yonago
+    time_utc: 00Z
+    wind_from_deg: 265
+    wind_ms: 69
+    temp_c: -45
+  - station: Yonago
+    time_utc: 12Z
+    wind_from_deg: 275
+    wind_ms: 55
+    temp_c: -49
+  - station: Fukuoka
+    time_utc: 00Z
+    wind_from_deg: 255
+    wind_ms: 58
+    temp_c: -44
+  - station: Fukuoka
+    time_utc: 12Z
+    wind_from_deg: 270
+    wind_ms: 56
+    temp_c: -46
+method: Read the 300 hPa level from the soundings before and after the sighting, and the surface station tables.
+inputs:
+  - Soundings for stations 47778, 47744 and 47807, 11 February 1978
+  - Japan Meteorological Agency surface observations for Okayama and Fukuoka
+data_source:
+  - name: University of Wyoming upper-air soundings
+    ref: doc-uwyo-soundings-1978-02-11-western-japan
+    retrieved: '2026-12-29'
+  - name: Japan Meteorological Agency past data
+    ref: doc-jma-surface-1978-02-11-okayama-fukuoka
+    retrieved: '2026-12-29'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-29'
+limitations: No sounding at the time or place of the sighting. Humidity is missing at 300 hPa, so whether a passing
+  plane would have left a long-lasting contrail cannot be worked out. Cloud below the flight level does not bear
+  on a clear sky at 31,000 ft.
+record_meta:
+  created: '2026-12-29'
+  created_by: xenograph (claude)

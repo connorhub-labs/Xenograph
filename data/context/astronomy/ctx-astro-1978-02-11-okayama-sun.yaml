@@ -1,0 +1,46 @@
+id: ctx-astro-1978-02-11-okayama-sun
+record_type: context
+layer: astronomy
+about:
+  - rpt-1978-02-11-ana257-crew
+site:
+  name: Over the Kojima Peninsula, Okayama Prefecture
+  lat: 34.47
+  lon: 133.8
+  uncertainty_mi: 30
+  note: Hand-set from the place named in the account.
+time_window:
+  start: 1978-02-11T17:30+09:00
+  end: 1978-02-11T18:15+09:00
+  timezone: JST (UTC+9)
+fact: At 18:03 JST the Sun was 4.7 deg below the geometric horizon at azimuth 256.1 (west-south-west). From 31,000
+  ft the visible horizon lies about 3 deg below level, so at flight height the Sun had just set, nearly ahead of
+  a plane heading about 255 deg true. The sky at that height would still have been light.
+rows:
+  - time_jst: '17:30'
+    sun_alt: 1.8
+    sun_az: 251.5
+  - time_jst: '17:45'
+    sun_alt: -1.1
+    sun_az: 253.6
+  - time_jst: '18:03'
+    sun_alt: -4.7
+    sun_az: 256.1
+  - time_jst: '18:15'
+    sun_alt: -7.1
+    sun_az: 257.8
+method: Low-precision solar position formula, without refraction. The horizon dip is the geometric value for 9,450
+  m. The true heading assumes a magnetic variation of about 7 deg west for the reported 262 deg heading.
+inputs:
+  - Date 11 February 1978, times in JST
+  - Latitude 34.47 N, longitude 133.8 E
+  - Altitude 31,000 ft
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-29'
+limitations: The position is approximate and the time of the sighting is given by one account written years later.
+  Whether a distant object at or above flight height was sunlit depends on its height and range, which are not known.
+record_meta:
+  created: '2026-12-29'
+  created_by: xenograph (claude)
