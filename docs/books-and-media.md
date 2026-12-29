@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 104 | 75 | 271 | 599 |
+| [Books](#books) | 3 | 5 | 141 | 106 | 75 | 272 | 602 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 164 | 89 | 359 | **809** |
+| **All** | 4 | 9 | 184 | 166 | 89 | 360 | **812** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -218,6 +218,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *OVNI: le premier dossier complet des rencontres rapprochees en France* (`doc-valensole-1979-figuet-ruchon-ovni-premier-dossier`) | Michel Figuet and Jean-Louis Ruchon | 1979 | Not located | [Marliens, Cote-d'Or, France, May 1967 (star-shaped marks in a clover field)](events/marliens-cote-d-or-1967-05-09.md); [Valensole, France, 1 July 1965 (a farmer, a lavender field, a machine on legs)](events/valensole-1965-07-01.md) |  |
 | *Pierre Delval, Contacts du 4e type (1979), pages 110-111* (`doc-delval-1979-contacts-du-4e-type`) | Pierre Delval | 1979 | Not located | [Mendoza, Argentina: the "red city" drive and stadium lights, 6 July 1978](events/mendoza-red-city-1978.md) |  |
 | *Randles and Warrington (1979), probably 'UFOs: A British Viewpoint', page 143* (`doc-randles-warrington-1979-british-viewpoint-fencehouses`) | not stated | 1979 | Not located | [Fencehouses, 3 September 1976: a small object and two doll-sized figures on wasteland](events/fencehouses-1976.md) |  |
+| *The Dyfed Enigma* (`doc-pugh-holiday-1979-dyfed-enigma`) | Randall Jones Pugh and F. W. Holiday | 1979 | Pointer only | [Broad Haven, Pembrokeshire, Wales: school pupils report a silvery object and a figure in a field, 4 February 1977](events/broad-haven-1977.md) |  |
 | *The Kaikoura UFO controversy* (`doc-wood-1979-kaikoura-ufo-controversy`) | Rocky Wood (ed.) | 1979 | Pointer only | [Kaikoura lights, New Zealand](events/kaikoura-1978.md) |  |
 | *The UFO Handbook: A Guide to Investigating, Evaluating and Reporting UFO Sightings* (`doc-hendry-1979-ufo-handbook`) | Allan Hendry | 1979 | Pointer only | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md) |  |
 | *UFO Sightings, Landings and Abductions* (`doc-bondarchuk-1979-ufo-sightings`) | Yurko Bondarchuk | 1979 | Not located | [Parliament Hill, Ottawa, 4 March 1969 (object watched by RCMP officers for 1 hour 49 minutes)](events/parliament-hill-ottawa-1969-03-04.md); [Falconbridge and Sudbury, Ontario, 11 to 15 November 1975: lights seen by police and nurses, and a radar-visual report at CFS Falconbridge](events/sudbury-falconbridge-1975-11.md) |  |
@@ -600,6 +601,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The UFO Evidence, Volume II, Section I (Don Berliner)* (`doc-berliner-ufo-evidence-ii-section-i`) | Don Berliner | n.d. | Not located | [Dark oval with four lights over Keesler AFB, Mississippi, 4 April 1965](events/keesler-afb-mississippi-1965.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Damon, Texas, in 'Do Experienced Observers Still Report UFOs?')* (`doc-hall-ufo-evidence-vol2-damon`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
 | *The UFO Evidence, Volume II: A Thirty-Year Report (Pascagoula entry)* (`doc-hall-ufo-evidence-vol2-pascagoula`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | n.d. | Pages or parts checked | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
+| *The UFO Files (David Clarke, The National Archives): passages on Broad Haven* (`doc-clarke-ufo-files-tna-book-broad-haven`) | David Clarke | n.d. | Pointer only | [Broad Haven, Pembrokeshire, Wales: school pupils report a silvery object and a figure in a field, 4 February 1977](events/broad-haven-1977.md) |  |
 | *Thomas M. Olsen, The Reference for Outstanding UFO Reports (UFO Information Retrieval Center, November 1966), section 3, pp. 100-101 and 103* (`doc-olsen-1966-reference-outstanding-ufo-reports-100-103`) | Thomas M. Olsen | n.d. | Not located | [Clinton, Iowa, and Littleton, Illinois, 20 July 1964](events/clinton-littleton-1964.md) |  |
 | *Thomas M. Olsen, The Reference for Outstanding UFO Reports (UFO Information Retrieval Center, November 1966), section 3, pp. 68-69* (`doc-olsen-1966-reference-outstanding-ufo-reports`) | Thomas M. Olsen | n.d. | Not located | [Kansas City, Kansas, 12 August 1961](events/kansas-city-kansas-1961.md); [Lincoln, Nebraska, 6 October 1959: a light that turned abruptly twice](events/lincoln-nebraska-1959-10-06.md); [Manila, Philippines, 28 November 1954](events/manila-philippines-1954.md); [Monticello, Wisconsin, 3 April 1964](events/monticello-wisconsin-1964.md); [Susanville, California: a Forest Service man and his foster son see a round object meet a long one, 14 September 1963](events/susanville-california-1963.md) |  |
 | *Timothy Good, Need to Know, p. 166 (cited for George AFB, 1952)* (`doc-good-need-to-know-p166`) | Timothy Good | n.d. | Not located | [Five white discs seen by Air Force personnel at and near George AFB, California, 1 May 1952](events/george-afb-california-1952-05-01.md) |  |
