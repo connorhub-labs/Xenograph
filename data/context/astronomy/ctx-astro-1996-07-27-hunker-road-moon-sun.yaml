@@ -1,0 +1,36 @@
+id: ctx-astro-1996-07-27-hunker-road-moon-sun
+record_type: context
+layer: astronomy
+about:
+  - rpt-1996-07-27-hunker-road-sisters-object
+site:
+  name: Near the Hunker Road summit south of Dawson City (assumed point 63.90 N, 138.90 W)
+  uncertainty_mi: 10
+time_window:
+  start: 1996-07-27T01:50-07:00
+  end: 1996-07-28T03:30-07:00
+  timezone: PDT (UTC-7)
+fact: 'At 1:50 a.m. PDT the Moon stood low: about 2 degrees up at azimuth 216 on 27 July 1996 (86 percent lit) and about 5
+  degrees up at azimuth 203 on 28 July (93 percent lit), sinking and moving west. By 3:30 a.m. it was below a level horizon.
+  The full Moon fell on 30 July. The Sun was about 7 degrees below the horizon in the north, and Jupiter was about 2 degrees
+  up in the south.'
+values:
+  moon_1996_07_27_0150: altitude 1.6 deg, azimuth 216, 86% lit
+  moon_1996_07_28_0150: altitude 4.8 deg, azimuth 203, 93% lit
+  moon_0230: altitude -1.2 deg (27th), 2.9 deg (28th)
+  moon_0330: altitude -6.1 deg (27th), -1.0 deg (28th)
+  sun_0150: altitude -7 deg, azimuth 352
+  jupiter_0150: altitude about 2 deg, azimuth 194-195
+method: Low-precision solar, lunar and planetary formulae (about 0.5 degree), lunar parallax applied, no refraction and no
+  terrain horizon (computed). The date of the full Moon was checked against a published phase table.
+inputs:
+  - timeanddate.com moon phases for Whitehorse, 1996 (https://www.timeanddate.com/moon/phases/canada/whitehorse?year=1996)
+limitations: The night is not known (26/27 or 27/28 July, or another near that weekend). The observer point is assumed and
+  the hills hide part of the sky. Says where bodies were, not what anyone saw.
+record_meta:
+  created: '2026-12-29'
+  created_by: xenograph (claude)
+generated_by:
+  script: a short calculation script kept outside the repository
+  script_status: not_in_repo
+  run_on: '2026-12-29'
