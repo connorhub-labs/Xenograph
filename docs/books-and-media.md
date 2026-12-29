@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 104 | 73 | 252 | 577 |
+| [Books](#books) | 3 | 5 | 141 | 104 | 73 | 253 | 579 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 164 | 87 | 339 | **786** |
+| **All** | 4 | 9 | 184 | 164 | 87 | 340 | **788** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -90,6 +90,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much`) | Gray Barker | 1956 | Pages or parts checked | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much-about-flying-saucers`) | Gray Barker | 1956 | Not located | [Maury Island, Washington, 21 June 1947](events/maury-island-1947-06-21.md) |  |
 | *Contact with Space: Oranur Second Report 1951-1956* (`doc-reich-1957-contact-with-space`) | Wilhelm Reich | 1957 | Pages or parts checked | [Rangeley, Maine: two lights moving into a valley, seen from a research station, 28 January 1954](events/rangeley-maine-1954-01-28.md) |  |
+| *Inside Saucer Post ...3-0 Blue (first printing October 1957), chapter on press cooperation* (`doc-stringfield-1957-inside-saucer-post-3-0-blue`)<br>Chapter of Inside Saucer Post ...3-0 Blue, chapter on press cooperation | Leonard H. Stringfield | 1957 | Pages or parts checked | [Victoria, Australia, unidentified flaming object seen by thousands, 19 May 1957](events/victoria-australia-1957-05-19.md) |  |
 | *Proceedings of the College of Universal Wisdom (1957 issues)* (`doc-vantassel-1957-proceedings-college-of-universal-wisdom`) | George Van Tassel | 1957 | Not located | Yucca Valley, California, light and round orb reported by a convention visitor, 11-12 May 1957 (`evt-yucca-valley-california-1957-05-11`) |  |
 | *The Challenge of UFOs (NICAP, June 1957 edition), Part II ch. V "UFO Fleets over Washington, D.C.": 17 July 1952 airline entry* (`doc-nicap-1957-challenge-of-ufos-part-ii-ch-v`)<br>Chapter of The Challenge of UFOs (NICAP, 1957) | NICAP | 1957 | Pages or parts checked | [Over eastern Colorado (Denver and Colorado Springs), 18 July 1952 (airline crew)](events/denver-colorado-1952-07-18.md) |  |
 | *UFOs: A History, 1957 November 3-5 (Loren Gross), index page* (`doc-gross-ufos-a-history-1957-nov-3-5`) | Loren E. Gross | 1957 | Pointer only | Abilene, Texas, orange-red light near Dyess AFB, 3 November 1957 (`evt-abilene-texas-1957-11-03`); [Coast Guard cutter Sebago radar contact, Gulf of Mexico](events/coast-guard-sebago-gulf-of-mexico-1957-11-05.md) |  |
@@ -178,6 +179,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Philip J. Klass, UFOs Explained (Random House, 1974), discussion of the Lakenheath-Bentwaters case, pp. 214-215* (`doc-klass-1974-ufos-explained-lakenheath-pages`) | Philip Klass | 1974 | Known second-hand | [Lakenheath and Bentwaters, England, radar and visual reports, 13-14 August 1956](events/lakenheath-bentwaters-1956.md) |  |
 | *UFOs, Past, Present and Future* (`doc-emenegger-1974-ufos-past-present-future`) | Robert Emenegger | 1974 | Known second-hand | [Skylab crew observations, 1973](events/skylab-1973.md) |  |
 | *Delphos in The Invisible College* (`doc-delphos-vallee-1975-invisible-college`) | Jacques Vallee | 1975 | Not located | [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md) |  |
+| *Jerome Clark and Loren Coleman, The Unidentified (1975), chapter 5* (`doc-bebedouro-1975-clark-coleman-the-unidentified`) | Jerome Clark and Loren Coleman | 1975 | Not located | [Bebedouro, Matozinhos, Minas Gerais, Brazil, 4-9 May 1969](events/bebedouro-matozinhos-1969-05-04.md) |  |
 | *OVNI, dimension autre* (`doc-lob-gigi-1975-ovni-dimension-autre`) | Jacques Lob and Robert Gigi | 1975 | Not located | [Le Malmont, Draguignan: ball of light, glow and figures reported, 19 October 1973](events/draguignan-malmont-1973.md) |  |
 | *Phillips, Physical Traces Associated with UFO Sightings (1975), cases 589 and 590* (`doc-phillips-1975-physical-traces-cases-589-590`) | Ted Phillips | 1975 | Not located | [Griffin, Georgia, claimed landing and soil sampling, 11 September 1973](events/griffin-georgia-1973-09-11.md) |  |
 | *Physical Traces Associated with UFO Sightings: A Preliminary Catalogue* (`doc-phillips-1975-physical-traces-catalogue`) | Ted Phillips | 1975 | Not located | [Columbia, Missouri, 27-28 June 1973: glowing oval and ground marks at a mobile home](events/columbia-missouri-1973-06-28.md); [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md); [Gwinner, North Dakota, 13 September 1966 (a boy reports a domed object landing in a field; three ground impressions)](events/gwinner-1966.md); [South Johnstone, Queensland: sugar-mill locomotive crew and a bright light, 5 November 1971](events/south-johnstone-1971-11-05.md) |  |
