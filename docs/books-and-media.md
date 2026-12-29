@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 249 | 573 |
+| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 250 | 574 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 87 | 336 | **782** |
+| **All** | 4 | 9 | 183 | 163 | 87 | 337 | **783** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -187,6 +187,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The Unidentified: Notes Toward Solving the UFO Mystery* (`doc-clark-coleman-1975-the-unidentified`) | Jerome Clark and Loren Coleman | 1975 | Pointer only | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *UFOs, An Air Force Dilemma* (`doc-quintanilla-1975-air-force-dilemma`) | Hector Quintanilla, Jr. | 1975 | Pages or parts checked | [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *1973: Year of the Humanoids. An analysis of the fall 1973 UFO/humanoid wave (2nd edition)* (`doc-webb-1976-year-of-the-humanoids`) | David Webb | 1976 | Pages or parts checked | [Le Malmont, Draguignan: ball of light, glow and figures reported, 19 October 1973](events/draguignan-malmont-1973.md); [Gulfport, Mississippi, cab driver report](events/gulfport-mississippi-cab-driver-1973-10-15.md) |  |
+| *Bougard (1976): Santa Isabel item* (`doc-bougard-1976-santa-isabel`) | Bougard | 1976 | Not located | Santa Isabel plant, Cordoba, Argentina: tall figures reported by three workers, 21-28 September 1972 (`evt-santa-isabel-cordoba-1972-09-21`) |  |
 | *La Nouvelle Vague des soucoupes volantes* (`doc-valensole-1976-bourret-nouvelle-vague`) | Jean-Claude Bourret | 1976 | Not located | [Valensole, France, 1 July 1965 (a farmer, a lavender field, a machine on legs)](events/valensole-1965-07-01.md) |  |
 | *Mystery Stalks the Prairie* (`doc-wolverton-donovan-1976-mystery-stalks-the-prairie`) | Cascade County Sheriff Wolverton and Thomas Donovan (as cited) | 1976 | Not located | [Cascade County, Montana, helicopter and light reports, 1975-76 (with a 1974-77 sheriff's file)](events/cascade-county-montana-wave-1975.md); [Great Falls, Montana, lights near missile sites, 3 December 1975](events/great-falls-montana-1975-12-03.md) |  |
 | *Socorro 'Saucer' in a Pentagon Pantry* (`doc-stanford-1976-socorro-saucer`) | Ray Stanford | 1976 | Not located | [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
