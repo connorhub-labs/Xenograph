@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 249 | 573 |
+| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 250 | 574 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 87 | 336 | **782** |
+| **All** | 4 | 9 | 183 | 163 | 87 | 337 | **783** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -546,6 +546,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Lourenco Victor, PORTUCAT (Portuguese UFO catalogue): Terceira entries for October 1954* (`doc-victor-portucat-terceira-1954`) | Lourenco Victor | n.d. | Not located | [Terceira, Azores, 29 October 1954](events/terceira-azores-1954-10-29.md) |  |
 | *Marler, Triangular UFOs, pp. 129-130* (`doc-marler-triangular-ufos`) | Marler | n.d. | Not located | [Albany, Georgia (Turner AFB), 28 January 1953: a jet pilot, a tower and radar reports](events/albany-georgia-1953.md) |  |
 | *Meteorites Found in Pennsylvania (Bulletin G 2)* (`doc-stone-pa-geological-survey-bulletin-g2-meteorites`) | Ralph W. Stone | n.d. | Pointer only | [Chicora fireball and meteorite fall, Butler County, Pennsylvania, 24 June 1938](events/butler-county-pennsylvania-meteorite-1938.md) |  |
+| *Mystérieuses soucoupes volantes (book by F. Lagarde)* (`doc-lagarde-mysterieuses-soucoupes-volantes`) | F. Lagarde | n.d. | Not located | Farm in Aveyron, France, 15 June 1966 (with episodes of January 1967) (`evt-aveyron-farm-1966-06-15`) |  |
 | *Noah Voss, UFO Wisconsin: A Progress Report (cited by the ufowisconsin.com page)* (`doc-voss-ufo-wisconsin-progress-report`) | Noah Voss | n.d. | Not located | [Spooner, Wisconsin, 29 March 1953: a silver disc reversing direction twice, seen by people putting up a television antenna](events/spooner-wisconsin-1953.md) |  |
 | *Nova Scotia regional UFO books and catalogues (for example by Don Ledger and Chris Styles; titles to be confirmed)* (`doc-ledger-nova-scotia-ufo-regional-catalogues`) | Nova Scotia UFO researchers | n.d. | Not located | [Armdale Rotary, Halifax, late September 1967](events/armdale-rotary-halifax-1967.md) |  |
 | *Patrick Gross, "UFOs: A History", 1952 June-July (PDF)* (`doc-gross-1952-ufos-history-june-july`) | Patrick Gross | n.d. | Pointer only | [Pottstown, Pennsylvania, 26 June 1952 (five lights in pairs and a single light near the airport)](events/pottstown-pennsylvania-1952-06-26.md) |  |
