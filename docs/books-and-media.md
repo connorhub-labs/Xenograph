@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 104 | 73 | 255 | 581 |
+| [Books](#books) | 3 | 5 | 141 | 104 | 74 | 255 | 582 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 164 | 87 | 342 | **790** |
+| **All** | 4 | 9 | 184 | 164 | 88 | 342 | **791** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -412,6 +412,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Shoot Them Down! The Flying Saucer Air Wars of 1952* (`doc-feschino-2007-shoot-them-down`) | Frank C. Feschino Jr. | 2007 | Pointer only | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md); [West-central Korea, 20 June 1952 (four of five Marine fighter pilots watch an oval object orbit their target area)](events/korea-1952-06-20.md); [Lexington (Hanscom Field), Massachusetts, 1 July 1952](events/lexington-massachusetts-1952-07-01.md) |  |
 | *Strange Company: Military Encounters with UFOs in WWII* (`doc-chester-2007-strange-company`) | Keith Chester | 2007 | Pointer only | [Foo fighters: Allied aircrew reports of lights over Europe and the Pacific, 1944-1945](events/foo-fighters-1944.md) |  |
 | *Witness to Roswell* (`doc-carey-schmitt-2007-witness-to-roswell`) | Thomas J. Carey and Donald R. Schmitt | 2007 | Pages or parts checked | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Archaeological dig at the Roswell debris field](events/roswell-dig-2002.md); Reported crash and recovery near San Antonio, New Mexico (`evt-san-antonio-new-mexico-1945`); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`) |  |
+| *Les OVNI de V.E.R.O.N.I.C.A. (Thierry Gaulin, Lacour, Nîmes, 2008)* (`doc-uzes-2008-gaulin-ovni-de-veronica`) | Thierry Gaulin | 2008 | Known second-hand | [Uzès, Gard, 19 November 1974: a luminous ball beside a track, photographs, and a rise with a cylinder](events/uzes-gard-1974-11-19.md) |  |
 | *The Other Roswell: UFO Crash on the Texas-Mexico Border* (`doc-torres-uriarte-2008-the-other-roswell`) | Noe Torres and Ruben Uriarte | 2008 | Pointer only | [Reported crash on the Texas-Mexico border near Del Rio (Willingham account; El Indio-Guerrero entry), 1948-1955](events/del-rio-texas-1950.md) |  |
 | *The Roswell Legacy* (`doc-marceljr-2008-roswell-legacy`) | Jesse Marcel Jr. and Linda Marcel | 2008 | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); A non-earthly object crashed near Roswell in 1947 and was recovered by the military (`clm-roswell-crashed-saucer-recovery`) |  |
 | *UFOs and Nukes: Extraordinary Encounters at Nuclear Weapons Sites* (`doc-hastings-2008-ufos-and-nukes`) | Robert Hastings | 2008 | Pointer only | [Malmstrom Air Force Base missile shutdowns, Montana, 1967](events/malmstrom-1967.md); [Minot AFB missile field: launch-signal indications reported by a launch officer, 1966 or 1967](events/minot-missile-launch-signals-1966.md) |  |
