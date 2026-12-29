@@ -20,8 +20,6 @@ import privacy  # noqa: E402
 
 J = "".join
 SAMPLES = {
-    "maintainer-name": J(["Chr", "is approved it"]),
-    "maintainer-surname": J(["the maintainer, Con", "nor"]),
     "maintainer-reference": J(["read by the main", "tainer"]),
     "maintainer-device": J(["the main", "tainer's phone"]),
     "database-account": J(["through our Newspapers", ".com subscription"]),

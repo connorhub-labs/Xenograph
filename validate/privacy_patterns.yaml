@@ -24,14 +24,8 @@ scan:
 
 patterns:
   # ------------------------------------------------------------- people behind the project
-  - id: maintainer-name
-    kind: person
-    in_internal_notes: forbid
-    regex: "\\bChris(?:'s|’s)|\\bChris\\b(?!['’]| [A-Z])|\\bChristopher Connor\\b|(?i:chris\\.connor)"
-  - id: maintainer-surname
-    kind: person
-    in_internal_notes: forbid
-    regex: "(?i:maintainers?)[ ,:(]{1,3}Connor\\b|\\bConnor,? (?:the )?maintainer\\b|\\bConnor(?:'s|’s)? (?:approved|approval|decided|phone|laptop|desktop|account|machine)\\b"
+  # Names of people are not listed here, because this file is public: they come from the file that the environment
+  # variable XENO_PRIVATE_NAMES names (one name per line, kept outside the repository).
   - id: maintainer-reference
     kind: person
     in_internal_notes: forbid
