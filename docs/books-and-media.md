@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 249 | 573 |
+| [Books](#books) | 3 | 5 | 141 | 103 | 73 | 249 | 574 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 87 | 336 | **782** |
+| **All** | 4 | 9 | 184 | 163 | 87 | 336 | **783** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -90,6 +90,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much`) | Gray Barker | 1956 | Pages or parts checked | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
 | *They Knew Too Much About Flying Saucers* (`doc-barker-1956-they-knew-too-much-about-flying-saucers`) | Gray Barker | 1956 | Not located | [Maury Island, Washington, 21 June 1947](events/maury-island-1947-06-21.md) |  |
 | *Contact with Space: Oranur Second Report 1951-1956* (`doc-reich-1957-contact-with-space`) | Wilhelm Reich | 1957 | Pages or parts checked | [Rangeley, Maine: two lights moving into a valley, seen from a research station, 28 January 1954](events/rangeley-maine-1954-01-28.md) |  |
+| *Inside Saucer Post ...3-0 Blue (first printing October 1957), chapter on press cooperation* (`doc-stringfield-1957-inside-saucer-post-3-0-blue`)<br>Chapter of Inside Saucer Post ...3-0 Blue, chapter on press cooperation | Leonard H. Stringfield | 1957 | Pages or parts checked | [Victoria, Australia, unidentified flaming object seen by thousands, 19 May 1957](events/victoria-australia-1957-05-19.md) |  |
 | *Proceedings of the College of Universal Wisdom (1957 issues)* (`doc-vantassel-1957-proceedings-college-of-universal-wisdom`) | George Van Tassel | 1957 | Not located | Yucca Valley, California, light and round orb reported by a convention visitor, 11-12 May 1957 (`evt-yucca-valley-california-1957-05-11`) |  |
 | *The Challenge of UFOs (NICAP, June 1957 edition), Part II ch. V "UFO Fleets over Washington, D.C.": 17 July 1952 airline entry* (`doc-nicap-1957-challenge-of-ufos-part-ii-ch-v`)<br>Chapter of The Challenge of UFOs (NICAP, 1957) | NICAP | 1957 | Pages or parts checked | [Over eastern Colorado (Denver and Colorado Springs), 18 July 1952 (airline crew)](events/denver-colorado-1952-07-18.md) |  |
 | *UFOs: A History, 1957 November 3-5 (Loren Gross), index page* (`doc-gross-ufos-a-history-1957-nov-3-5`) | Loren E. Gross | 1957 | Pointer only | Abilene, Texas, orange-red light near Dyess AFB, 3 November 1957 (`evt-abilene-texas-1957-11-03`); [Coast Guard cutter Sebago radar contact, Gulf of Mexico](events/coast-guard-sebago-gulf-of-mexico-1957-11-05.md) |  |
