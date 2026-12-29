@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 104 | 75 | 264 | 592 |
+| [Books](#books) | 3 | 5 | 141 | 104 | 75 | 266 | 594 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 164 | 89 | 351 | **801** |
+| **All** | 4 | 9 | 184 | 164 | 89 | 353 | **803** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -215,6 +215,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Mystery of our Epoch (Domański)* (`doc-emilcin-lead-domanski-1979-mystery`) | Domański | 1979 | Not located | [Emilcin, Poland, 10 May 1978](events/emilcin-1978.md) |  |
 | *OVNI : le premier dossier complet des rencontres rapprochées en France* (`doc-figuet-ruchon-1979-premier-dossier-rencontres`) | Michel Figuet | 1979 | Not located | [Le Malmont, Draguignan: ball of light, glow and figures reported, 19 October 1973](events/draguignan-malmont-1973.md) |  |
 | *OVNI: le premier dossier complet des rencontres rapprochees en France* (`doc-valensole-1979-figuet-ruchon-ovni-premier-dossier`) | Michel Figuet and Jean-Louis Ruchon | 1979 | Not located | [Marliens, Cote-d'Or, France, May 1967 (star-shaped marks in a clover field)](events/marliens-cote-d-or-1967-05-09.md); [Valensole, France, 1 July 1965 (a farmer, a lavender field, a machine on legs)](events/valensole-1965-07-01.md) |  |
+| *Pierre Delval, Contacts du 4e type (1979), pages 110-111* (`doc-delval-1979-contacts-du-4e-type`) | Pierre Delval | 1979 | Not located | Mendoza, Argentina: the "red city" drive and stadium lights, 6 July 1978 (`evt-mendoza-red-city-1978-07-06`) |  |
 | *The Kaikoura UFO controversy* (`doc-wood-1979-kaikoura-ufo-controversy`) | Rocky Wood (ed.) | 1979 | Pointer only | [Kaikoura lights, New Zealand](events/kaikoura-1978.md) |  |
 | *The UFO Handbook: A Guide to Investigating, Evaluating and Reporting UFO Sightings* (`doc-hendry-1979-ufo-handbook`) | Allan Hendry | 1979 | Pointer only | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md) |  |
 | *UFO Sightings, Landings and Abductions* (`doc-bondarchuk-1979-ufo-sightings`) | Yurko Bondarchuk | 1979 | Not located | [Parliament Hill, Ottawa, 4 March 1969 (object watched by RCMP officers for 1 hour 49 minutes)](events/parliament-hill-ottawa-1969-03-04.md); [Falconbridge and Sudbury, Ontario, 11 to 15 November 1975: lights seen by police and nurses, and a radar-visual report at CFS Falconbridge](events/sudbury-falconbridge-1975-11.md) |  |
@@ -253,6 +254,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The Life and Times of Cotton Mather* (`doc-silverman-1984-life-times-cotton-mather`) | Kenneth Silverman | 1984 | Pages or parts checked | [Margaret Rule, Boston, September-October 1693: reported affliction and levitation](events/boston-1693.md) |  |
 | *Crashed Saucers: Evidence in Search of Proof* (`doc-moore-1985-mufon-crashed-saucers`) | William L. Moore | 1985 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md) |  |
 | *Kelly: More Than My Share of It All* (`doc-johnson-1985-kelly-more-than-my-share`) | Clarence L. Johnson | 1985 | Not located | [Agoura and Point Mugu, California, 16 December 1953 (Lockheed personnel sighting)](events/california-1953-12-16.md) |  |
+| *National Enquirer UFO Report (1985), pages 108-111* (`doc-national-enquirer-ufo-report-1985-mendoza`) | National Enquirer | 1985 | Not located | Mendoza, Argentina: the "red city" drive and stadium lights, 6 July 1978 (`evt-mendoza-red-city-1978-07-06`) |  |
 | *Loren E. Gross, UFOs: A History, 1952: September-October (Inyokern entry, pp. 55-56, and note 209)* (`doc-gross-ufos-a-history-1952-sept-oct-inyokern`)<br>Volume of UFOs: A History | Loren E. Gross | 1986 | Pages or parts checked | [Inyokern, California, 27 September 1952: colour-changing round object seen from a car](events/inyokern-california-1952-09-27.md) |  |
 | *Max Sussol, "Nao Existem Discos Voadores" (1986)* (`doc-sussol-1986-nao-existem-discos-voadores`) | Max Sussol | 1986 | Not located | [Ponta Negra, Saquarema, Rio de Janeiro, Brazil, 15 October 1979 (lights over the sea, car effects, missing time)](events/saquarema-ponta-negra-1979.md) |  |
 | *UFO Chronicle 1947-1948 (Piechota)* (`doc-emilcin-lead-piechota-1986-ufo-chronicle`) | Piechota | 1986 | Not located | [Emilcin, Poland, 10 May 1978](events/emilcin-1978.md) |  |
