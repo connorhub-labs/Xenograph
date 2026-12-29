@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 249 | 573 |
+| [Books](#books) | 3 | 5 | 140 | 103 | 73 | 250 | 574 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 74 | 113 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 183 | 163 | 87 | 336 | **782** |
+| **All** | 4 | 9 | 183 | 163 | 87 | 337 | **783** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -238,6 +238,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *O Livro Branco dos Discos Voadores (Bulher and Pereira)* (`doc-bulher-pereira-1983-livro-branco-dos-discos-voadores`) | not stated | 1983 | Not located | [La Baleia hospital, Belo Horizonte (Minas Gerais), 14 September 1967](events/la-baleia-1967-09-14.md) |  |
 | *The Pennine UFO Mystery* (`doc-todmorden-1980-randles-pennine-ufo-mystery-1983`) | Jenny Randles | 1983 | Not located | [Todmorden, West Yorkshire, 28 November 1980: constable, dome-shaped object over Burnley Road, lapse in time](events/todmorden-west-yorkshire-1980-11-28.md) |  |
 | *UFO Contact at Pascagoula* (`doc-hickson-mendez-1983-ufo-contact-at-pascagoula`) | Charles Hickson and William Mendez | 1983 | Pointer only | [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md) |  |
+| *UFO Dynamics (chapter: The Port Monmouth landing)* (`doc-schwarz-1983-ufo-dynamics`) | Berthold E. Schwarz | 1983 | Not located | [Port Monmouth, New Jersey, USA, 4 July 1970](events/port-monmouth-1970.md) |  |
 | *UFOs: A History, 1950 January-March (Farmington entries, pp. 56-65, 72)* (`doc-gross-1983-ufos-a-history-vol5-1950-jan-mar`)<br>Volume of UFOs: A History (Loren E. Gross) | Loren E. Gross | 1983 | Pointer only | [Farmington, New Mexico, 17 March 1950](events/farmington-new-mexico-1950-03-17.md); [Stuttgart, Arkansas, 20 March 1950](events/stuttgart-arkansas-1950.md) |  |
 | *UFOs: The Case for Scientific Myopia* (`doc-seers-1983-case-for-scientific-myopia`) | Stanley Seers | 1983 | Not located | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *UFOs: The Public Deceived* (`doc-klass-1983-ufos-the-public-deceived`) | Philip J. Klass | 1983 | Pages or parts checked | [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md); [Ground Saucer Watch FOIA lawsuit against the CIA, 1977-1981](events/gsw-v-cia-foia-1977.md); [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md); [Tehran, Iran, night of 18-19 September 1976 (Iranian Air Force F-4 intercepts)](events/tehran-1976.md); [Travis Walton, Apache-Sitgreaves National Forest near Heber, Arizona, 5-11 November 1975](events/walton-1975.md); [Cover-up claims (government UFO secrecy)](topics/cover-up-claims.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md); The Air Force knows more about UFOs than it tells the public (`clm-air-force-withholding-ufo-facts`) |  |
