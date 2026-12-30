@@ -57,8 +57,7 @@ interested in UFOs"; it holds regular, well-attended UFO seminars. On sightings,
 Turkmen military and government authorities had consulted him about mysterious occurrences in Turkmen airspace, but that
 there had been no confirmed UFO sightings in Turkmenistan (`ana-muradov-2004-no-confirmed-sightings`). The cable does not
 say what the occurrences were, when they happened or who consulted him. This is a statement relayed by the embassy; the
-archive holds no second account of it. The two parts of his statement point in different directions on whether anything
-unusual was reported, and the record keeps both as stated (`oq-tm04-occurrences`).
+archive holds no second account of it (`oq-tm04-occurrences`).
 
 ## The embassy's comment
 
@@ -75,10 +74,7 @@ The cable was released on 25 February 2026 and published in PURSUE Release 01 on
 catalog lists it under the State Department, incident date 11/5/04, place Turkmenistan, with no redaction. Its
 description says "UFOlogists of Turkmenistan" and speaks of help to "build up" civil society organizations. The cable
 names the Union of UFOlogists of Turkmenabat and describes NGO registration help, small-business advice and aid
-distribution (`cf-tm04-org`; `ana-xenograph-2026-uou-catalog-location`, which responds to
-`ana-xenograph-2026-pursue-catalog-quality` and revises it). The two are compatible in part, but the catalog omits the
-city and the specifics. The catalog's date is the meeting date, the cable's is the sending date; the record treats these
-as two dates, not a conflict.
+distribution (`cf-tm04-org`). The catalog's date is that of the meeting; the cable is dated 12 November 2004.
 
 ## What changed between the cable and the catalog
 
