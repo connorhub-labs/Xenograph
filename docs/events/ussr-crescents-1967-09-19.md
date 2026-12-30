@@ -10,14 +10,14 @@ On the evening of 19 September 1967 people in towns across the south-west of the
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 8 | 4 verified, 2 verified_ocr, 2 secondary_only |
+| Documents | 9 | 4 verified, 3 verified_ocr, 2 secondary_only |
 | People | 2 | 2 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

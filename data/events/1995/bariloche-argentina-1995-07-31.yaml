@@ -52,6 +52,7 @@ members:
     - rpt-1995-07-31-ground-residents
     - rpt-1995-07-31-ar674-passenger
   documents:
+    - doc-mufon-1995-12-andrus-argentina-airlines-ufo-sighting
     - doc-clarin-1995-08-02-luz-bariloche
     - doc-francesoir-1995-08-03-bariloche
     - doc-agostinelli-2015-janosch-bariloche
@@ -170,6 +171,12 @@ timeline:
     sources:
       - ref: doc-agostinelli-2015-janosch-bariloche
         strength: secondary_only
+  - when: 'Dec 1995 (MUFON UFO Journal)'
+    start: '1995-12'
+    what: 'MUFON UFO Journal no. 332 (pp. 13-15): Walter H. Andrus, Jr. compiles an account of Aerolíneas Argentinas flight 734 from Argentine press reports and interviews. It gives the estimated landing time as 8:10 p.m., a sudden climb felt by the 102 passengers (as reported by a La Nación reporter on board), the captain quoted as describing something like an inverted flying saucer as large as a Boeing 737 that stopped about 100 metres from the plane, a blackout of ten minutes, and landing at 9:10 p.m. It reports the airport chief as saying that tower staff saw a mass of light and that the plane was at 5,500 feet with the object beside it, and prints a diagram of three positions of the object, which it says a border-patrol plane 600 metres above the airliner also saw.'
+    sources:
+      - ref: doc-mufon-1995-12-andrus-argentina-airlines-ufo-sighting
+        strength: verified_ocr_or_transcription
   - when: '2011'
     start: 2011-04
     what: The captain recalls the case and two other lights he saw in 1995 and 1996.
@@ -224,6 +231,9 @@ conflicts:
       - value: around midnight (AFP wire text of 1 August 1995, as printed in the same FSR issue, printed p. 22)
         refs:
           - doc-fsr-1995-09-guma-argentine-jet-near-miss
+      - value: '8:10 p.m. the estimated landing time and the time of the sudden climb; still climbing at 8:25 p.m.; a ten-minute blackout; landing at 9:10 p.m. (La Nación''s reporter on board, in Andrus, MUFON UFO Journal, Dec 1995)'
+        refs:
+          - doc-mufon-1995-12-andrus-argentina-airlines-ufo-sighting
   - id: cf-bariloche-flight-number
     record: rpt-1995-07-31-ar674-cockpit
     field: flight number
@@ -236,6 +246,9 @@ conflicts:
       - value: Flight No. 734 (La Nación's reporter on board, translated in FSR September 1995, printed p. 20)
         refs:
           - doc-fsr-1995-09-guma-argentine-jet-near-miss
+      - value: 'Flight 734 (Andrus, MUFON UFO Journal, Dec 1995, compiled from the Argentine press)'
+        refs:
+          - doc-mufon-1995-12-andrus-argentina-airlines-ufo-sighting
     next_step: Check the schedule or the airline's report for the flight number.
   - id: cf-bariloche-blackout-cause
     record: evt-bariloche-argentina-1995-07-31
@@ -288,6 +301,9 @@ conflicts:
       - value: A large round light and smaller lights (passenger)
         refs:
           - doc-c5n-2024-bariloche-29-anos
+      - value: 'Something like an inverted flying saucer as large as a Boeing 737 with blinding illumination (the captain, as quoted by Andrus); a very brilliant pulsating light (the article''s diagram caption); the mass of light seen from the tower (airport chief)'
+        refs:
+          - doc-mufon-1995-12-andrus-argentina-airlines-ufo-sighting
   - id: cf-bariloche-duration
     record: evt-bariloche-argentina-1995-07-31
     field: how long it lasted

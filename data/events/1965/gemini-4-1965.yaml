@@ -49,6 +49,8 @@ members:
     - rpt-1965-06-gemini-4-sparkles
     - rpt-1965-06-05-gemini-4-second-unidentified-satellite
   documents:
+    - doc-mufon-1986-01-oberg-the-mcdivitt-sighting
+    - doc-mufon-1986-02-oberg-mcdivitt-sighting-part-2
     - doc-pursue-nasa-uap-d016
     - doc-pursue-nasa-uap-d017
     - doc-pursue-nasa-uap-d018
@@ -166,6 +168,18 @@ timeline:
     sources:
       - ref: doc-oberg-1978-skeptical-inquirer-astronaut-ufo-sightings
         strength: verified_ocr_or_transcription
+  - when: 'Jan 1986'
+    start: '1986-01'
+    what: 'MUFON UFO Journal no. 213 (pp. 5-8, 10): James Oberg, in part one of "The McDivitt Sighting", gives the first report as made at mission elapsed time 29 hours 52 minutes 17 seconds, and McDivitt''s description five minutes later of big arms sticking out of the object and that he had it for a minute. He sets out McDivitt''s tellings from 1965 to 1976, the Condon Committee''s statement through Franklin Roach, and NASA''s statement that it was a rocket stage, then gives his own reading that the object was the Titan II second stage and that eye irritation and sun glare affected the sighting. He prints McDivitt''s reply to a photograph Philip Klass sent him: McDivitt says he is sure it is not a photograph of the object he described.'
+    sources:
+      - ref: doc-mufon-1986-01-oberg-the-mcdivitt-sighting
+        strength: verified_ocr_or_transcription
+  - when: 'Feb 1986'
+    start: '1986-02'
+    what: 'MUFON UFO Journal no. 214 (pp. 3-4, 17): in part two Oberg writes that NASA headquarters first captioned a frame of the flight film as the satellite McDivitt saw and then changed the caption to a sun flare reflected from a bolt on the window, and that an official of NICAP chose the picture in 1975 as one of four best UFO photographs. He gives the opposite argument of James Harder and Brad Sparks (Chicago conference, June 1977; Playboy interview) and his replies to it, and prints a 1977 letter to him from Franklin Roach on what Roach meant by "a challenge to the analyst". The conclusions are those of Oberg and the people he quotes.'
+    sources:
+      - ref: doc-mufon-1986-02-oberg-mcdivitt-sighting-part-2
+        strength: verified_ocr_or_transcription
   - when: 17 Apr 2001
     start: '2001-04-17'
     what: Gross's compilation page, with a 1975 statement by McDivitt and the exchange with Klass.
@@ -214,6 +228,9 @@ conflicts:
         refs:
           - doc-gross-2001-gemini-iv-sighting
           - doc-skeptoid-218-astronaut-ufos
+      - value: 'Roach, in a 1977 letter printed by Oberg (Feb 1986): by "a challenge to the analyst" he meant that someone with more knowledge or patience should analyze the report, and he expected a natural explanation; he also congratulated Oberg on identifying the Titan stage'
+        refs:
+          - doc-mufon-1986-02-oberg-mcdivitt-sighting-part-2
     related_analyses:
       - ana-mcdivitt-1965-gemini-4-satellite
       - ana-norad-1965-gemini-4-pegasus-b
@@ -239,6 +256,9 @@ conflicts:
       - value: a released photograph shows the satellite (NASA caption, quoted by Gross)
         refs:
           - doc-gross-2001-gemini-iv-sighting
+      - value: 'NASA caption changed from the satellite McDivitt saw to a sun flare reflected from a window bolt (as Oberg tells it); Sparks writes in a 1977 report that the bolt would have to be flat and mirror-like (as Oberg reports him)'
+        refs:
+          - doc-mufon-1986-02-oberg-mcdivitt-sighting-part-2
     related_analyses:
       - ana-oberg-1978-gemini-4-reflection-photo
     next_step: View the flight film frames in the Arizona State University archive.
@@ -288,6 +308,18 @@ conflicts:
       - ana-bergman-1965-gemini-4-secret-reconnaissance-satellite
       - ana-scheer-1965-gemini-4-no-secret-satellite
     next_step: Declassified reconnaissance-satellite ephemerides for 4 June 1965.
+  - id: cf-g4-duration
+    record: rpt-1965-06-04-gemini-4-cylinder-with-arm
+    field: observed.duration
+    description: 'How long the object was in view, as set out in the MUFON UFO Journal (Oberg, January 1986).'
+    status: open
+    candidates:
+      - value: 'about a minute (McDivitt, in the flight transcript as Oberg quotes it)'
+        refs:
+          - doc-mufon-1986-01-oberg-the-mcdivitt-sighting
+      - value: 'thirty seconds or so in view, of which Oberg writes that the time actually watching cannot have been more than a few seconds (Oberg)'
+        refs:
+          - doc-mufon-1986-01-oberg-the-mcdivitt-sighting
 open_questions:
   - id: oq-g4-time
     question: 'What was the exact time and revolution of the sighting? Sources give 3:00 CST on 4 June and, in a photo caption,

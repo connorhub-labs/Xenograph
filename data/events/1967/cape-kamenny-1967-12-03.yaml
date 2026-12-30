@@ -19,6 +19,7 @@ members:
   reports:
     - rpt-1967-12-03-cape-kamenny-il18
   documents:
+    - doc-mufon-1975-03-brill-ufos-behind-the-iron-curtain-part-2
     - doc-oberg-1982-great-soviet-ufo-coverup
     - doc-oberg-1994-04-soviet-saucers
     - doc-moore-1980-06-red-skies-ufo-report
@@ -94,6 +95,12 @@ timeline:
     sources:
       - ref: doc-orbitalradar-1967-032a
         strength: secondary_only
+  - when: 'Mar 1975'
+    start: '1975-03'
+    what: 'Skylook, March 1975 (pp. 14-15): Joe Brill prints, from an unpublished Russian manuscript by Felix Zigel and translated for the magazine, the account of the 20 crew of an IL-18 on a test flight at about 1500 hours Moscow time on 3 December 1967. It gives a flight altitude of nine kilometres, a luminous disc at about twenty-five kilometres (about 81,000 ft) and a speed estimated by the crew at five thousand kilometres an hour, a similar observation by an IL-14 crew and from ground stations, and a statement signed by a worker of the civil-aviation research institute that the plane turned right at 15.04 hours and landed in Moscow at 1925. It also prints telegrams from polar stations (Talibenkhi, Antipayuta, Seyakha, Khoseda-Khard) describing spheres, fireballs and a body with a luminous tail seen on 3 December and, in two telegrams, on 3 November.'
+    sources:
+      - ref: doc-mufon-1975-03-brill-ufos-behind-the-iron-curtain-part-2
+        strength: verified_ocr_or_transcription
   - when: Jun 1980
     start: 1980-06
     what: Moore's article "Red Skies" in UFO Report, named by Oberg as the source of the account (not read).
@@ -143,6 +150,19 @@ conflicts:
         refs:
           - doc-oberg-1982-great-soviet-ufo-coverup
     next_step: Recheck the passage word for word.
+  - id: cf-cape-place-skylook
+    record: rpt-1967-12-03-cape-kamenny-il18
+    field: location
+    description: 'Where the IL-18 was, in the two parts of one Skylook account (March 1975).'
+    status: open
+    candidates:
+      - value: 'in the vicinity of the city of Vorkuta (the article''s opening paragraph)'
+        refs:
+          - doc-mufon-1975-03-brill-ufos-behind-the-iron-curtain-part-2
+      - value: 'approaching Cape Kamennyy when the light appeared ahead (the signed statement printed in the same article)'
+        refs:
+          - doc-mufon-1975-03-brill-ufos-behind-the-iron-curtain-part-2
+    next_step: 'The Russian manuscript and the flight''s route records.'
 open_questions:
   - id: oq-cape-time
     question: What time zone is the 3:04 p.m. in, and how does it compare with a 15:00 Moscow launch? Neither time was checked
