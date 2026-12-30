@@ -31,6 +31,8 @@ members:
   documents:
     - doc-gpo-2025-chrg-119hhrg61718
     - doc-crain-1988-mufon-ufo-journal-big-sur-film
+    - doc-mufon-1987-01-crain-ufo-intercepts-rocket
+    - doc-mufon-1989-01-jacobs-deliberate-deception-big-sur-film
     - doc-fsr-1990-06-jacobs-deliberate-deception-big-sur
     - doc-hastings-2024-big-sur-ufo-film-part-1
     - doc-hastings-2024-big-sur-ufo-film-part-2
@@ -145,6 +147,35 @@ timeline:
     sources:
       - ref: doc-crain-1988-mufon-ufo-journal-big-sur-film
         strength: located
+  - when: January 1987
+    start: 1987-01
+    what: 'MUFON UFO Journal no. 225 (pp. 5-6) prints Crain''s account of the story from Jacobs''s letters of July 1986: an Atlas
+      F launch filmed from Big Sur on 15 September 1964 through a long-focus telescope; a screening two days later with Maj.
+      Mansmann and two men in business suits later identified as CIA agents; a point of light that circled the warhead and
+      flashed four times; the film taken and never seen again. It quotes OMNI for Mansmann''s confirmation and an Air Force
+      spokesman''s reply that the dummy warhead hit its target, and says Crain wrote to Mansmann (30 July 1986) and to OMNI
+      without reply. A note says the National Enquirer of 12 October 1982 gave 8 January 1965 and that Jacobs agrees with
+      Mansmann on 15 September 1964.'
+    records:
+      - rpt-1964-09-15-vandenberg-big-sur-jacobs
+    sources:
+      - ref: doc-mufon-1987-01-crain-ufo-intercepts-rocket
+        strength: verified_ocr_or_transcription
+        text: MUFON UFO Journal no. 225 (January 1987), pp. 5-6; the date note on p. 6.
+  - when: January 1989
+    start: 1989-01
+    what: 'MUFON UFO Journal no. 249 (pp. 3-8) prints Jacobs''s own account, "Deliberate Deception": the 30-day Big Sur test
+      from 31 August 1964 with a long-focus telescope and radio timing signals, the launch date as most probably 2, 3 or
+      15 September 1964, the film viewed next day in Mansmann''s office with two men in grey suits, a disc-shaped object
+      with a dome flying round the warhead and giving four flashes, and his six conclusions. It also prints the operations-analysis
+      study of 13 October 1964 and Jacobs''s account of going public in 1973 and 1982. This is the Journal text that the
+      Flying Saucer Review of June 1990 reprints.'
+    records:
+      - rpt-1964-09-15-vandenberg-big-sur-jacobs
+    sources:
+      - ref: doc-mufon-1989-01-jacobs-deliberate-deception-big-sur-film
+        strength: verified_ocr_or_transcription
+        text: MUFON UFO Journal no. 249 (January 1989), pp. 3-8.
   - when: Sep 1988
     start: 1988-09
     what: Crain's article in the MUFON UFO Journal (NICAP web copy).
@@ -190,16 +221,23 @@ conflicts:
     description: Date of the test.
     status: open
     candidates:
-      - value: 15 September 1964 (Jacobs, per Crain)
+      - value: 15 September 1964 (Jacobs, per Crain; also Crain in MUFON UFO Journal no. 225, Jan 1987, p. 5, who gives
+          Jacobs and Mansmann as agreeing)
         refs:
           - doc-crain-1988-mufon-ufo-journal-big-sur-film
+          - doc-mufon-1987-01-crain-ufo-intercepts-rocket
       - value: 22 September 1964 (George, as reported by Hastings)
         refs:
           - doc-hastings-2024-big-sur-ufo-film-part-2
       - value: most probably 2, 3 or 15 September 1964, 'to the best of my recollection and based on sketchy records'
-          (Jacobs, FSR June 1990, printed p. 17)
+          (Jacobs, FSR June 1990, printed p. 17; the same words in MUFON UFO Journal no. 249, Jan 1989, p. 5)
         refs:
           - doc-fsr-1990-06-jacobs-deliberate-deception-big-sur
+          - doc-mufon-1989-01-jacobs-deliberate-deception-big-sur-film
+      - value: 8 January 1965 (National Enquirer, 12 October 1982, as noted by Crain in MUFON UFO Journal no. 225, Jan 1987,
+          p. 6; Crain adds that Jacobs agrees with Mansmann on 15 September 1964)
+        refs:
+          - doc-mufon-1987-01-crain-ufo-intercepts-rocket
     next_step: Read George's article.
   - id: cf-vandenberg-bigsur-launch
     record: rpt-1964-09-15-vandenberg-big-sur-jacobs
@@ -214,9 +252,11 @@ conflicts:
         refs:
           - doc-crain-1988-mufon-ufo-journal-big-sur-film
       - value: eleven launches from Vandenberg in the test period 31 August to 30 September 1964, with one powered-flight
-          anomaly observed (staff study dated 13 October 1964, as printed by Jacobs, FSR June 1990, printed p. 20)
+          anomaly observed (staff study dated 13 October 1964, as printed by Jacobs, FSR June 1990, printed p. 20, and in MUFON
+          UFO Journal no. 249, Jan 1989, p. 8)
         refs:
           - doc-fsr-1990-06-jacobs-deliberate-deception-big-sur
+          - doc-mufon-1989-01-jacobs-deliberate-deception-big-sur-film
     next_step: Obtain the 1987 letters and base launch logs.
   - id: cf-vandenberg-bigsur-film-fate
     record: rpt-1964-09-15-vandenberg-big-sur-jacobs
@@ -224,9 +264,10 @@ conflicts:
     description: What happened to the film.
     status: open
     candidates:
-      - value: Taken by two CIA agents (Jacobs, per Crain)
+      - value: Taken by two CIA agents (Jacobs, per Crain; also MUFON UFO Journal no. 225, Jan 1987, p. 5)
         refs:
           - doc-crain-1988-mufon-ufo-journal-big-sur-film
+          - doc-mufon-1987-01-crain-ufo-intercepts-rocket
       - value: Went "back East" (Mansmann, per Hastings)
         refs:
           - doc-hastings-2024-big-sur-ufo-film-part-1
@@ -243,6 +284,15 @@ conflicts:
       - value: A light circling the warhead with strobe-like flashes (Jacobs, 1988)
         refs:
           - doc-crain-1988-mufon-ufo-journal-big-sur-film
+      - value: A very small point of light that circled the warhead and flashed four times; saucer-shaped with a dome on top
+          according to Mansmann, who studied the film with a magnifier (Crain from Jacobs's letters, MUFON UFO Journal no.
+          225, Jan 1987, pp. 5-6)
+        refs:
+          - doc-mufon-1987-01-crain-ufo-intercepts-rocket
+      - value: A classic saucer shape with a dome from which a beam seemed to issue, flying a polar orbit round the warhead
+          package and flashing four times at the compass points (Jacobs, MUFON UFO Journal no. 249, Jan 1989, p. 6)
+        refs:
+          - doc-mufon-1989-01-jacobs-deliberate-deception-big-sur-film
       - value: A beam disabling a nuclear dummy (Knapp, 2025)
         refs:
           - doc-gpo-2025-chrg-119hhrg61718
@@ -256,9 +306,10 @@ conflicts:
     description: Type of missile.
     status: open
     candidates:
-      - value: Atlas F (Jacobs, per Crain)
+      - value: Atlas F (Jacobs, per Crain; also MUFON UFO Journal no. 225, Jan 1987, p. 5)
         refs:
           - doc-crain-1988-mufon-ufo-journal-big-sur-film
+          - doc-mufon-1987-01-crain-ufo-intercepts-rocket
       - value: Unspecified "missile tests" (Knapp, 2025)
         refs:
           - doc-gpo-2025-chrg-119hhrg61718
@@ -266,6 +317,43 @@ conflicts:
         refs:
           - doc-fsr-1990-06-jacobs-deliberate-deception-big-sur
     next_step: None beyond the sources.
+  - id: cf-vandenberg-bigsur-screening
+    record: rpt-1964-09-15-vandenberg-big-sur-jacobs
+    field: details (when the film was screened)
+    description: How long after the filming the screening took place.
+    status: open
+    candidates:
+      - value: Two days later (Crain from Jacobs's letters, MUFON UFO Journal no. 225, Jan 1987, p. 5)
+        refs:
+          - doc-mufon-1987-01-crain-ufo-intercepts-rocket
+      - value: The next day, after processing overnight (Jacobs, MUFON UFO Journal no. 249, Jan 1989, p. 6)
+        refs:
+          - doc-mufon-1989-01-jacobs-deliberate-deception-big-sur-film
+  - id: cf-vandenberg-bigsur-attendees
+    record: rpt-1964-09-15-vandenberg-big-sur-jacobs
+    field: details (who was at the screening)
+    description: Who was in the room with Jacobs and Maj. Mansmann.
+    status: open
+    candidates:
+      - value: Two men in business suits, later identified as CIA agents (Crain, MUFON UFO Journal no. 225, Jan 1987, p. 5)
+        refs:
+          - doc-mufon-1987-01-crain-ufo-intercepts-rocket
+      - value: Two men in plain grey suits; Mansmann has since stated there were three (Jacobs, MUFON UFO Journal no. 249,
+          Jan 1989, p. 6)
+        refs:
+          - doc-mufon-1989-01-jacobs-deliberate-deception-big-sur-film
+  - id: cf-vandenberg-bigsur-distance
+    record: rpt-1964-09-15-vandenberg-big-sur-jacobs
+    field: location
+    description: How far the Big Sur tracking site was from Vandenberg.
+    status: open
+    candidates:
+      - value: About 180 miles north, in the mountains (Crain, MUFON UFO Journal no. 225, Jan 1987, p. 5)
+        refs:
+          - doc-mufon-1987-01-crain-ufo-intercepts-rocket
+      - value: 124 miles from Vandenberg to Big Sur (Jacobs, MUFON UFO Journal no. 249, Jan 1989, p. 4)
+        refs:
+          - doc-mufon-1989-01-jacobs-deliberate-deception-big-sur-film
 open_questions:
   - id: oq-vandenberg-bigsur-page
     question: On which printed page of the hearing record are Knapp's remarks?

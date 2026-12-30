@@ -58,6 +58,7 @@ members:
     - doc-univers-ovni-alessandri-5-novembre-40-cas
     - doc-seesat-2005-12-17-molczan-gorizont-21-decay
     - doc-satobs-oberg-1990-11-05-french-wave
+    - doc-mufon-1992-05-sider-scott-french-flap-largely-unnoticed
     - doc-openpr-2015-11-05-cenap-reentry
     - doc-ufos-scientificresearch-2017-12-08-tornado-1990
     - doc-fsr-1991-06-whitehead-special-report-pilots-report-ufos
@@ -157,6 +158,23 @@ timeline:
       - ref: doc-fsr-1991-06-whitehead-special-report-pilots-report-ufos
         text: 'Flying Saucer Review vol. 36 no. 2, printed p. 10'
         strength: secondary_only
+  - when: May 1992
+    start: 1992-05
+    what: 'MUFON UFO Journal no. 289 (pp. 6-7) prints Sider and Scott''s account of the French reports, from over 100 press
+      reports: a mainly triangular, very large, slow, silent object under the clouds at 50 to 1,000 m, chiefly between 6:45
+      and 7:15 p.m., in two directions (Nantes to Colmar and Nantes to Perigueux), with no radar echo reported. It lists the
+      collectors of reports (SEPRA, more than 2000 per La Depeche du Midi of 7 Nov 1990, and four private groups) and the
+      explanations in the press: a meteor (ruled out on television by SEPRA''s chief on 8 Nov), F-117A planes, and the re-entry
+      of a Soviet rocket stage announced through a CNES press release (9 Nov), with an astrophysicist''s remarks on 7 Nov and
+      an astronomer''s report of three coloured lights at 2-3 a.m. on 6 Nov. The authors add that a NASA dispatch to CNES gave
+      no hour or place, and that a U.S. Space Command source told them a Russian rocket body had been predicted to impact
+      the Mid-Atlantic region at 2:35 p.m. on 5 November 1990, plus or minus 20 minutes.'
+    records:
+      - rpt-1990-11-05-france-ground-observers
+    sources:
+      - ref: doc-mufon-1992-05-sider-scott-french-flap-largely-unnoticed
+        strength: verified_ocr_or_transcription
+        text: MUFON UFO Journal no. 289 (May 1992), pp. 6-7.
   - when: 22 Mar 2007
     start: '2007-03-22'
     what: AFP reports that about 800 statements were grouped into one case file.
@@ -187,6 +205,10 @@ conflicts:
       - value: over 1,000 witnesses
         refs:
           - doc-geipan-2015-03-10-simulation-rentree-1990
+      - value: more than 2000 reports collected by SEPRA (La Depeche du Midi of 7 Nov 1990, as given by Sider and Scott,
+          MUFON UFO Journal no. 289, May 1992, p. 6)
+        refs:
+          - doc-mufon-1992-05-sider-scott-french-flap-largely-unnoticed
   - id: cf-fr90-pilot-count
     record: rpt-1990-11-05-france-aircrews
     field: pilot accounts
@@ -231,6 +253,44 @@ conflicts:
         refs:
           - doc-lemonde-1990-11-14-les-debris-d-un-mystere
           - doc-sudouest-1990-11-10-cnes-identification
+      - value: 21 October 1990, as the launch date of the satellite Gorizont (Sider and Scott, MUFON UFO Journal no. 289,
+          May 1992, p. 6, citing a television news item of 9 Nov 1990)
+        refs:
+          - doc-mufon-1992-05-sider-scott-french-flap-largely-unnoticed
+  - id: cf-fr90-reentry-time
+    record: evt-france-reentry-1990-11-05
+    field: time of the re-entry
+    description: When the rocket stage came down, and when the reports were made.
+    status: open
+    candidates:
+      - value: about 19:00 local, the time of the first reports (SEPRA note)
+        refs:
+          - doc-sepra-un-cas-remarquable-1990
+      - value: sightings chiefly between 6:45 p.m. and 7:15 p.m. (Sider and Scott, MUFON UFO Journal no. 289, May 1992, p. 6)
+        refs:
+          - doc-mufon-1992-05-sider-scott-french-flap-largely-unnoticed
+      - value: a predicted impact in the Mid-Atlantic region at 2:35 p.m. on 5 November 1990, plus or minus 20 minutes, the clock
+          not stated (a U.S. Space Command source, as told to the authors; MUFON UFO Journal no. 289, p. 7)
+        refs:
+          - doc-mufon-1992-05-sider-scott-french-flap-largely-unnoticed
+      - value: no hour or place given (a NASA dispatch to CNES, as obtained by an informant of the authors; p. 7)
+        refs:
+          - doc-mufon-1992-05-sider-scott-french-flap-largely-unnoticed
+  - id: cf-fr90-stage
+    record: evt-france-reentry-1990-11-05
+    field: which stage
+    description: Which stage of the Soviet rocket re-entered.
+    status: open
+    candidates:
+      - value: the third stage of a Proton rocket (the GEIPAN case page's identification)
+        refs:
+          - doc-geipan-cas-1990-11-01225
+      - value: a Soviet first stage, the one that launched Gorizont (Sider and Scott, MUFON UFO Journal no. 289, May 1992, p. 6,
+          from a CNES press release)
+        refs:
+          - doc-mufon-1992-05-sider-scott-french-flap-largely-unnoticed
+    related_analyses:
+      - ana-sepra-1990-11-09-proton-third-stage
   - id: cf-fr90-track
     record: evt-france-reentry-1990-11-05
     field: re-entry track
