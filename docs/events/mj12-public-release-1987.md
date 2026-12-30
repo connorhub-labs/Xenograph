@@ -11,14 +11,14 @@ September 1987. It is the third of five events on the papers (hub `top-mj-12`,
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 20 | 9 known_unlocated, 6 verified_ocr, 2 verified, 2 located, 1 secondary_only |
+| Documents | 21 | 9 known_unlocated, 7 verified_ocr, 2 verified, 2 located, 1 secondary_only |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 1 | 1 open |
 | Open questions | 2 |  |
-| Timeline entries | 11 |  |
+| Timeline entries | 12 |  |
 | Participants | 8 |  |
 | Statements | 4 |  |
 | Topics cited | 1 | 1 related events |

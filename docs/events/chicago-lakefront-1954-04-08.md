@@ -12,14 +12,14 @@ On the late afternoon of 8 April 1954 a woman at a lakefront apartment on Chicag
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 11 | 4 verified_ocr, 3 verified, 2 located, 2 known_unlocated |
+| Documents | 12 | 5 verified_ocr, 3 verified, 2 located, 2 known_unlocated |
 | People | 8 | 3 named (public role or publicly tied to the case), 1 groups, 4 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 4 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

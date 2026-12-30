@@ -12,14 +12,14 @@ The two women are not named.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 10 | 4 verified_ocr, 2 verified, 2 known_unlocated, 2 located |
+| Documents | 11 | 5 verified_ocr, 2 verified, 2 known_unlocated, 2 located |
 | People | 8 | 6 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 5 | 5 open |
 | Open questions | 6 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 11 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

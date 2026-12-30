@@ -12,14 +12,14 @@ A coloured fireball with a tail was reported from several eastern states shortly
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 9 | 6 verified, 1 verified_ocr, 1 secondary_only, 1 known_unlocated |
+| Documents | 10 | 6 verified, 2 verified_ocr, 1 secondary_only, 1 known_unlocated |
 | People | 8 | 7 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 2 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

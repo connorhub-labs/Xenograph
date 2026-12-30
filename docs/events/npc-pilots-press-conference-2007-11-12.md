@@ -6,14 +6,14 @@ This is a proceeding (`evt-npc-pilots-press-conference-2007-11-12`): it records 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 0 | 0 Project Blue Book, 0 from other documents |
-| Documents | 14 | 9 verified, 2 verified_ocr, 1 secondary_only, 1 known_unlocated, 1 located |
+| Documents | 15 | 9 verified, 3 verified_ocr, 1 secondary_only, 1 known_unlocated, 1 located |
 | People | 17 | 17 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 4 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 | Participants | 16 |  |
 | Statements | 14 |  |
 | Topics cited | 14 | 14 related events |

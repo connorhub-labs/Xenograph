@@ -17,14 +17,14 @@ It exercises:
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 16 | 7 verified_ocr, 5 verified, 3 known_unlocated, 1 secondary_only |
+| Documents | 17 | 8 verified_ocr, 5 verified, 3 known_unlocated, 1 secondary_only |
 | People | 11 | 8 named (public role or publicly tied to the case), 1 groups, 2 pseudonymous individuals |
 | Analyses | 8 | 8 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 10 | 10 open |
 | Open questions | 5 |  |
-| Timeline entries | 21 |  |
+| Timeline entries | 22 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

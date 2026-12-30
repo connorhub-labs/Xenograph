@@ -8,14 +8,14 @@ Reports say what was reported. Each of these is an attributed analysis, not a fa
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 19 | 0 Project Blue Book, 19 from other documents |
-| Documents | 53 | 22 verified, 21 verified_ocr, 7 known_unlocated, 3 located |
+| Documents | 54 | 22 verified, 22 verified_ocr, 7 known_unlocated, 3 located |
 | People | 37 | 20 named (public role or publicly tied to the case), 10 groups, 7 pseudonymous individuals |
 | Analyses | 24 | 23 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 21 | 21 open |
 | Open questions | 11 |  |
-| Timeline entries | 34 |  |
+| Timeline entries | 35 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
