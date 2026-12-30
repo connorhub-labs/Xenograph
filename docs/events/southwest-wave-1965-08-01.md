@@ -8,14 +8,14 @@ Reports say what was reported. The Air Force statement, the planetarium reply, t
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 20 | 16 Project Blue Book, 4 from other documents |
-| Documents | 24 | 12 located, 5 verified, 4 known_unlocated, 2 verified_ocr, 1 secondary_only |
+| Documents | 25 | 12 located, 5 verified, 4 known_unlocated, 3 verified_ocr, 1 secondary_only |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 16 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 7 | 7 open |
 | Open questions | 9 |  |
-| Timeline entries | 16 |  |
+| Timeline entries | 17 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

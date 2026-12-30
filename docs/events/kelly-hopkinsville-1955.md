@@ -8,14 +8,14 @@ Reports say what was reported. The police officers' "imagination", the circus-mo
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
-| Documents | 48 | 19 verified, 14 known_unlocated, 9 verified_ocr, 6 located |
+| Documents | 50 | 19 verified, 14 known_unlocated, 11 verified_ocr, 6 located |
 | People | 45 | 37 named (public role or publicly tied to the case), 4 groups, 4 pseudonymous individuals |
 | Analyses | 21 | 21 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 24 | 24 open |
 | Open questions | 10 |  |
-| Timeline entries | 28 |  |
+| Timeline entries | 30 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
