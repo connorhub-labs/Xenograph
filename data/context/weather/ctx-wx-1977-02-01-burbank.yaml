@@ -1,0 +1,38 @@
+id: ctx-wx-1977-02-01-burbank
+record_type: context
+layer: weather
+about:
+  - rpt-1977-02-01-glendale-police-helicopter
+  - rpt-1977-02-01-glendale-sparr-light
+site:
+  name: Burbank-Glendale-Pasadena airport, California (station 72288023152)
+time_window:
+  start: 1977-02-01T20:00-08:00
+  end: 1977-02-01T21:00-08:00
+  timezone: PST (UTC-8)
+fact: At 8 and 9 p.m. the surface wind was from 350 degrees at 2.0 m/s, the temperature 11.7 and 11.1 C, visibility
+  8,000 and 6,400 m, and no ceiling was recorded.
+values:
+  wind_dir_deg: 350
+  wind_ms: 2.0
+  temp_c_2000: 11.7
+  temp_c_2100: 11.1
+  visibility_m_2000: 8000
+  visibility_m_2100: 6400
+method: Hourly observations for 0400 and 0500 UTC on 2 February 1977 from the NOAA NCEI global-hourly data, converted
+  to Pacific Standard Time. Surface values only.
+inputs:
+  - NCEI global-hourly, station 72288023152, 1977-02-02 0400 and 0500 UTC
+data_source:
+  - name: NOAA National Centers for Environmental Information, global-hourly (ISD)
+    identifier: '72288023152'
+    license: public_domain
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+  note: Read from the data service output.
+limitations: Surface readings at one airport; they do not give the wind at the height of the sighting.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
