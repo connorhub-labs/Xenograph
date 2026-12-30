@@ -1,0 +1,33 @@
+id: ctx-wx-2001-09-30-lakewood
+record_type: context
+layer: weather
+about:
+- evt-lakewood-colorado-2001-09-30
+site:
+  name: 'Airport weather stations around Lakewood: KAPA (Centennial), KBKF (Buckley), KBJC (Jefferson County)'
+  lat: 39.67
+  lon: -105.09
+time_window:
+  start: 2001-09-30T19:45-06:00
+  end: 2001-09-30T20:00-06:00
+  timezone: MDT (UTC-6)
+fact: 'Between 19:45 and 20:00 MDT: Centennial reported wind from 240 degrees at 4 kt, scattered cloud at 7,000 ft, broken
+  at 12,000 and 20,000 ft, visibility 10 miles, 19 C; Buckley wind 080 at 3 kt, few at 6,000 ft, scattered at 11,000
+  and 25,000 ft, 18 C; Jefferson County wind 280 at 7 kt, few at 7,000 ft, broken at 10,000 and 20,000 ft, visibility
+  25 miles, 17 C. Cloud heights are above ground level. About an hour earlier Centennial and Buckley noted distant towering
+  cumulus to the southeast.'
+method: METAR reports read from the Iowa Environmental Mesonet ASOS archive.
+inputs:
+- METARs for stations BJC, APA and BKF, 1 October 2001 00:00-04:00 UTC
+data_source:
+- name: Iowa Environmental Mesonet ASOS archive
+  url: https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=BJC&station=APA&station=BKF&data=metar&year1=2001&month1=10&day1=1&hour1=0&year2=2001&month2=10&day2=1&hour2=4&tz=Etc%2FUTC&format=onlycomma&report_type=3&report_type=4
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: The stations are several miles from the park and do not describe the sky over it directly.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

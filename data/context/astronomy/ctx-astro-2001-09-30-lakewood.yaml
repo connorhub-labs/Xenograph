@@ -1,0 +1,36 @@
+id: ctx-astro-2001-09-30-lakewood
+record_type: context
+layer: astronomy
+about:
+- evt-lakewood-colorado-2001-09-30
+site:
+  name: Lakewood, Colorado (approximate point)
+  lat: 39.67
+  lon: -105.09
+time_window:
+  start: 2001-09-30T18:00-06:00
+  end: 2001-09-30T21:00-06:00
+  timezone: MDT (UTC-6)
+fact: At Lakewood on 30 September 2001 the Moon rose at 18:22 MDT and the Sun set at 18:44; civil twilight ended at 19:11.
+  The Moon was waxing gibbous, 97% lit; full Moon fell on 2 October at 07:49 MDT.
+values:
+  moonrise_mdt: '18:22'
+  sunset_mdt: '18:44'
+  civil_twilight_end_mdt: '19:11'
+  moon_illuminated_pct: 97
+method: U.S. Naval Observatory one-day Sun and Moon service.
+inputs:
+- 39.67 N, 105.09 W
+- 30 September 2001, UTC-6
+data_source:
+- name: U.S. Naval Observatory Astronomical Applications API
+  url: https://aa.usno.navy.mil/api/rstt/oneday?date=2001-09-30&coords=39.67,-105.09&tz=-6
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Computed for a flat horizon; hills and buildings are not taken into account.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
