@@ -12,7 +12,7 @@ An MQ-9 infrared sensor filming another MQ-9 recorded a fast object with what lo
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 13 | 11 verified, 2 located |
 | People | 1 | 1 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 3 | 3 different authors |
+| Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
@@ -34,7 +34,6 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 |---|---|---|
 | `ana-kirkpatrick-2023-04-south-asia-aircraft` | Sean Kirkpatrick | sensor artifact on a commuter plane |
 | `ana-aaro-2023-south-asia-likely-airliner` | AARO | likely commercial plane; compression artifact |
-| `ana-compiler-2026-south-asia-wake-report-scope` | compiler | the "Atmospheric Wakes" resolution names other regions |
 
 ## Conflicts
 

@@ -20,11 +20,11 @@ Fox News reported on 24 April that the sighting was later determined to be a sen
 
 ## Later official material
 
-An imagery page copy from 2024 gives the assessment as likely a commercial plane and a compression artifact, and adds that commercial flight data were analyzed. Beneath each South Asia clip it links an "Atmospheric Wakes" case resolution. That two-page report, dated 8 May 2023, describes three cases from the Middle East and the Mediterranean in 2022 and 2023, assessed as sensor artifacts on ordinary planes, one identified as an Airbus A380. It does not name South Asia (`doc-aaro-2023-05-08-atmospheric-wakes-resolution`, `ana-compiler-2026-south-asia-wake-report-scope`). Its method may be relevant, but it should not be cited as the resolution of this case without something that ties them.
+An imagery page copy from 2024 gives the assessment as likely a commercial plane and a compression artifact, and adds that commercial flight data were analyzed. Beneath each South Asia clip it links an "Atmospheric Wakes" case resolution. That two-page report, dated 8 May 2023, describes three cases from the Middle East and the Mediterranean in 2022 and 2023, assessed as sensor artifacts on ordinary planes, one identified as an Airbus A380. It does not name South Asia (`doc-aaro-2023-05-08-atmospheric-wakes-resolution`).
 
 The 2025 AARO mission brief gives the case a page: an object that appeared to be driven in an anomalous way; a trail consistent in look with cavitation, which in air would imply an extremely high-energy system; analysis finding a compression artifact; and a likely commercial airliner (`doc-aaro-2025-mission-brief`, p. 10).
 
-## What is and is not shown
+## What has and has not been published
 
 The office has described its mechanism and named the kinds of data used. It has not published the flight matched, the traffic data, range, altitude, or the technical analysis (`oq-sasia23-flight`). No independent examination was found, in support or in dispute (`oq-sasia23-independent`).
 
