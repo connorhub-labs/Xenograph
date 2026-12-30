@@ -8,14 +8,14 @@ Reports say what was reported. The Blue Book verdict, the astronomers' trajector
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 65 | 39 verified, 14 known_unlocated, 6 verified_ocr, 3 sought, 3 located |
+| Documents | 69 | 39 verified, 14 known_unlocated, 10 verified_ocr, 3 sought, 3 located |
 | People | 31 | 26 named (public role or publicly tied to the case), 4 groups, 1 pseudonymous individuals |
 | Analyses | 16 | 15 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 13 | 12 open, 1 resolved_by_primary |
 | Open questions | 6 |  |
-| Timeline entries | 35 |  |
+| Timeline entries | 39 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

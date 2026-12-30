@@ -10,14 +10,14 @@ Reports say what was reported. LaPaz's meteorite hint and his remarks on silence
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 22 | 8 verified_ocr, 8 secondary_only, 3 verified, 2 known_unlocated, 1 located |
+| Documents | 23 | 9 verified_ocr, 8 secondary_only, 3 verified, 2 known_unlocated, 1 located |
 | People | 7 | 6 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 7 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 7 | 7 open |
-| Open questions | 6 |  |
-| Timeline entries | 13 |  |
+| Conflicts | 8 | 8 open |
+| Open questions | 7 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
