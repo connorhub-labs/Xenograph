@@ -5,6 +5,7 @@ record_status: complete
 title: A light followed from the air to Benjamin, Texas, 10 January 1961
 category: uap
 region: Wichita Falls and Benjamin, Texas
+write_up: docs/events/benjamin-texas-1961-01-10.md
 period:
   start: '1961-01-10'
   end: '1961-01-11'
@@ -100,18 +101,6 @@ timeline:
     sources:
       - ref: doc-bb-1961-01-10-wichita-falls-texas
         strength: verified_primary
-  - when: 10 January 1961, night
-    start: '1961-01-10'
-    what: Ground units converge; by NICAP's account they include the Knox County sheriff, a deputy and the police
-      chiefs of Knox City and Munday.
-    records:
-      - rpt-1961-01-10-benjamin-munday-police-chief
-      - rpt-1961-01-10-benjamin-police-radio-operator
-    sources:
-      - ref: doc-nicap-1964-the-ufo-evidence
-        strength: secondary_only
-      - ref: doc-apro-1961-03-unsigned-object-lands-takes-off-texas
-        strength: secondary_only
   - when: 10 January 1961, about 9:00 p.m.
     start: 1961-01-10T21:00
     what: A driver west of Wichita Falls sees a very bright white light moving south-west.
@@ -150,6 +139,18 @@ timeline:
     sources:
       - ref: doc-bb-1961-01-10-wichita-falls-texas
         strength: verified_primary
+  - when: 10 January 1961, later in the evening
+    start: 1961-01-10T21:30
+    what: Ground units converge; by NICAP's account they include the Knox County sheriff, a deputy and the police
+      chiefs of Knox City and Munday.
+    records:
+      - rpt-1961-01-10-benjamin-munday-police-chief
+      - rpt-1961-01-10-benjamin-police-radio-operator
+    sources:
+      - ref: doc-nicap-1964-the-ufo-evidence
+        strength: secondary_only
+      - ref: doc-apro-1961-03-unsigned-object-lands-takes-off-texas
+        strength: secondary_only
   - when: 10 January 1961, about 10:10 p.m.
     start: 1961-01-10T22:10
     what: The glows die out (0410Z); low on fuel, the plane flies on to Abilene.
@@ -158,8 +159,16 @@ timeline:
     sources:
       - ref: doc-bb-1961-01-10-wichita-falls-texas
         strength: verified_primary
+  - when: 11 January 1961, about midnight
+    start: 1961-01-11T00:00
+    what: The ground search is called off (about 0600Z) for lack of people; no searcher reports an unusual object.
+    records:
+      - evt-benjamin-texas-1961-01-10
+    sources:
+      - ref: doc-bb-1961-01-10-wichita-falls-texas
+        strength: verified_primary
   - when: 11 January 1961
-    start: '1961-01-11'
+    start: 1961-01-11T08:00
     what: Searches continue with people and planes; the Wichita Falls paper carries the story. The two from the
       plane complete questionnaires dated this day.
     records:
@@ -170,14 +179,6 @@ timeline:
         strength: verified_primary
       - ref: doc-apro-1961-03-unsigned-object-lands-takes-off-texas
         strength: secondary_only
-  - when: 11 January 1961, about midnight
-    start: 1961-01-11T00:00
-    what: The ground search is called off (about 0600Z) for lack of people; no searcher reports an unusual object.
-    records:
-      - evt-benjamin-texas-1961-01-10
-    sources:
-      - ref: doc-bb-1961-01-10-wichita-falls-texas
-        strength: verified_primary
   - when: 11 January 1961, afternoon
     start: 1961-01-11T15:00
     what: Lt. McClure meets the pilot at Benjamin and searches from the air with the two aboard; no wreckage, holes
@@ -376,6 +377,19 @@ conflicts:
         refs:
           - doc-nicap-1964-the-ufo-evidence
     next_step: 'Next: look for the flight plan or a tower log.'
+  - id: cf-benjamin61-circling-height
+    record: evt-benjamin-texas-1961-01-10
+    field: details.flight
+    description: How low the plane flew while circling near Benjamin.
+    status: open
+    candidates:
+      - value: circled at 4?00 ft (second digit unreadable)
+        refs:
+          - doc-bb-1961-01-10-wichita-falls-texas
+      - value: never below 5,000 ft
+        refs:
+          - doc-apro-1961-03-unsigned-object-lands-takes-off-texas
+    next_step: 'Next: obtain a clearer copy of the 13 January message.'
   - id: cf-benjamin61-flight-direction
     record: evt-benjamin-texas-1961-01-10
     field: details.flight
