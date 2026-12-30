@@ -1,0 +1,35 @@
+id: ctx-wx-2002-02-02-maysville
+record_type: context
+layer: weather
+about:
+- evt-maysville-2002
+site:
+  name: Airport weather stations at Cincinnati Lunken (KLUK), Cincinnati/Northern Kentucky (KCVG) and Lexington (KLEX)
+  note: Lunken is about 49 miles and Lexington about 63 miles from Maysville.
+time_window:
+  start: 2002-02-02T18:51-05:00
+  end: 2002-02-02T18:54-05:00
+  timezone: EST (UTC-5)
+fact: 'Just before 19:00 EST all three stations reported visibility of 10 miles. Lunken: calm, clear, 34 F. Cincinnati/Northern
+  Kentucky: calm, scattered cloud at 18,000 ft and overcast at 25,000 ft, 34 F. Lexington: wind from 060 at 3 knots, few
+  clouds at 8,500 ft, about 33 F.'
+values:
+  visibility_mi: 10
+  kluk_temp_f: 34
+  kcvg_overcast_ft: 25000
+  klex_wind_kt: 3
+method: Station reports read from the Iowa Environmental Mesonet ASOS archive.
+inputs:
+- KLUK 18:53 EST, KCVG 18:51 EST and KLEX 18:54 EST, 2 February 2002
+data_source:
+- name: Iowa Environmental Mesonet ASOS archive (NOAA/FAA observations)
+  license: public domain (NOAA)
+  url: https://mesonet.agron.iastate.edu/request/download.phtml
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+limitations: None of these stations is at Maysville; no report from the Fleming-Mason airport nearby was found in the archive.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

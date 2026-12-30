@@ -12,14 +12,14 @@ On the night of 30-31 May 1974 a married couple driving a Peugeot 404 from Salis
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 8 | 3 verified_ocr, 2 located, 2 known_unlocated, 1 secondary_only |
+| Documents | 9 | 4 verified_ocr, 2 located, 2 known_unlocated, 1 secondary_only |
 | People | 6 | 3 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 5 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 6 | 6 open |
 | Open questions | 8 |  |
-| Timeline entries | 19 |  |
+| Timeline entries | 20 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

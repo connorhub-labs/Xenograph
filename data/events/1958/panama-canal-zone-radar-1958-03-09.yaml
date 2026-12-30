@@ -31,6 +31,8 @@ members:
     - doc-ufoscans-panama-canal-zone-radar-transcription
     - doc-unredacted-2025-10-09-radar-pilot-encounters-panama-canal
     - doc-nsa-ufo-item-31-usaf-special-security-office-1955-ufob-neac-area
+    - doc-mufon-1980-12-hall-ufos-and-us-radar
+    - doc-mufon-1981-05-greenwell-further-notes-canal-zone-radar-case
   analyses:
     - ana-bluebook-1958-03-09-panama-canal-zone-af-evaluation
     - ana-bluebook-1958-03-09-panama-ir4-58-remarks
@@ -153,6 +155,41 @@ timeline:
     sources:
       - ref: doc-bb-1958-03-09-panama-canal-zone-file-5705
         strength: verified_primary
+  - when: December 1980
+    start: 1980-12
+    what: 'Richard Hall, in the MUFON UFO Journal (no. 154, "A Radar Case in Point", pp. 9-10 within his article "UFOs and U.S.
+      Radar"), prints excerpts of what he calls a 7-page Air Intelligence Information Report on USAF Form 112 dated 18 March
+      1958, written by Capt. Vernon D. Adams, Assistant Director of Intelligence, Caribbean Command, and obtained through Freedom
+      of Information Act suits. He gives its period as 9 through 13 March; erratic, triangular radar tracks from the Flamenco Island,
+      Taboga Island and Fort Kobbe sites; two planes vectored in on 9-10 March that saw nothing; a searchlight shone at two objects
+      on 10 March, one of which went from 2,000 to 10,000 feet in 5 to 10 seconds and broke the track radar''s lock; and a T-33
+      logged as seeing the object move away. He compares the pattern with the Washington, D.C. sightings of July 1952. The
+      article gives no sighting of its own.'
+    records:
+      - bluebook-1958-03-09-panama-canal-zone
+    sources:
+      - ref: doc-mufon-1980-12-hall-ufos-and-us-radar
+        text: 'MUFON UFO Journal no. 154, printed pp. 7 and 9-10'
+        strength: verified_ocr_or_transcription
+  - when: May 1981
+    start: 1981-05
+    what: 'J. Richard Greenwell, in the MUFON UFO Journal (no. 159, pp. 14-15), reads the case report event by event. He gives
+      the dates as 9-11 March and says the "9-13" in the report is Capt. Adams''s mistake; says the report, built from Army
+      information, was declassified on 13 May 1968 and that James E. McDonald obtained a copy on 26 May 1970 from the Blue Book
+      files at Maxwell Air Force Base, and questions the statement that civilians obtained it recently. His three events: 9-10 March
+      (1959 to 0210 hours), two objects first picked up 3,000 feet apart; 10 March (1012 to 1412), one object tracked moving away
+      from a T-33 at about 1,000 mph; and 11 March (0400 to 0536), a Pan American DC-6 pilot who described an object larger than his
+      plane, with Hawk radar tracks that Hall did not cover. He attributes the Air Force analysis of 30 October 1958 (balloons and
+      "false targets") to Col. Gordon C. Hoffman, argues against it, and describes the record card''s handwritten change from
+      "Unidentified" to "False Targets". These are the writer''s readings of the report, which he says has not been reviewed in the
+      UFO literature.'
+    records:
+      - bluebook-1958-03-09-panama-canal-zone
+      - ana-bluebook-1958-10-30-panama-comment-balloons-false-target
+    sources:
+      - ref: doc-mufon-1981-05-greenwell-further-notes-canal-zone-radar-case
+        text: 'MUFON UFO Journal no. 159, printed pp. 14-15'
+        strength: verified_ocr_or_transcription
   - when: 9 October 2025
     start: '2025-10-09'
     what: 'A document site summarises the report: T-33 sent, Pan American pilot reported, no identification.'
@@ -220,6 +257,29 @@ conflicts:
       - value: 'IR-3-58: a radar return only; nothing sighted although visibility was excellent'
         refs:
           - doc-bb-1958-03-09-panama-canal-zone-file-5705
+      - value: 'a Pan American pilot at 0400 who described the object as larger than his DC-6, a radar and visual sighting (Greenwell,
+          no. 159, p. 14)'
+        refs:
+          - doc-mufon-1981-05-greenwell-further-notes-canal-zone-radar-case
+  - id: cf-panama58-dates
+    record: bluebook-1958-03-09-panama-canal-zone
+    field: period
+    description: Which days the case report covers, and the times and spacing of the first track.
+    status: open
+    candidates:
+      - value: 9 through 13 March 1958 (the report's own words as quoted by Hall, MUFON UFO Journal no. 154, p. 9)
+        refs:
+          - doc-mufon-1980-12-hall-ufos-and-us-radar
+      - value: 9-11 March 1958, "not March 9-13 as mistakenly stated" by the report's author (Greenwell, no. 159, p. 14)
+        refs:
+          - doc-mufon-1981-05-greenwell-further-notes-canal-zone-radar-case
+      - value: first event 2003R to 0208R, two targets about 100 yd apart; second track 1012R to 1415R (case file as read for this record)
+        refs:
+          - doc-bb-1958-03-09-panama-canal-zone-file-5705
+      - value: first event 1959 to 0210 hours, two objects first detected 3,000 feet apart; second event 1012 to 1412 (Greenwell, no. 159, p. 14)
+        refs:
+          - doc-mufon-1981-05-greenwell-further-notes-canal-zone-radar-case
+    next_step: 'the seven-page report itself, in the Blue Book files or the NARA roll.'
 open_questions:
   - id: oq-panama58-press
     question: Did Canal Zone or wire-service newspapers print anything on 10-14 March 1958? None was found.

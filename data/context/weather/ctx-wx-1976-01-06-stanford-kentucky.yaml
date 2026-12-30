@@ -1,0 +1,41 @@
+id: ctx-wx-1976-01-06-stanford-kentucky
+record_type: context
+layer: weather
+about:
+- rpt-1976-01-06-stanford-ky-three-women
+- rpt-1976-01-06-stanford-ky-nearby-couple
+- rpt-1976-01-06-stanford-ky-teenagers
+site:
+  name: Lexington Blue Grass airport, Kentucky (station well north of Stanford)
+time_window:
+  start: 1976-01-06T22:00-05:00
+  end: 1976-01-07T00:00-05:00
+  timezone: EST (UTC-5)
+fact: 'At 11 p.m. EST: 38 F, wind from the south at 15 mph, visibility 15 miles, overcast with a ceiling of 10,000
+  ft. Similar at 10 p.m.; at midnight visibility 12 miles and ceiling 9,000 ft.'
+values:
+  sky: overcast 8/8
+  ceiling_ft: 10000
+  visibility_mi: 15
+  temp_f: 38
+  wind_dir_deg: 180
+  wind_mph: 15
+method: Hourly station observations from NOAA NCEI global-hourly, times converted from UTC to EST and units to F,
+  mph, miles and feet.
+inputs:
+- NOAA NCEI global-hourly, station 72422093820, 7 January 1976 03:00-07:00 UTC
+data_source:
+- name: NOAA NCEI global-hourly (Integrated Surface Database)
+  identifier: '72422093820'
+  url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=72422093820&startDate=1976-01-07T03:00:00&endDate=1976-01-07T07:00:00&format=csv&dataTypes=WND,CIG,VIS,TMP,GF1
+  license: U.S. government data
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+  note: Read from the returned CSV.
+limitations: The station is at Lexington, not at Stanford.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

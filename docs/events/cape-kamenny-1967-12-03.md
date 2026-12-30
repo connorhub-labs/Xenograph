@@ -10,14 +10,14 @@ People on an IL-18 on a test flight reported a very bright light near Cape Kamen
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 9 | 4 known_unlocated, 3 located, 1 verified, 1 verified_ocr |
+| Documents | 10 | 4 known_unlocated, 3 located, 2 verified_ocr, 1 verified |
 | People | 5 | 3 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 1 | launches 1 |
-| Conflicts | 2 | 2 open |
+| Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 7 |  |
+| Timeline entries | 8 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

@@ -1,0 +1,55 @@
+id: ctx-weather-2001-04-24-waynesville
+record_type: context
+layer: weather
+about:
+  - evt-waynesville-ohio-2001-04-24
+site:
+  name: Waynesville, Ohio
+  lat: 39.53
+  lon: -84.09
+  uncertainty_mi: 5
+  note: Set by hand on the town area.
+time_window:
+  start: 2001-04-24T22:00-04:00
+  end: 2001-04-26T05:00-04:00
+  timezone: EDT (UTC-4)
+fact: 'Automated observations near 22:00 EDT on 24 and 25 April and 05:00 on 26 April 2001 at MGY (nearest, about
+  13 km), ILN, DAY and LUK report clear sky and 10 miles visibility with no present weather. At MGY: 46 F with wind
+  from 330 at 6 kt, 47 F with 050 at 4 kt, and 34 F with 060 at 6 kt.'
+rows:
+  - station: MGY
+    apr24_evening: 46/27, 330/6
+    apr25_evening: 47/33, 050/4
+    apr26_0500: 34/30, 060/6
+    format: temperature/dew point F, wind direction/speed kt
+  - station: ILN
+    apr24_evening: 47/31, 330/6
+    apr25_evening: 43/35, 030/5
+    apr26_0500: 35/29, 080/3
+    format: temperature/dew point F, wind direction/speed kt
+  - station: DAY
+    apr24_evening: 46/28, 330/5
+    apr25_evening: 48/29, 040/6
+    apr26_0500: 37/25, 080/4
+    format: temperature/dew point F, wind direction/speed kt
+  - station: LUK
+    apr24_evening: 53/28, 010/8
+    apr25_evening: 47/39, calm
+    apr26_0500: 37/30, calm
+    format: temperature/dew point F, wind direction/speed kt
+method: METAR observations read from the Iowa Environmental Mesonet ASOS archive.
+inputs:
+  - ASOS stations MGY, ILN, DAY, LUK, 25-26 April 2001 UTC
+data_source:
+  - name: Iowa Environmental Mesonet ASOS archive (NOAA/FAA observations)
+    url: https://mesonet.agron.iastate.edu/request/download.phtml
+    license: public domain (NOAA)
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: An automated clear report means no cloud detected within the ceilometer's range. Winds aloft were not
+  checked.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude, Sonnet 5.6)

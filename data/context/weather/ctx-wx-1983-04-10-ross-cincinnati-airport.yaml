@@ -1,0 +1,40 @@
+id: ctx-wx-1983-04-10-ross-cincinnati-airport
+record_type: context
+layer: weather
+about:
+- rpt-1983-04-10-ross-layhigh-road-driver
+- rpt-1983-04-10-ross-hamilton-new-london-road-driver
+- rpt-1983-04-10-ross-resident-field
+site:
+  name: Cincinnati/Northern Kentucky airport weather station (USW00093814), about 29 km south of Ross
+time_window:
+  start: '1983-04-08'
+  end: '1983-04-11'
+  timezone: local daily observations
+  as_written: 8-11 April 1983
+fact: Daily precipitation at the station was 0.62 in on 8 April, 0.18 in on 9 April, 0.16 in on 10 April (maximum 48 F, minimum
+  40 F) and 0.00 in on 11 April (maximum 47 F, minimum 39 F).
+values:
+  precip_in_04_08: 0.62
+  precip_in_04_09: 0.18
+  precip_in_04_10: 0.16
+  precip_in_04_11: 0.0
+  tmax_f_04_10: 48
+  tmin_f_04_10: 40
+  tmax_f_04_11: 47
+  tmin_f_04_11: 39
+method: NOAA GHCN daily summaries for the station, standard units.
+inputs:
+- https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093814&startDate=1983-04-05&endDate=1983-04-12&format=csv&units=standard
+data_source:
+- name: NOAA NCEI GHCN daily summaries
+  identifier: USW00093814
+  license: public domain (U.S. government work)
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Daily totals at a station some distance from Ross; they give no hour of rainfall.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

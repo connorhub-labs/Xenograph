@@ -49,6 +49,7 @@ members:
     - doc-abqjournal-1949-01-31-p1-green-fireball-front-page
     - doc-houstonpost-1949-01-31-green-fireball-lead
     - doc-kirtland-1949-01-31-osi-1-90-fireball-report
+    - doc-mufon-1994-07-todd-la-paz-roswell-green-fireballs
   people:
     - person:lincoln-lapaz-meteoritics
     - person:doyle-rees
@@ -145,6 +146,22 @@ timeline:
       - rpt-1949-01-30-lapaz-survey-fireball
     sources:
       - ref: doc-lapaz-1949-02-21-fourth-report
+        strength: verified_ocr_or_transcription
+  - when: 11 Feb 1949
+    start: '1949-02-11'
+    what: 'An Office of Special Investigations "Report of Investigation" of this date on the 30 January fireball near Walker AFB
+      is quoted by Robert Todd in the MUFON UFO Journal of July 1994, who says he found it on Project Blue Book microfilm (roll
+      88). As he quotes it, it is a joint report of three agents (one of them Lt. Ryan); says an almost house-to-house search for
+      possible witnesses was made east of Roswell by OSI and Lincoln LaPaz; refers to an aerial and ground search near Lamesa, Texas,
+      with negative results; and says one agent continued the search through southeast New Mexico and west Texas from 1400 hours on
+      2 February to 2400 hours on 5 February 1949 with LaPaz, who kept all the information for his own report. Todd uses it, with
+      LaPaz''s fourth report, to argue that Roswell accounts of LaPaz''s search for witnesses may describe this inquiry; those are
+      his views, and the article gives no sighting of its own.'
+    records:
+      - rpt-1949-01-30-lapaz-survey-fireball
+    sources:
+      - ref: doc-mufon-1994-07-todd-la-paz-roswell-green-fireballs
+        text: 'MUFON UFO Journal no. 315, printed pp. 3-5 (the report is quoted on pp. 3-4)'
         strength: verified_ocr_or_transcription
   - when: 18 Feb 1949
     start: '1949-02-18'
@@ -336,7 +353,31 @@ conflicts:
           - doc-lapaz-1949-02-21-fourth-report
         value: New Mexico and Texas only; nothing read supports Arizona
     next_step: 'the Blue Book case file (T1206 roll 4, file 285).'
+  - id: cf-gf0130-search-dates
+    record: rpt-1949-01-30-lapaz-survey-fireball
+    field: ground search
+    description: When the ground search with LaPaz ran and who was in it.
+    status: open
+    candidates:
+      - refs:
+          - doc-lapaz-1949-02-21-fourth-report
+        value: LaPaz's ground survey begins 1 February with a Fourth Army car, the Roswell OSI group helping; a second ground party under
+          Lt. Ryan searches Lamesa-Amherst and Texas-Clovis, and a low-level flight goes round the earth-point, on 4 February
+      - refs:
+          - doc-mufon-1994-07-todd-la-paz-roswell-green-fireballs
+        value: 'OSI report of 11 February 1949 as quoted by Todd: an agent searches through southeast New Mexico and west Texas
+          with LaPaz from 1400 hours on 2 February to 2400 hours on 5 February; an almost house-to-house search east of Roswell
+          (MUFON UFO Journal no. 315, p. 4)'
+    next_step: 'the OSI report itself on Blue Book roll 88.'
 open_questions:
+  - id: oq-gf0130-osi-11feb
+    question: Is the 11 February 1949 OSI Report of Investigation quoted by Todd the same report as the Kirtland OSI report listed
+      here, or a second one, and what else does it say?
+    records:
+      - rpt-1949-01-30-lapaz-survey-fireball
+    next_sources:
+      - doc-mufon-1994-07-todd-la-paz-roswell-green-fireballs
+      - doc-kirtland-1949-01-31-osi-1-90-fireball-report
   - id: oq-gf0130-bb-file
     question: What does the Blue Book case file (file 285; the record card says "See Case File") hold, why does the listing
       add Arizona, and what is the "Unknown, case 831" label?

@@ -1,0 +1,39 @@
+id: ctx-wx-2000-02-23-wrightsville
+record_type: context
+layer: weather
+about:
+  - evt-wrightsville-georgia-2000-02-23
+  - rpt-2000-02-23-wrightsville-georgia-officer
+site:
+  name: Macon, Georgia, ASOS station (KMCN)
+time_window:
+  start: 2000-02-23T22:53-05:00
+  timezone: EST (UTC-5)
+fact: 'Macon (KMCN) at 22:53 EST on 23 February 2000: clear, visibility 10 miles, wind from 100 degrees at 4 kt, temperature
+  54 F, dew point 48 F, relative humidity 80%, pressure 1028.1 mb.'
+values:
+  kmcn_metar_0353z: KMCN 240353Z 10004KT 10SM CLR 12/09 A3037
+  visibility_mi: 10
+  wind_dir_deg: 100
+  wind_kt: 4
+  temp_f: 54
+  dewpoint_f: 48
+  rh_pct: 80
+  pressure_mb: 1028.1
+method: Hourly observation read from the Iowa Environmental Mesonet ASOS archive.
+inputs:
+  - MCN ASOS observations, 24 February 2000 UTC
+data_source:
+  - name: Iowa Environmental Mesonet ASOS archive (NOAA/FAA observations)
+    identifier: MCN
+    url: https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=MCN&data=all&year1=2000&month1=2&day1=24&hour1=1&year2=2000&month2=2&day2=24&hour2=7&tz=Etc/UTC&format=onlycomma&latlon=yes&missing=M&trace=T
+    license: public domain (NOAA)
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: The station is at Macon, not at Wrightsville. The same archive returned no rows for Dublin (DBN) in the window
+  queried.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

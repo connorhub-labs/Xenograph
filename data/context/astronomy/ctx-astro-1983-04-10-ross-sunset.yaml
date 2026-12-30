@@ -1,0 +1,36 @@
+id: ctx-astro-1983-04-10-ross-sunset
+record_type: context
+layer: astronomy
+about:
+- rpt-1983-04-10-ross-layhigh-road-driver
+- rpt-1983-04-10-ross-hamilton-new-london-road-driver
+- rpt-1983-04-10-ross-resident-field
+site:
+  name: Ross, Ohio
+  lat: 39.313
+  lon: -84.65
+time_window:
+  start: 1983-04-10T19:00-05:00
+  end: 1983-04-10T23:00-05:00
+  timezone: EST (UTC-5)
+fact: On Sunday 10 April 1983 at Ross the Sun set at about 19:10 EST; civil twilight ended at about 19:38 and nautical twilight
+  at about 20:10. U.S. daylight time that year began on 24 April.
+values:
+  sunset_est: '19:10'
+  civil_twilight_end_est: '19:38'
+  nautical_twilight_end_est: '20:10'
+method: NOAA solar position formulas for 39.313 N, 84.650 W.
+inputs:
+- 39.313 N, 84.650 W
+- 10 April 1983, UTC-5
+data_source:
+- name: NOAA solar calculation formulas
+  license: public domain (U.S. government work)
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Level horizon; only the Sun was computed.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

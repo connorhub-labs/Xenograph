@@ -10,14 +10,14 @@ Reports say what was reported. The helicopter identification, the N.I.V.F.O. eva
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 14 | 4 located, 4 known_unlocated, 3 verified_ocr, 3 secondary_only |
+| Documents | 15 | 4 verified_ocr, 4 located, 4 known_unlocated, 3 secondary_only |
 | People | 5 | 3 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 8 | 8 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
