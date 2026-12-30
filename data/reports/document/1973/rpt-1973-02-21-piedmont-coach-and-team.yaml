@@ -21,15 +21,21 @@ source_ref:
 category: aerial
 observed:
   start:
-    as_written: about 8:30 p.m., 21 February
-    value: 1973-02-21T20:30-06:00
-    precision: approx_quarter_hour
-    status: known
+    as_written: about 8:30 p.m.; half an hour before about 10:00 p.m.
+    status: conflicting
     origin: source_text
     ref: doc-apro-1973-03-unsigned-the-piedmont-missouri-mess
-    pages: '1'
-    verification: verified_ocr
-    note: Only APRO gives a clock time.
+    candidates:
+      - value: 1973-02-21T20:30-06:00
+        origin: source_text
+        ref: doc-apro-1973-03-unsigned-the-piedmont-missouri-mess
+        pages: '1'
+        verification: verified_ocr
+      - value: 1973-02-21T21:30-06:00
+        origin: computed
+        ref: doc-clark-1974-fate-brushy-creek-scare
+        verification: verified_ocr
+    note: Clark gives no clock time for this sighting but puts an account of about 10:00 p.m. half an hour later.
   duration:
     as_written: 5 to 10 minutes; about 13 minutes
     status: conflicting

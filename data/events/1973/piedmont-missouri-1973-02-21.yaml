@@ -13,6 +13,7 @@ period:
   end: '1973-07-22'
   note: Reports collected here; the wave was heaviest from late February to April.
 region: Piedmont, Wayne County, Missouri, USA
+write_up: docs/events/piedmont-missouri-1973.md
 category: uap
 case_types:
   - multiple_witness_wave
@@ -154,8 +155,8 @@ members:
     - person:jerome-clark
     - person:george-fawcett
 timeline:
-  - when: 21 February 1973, about 8:30 p.m.
-    start: 1973-02-21T20:30-06:00
+  - when: 21 February 1973, about 8:30 p.m. (APRO); about 9:30 p.m. as Clark's sequence implies
+    start: '1973-02-21'
     what: A coach and five from his team report coloured lights near Brushy Creek.
     records:
       - rpt-1973-02-21-piedmont-coach-and-team
@@ -310,7 +311,7 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: 14-15 April
     start: '1973-04-14'
-    what: The St. Louis UFO Study Group interviews witnesses; on 14 April MUFON radio members report from a Piedmont campground.
+    what: The St. Louis UFO Study Group interviews witnesses.
     sources:
       - ref: doc-mufon-1973-05-andrus-piedmont-personal-evaluation
         strength: verified_ocr_or_transcription
@@ -464,6 +465,20 @@ conflicts:
         value: About 10 minutes
     related_analyses: []
     next_step: The taped interview of 24 March.
+  - id: cf-piedmont-1973-time
+    record: rpt-1973-02-21-piedmont-coach-and-team
+    field: observed.start
+    description: Clock time of the first sighting.
+    status: open
+    candidates:
+      - refs:
+          - doc-apro-1973-03-unsigned-the-piedmont-missouri-mess
+        value: About 8:30 p.m.
+      - refs:
+          - doc-clark-1974-fate-brushy-creek-scare
+        value: About 9:30 p.m., as half an hour before an account of about 10:00 p.m.
+    related_analyses: []
+    next_step: The taped interview of 24 March.
   - id: cf-piedmont-1973-height
     record: rpt-1973-02-21-piedmont-coach-and-team
     field: features.altitude
@@ -608,6 +623,12 @@ open_questions:
     next_sources:
       - doc-mufon-1973-05-andrus-piedmont-personal-evaluation
       - doc-apro-1973-03-unsigned-the-piedmont-missouri-mess
+  - id: oq-piedmont-1973-ellsinore-site
+    question: Is the reported landing site near Ellsinore with a lightning-split tree (Skylook, June 1973) the place of the
+      twisted treetops in Clark's account of 3 April? Neither source says.
+    next_sources:
+      - doc-mufon-1973-06-unsigned-piedmont-rutledge-mullen-digest
+      - doc-clark-1974-fate-brushy-creek-scare
   - id: oq-piedmont-1973-tapes
     question: Do the KPWB recordings and O'Herin's 86 pages of transcripts survive?
     next_sources:
