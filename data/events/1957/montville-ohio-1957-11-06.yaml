@@ -294,6 +294,7 @@ conflicts:
         refs:
           - doc-bluebook-1957-11-montville-sheriff-report-copy
           - doc-news-herald-1957-11-09-colebrook-sighter-tells-tale
+          - doc-fitch-saucer-news-1963-06-montville
       - value: 30 or 50 ft, digit unclear
         refs:
           - doc-news-herald-1957-11-colebrook-grew-spotter
@@ -308,6 +309,12 @@ conflicts:
         refs:
           - doc-painesville-telegraph-1957-11-08-geauga-alive-probers
           - doc-unidentified-1957-11-geauga-thing-geiger
+      - value: the car's electrical system was affected
+        refs:
+          - doc-nicap-ufo-investigator-1958-01-v1n3
+      - value: reports of an effect on the car are wrong
+        refs:
+          - doc-aldrich-nicap-montville-case
       - value: ignition or motor switched off
         refs:
           - doc-news-herald-1957-11-09-colebrook-sighter-tells-tale
@@ -375,7 +382,8 @@ conflicts:
       - value: he privately admitted the claim was untrue
         refs:
           - doc-clark-ufo-encyclopedia-montville-1957
-        note: Friend, March 1962, as given by Clark.
+          - doc-fitch-saucer-news-1963-06-montville
+        note: Friend to Moseley, March 1962, as given by Clark and quoted by Fitch.
     related_analyses:
       - ana-friend-1962-montville-trip-statement
       - ana-fitch-1963-montville-reply
@@ -389,6 +397,9 @@ conflicts:
       - value: a Thursday evening, back Saturday about 11 a.m.
         refs:
           - doc-geauga-record-1957-11-21-washington
+      - value: away several days until Saturday 16 November
+        refs:
+          - doc-plain-dealer-1957-11-22-vormelker-rural-saucers
       - value: 17 November, home two or three days later
         refs:
           - doc-fitch-saucer-news-1963-06-montville
@@ -406,9 +417,111 @@ conflicts:
         refs:
           - doc-bluebook-1957-11-montville-sheriff-report-copy
           - doc-apro-1958-01-unsigned-geiger-counter-reading-montville
+          - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
     related_analyses:
       - ana-menzel-boyd-1963-montville-meteor
     next_step: Look for the sources Menzel and Boyd cite.
+  - id: cf-mv57-reception
+    record: rpt-1957-11-06-montville-plasterer
+    field: 'claim: the witness and the fireball reading'
+    description: Whether the witness accepted Friend's fireball reading in March 1959.
+    status: open
+    candidates:
+      - value: he said he was glad to have what he saw explained
+        refs:
+          - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
+      - value: he let the officers think so and did not change his mind
+        refs:
+          - doc-fitch-saucer-news-1963-06-montville
+          - doc-clark-ufo-encyclopedia-montville-1957
+    related_analyses:
+      - ana-friend-hill-1959-montville-fireball
+      - ana-fitch-1963-montville-reply
+    next_step: Look for the tape recordings listed in the case file and any later statement by the witness.
+  - id: cf-mv57-heading
+    record: rpt-1957-11-06-montville-plasterer
+    field: 'claim: direction of travel'
+    description: Which way the witness was driving.
+    status: open
+    candidates:
+      - value: heading south-southeast
+        refs:
+          - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
+      - value: driving south
+        refs:
+          - doc-news-herald-1957-11-colebrook-grew-spotter
+      - value: driving west of Montville
+        refs:
+          - doc-clark-ufo-encyclopedia-montville-1957
+    next_step: Look for the sheriff's original log.
+  - id: cf-mv57-distance-home
+    record: rpt-1957-11-06-montville-plasterer
+    field: 'claim: distance from home'
+    description: How far from home the witness was.
+    status: open
+    candidates:
+      - value: about two miles north-west of his home
+        refs:
+          - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
+      - value: about three miles from home
+        refs:
+          - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
+      - value: the remaining six miles home
+        refs:
+          - doc-news-herald-1957-11-09-colebrook-sighter-tells-tale
+    next_step: Look for a map or statement from 1957.
+  - id: cf-mv57-report
+    record: rpt-1957-11-06-montville-plasterer
+    field: 'claim: how the sheriff first heard'
+    description: Who first told the sheriff, and how.
+    status: open
+    candidates:
+      - value: the wife telephoned at 11.30 a.m. on 7 November
+        refs:
+          - doc-apro-1958-01-unsigned-geiger-counter-reading-montville
+      - value: the witness came in the morning after
+        refs:
+          - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
+      - value: the witness first reported in person at 8 p.m. on 8 November, after his wife had reported it
+        refs:
+          - doc-news-herald-1957-11-09-colebrook-sighter-tells-tale
+    next_step: Look for the sheriff's office log.
+  - id: cf-mv57-marks
+    record: rpt-1957-11-06-montville-plasterer
+    field: 'claim: marks in the field'
+    description: Number and kind of marks and holes.
+    status: open
+    candidates:
+      - value: six prints
+        refs:
+          - doc-geauga-times-leader-1957-11-14-cd-brass-data
+          - doc-cleveland-press-1957-11-08-geauga-field
+          - doc-fitch-saucer-news-1963-06-montville
+      - value: two holes 3 ft deep, besides the prints
+        refs:
+          - doc-cleveland-press-1957-11-08-geauga-field
+          - doc-clark-ufo-encyclopedia-montville-1957
+      - value: foot-print-like marks and three very deep ones
+        refs:
+          - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
+    next_step: Look for the Case Institute casts and any site sketch.
+  - id: cf-mv57-car-reading
+    record: rpt-1957-11-06-montville-plasterer
+    field: 'claim: reading on the neighbour''s car'
+    description: Reading taken on a neighbour's pock-marked car.
+    status: open
+    candidates:
+      - value: 20 to 64 microroentgens
+        refs:
+          - doc-lake-county-civil-defense-1957-11-09-montville-minutes
+      - value: 35 to 40
+        refs:
+          - doc-cleveland-press-1957-11-08-geauga-field
+          - doc-clark-ufo-encyclopedia-montville-1957
+      - value: 25 to 40 "Roentgens"
+        refs:
+          - doc-unidentified-1957-11-geauga-thing-geiger
+    next_step: Look for the instrument readers' own notes.
   - id: cf-mv57-madison-state
     record: rpt-1957-11-10-madison-kennel
     field: location
@@ -447,6 +560,16 @@ open_questions:
       - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
       - doc-fitch-saucer-news-1963-06-montville
       - doc-clark-ufo-encyclopedia-montville-1957
+  - id: oq-mv57-tapes
+    question: 'Where are the items a file note lists (two dictaphone copies of an interview tape, six 4 by 5 in
+      photos and a roll of negatives)? Sources to try: National Archives, Blue Book audio-visual holdings.'
+    records:
+      - doc-montville-1957-case-compilation
+  - id: oq-mv57-deputies
+    question: 'Did the four deputies reported to have seen a light make any statement? Sources to try: Geauga County
+      sheriff''s records.'
+    records:
+      - doc-painesville-telegraph-1957-11-08-geauga-alive-probers
   - id: oq-mv57-photos
     question: 'Who sent the two snapshots, and where are they? Sources to try: Plain Dealer, December 1957.'
     records:
@@ -470,6 +593,13 @@ claims_ledger:
     refs:
       - rpt-1957-11-06-montville-plasterer
       - doc-apro-1958-01-unsigned-geiger-counter-reading-montville
+  - claim: Others saw a light or object in the area at about the same time.
+    status_as_written: four sheriff's deputies reported by the Painesville Telegraph; the Air Force memo also
+      mentions other witnesses
+    independent_sources: second-hand accounts; no statement by them read
+    refs:
+      - doc-painesville-telegraph-1957-11-08-geauga-alive-probers
+      - doc-bluebook-1957-11-montville-friend-hill-memo-1959-03-25
   - claim: Radiation above normal was recorded at the spot.
     status_as_written: recorded by civil defense on 8 November; units and weight disputed
     independent_sources: civil defense minutes; press
@@ -558,6 +688,7 @@ narrative_drift:
     refs:
       - doc-apro-1958-01-unsigned-radiation-sickness-after-ufo-sighting
       - doc-apro-1958-03-unsigned-recent-uao-radiation-cases
+write_up: docs/events/montville-ohio-1957-11-06.md
 record_meta:
   created: '2026-12-30'
   created_by: xenograph (claude)
