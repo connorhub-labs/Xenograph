@@ -17,7 +17,7 @@ Children in a park in Voronezh said that a glowing red ball came down and tall f
 | Context facts | 0 |  |
 | Conflicts | 11 | 11 open |
 | Open questions | 6 |  |
-| Timeline entries | 24 |  |
+| Timeline entries | 23 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
