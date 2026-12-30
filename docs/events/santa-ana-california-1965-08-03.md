@@ -10,14 +10,14 @@ Reports say what was reported. The Air Force, Condon, NICAP, JPL and later analy
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
-| Documents | 16 | 8 located, 4 known_unlocated, 3 verified_ocr, 1 verified |
+| Documents | 19 | 8 located, 6 verified_ocr, 4 known_unlocated, 1 verified |
 | People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 7 | 7 open |
+| Conflicts | 8 | 8 open |
 | Open questions | 5 |  |
-| Timeline entries | 10 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
