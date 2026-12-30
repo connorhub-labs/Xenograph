@@ -1,0 +1,57 @@
+id: ctx-astro-1984-10-15-keene
+record_type: context
+layer: astronomy
+about:
+  - rpt-1984-10-15-keene-zeller
+  - rpt-1984-10-15-keene-anonymous-caller
+site:
+  name: Keene, New Hampshire
+  lat: 42.93
+  lon: -72.28
+time_window:
+  start: 1984-10-15T19:30-04:00
+  end: 1984-10-15T20:45-04:00
+  timezone: EDT (UTC-4)
+fact: On 15 October 1984 at Keene the Sun set at 18:06 and civil twilight ended at 18:35 EDT. The Moon (waning gibbous)
+  set at 12:41 and rose at 21:25. Jupiter (magnitude -2.1) stood at azimuth 210, altitude 18 degrees at 19:42 and
+  azimuth 222, altitude 11 at 20:42; Mars (magnitude 0.2) stood close by it, at azimuth 208, altitude 17 and azimuth
+  220, altitude 10.5. Venus, Saturn and Mercury were below the horizon.
+values:
+  sunset_local: '18:06'
+  end_civil_twilight_local: '18:35'
+  moonrise_local: '21:25'
+  jupiter:
+    az_alt_1942:
+      - 209.7
+      - 17.8
+    az_alt_2042:
+      - 222.2
+      - 11.4
+    magnitude: -2.1
+  mars:
+    az_alt_1942:
+      - 207.8
+      - 16.6
+    az_alt_2042:
+      - 220.2
+      - 10.5
+    magnitude: 0.2
+method: Sun and Moon times from the U.S. Naval Observatory service; planet positions (refracted) from JPL Horizons.
+inputs:
+  - Site 42.93, -72.28
+  - 15 October 1984, 19:42 and 20:42 EDT
+data_source:
+  - name: U.S. Naval Observatory rise, set and twilight service
+    url: https://aa.usno.navy.mil/api/rstt/oneday?date=1984-10-15&coords=42.93,-72.28&tz=-4
+    retrieved: '2026-12-30'
+  - name: JPL Horizons
+    url: https://ssd.jpl.nasa.gov/api/horizons.api
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Terrain horizon is not taken into account.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
