@@ -10,14 +10,14 @@ An engineer on loan to the Atomic Energy Commission for the 1953 Nevada tests sa
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 39 | 19 verified_ocr, 10 verified, 6 secondary_only, 2 sought, 1 known_unlocated, 1 located |
+| Documents | 41 | 21 verified_ocr, 10 verified, 6 secondary_only, 2 sought, 1 known_unlocated, 1 located |
 | People | 24 | 19 named (public role or publicly tied to the case), 1 groups, 4 pseudonymous individuals |
 | Analyses | 13 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 14 | 14 open |
 | Open questions | 12 |  |
-| Timeline entries | 49 |  |
+| Timeline entries | 50 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

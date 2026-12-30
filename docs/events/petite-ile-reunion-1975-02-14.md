@@ -50,14 +50,14 @@ Six open questions: whether GEIPAN or the gendarmerie holds a file (`oq-petite-i
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 8 | 4 verified_ocr, 2 secondary_only, 2 known_unlocated |
+| Documents | 9 | 5 verified_ocr, 2 secondary_only, 2 known_unlocated |
 | People | 5 | 3 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 7 | 7 open |
+| Conflicts | 9 | 9 open |
 | Open questions | 6 |  |
-| Timeline entries | 20 |  |
+| Timeline entries | 21 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

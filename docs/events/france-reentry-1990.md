@@ -8,14 +8,14 @@ At about 19:00 French time on 5 November 1990 many people across France and neig
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 19 | 17 verified_ocr, 2 verified |
+| Documents | 20 | 18 verified_ocr, 2 verified |
 | People | 11 | 9 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 7 | 7 open |
+| Conflicts | 9 | 9 open |
 | Open questions | 4 |  |
-| Timeline entries | 11 |  |
+| Timeline entries | 12 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
