@@ -57,9 +57,9 @@ No other person is reported to have seen the object, and no account mentions a r
 
 ## 5. The missing time
 
-Jasek's narrative puts the gap at 2 hours; a sister's comment, printed in the same publications, puts it at about 2 1/2 (`cf-hunker-missing-time`). From the accounts' own figures, an expected arrival of 1:15 to 1:30 and an actual one of about 3:30 differ by 2 hours to 2 1/4 hours (computed).
+Jasek's narrative puts the gap at 2 hours; a sister's comment, printed in the same publications, puts it at about 2 1/2 (`cf-hunker-missing-time`).
 
-The watch reading raises a further point (`oq-hunker-watch`). At 1:50 the sisters were still about 30 minutes from home, already later than their latest expected arrival. Leaving Dempster Corner at 11:55 and allowing about 50 minutes to the first viewing point would put them there near 12:45 (computed). On those figures about an hour is unaccounted for before the object was first seen. It is not said when the watch stopped, and both the 11:55 time and the 1:50 reading are recollections set down years later.
+The accounts do not say when the watch stopped (`oq-hunker-watch`). The 11:55 time and the 1:50 reading are both given as the sisters recalled them.
 
 Nothing else physical is reported: no sound from the object, and no effect on the car or the ground.
 
@@ -69,21 +69,11 @@ Nothing else physical is reported: no sound from the object, and no effect on th
 
 Jasek plotted Haystack Mountain and the valley behind it from topographic maps and laid that profile over a photograph taken from near the last viewing point. He found room behind the mountain to hide the object, and put its length above half a kilometre (article p. 9; web page 11); a figure caption says at least 0.6 km (article p. 10). He also gives weight to the matching drawings (`ana-jasek-2002-hunker-road-size-terrain`).
 
-The estimate assumes the object was beyond the mountain. No angle was measured and no error range given. The reconstructions were built with the sisters' guidance and show what they remembered; they are not photographs of anything seen. Neither publication discusses other explanations.
-
-### A comparison to test: the low Moon
-
-No published alternative was found. For this record the sky was computed (`ctx-astro-1996-07-27-hunker-road-moon-sun`, `ana-xenograph-2026-hunker-road-sky-positions`).
-
-In favour of looking at it: a nearly full Moon stood low in the south to south-west at 1:50, roughly the direction of the sight lines on Jasek's route map, and was sinking and moving west. Read roughly from his elevation profile, the top of Haystack is about level with the first viewing point and about 3 degrees above the horizon from near home, so a low Moon could have passed behind it as the car descended.
-
-Against: the sisters described a long tilted body with rows of windows and a dozen small lights, drawn far larger than the Moon's half-degree disc, and seeming to hang over their claim. No account mentions seeing the Moon separately, although Jasek says the sky was clear; had the Moon been in view, one might expect it to be noticed beside the object.
-
-The night, the observing point, the hill horizon and the map bearings are all approximate. This is a question for a field check, not an identification.
+The publications give no measured angle and no error range, and they do not discuss other explanations. The reconstructions were built with the sisters' guidance. No other published assessment was found.
 
 ## 7. Later retellings
 
-A 2019 web page on Yukon cases (`doc-ufoinsight-2019-04-lowth-yukon-encounters`) dates the sighting to early July, puts Haystack Mountain almost 10 miles away (12 km is about 7.5 miles), and raises abduction and a base inside the mountain as questions. It gives no source of its own for this case. Neither investigator publication says anything about a base, and neither states that the sisters were taken anywhere.
+A 2019 web page on Yukon cases (`doc-ufoinsight-2019-04-lowth-yukon-encounters`) dates the sighting to early July, puts Haystack Mountain almost 10 miles away (Jasek gives 12 km), and raises abduction and a base inside the mountain as questions. It gives no source of its own for this case. Neither investigator publication says anything about a base, and neither states that the sisters were taken anywhere.
 
 ## 8. What changed between first report and retelling
 
@@ -103,8 +93,7 @@ The Star report appeared some months before the magazine article, but the interv
 
 - Which night it was, and whether anyone at the holiday weekend or the placer camps saw anything (`oq-hunker-night`).
 - When the watch stopped, and whether the 11:55 recollection is right (`oq-hunker-watch`).
-- Whether the object moved, or only seemed to as the car did (`oq-hunker-motion`).
-- A field check of the sight lines against the Moon's position (`oq-hunker-moon`).
+- Whether the object moved (`oq-hunker-motion`).
 - Whether the next-day drawings or notes of the cook's interview survive (`oq-hunker-notes`).
 - Whether anything was told to officials or printed in 1996 (`oq-hunker-official`). Searches found nothing, but Yukon newspapers of 1996 were not read page by page.
 - Whether a 2002 UFO*BC Quarterly item cited in a bibliography, with the same page range as the magazine article, is an earlier printing (`oq-hunker-quarterly`).
