@@ -40,7 +40,7 @@ The video recorder was off. The pilot said he could not raise the infrared viewe
 
 ## 5. The radio tape
 
-Kelly says that an unknown person or agency sent a recording of the pilot's radio talk to the radio station KFYI, and that the other party on it was not identified. The station played an edited clip on a morning newscast a couple of days after the event (p. 14). Sylvester gives a different origin: an unnamed person on the ground recorded it from a scanner while the pilot talked with another aircraft, the sound was poor but understandable, and the recording started the whole enquiry (p. 15). The NUFORC report describes a talk between a police helicopter and another helicopter's crew (`cf-phoenix-helicopter-tape`).
+Kelly says that an unknown person or agency sent a recording of the pilot's radio talk to the radio station KFYI, and that the other party on it was not identified. The station played an edited clip on a morning newscast a couple of days after the event (p. 14). Sylvester gives a different origin: an unnamed person on the ground recorded it from a scanner while the pilot talked with someone else in the air, the sound was poor but understandable, and the recording started the whole enquiry (p. 15). The NUFORC report describes a talk between a police helicopter and another helicopter's crew (`cf-phoenix-helicopter-tape`).
 
 KFYI told Kelly the tape had been given to Sergeant Jeff Halstead, the Phoenix police public information officer, who gave Kelly a copy. In the printed transcript the pilot says the light came over North Mountain and passed down the right side at about 3,000 ft, with the altitude extremely hard to judge. He says he turned up into it, thinking it was a plane or something else without lights (one word is marked unreadable), and that it circled them and went up, down, east and west. A second voice calls this weird. The pilot adds that he has seen St. Elmo's Fire many times and that this was not it. The transcript gives no clock times and does not state the frequency. The recording was not located, and the transcript is known only as Kelly prints it.
 
@@ -56,7 +56,7 @@ Sylvester lists Kelly's follow-up with the FAA, Sky Harbor Approach Control, NOR
 
 Kelly (`ana-kelly-2000-phoenix-helicopter`) rules out a meteor, bolide or other natural phenomenon on the ground that none could move with such skill and precision. He considers whether the officers made the story up and calls that "highly unlikely", given the risk to their reputations and careers. He reasons that an object moving so energetically should have been seen on radar "unless some type of stealth technology was utilized", and expects that the matter will most likely remain unknown. He proposes no identification.
 
-The pilot's own statement, printed by Kelly, is that he was confident the object was not another aircraft, judging from its heading, altitude changes and manoeuvres (p. 15).
+The pilot's own statement, printed by Kelly, is that he was confident the object was not another plane or helicopter, judging from its heading, altitude changes and manoeuvres (p. 15).
 
 Sylvester (`ana-mufon-sylvester-2000-phoenix-helicopter`) lists four points of agreement: a bright green point of light without apparent structure that approached from the south, above them; no answer on 118.4; very fast and erratic movement; and apparent reaction to the helicopter. He lists three differences:
 
