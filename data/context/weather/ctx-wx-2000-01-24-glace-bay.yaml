@@ -1,0 +1,45 @@
+id: ctx-wx-2000-01-24-glace-bay
+record_type: context
+layer: weather
+about:
+  - rpt-2000-01-24-glace-bay-paperboy
+site:
+  name: Sydney A weather station (climate ID 8205700)
+  lat: 46.17
+  lon: -60.05
+  note: About 8 km from the centre of Glace Bay, computed from the two coordinates.
+time_window:
+  start: 2000-01-24T06:00-04:00
+  end: 2000-01-24T07:00-04:00
+  timezone: AST (UTC-4)
+fact: 'Sydney A, 24 January 2000: at 06:00 local standard time -14.4 C, wind from 260 degrees at 4 km/h, visibility 24.1 km,
+  mostly cloudy, wind chill -17; at 07:00 -13.9 C, calm, cloudy.'
+values:
+  obs_0600:
+    temp_c: -14.4
+    wind_deg: 260
+    wind_kmh: 4
+    vis_km: 24.1
+    weather: Mostly Cloudy
+    wind_chill: -17
+  obs_0700:
+    temp_c: -13.9
+    wind_kmh: 0
+    weather: Cloudy
+method: Hourly values read from the official bulk CSV for the station.
+inputs:
+  - Environment and Climate Change Canada hourly data, station ID 6486, January 2000
+data_source:
+  - name: Environment and Climate Change Canada, historical hourly climate data
+    identifier: '8205700'
+    url: https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=6486&Year=2000&Month=1&Day=24&timeframe=1&submit=Download+Data
+    license: Environment and Climate Change Canada open data
+    retrieved: '2026-12-30'
+generated_by:
+  script: manual reading of the CSV
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Station readings, not taken at the cemetery.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

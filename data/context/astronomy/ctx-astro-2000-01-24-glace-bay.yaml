@@ -1,0 +1,37 @@
+id: ctx-astro-2000-01-24-glace-bay
+record_type: context
+layer: astronomy
+about:
+  - rpt-2000-01-24-glace-bay-paperboy
+site:
+  name: Glace Bay, Nova Scotia
+  lat: 46.197
+  lon: -59.957
+time_window:
+  start: 2000-01-24T06:00-04:00
+  end: 2000-01-24T07:35-04:00
+  timezone: AST (UTC-4)
+fact: At Glace Bay on 24 January 2000 civil twilight began at 06:59 and the Sun rose at 07:32 Atlantic Standard Time. The
+  Moon, waning gibbous and about 84 per cent lit, was above the horizon at 06:15 and set at 09:45.
+values:
+  civil_twilight_begin_ast: 06:59
+  sunrise_ast: 07:32
+  moonset_ast: 09:45
+  moon_illuminated_fraction: 0.84
+method: US Naval Observatory one-day rise, set and twilight service.
+inputs:
+  - Date 2000-01-24, 46.197 N 59.957 W, UTC-4
+data_source:
+  - name: US Naval Observatory Astronomical Applications API
+    identifier: rstt/oneday 2000-01-24
+    url: https://aa.usno.navy.mil/api/rstt/oneday?date=2000-01-24&coords=46.197,-59.957&tz=-4
+    license: public domain (U.S. government)
+    retrieved: '2026-12-30'
+generated_by:
+  script: USNO web service
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: No Moon altitude or azimuth and no planet positions were computed.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
