@@ -24,7 +24,6 @@ members:
     - doc-spookyvalley-2026-gulf-of-aden-july-2024
   analyses:
     - ana-uapanalysis-2026-gulf-of-aden-2024-07-14
-    - ana-xenograph-2026-gulf-of-aden-2024-07-14-file-check
 record_meta:
   created: '2026-12-06'
   created_by: xenograph (claude)
@@ -82,19 +81,6 @@ timeline:
       - ref: doc-pursue-dow-uap-d075
         strength: located
 conflicts:
-  - id: cf-aden0714-count
-    record: rpt-2024-07-14-gulf-of-aden-mission-report
-    field: features.object_count
-    description: How many UAP were sighted.
-    status: open
-    candidates:
-      - value: 'One ("OBSERVED 1X UAP"; catalog: "one UAP")'
-        refs:
-          - doc-pursue-dow-uap-d075
-      - value: Blank (the form field "Number of UAP Sighted")
-        refs:
-          - doc-pursue-dow-uap-d075
-    next_step: The page images would show whether the field is blank or only blanked by redaction.
   - id: cf-aden0714-place
     record: rpt-2024-07-14-gulf-of-aden-mission-report
     field: location
@@ -114,17 +100,17 @@ open_questions:
     records:
       - rpt-2024-07-14-gulf-of-aden-mission-report
   - id: oq-aden0714-speed
-    question: Faster than what? The aircraft type and the compared speed are redacted.
+    question: What speed does the form compare the UAP with? The aircraft type and the compared speed are redacted.
     records:
-      - ana-xenograph-2026-gulf-of-aden-2024-07-14-file-check
+      - rpt-2024-07-14-gulf-of-aden-mission-report
   - id: oq-aden0714-aaro
     question: Does AARO's listing named MissionReport_MR-75 map to this form, and has AARO published an assessment? None
       was found.
     records:
       - rpt-2024-07-14-gulf-of-aden-mission-report
   - id: oq-aden0714-date
-    question: One mirror snippet seen only in search results gives 22 July; the form, catalog and other mirrors give 14
-      July. Is the snippet a slip?
+    question: Where does the date 22 July in one mirror snippet (seen only in search results) come from? The form, catalog
+      and other mirrors give 14 July.
     records:
       - rpt-2024-07-14-gulf-of-aden-mission-report
   - id: oq-aden0714-video
