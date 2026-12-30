@@ -1,0 +1,37 @@
+id: ctx-wx-1985-05-01-lincolnton
+record_type: context
+layer: weather
+about:
+  - rpt-1985-05-01-lincolnton-bedroom-window
+  - rpt-1985-05-01-lincolnton-field
+  - rpt-1985-05-01-lincolnton-heard-indoors
+site:
+  name: Charlotte Douglas (CLT) and Hickory (HKY) airport weather stations
+time_window:
+  start: 1985-05-01T23:00-04:00
+  end: 1985-05-02T00:00-04:00
+  timezone: EDT (UTC-4)
+fact: 'Airport observations near midnight. Charlotte at 23:00: 65 F, wind 190 degrees at 3 kt, visibility 20 miles,
+  broken cloud at 10,000 ft and 25,000 ft; at 00:00: 65 F, calm. Hickory at 23:00: 69 F, calm, visibility 7 miles,
+  broken cloud at 10,000 ft, overcast at 25,000 ft; at 00:00: 68 F. No present-weather codes are given.'
+values:
+  clt_temp_f:
+    - 65
+    - 65
+  hky_temp_f:
+    - 69
+    - 68
+method: Hourly observations read from the Iowa Environmental Mesonet ASOS archive and converted from UTC.
+inputs:
+  - Stations CLT and HKY, 2 May 1985 03:00 and 04:00 UTC
+data_source:
+  - name: Iowa Environmental Mesonet, ASOS archive
+    identifier: CLT, HKY
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Neither station is at Lincolnton; conditions aloft were not obtained.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
