@@ -66,6 +66,7 @@ members:
     - doc-cun-aviano-moon-cloud-web-lead
     - doc-aeronautica-1977-07-01-nco-report-aviano
     - doc-mufon-1996-02-ufo-journal-rolwes-aviano
+    - doc-mufon-1998-11-rowles-update-on-aviano
     - doc-good-1987-above-top-secret-aviano
     - doc-randles-1987-ufo-conspiracy-aviano
     - doc-press-1977-07-aviano-italian-newspapers
@@ -178,14 +179,41 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: Feb 1996
     start: 1996-02
-    what: Jerry Rolwes publishes in the MUFON UFO Journal his interview with a security policeman; CISU posts an Italian translation
-      on 28 May 1996.
+    what: 'Jerry Rolwes publishes in the MUFON UFO Journal (no. 334, lead article) his taped interview with a security policeman
+      (an alias is used); CISU posts an Italian translation on 28 May 1996. Rolwes, a retired Air Force lieutenant colonel who
+      was a deputy commander at Aviano from June 1991, writes that the controller, then an E-5 in the Security Control Center
+      a few yards from the Victor Alert facility, was told by the tower that all its alarms had gone off together and that the
+      facility lost power, with the back-up generators taking over and minor fluctuations for 15 to 20 minutes. The interviewee
+      says he saw a very bright circular light for about five minutes over a field some 200 metres beyond the fence, from about
+      500 metres away, a buzz like bees and static on the skin of his arms, a size of about 35 metres (75 to 100 feet), and a
+      departure with the buzz rising in pitch. He says a joint USAF and Carabinieri patrol arrived after it had gone, and that
+      no investigators or security oaths followed. Rolwes adds that he had the wing history office search classified and
+      unclassified records for 1 July 1977 and that it found no reference, and that at least 18 people at Victor Alert saw
+      the object.'
     records:
       - rpt-1977-07-01-aviano-security-controller
       - ana-rolwes-1996-aviano-sky-and-patrol
     sources:
       - ref: doc-cisu-1996-leone-aviano-77-ufo-sulla-base-nato
         strength: verified_primary
+      - ref: doc-mufon-1996-02-ufo-journal-rolwes-aviano
+        text: 'MUFON UFO Journal no. 334, printed pp. 3-6 (the English original, read in the issue)'
+        strength: verified_ocr_or_transcription
+  - when: Apr 1996 and Nov 1998
+    start: 1996-04
+    what: 'In a letter to the MUFON UFO Journal of April 1996 (not read here) John S. Derr, identified as Chief of the Global
+      Seismograph Network of the U.S. Department of the Interior, says the 18 witnesses probably saw an earthquake light, as
+      Rolwes reports it in November 1998. In a MUFON Forum letter (no. 367, p. 19) Rolwes, now writing as MUFON''s Washington State
+      director and giving his name as Rowles, says the interviewee was about to retire and agreed to be named (the archive
+      keeps the alias), that three later interviews all gave a constant circular structure within the light that did not
+      change when the colour changed before lift-off, and that he prefers the witness''s interpretation to Derr''s while thanking
+      Derr.'
+    records:
+      - rpt-1977-07-01-aviano-security-controller
+    sources:
+      - ref: doc-mufon-1998-11-rowles-update-on-aviano
+        text: 'MUFON UFO Journal no. 367, printed p. 19'
+        strength: verified_ocr_or_transcription
   - when: 28 Jun 2005
     start: '2005-06-28'
     what: A web compilation is updated with the email of a retired USAF photographer who says the night was clear.
@@ -218,10 +246,30 @@ conflicts:
       - refs:
           - doc-patrickgross-2005-aviano77
         value: a spinning top about 45 m across (summary); a few feet up near the fence (email)
+      - refs:
+          - doc-mufon-1996-02-ufo-journal-rolwes-aviano
+        value: 'English original: about 30 feet up, "maybe a little lower"; about 200 m beyond the fence, seen from about 500 m;
+          about 35 m, "maybe 75 to 100 feet" across (MUFON UFO Journal no. 334, pp. 3-6)'
     related_analyses:
       - ana-chiumiento-1984-aviano-surveillance-hypothesis
       - ana-rolwes-1996-aviano-sky-and-patrol
     next_step: 'find the NCO report.'
+  - id: cf-aviano77-colour
+    record: rpt-1977-07-01-aviano-base-personnel
+    field: features.colour
+    description: The colours the light is said to have shown.
+    status: open
+    candidates:
+      - refs:
+          - doc-fsr-1984-12-chiumiento-ufo-alert-at-a-nato-base-in-italy
+        value: white, then green, then red (NCO digest)
+      - refs:
+          - doc-mufon-1996-02-ufo-journal-rolwes-aviano
+          - doc-cisu-1996-leone-aviano-77-ufo-sulla-base-nato
+        value: yellow, then orange, then red, with no green noticed; he says the book's account differs (security policeman, 1996 interview; MUFON UFO Journal no. 334, p. 4)
+    related_analyses:
+      - ana-rolwes-1996-aviano-sky-and-patrol
+    next_step: 'further primary accounts.'
   - id: cf-aviano77-power-radar
     record: rpt-1977-07-01-aviano-base-personnel
     field: sensors / base power
@@ -308,6 +356,11 @@ conflicts:
       - refs:
           - doc-cisu-1996-leone-aviano-77-ufo-sulla-base-nato
         value: clear and warm; Moon nearly full, about 14.5 degrees up in the south-west at 3 a.m.
+      - refs:
+          - doc-mufon-1996-02-ufo-journal-rolwes-aviano
+        value: 'interviewee: very clear and warm, "a full or quarter moon" still fairly high; the writer''s conclusion: almost
+          a full Moon setting in the south-west about 14.5 degrees up at about 3 a.m., from a planetarium program (MUFON UFO
+          Journal no. 334, pp. 4 and 6)'
       - refs:
           - doc-patrickgross-2005-aviano77
         value: a very clear night, no cloud (email)
