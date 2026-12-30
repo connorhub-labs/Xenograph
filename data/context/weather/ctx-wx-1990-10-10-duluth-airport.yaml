@@ -1,0 +1,63 @@
+id: ctx-wx-1990-10-10-duluth-airport
+record_type: context
+layer: weather
+about:
+  - rpt-1990-10-10-hoyt-lakes-lights
+  - rpt-1990-10-10-duluth-radar
+site:
+  name: Duluth International Airport (station 72745014913)
+  lat: 46.84
+  lon: -92.19
+  note: About 47 miles (76 km) south of Hoyt Lakes (computed); not the sighting site.
+time_window:
+  start: 1990-10-10T21:00-05:00
+  end: 1990-10-11T00:00-05:00
+  timezone: CDT (UTC-5)
+fact: 'Hourly observations at Duluth airport from 21:00 to 00:00 CDT: air temperature fell from +1.1 C to -2.8 C; dew
+  point -3.3 to -3.9 C; calm except a 2.1 m/s wind from 260 degrees at 23:00; visibility 24 km; sky cover coded as no
+  cloud at 21:00, 23:00 and 00:00 and one eighth or less at 22:00; sea-level pressure 1014.3 to 1012.8 hPa.'
+rows:
+  - time_cdt: '21:00'
+    temp_c: 1.1
+    dew_c: -3.3
+    wind: calm
+    visibility_km: 24
+    cloud_code: '00'
+    slp_hpa: 1014.3
+  - time_cdt: '22:00'
+    temp_c: -1.7
+    dew_c: -3.9
+    wind: calm
+    visibility_km: 24
+    cloud_code: '01'
+    slp_hpa: 1013.9
+  - time_cdt: '23:00'
+    temp_c: -2.8
+    dew_c: -3.9
+    wind: 260 deg 2.1 m/s
+    visibility_km: 24
+    cloud_code: '00'
+    slp_hpa: 1013.6
+  - time_cdt: 00:00
+    temp_c: -2.8
+    dew_c: -3.9
+    wind: calm
+    visibility_km: 24
+    cloud_code: '00'
+    slp_hpa: 1012.8
+method: Hourly records read from the NOAA NCEI global-hourly data service, 11 October 1990 02:00-05:00 UTC.
+inputs:
+  - NCEI global-hourly, station 72745014913, 1990-10-11T02:00 to 05:00 UTC
+data_source:
+  - name: NOAA NCEI global-hourly
+    url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=72745014913&startDate=1990-10-11T02:00:00&endDate=1990-10-11T05:00:00&dataTypes=WND,CIG,VIS,TMP,DEW,SLP,GF1,MW1&format=json
+    license: public domain (NOAA)
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Surface observations at one station; no upper-air profile or radar propagation assessment is included.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

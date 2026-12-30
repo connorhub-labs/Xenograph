@@ -1,0 +1,65 @@
+id: ctx-astro-1990-10-10-hoyt-lakes
+record_type: context
+layer: astronomy
+about:
+  - rpt-1990-10-10-hoyt-lakes-lights
+  - rpt-1990-10-10-hoyt-lakes-pilot-lights
+site:
+  name: Hoyt Lakes, Minnesota
+  lat: 47.52
+  lon: -92.14
+  note: Hand-set town point.
+time_window:
+  start: 1990-10-10T21:00-05:00
+  end: 1990-10-11T00:00-05:00
+  timezone: CDT (UTC-5)
+fact: 'Mars (magnitude -1.0) was rising in the east-north-east: 0 degrees up at azimuth 57 at 21:00, 9 at 68 at 22:00,
+  19 at 78 at 23:00 and 29 at 89 at 00:00. Saturn (magnitude 0.5) was in the south-west: 16 degrees up at azimuth 206
+  at 21:00, 11 at 219 at 22:00, 4 at 231 at 23:00 and set before 00:00. The Moon, about half lit, was below the horizon
+  until after 23:00 and 5 degrees up at azimuth 61 at 00:00.'
+rows:
+  - time_cdt: '21:00'
+    mars_az: 57
+    mars_alt: 0
+    saturn_az: 206
+    saturn_alt: 16
+    moon_az: 27
+    moon_alt: -15
+  - time_cdt: '22:00'
+    mars_az: 68
+    mars_alt: 9
+    saturn_az: 219
+    saturn_alt: 11
+    moon_az: 39
+    moon_alt: -10
+  - time_cdt: '23:00'
+    mars_az: 78
+    mars_alt: 19
+    saturn_az: 231
+    saturn_alt: 4
+    moon_az: 51
+    moon_alt: -3
+  - time_cdt: 00:00
+    mars_az: 89
+    mars_alt: 29
+    saturn_az: 242
+    saturn_alt: -5
+    moon_az: 61
+    moon_alt: 5
+method: JPL Horizons observer tables, apparent azimuth and elevation, rounded to whole degrees.
+inputs:
+  - Site 47.52 N, 92.14 W, 0.44 km (hand-set)
+  - JPL Horizons, targets 499, 699, 301, 1990-10-11 02:00-05:00 UTC
+data_source:
+  - name: JPL Horizons
+    url: https://ssd.jpl.nasa.gov/api/horizons.api
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: The source gives only a direction from the town (southeast) for the lights and none for the pilot's view;
+  stars are not listed.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
