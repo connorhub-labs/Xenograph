@@ -1,0 +1,51 @@
+id: ctx-wx-1963-12-12-agua-prieta
+record_type: context
+layer: weather
+about:
+  - rpt-1963-12-12-agua-prieta-foam-balls
+site:
+  name: Douglas Bisbee airport, Douglas Smelter, Agua Prieta and Fort Huachuca stations
+  note: Fort Huachuca lies some distance west-north-west of Douglas.
+time_window:
+  start: '1963-12-11'
+  end: '1963-12-13'
+  timezone: MST (UTC-7)
+fact: 'Daily values for 12 December 1963: Douglas Bisbee airport 2.0 mm precipitation, 2.8 to 10.0 C, snowfall 0.0;
+  Douglas Smelter 2.8 mm, 2.2 to 11.1 C, snowfall 0.0; Agua Prieta 0.0 mm, 0.0 to 10.6 C. Both US stations also
+  give snowfall 0.0 for 11 and 13 December. Hourly at Fort Huachuca on 12 December: 10:00 MST calm, 5.0 C; 11:00
+  wind from 020 at 3.1 m/s; 12:00 from 360 at 2.1 m/s; 13:00 from 020 at 2.6 m/s; 14:00 calm; 15:00 from 090 at
+  1.0 m/s.'
+values:
+  douglas_airport_precip_mm: 2.0
+  douglas_airport_tmax_c: 10.0
+  douglas_airport_tmin_c: 2.8
+  douglas_airport_snowfall_mm: 0.0
+  douglas_smelter_precip_mm: 2.8
+  douglas_smelter_tmax_c: 11.1
+  douglas_smelter_tmin_c: 2.2
+  douglas_smelter_snowfall_mm: 0.0
+  agua_prieta_precip_mm: 0.0
+  agua_prieta_tmax_c: 10.6
+  agua_prieta_tmin_c: 0.0
+method: NOAA NCEI daily summaries and global hourly observations read through the NCEI data service; UTC converted
+  to MST.
+inputs:
+  - GHCN daily USW00093026 (Douglas Bisbee airport)
+  - GHCN daily USC00022669 (Douglas Smelter)
+  - GHCN daily MXN00026001 (Agua Prieta)
+  - Global hourly 72273003124 (Fort Huachuca)
+data_source:
+  - name: NOAA NCEI data service
+    url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093026,USC00022669,MXN00026001&startDate=1963-12-11&endDate=1963-12-13&format=json&units=metric
+    license: public domain (NOAA)
+    retrieved: '2026-12-30'
+    ref: doc-noaa-ncei-1963-12-douglas-agua-prieta-weather
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Daily totals are for each station's observation day, not the hours of the accounts. The hourly station
+  is not at Douglas.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
