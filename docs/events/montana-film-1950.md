@@ -19,13 +19,13 @@ Other readings:
 - **Baker of Douglas (1956):** no clear-cut answer; the airplane explanation strained.
 - **Hartmann (Condon Report, 1968):** the airplane explanation tenable, but the objects best regarded as unidentified.
 
-The date is open. It is 15 August in the 1950 report, 5 August in a December 1950 message, and "the 5th or 15th" in Mariana's own 1953 statement. Craig found the team was playing in Idaho on 15 August. If 15 August is wrong, the F-94 landings lose their relevance.
+The date is open. It is 15 August in the 1950 report, 5 August in a December 1950 message, and "the 5th or 15th" in Mariana's own 1953 statement. Craig found the team was playing in Idaho on 15 August. If 15 August is wrong, he wrote, the F-94 landings lose their bearing.
 
 Mariana said from 1952 on that the Air Force cut the best frames. The file denies it, and every count of the film's length differs. The event exercises:
 
-- **a contemporary record against later memory:** the October 1950 report and Mariana's January 1953 statement differ on duration, speed, hovering and the first sighting (`ana-xenograph-2026-montana-sources`, drift table below);
+- **a contemporary record against later memory:** the October 1950 report and Mariana's January 1953 statement differ on duration, speed, hovering and the first sighting (drift table below);
 - **an official verdict that moved:** "too dark", then sun reflection, then "Unknown", then the F-94s again, all from the same Air Force file;
-- **a date that decides an explanation:** the F-94 and anti-balloon arguments both need 15 August (`cf-mtfilm-date`);
+- **a disputed date:** 15 August, 5 August, or either; Craig wrote that the F-94 landings and the wind direction bear on the case only if it was 15 August (`cf-mtfilm-date`);
 - **a disputed artifact:** frames said to be missing, with five different footage counts (`cf-mtfilm-frames`, `cf-mtfilm-length`).
 
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/1950/montana-film-1950.yaml`, `evt-montana-film-1950`). Where the two disagree, the records win. The event was a stub created from the 2026 PURSUE release (`doc-pursue-dow-uap-d098`) and referenced by the Robertson panel (`evt-robertson-panel-1953-01`), the 1968 House symposium (`evt-house-ufo-symposium-1968-07-29`) and the Condon Report release (`evt-condon-report-release-1969-01`). It keeps its ID and those references. No duplicate stub was found.
@@ -150,7 +150,6 @@ The analyses are listed in date order. They are not ranked.
 | `ana-gross-2001-montana-dossier` | Gross, 2001 | 5 August; four analyses against planes | Klass (disagrees), Craig (partly agrees) |
 | `ana-mitchell-2023-secretary-pressure-report` | Mitchell, 2023 | 2008 report that the secretary was pressed to back him | |
 | `ana-hallsell-2026-looks-like-jets` | Hallsell (Malmstrom), 2026 | looks like jets to a modern viewer | |
-| `ana-xenograph-2026-montana-sources` | Xenograph, Dec 2026 | what the record can and cannot settle | |
 
 ## 6. Conflicts
 
@@ -181,7 +180,6 @@ All are open.
 - `cf-mtfilm-lens`: F 1.9 wide-angle telephoto / 3 in. Wollensak Raptar f/4.
 - `cf-mtfilm-panel-day`: Wednesday 14 January (Durant) / Friday (Ruppelt).
 - `cf-mtfilm-sound`: none or whoosh / perhaps a whistle / a swoosh.
-- `cf-mtfilm-residence`: Mariana moved to Portland soon after November 1952 (Leming) / interviewed at Great Falls in January 1953, phoned in 1955.
 
 ## 7. Source register
 
@@ -257,7 +255,7 @@ The full dated timeline (47 entries, with sources and strengths) is in the event
 | Claim | Status as written |
 |---|---|
 | Two F-94s landed at 11:30 and 11:33 MST on 15 Aug 1950 | in the 1950 OSI report from base records |
-| The objects were sun reflections from the F-94s | Air Force position 1950-59; contested; undercut if the date was not 15 August |
+| The objects were sun reflections from the F-94s | Air Force position 1950-59; contested; Craig wrote that the landings lose their bearing if the date was not 15 August |
 | The Air Force removed frames | Mariana from 1952; denied in the file; counts disagree |
 | The objects hovered 2-3 minutes over the tower | Mariana, 1953 only; the film shows steady motion |
 | Mariana was offered a job and money to drop it | second-hand, unnamed source (1986) |
