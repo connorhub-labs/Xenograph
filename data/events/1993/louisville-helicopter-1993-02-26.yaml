@@ -79,14 +79,6 @@ members:
   context:
     - ctx-wx-1993-02-26-louisville
 timeline:
-  - when: Fall
-    start: '1993'
-    what: Nickell gives the balloon as the explanation in Skeptical Inquirer.
-    records:
-      - ana-nickell-1993-louisville-balloon
-    sources:
-      - ref: doc-nickell-1993-si-ufo-dogfight-ballooning-tale
-        strength: verified_primary
   - when: 25-26 Feb
     start: '1993-02-25'
     what: Snow falls; station data give 7.9 in dated 25 Feb, 0.2 in on 26 Feb and 8 in lying on 26 Feb.
@@ -192,6 +184,14 @@ timeline:
     sources:
       - ref: doc-klass-1993-07-sun-22
         strength: verified_primary
+  - when: Fall
+    start: 1993-09
+    what: Nickell gives the balloon as the explanation in Skeptical Inquirer.
+    records:
+      - ana-nickell-1993-louisville-balloon
+    sources:
+      - ref: doc-nickell-1993-si-ufo-dogfight-ballooning-tale
+        strength: verified_primary
   - when: 14 Sep 2011
     start: '2011-09-14'
     what: A Paranormal Witness segment on the case is broadcast (date from a forum post, through the recap record).
@@ -290,8 +290,10 @@ conflicts:
           - doc-nickell-1993-si-ufo-dogfight-ballooning-tale
       - value: six candles
         refs:
+          - doc-klass-1993-07-sun-22
           - doc-kentuckycopstories-2020-04-19-close-encounter
-        note: Also the figure in a remark attributed to Downs; read only as a summary of the page.
+        note: Downs's figure as the Courier-Journal of 6 March quotes it (transcribed by Klass); the 2020 blog, read only as
+          a summary, has the same.
     related_analyses:
       - ana-downs-1993-louisville-not-a-balloon
     next_step: 'Next: the 6 March newspaper page.'
@@ -314,13 +316,14 @@ conflicts:
   - id: cf-lou93-weather
     record: ctx-wx-1993-02-26-louisville
     field: fact
-    description: Temperature, visibility and sky at the time.
+    description: Temperature, visibility, sky and snow cover at the time.
     status: open
     candidates:
-      - value: 20 degrees, visibility 5-6 miles, scattered or broken cloud (credited to the weather service)
+      - value: 20 degrees, visibility 5-6 miles, scattered or broken cloud (credited to the weather service), about 6 in of
+          fresh snow
         refs:
           - doc-mufon-1993-06-rutherford-kentucky-chopper-case
-      - value: 26 F, visibility 10 miles, sky cover 8 of 8 at 23:00 EST
+      - value: 26 F, visibility 10 miles, sky cover 8 of 8 at 23:00 EST; snow depth 8 in (daily)
         refs:
           - doc-noaa-ncei-1993-02-26-sdf-weather
         note: Station observations.
@@ -401,8 +404,8 @@ narrative_drift:
       - doc-mufon-1993-06-rutherford-kentucky-chopper-case
       - doc-syfy-2014-paranormal-witness-recap-kentucky-ufo-chase
   - topic: Candles in the balloon
-    earliest: 12 birthday candles (6 March 1993).
-    later: Six candles (2020 blog).
+    earliest: The Courier-Journal of 6 March 1993 gives 12 birthday candles and also quotes Downs speaking of six.
+    later: Nickell has a dozen (1993); a 2020 blog has six.
     refs:
       - doc-klass-1993-07-sun-22
       - doc-nickell-1993-si-ufo-dogfight-ballooning-tale
