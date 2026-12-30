@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 142 | 106 | 76 | 272 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 185 | 166 | 90 | 360 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -467,6 +467,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *George Dudding, The Levelland UFO Case (GSD Publications, 2016)* (`doc-dudding-2016-levelland-ufo-case`) | George Dudding | 2016 | Known second-hand | [Levelland, Texas, 24 August 1952 (five residents report two spinning-top-shaped red, yellow and blue spheres about an hour apart)](events/levelland-texas-1952-08-24.md) |  |
 | *Georgia Myths & Legends* (`doc-rhodes-2016-georgia-myths-legends`) | Don Rhodes | 2016 | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md); [Lights over South Carolina, Georgia and Florida, 6-7 January 1969](events/southeast-lights-1969-01-06.md) |  |
 | *MO41: The Bombshell Before Roswell* (`doc-smith-2016-mo41`) | Paul Blake Smith | 2016 | Not located | [Reported crash and recovery near Cape Girardeau, Missouri, 1941](events/cape-girardeau-missouri-1941.md); [Crash retrievals](topics/crash-retrievals.md) |  |
+| *OVNIs en el Paraguay: radiografía de un fenómeno desconocido (chapter on 8 June 1991)* (`doc-maidana-2016-ovnis-en-el-paraguay-1991-06-08`)<br>Chapter of OVNIs en el Paraguay: radiografía de un fenómeno desconocido | Ronald Rodrigo Maidana Torres | 2016 | Pages or parts checked | Paraguay, 8 June 1991: airliner, light plane and Asunción airport (`evt-paraguay-asuncion-1991-06-08`) |  |
 | *The Aztec UFO Incident: The Case, Evidence, and Elaborate Cover-up of One of the Most Perplexing Crashes in History* (`doc-ramsey-thayer-2016-aztec-ufo-incident`) | Scott Ramsey, Suzanne Ramsey and Frank Thayer | 2016 | Not located | [Reported saucer crash near Aztec, New Mexico, March 1948 (the Newton-GeBauer story)](events/aztec-new-mexico-1948.md) |  |
 | *Theorie des evenements extraterrestres* (`doc-valensole-2016-esquerre-theorie-des-evenements`) | Esquerre | 2016 | Not located | [Valensole, France, 1 July 1965 (a farmer, a lavender field, a machine on legs)](events/valensole-1965-07-01.md) |  |
 | *No Return (book on the Gerry Irwin case)* (`doc-booher-2017-no-return`) | Booher | 2017 | Not located | [Cedar City, Utah, 28 February 1959: soldier found unconscious (the Gerry Irwin case)](events/cedar-city-utah-1959-02-28.md) |  |
