@@ -2,7 +2,7 @@
 
 > **Narrative:** the full account is in [strait-of-hormuz-2020-09-16-narrative.md](strait-of-hormuz-2020-09-16-narrative.md).
 
-A U.S. Air Force mission report records that at 17:32Z on 16 September 2020 the reporting plane observed a UAP on video (`rpt-2020-09-16-persian-gulf-uap-misrep`). The report says nothing about what it looked like or did. The catalog calls the place the Strait of Hormuz and adds an altitude of 1,800 feet; the released pages hold neither that figure nor a grid at the Strait.
+A U.S. Air Force mission report records that at 17:32Z on 16 September 2020 the reporting plane observed a UAP on video (`rpt-2020-09-16-persian-gulf-uap-misrep`). The report says nothing about what it looked like or did. The catalog calls the place the Strait of Hormuz and gives an estimated altitude of 1,800 feet; the released pages give no altitude for the object, and the grid on the observation line is in the northern Persian Gulf (computed).
 
 > **Records are authoritative** (`data/events/2020/strait-of-hormuz-2020-09-16.yaml`, `evt-strait-of-hormuz-2020-09-16`). Marked in progress: no recording and no official assessment were found.
 
@@ -12,10 +12,10 @@ A U.S. Air Force mission report records that at 17:32Z on 16 September 2020 the 
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 2 | 2 verified |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
+| Conflicts | 1 | 1 open |
 | Open questions | 3 |  |
 | Timeline entries | 5 |  |
 
@@ -36,7 +36,6 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Analysis | Author | Reading |
 |---|---|---|
 | `ana-uapanalysis-2026-strait-of-hormuz-2020-09-16` | UAP Analysis | a bare observation line, no description |
-| `ana-xenograph-2026-strait-of-hormuz-2020-09-16-file-check` | Xenograph | no 1,800-foot figure in the file; the grid is in the northern Persian Gulf |
 
 ## Leads not yet followed
 
