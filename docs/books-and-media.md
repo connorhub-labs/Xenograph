@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 273 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 90 | 361 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -398,6 +398,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Kevin Randle, Invasion Washington: UFOs over the Capitol (book), p. 64* (`doc-randle-2001-invasion-washington`) | Kevin D. Randle | 2001 | Not located | [Orange lights over Trenton and Bordentown, New Jersey, 22 July 1952 (Blue Book file 1572)](events/trenton-new-jersey-1952-07-22.md) |  |
 | *Mothman: The Facts Behind the Legend* (`doc-sergent-wamsley-2001-mothman-the-facts-behind-the-legend`) | Donnie Sergent Jr. and Jeff Wamsley | 2001 | Not located | [Point Pleasant, West Virginia, November 1966 to November 1967](events/point-pleasant-west-virginia-1966-1967.md) |  |
 | *Mussolini e gli UFO. Gli X-Files del nazifascismo* (`doc-pinotti-lissoni-2001-mussolini-e-gli-ufo`) | Roberto Pinotti and Alfredo Lissoni | 2001 | Not located | [Reported recovery of an object at Magenta, Italy, 1933](events/magenta-1933.md); [Reported objects over Venice and Mestre, August 1936 (the 'files fascisti' letter)](events/mestre-venice-1936.md) |  |
+| *Richard Hall, The UFO Evidence, Volume II, section VII (cited for the Burlington case)* (`doc-hall-2001-ufo-evidence-ii-section-vii-burlington`) | Richard Hall | 2001 | Not located | Lights and radar targets near Burlington and Colchester, Vermont, 22 March 1980 (`evt-burlington-vermont-1980-03-22`) |  |
 | *Roswell: Inconvenient Facts and the Will to Believe* (`doc-pflock-2001-inconvenient-facts`) | Karl T. Pflock | 2001 | Not located | [Manned balloon training mishap north-west of Roswell, New Mexico, 21 May 1959](events/holloman-balloon-mishap-1959.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Alien technology and reverse engineering](topics/alien-technology.md); [Roswell](topics/roswell.md); Corso's account of Roswell technology seeded into U.S. industry (`clm-roswell-reverse-engineering-corso`) |  |
 | *The Disclosure Project Briefing Document (Greer and Loder, April 2001)* (`doc-disclosure-2001-04-briefing-document`) | The Disclosure Project (Steven M. Greer and Theodore C. Loder III) | 2001 | Pages or parts checked | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md); [Disclosure Project press conference, National Press Club, Washington, 9 May 2001](events/disclosure-project-npc-2001-05-09.md) |  |
 | *The Lure of the Edge: Scientific Passions, Religious Beliefs, and the Pursuit of UFOs* (`doc-denzler-2001-lure-of-the-edge`) | Brenda Denzler | 2001 | Known second-hand | [MUFON UFO Journal](collections/mufon-ufo-journal.md) |  |

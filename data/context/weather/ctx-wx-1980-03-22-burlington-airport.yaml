@@ -1,0 +1,53 @@
+id: ctx-wx-1980-03-22-burlington-airport
+record_type: context
+layer: weather
+about:
+- rpt-1980-03-22-essex-junction-telescope
+- rpt-1980-03-22-colchester-police
+- rpt-1980-03-22-burlington-airport-visual
+- rpt-1980-03-22-burlington-airport-radar
+site:
+  name: Burlington International Airport weather station (72617014742)
+  lat: 44.4683
+  lon: -73.1499
+time_window:
+  start: 1980-03-22T22:00-05:00
+  end: 1980-03-22T23:00-05:00
+  timezone: EST (UTC-5)
+fact: 'Burlington airport observations: at 10 p.m. 2.2 C (36 F), wind from 360 degrees at 3.1 m/s (about 7 mph); at 11
+  p.m. 1.7 C (35 F), wind from 270 degrees at 3.6 m/s (about 8 mph); visibility field 40,000 m and unlimited ceiling at
+  both.'
+values:
+  temp_c:
+  - 2.2
+  - 1.7
+  temp_f:
+  - 36
+  - 35
+  wind_dir_deg:
+  - 360
+  - 270
+  wind_mps:
+  - 3.1
+  - 3.6
+  visibility_m: 40000
+  ceiling: unlimited
+method: Hourly observations from NOAA NCEI global-hourly; UTC converted to EST.
+inputs:
+- Station 72617014742, 23 March 1980 03:00 and 04:00 UTC
+data_source:
+- name: NOAA NCEI Integrated Surface Database (global-hourly)
+  identifier: '72617014742'
+  url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=72617014742&startDate=1980-03-23T00:00:00&endDate=1980-03-23T06:00:00&format=csv
+  license: public domain (NOAA)
+  retrieved: '2026-12-30'
+  ref: doc-ncei-isd-1980-03-23-burlington-airport
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+  note: Fields decoded by hand.
+limitations: Surface conditions at one station. Moon and planet positions were not computed.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
