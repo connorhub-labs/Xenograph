@@ -1,0 +1,155 @@
+id: bluebook-1952-11-25-canal-zone-radar
+record_type: report
+source: bluebook
+source_ref:
+  document: doc-usaf-1952-12-02-ir-70-52-canal-zone
+  pages: PDF pp. 3-10
+category: aerial
+observed:
+  start:
+    as_written: 2306Z (1806R), 25 November
+    precision: approx_minute
+    value: 1952-11-25T18:06-05:00
+    status: known
+    origin: source_text
+    ref: doc-usaf-1952-12-02-ir-70-52-canal-zone
+    pages: PDF pp. 4, 6
+    verification: verified
+  end:
+    status: conflicting
+    candidates:
+      - value: 1952-11-25T23:49-05:00
+        origin: source_text
+        ref: doc-usaf-1952-11-26-cairc-albrook-flyobrpt-canal-zone
+        pages: PDF p. 2
+        verification: verified
+        as_written: 260449Z
+      - value: 1952-11-25T23:41-05:00
+        origin: source_text
+        ref: doc-usaf-1952-12-02-ir-70-52-canal-zone
+        pages: PDF p. 6
+        verification: verified
+        as_written: last plot of unknown 0441Z (Dillon log)
+      - value: 1952-11-25T11:49-05:00
+        origin: source_text
+        ref: doc-usaf-1952-12-02-ir-70-52-canal-zone
+        pages: PDF p. 7
+        verification: verified
+        as_written: 1149R (Bench statement, as typed)
+      - value: 1952-11-25T23:42-05:00
+        origin: source_text
+        ref: doc-wapost-1952-12-21-pearson-sky-objects-mystify-canal-zone
+        pages: PDF p. 1
+        verification: verified
+        as_written: 11:42 p.m.
+      - value: 1952-11-25T23:47-05:00
+        origin: secondary
+        ref: doc-nicap-2006-canal-zone-case-pages
+        verification: verified_ocr
+        as_written: 11:47 P.M.
+location:
+  as_written: Canal Zone area
+  status: known
+  origin: source_text
+  ref: doc-usaf-1952-11-26-cairc-albrook-flyobrpt-canal-zone
+  note: Radar plots are given as grid references; the grid charts are not in the scan.
+witnesses:
+  count:
+    status: not_stated
+    note: Radar crews and controllers; no number is given.
+  kind:
+    - military
+  people:
+    - ref: person:eugene-d-bench
+      role: reporting_person
+    - ref: person:kenneth-w-dillon
+      role: reporting_person
+    - ref: person:john-j-abele
+      role: investigator
+features:
+  object_count:
+    status: conflicting
+    candidates:
+      - value: 1
+        origin: source_text
+        ref: doc-usaf-1952-12-02-fournet-to-ruppelt-cincarib-63025d
+        pages: PDF p. 1
+        verification: verified
+        as_written: Unidentified object
+      - value: 2
+        origin: source_text
+        ref: doc-usaf-1952-11-26-cairc-albrook-flyobrpt-canal-zone
+        pages: PDF p. 2
+        verification: verified
+        as_written: 2 unidentified objects
+  sound:
+    - term: none_reported
+      as_written: no sound
+      origin: source_text
+      ref: doc-usaf-1952-11-26-cairc-albrook-flyobrpt-canal-zone
+      pages: PDF p. 2
+      verification: verified
+  altitude:
+    status: conflicting
+    candidates:
+      - value: 1,000-27,000 ft
+        origin: source_text
+        ref: doc-usaf-1952-12-02-fournet-to-ruppelt-cincarib-63025d
+        pages: PDF p. 1
+        verification: verified
+      - value: 1,000-28,000 ft
+        origin: source_text
+        ref: doc-usaf-1952-11-26-cairc-albrook-flyobrpt-canal-zone
+        pages: PDF p. 2
+        verification: verified
+      - value: 1,000-23,000 ft
+        origin: secondary
+        ref: doc-nicap-2006-canal-zone-case-pages
+        verification: verified_ocr
+sensors:
+  - kind: radar
+    status: known
+    detail: Gun-laying radar.
+    refs:
+      - ref: doc-usaf-1952-11-26-cairc-albrook-flyobrpt-canal-zone
+        pages: PDF p. 2
+        verification: verified
+      - ref: doc-usaf-1952-12-02-ir-70-52-canal-zone
+        pages: PDF pp. 4-6
+        verification: verified
+details:
+  - text: At 1800R the radar was turned on early to track a light plane going to Colon; at 1806R a plot well off
+      that course appeared and no plane was scheduled there. Airfields reported their flight plans submitted, the
+      Coco Solo tower had the light plane in sight at 1820R, and a yellow alert began at 1825R.
+    origin: source_text
+    ref: doc-usaf-1952-12-02-ir-70-52-canal-zone
+    pages: PDF pp. 6-7
+    verification: verified
+  - text: The plot log marks many later plots as the B-17, the Navy PBM or a B-26, with intervals when the controller
+      recorded being off and on the unknown target. About 0327Z the controller wrote that positive plots on the
+      unidentified object were believed lost; plotting resumed at 0400Z.
+    origin: source_text
+    ref: doc-usaf-1952-12-02-ir-70-52-canal-zone
+    pages: PDF pp. 4-6
+    verification: verified
+  - text: A second log records continued plotting with no positive identification and the alert going to yellow
+      and then white at 0552Z.
+    origin: source_text
+    ref: doc-usaf-1952-12-02-ir-70-52-canal-zone
+    pages: PDF p. 6
+    verification: verified
+  - text: The message of 26 November calls the radar contacts firm and consistent.
+    origin: source_text
+    ref: doc-usaf-1952-12-02-fournet-to-ruppelt-cincarib-63025d
+    pages: PDF p. 1
+    verification: verified
+summary: Radar operated by the anti-aircraft operations center intermittently plotted unidentified returns over
+  the Canal Zone from 2306Z on 25 November 1952 for about five and a half hours, at 1,000 to 28,000 ft and an estimated
+  275 knots, with no sound reported. Two B-26s, a B-17 and a Navy PBM flying boat were sent up and did not make
+  contact.
+privacy:
+  names_removed: true
+  note: Witnesses named in the file are left out; officials are named in their role.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
