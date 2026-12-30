@@ -10,7 +10,7 @@ Nuccetelli told Congress of five incidents at the base between 2003 and 2005, du
 
 The written statement says things stayed quiet until 2005, when a patrol reported a massive triangular object, larger than a C-130, hovering low over the main base, which drifted silently across the installation and disappeared into the night (p. 2). Aloud, Nuccetelli said "about 2005", that the person watched it for a few minutes, and that it traveled west (`doc-gpo-2025-chrg-119hhrg61718`, p. 7). Nuccetelli does not claim to have seen it. The watcher is not named.
 
-The Santa Barbara Independent, retelling the testimony in December 2025, called it another giant rectangle (`doc-sbindy-2025-12-28-age-of-disclosure`). The testimony says triangular (`cf-vafb05-patrol-shape`). A rectangle is the shape Nuccetelli gave for the 2003 night report in the written statement.
+The Santa Barbara Independent, retelling the testimony in December 2025, called it another giant rectangle (`doc-sbindy-2025-12-28-age-of-disclosure`). The testimony says triangular (`cf-vafb05-patrol-shape`).
 
 ## The backyard
 
@@ -39,7 +39,7 @@ Nuccetelli testified that AARO, in follow-up, said it could not locate records, 
 | Companions | two friends; two other police officers | a friend and the friend's partner | statement and testimony; 2026 podcast |
 | Setting | off duty, backyard | after a party, by a fire, about 1 a.m. | 2026 podcast |
 
-The earliest public telling of the backyard sighting read here is in 2025. Earlier podcasts from 2023 (Merged; That UFO Podcast) were not searched for it, and one of them lists another experience on the base in its notes, so a 2023 telling may exist.
+The earliest public telling of the backyard sighting read here is in 2025. Earlier podcasts from 2023 (Merged; That UFO Podcast) were not searched for it, and one of them lists another experience on the base in its notes.
 
 ## Still open
 

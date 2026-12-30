@@ -12,7 +12,7 @@ Jeffrey Nuccetelli, a former Air Force police officer, told Congress in 2025 of 
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
 | Documents | 8 | 4 verified, 2 verified_ocr, 1 known_unlocated, 1 sought |
 | People | 1 | 1 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
@@ -29,7 +29,6 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - `rpt-2005-vandenberg-patrol-triangle` (second-hand).
 - `rpt-2005-vandenberg-backyard-light-orb` (first-hand).
 - `ana-nuccetelli-2025-2026-vandenberg-2005-own-view`.
-- `ana-xenograph-2026-vandenberg-2005-record-check`.
 
 ## Conflicts
 
