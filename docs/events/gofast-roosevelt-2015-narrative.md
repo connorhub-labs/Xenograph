@@ -34,7 +34,7 @@ No contemporary Navy record of the flight has been released. What happened in th
 
 ## 3. The e-mail
 
-The second report, `rpt-2015-01-fleet-forces-near-midair-email`, rests on one man's memory, given under oath nearly ten years later. In his written testimony for the House hearing of 13 November 2024, Gallaudet says the following (`doc-gallaudet-2024-11-13-written-statement`, pp. 1-2):
+The second report, `rpt-2015-01-fleet-forces-near-midair-email`, rests on Rear Adm. Tim Gallaudet's testimony, given under oath in November 2024. In his written testimony for the House hearing of 13 November 2024, Gallaudet says the following (`doc-gallaudet-2024-11-13-written-statement`, pp. 1-2):
 
 - In January 2015 he commanded the Naval Meteorology and Oceanography Command, whose personnel were part of the Roosevelt strike group's exercise. U.S. Fleet Forces Command oversaw the exercise.
 - During the exercise the Fleet Forces operations officer e-mailed all subordinate commanders on the Navy's secure network, under a capitalised subject line about an urgent safety-of-flight issue.
@@ -63,7 +63,7 @@ When the clip became public is a separate question (`cf-gofast-first-public`). F
 
 ## 5. March 2018: first readings
 
-**TTSA's reading** is recorded as `ana-ttsa-2018-gofast-low-fast`. The object was flying at high speed very low over the water, with no wings, tail or exhaust plume, where a jet's plume would show clearly in mid-wave infrared. TTSA read the difficulty of the lock as a sign the object was hard to track, and said it remained unidentified (`doc-ttsa-2018-03-09-go-fast-footage`). The compiler notes that the page lists the jet's altitude, the pod's angle and the slant range but does not compute the object's height, and that its 259 knots is indicated, not true, airspeed.
+**TTSA's reading** is recorded as `ana-ttsa-2018-gofast-low-fast`. The object was flying at high speed very low over the water, with no wings, tail or exhaust plume, where a jet's plume would show clearly in mid-wave infrared. TTSA read the difficulty of the lock as a sign the object was hard to track, and said it remained unidentified (`doc-ttsa-2018-03-09-go-fast-footage`).
 
 **Mellon's op-ed**, published the same day, did not analyse the clip. It used it as one more example of incidents that defense officials, he wrote, had confirmed more than a dozen times off the East Coast since 2015, and that no agency was assessing (`doc-wapo-2018-03-09-mellon-military-ufos`). Military Times and VICE carried the story on 13 March; the Defense Department declined to comment (`doc-militarytimes-2018-03-13-video-shows`, `doc-vice-2018-03-13-declassified-footage`).
 
@@ -92,15 +92,13 @@ In April 2025 a panel member, Joshua Semeter of Boston University, told PBS News
 
 ## 8. 2024: three dissents and AARO's presentation
 
-**Elizondo's book** (2024) is known here only through quotation (`doc-elizondo-2024-imminent` is `located`, not read). As The Daily Grail quotes it, the object was no more than about 18 feet long and showed no plume, exhaust, wings or propellers. Elizondo writes that later researchers called it much slower than first thought, an effect of parallax, and that he does not agree, because the crew marvelled at its speed (`ana-elizondo-2024-gofast-not-parallax`; `doc-dailygrail-2025-02-19-not-so-gofast`). The book does not say which researchers. Pointing this analysis at West's 2018 work and NASA's 2023 work is the compiler's reading, recorded as such.
+**Elizondo's book** (2024) is known here only through quotation (`doc-elizondo-2024-imminent` is `located`, not read). As The Daily Grail quotes it, the object was no more than about 18 feet long and showed no plume, exhaust, wings or propellers. Elizondo writes that later researchers called it much slower than first thought, an effect of parallax, and that he does not agree, because the crew marvelled at its speed (`ana-elizondo-2024-gofast-not-parallax`; `doc-dailygrail-2025-02-19-not-so-gofast`). The book does not say which researchers.
 
 **Gallaudet's testimony** of 13 November 2024 is recorded as `ana-gallaudet-2024-gofast-unknown-technology`:
 
 - The video shows an object with flight and structural characteristics unlike anything in the U.S. arsenal (`doc-gallaudet-2024-11-13-written-statement`, p. 2).
 - Answering Rep. Nancy Mace, he said that people who call Go Fast just a balloon are talking about one released video out of dozens of encounters by pilots, friends of Ryan Graves, that caused serious safety concerns (`doc-gpo-2025-hearing-118-135`).
 - Nearly halting a compressed pre-deployment exercise was, he said, extreme.
-
-The compiler records what complicates his reading in his own words: he made no inquiry at the time, and he has no copy of the e-mail.
 
 **AARO's presentation.** Six days later, on 19 November 2024, AARO's director Jon Kosloski briefed a Senate Armed Services subcommittee. Senator Kirsten Gillibrand introduced the hearing by naming GOFAST among the resolved cases she expected to hear about (`doc-sasc-2024-11-19-subcommittee-transcript`, p. 3). Kosloski said a careful geospatial analysis using trigonometry gave high confidence that the object was not close to the water but closer to 13,000 feet. He said parallax made it look much faster, and that a detailed paper would let the public "check our math" (p. 15). AARO's slide, as recorded, dated the video January 2016 and said DoD released it in 2017 (`doc-aaro-2024-11-19-sasc-slides`). CBS News reported that the object was not identified (`doc-cbs-2024-11-19-gofast-parallax`).
 
@@ -109,9 +107,9 @@ The compiler records what complicates his reading in his own words: he made no i
 - He had spoken with the weapons systems officer who recorded the video, and no one from AARO had spoken to him.
 - The pilots never found the object interesting for its speed, so AARO had only addressed the file's own label.
 - What mattered was that it was recorded minutes apart from Gimbal, a sign that more objects were present than the clip shows.
-- The crew had told him the object was one of four flying line abreast, about a mile apart.
+- The crew had told him the object was one of four flying line abreast, about a mile apart (`cf-gofast-object-count`).
 
-A former Marine Corps intelligence analyst, Sean Munger, told the site that AARO had answered only the file name and left open what the object was, where it came from and where it went. The compiler notes what complicates Graves's account: it is second-hand, first published in 2024, and nothing in the released clip shows other objects (`cf-gofast-object-count`). On Metabunk the same week, one member asked why the formation account surfaced only after AARO's finding. Another, writing as TheCholla, said Graves had told him the range on the display came from the pod's passive ranging rather than a laser, which would make its accuracy uncertain (`doc-metabunk-2018-03-09-go-fast-thread`, page 12). Those are forum posts, not records; they are kept here because the range is the number every altitude estimate rests on (`oq-gofast-range`). Another poster noted that the display's time references put Go Fast about ten minutes from Gimbal, or fifty minutes the other way, since the hour is not shown (`oq-gofast-gimbal-order`).
+A former Marine Corps intelligence analyst, Sean Munger, told the site that AARO had answered only the file name and left open what the object was, where it came from and where it went. On Metabunk the same week, one member asked why the formation account surfaced only after AARO's finding. Another, writing as TheCholla, said Graves had told him the range on the display came from the pod's passive ranging rather than a laser, which would make its accuracy uncertain (`doc-metabunk-2018-03-09-go-fast-thread`, page 12). Those are forum posts, not records (`oq-gofast-range`). Another poster noted that the display's time references put Go Fast about ten minutes from Gimbal, or fifty minutes the other way, since the hour is not shown (`oq-gofast-gimbal-order`).
 
 ## 9. February 2025: AARO's case resolution
 
@@ -134,25 +132,14 @@ AARO's case resolution is dated 6 February 2025 and was posted by The Black Vaul
 - It runs every possible wind direction and reports four cases. Flying into a headwind, the object moves within 5 degrees of the wind and about 2 m/s faster than it. In a tailwind it moves 41.25 m/s faster.
 - It says the quantitative results "should not be used literally", and that with the jet flying into the wind the parallax effect is amplified.
 
-AARO also says the pod's video is not intended for intelligence-grade analysis and often lacks metadata (p. 5). The compiler notes two internal differences (`cf-gofast-aaro-figures`):
+AARO also says the pod's video is not intended for intelligence-grade analysis and often lacks metadata (p. 5). The document gives two values in two places (`cf-gofast-aaro-figures`):
 
 - The card's maximum is 32 degrees and 41.3 m/s; the appendix's conclusions say 27.0 degrees and 40 m/s.
 - The appendix writes 13,000 feet as both 3,692 m and 3,962 m.
 
-**Responses.** The Black Vault's report says Mick West considers AARO's findings in line with his own (`doc-aaro-2025-02-06-gofast-case`, location: The Black Vault page). On 19 February The Daily Grail agreed that Metabunk had reached nearly the same conclusions in 2018. It argued that AARO's speeds, up to 92 mph above the wind, mean the object need not be a balloon simply drifting. It also faulted AARO for leaving out the months of East Coast sightings around the Roosevelt (`ana-dailygrail-2025-gofast-above-wind`; `doc-dailygrail-2025-02-19-not-so-gofast`). The compiler records what complicates that reading: AARO's own headwind case puts the object within about 2 m/s of the wind.
+**Responses.** The Black Vault's report says Mick West considers AARO's findings in line with his own (`doc-aaro-2025-02-06-gofast-case`, location: The Black Vault page). On 19 February The Daily Grail agreed that Metabunk had reached nearly the same conclusions in 2018. It argued that AARO's speeds, up to 92 mph above the wind, mean the object need not be a balloon simply drifting. It also faulted AARO for leaving out the months of East Coast sightings around the Roosevelt (`ana-dailygrail-2025-gofast-above-wind`; `doc-dailygrail-2025-02-19-not-so-gofast`).
 
-## 10. How the figures compare
-
-`ana-xenograph-2026-gofast-figures-compared` lines the calculations up without choosing among them:
-
-- **Jet speed.** 259 knots is the indicated airspeed on the display. West's 369 knots true, NASA's 435 mph groundspeed and AARO's 188-191 m/s are close to one another; TTSA's figure is not a true speed.
-- **Time span and speed.** West and NASA use the whole tracked span (NASA: 22 seconds, about 390 metres, 40 mph). AARO uses 13 seconds with a fitted path, 17-20 m/s with no wind. The no-wind figures agree within a few metres a second.
-- **Altitude.** Every calculation read here gives about 13,000 feet, against the impression on the display of an object low over the water (`cf-gofast-altitude`). All of them depend on the displayed range, which AARO notes is shown to one decimal place.
-- **AARO's internal differences.** See above, `cf-gofast-aaro-figures`.
-- **Date.** AARO's November 2024 slide said January 2016 and "made public in 2017"; its February 2025 card says January 2015.
-- **Not viewed.** The compiler has not viewed the video; every display figure is as the sources give it.
-
-## 11. What changed between the first report and the retellings
+## 10. What changed between the first report and the retellings
 
 | Topic | Earliest version (first in print) | Later versions |
 |---|---|---|
@@ -165,7 +152,7 @@ AARO also says the pod's video is not intended for intelligence-grade analysis a
 | Size | about 6.6 ft (West 2018) | up to about 18 ft (Elizondo 2024); 1 m or less (AARO 2025) |
 | Why it mattered | speed, and no wings or plume (TTSA 2018) | a safety-of-flight e-mail about near mid-airs (Graves 2023, Gallaudet 2024); the formation, not the speed (Graves 2024) |
 
-## 12. Explanations side by side
+## 11. Explanations side by side
 
 The records hold these interpretations with equal weight. None is ranked, and the archive adds no verdict.
 
@@ -175,13 +162,13 @@ The records hold these interpretations with equal weight. None is ranked, and th
   - NASA 2023, most likely drifting (`ana-nasa-2023-gofast-slow`).
   - Semeter 2025 (`ana-semeter-2025-gofast-wind-speed`).
   - AARO 2024-2025, not identified, no anomalous performance (`ana-aaro-2025-gofast-parallax`).
-- **The parallax reading does not settle it:**
+- **Other readings:**
   - Elizondo 2024 rejects it (`ana-elizondo-2024-gofast-not-parallax`).
   - Gallaudet 2024: unlike anything in the arsenal, one clip of many encounters (`ana-gallaudet-2024-gofast-unknown-technology`).
   - Graves 2024: speed was never the point, there were four objects (`ana-graves-2024-gofast-four-objects`).
   - The Daily Grail 2025: AARO's speeds exceed the wind (`ana-dailygrail-2025-gofast-above-wind`).
 
-## 13. Still open
+## 12. Still open
 
 - `oq-gofast-email`: does the Fleet Forces e-mail survive, and who sent it, when?
 - `oq-gofast-original`: is there a longer original with metadata? AARO says it is gone. Rep. Luna asked in 2023 whether the footage was cut off (`doc-house-2023-07-26-uap-hearing`), though her question ran Gimbal and Go Fast together.

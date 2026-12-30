@@ -14,7 +14,7 @@ The retellings disagree on several points:
 
 The date (2015 or 2016), the size (one metre to 18 feet), the speed and the number of objects all differ between sources. This example exercises:
 
-- **one display, many calculations.** Five analyses take the same on-screen numbers and agree on the altitude but differ on speed and meaning. `ana-xenograph-2026-gofast-figures-compared` lines up their inputs (indicated versus true airspeed, 13 versus 22 seconds) and the internal differences in AARO's own document (`cf-gofast-aaro-figures`).
+- **one display, many calculations.** Several analyses work from the same on-screen numbers, each with its own figures (`cf-gofast-altitude`, `cf-gofast-speed`), and AARO's own document gives two sets of maximum figures (`cf-gofast-aaro-figures`).
 - **a report that holds appearance, not computation.** The report keeps the object "very low over the water" as TTSA saw it on the display. The 13,000-foot figure belongs to the analyses (`cf-gofast-altitude`).
 - **testimony about a document nobody has.** The 2015 e-mail is a `sought` document. Gallaudet's account is its own report (`rpt-2015-01-fleet-forces-near-midair-email`).
 - **links instead of duplicates.** A `part_of_wave` link (`lnk-roosevelt-workups-2014-2015`) joins the clip and the e-mail to the Virginia Beach reports. The Gimbal event and the 2020 release proceeding keep their own records, and both point here.
@@ -27,7 +27,7 @@ The date (2015 or 2016), the size (one metre to 18 feet), the speed and the numb
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
 | Documents | 36 | 32 verified, 1 sought, 1 known_unlocated, 1 located, 1 verified_ocr |
 | People | 12 | 11 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 13 | 12 different authors |
+| Analyses | 12 | 11 different authors |
 | Links | 1 |  |
 | Context facts | 0 |  |
 | Conflicts | 8 | 8 open |
@@ -82,7 +82,6 @@ Same structure and weight; none is ranked. `bearing` is relative to each analysi
 | `ana-aaro-2025-gofast-parallax` | AARO, 19 Nov 2024 to 6 Feb 2025 | 13,000 ft; 5-92 mph above the wind; under 1 m; parallax; not identified | DoD (partly agrees), NASA (agrees) |
 | `ana-dailygrail-2025-gofast-above-wind` | The Daily Grail, 19 Feb 2025 | AARO's speeds exceed the wind, so not simply a drifting balloon | AARO, West 2018 (partly agree) |
 | `ana-semeter-2025-gofast-wind-speed` | Joshua Semeter, 24 Apr 2025 | 30-40 mph, the wind's speed at that height | NASA (agrees) |
-| `ana-xenograph-2026-gofast-figures-compared` | Xenograph (compiler), 2026 | where the figures differ and why; no position on the object | |
 
 ## 6. Context
 
@@ -127,7 +126,7 @@ The release proceeding's `cf-navyvid-gofast-date` and `cf-navyvid-gofast-public`
 - Chris Cook's televised comments (mentioned on Metabunk).
 - FOIA: U.S. Fleet Forces Command message traffic, January 2015.
 - AARO's own posting of the case card on aaro.mil.
-- No newspaper archive was searched for January 2015. Local Jacksonville and Norfolk papers covered the COMPTUEX, but nothing suggests they reported the video.
+- No newspaper archive was searched for January 2015.
 
 ## 9. Timeline
 
@@ -151,6 +150,5 @@ The claims ledger holds seven claims, from "flew fast just above the ocean" to "
 
 ## 11. What this example adds to the design
 
-- An encounter known almost entirely through one 34-second clip, where the disagreement is about arithmetic on the clip's own numbers rather than about witnesses.
-- A compiler `data_quality` analysis that compares calculations without taking a side.
+- An encounter known almost entirely through one 34-second clip.
 - A `sought` document (the e-mail) carried as a record so that the testimony about it has somewhere to point.
