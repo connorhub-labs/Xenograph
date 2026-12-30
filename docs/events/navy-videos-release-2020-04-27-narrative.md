@@ -29,7 +29,7 @@ The aviator who recorded it, Chad Underwood, later described changes in altitude
 - **Gimbal** is known for an object that appears to rotate.
 - **Go Fast** is known for an object that appears to race low over the sea.
 
-Both files are about 34 seconds long; neither was viewed for this record, so these are the popular descriptions, not ours.
+Both files are about 34 seconds long; neither was viewed for this record, so these are the popular descriptions.
 
 No Navy or DoD statement names a place or a carrier group for either. To The Stars Academy, which first published them, said the date and place had been removed by the originating authority. Pilots' accounts tie both to the Theodore Roosevelt strike group off the East Coast. Ryan Graves told The Debrief that several objects flew in formation near the Gimbal object, seen on radar, though he did not record the video himself (`doc-debrief-2021-06-24-graves-atlantic`). The Go Fast stub already carries Rear Adm. Tim Gallaudet's account of a January 2015 safety-of-flight e-mail with the video attached, from the November 2024 hearing.
 
@@ -84,8 +84,6 @@ These sit side by side, unranked.
 - FLIR1 is most likely a distant aircraft.
 - Gimbal's rotation is glare that turns with the camera's gimbal as it tracks a distant jet.
 - Go Fast is probably a balloon, its speed an effect of parallax between the jet and the object.
-
-The record notes what complicates his reading: the pilots' accounts of 2004 describe more than the video shows.
 
 **Ryan Graves's account** of a formation near the Gimbal object answers West (`ana-graves-2021-gimbal-formation`). Marik von Rennenkampff has argued against the glare reading. A 2024 interview with Sean Kirkpatrick, AARO's former director, records them disagreeing on whether the camera pod rotates in steps; Kirkpatrick said AARO holds data beyond what is public (`doc-uapfiles-2024-07-20-kirkpatrick-gimbal`).
 

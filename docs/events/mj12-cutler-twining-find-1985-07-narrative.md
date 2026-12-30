@@ -59,8 +59,7 @@ headquarters records. These are the Archives' findings, not facts about the memo
 Friedman's 2004 update (`ana-friedman-2004-mj12-update`) answers the Cutler point: a letter shows James Lay handling
 Cutler's work while Cutler was away, which, he argues, fits an unsigned memo, and a forger would not have known to leave
 it unsigned. Klass (`ana-klass-1987-mj12-documents`) and the Archives read Cutler's absence as a problem for the memo.
-The archive keeps both readings as `cf-mj12-cutler-absence` on `clm-mj12-cutler-twining-memo-authentic` and leans to
-neither; the next step is the Lay letter itself.
+The archive keeps both readings as `cf-mj12-cutler-absence` on `clm-mj12-cutler-twining-memo-authentic` and picks neither; the next step is the Lay letter itself.
 
 Moore, in 1989, took a third position (`ana-moore-1989-mufon-disinformation`): the memo was authentic with reasonable
 certainty, yet probably planted for him and Shandera to find. That view sits on `clm-mj12-disinformation-origin`.

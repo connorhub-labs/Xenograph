@@ -32,7 +32,7 @@ issue of October 1952 and Olavo Fontes's special report of October 1961, the las
 numbers. The Bulletin is presumed still in copyright. This archive cites the issues, summarises articles in its own words
 and links to the scans; it copies no scans, page images or text.
 
-The collection's "releases" are this archive's grouping of the files by the town APRO worked from, with the long Tucson
+The collection's "releases" group the files by the town APRO worked from, with the long Tucson
 years split by decade (section 3): the Bulletin had one editor, Coral Lorenzen, from the first issue to the last, so a
 grouping by editor would give one block. The collection format fits otherwise: `kind: other`, the publisher is a private
 membership group, `members.events` are the existing events whose records cite a Bulletin article, and
@@ -352,7 +352,7 @@ then bimonthly".
 <!-- xenograph:releases col-apro-bulletin -->
 ### P1-STURGEON-BAY: Sturgeon Bay, Wisconsin (1952-1954), 1952-07 (13 files in the publisher's count)
 
-Grouped by the town APRO worked from, by this archive; the Bulletin had no releases in the archival sense and one editor, Coral Lorenzen, throughout. Count is the IAPSOP files of vols. 1-2 (July 1952 to May 1954), with the October 1952 special issue (filed as vol. 1 no. 1). The masthead of vol. 1 no. 1 gives Sturgeon Bay. When APRO left Sturgeon Bay is approximate (1954 by the encyclopedia entry); the mastheads of 1953-1954 were not checked.
+Grouped by the town APRO worked from; the Bulletin had no releases in the archival sense and one editor, Coral Lorenzen, throughout. Count is the IAPSOP files of vols. 1-2 (July 1952 to May 1954), with the October 1952 special issue (filed as vol. 1 no. 1). The masthead of vol. 1 no. 1 gives Sturgeon Bay. When APRO left Sturgeon Bay is approximate (1954 by the encyclopedia entry); the mastheads of 1953-1954 were not checked.
 
 - **Records listed (files and documents about the release):** 2 (1 verified_ocr, 1 located)
 - **Events with files in this release (1):** `evt-palm-beach-florida-1952-08-19`

@@ -10,7 +10,7 @@ Pirassununga is a town in the interior of São Paulo state. On 6 February 1969, 
 
 SIOANI, the UFO reporting system run by the Air Force's IV Zona Aérea in São Paulo, filled in a printed case form for each report. The Pirassununga sheet is held at the Arquivo Nacional as ARX.0.0.33 (2 pp.; `doc-sioani-1969-02-06-pirassununga-ci-023`, verified, read in full on page images). It is numbered XXVII-CI-023. By the sheet the observer was a fruit seller, near a tractor-drivers' school at Pirassununga. He described a small, silver, dish-shaped object with a dome, on three legs, with a hatch and a wide window. A handwritten addition adds a paralysing light and occupants who were fully covered. The report record (`rpt-1969-02-06-pirassununga-sioani-ci-023`) uses the dome-on-flat-base shape term and marks the occupants and landing as reported. The sheet names the witness and the investigators; the archive leaves the names out.
 
-The time is written `8,15p - 6-2-69`. The archive reads it as 08:15; the letter after the time could instead mean an evening hour, 20:15. The page images have not been re-read to settle this (`oq-pirassununga-time`). The exact words of the handwritten addition are not in the records (`oq-pirassununga-addition`).
+The time is written `8,15p - 6-2-69`. It is recorded as 08:15; the letter after the time could instead mean an evening hour, 20:15. The page images have not been re-read to settle this (`oq-pirassununga-time`). The exact words of the handwritten addition are not in the records (`oq-pirassununga-addition`).
 
 ## 2. The bulletin and the dossier reprint
 

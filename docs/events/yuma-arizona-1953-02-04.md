@@ -49,7 +49,7 @@ Times are Mountain Standard Time (UTC-7); the record card's 2050Z is the same mo
 | `ana-bluebook-1953-02-04-yuma-arizona-af-evaluation` | Project Blue Book / ATIC | not balloons (against the wind), not the planes the observer knew of, astronomical activity ruled out; Unknown | |
 | `ana-mcdonald-1968-yuma-case-27` | J. McDonald | airborne particles near the sun fit poorly (first seen about 40 deg from it; the pair kept within about a degree; the second returned to the first); Unidentified seems reasonable | Blue Book evaluation (partly agrees) |
 
-The two are not ranked. McDonald's own record notes that he tests one hypothesis only and leaves out the observer's opinion that the objects were piloted or remote controlled (recorded in the report). No skeptic analysis was found, so none is recorded. The NICAP page describes the case under Hynek's "Distant Encounter, daylight disc" heading and offers no explanation.
+The two are not ranked. No skeptic analysis was found, so none is recorded. The NICAP page describes the case under Hynek's "Distant Encounter, daylight disc" heading and offers no explanation.
 
 ## 5. Conflicts
 

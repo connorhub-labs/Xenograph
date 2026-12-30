@@ -14,7 +14,7 @@ According to the Gazette, four California Highway Patrolmen reported a large gre
 
 The AP version describes four state highway patrolmen, a greenish glow and a tail, and says they thought the object fell in Humboldt County. It places this report later than the Great Lakes object and calls it "apparently a separate meteor". That is AP's attribution in a news roundup. It is not an analysis in the archive's sense, because no method, author or evidence is given. The Gazette says only that the California object was seen "separately".
 
-The 12:02 a.m. time has no stated day or zone. On the print date, the likely reading is just after midnight at the start of 10 December, Pacific time, which is 3:02 a.m. Eastern. That is an inference, labelled in the record. Whatever the day, the time is hours after Kecksburg's fireball, about 4:43 p.m. Eastern, or about 1:43 p.m. Pacific, on 9 December.
+The 12:02 a.m. time has no stated day or zone. From the print date the record takes it as just after midnight at the start of 10 December, Pacific time, which is 3:02 a.m. Eastern. Kecksburg's fireball was at about 4:43 p.m. Eastern, or about 1:43 p.m. Pacific, on 9 December.
 
 ## 3. The Idaho Falls report
 

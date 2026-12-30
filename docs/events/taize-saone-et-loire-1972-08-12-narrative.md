@@ -58,7 +58,7 @@ All are attributed and carry equal weight here; none is a finding about the sigh
 
 - **The investigators** (`ana-taize-1972-tyrode-investigation`): the account is presented as a case with no ready explanation; hay accounts for the piles, not the dried zone or the branch.
 - **The field owner** (`ana-taize-1972-owner-burnt-hay`), as relayed: the burnt patch was burning damp or mouldy hay.
-- **Sceptical suggestions** (`ana-taize-1972-skeptic-lights-fog`), relayed by the Dutch page from the dossier: boules-court lamps, sodium car-park lights, fog or car lights; a local man had a wartime searchlight and joked about "apparitions de la Vierge". The same analysis record notes what such a reading must also cover: beams to the ground, discs circling for hours, heat on the four.
+- **Sceptical suggestions** (`ana-taize-1972-skeptic-lights-fog`), relayed by the Dutch page from the dossier: boules-court lamps, sodium car-park lights, fog or car lights; a local man had a wartime searchlight and joked about "apparitions de la Vierge".
 - **The Dutch page's author** (`ana-taize-1972-borrowed-details-view`): the main witness may have borrowed details from earlier LDLN cases; no document is cited. The FSR article itself links the beam behaviour to earlier cases without saying who first made the link.
 - **A forum poster** (`ana-taize-1972-forum-counter-investigation`): says a counter-investigation was made and sent to Gildas Bourdais, who is said to have presented the case on a television programme and not to have accepted J. Chalker's "solid light" idea. Nothing was seen in print.
 

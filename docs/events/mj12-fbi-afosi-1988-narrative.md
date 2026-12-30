@@ -98,7 +98,7 @@ as members, with the same weight.
   authentic.
 
 The positions are summarised on the claims as `cf-mj12-authenticity` (authentic / possibly authentic but planted / not
-authentic) and `cf-mj12-cutler-absence`; the compiler leans to none of them.
+authentic) and `cf-mj12-cutler-absence`; none is picked.
 
 ## 6. What changed between first report and retelling
 

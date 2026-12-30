@@ -28,7 +28,7 @@ These two stories are the earliest accounts found. They agree on Graneros and on
 
 ## 3. The Washington statement, November 2007
 
-The statement above is the first place the radar detail is found. It is also the first first-person account found. The February press names a town and a day; the statement names neither. The archive treats this as an open question rather than a contradiction: radar is stated once, in the witness's own words, and is simply absent from the press stories that came before it and from the retellings that came after (`oq-chile-army-radar`). The witness's statement is recorded as an attributed analysis, `ana-bravo-2007-radar-visual-account`, which supports the radar-visual reading and, as a second point, notes that no radar record or log is offered and the February press does not mention radar. That second point is the archive's own observation and is marked `complicates`.
+The statement above is the first place the radar detail is found. It is also the first first-person account found. The February press names a town and a day; the statement names neither. This is an open question: radar is stated once, in the witness's own words, and is simply absent from the press stories that came before it and from the retellings that came after (`oq-chile-army-radar`). The witness's statement is recorded as an attributed analysis, `ana-bravo-2007-radar-visual-account`, which supports the radar-visual reading. No radar record or log is offered, and the February press does not mention radar.
 
 ## 4. Retellings, 2008 to 2013
 

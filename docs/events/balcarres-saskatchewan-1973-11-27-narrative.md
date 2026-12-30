@@ -18,7 +18,7 @@ The second constable's statement (`doc-rcmp-1973-11-28-hoel-statement-n73-164`, 
 
 BAL31 (`doc-rcmp-1973-11-27-bal31-telex-n73-164`, p. 1944) went to the NRC Meteor Centre. It puts the first sighting at about 8:00 PM on the Okanese reserve, 9 miles north and 3 east of Balcarres. It puts the constables' sighting at 9:30 to 10:00 PM, 6 miles north and 3 1/2 west south-west of the town, still under observation at 10:15 PM. It gives lights orange-red with an occasional green flash, and says the shape could not be made out. It records the Moose Jaw base and Department of Transport checks. BAL32 (`doc-rcmp-1973-11-28-bal32-telex-and-correction-n73-164`, pp. 1945-1946) adds clear weather, the mushroom shape, 150 ft and no sound, and a service message corrects its first line.
 
-The Canadian Forces Station Yorkton message of 281700Z (`doc-cfs-yorkton-1973-11-28-ufo-sighting-telex-n73-164`, p. 1947) gives the first sighting as 0140Z, which is 7:40 PM CST by our conversion, about five minutes long, and a second sighting of several hours ending at 0600Z, which is midnight CST (computed). It places the first sighting at the Star Blanket reserve about 13 miles north-east of Balcarres and mentions port holes and a rifle telescope.
+The Canadian Forces Station Yorkton message of 281700Z (`doc-cfs-yorkton-1973-11-28-ufo-sighting-telex-n73-164`, p. 1947) gives the first sighting as 0140Z, which is 7:40 PM CST by conversion, about five minutes long, and a second sighting of several hours ending at 0600Z, which is midnight CST (computed). It places the first sighting at the Star Blanket reserve about 13 miles north-east of Balcarres and mentions port holes and a rifle telescope.
 
 ## Checks and the remark on witnesses (analyses)
 

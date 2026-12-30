@@ -52,7 +52,7 @@ Times: the card heads the case 1 May and gives 0305Z on 2 May. Local time at Goo
 
 | Analysis | Author | Family | Stance |
 |---|---|---|---|
-| `ana-bluebook-1953-05-01-goose-afb-labrador-preparing-officer-meteorological` | Goose AFB intelligence, preparing officer (unnamed) | meteorological | reads the case as caused by meteorological phenomena; lack of radar tends to support it; the 30 minutes, white colour and speed do not obviously fit |
+| `ana-bluebook-1953-05-01-goose-afb-labrador-preparing-officer-meteorological` | Goose AFB intelligence, preparing officer (unnamed) | meteorological | reads the case as caused by meteorological phenomena; lack of radar tends to support it |
 | `ana-bluebook-1953-05-01-goose-afb-labrador-hq-comment-unidentified` | Air Force headquarters comment on the teletype (originator not read) | not identified | unidentified; disagrees with the preparing officer; says the airline sighting may be related |
 | `ana-bluebook-1953-05-01-goose-afb-labrador-af-evaluation` | Blue Book | not identified | card marked Unidentified |
 | `ana-bluebook-1953-05-02-130-mi-sw-goose-afb-af-evaluation` | Blue Book | not identified | listing evaluation Insufficient Data |

@@ -24,7 +24,7 @@ The card's first summary says B-25 pilots on a practice bombing run sighted what
 
 ### Stockton
 
-The second summary says a bright light approached the observers' plane from the north on a collision course and looked dimmer as it came closer. It then turned east and accelerated rapidly to high altitude, climbing at about 30 degrees. The card gives no duration for this line. The time is the subject of `cf-pittsburg-stockton-1953-stockton-time`: the card's 21/0730Z converts to 2330 PST on 20 February (our computation), and NICAP gives 10:30 p.m. The two differ by an hour, and no source says which is right or whether either is a time-zone slip.
+The second summary says a bright light approached the observers' plane from the north on a collision course and looked dimmer as it came closer. It then turned east and accelerated rapidly to high altitude, climbing at about 30 degrees. The card gives no duration for this line. The time is the subject of `cf-pittsburg-stockton-1953-stockton-time`: the card's 21/0730Z converts to 2330 PST on 20 February (computed), and NICAP gives 10:30 p.m. The two differ by an hour, and no source says which is right or whether either is a time-zone slip.
 
 ## 3. Blue Book's treatment
 

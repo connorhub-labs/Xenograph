@@ -56,7 +56,7 @@ The two parents and the three children are not named: `witness:aveley-1974-drive
 | `ana-collins-1978-aveley-investigators-reading` | Andrew Collins for UFOIN, 1978 | investigators' abduction reading | reads the account as an interrupted journey with reported abduction; judges the hypnosis and the separate recollections against a family-planned prank; notes the family had seen a May 1976 television programme that could be a source (a point that complicates his reading); notes differences between husband and wife |
 | `ana-pararational-2025-aveley-prosaic-readings` | ParaRational web page, about 2025 | everyday and psychological readings | lists, without naming any critic, false memory under hypnosis, natural fog, electrical faults, shared delusion and 1970s television; responds to the first, stance disagrees |
 
-The two stand side by side with equal weight; neither is a finding about the night. The skeptic page is a list of positions without a named author or any 1974 evidence, and the archive treats it as exactly that.
+The two stand side by side with equal weight; neither is a finding about the night. The skeptic page is a list of positions without a named author or any 1974 evidence.
 
 ## 6. Conflicts
 
@@ -79,4 +79,4 @@ Three ledger entries (the missing three hours; the light and mist; the hypnosis 
 
 ## 10. What is missing
 
-No 1974 press, police, Ministry of Defence or National Archives record of the night was found. The National Archives' public guidance indicates the Ministry stopped following up public reports after 1973; that is an inference about why no file turned up, not a finding. A Thurrock Express article by Collins (1977) and the UFOIN report are known but not located. Leads that need a library, newspaper archive or purchase: British Newspaper Archive (Essex papers, October-November 1974 and 1977), Thurrock Express and Romford Recorder archives, Collins's later books, Randles's 1988 book.
+No 1974 press, police, Ministry of Defence or National Archives record of the night was found. The National Archives' public guidance indicates the Ministry stopped following up public reports after 1973. A Thurrock Express article by Collins (1977) and the UFOIN report are known but not located. Leads that need a library, newspaper archive or purchase: British Newspaper Archive (Essex papers, October-November 1974 and 1977), Thurrock Express and Romford Recorder archives, Collins's later books, Randles's 1988 book.

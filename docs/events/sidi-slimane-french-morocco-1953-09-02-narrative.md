@@ -37,7 +37,7 @@ The change in the light's height (about 4,000 ft above the C-47 at first sight, 
 
 ## 7. The consultant's letter
 
-A letter of 23 November 1953 from a Blue Book consultant to a captain is filed in the Portland, Oregon case scan (`doc-bb-1953-09-03-portland-oregon`, file 2704, p. 2; signature blacked out). It says the Sidi Slimane sighting is definitely puzzling and will probably remain on the books as unexplained (`ana-bluebook-consultant-1953-11-23-sidi-slimane`). The archive records the letter as disagreeing with the Center's dogfight hypothesis, an inference from where it sits in the file; the letter as read does not mention the Center's message.
+A letter of 23 November 1953 from a Blue Book consultant to a captain is filed in the Portland, Oregon case scan (`doc-bb-1953-09-03-portland-oregon`, file 2704, p. 2; signature blacked out). It says the Sidi Slimane sighting is definitely puzzling and will probably remain on the books as unexplained (`ana-bluebook-consultant-1953-11-23-sidi-slimane`). The letter sits with the Center's dogfight hypothesis in the file; the letter as read does not mention the Center's message.
 
 ## 8. Later listings and retellings
 

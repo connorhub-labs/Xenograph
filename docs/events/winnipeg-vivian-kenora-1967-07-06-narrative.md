@@ -1,6 +1,6 @@
 # Winnipeg, Vivian and Kenora, 6-7 July 1967: the story as the sources tell it
 
-*Narrative companion to the event record `evt-winnipeg-vivian-kenora-1967-07-06` and the write-up [winnipeg-vivian-kenora-1967-07-06.md](winnipeg-vivian-kenora-1967-07-06.md). Every statement is attributed to the source that makes it; record IDs in `code` lead to the records. Where sources disagree, both versions are given with the `cf-` ID. Local time is Central Daylight (GMT minus 5 h); the conversions are ours. The sources are mostly one file and are thin elsewhere; the Source mix section says where.*
+*Narrative companion to the event record `evt-winnipeg-vivian-kenora-1967-07-06` and the write-up [winnipeg-vivian-kenora-1967-07-06.md](winnipeg-vivian-kenora-1967-07-06.md). Every statement is attributed to the source that makes it; record IDs in `code` lead to the records. Where sources disagree, both versions are given with the `cf-` ID. Local time is Central Daylight (GMT minus 5 h); the conversions are computed. The sources are mostly one file and are thin elsewhere; the Source mix section says where.*
 
 ## Summary
 

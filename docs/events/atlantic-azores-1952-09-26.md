@@ -37,7 +37,7 @@ One sighting, one report (`bluebook-1952-09-26-410n-350w`), one Air Force evalua
 
 ## 3. Conflicts and open questions
 
-- `cf-atlantic-position` (open): the listing's coordinates versus "400 miles NNW of the Azores". By our own computation the listing's point lies west-north-west of the islands, about 375 to 550 statute miles from Faial and Sao Miguel. Both may be rough; nothing is picked.
+- `cf-atlantic-position` (open): the listing's coordinates versus "400 miles NNW of the Azores". By computation the listing's point lies west-north-west of the islands, about 375 to 550 statute miles from Faial and Sao Miguel. Both may be rough; nothing is picked.
 - `oq-atlantic-file`: where is file 2126? Not among roll 15 frames 830-915, and not in the archive.org September 1952 items.
 - `oq-atlantic-time-zone`: the zone of 11:16 p.m. is not stated, so the local date is open.
 - `oq-atlantic-reasoning`: what the crew reported, whether radar or another plane was involved, and why the case was left unidentified.

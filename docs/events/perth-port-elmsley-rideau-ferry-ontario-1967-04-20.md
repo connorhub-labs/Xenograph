@@ -53,4 +53,4 @@ Official: the file only (one telegram, one memo, four annexes), all from one con
 
 ## 7. People
 
-Officials: `person:const-ryckman-opp-perth` (sender of the telegram and one of the two constables of Annex D), `person:const-johnson-opp-perth` (the other constable of Annex D), `person:const-fournier-opp-perth` (Annex A), `person:w-bain-dops` (the memo's signer). Private witnesses have pseudonymous IDs (`witness:perth-1967-driver`, `witness:perth-1967-passenger`, `group:port-elmsley-1967-household`); the papers name them and we do not. The household includes minors, who are not named.
+Officials: `person:const-ryckman-opp-perth` (sender of the telegram and one of the two constables of Annex D), `person:const-johnson-opp-perth` (the other constable of Annex D), `person:const-fournier-opp-perth` (Annex A), `person:w-bain-dops` (the memo's signer). Private witnesses have pseudonymous IDs (`witness:perth-1967-driver`, `witness:perth-1967-passenger`, `group:port-elmsley-1967-household`); the papers name them; they are not named here. The household includes minors, who are not named.

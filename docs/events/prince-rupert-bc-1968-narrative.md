@@ -40,7 +40,7 @@ The report says the object disappeared quickly. It does not mention sparks.
 
 The 29 July cutting says Sunday night's sighting was believed to be a weather balloon with a flare hanging below, and that several off-duty policemen and other observers discounted it as that (`ana-pr1968-dailynews-helium-balloons-question`; `ana-canada-1968-07-28-prince-rupert-p0337b`, which attributes the same phrase). An anonymous sighter told the paper that sparks came off the flare because it was so low. A second witness near the hospital saw an orange light go north. The writer asks whether the cause was teenagers with helium balloons and flares.
 
-What the cutting does not say matters. It does not name the people who made the remark. It does not say that a balloon or a flare was found. And the paper of 29 July would have gone to press on the Sunday night, so the Sunday-night sighting it mentions may or may not be the 11:20 PM sighting in the RCMP report (`oq-pr1968-sunday-sighting`). The teletype's sparks and the anonymous sighter's sparks resemble each other, and the analysis record notes that. They are two accounts that may or may not concern the same light.
+What the cutting does not say matters. It does not name the people who made the remark. It does not say that a balloon or a flare was found. And the paper of 29 July would have gone to press on the Sunday night, so the Sunday-night sighting it mentions may or may not be the 11:20 PM sighting in the RCMP report (`oq-pr1968-sunday-sighting`). The teletype and the anonymous sighter both mention sparks. No source says whether the two accounts concern the same light.
 
 The same analysis keeps the Saturday light outside the balloon view: the cutting treats it as a separate, longer sighting and only asks about pranks.
 
@@ -58,7 +58,7 @@ At about 12:15 AM on 6 August two constables saw two star-like orange objects at
 
 ## 6. The RCMP report and its forwarding
 
-The detachment's report of 9 August treats the three sightings in turn, says no further sightings had been reported, and was forwarded on 14 August in triplicate with three newspaper clippings by the Inspector commanding the Sub-Division (`person:t-a-stewart-rcmp-1968`). His note says the investigation conducted at Prince Rupert failed to reveal the origin of the flying objects (`ana-pr1968-rcmp-origin-not-revealed`). The analysis record notes that this is an office remark. It names no test, and does not say whether plane movements, balloon releases or flares were checked. It neither proposes nor rules out an identification. The report treats the teletypes as covering the same sightings, though their details differ from it on date, direction and the third sighting.
+The detachment's report of 9 August treats the three sightings in turn, says no further sightings had been reported, and was forwarded on 14 August in triplicate with three newspaper clippings by the Inspector commanding the Sub-Division (`person:t-a-stewart-rcmp-1968`). His note says the investigation conducted at Prince Rupert failed to reveal the origin of the flying objects (`ana-pr1968-rcmp-origin-not-revealed`). This is an office remark. It names no test, and does not say whether plane movements, balloon releases or flares were checked. It neither proposes nor rules out an identification. The report treats the teletypes as covering the same sightings, though their details differ from it on date, direction and the third sighting.
 
 No reply from the NRC specific to Prince Rupert was found in the pages read.
 

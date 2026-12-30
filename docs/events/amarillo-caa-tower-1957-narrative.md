@@ -22,7 +22,7 @@ On 4 November the Lubbock Evening Journal quoted James A. Lee of Abilene, a NICA
 
 ## 4. Blue Book
 
-The Blue Book case listing has, under additional reported sightings that are not cases, an Amarillo entry dated 3 November, observer "Newsclipping", with no description and no evaluation (`bluebook-1957-11-03-amarillo-texas`; `doc-usaf-bb-case-listing-1947-1958`). It may be a clipping of this AP story, but that is an inference (`lnk-amarillo-1957-11-03-bluebook-listing`), and the file itself was not seen. Other Amarillo entries in Blue Book carry different dates and are not linked.
+The Blue Book case listing has, under additional reported sightings that are not cases, an Amarillo entry dated 3 November, observer "Newsclipping", with no description and no evaluation (`bluebook-1957-11-03-amarillo-texas`; `doc-usaf-bb-case-listing-1947-1958`). No source read says whether it is a clipping of this AP story (`lnk-amarillo-1957-11-03-bluebook-listing`), and the file itself was not seen. Other Amarillo entries in Blue Book carry different dates and are not linked.
 
 ## 5. The date
 

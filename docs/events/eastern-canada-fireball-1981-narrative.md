@@ -26,7 +26,7 @@ The RCC Halifax teletype (`doc-lac-1981-05-25-rcc-halifax-meteorite-observation-
 
 ## 2. Whether it is one occurrence
 
-None of the papers says the others describe the same light. Three give times within ten minutes (0120Z, 0123Z, 0130Z) and the NRC filed them under consecutive numbers N81/40A-D. The places are spread over roughly a thousand kilometres, which suits a high light seen from far apart, but that is a reading made here from the positions, not a finding by any paper. The Fredericton card's time is the exception: 10:23 AST is not the same hour as the others unless it means a different convention; a pm reading in AST would be 0223Z, about an hour later (`cf-fireball81-time-fredericton`, open). The card does not say which was meant.
+None of the papers says the others describe the same light. Three give times within ten minutes (0120Z, 0123Z, 0130Z) and the NRC filed them under consecutive numbers N81/40A-D. The places are spread over roughly a thousand kilometres. The Fredericton card's time is the exception: 10:23 AST is not the same hour as the others unless it means a different convention; a pm reading in AST would be 0223Z, about an hour later (`cf-fireball81-time-fredericton`, open). The card does not say which was meant.
 
 ## 3. Interpretations in the papers
 

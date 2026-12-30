@@ -16,7 +16,7 @@ The Grudge text (PDF p. 3, and `doc-amc-1949-08-project-grudge-report`, p. 83) s
 
 ## 3. Place: Phoenix or Cave Creek (`cf-cave-creek-location`)
 
-The card and the case listing (`doc-usaf-bb-case-listing-1947-1958`) say Phoenix. The check-list says a mine about eleven miles north or north-east of Cave Creek; the Grudge text says eleven miles north, north-east of Cave Creek. NICAP says about eleven miles north-north-east; Connors and Hall say eleven miles north of Cave Creek near Phoenix. The check-list gives Phoenix as the observer's place of residence, so the card may name the home town, but that is a reading, not something the file says. The conflict stays open.
+The card and the case listing (`doc-usaf-bb-case-listing-1947-1958`) say Phoenix. The check-list says a mine about eleven miles north or north-east of Cave Creek; the Grudge text says eleven miles north, north-east of Cave Creek. NICAP says about eleven miles north-north-east; Connors and Hall say eleven miles north of Cave Creek near Phoenix. The check-list gives Phoenix as the observer's place of residence. The conflict stays open.
 
 ## 4. The Air Force papers
 

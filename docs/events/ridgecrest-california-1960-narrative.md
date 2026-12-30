@@ -30,7 +30,7 @@ The record card (p. 1) is marked Unknown with "Unidentified" typed beside it. It
 
 ## 4. The UFO-research side: one NICAP line
 
-NICAP's chronology of 1960 (`doc-nicap-chronology-1960-ridgecrest-entry`, read second-hand) lists the case under 10 September as file 6962 with "2 light gray glowing objects", saucer or boomerang shaped, that swished when accelerating, and adds a query whether there were two sightings. The compile date is not established, and the observers' names printed there and in later lists are not recorded in this archive. The swish agrees with the file; the object count does not (`cf-ridgecrest-object-count`). One reading, offered as a lean only, is that a one-line digest merged the two shape views into two objects; the source of the figure is unknown (`oq-ridgecrest-nicap-two`).
+NICAP's chronology of 1960 (`doc-nicap-chronology-1960-ridgecrest-entry`, read second-hand) lists the case under 10 September as file 6962 with "2 light gray glowing objects", saucer or boomerang shaped, that swished when accelerating, and adds a query whether there were two sightings. The compile date is not established, and the observers' names printed there and in later lists are not recorded in this archive. The swish agrees with the file; the object count does not (`cf-ridgecrest-object-count`). The source of the figure is unknown (`oq-ridgecrest-nicap-two`).
 
 ## 5. Later retellings
 

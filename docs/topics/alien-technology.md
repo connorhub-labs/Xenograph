@@ -81,7 +81,7 @@ not read).
 
 **When it appeared.** The claim's first-appearance date is `conflicting` (`cf-rwc-release-month`). Book records give
 June 1997. Government Executive reported on 4 June 1997 that the publisher planned a July release
-(`doc-jacobson-1997-06-04-govexec-thurmond`). The compiler leans to a June first printing; a June 1997 report of copies
+(`doc-jacobson-1997-06-04-govexec-thurmond`). Neither is picked; a June 1997 report of copies
 on sale would settle it.
 
 **What was said about it.** Senator Strom Thurmond wrote the foreword. Government Executive reported on 4 June 1997
@@ -158,8 +158,7 @@ The new materials claim follows one thread through nine versions:
    on Earth. That text is paywalled and was read only through The Black Vault's account
    (`ana-davis-2020-07-off-world-vehicles`, `doc-blackvault-2020-08-05-aatip-slide`, `doc-nyt-2020-07-23-no-longer-in-shadows`).
    When the briefings took place is `conflicting` (`cf-mat-davis-briefing-date`): The Black Vault gives March 2020, and
-   search text attributed to the Times mentions an October briefing in a year that is not clear. The compiler has no
-   lean. The Defense Department, through Susan Gough as reported, said "off-world" was not an official term and a
+   search text attributed to the Times mentions an October briefing in a year that is not clear. Neither is picked. The Defense Department, through Susan Gough as reported, said "off-world" was not an official term and a
    related slide was not the department's position (`status_notes`).
 7. **2022.** Garry Nolan, Jacques Vallée and co-authors published laboratory methods for unusual materials and applied
    them to a fragment from Council Bluffs, Iowa (17 December 1977, now stub `evt-council-bluffs-1977-12-17`). They report

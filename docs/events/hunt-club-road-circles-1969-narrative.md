@@ -14,7 +14,7 @@ RCMP Headquarters (Insp. W. F. G. Perry, acting officer in charge of the Crimina
 
 ## 3. The Ottawa inquiry, 11 and 18 August
 
-Cst. R. J. Paruch of the Ottawa General Investigation Section wrote the report (`doc-lac-foia-p27-huntclub-ottawa-gis-report-1969-08-22`, dated 22 August, entries of 11 and 18 August). In our paraphrase:
+Cst. R. J. Paruch of the Ottawa General Investigation Section wrote the report (`doc-lac-foia-p27-huntclub-ottawa-gis-report-1969-08-22`, dated 22 August, entries of 11 and 18 August). In paraphrase:
 
 - On 11 August the caller handed over a sample of the substance mixed with field grass and took police to the spot, where no trace of the substance remained. The report offers, as "an apparent explanation", that he had picked it about a month earlier and normal weather could have destroyed remnants (`ana-rcmp-1969-08-22-weather-no-traces`).
 - The uncle had seen only the crystalline substance on the ground and nothing else unusual; his wife agreed.

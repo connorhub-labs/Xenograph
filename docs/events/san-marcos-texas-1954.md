@@ -33,7 +33,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 2. Where the sources disagree
 
-- **Time** (`cf-sm54-start-time`, open): about 23:20 CDT from the card's GMT group, against 10:20 p.m. (NICAP) and 22:20 (NARCAP). The lists are one hour earlier than the card's local equivalent, which is our own conversion; their time zone and source are not stated, and the message's own time cannot be read (`oq-sm54-time`).
+- **Time** (`cf-sm54-start-time`, open): about 23:20 CDT from the card's GMT group, against 10:20 p.m. (NICAP) and 22:20 (NARCAP). The lists are one hour earlier than the card's local equivalent, which is a conversion; their time zone and source are not stated, and the message's own time cannot be read (`oq-sm54-time`).
 
 ## 3. Interpretations on record
 

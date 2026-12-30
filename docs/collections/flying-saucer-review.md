@@ -30,7 +30,7 @@ The scans are published by IAPSOP, an online archive of spiritualist and occult 
 each with an OCR text layer, about 7 to 10 MB each. The magazine is presumed still in copyright. This archive cites the
 issues, summarises articles in its own words and links to the scans; it copies no scans, page images or text.
 
-The collection's "releases" are this archive's grouping of the issues by editor (section 4): a magazine has no releases
+The collection's "releases" group the issues by editor (section 4): a magazine has no releases
 in the sense of a government file release. The collection format fits otherwise: `kind: other`, the publisher is a
 private company, `members.events` are the existing events whose records cite an FSR article, and `members.documents` are
 the article records.
@@ -360,7 +360,7 @@ and officials acting in their role are named.
 <!-- xenograph:releases col-flying-saucer-review -->
 ### E1-DEMPSTER: Under Derek Dempster (1955), 1955 (5 files in the publisher's count)
 
-Grouped by editor by this archive; the magazine had no releases in the archival sense. Count is the IAPSOP files of vol. 1 (1955). The year of the change of editor is approximate; mastheads not checked in this period.
+Grouped by editor; the magazine had no releases in the archival sense. Count is the IAPSOP files of vol. 1 (1955). The year of the change of editor is approximate; mastheads not checked in this period.
 
 - **Records listed (files and documents about the release):** 14 (14 verified_ocr)
 - **Events with files in this release (3):** `evt-eclipse-flight-photographs-1954-06-30`, `evt-mantell-kentucky-1948-01-07`, `evt-spitsbergen-1947`

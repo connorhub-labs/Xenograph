@@ -8,7 +8,7 @@ A one-page typed note dated 19 January 1965 (`doc-cia-1965-01-19-patuxent-naval-
 
 ## 2. The CIA memo of 25 January 1965
 
-A CIA memo on a meeting with NICAP (`doc-cia-1965-01-25-national-investigation-committee-on-aerial-phenomena-nicap-case`) records Richard H. Hall, NICAP's acting director, giving this account on 19 January. It says the press reported a single object at a stated speed, and that the Air Force said faulty radar. The archive's reading of the page image gives 3,300 mph; a web summary of a NICAP-hosted copy (`doc-nicap-641219patuxent-rep3-hosted-copy-cia-memo`) says 3,800. Both are kept (`cf-patuxent-speed`, `oq-patuxent-speed`). A CIA evaluation of 26 January (`doc-cia-1965-01-26-evaluation-of-ufos`, `ana-cia-asi-1965-01-26-no-evidence-foreign-origin-or-threat`) refers to the report as attributed to malfunctioning radar circuitry.
+A CIA memo on a meeting with NICAP (`doc-cia-1965-01-25-national-investigation-committee-on-aerial-phenomena-nicap-case`) records Richard H. Hall, NICAP's acting director, giving this account on 19 January. It says the press reported a single object at a stated speed, and that the Air Force said faulty radar. The page image, as read, gives 3,300 mph; a web summary of a NICAP-hosted copy (`doc-nicap-641219patuxent-rep3-hosted-copy-cia-memo`) says 3,800. Both are kept (`cf-patuxent-speed`, `oq-patuxent-speed`). A CIA evaluation of 26 January (`doc-cia-1965-01-26-evaluation-of-ufos`, `ana-cia-asi-1965-01-26-no-evidence-foreign-origin-or-threat`) refers to the report as attributed to malfunctioning radar circuitry.
 
 ## 3. Press
 

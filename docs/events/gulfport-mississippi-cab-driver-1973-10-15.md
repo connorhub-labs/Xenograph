@@ -36,7 +36,7 @@ The record covers one driver's account to police and the later statements about 
 - `doc-cincinnatipost-1973-10-17-worlds-buzzing-with-ufo-talk`: Cincinnati Post, 17 Oct 1973, p. 1. Verified (page image); carries the "about 4 a.m. Tuesday" time.
 - `doc-nicap-1973-chronology-gulfport-biloxi-entry`: NICAP web chronology entry for 16 Oct 1973. Verified web text. Its "Ref. 5" is not defined in the part read.
 - `doc-webb-1976-year-of-the-humanoids`: Webb, 1976, partly read (`pages_checked`).
-- `doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down`: AP feature, 12 Oct 2013. Located, not read by the compiler; mentions a Long Beach taxi driver and is only a possible match.
+- `doc-ap-2013-10-12-man-says-1973-ufo-incident-turned-life-upside-down`: AP feature, 12 Oct 2013. Located, not read; mentions a Long Beach taxi driver and is only a possible match.
 - `doc-midimagic-ufoprank`: hobbyist list. Located; only a search summary was seen.
 - `doc-rr0-1973-10-gulfport-taxi-entry`: French chronology entry; read from a saved copy; no address recorded.
 

@@ -55,7 +55,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 3. What was said
 
-| Who | Statement (our summary) | Source |
+| Who | Statement (summary) | Source |
 |---|---|---|
 | Paul Kurtz, for CSICOP | Called the papers counterfeit and a deliberate act of deception | Reuters story, 26 August (`doc-nyt-1987-08-26-mj12-false`, secondary only) |
 | Philip Klass | Questioned the date style, the Truman signature and the July 1954 calendar | `doc-klass-1987-skeptical-inquirer-mj12-1` |

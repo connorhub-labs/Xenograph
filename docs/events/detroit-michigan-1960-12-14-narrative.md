@@ -18,7 +18,7 @@ He later asked his class of 25 whether anyone had seen it. One student said he h
 
 ## 4. The instructor's opinion
 
-By the memo, the instructor said this was not "flying saucer stuff", that he had worked all his life with high temperatures and described himself as a doctor in dynamics and physics, that the object was very hot, and that it might relate to a missile going at high velocity (`ana-detroit-1960-12-14-source-high-temperature-opinion`). The analysis record notes what complicates it: he could not estimate distance, and he said it was not meteorite season. The CIA office offers no reading of its own (`ana-cia-1960-12-16-detroit-office-forwards-report`).
+By the memo, the instructor said this was not "flying saucer stuff", that he had worked all his life with high temperatures and described himself as a doctor in dynamics and physics, that the object was very hot, and that it might relate to a missile going at high velocity (`ana-detroit-1960-12-14-source-high-temperature-opinion`). He could not estimate distance, and he said it was not meteorite season. The CIA office offers no reading of its own (`ana-cia-1960-12-16-detroit-office-forwards-report`).
 
 ## 5. Retellings and what is missing
 

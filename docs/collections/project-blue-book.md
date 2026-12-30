@@ -353,9 +353,7 @@ Haneda, Yaak, Bellefontaine, Presque Isle, Odessa, Catalina Island and Barra da 
   | Our entries, not INFO | 63 | 85 | 66 | 23 | 25 | 31 | 40 | 35 | 21 | 37 | 35 | 29 |
   | Our entries, INFO | 2 | 5 | 2 | 1 | 1 | 1 | 3 | 7 | 6 | 7 | 10 | 5 |
 
-  The shortfall is not explained. The short months hold most of the entries with two or more evaluations, so the Air
-  Force may have counted some of those more than once (an inference; the figures do not match exactly)
-  (`oq-bb-1953-listing-vs-official-count`).
+  The shortfall is not explained. The short months hold most of the entries with two or more evaluations (`oq-bb-1953-listing-vs-official-count`).
 - **Evaluations as written** (the 490 entries not marked INFO): astronomical 156, insufficient data 78, balloon 75,
   aircraft 68, "Other (...)" 50, includes unidentified 42, two or more other evaluations 14, other wording 4, none 3.
 - **Unidentified.** 42 entries have "unidentified" as the evaluation or as one of several, the same number as the
@@ -387,7 +385,7 @@ information-only line "KINROSS INCIDENT" dated 23 November.
 - **Coverage.** The Air Force's yearly count for 1954 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 487 reports and 46
   unidentified. The 483 case entries not marked INFO are about 99% of 487. The remaining four are not identified
   (`oq-bb-1954-listing-vs-official-count`).
-- **By month** (our case entries not marked INFO / reports received per month in Table 1 of Section V, chapter 2 of the
+- **By month** (case entries not marked INFO / reports received per month in Table 1 of Section V, chapter 2 of the
   Condon Report, `doc-condon-1968-scientific-study-ufos`): January 34/36, February 21/20, March 30/34, April 33/34,
   May 35/34, June 55/51, July 60/60, August 43/43, September 47/48, October 50/51, November 46/46, December 29/30. The
   two count different things, so the monthly differences do not identify missing entries.
@@ -519,14 +517,13 @@ Arlington, Virginia, 23 August; and Washington, D.C., 7 September.
 
 - **Still unmatched.** June to December differ by one or three at most; 27 of the 32 fall in January to May. Adding the
   not-case entries overshoots those months, and counting numbered evaluations or the "ten reports" style notes does not
-  reproduce them either. A late or early receipt date could move a report between months, which is an inference only.
+  reproduce them either.
   No single missing entry can be named from the listing. See `oq-bb-1956-listing-vs-official-count`.
 - **Evaluations as written** (case entries): astronomical 208, aircraft 130, insufficient data 121, balloon 85,
   "Other (...)" 55, unidentified 11, two or more evaluations 6, other wording 2, none or not legible 20.
 - **Unidentified.** 11 entries are typed "unidentified" (`oq-bb-1956-unidentified-lists`). Ten of them are on the Gross
   list. The eleventh, Wheelus AB, Libya, 18 October, is struck through in NARA's copy with a handwritten "Other (...)"
-  above it. The Gross list also has file 4270, near Quartzsite, Arizona, whose evaluation cannot be read on the film (a
-  grey block about as long as the word "UNIDENTIFIED", which is an inference, not a reading). Berliner's list
+  above it. The Gross list also has file 4270, near Quartzsite, Arizona, whose evaluation cannot be read on the film (a grey block). Berliner's list
   (`doc-nicap-berliner-bluebook-unknowns-list`) gives the same 11 for 1956 as the Gross list. Listing and lists together
   name 12; the other two of the official 14 were not found.
 - **File numbers.** 611 reports carry a Blue Book file number, from 3901 to 4578, on rolls 24-27
@@ -594,9 +591,7 @@ unidentified.
 | December | 136 | 132 | 4 | 136 | 0 |
 | Year | 1,006 | 987 | 19 | 1,008 | -2 |
 
-- **The shortfall of 19.** No missing case can be named: the number run shows no case without an entry. The closeness
-  of the official months to the number counts suggests that the official figure counts file numbers, including those
-  of the not-case lists. This is an inference, not a documented counting rule, and it does not match to the unit.
+- **The shortfall of 19.** No missing case can be named: the number run shows no case without an entry. No source read says how the official figure was counted.
 - **Evaluations as written** (case entries): astronomical 326, aircraft 210, insufficient data 191, balloon 113,
   "Other (...)" 110, two or more evaluations 19, unidentified 14, other wording 3, none 1.
 - **Unidentified.** 14 entries, the same number as the fact sheet, and all 14 match the Gross list by file number, date
@@ -812,7 +807,7 @@ in the observer or evaluation column; and the run of Echo I satellite entries.
   unidentified. The 574 case entries are about 97% of 591 (721 entries with the not-case ones, about 122%). The 17 fewer
   are not identified (`oq-bb-1961-listing-vs-official-count`).
 - **By month.** The Condon Report's Table 1 (`doc-condon-1968-scientific-study-ufos`, Sect. V ch. 2) counts reports
-  *received* each month; our columns count sightings, so the two are not the same measure.
+  *received* each month; the listing columns count sightings by date, so the two are not the same measure.
 
 | 1961 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -872,12 +867,7 @@ RETURNS)"; 70 "Satellite" evaluations; and many mid-Pacific coordinate entries f
 - **The difference.** NARA's file numbers run from 7770 (the first 1962 entry; 7769 is the December 1961 not-case group)
   to 8252 (the December 1962 not-case group; January 1963 begins at 8253) with no gap: 464 on case entries and 19 on
   not-case groups. Four case entries have no number of their own. Two of them, Westfield (26 March) and Palmer (27 March),
-  repeat the day and place of May cases 7930 and 7931, and March without them matches Table 1; reading them as second
-  typings of the May cases is an inference, and their records are kept. The listing would then hold 466 cases, 8 short.
-  Typed second evaluations account for as many as 5 in June (Columbus, Georgia has four; Beloit and Richmond two each)
-  and 1 in August (Liberal) if each was counted as a report, which is also an inference (April's West Manchester entry
-  has two and April already agrees, unless the Eureka line is left out). One report in September and one in October have
-  no such lead (`oq-bb-1962-listing-vs-official-count`). No January 1963 or December 1961 page of NARA's copy carries a
+  repeat the day and place of May cases 7930 and 7931, and March without them matches Table 1. Their records are kept. Without them the listing holds 466 cases, 8 short. Some entries carry typed second evaluations: in June, Columbus, Georgia has four, and Beloit and Richmond two each; Liberal in August and West Manchester in April have two (`oq-bb-1962-listing-vs-official-count`). No January 1963 or December 1961 page of NARA's copy carries a
   1962 case.
 - **Evaluations as written** (case entries): astronomical 132, insufficient data 92, satellite 77, aircraft 67, "Other
   (...)" 62, balloon 18, unidentified 16, two or more evaluations 4.
@@ -1210,8 +1200,7 @@ the visual and photograph parts.
   16 are on the Gross list of cases left unexplained (all of its 1967 entries); Lake Charles, Louisiana (18 October) is
   not. A second reading of every case page found no other entry with the word. Berliner's list
   (`doc-nicap-berliner-bluebook-unknowns-list`) has 17 for 1967, with Lake Charles and a Galesburg entry of 9 March, which
-  the listing carries only inside the 6-11 March Galesburg and Moline entry (probably its second "unidentified" observer
-  line). That accounts for 18. One of the 19 was not found in the listing or either list
+  the listing carries only inside the 6-11 March Galesburg and Moline entry (which has two "unidentified" observer lines). The lists and the listing together name 18. One of the 19 was not found in the listing or either list
   (`oq-bb-1967-unidentified-lists`).
 - **File numbers.** 801 reports carry a Blue Book file number and roll pointer, from 11247 to 12189, on rolls 68-77
   (`doc-nara-t1206-roll-68` to `-77`): 73 were read in NARA's margin and agree with a count between two numbered cases on
@@ -1240,8 +1229,7 @@ AFB, California (6 October, typed "Vandenburg").
   In all, 514 light reports (382 case, 132 not-case) and 375 evaluation analyses.
 - **Coverage.** The Air Force's yearly count for 1968 (`doc-usaf-ufo-fact-sheet-attachment-2`) is 375 reports and 3
   unidentified. The 373 typed case entries plus the two handwritten ones that carry an evaluation make 375. With the
-  seven handwritten lines that carry none, there are 382. That the count left those seven out is an inference from the
-  arithmetic, not something a document read here says (`oq-bb-1968-listing-vs-official-count`).
+  seven handwritten lines that carry none, there are 382. No document read here says how 375 was counted (`oq-bb-1968-listing-vs-official-count`).
 - **Handwritten case lines.** With an evaluation: Wyoming (June, file 12352) and Minot AFB, North Dakota (24 October,
   file 12548, roll 82; the handwritten evaluation is only partly legible). Without one: Albuquerque, New Mexico, or New
   Mexico (files 12251, 12335, 12350A, 12463, 12498A, 12514A) and a line whose place is not legible (12297A). The Minot

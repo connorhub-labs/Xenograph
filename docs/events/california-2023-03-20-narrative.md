@@ -6,7 +6,7 @@
 
 The report `rpt-2023-03-20-california-skywatch-nid` holds what the form says. Its header reads "SKYWATCH INCIDENT REPORT" with the primary code "UNIDENTIFIED AERIAL PHENOMENON". The date and time field is written "21 :19 03/20/2023" and the footer repeats an ISO-style stamp; neither names a time zone, so no conversion is made here (`oq-california0320-zone`). The status is Closed, the operator type Military, and the form is marked as paged. Origin, destination, "POD" and reporting-facility fields carry short codes that the page does not expand (`oq-california0320-codes`). The callsign, plane, tail number and operator fields are blank in the text layer; the release catalog (`doc-pursue-catalog-2026`) marks the file as redacted (`oq-california0320-redaction`).
 
-The remarks say, in our paraphrase, that the plane detected the phenomenon off its right side while westbound at FL200, 41 NM northwest of "N ID", and that the phenomenon was at about FL190. Flight levels are pressure altitudes, so the two figures agree in size with the catalog's "20,000" and "19,000" feet; they are not treated as conflicting.
+The remarks say, in paraphrase, that the plane detected the phenomenon off its right side while westbound at FL200, 41 NM northwest of "N ID", and that the phenomenon was at about FL190. Flight levels are pressure altitudes, so the two figures agree in size with the catalog's "20,000" and "19,000" feet; they are not treated as conflicting.
 
 ## 2. Where is "N ID"?
 

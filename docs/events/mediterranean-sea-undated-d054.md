@@ -46,7 +46,7 @@ No analysis proposing an identification of this object was found, so no explanat
 
 ## Conflicts
 
-- `cf-d054-location`: "Mediterranean Sea" (catalog); coordinates 363453N 0255943E in the report (our reading, computed: 36°34'53"N, 25°59'43"E, south Aegean north of Crete); an aggregator map pin at 35N 18E; "between Greece and Turkey" (press gloss, not in the report). Open.
+- `cf-d054-location`: "Mediterranean Sea" (catalog); coordinates 363453N 0255943E in the report (computed: 36°34'53"N, 25°59'43"E, south Aegean north of Crete); an aggregator map pin at 35N 18E; "between Greece and Turkey" (press gloss, not in the report). Open.
 
 ## Open questions
 

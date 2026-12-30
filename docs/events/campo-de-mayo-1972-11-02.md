@@ -22,7 +22,7 @@ On the evening of 2 November 1972 the crew of a Gendarmería Nacional Cessna 182
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix.** Official: the Air Force office's three annual reports (`doc-ciae-informe-2017`, `-2018`, `-2025`), read for this case only; the Gendarmería file and EANI report 1/72 are known but unseen. Press: one regional report (10 Sep 2015), not read by us; no 1972 press found. UFO-research: CEFORA pages, a 2012 blog post and the relayed objection, all second-hand. Skeptic and academic: only the office's own references to barium-cloud literature. The official side dominates.
+**Source mix.** Official: the Air Force office's three annual reports (`doc-ciae-informe-2017`, `-2018`, `-2025`), read for this case only; the Gendarmería file and EANI report 1/72 are known but unseen. Press: one regional report (10 Sep 2015), not read; no 1972 press found. UFO-research: CEFORA pages, a 2012 blog post and the relayed objection, all second-hand. Skeptic and academic: only the office's own references to barium-cloud literature. The official side dominates.
 
 ## 1. Scope
 
@@ -42,7 +42,7 @@ The principal witness is a retired Gendarmería commander (`witness:campo-de-may
 
 - **Read as text layer:** the three Air Force reports, only the Campo de Mayo pages: `doc-ciae-informe-2017` printed pp. 45-47, `doc-ciae-informe-2018` PDF pp. 43-48, `doc-ciae-informe-2025` PDF pp. 92-104. The shared records of these reports keep their own reading status; what was read for this event is on its analyses and timeline.
 - **Known, not located:** the Gendarmería file (`doc-gendarmeria-1972-cessna-campo-de-mayo-expediente`) and EANI 1/72 (`doc-eani-1972-informe-1-72-rigel-05`).
-- **Located, summaries not read by us:** `doc-aeroespacio-2017-02-caso-enigmatico-esclarecido-cefae`, `doc-cefora-archivos-111-campo-de-mayo`, `doc-cefora-archivos-195-2017-02-23-campo-de-mayo`, `doc-tiemposur-2015-09-10-cefora-desclasifico-gendarmeria`, `doc-inexplicata-2012-01-04-corrales-argentina-1972`.
+- **Located, summaries not read:** `doc-aeroespacio-2017-02-caso-enigmatico-esclarecido-cefae`, `doc-cefora-archivos-111-campo-de-mayo`, `doc-cefora-archivos-195-2017-02-23-campo-de-mayo`, `doc-tiemposur-2015-09-10-cefora-desclasifico-gendarmeria`, `doc-inexplicata-2012-01-04-corrales-argentina-1972`.
 
 ## 5. Analyses
 
@@ -54,4 +54,4 @@ Seven, all open: `cf-campo-de-mayo-launch-time` (20:28 versus 20:25 planned), `c
 
 ## 7. Open questions
 
-Five: `oq-campo-de-mayo-file` (the file's own text), `oq-campo-de-mayo-eani` (launch report details), `oq-campo-de-mayo-geometry` (whether a cloud released near 170 km over La Rioja fits the reported bearing and elevation; not tested by the office in the pages read or by us), `oq-campo-de-mayo-press` (any 1972 press) and `oq-campo-de-mayo-witness` (the witness's own account today).
+Five: `oq-campo-de-mayo-file` (the file's own text), `oq-campo-de-mayo-eani` (launch report details), `oq-campo-de-mayo-geometry` (whether a cloud released near 170 km over La Rioja fits the reported bearing and elevation; not tested by the office in the pages read), `oq-campo-de-mayo-press` (any 1972 press) and `oq-campo-de-mayo-witness` (the witness's own account today).

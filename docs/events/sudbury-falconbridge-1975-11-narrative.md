@@ -10,7 +10,7 @@ or atmospheric causes. Those come from second-hand sources only. No verdict is g
 
 ## 11 November: police and nurses
 
-Times in the telexes are in Z (UTC); local time is five hours earlier, a conversion that is ours.
+Times in the telexes are in Z (UTC); local time is five hours earlier (converted).
 
 At about 0800Z six nursing staff at a seniors' home reported an object that seemed to hover over the Sudbury stadium, very
 bright and low, then shot upward; the telex gives 1 h 55 min and says it was still visible when police came

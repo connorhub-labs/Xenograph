@@ -50,7 +50,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 Only Brandon's request is recorded as a proceeding statement; OSI's advice is the attributed analysis
 `ana-afosi-fbi-1988-mj12`, and the teletype's own wording is in the claims ledger.
 
-| Who | What (our summary) | Source |
+| Who | What (summary) | Source |
 |---|---|---|
 | OSI, as relayed by FBI Headquarters | Advised the FBI about the document (wording garbled in the OCR; later summaries: no such committee was authorized and the document is not authentic) | `ana-afosi-fbi-1988-mj12`; `doc-fbi-vault-majestic-12`; `doc-skeptoid-2016-07-19-majestic-12` |
 | FBI Headquarters | After relaying OSI's advice, called the document "completely bogus" and closed the case | `doc-fbi-vault-majestic-12`, teletype pp. 2-3 |

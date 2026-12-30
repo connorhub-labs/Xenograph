@@ -24,7 +24,7 @@ The form describes a single orange, bean-shaped object with no sound, a colour t
 
 ## 5. The statements
 
-One written statement is by a man who was visiting friends with his wife and left their residence at about 2230. He saw a dark orange, explosion-like flash in the east, visible about 3 seconds, then gone; he put it at about 15 miles and 20,000 ft and the size of a pea at arm's length. This is most likely the technical sergeant's statement, but the file page read does not say so, and that match is an inference.
+One written statement is by a man who was visiting friends with his wife and left their residence at about 2230. He saw a dark orange, explosion-like flash in the east, visible about 3 seconds, then gone; he put it at about 15 miles and 20,000 ft and the size of a pea at arm's length. The file page read does not say whether this is the technical sergeant's statement.
 
 A second statement describes people sitting outside who saw a very orange object appear in the northern sky, as if a light had been switched on. It stayed motionless 15-20 seconds then vanished, at roughly 5 miles and 9,000 ft; its size is likened to a small dirigible; it was about twice as long as wide, with no flicker or smoke. The writer thought conventional planes could not account for it and that ionisation of the air might. The figures here are OCR-level (`oq-sa-ocr`).
 
@@ -44,7 +44,7 @@ All are attributed and none outranks another.
 - Blue Book (card, listing): Unknown / UNIDENTIFIED, with no reasoning given in the pages read.
 - Kelly AFB: no known activity accounts for it (`ana-kelly-afb-1952-09-10-form-112-no-known-activity`).
 - The chemist: ordinary planes do not seem to fit; ionised air may. He added a difficulty: a reflection from a hot/cold air boundary would need a very large concave shape to reflect city lights at that brightness (`ana-sanantonio-1952-chemist-ionised-air`; OCR).
-- Another observer: it might be a plane exploding (`ana-sanantonio-1952-observer-aircraft-exploding`). The record card carries the remark; the card and teletype describe no fall or fragments, which the analysis record lists as a point against it.
+- Another observer: it might be a plane exploding (`ana-sanantonio-1952-observer-aircraft-exploding`). The record card carries the remark; the card and teletype describe no fall or fragments.
 
 Nothing in the file reports a check of astronomical, meteor, flare or flight records. No skeptic or academic analysis was found (`oq-sa-sky`).
 

@@ -59,7 +59,7 @@ In January 2022 the plant announced a system to counter unauthorized unmanned sy
 
 ## How it came out
 
-The Black Vault filed a FOIA request on 16 January 2024 for photos, videos, reports and communications about UAP and UFOs at Pantex and any contact with the Pentagon's UAP task force or AARO. NNSA's response of 11 July 2025 released seven records, and John Greenewald Jr. published an article the next day (`doc-blackvault-2025-07-12-pantex-drone-incursions`). The article's headline reads the records as confirming drone incursions, and it notes that they show no link to wider UAP investigations (`ana-blackvault-2025-px23-122-drone-incursion`, which partly agrees with the plant's categorisation). The analysis record notes that the article's wording was checked through a summary and should be re-read before quoting. Department of Energy-hosted copies carry a September 2026 path; the date comes from the web address only.
+The Black Vault filed a FOIA request on 16 January 2024 for photos, videos, reports and communications about UAP and UFOs at Pantex and any contact with the Pentagon's UAP task force or AARO. NNSA's response of 11 July 2025 released seven records, and John Greenewald Jr. published an article the next day (`doc-blackvault-2025-07-12-pantex-drone-incursions`). The article's headline reads the records as confirming drone incursions, and it notes that they show no link to wider UAP investigations (`ana-blackvault-2025-px23-122-drone-incursion`, which partly agrees with the plant's categorisation). The article's wording was checked through a summary only. Department of Energy-hosted copies carry a September 2026 path; the date comes from the web address only.
 
 ## Sources, and what is missing
 

@@ -20,7 +20,7 @@ The same day a Metabunk thread opened (`doc-metabunk-2023-baghdad-phantom-thread
 
 PURSUE Release 01 on 8 May 2026 published the mission report and a 5-second clip titled an unresolved UAP report, Middle East, May 2022. Its description says an area of contrast crosses the bottom third of the view from left to right at the two-second mark, and that the report called it a possible missile (`doc-pursue-dow-uap-pr019`, `ana-dow-2026-iraq-06may-unresolved`). The video page gives 1 May 2022 as "Date Taken".
 
-The same day a Metabunk poster, Kyle Ferriter, pointed out that the clip had been published in 2023 with its readouts visible (`ana-metabunk-2026-iraq-06may-same-footage`). The archive's own comparison agrees on the scene: the preview frame has the same ground pattern, the same linear bright feature at the bottom, and the north marker and brackets in the same places as the 2023 stills. The released frame lacks the readouts. This comparison rests on one preview frame and two of the six stills; the video itself was not viewed.
+The same day a Metabunk poster, Kyle Ferriter, pointed out that the clip had been published in 2023 with its readouts visible (`ana-metabunk-2026-iraq-06may-same-footage`). The released frame lacks the readouts. This comparison rests on one preview frame and two of the six stills; the video itself was not viewed.
 
 The grid in the mission report (38SMC531..961..) is also close to the grid on the 2023 stills (53949 96862, 53955 96862). The redactions prevent an exact match.
 

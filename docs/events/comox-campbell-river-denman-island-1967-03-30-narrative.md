@@ -18,7 +18,7 @@ Item H describes a particularly black night with no clouds and no moon, and list
 
 ## 4. Date and time
 
-The Z groups give 31 March. Converting to Pacific standard time (UTC-8) gives about 20:30 for sighting 2 and about 22:30 for sighting 1 on 30 March; the zone is the archive's assumption. The reports carry the 31 March file date. The archive keeps both as an open conflict, `cf-comox67-date`: one instant in two zones, nothing picked.
+The Z groups give 31 March. Converting to Pacific standard time (UTC-8) gives about 20:30 for sighting 2 and about 22:30 for sighting 1 on 30 March; the zone is assumed. The reports carry the 31 March file date. The archive keeps both as an open conflict, `cf-comox67-date`: one instant in two zones, nothing picked.
 
 ## 5. Neighbouring pages
 

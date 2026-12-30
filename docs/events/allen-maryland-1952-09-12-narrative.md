@@ -16,7 +16,7 @@ All facts in this section come from the case file (`doc-bb-1952-09-12-allen-mary
 
 **Conditions.** The sky was clear, visibility 10 miles, temperature 67 F, dew point 54. Winds aloft were from 090 degrees at 20 knots at both 5,000 and 10,000 ft. The report says low-level missions were possibly flown in the 26th Air Division (Defense) area. The file does not say what they were (`oq-allen52-missions`). No Moon or planet check has been made, because no source read gave one.
 
-**The Air Force handling.** The report was prepared by a first lieutenant of the 647th AC&W Squadron (`anon:allen-maryland-1952-09-12-647th-lieutenant`), who gave its evaluation line as F-3. The squadron checked all its electronic equipment and found no targets, and no interception was attempted (`ana-bluebook-1952-09-12-allen-maryland-647th-equipment-check`). That analysis is marked as one that complicates a plane hypothesis; the pages do not say what the equipment could see at that range and height, and radar would not bear on what the observers saw by eye.
+**The Air Force handling.** The report was prepared by a first lieutenant of the 647th AC&W Squadron (`anon:allen-maryland-1952-09-12-647th-lieutenant`), who gave its evaluation line as F-3. The squadron checked all its electronic equipment and found no targets, and no interception was attempted (`ana-bluebook-1952-09-12-allen-maryland-647th-equipment-check`).
 
 ## 2. The evaluations
 
@@ -26,7 +26,7 @@ Blue Book's papers do not use one term (`cf-allen52-evaluation`):
 - The evaluation sheet has Insufficient Data For Evaluation ticked, with the source rated Fair and the details Poor (`ana-bluebook-1952-09-12-allen-maryland-evaluation-sheet`, which responds to the listing analysis with `partly_agrees`).
 - The typed case listing, entry 18 of the September 1952 list at PDF p. 73, says Unidentified (`ana-bluebook-1952-09-12-allen-maryland-af-evaluation`).
 
-None of the three gives reasons or a date on the pages read. The Air Force papers may use the terms loosely; that is a reading, not something the file says. The three analyses have the same structure and none is ranked.
+None of the three gives reasons or a date on the pages read. The three analyses have the same structure and none is ranked.
 
 An unsigned handwritten margin note in the file (`ana-bluebook-1952-09-12-allen-maryland-margin-note-balloon`) compares the north-east movement with the 090-degree wind and concludes that the object "could not be a weather balloon". Its author and date are not stated, and it gives no balloon type, release or height data. It is the only identification hypothesis found in any source for this case, and it sets one aside.
 

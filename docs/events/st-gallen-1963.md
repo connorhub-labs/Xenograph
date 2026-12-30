@@ -43,7 +43,7 @@ The letter gives 20.04 for the burst on 14 August and the card gives GMT 14/1904
 
 Counts are in the table above.
 
-- `cf-st-gallen-name`: the place is St Gallen (card, letter), St. Galen (our report title, following the listing) and St. Calen (NICAP, the 2015 list). Open; the spelling only.
+- `cf-st-gallen-name`: the place is St Gallen (card, letter), St. Galen (the report's title here, following the listing) and St. Calen (NICAP, the 2015 list). Open; the spelling only.
 - `cf-st-gallen-duration`: 6 minutes on the card; about 5.5 minutes (4 + 1 + 0.5) in the letter. Open; nothing picked.
 
 ## 5. Open questions

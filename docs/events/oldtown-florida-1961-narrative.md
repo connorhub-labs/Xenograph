@@ -8,7 +8,7 @@ Two civilians about seven miles east-northeast of Oldtown, Florida, reported to 
 
 ## 1. The sighting
 
-The file's report (`bluebook-1961-11-21-oldtown-florida`) gives the time as 22 November 1961, 0030Z, which is 7:30 p.m. Eastern standard time on 21 November. The card's local-time line is blank, so the local evening is our conversion, not the file's wording. The place is about seven miles east-northeast of Oldtown, near 29 N 83 W; the card spells the town "Odltown", a typing slip.
+The file's report (`bluebook-1961-11-21-oldtown-florida`) gives the time as 22 November 1961, 0030Z, which is 7:30 p.m. Eastern standard time on 21 November. The card's local-time line is blank, so the local evening is a conversion, not the file's wording. The place is about seven miles east-northeast of Oldtown, near 29 N 83 W; the card spells the town "Odltown", a typing slip.
 
 The observers were two civilians, one with the State Road Department and one with a motor company. Their names are blacked out in the file and are not repeated here (`witness:oldtown-florida-1961-observer-1`, `-2`). The radar squadron's message calls both "very reliable"; that is the squadron's judgement, recorded in the claims ledger as such.
 

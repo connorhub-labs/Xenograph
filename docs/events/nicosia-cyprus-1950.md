@@ -60,7 +60,7 @@ No skeptic analysis exists in the sources, so none is recorded.
 
 ## 6. Conflicts
 
-One, open: `cf-nicosia-start-time`. The card and report give 1130Z; one witness statement gives about 1330 local; NICAP gives 1:30 p.m. They would be one moment if local time was UTC+2, which is our inference (the file names no time zone). The archive picks none.
+One, open: `cf-nicosia-start-time`. The card and report give 1130Z; one witness statement gives about 1330 local; NICAP gives 1:30 p.m. At UTC+2 they are one moment; the file names no time zone. The archive picks none.
 
 ## 7. Timeline
 

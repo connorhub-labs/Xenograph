@@ -38,9 +38,7 @@ The record card (p. 1) is the Air Force's evaluation (`ana-bluebook-1953-08-27-g
 
 ### The CENAP blog, 2014
 
-A German blog post of 21 December 2014 on the CENAP site, credited to SUNlite 4/2014 with no author named, covers the case in a series on Blue Book (`doc-cenap-2014-12-21-blue-book-teil-13`, read on the web page). It notes that the card names Antares twice and ends "Antares?"; gives Antares at azimuth 235-238 degrees, setting between 2230 and 2251; puts the disappearance at about 2300; and suggests a star followed in 7x50 binoculars. It reclassifies the case as probably Arcturus and Antares (`ana-cenap-2014-greenville-antares-arcturus`, which responds to the card and disagrees).
-
-Three things complicate that reading, as the analysis record notes. The card itself says Antares was not bright enough. The tower sources put the object to about 2330, later than the post's setting time. And the statements describe flashing colours and different directions of travel from two places. The post's figures were not recomputed here (`oq-greenville-antares`), and SUNlite 4/2014 was not seen.
+A German blog post of 21 December 2014 on the CENAP site, credited to SUNlite 4/2014 with no author named, covers the case in a series on Blue Book (`doc-cenap-2014-12-21-blue-book-teil-13`, read on the web page). It notes that the card names Antares twice and ends "Antares?"; gives Antares at azimuth 235-238 degrees, setting between 2230 and 2251; puts the disappearance at about 2300; and suggests a star followed in 7x50 binoculars. It reclassifies the case as probably Arcturus and Antares (`ana-cenap-2014-greenville-antares-arcturus`, which responds to the card and disagrees). The card itself says Antares was not bright enough. The tower sources put the object to about 2330. The post's figures were not recomputed here (`oq-greenville-antares`), and SUNlite 4/2014 was not seen.
 
 ### The forum post, 2025
 

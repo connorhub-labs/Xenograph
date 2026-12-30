@@ -36,7 +36,7 @@ Sheaffer's account, from his book *The UFO Verdict* (1981) and republished on hi
 |---|---|---|
 | Verdict on the photographs | Declared authentic by the Beaver County Times, per an undated NICAP page | Hartmann reproduces the image with an illuminated object (1969); Sheaffer sees little doubt of fabrication (1981, blog 2023) |
 | Place | "Beaver County" (hearing listing, 1966) and "Beaver, Pennsylvania" (NICAP, undated) | "North Eastern" (Condon, 1969) |
-| Identity of the hearing's photograph | Not stated in the stub's words beyond "Beaver County, Look, Times" | Candidate Beaver County photographs of August 1965, an inference not confirmed |
+| Identity of the hearing's photograph | Not stated in the stub's words beyond "Beaver County, Look, Times" | Candidate Beaver County photographs of August 1965, not confirmed |
 
 ## Still open
 

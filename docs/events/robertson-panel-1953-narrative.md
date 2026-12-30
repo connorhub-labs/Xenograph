@@ -44,7 +44,7 @@ In Part II Durant names the cases discussed in detail (p. 6): Bellefontaine, Ohi
 
 The panel report (Tab A, dated 17 January 1953; `ana-robertson-panel-1953-conclusions`) is short. Its conclusions: the evidence shows "no indication" that the phenomena constitute a direct physical threat to national security; the members believe no residuum of cases points to foreign artifacts capable of hostile acts or to a need to revise scientific concepts; but continued emphasis on reporting does, "in these parlous times", threaten the orderly functioning of the protective organs of government: it clogs channels with irrelevant reports, risks real indications of hostile action being ignored after false alarms, and cultivates a national mood in which hostile propaganda could induce hysteria and distrust of authority. Its recommendations: national security agencies should "strip the Unidentified Flying Objects of the special status they have been given and the aura of mystery", and should set up policies on intelligence, training and public education so the country's defenses and morale can recognize and react to true signs of hostile action, including a program to reassure the public that there is no evidence of hostile forces behind the phenomenon.
 
-The analysis record also notes what complicates it: the Navy analysts' view that the Tremonton objects were self-luminous and not birds, balloons or aircraft (p. 11).
+The Navy analysts' view was that the Tremonton objects were self-luminous and not birds, balloons or aircraft (p. 11).
 
 ## 6. What the members said off the record
 

@@ -19,7 +19,7 @@ From the card, the account and the typed report (`bluebook-1952-03-20-queen-anne
 
 ## 3. The lieutenant's notes and the listing
 
-Page 3 sets out three possibilities. On a jet plane, the notes say it would have to be about 2 miles away to match what was seen and would have been heard. At about 4 miles, the apparent speed would exceed any known speed. A meteor is not favoured because the light climbed. The page ends by noting that the Air Technical Intelligence Center had not identified the object (`ana-bluebook-1952-03-20-queen-annes-city-maryland-lieutenant-interview`). The analysis record notes what complicates this: the 2 to 4 miles used in the reasoning differ from the typed report's about 5 miles, so the speed argument depends on which estimate is taken. Some handwritten words are faint and the lieutenant's name was not read (`oq-qac-lieutenant`).
+Page 3 sets out three possibilities. On a jet plane, the notes say it would have to be about 2 miles away to match what was seen and would have been heard. At about 4 miles, the apparent speed would exceed any known speed. A meteor is not favoured because the light climbed. The page ends by noting that the Air Technical Intelligence Center had not identified the object (`ana-bluebook-1952-03-20-queen-annes-city-maryland-lieutenant-interview`). The reasoning uses 2 to 4 miles; the typed report gives about 5 miles. Some handwritten words are faint and the lieutenant's name was not read (`oq-qac-lieutenant`).
 
 Blue Book's case listing enters the case as UNIDENTIFIED under the place name "Queen Annes City" (`doc-usaf-bb-case-listing-1947-1958`, March 1952, entry 11). Why the listing uses that name is not known (`oq-qac-label`).
 

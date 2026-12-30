@@ -21,7 +21,7 @@ On 13 May ATIC asked Air Defense Command to check radar for the morning; the com
 ## 4. Evaluations
 
 - **Blue Book listing.** The typed case listing (`doc-usaf-bb-case-listing-1947-1958`, PDF p. 40, April 1952 entry 30) evaluates the case Unidentified, and the record card has the Unknown box ticked (`ana-bluebook-1952-04-24-bellevue-hill-vermont-af-evaluation`). Neither gives reasons.
-- **Card note.** The same card carries an unattributed remark that sunrise or near sunrise might cause phenomena (`ana-bluebook-1952-04-24-bellevue-hill-card-sunrise-note`, responding to the listing, disagreeing). The analysis record notes that the file contains no calculation and that the note does not say how sunrise would give blue objects first to the right and then to the left. The sun's position at the plane's position is unrecorded (`oq-bellevue-hill-sunrise`).
+- **Card note.** The same card carries an unattributed remark that sunrise or near sunrise might cause phenomena (`ana-bluebook-1952-04-24-bellevue-hill-card-sunrise-note`, responding to the listing, disagreeing). The sun's position at the plane's position is unrecorded (`oq-bellevue-hill-sunrise`).
 - **NICAP.** NICAP's case page and chronology list it as Blue Book unknown 1147, with no radar contact and no electromagnetic effects (`doc-nicap-520424-bellevue-hill-case-page`, `ana-nicap-bellevue-hill-listed-unknown`, agreeing with the listing). The pages carry notes by Brad Sparks and Rich Vitello, who cite Don Berliner, Project 1947 and Loren Gross's 1952 volume; they are undated.
 
 The listing and the NICAP entry agree on the category; the card note points the other way. They have the same structure and weight here.

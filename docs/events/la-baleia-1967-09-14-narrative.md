@@ -30,7 +30,7 @@ Aleixo ran interviews, truth-drug sessions, tests and a suggestibility demonstra
 
 ## 5. The dossier line and the date
 
-The dossier `doc-arx-0136` in the Arquivo Nacional has a typed chronology whose item 5 describes two figures about 2 m tall in tight green suits coming down from a disc about 20 m across onto a football field, a young witness who ran, a photograph and charred material he says he collected, and technicians of a civil group who went to the site. It is dated 24 September 1967 in the extracted report `brazil-1967-09-24-belo-horizonte-arx-0136e`. The text layer of the page is badly garbled and the page image was not examined, so the date is as extracted. The archive treats the line as probably the same event; `cf-baleia-date` lists 14 September (Aleixo, SBEDV, Rimes, O Tempo) and 24 September (the dossier line) and picks neither. A Correio do Povo item of 3 October fits either date.
+The dossier `doc-arx-0136` in the Arquivo Nacional has a typed chronology whose item 5 describes two figures about 2 m tall in tight green suits coming down from a disc about 20 m across onto a football field, a young witness who ran, a photograph and charred material he says he collected, and technicians of a civil group who went to the site. It is dated 24 September 1967 in the extracted report `brazil-1967-09-24-belo-horizonte-arx-0136e`. The text layer of the page is badly garbled and the page image was not examined, so the date is as extracted. The line is filed with this event; `cf-baleia-date` lists 14 September (Aleixo, SBEDV, Rimes, O Tempo) and 24 September (the dossier line) and picks neither. A Correio do Povo item of 3 October fits either date.
 
 ## 6. Retellings
 

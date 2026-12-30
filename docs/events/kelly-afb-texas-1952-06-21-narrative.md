@@ -24,7 +24,7 @@ The observer was interrogated at about 1430 on 22 June (p. 2). Part I is dated 2
 |---|---|
 | `cf-kelly0621-weather` | The report (p. 2) gives broken cumulus with tops at 6,000 ft, no upper layer, wind from the south-south-east at 25 mph; the certificate (p. 6) gives clear above with a thin cumulus layer below at about 8/10. |
 
-Nothing is picked. The two may describe different layers or viewpoints, but the file does not say. Separately, a web write-up says the report time was first typed 1430 and corrected in ink to 1230; the archive's reading of the file records 1230 only, so this is an open question, not a conflict (`oq-kelly0621-time`).
+Nothing is picked. The two may describe different layers or viewpoints, but the file does not say. Separately, a web write-up says the report time was first typed 1430 and corrected in ink to 1230; the file as read shows 1230 only, so this is an open question, not a conflict (`oq-kelly0621-time`).
 
 ## 5. Evaluation, listings and the UFO-research side
 

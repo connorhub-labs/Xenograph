@@ -4,7 +4,7 @@
 
 ## Summary
 
-At about 2 a.m. on Sunday 3 November 1957, a Plainview, Texas, woman told her local paper, she heard a sound like a big wind and thought a car was passing. The whole bedroom then lit up, and from the window she saw only a big flash of light to the north-west. She had not heard of the Levelland reports at the time. The Plainview Herald, in an item stamped 5 November 1957, wrote that Plainview "apparently" had been briefly visited by the object reported around the country in the previous three days. The item survives for us only as reproduced by the compiler Loren E. Gross, who asks whether it connects with the Levelland sightings, the last of which he puts at 1:15 a.m., and whether the object passed over Plainview. No official file, second witness or skeptic source has been found. The Herald page itself has not been seen.
+At about 2 a.m. on Sunday 3 November 1957, a Plainview, Texas, woman told her local paper, she heard a sound like a big wind and thought a car was passing. The whole bedroom then lit up, and from the window she saw only a big flash of light to the north-west. She had not heard of the Levelland reports at the time. The Plainview Herald, in an item stamped 5 November 1957, wrote that Plainview "apparently" had been briefly visited by the object reported around the country in the previous three days. The item was found only as reproduced by the compiler Loren E. Gross, who asks whether it connects with the Levelland sightings, the last of which he puts at 1:15 a.m., and whether the object passed over Plainview. No official file, second witness or skeptic source has been found. The Herald page itself has not been seen.
 
 ## 1. The sources
 

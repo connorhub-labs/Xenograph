@@ -45,7 +45,7 @@ The record card is marked UNIDENTIFIED (`ana-bluebook-1965-03-08-mt-airy-marylan
 | Time | 7:40 pm EST | 7:40 p.m. | about 1840 EST |
 | Direction | toward Camp David / U.S. 40 (letter) | not given | northeast |
 | Comparisons | flying wing or sideways blimp; long glider | none | traffic signal, tail fin, floating sensation |
-| Witness | father unnamed in our copy | named with job | named on page (not repeated here) |
+| Witness | father unnamed in the copy read | named with job | named on page (not repeated here) |
 
 ## 5. Source mix
 

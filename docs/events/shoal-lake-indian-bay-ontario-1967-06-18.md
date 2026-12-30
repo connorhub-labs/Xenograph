@@ -65,4 +65,4 @@ Official: rich (Training Command, headquarters, Forestry, NRC, 1967-1970). Press
 
 ## 7. People
 
-Private witnesses have pseudonymous IDs (`witness:shoal-lake-1967-boat-owner` and others); the papers name them and we do not. Officials: `person:paul-bissky`, `person:df-robertson-dops-1967`, `person:miller-rcmp-1967-supt`, `person:peter-millman`, `person:j-allen-hynek`, `person:r-c-tennyson`; `person:chris-rutkowski` for the blog.
+Private witnesses have pseudonymous IDs (`witness:shoal-lake-1967-boat-owner` and others); the papers name them; they are not named here. Officials: `person:paul-bissky`, `person:df-robertson-dops-1967`, `person:miller-rcmp-1967-supt`, `person:peter-millman`, `person:j-allen-hynek`, `person:r-c-tennyson`; `person:chris-rutkowski` for the blog.

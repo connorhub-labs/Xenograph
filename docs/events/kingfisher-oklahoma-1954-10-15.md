@@ -8,7 +8,7 @@
 
 - Report `bluebook-1954-10-15-kingfisher-oklahoma`: about 50 objects, V formation, much faster than jet planes, apparently solid, undersides illuminated, courses W-E, N-S and S-E on three occasions; witness category civilian, number not stated.
 - Analysis `ana-bluebook-1954-10-15-kingfisher-oklahoma-af-evaluation`: the Air Force evaluation entry is Unknown (Unidentified), with no reasoning in the file.
-- Conflict `cf-kingfisher54-time`: the card's overstruck date-time group is 0245Z, tied to no occasion; NICAP, UFOCAT and the 2026 Substack give 8:45 p.m. Nothing is picked. Read as Central standard time, 0245Z is 8:45 p.m. on the evening before the UTC date; that arithmetic is ours.
+- Conflict `cf-kingfisher54-time`: the card's overstruck date-time group is 0245Z, tied to no occasion; NICAP, UFOCAT and the 2026 Substack give 8:45 p.m. Nothing is picked. Read as Central standard time, 0245Z is 8:45 p.m. on the evening before the UTC date; that arithmetic is computed.
 - Pairing the three courses with the three dates in order is an inference; the card does not say.
 
 ## Open questions

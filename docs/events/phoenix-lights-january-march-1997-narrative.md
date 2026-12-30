@@ -1,6 +1,6 @@
 # Amber lights south of Phoenix, January to March 1997: narrative
 
-**Summary.** Between 22 January and 10 March 1997, by Lynne Kitei's account, amber lights appeared several times south of Phoenix; she filmed some from Paradise Valley and was told by a Sky Harbor controller that he had watched six of them. Everything known comes from Kitei's own accounts between 2004 and 2022 (`doc-azrepublic-2004-03-19-kitei`, `doc-kitei-2010-phoenix-lights-revised`, `doc-phoenixmag-2017-kitei-qa`, `doc-pnt-2022-03-phoenix-lights-oral-history`). No contemporary report was found. The book is cited from the archive's reading notes on it, which were not rechecked against the page.
+**Summary.** Between 22 January and 10 March 1997, by Lynne Kitei's account, amber lights appeared several times south of Phoenix; she filmed some from Paradise Valley and was told by a Sky Harbor controller that he had watched six of them. Everything known comes from Kitei's own accounts between 2004 and 2022 (`doc-azrepublic-2004-03-19-kitei`, `doc-kitei-2010-phoenix-lights-revised`, `doc-phoenixmag-2017-kitei-qa`, `doc-pnt-2022-03-phoenix-lights-oral-history`). No contemporary report was found. The book is cited from reading notes on it, which were not rechecked against the page.
 
 ## Background
 

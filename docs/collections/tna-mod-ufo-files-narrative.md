@@ -56,7 +56,7 @@ Four months after that release, the MoD changed its "How to report a UFO sightin
 
 The Register quoted the notice. It reported that a single desk officer had been reassigned, saving about £40,000 a year (`doc-register-2009-12-07-mod-ufo-office-shuts`).
 
-The internal reasoning became public only in June 2013 (section 6). The MoD's stated view is recorded as an attributed analysis, `ana-mod-2009-ufo-desk-closure`. That record also logs what complicates it: reports were rising sharply when the desk closed.
+The internal reasoning became public only in June 2013 (section 6). The MoD's stated view is recorded as an attributed analysis, `ana-mod-2009-ufo-desk-closure`. Reports were rising sharply when the desk closed.
 
 ## 5. 2010 to 2012: policy, letters and the Churchill story
 

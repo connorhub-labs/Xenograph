@@ -44,7 +44,7 @@ The record card (p. 1) lists two reports; the second is identified as Echo I and
 
 ## 5. The compiler's list
 
-A compiler's page of unexplained 1962 cases, which says it draws on a compilation copied from Air Force files in 1974, has an entry for 30 June 1962 in Richmond, Virginia, at 9 a.m., with a teenage witness, one red star-like light and no further details in the files (`doc-gross-bluebook-unexplained-1962`). Date, place and month match the file. The hour, the age of the witness, the number of lights and their colour do not (`cf-richmond62-gross-entry`, open). The entry may be this case summarised from the card alone, or the compiler's wording may differ for another reason; a copy of the compiler's source was not seen, so neither is asserted. The witness's surname given on that page is not recorded here.
+A compiler's page of unexplained 1962 cases, which says it draws on a compilation copied from Air Force files in 1974, has an entry for 30 June 1962 in Richmond, Virginia, at 9 a.m., with a teenage witness, one red star-like light and no further details in the files (`doc-gross-bluebook-unexplained-1962`). Date, place and month match the file. The hour, the age of the witness, the number of lights and their colour do not (`cf-richmond62-gross-entry`, open). No source says whether the entry is this case; a copy of the compiler's source was not seen. The witness's surname given on that page is not recorded here.
 
 ## 6. What the observer himself compared
 
