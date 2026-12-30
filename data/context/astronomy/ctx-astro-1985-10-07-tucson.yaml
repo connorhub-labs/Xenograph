@@ -1,0 +1,43 @@
+id: "ctx-astro-1985-10-07-tucson"
+record_type: "context"
+layer: "astronomy"
+about:
+  - "rpt-1985-10-07-tucson-airport-radar"
+  - "rpt-1985-10-07-tucson-police-helicopter"
+  - "rpt-1985-10-07-tucson-parked-plane-weather-radar"
+  - "rpt-1985-10-06-avra-valley-lights"
+  - "rpt-1985-10-07-agua-caliente-canyon-light"
+site:
+  name: "Tucson"
+  lat: 32.22
+  lon: -110.93
+time_window:
+  start: "1985-10-06T23:00-07:00"
+  end: "1985-10-07T02:00-07:00"
+  timezone: "MST (UTC-7)"
+fact: "The Moon, about half lit, rose at about 23:15 on 6 October and stood about 8 degrees up in the east-north-east (azimuth 63) at 00:00, 19 degrees (azimuth 70) at 01:00 and 31 degrees (azimuth 76) at 02:00."
+values:
+  moon_rise_local: "23:15"
+  moon_altitude_deg:
+    0000: 8
+    0100: 19
+    0200: 31
+  moon_azimuth_deg:
+    0000: 63
+    0100: 70
+    0200: 76
+  moon_illuminated: "about half"
+method: "Low-precision lunar position formula of the Astronomical Almanac, computed for 32.22 N 110.93 W."
+inputs:
+  - "Site 32.22, -110.93"
+  - "6 Oct 1985 22:30 to 7 Oct 02:00 MST"
+data_source:
+  - name: "Astronomical Almanac low-precision lunar formula"
+generated_by:
+  script: null
+  script_status: "not_in_repo"
+  run_on: "2026-12-30"
+limitations: "Accurate to about a degree; terrain horizon and cloud are not taken into account."
+record_meta:
+  created: "2026-12-30"
+  created_by: "xenograph (claude)"
