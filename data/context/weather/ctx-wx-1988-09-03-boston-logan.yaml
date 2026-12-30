@@ -1,0 +1,35 @@
+id: ctx-wx-1988-09-03-boston-logan
+record_type: context
+layer: weather
+about:
+- rpt-1988-09-03-ipswich-field-lights
+site:
+  name: Boston Logan airport, NOAA station 72509014739
+  lat: 42.36
+  lon: -71.01
+time_window:
+  start: 1988-09-03T01:00-04:00
+  end: 1988-09-03T02:00-04:00
+  timezone: EDT (UTC-4)
+fact: 'Boston Logan, 01:00 EDT 3 September 1988: scattered sky cover, unlimited ceiling, visibility 24 km, wind
+  from 250 degrees at 4.1 m/s, 19.4 C, dew point 14.4 C. 02:00: few clouds, visibility 16 km, wind 250 degrees at
+  4.6 m/s, 18.9 C. Pease (station 72605599999) reported clear to few clouds, 48 km visibility and light westerly
+  wind from 23:00 to 03:00 EDT. The nearer station at Beverly last reported at 22:00 EDT on 2 September: clear,
+  calm, 24 km.'
+method: Hourly observations read from the NOAA NCEI data service; UTC times converted to EDT.
+inputs:
+- NCEI global-hourly, stations 72509014739, 72605599999 and 72508899999, 2-3 September 1988
+data_source:
+- name: NOAA NCEI Access Data Service
+  identifier: '72509014739'
+  url: https://www.ncei.noaa.gov/access/services/data/v1
+  license: public domain (NOAA)
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Airport surface observations, not taken at the site.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
