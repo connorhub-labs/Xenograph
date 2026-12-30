@@ -8,7 +8,8 @@ description: A man disappeared from an isolated house at Duas Pontes, a district
   August 1962. His 12-year-old son told police and reporters that the night before a low shadow-like shape and voices had
   threatened the father, and that in the morning two small striped and black balls joined, raised dust and smoke, and the
   father vanished in the whirl. The police search found nothing; a psychiatrist found the boy normal; a judge, a canon and
-  a mill manager offered flight, crime or hallucination. The sources are the magazine's translation of one newspaper report,
+  a mill manager offered flight, crime or hallucination. The sources are the APRO Bulletin's report of September 1962
+  built on translated press stories and the police chief's report, the magazine's translation of one newspaper report,
   the national-archive dossier, and web pages that also report bones found in 1963. No 1962 newspaper page and no police file
   was read.
 period:
@@ -43,6 +44,7 @@ members:
     - brazil-1962-08-19-duas-pontes-village-diamantina-arx-0007
     - brazil-1962-08-duas-pontes-diamantina-distric-arx-0007-2
   documents:
+    - doc-apro-1962-09-fontes-man-kidnapped-by-globes
     - doc-fsr-1962-11-creighton-brazilian-abduction
     - doc-fsr-1962-12-unsigned-brazilian-abduction
     - doc-arx-0007
@@ -141,10 +143,23 @@ timeline:
         strength: secondary_only
   - when: Sept 1962
     start: 1962-09
-    what: Patrick Gross's catalogue names the APRO Bulletin of September 1962 as the earliest firm record he knows.
+    what: 'Patrick Gross''s catalogue names the APRO Bulletin of September 1962 as the earliest firm record he knows. That issue
+      (vol. 10 no. 5, pp. 1 and 3-5) carries Olavo Fontes''s front-page report, built on translated press stories of 26 August,
+      4 September and 22 September 1962 and on the Diamantina police chief''s report, which the article says it transcribes verbatim. It says
+      the vanishing was on 20 August after a night on 19 August, gives the house as about 28 km from Diamantina, and the boy''s
+      younger brothers as 6 and 2. It adds a man who fished near the house, said to have seen two balls over it at 4 p.m. on
+      19 August; the missing man''s account of two small figures digging near his house on 17 August; a physician''s sighting
+      of a disc two months earlier; reports of ball-shaped objects over Gouveia and Brasilia de Minas on 24 August; a psychiatric
+      examination that found the boy sane; a test in which the boy was shown a covered body; a hypnosis attempt that failed;
+      the boy''s arrival at Belo Horizonte on 30 August; and his transfer to military custody three days later. It says the police closed the inquiry about a month after the disappearance. Fontes''s closing
+      view that the evidence points to a disappearance linked to the two objects is his opinion.'
     sources:
       - ref: doc-gross-urecat-000037-duas-pontes
         strength: secondary_only
+      - ref: doc-apro-1962-09-fontes-man-kidnapped-by-globes
+        strength: verified_ocr_or_transcription
+    records:
+      - brazil-1962-08-19-duas-pontes-village-diamantina-arx-0007
   - when: Nov-Dec 1962
     start: 1962-11
     what: Flying Saucer Review prints Creighton's translation (vol. 8 no. 6, pp. 10-12).
@@ -188,10 +203,28 @@ conflicts:
           - doc-arx-0007
         value: 19 Aug evening, vanishing next morning
       - refs:
+          - doc-apro-1962-09-fontes-man-kidnapped-by-globes
+        value: night of 19 Aug, vanishing on the morning of 20 Aug (APRO Bulletin, Sept 1962, p. 3)
+      - refs:
           - doc-gross-urecat-000037-duas-pontes
         value: 17, 19 or 20 Aug in different retellings
     related_analyses: []
     next_step: 'the 1962 newspapers themselves.'
+  - id: cf-duas-pontes-rio-manso-date
+    record: brazil-1962-08-duas-pontes-diamantina-distric-arx-0007-2
+    field: date of the Rio Manso man's sighting
+    description: When the man fishing near the house is said to have seen two balls over it.
+    status: open
+    candidates:
+      - refs:
+          - doc-fsr-1962-11-creighton-brazilian-abduction
+          - doc-arx-0007
+        value: about a week before 19 Aug (as the timeline records it from the magazine and the dossier)
+      - refs:
+          - doc-apro-1962-09-fontes-man-kidnapped-by-globes
+        value: 4 p.m. on the evening of 19 Aug (APRO Bulletin, Sept 1962, p. 4)
+    related_analyses: []
+    next_step: the Diamantina police chief's report as transcribed in the APRO Bulletin and the dossier.
   - id: cf-duas-pontes-distance
     record: evt-duas-pontes-1962-08-19
     field: distance from Diamantina
@@ -204,6 +237,7 @@ conflicts:
         value: about 36 km
       - refs:
           - doc-fsr-1962-11-creighton-brazilian-abduction
+          - doc-apro-1962-09-fontes-man-kidnapped-by-globes
         value: 28 km
       - refs:
           - doc-fenomenum-2022-o-misterioso-caso-duas-pontes
@@ -253,6 +287,7 @@ conflicts:
     candidates:
       - refs:
           - doc-fsr-1962-11-creighton-brazilian-abduction
+          - doc-apro-1962-09-fontes-man-kidnapped-by-globes
         value: normal, no sign of lying
       - refs:
           - doc-fenomenum-2022-o-misterioso-caso-duas-pontes
@@ -268,6 +303,7 @@ conflicts:
     candidates:
       - refs:
           - doc-fsr-1962-11-creighton-brazilian-abduction
+          - doc-apro-1962-09-fontes-man-kidnapped-by-globes
         value: two younger brothers, 6 and 2
       - refs:
           - doc-gross-urecat-000037-duas-pontes
@@ -283,9 +319,9 @@ open_questions:
   - id: oq-duas-pontes-police
     question: Does a police or court file survive on the disappearance? None was found.
   - id: oq-duas-pontes-apro
-    question: What did the APRO Bulletin of September 1962 and Lorenzen's later book say? Neither was read.
+    question: What did Lorenzen's later book say? The APRO Bulletin of September 1962 has been read (see the timeline).
   - id: oq-duas-pontes-small-beings
-    question: Some retellings add small beings; the magazine article has none. Where did that first appear?
+    question: Some retellings add small beings; the magazine article has none, while the APRO Bulletin of September 1962 reports the father's earlier account of two small figures digging near his house. Where did small beings first appear in the boy's own account?
 claims_ledger:
   - claim: A 12-year-old told reporters and police that a man vanished in a dust whirl between two small objects.
     independent_sources: one boy; repeated to police, reporters, doctor
