@@ -1,0 +1,33 @@
+id: ctx-wx-1960-10-04-cressy
+record_type: context
+layer: weather
+about:
+  - australia-1960-10-04-cressy-b645647-p019
+site:
+  name: Western Junction, near Launceston, Tasmania
+time_window:
+  start: '1960-10-04'
+  end: '1960-10-04'
+  timezone: local (as printed, 1500K)
+fact: The meteorological summary in the RAAF file for 4 October 1960 shows a small closed depression over Tasmania,
+  frontal zones and a second trough; light or moderate rain ahead of the fronts, clearing at Launceston after 1500;
+  large cloud build-ups and cumulonimbus along the Western Tiers in the late afternoon, with thunderstorms reported
+  near the Tiers.
+values:
+  rain: light to moderate ahead of fronts; cleared at Launceston after 1500
+  cloud: large build-ups and CB along the Western Tiers
+method: Read from the page image of folio 48E in the file.
+inputs:
+  - doc-naa-a703-580-1-1-pt2 PDF p. 27
+data_source:
+  - name: Meteorological summary (Western Junction) in NAA A703 580/1/1 Part 2
+    ref: doc-naa-a703-580-1-1-pt2
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: The station is not the observers' home, and the summary does not describe the view to the east at the
+  time of the sighting.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
