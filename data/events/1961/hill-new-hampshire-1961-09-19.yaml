@@ -50,6 +50,7 @@ members:
     - rpt-1964-hill-hypnosis-account
   documents:
     - doc-apro-1963-03-fitch-experience-of-portsmouth-couple
+    - doc-apro-1972-01-unsigned-usaf-report-on-hill-case
     - doc-nashuatelegraph-1965-11-29-ufo-forum-speakers
     - doc-sunherald-1966-09-25-we-were-kidnapped
     - doc-fortworthstartelegram-1966-10-12-hypnosis-blank-spots
@@ -448,6 +449,17 @@ timeline:
         strength: verified_ocr_or_transcription
       - ref: doc-fish-1974-mufon-journey-into-star-map
         strength: verified_ocr_or_transcription
+  - when: Jan-Feb 1972 (APRO Bulletin)
+    start: '1972-01-01'
+    what: APRO's Bulletin (Jan-Feb 1972, p. 6) says it has obtained the Air Force information report from the 100th Bomb Wing and
+      prints the attached controller's log extract, which it gives as 0614 local on 20 Sep 1961, with a short account of the
+      report's conclusion. It adds that the official explanation was first optical conditions and was later changed to insufficient
+      data.
+    records:
+      - ana-pease-1961-radar-possible-relationship
+    sources:
+      - ref: doc-apro-1972-01-unsigned-usaf-report-on-hill-case
+        strength: verified_ocr_or_transcription
   - when: '1974'
     start: '1974-06-01'
     what: An Air Command and Staff College study criticises Blue Book's handling of the case.
@@ -726,6 +738,19 @@ conflicts:
       - ana-klass-1975-radar-documents
       - ana-sheaffer-1976-hill-review
     next_step: 'original Form 112 and AACS extract in the Blue Book microfilm.'
+  - id: cf-hill-radar-clock-time
+    record: rpt-1961-09-20-hill-route-3
+    field: sensors
+    description: The clock time of the Pease radar entry on 20 Sep 1961, as the sources give it.
+    status: open
+    candidates:
+      - value: 0214 local (0614Z)
+        refs:
+          - doc-pease-1961-09-29-form-112-radar-item
+      - value: 0614 "local" in the report's wording, with the log line itself headed 0614 (APRO Bulletin, Jan-Feb 1972, p. 6)
+        refs:
+          - doc-apro-1972-01-unsigned-usaf-report-on-hill-case
+    next_step: 'the extract of the daily report of the controller in the Pease report.'
   - id: cf-hill-memory-gap-1961
     record: rpt-1961-09-20-hill-route-3
     field: details
