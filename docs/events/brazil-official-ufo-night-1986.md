@@ -10,14 +10,14 @@ On the evening of 19 May 1986 a tower operator at São José dos Campos, the cre
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 44 | 35 verified, 5 secondary_only, 3 located, 1 verified_ocr |
+| Documents | 45 | 35 verified, 5 secondary_only, 3 located, 2 verified_ocr |
 | People | 23 | 21 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 13 | 13 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 12 | 12 open |
+| Conflicts | 13 | 13 open |
 | Open questions | 5 |  |
-| Timeline entries | 23 |  |
+| Timeline entries | 24 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

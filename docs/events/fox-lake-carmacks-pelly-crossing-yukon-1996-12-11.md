@@ -66,7 +66,7 @@ Read in full: `doc-fsr-2000-09-jasek-giant-ufo-yukon` (Flying Saucer Review 45(3
 | Context facts | 0 |  |
 | Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 14 |  |
+| Timeline entries | 15 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

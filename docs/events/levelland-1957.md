@@ -8,14 +8,14 @@ Reports say what was reported. The Air Force verdict and the later objections to
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 14 | 0 Project Blue Book, 14 from other documents |
-| Documents | 25 | 22 verified, 2 verified_ocr, 1 known_unlocated |
+| Documents | 27 | 22 verified, 4 verified_ocr, 1 known_unlocated |
 | People | 25 | 23 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 8 | 7 open, 1 resolved_by_primary |
+| Conflicts | 9 | 8 open, 1 resolved_by_primary |
 | Open questions | 4 |  |
-| Timeline entries | 16 |  |
+| Timeline entries | 18 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
