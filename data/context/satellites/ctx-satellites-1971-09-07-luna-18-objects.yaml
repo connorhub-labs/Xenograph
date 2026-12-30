@@ -1,0 +1,42 @@
+id: ctx-satellites-1971-09-07-luna-18-objects
+record_type: context
+layer: satellites
+about:
+  - evt-big-horn-wyoming-1971
+  - rpt-1971-09-06-big-horn-ranch
+  - rpt-1971-09-06-sheridan-couple
+  - rpt-1971-09-06-parkman-wyola
+site:
+  name: Low Earth orbit; no ground track was computed
+time_window:
+  start: '1971-09-07'
+  end: '1971-09-08'
+  timezone: UTC
+fact: GCAT lists two SOZ objects from the Luna 18 launch of 2 September 1971, 1971-073C and 1971-073D, as decayed on 7 September
+  1971, and a Blok D debris entry, 1971-073E, as decayed on 8 September. 10:15 PM MDT on 6 September is 04:15 UTC on 7 September.
+values:
+  sighting_utc: 1971-09-07T04:15
+  decay_date_073c: '1971-09-07'
+  perigee_km_073c: 184
+  apogee_km_073c: 221
+  inclination_deg_073c: 51.49
+  perigee_km_073d: 188
+  apogee_km_073d: 216
+  inclination_deg_073d: 51.58
+method: Rows copied from the catalogue; time converted from MDT by adding six hours.
+inputs:
+  - doc-planet4589-2026-satcat-1971-073-bighorn
+data_source:
+  - name: GCAT satellite catalogue
+    url: https://planet4589.org/space/gcat/tsv/cat/satcat.tsv
+    retrieved: '2026-12-30'
+    license: CC-BY
+    ref: doc-planet4589-2026-satcat-1971-073-bighorn
+limitations: The rows read give no decay time. Visibility from Wyoming or Montana was not computed.
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
