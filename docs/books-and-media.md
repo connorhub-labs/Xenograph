@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 273 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 90 | 361 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -275,6 +275,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *MUFON 1987 International UFO Symposium Proceedings* (`doc-mufon-1987-symposium-proceedings`) | Mutual UFO Network | 1987 | Not located | [MJ-12: the papers are made public and first reported, 1987](events/mj12-public-release-1987.md); [MJ-12 (the Majestic 12 documents)](topics/mj-12.md) |  |
 | *Night Siege: The Hudson Valley UFO Sightings* (`doc-ballantine-1987-night-siege`) | J. Allen Hynek, Philip J. Imbrogno and Bob Pratt | 1987 | Not located | [Hudson Valley sightings ('Westchester boomerang'), New York and Connecticut, 1982-1986](events/hudson-valley-1983.md) |  |
 | *The UFO Conspiracy* (`doc-randles-1987-ufo-conspiracy`) | Jenny Randles | 1987 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
+| *Thomas E. Bullard, UFO Abductions: The Measure of a Mystery (1987), case 103* (`doc-bullard-1987-abductions-mobile-case-103`) | Thomas E. Bullard | 1987 | Not located | Mobile area, Alabama: a woman driver reports a very large object with figures aboard, 3-4 February 1983 (`evt-mobile-alabama-1983`) |  |
 | *Thomas E. Bullard, UFO Abductions: The Measure of a Mystery, vol. 1 (1987): Pelotas entry* (`doc-bullard-1987-abductions-pelotas-pointer`) | Thomas E. Bullard | 1987 | Not located | [Pelotas (Fragata), Rio Grande do Sul, Brazil, 2-3 March 1978](events/pelotas-fragata-brazil-1978-03-02.md) |  |
 | *Time-Life Books, The UFO Phenomenon (Mysteries of the Unknown), 1987, p. 97* (`doc-timelife-1987-ufo-phenomenon`) | Time-Life Books | 1987 | Not located | [Salem, Massachusetts (Coast Guard Air Station photograph), 16 July 1952](events/salem-massachusetts-1952-07-16.md) |  |
 | *Timothy Good, Above Top Secret (1987), p. 52: London Airport 1959* (`doc-good-1987-above-top-secret-london-airport-1959`) | Timothy Good | 1987 | Known second-hand | [London Airport, England, 25 or 26 February 1959: a pale yellow light over a runway for about 20 minutes](events/london-airport-england-1959-02-26.md) |  |
