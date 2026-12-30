@@ -81,13 +81,12 @@ Named: the pilot `person:frederick-valentich` (an adult, publicly tied); his fat
 | `ana-mcgaha-nickell-2013-planets-spiral` | McGaha and Nickell | Venus, Mars, Mercury, Antares; navigation light; graveyard spiral | Norman, Haines and Norman, Region 1981 (disagrees) |
 | `ana-dunning-2013-film-imitation` | Brian Dunning (via Wikipedia) | imitating a film scene, then disoriented | |
 | `ana-liles-2021-manifold-insect` | Jordan Liles | the photo may show an out-of-focus fly or a bird | GSW (disagrees) |
-| `ana-xenograph-2026-sky-check` | Xenograph compiler | the four objects were up, but low in the west, not overhead | McGaha and Nickell (partly agrees) |
 
 Analyses known only second-hand (the press staging view, Basterfield on suicide, Sheaffer, Dunning, Haines and Norman, the RAAF, GSW, Chalker) carry `verification: secondary_only`.
 
 ## 6. Context
 
-`ctx-astro-1978-10-21-cape-otway` (script `context/sky_valentich1978.py`): geometric sunset 18:49, civil dusk ended 19:17 (the DoT's end of daylight 1918), Moon below the horizon until 23:34. At 19:06 from Cape Otway Venus (magnitude -4.7) stood 21.9 degrees up at azimuth 255, Mars 18.9 at 261, Mercury 9.2 at 257 and Antares 37.0 at 264, all low in the west-south-west to west within 9 degrees of azimuth and about 28 degrees of altitude, with the Sun 3.9 degrees below the horizon. The record says nothing about what the pilot saw.
+`ctx-astro-1978-10-21-cape-otway` (script `context/sky_valentich1978.py`): geometric sunset 18:49, civil dusk ended 19:17 (the DoT's end of daylight 1918), Moon below the horizon until 23:34. At 19:06 from Cape Otway Venus (magnitude -4.7) stood 21.9 degrees up at azimuth 255, Mars 18.9 at 261, Mercury 9.2 at 257 and Antares 37.0 at 264, all in the west-south-west to west within 9 degrees of azimuth and about 28 degrees of altitude, with the Sun 3.9 degrees below the horizon. The record says nothing about what the pilot saw.
 
 ## 7. Conflicts
 
@@ -119,7 +118,6 @@ Analyses known only second-hand (the press staging view, Basterfield on suicide,
 - `oq-valentich-cowl-flap`: any closer match of the part.
 - `oq-valentich-first-press`: the Melbourne papers of 22-25 October 1978.
 - `oq-valentich-fso`: who was on duty and who signed the incident report.
-- `oq-valentich-aircraft-heading`: whether fixed western objects could seem to move as described if the aircraft was turning.
 - `oq-valentich-coroner`: any coroner's finding.
 
 ## 9. Source register: unread leads
@@ -142,7 +140,7 @@ See the record. In short: flight plan 17:23; refuelled 18:10; departed 18:19; Ma
 
 ## 12. Claims ledger
 
-See the record's `claims_ledger`. In short: the report and the disappearance rest on the official transcript; the "last words" are slightly misquoted in retellings; the other green-light witnesses are disputed; no wreckage was identified; the official finding is "not determined"; the planets were up, low in the west.
+See the record's `claims_ledger`. In short: the report and the disappearance rest on the official transcript; the "last words" are slightly misquoted in retellings; the other green-light witnesses are disputed; no wreckage was identified; the official finding is "not determined"; the planets are a 2013 hypothesis, listed with their computed positions.
 
 ## 13. Narrative drift
 
@@ -153,9 +151,9 @@ See the record's `narrative_drift`: what he saw, the other witnesses, the Apollo
 - The official files are mirror copies of NAA items; most pages were read from OCR, and only the pages named in §3 were checked on the image.
 - The recording itself was not heard; transcripts disagree in small places.
 - The 1978 Melbourne press, the RAAF and MARSAR files, Haines's book and the Haines-Norman paper were not read; several analyses are known only through quotations.
-- The pilot's position after 19:00 is not known, so the sky computation gives directions from the cape and a point south of it.
+- The pilot's position after 19:00 is not known; the sky computation gives directions from the cape and a point south of it.
 
 ## Absorbed stub
 
 This record absorbs the stub first made for the Cessna remark in the 1978 UN debate (~~`evt-australia-cessna-1978-10`~~), which named no
-pilot or date; `evt-grenada-un-1978` now points here. The match is the compiler's reading of `doc-un-a-spc-33-pv-35-1978-11-27` and `doc-un-a-spc-33-sr-35-1978-11-27`.
+pilot or date; `evt-grenada-un-1978` now points here. The remark is in `doc-un-a-spc-33-pv-35-1978-11-27` and `doc-un-a-spc-33-sr-35-1978-11-27`.
