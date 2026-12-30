@@ -18,7 +18,7 @@ Gulf Breeze case (`ana-smith-1989-mufon-journal-gulf-breeze`); Philip J. Klass a
 (`ana-klass-1997-mufon-journal-rational-voice`); Brenda Denzler as one of three periodicals that carried the more serious
 investigations (`ana-denzler-2001-mufon-journal-sober-researchers`); Sharon Hill, of the organization in 2013, as far from its
 scientific mission (`ana-hill-2013-mufon-far-from-scientific`). These are attributed judgements, not findings about any case it
-printed. IAPSOP publishes 485 scanned files, September 1967 to December 2008.
+printed. IAPSOP publishes 485 scanned files, September 1967 to December 2008, and all of them have been read for this archive.
 
 ## 1. Skylook, 1967-1969
 
@@ -92,9 +92,16 @@ in 2000 and Carrion followed Schuessler in November 2006 (`doc-schuessler-mufon-
 
 ## 4. What the magazine printed
 
-The nineteen issues opened for this record give only a sample. Skylook's first issue asked readers for their own sightings and for
-newspaper clippings, and that mix of readers' reports, clippings and notices fills the issues of 1967 to 1974 that were
-opened. No. 20 has a summary of sightings from Illinois, Missouri, Arkansas and Tennessee, an astronomy column and a report of
+All 485 files were read, and the archive holds 1,487 article records tied to a numbered issue: 54 from the 1960s, 539 from the
+1970s, 304 from the 1980s, 251 from the 1990s and 339 from the 2000s (the 1960s count starts in September 1967). About a
+quarter (383) are unsigned items, most of them the short news items of Skylook in its first years; the rest carry a writer's
+name. Some titles come back month after month as regular columns, among them "Current Cases", "UFOs Behind the Iron Curtain",
+"Filer's Files", "Current Case Log", "Report from Sweden" and the "Physical Traces" column. Many records are case reports
+by MUFON's state directors and investigators, translations or reprints of reports from other countries, and conference
+papers; each is the account of its writer. Twenty-three issues have no article record (they are listed in the write-up).
+
+Skylook's first issue asked readers for their own sightings and for
+newspaper clippings, and that mix of readers' reports, clippings and notices fills the issues of 1967 to 1974. No. 20 has a summary of sightings from Illinois, Missouri, Arkansas and Tennessee, an astronomy column and a report of
 the network's founding (`doc-skylook-1969-07-no20-midwest-ufo-network`).
 
 No. 103 lists case reports by MUFON's investigators, a report from Scandinavia, columns by Ann Druffel and Richard Hall, a book
@@ -104,7 +111,7 @@ review, a list of sightings later identified by Kevin D. Randle, and the directo
 and George Filer, and rankings of the state groups (`doc-mufon-journal-2008-12-no488-masthead`). Mastheads from no. 97 (December 1975) on say
 that the contents are decided by the editor and do not necessarily represent MUFON's official position.
 
-The article records already in this archive range from a paragraph in Skylook in 1968
+The article records range from a paragraph in Skylook in 1968
 (`doc-skylook-1968-02-willingham-paragraph`) to field investigations such as the O'Hare report of 2007
 (`doc-maranto-2007-02-mufon-journal-incident-at-ohare`). An article is the account of its writer, not a finding.
 
@@ -167,7 +174,7 @@ its editors (`doc-schuessler-mufon-brief-history`).
 
 **What it says about single cases.** None of the sources read assesses the magazine's case reports as a body.
 
-**Source mix.** UFO research and proponent: nineteen issues of the magazine, MUFON's two histories, the IAPSOP entry, Smith, Just
+**Source mix.** UFO research and proponent: all 485 issue files of the magazine, MUFON's two histories, the IAPSOP entry, Smith, Just
 Cause, Lear, the Anomaly Archives page. Skeptic: Klass and Hill. Reference: the Encyclopedia of Occultism and Parapsychology.
 Academic: Denzler, by an extract only. Official: none (MUFON is private). Not read: Jerome Clark's encyclopedia entry on MUFON and
 Greg Eghigian's 2024 history (`doc-eghigian-2024-after-the-flying-saucers-came`).
@@ -178,6 +185,6 @@ Greg Eghigian's 2024 history (`doc-eghigian-2024-after-the-flying-saucers-came`)
 - Who edited the issues of late 1977 (`oq-mufon-journal-1977-editors`) and how long Hall was editor (`cf-mufon-journal-hall-term`).
 - When Stacy began (`cf-mufon-journal-stacy-start`) and why he resigned (`cf-mufon-journal-stacy-resignation`).
 - The change of editor in early 2007 (`oq-mufon-journal-2007-change`).
-- No. 96 (`oq-mufon-journal-missing-96`), the labels of the unopened files (`oq-mufon-journal-labels`) and the issues after
-  2008 (`oq-mufon-journal-after-2008`).
+- No. 96 (`oq-mufon-journal-missing-96`), the four printed numbers or dates that differ from their file labels
+  (`oq-mufon-journal-labels`) and the issues after 2008 (`oq-mufon-journal-after-2008`).
 - The print run (`oq-mufon-journal-circulation`) and what Denzler's book says in full (`oq-mufon-journal-denzler-pages`).
