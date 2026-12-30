@@ -93,6 +93,8 @@ members:
     - doc-nicap-2006-02-22-oscar-flight
     - doc-hastings-2006-06-01-icbm-sites
     - doc-hastings-2008-ufos-and-nukes
+    - doc-mufon-1997-01-salas-minuteman-missiles-shutdown
+    - doc-mufon-2006-04-hastings-ufos-at-icbm-sites
     - doc-salas-2010-07-07-affidavit
     - doc-jamison-2010-07-26-affidavit
     - doc-arneson-2010-06-18-affidavit
@@ -411,6 +413,23 @@ timeline:
     sources:
       - ref: doc-cufon-1996-11-27-malmstrom-ufo-missile-incident
         strength: verified_primary
+  - when: January 1997
+    start: 1997-01
+    what: 'MUFON UFO Journal no. 345 (pp. 15-17, 22-23) prints Salas''s signed account: two calls from his security NCO about
+      lights and then a UFO hovering outside the front gate, a guard reported injured, and missiles going from alert to No-Go
+      "in rapid succession" (his words: most, if not all); a conversation with an Air Force investigator that day; the FOIA
+      requests of January 1995 and the unit histories and messages that date the Echo loss of alert to 16 March 1967; and his
+      conversations with the Echo crew, a relief crew commander and his own commander, who recalled about five of ten missiles
+      shutting down. He writes that he first assumed he had been in the Echo capsule, then learned he was not, and names his
+      own control centre as "probably November Flight". A reprint of the Great Falls Tribune of 26 March 1967 (a truck driver''s
+      report of a light near Belt Hill, Malmstrom airmen and FAA radar early on 25 March) accompanies it.'
+    records:
+      - rpt-1967-03-malmstrom-oscar-flight
+      - rpt-1967-03-16-malmstrom-echo-ufo-reports
+    sources:
+      - ref: doc-mufon-1997-01-salas-minuteman-missiles-shutdown
+        strength: verified_ocr_or_transcription
+        text: MUFON UFO Journal no. 345 (January 1997), pp. 15-17, 22-23.
   - when: 1 Feb 1997
     start: '1997-02-01'
     what: 'Kaminski''s letter to Klotz: Boeing''s team found no cause; the investigation was stopped and the final report
@@ -467,6 +486,22 @@ timeline:
         strength: verified_primary
       - ref: doc-hastings-2006-06-01-icbm-sites
         strength: verified_primary
+  - when: April 2006
+    start: 2006-04
+    what: 'MUFON UFO Journal no. 456 (pp. 3-6) prints the first part of Hastings''s article of statements from 20 former or
+      retired Air Force personnel. For Malmstrom it gives Jamison''s account (a full flight of ten shut down just after
+      security police sighted a UFO, perhaps Oscar Flight, probably the night of 24/25 March 1967 in Hastings''s reading;
+      radio talk of a UFO on the ground in a canyon near Belt; a partial shutdown of four or five missiles about two weeks
+      later), the exchange in which Salas says he now thinks Oscar went down on some date after Echo and Klotz keeps a single
+      event open, and a former maintenance clerk''s account of a zig-zagging light, a busy hangar and rumours of dead batteries.
+      Hastings adds his own conjecture that the object may have manoeuvred near the weapons storage area.'
+    records:
+      - rpt-1967-03-malmstrom-oscar-flight
+      - rpt-1967-04-malmstrom-india-flight-partial-shutdown
+    sources:
+      - ref: doc-mufon-2006-04-hastings-ufos-at-icbm-sites
+        strength: verified_ocr_or_transcription
+        text: MUFON UFO Journal no. 456 (April 2006), pp. 4-6.
   - when: '2008'
     start: '2008'
     what: 'Hastings publishes UFOs and Nukes (not read). He interviews Eric Carlson (6 October: no UFO reports recalled)
@@ -617,13 +652,16 @@ conflicts:
     description: Which flight Salas was on duty at when his missiles went down.
     status: open
     candidates:
-      - value: Echo (his first belief, per Hastings)
+      - value: Echo (his first belief, per Hastings; in MUFON UFO Journal no. 345, Jan 1997, p. 16, Salas writes that he
+          assumed he was in the Echo capsule)
         refs:
           - doc-hastings-2010-09-22-echo-oscar-witch-hunt
           - doc-hastings-2011-06-04-echo-flight-icbm-incident
-      - value: November Flight
+          - doc-mufon-1997-01-salas-minuteman-missiles-shutdown
+      - value: November Flight (also "probably November Flight" in MUFON UFO Journal no. 345, Jan 1997, p. 17)
         refs:
           - doc-cufon-1996-11-27-malmstrom-ufo-missile-incident
+          - doc-mufon-1997-01-salas-minuteman-missiles-shutdown
       - value: Oscar Flight (after locating Meiwald in 1996)
         refs:
           - doc-cufon-2000-05-15-malmstrom-update
@@ -643,9 +681,11 @@ conflicts:
         refs:
           - doc-cufon-1996-11-27-malmstrom-ufo-missile-incident
           - doc-cufon-2000-05-15-malmstrom-update
-      - value: night of 24/25 March 1967 (Belt night, via Jamison)
+      - value: night of 24/25 March 1967 (Belt night, via Jamison; Hastings, MUFON UFO Journal no. 456, Apr 2006, p. 4 reads
+          Jamison's account as probably that night)
         refs:
           - doc-hastings-2006-06-01-icbm-sites
+          - doc-mufon-2006-04-hastings-ufos-at-icbm-sites
           - doc-nicap-2006-02-22-oscar-flight
           - doc-hastings-2023-02-22-aaro-interviews
       - value: on or about 24 March 1967
@@ -670,8 +710,11 @@ conflicts:
       - value: rumours of UFOs were 'disproven' (unit history, 1967)
         refs:
           - doc-341smw-1967-q1-history
-      - value: 'yes: a guard and strike teams reported an object over sites (CUFON 1996, 2000; Figel 1996, 2008-2010)'
+      - value: 'yes: a guard and strike teams reported an object over sites (CUFON 1996, 2000; Figel 1996, 2008-2010); in
+          MUFON UFO Journal no. 345 (Jan 1997, p. 16) Salas writes that the Echo commander told him of more than one report
+          from security patrols and maintenance crews, one of an object directly above a launch facility'
         refs:
+          - doc-mufon-1997-01-salas-minuteman-missiles-shutdown
           - doc-cufon-1996-11-27-malmstrom-ufo-missile-incident
           - doc-cufon-2000-05-15-malmstrom-update
           - doc-hastings-2010-09-22-echo-oscar-witch-hunt
@@ -734,6 +777,10 @@ conflicts:
       - value: four or five
         refs:
           - doc-cufon-1996-11-27-malmstrom-ufo-missile-incident
+      - value: most, if not all, in rapid succession; his commander recalled about five of ten, and Salas "more than five"
+          (MUFON UFO Journal no. 345, Jan 1997, pp. 15-16)
+        refs:
+          - doc-mufon-1997-01-salas-minuteman-missiles-shutdown
       - value: six to eight
         refs:
           - doc-cufon-2000-05-15-malmstrom-update
@@ -804,11 +851,16 @@ conflicts:
         refs:
           - doc-wikipedia-malmstrom-ufo-incident
           - doc-gft-1996-08-13-salas-1967-incident
+      - value: January 1997, in his own signed account in MUFON UFO Journal no. 345, pp. 15-17 (copyright line 1996; he writes
+          that he gave the matter little thought until about two years before and that the FOIA requests went in in January 1995)
+        refs:
+          - doc-mufon-1997-01-salas-minuteman-missiles-shutdown
       - value: 1996, in the article with Klotz (Hastings, 2023)
         refs:
           - doc-hastings-2023-02-22-aaro-interviews
           - doc-cufon-1996-11-27-malmstrom-ufo-missile-incident
-    next_step: 'Next: read the 13 August 1996 Tribune page; any 1995 MUFON Journal item (NICAP links ''MUJ-345'').'
+    next_step: 'Next: read the 13 August 1996 Tribune page; any 1995 MUFON Journal item (NICAP links ''MUJ-345''; no. 345 is the
+      January 1997 issue, which prints Salas''s account on pp. 15-17 with a 1996 copyright line).'
   - id: cf-malm67-ooama-message-date
     record: doc-341smw-1967-q2-history
     field: summary (footnote date)
@@ -835,6 +887,10 @@ conflicts:
           general'
         refs:
           - doc-gftribune-1997-03-10-did-ufos-cause-shutdown
+      - value: 'Salas, as told to him by the Echo crew: flown to SAC headquarters, Omaha, the next day and had to brief the
+          commander in chief of SAC (MUFON UFO Journal no. 345, Jan 1997, p. 16)'
+        refs:
+          - doc-mufon-1997-01-salas-minuteman-missiles-shutdown
       - value: 'Carlson: not flown there; a brigadier general interviewed him by telephone'
         refs:
           - doc-gftribune-1997-03-10-did-ufos-cause-shutdown

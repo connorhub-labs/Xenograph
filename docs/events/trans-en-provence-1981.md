@@ -15,14 +15,14 @@ At about 17:00 on Thursday 8 January 1981 a man working on his terraced property
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 39 | 18 verified, 9 secondary_only, 7 verified_ocr, 3 located, 2 known_unlocated |
+| Documents | 40 | 18 verified, 9 secondary_only, 8 verified_ocr, 3 located, 2 known_unlocated |
 | People | 16 | 13 named (public role or publicly tied to the case), 3 groups, 0 pseudonymous individuals |
 | Analyses | 13 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 18 | 17 open, 1 resolved_by_primary |
 | Open questions | 8 |  |
-| Timeline entries | 37 |  |
+| Timeline entries | 38 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
