@@ -8,14 +8,14 @@ This is an encounter (`evt-mundrabilla-nullarbor-1988-01-20`). Four adults in a 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 13 | 5 verified_ocr, 3 located, 3 known_unlocated, 2 verified |
+| Documents | 15 | 7 verified_ocr, 3 located, 3 known_unlocated, 2 verified |
 | People | 5 | 2 named (public role or publicly tied to the case), 2 groups, 1 pseudonymous individuals |
 | Analyses | 11 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 8 | 8 open |
+| Conflicts | 9 | 9 open |
 | Open questions | 6 |  |
-| Timeline entries | 14 |  |
+| Timeline entries | 16 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

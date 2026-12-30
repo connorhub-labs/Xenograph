@@ -10,14 +10,14 @@ On the flight that made the first American walk in space, McDivitt reported a wh
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 14 | 10 verified, 3 verified_ocr, 1 located |
+| Documents | 16 | 10 verified, 5 verified_ocr, 1 located |
 | People | 10 | 10 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

@@ -21,6 +21,8 @@ members:
   reports:
     - rpt-2004-03-05-campeche-flir-radar
   documents:
+    - doc-mufon-2004-06-connelly-unique-mexican-encounter
+    - doc-mufon-2005-03-maccabee-analyzes-2004-mexican-flight-radar-and-flir-images
     - doc-ap-2004-05-14-bright-objects-scientists-guessing
     - doc-cbs-2004-05-12-mexican-af-pilots-film-ufos
     - doc-reuters-2004-05-17-were-ufos-in-mexico-balls-of-gas
@@ -156,12 +158,24 @@ timeline:
     sources:
       - ref: doc-reuters-2004-05-17-were-ufos-in-mexico-balls-of-gas
         strength: secondary_only
+  - when: 'Jun 2004 (MUFON UFO Journal)'
+    start: '2004-06'
+    what: 'MUFON UFO Journal no. 434 (pp. 4-5): Dwight Connelly, the Journal''s editor, summarizes the case as of mid-May 2004. He writes that at about 5 p.m. the forward-looking infrared device found an unknown target at 10,500 feet about 38 miles away, that it was recorded on radar and infrared but not seen, that a second and third target followed and that eight more showed on the infrared device only. He adds remarks attributed to MUFON''s photo analyst: infrared images show energy, not size, and the object said to be the size of a 15-storey building is not mentioned in the pilot''s interviews. He gives the weather as reported "optimal".'
+    sources:
+      - ref: doc-mufon-2004-06-connelly-unique-mexican-encounter
+        strength: verified_ocr_or_transcription
   - when: 8 June 2004
     start: '2004-06-08'
     what: The Patrick Gross page is last updated.
     sources:
       - ref: doc-patrickgross-sedena01
         strength: secondary_only
+  - when: 'Mar 2005 (MUFON UFO Journal)'
+    start: '2005-03'
+    what: 'MUFON UFO Journal no. 443 (pp. 12-14): Bruce Maccabee, MUFON''s photo analyst, gives a timed reconstruction in which the radar operator found an unexpected target about 5 miles ahead, the crew followed it for about 10 minutes without getting closer than about 2.4 miles, the plane turned right at about 16:51:30 because of low fuel, and the infrared tape ends at 5:28 p.m. He describes the later infrared lights ("the twins", "the triplets", and as many as 15 lights beside the twins). He says in his own analysis that the radar target remains unidentified and that he judges most or all of the infrared lights to be hot ground sources more than 50 miles away or sunlight on cloud tops; he notes the proposal by others that they were gas fires in the Cantarell oil field.'
+    sources:
+      - ref: doc-mufon-2005-03-maccabee-analyzes-2004-mexican-flight-radar-and-flir-images
+        strength: verified_ocr_or_transcription
   - when: 26 July 2019
     start: '2019-07-26'
     what: West proposes oil-platform flares on Metabunk.
@@ -237,6 +251,10 @@ conflicts:
       - value: FLIR stamps 16:51:27 to 17:26:45
         refs:
           - doc-earthfiles-2004-05-13-mexican-air-force-ir-video
+      - value: 'about 5 p.m. for the first target (Connelly); plane''s right turn at about 16:51:30 and tape ending at 5:28 p.m. (Maccabee)'
+        refs:
+          - doc-mufon-2004-06-connelly-unique-mexican-encounter
+          - doc-mufon-2005-03-maccabee-analyzes-2004-mexican-flight-radar-and-flir-images
   - id: cf-object-count
     record: rpt-2004-03-05-campeche-flir-radar
     field: features.object_count
@@ -252,6 +270,10 @@ conflicts:
       - value: 8 in the recorded radio exchange
         refs:
           - doc-cbs-2004-05-12-mexican-af-pilots-film-ufos
+      - value: 'about 11 objects, three on radar and eight on infrared only (Connelly); the infrared operator told the crew he saw 11 lights, and as many as 15 lights could be counted beside the twins (Maccabee)'
+        refs:
+          - doc-mufon-2004-06-connelly-unique-mexican-encounter
+          - doc-mufon-2005-03-maccabee-analyzes-2004-mexican-flight-radar-and-flir-images
   - id: cf-captain
     record: doc-patrickgross-sedena01
     field: summary
@@ -276,6 +298,19 @@ conflicts:
       - value: Plasma (Spiegel, as cited on the Patrick Gross page; Spiegel not read)
         refs:
           - doc-patrickgross-sedena01
+  - id: cf-first-detection
+    record: rpt-2004-03-05-campeche-flir-radar
+    field: details
+    description: 'How the first unknown target was found and how far away it was, in two MUFON UFO Journal articles.'
+    status: open
+    candidates:
+      - value: 'the forward-looking infrared device detected an unknown target at 10,500 feet, about 38 miles away, at about 5 p.m. (Connelly, June 2004, p. 4)'
+        refs:
+          - doc-mufon-2004-06-connelly-unique-mexican-encounter
+      - value: 'the radar operator found an unexpected target about 5 miles ahead; the infrared device did not detect it, and the crew followed it on radar for about 10 minutes (Maccabee, March 2005, p. 12)'
+        refs:
+          - doc-mufon-2005-03-maccabee-analyzes-2004-mexican-flight-radar-and-flir-images
+    next_step: 'The Spanish-language account of the crew and the infrared tape with its time stamps.'
 open_questions:
   - id: oq-sedena-report
     question: Did the Defence Secretariat publish or keep a written report on the footage?
