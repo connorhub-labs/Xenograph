@@ -92,14 +92,6 @@ timeline:
     sources:
       - ref: doc-blomqvist-2024-04-kyrkoherden-ufolog
         strength: secondary_only
-  - when: Late December 1958
-    start: 1958-12
-    what: After about three days of silence, by one later retelling, the men go to the defence authorities and the press.
-    sources:
-      - ref: doc-cryptopia-2018-05-morphy-domsten
-        strength: secondary_only
-      - ref: doc-helsingborgsdagblad-1958-12-domsten
-        strength: located
   - when: 18 December 1958
     start: '1958-12-18'
     what: A herring boat that was at first offered as the explanation is found to have left Domsten on this day.
@@ -126,6 +118,17 @@ timeline:
     sources:
       - ref: doc-apro-1959-01-unsigned-saucer-two-men-little-creatures
         strength: verified_ocr_or_transcription
+  - when: Late December 1958
+    start: '1958-12-23'
+    what: The story reaches the authorities and the press. The APRO Bulletin says the two men contacted them; a 2018 retelling
+      says a relative took it to Helsingborgs Dagblad after about three days of silence.
+    sources:
+      - ref: doc-apro-1959-01-unsigned-saucer-two-men-little-creatures
+        strength: verified_ocr_or_transcription
+      - ref: doc-cryptopia-2018-05-morphy-domsten
+        strength: secondary_only
+      - ref: doc-helsingborgsdagblad-1958-12-domsten
+        strength: located
   - when: January 1959
     start: 1959-01
     what: The APRO Bulletin prints the account in English, with the summary and the men's reply.
@@ -379,6 +382,21 @@ conflicts:
     related_analyses:
       - ana-svahn-liljegren-1989-domsten
     next_step: 'Next: the 1989 book by Svahn and Liljegren.'
+  - id: cf-domsten-direction
+    record: rpt-1958-12-20-domsten-two-men
+    field: details
+    description: Which way the two men were driving when they stopped.
+    status: open
+    candidates:
+      - value: home from Höganäs
+        refs:
+          - doc-apro-1959-01-unsigned-saucer-two-men-little-creatures
+          - doc-ufo-sverige-domsten-encyclopedia-entry
+          - doc-ungafakta-domstensfallet
+      - value: on the way to Höganäs
+        refs:
+          - doc-blomqvist-2024-04-kyrkoherden-ufolog
+    next_step: 'Next: the Security Police file at Riksarkivet Arninge.'
 open_questions:
   - id: oq-domsten-file
     question: What does the Security Police file or military report say, and who wrote the summary the APRO Bulletin printed?
