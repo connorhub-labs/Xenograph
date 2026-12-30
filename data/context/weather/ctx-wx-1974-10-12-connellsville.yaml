@@ -1,0 +1,48 @@
+id: ctx-wx-1974-10-12-connellsville
+record_type: context
+layer: weather
+about:
+  - rpt-1974-10-12-connellsville-orange-object
+site:
+  name: Connellsville, Pennsylvania, with stations at Uniontown and Pittsburgh airport
+  lat: 40.018
+  lon: -79.59
+time_window:
+  start: 1974-10-12T19:00-04:00
+  end: 1974-10-13T08:00-04:00
+  timezone: EDT (UTC-4)
+fact: 'Connellsville cooperative station (USC00361723): 0.0 mm precipitation in the 24 hours to 07:00 on 13 October;
+  the 07:00 reading of 14 October is 0.0 with a trace flag. Uniontown 1 NE (USC00369050): 1.3 mm in the 24 hours
+  to 08:00 on 13 October. Pittsburgh airport at 00:00 UTC on 13 October (8 p.m. EDT on the 12th): 19.4 C, wind from
+  250 degrees at 3.1 m/s, ceiling 1524 m, visibility 12.8 km, no precipitation in the past hour; at 7 p.m. EDT the
+  wind was from 270 degrees at 3.6 m/s.'
+values:
+  connellsville_precip_mm_to_1974_10_13_0700: 0.0
+  uniontown_precip_mm_to_1974_10_13_0800: 1.3
+  pittsburgh_8pm_temp_c: 19.4
+  pittsburgh_8pm_wind_from_deg: 250
+  pittsburgh_8pm_wind_ms: 3.1
+  pittsburgh_8pm_ceiling_m: 1524
+  pittsburgh_8pm_visibility_km: 12.8
+method: Read from NOAA NCEI station data.
+inputs:
+  - NOAA NCEI daily summaries, stations USC00361723 and USC00369050
+  - NOAA NCEI global hourly, station 72520094823
+data_source:
+  - name: NOAA NCEI daily summaries
+    url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00361723,USC00369050&startDate=1974-10-11&endDate=1974-10-14&dataTypes=PRCP,TMAX,TMIN,TOBS&units=metric&includeStationName=true&format=csv&includeAttributes=true
+    license: public domain (U.S. government)
+    retrieved: '2026-12-30'
+  - name: NOAA NCEI global hourly (Pittsburgh airport)
+    url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=72520094823&startDate=1974-10-12T23:00:00&endDate=1974-10-13T13:00:00&format=csv&dataTypes=WND,TMP,CIG,VIS,AA1
+    license: public domain (U.S. government)
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: No station reading is from the home site itself; the daily totals cover 24 hours and do not give the
+  hour of any rain.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
