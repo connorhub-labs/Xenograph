@@ -1,0 +1,59 @@
+id: ctx-satellites-1974-09-07-kosmos-reentries
+record_type: context
+layer: satellites
+about:
+  - evt-lowell-ohio-1974-09-07
+site:
+  name: Catalogue rows only
+  note: No ground track or re-entry area was computed.
+time_window:
+  start: 1974-09-07T00:00Z
+  end: 1974-09-07T23:59Z
+  timezone: UTC
+fact: 'The GCAT catalogue lists as re-entering or landing on 7 September 1974: part of Kosmos-654 (S07397, 1974-032D),
+  the Kosmos-674 payload (S07423, 1974-068A) and the Kosmos-674 instrument module (A02479). It gives object S07389
+  (Kosmos-669 payload) as landed on 8 August 1974. The rows mention no place in Ohio.'
+rows:
+  - catalog: S07389
+    piece: 1974-059A
+    name: Kosmos-669 payload
+    date: '1974-08-08'
+    time_utc: 03:09?
+  - catalog: S07397
+    piece: 1974-032D
+    name: Kosmos-654 DU (US-A DU)
+    date: '1974-09-07'
+    time_utc: null
+    mass_kg: 2150
+    size_m: 3.7 x 1.3
+  - catalog: S07423
+    piece: 1974-068A
+    name: Kosmos-674 payload
+    date: '1974-09-07'
+    time_utc: 06:34?
+    mass_kg: 2310
+  - catalog: A02479
+    piece: 1974-068
+    name: Kosmos-674 instrument module
+    date: '1974-09-07'
+    time_utc: 06:17?
+    mass_kg: 3200
+    size_m: 2.5 x 2.4
+method: Rows copied from the catalogue tables; nothing computed.
+inputs:
+  - doc-gcat-lowell-1974-09-07-reentries
+data_source:
+  - name: Jonathan McDowell, GCAT
+    url: https://planet4589.org/space/gcat/
+    license: CC-BY
+    retrieved: '2026-12-30'
+    ref: doc-gcat-lowell-1974-09-07-reentries
+limitations: Catalogue data with times marked uncertain. It does not say that any of these objects, or any part
+  of them, reached Ohio.
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
