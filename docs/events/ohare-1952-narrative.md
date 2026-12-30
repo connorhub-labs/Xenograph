@@ -34,7 +34,7 @@ The report is recorded as `bluebook-1952-06-29-ohare`, with the terms oval, silv
 
 The teletype gave the weather as scattered cloud at 4,000 and 14,000 feet, visibility 15 miles, temperature 90, dew point 65, and wind from the north-west at 13 (p. 2, para 6). Part II says the weather in the direction of the sighting was clear. It adds that a slight temperature inversion at the surface was reported at Joliet from 1900 CDST, half an hour after the sighting ended, and gives the winds aloft: 290 degrees at 25 knots at 5,000 feet, 280 at 30 at 10,000, 280 at 52 at 18,000 (para 6).
 
-The Sun was low in the west and setting. Computed for the airfield, it stood 28 degrees up at azimuth 277 at 17:45, and 20 degrees up at azimuth 284 at 18:30. It set at about 20:30 CDST (`ctx-astro-1952-06-29-ohare`). The teletype puts the Sun to the observers' right, with the object below it (p. 2, para 7). The sketch shows the same. Sparks's catalogue entry gives the same solar figures for 18:30 (`doc-sparks-2020-bb-unknowns-catalogue-651`). None of this says what the object was. It says only where the Sun was while the airmen watched.
+The Sun was low in the west and setting. Computed for the airfield, it stood 28 degrees up at azimuth 277 at 17:45, and 20 degrees up at azimuth 284 at 18:30. It set at about 20:30 CDST (`ctx-astro-1952-06-29-ohare`). The teletype puts the Sun to the observers' right, with the object below it (p. 2, para 7). The sketch shows the same. Sparks's catalogue entry gives the same solar figures for 18:30 (`doc-sparks-2020-bb-unknowns-catalogue-651`).
 
 The file records no photographs and no attempt at interception. One F-80 was in the air at the time, "on local clearance" in the teletype's words, but Part II says it was not in the vicinity (paras 8-10).
 
@@ -55,14 +55,14 @@ On 16 July the wing completed an Air Intelligence Information Report, AF Form 11
 
 Part II, quoted in section 3, adds two items the teletype lacks. First, "no known activity or condition could account for the sighting" (para 7). Second, the wing had asked scientists at the Adler Planetarium in Chicago, and they said the object could not have been caused by a temperature inversion or light refraction, and could offer no explanation (para 7; Part I says two scientists). The scientists are not named. Their view reaches us only through this report. The wing's conclusion is recorded as an attributed analysis, `ana-4706dw-1952-07-16-no-known-cause`.
 
-## 7. Two messages, two objects?
+## 7. Where the two messages differ
 
 The teletype and the AF Form 112 come from the same wing, two weeks apart, about the same three witnesses. They do not agree on two basic numbers:
 
 - **Size.** Two to three feet in the teletype; 30 feet in diameter in the AF Form 112 (`cf-ohare52-size`).
 - **Distance.** Two to three miles WSW of the field in the teletype; over and between radio towers seven miles west in the AF Form 112 (`cf-ohare52-distance`).
 
-Neither message comments on the other, and the file read here gives no reason for the change. A small object at two or three miles and a larger one at seven would look roughly the same size to an observer, but that is arithmetic, not a statement anyone in 1952 made. Loren Gross later suggested the 30-foot figure came from comparing the object with the towers (`ana-gross-ohare-1952-trick-of-light-question`). Brad Sparks marked both of the larger report's numbers with queries (section 11). The record keeps all versions, and the report's size is `conflicting`.
+Neither message comments on the other, and the file read here gives no reason for the change. Loren Gross later suggested the 30-foot figure came from comparing the object with the towers (`ana-gross-ohare-1952-trick-of-light-question`). Brad Sparks marked both of the larger report's numbers with queries (section 11). The record keeps all versions, and the report's size is `conflicting`.
 
 ## 8. In the Blue Book files
 
@@ -100,42 +100,20 @@ NICAP's 1952 chronology carries the case under "BBU 1364" in wording close to Sp
 
 In November 2006 a very different O'Hare sighting, of a grey disc over a United Airlines concourse, made national news (`evt-ohare-chicago-2006-11-07`). In the MUFON UFO Journal of February 2007, Sam Maranto, Illinois MUFON's state director, gave a preliminary overview of that case (`doc-maranto-2007-02-mufon-journal-incident-at-ohare`). Near the end of the article, "to provide some historical background", he wrote that a UFO "was also reported by tower personnel at O'Hare Airport on June 29th, 1951", and that it "made it into Project Blue Book's case reports" (p. 5). He gave no source, time or description. He went on to a 2001 O'Hare report by four United employees passed to him by CUFOS (a separate stub, `evt-ohare-united-employees-2001`).
 
-This archive's stub for the event was opened from that sentence, with the title "O'Hare Airport tower personnel report, 29 June 1951" and the id `evt-ohare-tower-sighting-1951`. The id is kept, as ids are. Maranto's date and witnesses stand in the record as candidates beside the file's (`cf-ohare52-year`, `cf-ohare52-witnesses`).
+This archive's stub for the event was opened from that sentence, with the title "O'Hare Airport tower personnel report, 29 June 1951" and the id `evt-ohare-tower-sighting-1951`. The id is kept. No 1951 O'Hare or Chicago case appears in Patrick Gross's list of Blue Book's unexplained cases (`doc-patrickgross-2015-bluebook-unknowns-list`) or in NICAP's 1951 chronology; the full Blue Book index for 1951 (NARA T1206 roll 1, Fold3) was not searched (`oq-ohare52-1951-report`). Maranto's date and witnesses stand in the record as candidates beside the file's (`cf-ohare52-year`, `cf-ohare52-witnesses`).
 
 ## 14. The forum page, 2025
 
 On 29 June 2025, the 73rd anniversary, the UAP Discovery Forum posted the case in its "Blue Book Unknowns" series (`doc-uapdiscovery-2025-06-29-ohare-1952`). It gave a short summary credited to "[Eberhart]", images of the AF Form 112, the teletype and Sparks's entry, a link to NICAP's PDF, an illustration, and the UP denial clipping. The summary keeps most of the file's details but calls the haze white, where the Air Force pages say blue (`cf-ohare52-haze`). "Eberhart" is not identified further on the page.
 
-## 15. Reading Maranto's sentence
+## 15. Explanations offered
 
-Is Maranto's 1951 tower report the 1952 Air Police sighting? The compiler's reading, recorded as an attributed analysis (`ana-xenograph-2026-maranto-1951-points-to-1952`), is that it most likely is.
+The wing found no known cause and recorded the Adler scientists' rejection of an inversion or refraction (`ana-4706dw-1952-07-16-no-known-cause`). Blue Book is listed as leaving the case unexplained (`ana-bluebook-1952-ohare-unidentified`). Gross raised, without pressing, the possibility of a trick of light (`ana-gross-ohare-1952-trick-of-light-question`). Sparks counts it among the unknowns and adds witnesses (`ana-sparks-2020-ohare-unknown`). No identification hypothesis (a balloon, a plane, a mirage, a reflection) has been found in print for this case. Menzel and Boyd's 1963 book and Ruppelt's 1956 book were searched and do not mention it.
 
-Pointing that way:
-
-- the airport, the day and the month match, and both are said to be in Blue Book's files;
-- no 1951 O'Hare or Chicago case appears in the list of Blue Book's unexplained cases (`doc-patrickgross-2015-bluebook-unknowns-list`), whose 1951 Illinois entries are Vandalia and Paris;
-- NICAP's 1951 chronology has no O'Hare entry;
-- the Internet Archive's Blue Book items for June 1951 are from Finland, Greenland and England;
-- the 1952 file is full of towers (the radio towers the object hung over), which a one-line summary could turn into "tower personnel". This is a guess about how the wording arose, and nothing shows it.
-
-Against, or at least unsettled:
-
-- the witnesses in the 1952 file are Air Police on the flight line, not control-tower staff, and the year is different;
-- Maranto gives no source, so he may have had another record in mind;
-- the lists searched cover only unexplained cases, and the Internet Archive holds only a sample of folders. The full Blue Book index for 1951 (NARA T1206 roll 1, Fold3) was not searched, so an identified 1951 O'Hare case is not ruled out (`oq-ohare52-1951-report`).
-
-The record does not decide this. It keeps both versions, with the lean written as such in `cf-ohare52-year`'s next step.
-
-## 16. Explanations offered
-
-Few. The wing found no known cause and recorded the Adler scientists' rejection of an inversion or refraction (`ana-4706dw-1952-07-16-no-known-cause`). Blue Book is listed as leaving the case unexplained (`ana-bluebook-1952-ohare-unidentified`). Gross raised, without pressing, the possibility of a trick of light (`ana-gross-ohare-1952-trick-of-light-question`). Sparks counts it among the unknowns and adds witnesses (`ana-sparks-2020-ohare-unknown`). No identification hypothesis (a balloon, a plane, a mirage, a reflection) has been found in print for this case. Menzel and Boyd's 1963 book and Ruppelt's 1956 book were searched and do not mention it. The skeptic side of the record is not thin but empty, and the archive does not fill it.
-
-## 17. What changed between first report and retelling
+## 16. What changed between first report and retelling
 
 | Topic | Earliest (where) | Later (where first found) |
 |---|---|---|
-| Year | 29 June 1952 (teletype, 3 July 1952; AF Form 112, 16 July 1952) | 29 June 1951 (Maranto, MUFON UFO Journal, Feb 2007) |
-| Witnesses | three Air Police on the flight line (1952 file) | "tower personnel at O'Hare Airport" (Maranto 2007) |
 | Size | two to three feet (teletype); 30 ft (AF Form 112) | 30 ft "derived from" the towers (Gross); "30 ft [150? ft]" (Sparks 2020) |
 | Distance | two to three miles WSW (teletype); seven miles west over the towers (AF Form 112) | both at once (NICAP); "about 7 miles [2-3 mi?]" (Sparks 2020) |
 | Towers | WGN and WBBM (AF Form 112, sketch) | "WGR and WBBM" (OCR of Gross); WGN and "WBBN" (Sparks, NICAP) |
@@ -143,7 +121,7 @@ Few. The wing found no known cause and recorded the Adler scientists' rejection 
 | Other witnesses | none (1952 file) | Chicago firemen several miles away (Sparks 2020) |
 | Ending | "like shutting off a light" (both messages) | unchanged in every retelling read |
 
-## 18. Still open
+## 17. Still open
 
 - **The rest of the file.** The Blue Book record card and the sixth page Sparks cites (`oq-ohare52-full-file`). Fold3 and NARA microfilm T1206 roll 11.
 - **A 1951 report?** Whether any 29 June 1951 O'Hare tower report exists, and where Maranto found his (`oq-ohare52-1951-report`).
