@@ -4,6 +4,7 @@ The MUFON UFO Journal is the monthly magazine of the Mutual UFO Network (MUFON),
 Missouri in September 1967 as Skylook, an independent newsletter, and took its present name in June 1976. It is a members'
 magazine, not an official file: its reports are the accounts and opinions of their writers. Record: `col-mufon-ufo-journal`
 (source datasheet `mufon-ufo-journal`).
+Narrative, people and reception: [mufon-ufo-journal-narrative.md](mufon-ufo-journal-narrative.md).
 
 Being in this collection says only that an article appeared in the magazine. Views on MUFON and its magazine are
 attributed analyses, side by side.
@@ -12,13 +13,13 @@ attributed analyses, side by side.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 7 | 485 files in the publisher's counts |
-| Documents | 16 | 13 verified_ocr, 3 verified |
+| Documents | 26 | 14 verified_ocr, 11 verified, 1 secondary_only |
 | Events | 0 |  |
-| Analyses | 0 | 0 different authors |
+| Analyses | 5 | 5 different authors |
 | People | 6 |  |
-| Conflicts | 0 |  |
-| Open questions | 2 |  |
-| Timeline entries | 0 |  |
+| Conflicts | 5 | 5 open |
+| Open questions | 7 |  |
+| Timeline entries | 15 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -34,6 +35,11 @@ own words and links to the scans; it copies no scans, page images or text.
 The collection's "releases" are this archive's grouping of the files: Skylook as one group, then one group for each
 editor of the MUFON UFO Journal, as the mastheads and the notices in the magazine give them (sections 3 and 4). The collection
 format fits otherwise: `kind: other`, and the publisher is a private membership group.
+
+**Source mix.** UFO research and proponent: the issues checked, MUFON's two histories of itself, the IAPSOP entry, Willy Smith,
+Just Cause, Charles Lear, the Anomaly Archives page on Dennis Stacy. Skeptic: Philip J. Klass (1997) and Sharon Hill (2013).
+Reference: the Encyclopedia of Occultism and Parapsychology. Academic: Brenda Denzler (2001), known only from an extract.
+Official: none (MUFON is private). The academic side is thin.
 
 ## 2. The files on IAPSOP
 
@@ -551,6 +557,7 @@ agree with their labels has not been checked (`oq-mufon-journal-labels`).
 Grouped by this archive; the magazine had no releases in the archival sense. Count is the IAPSOP files of nos. 1-102, with nos. 6-7 and 12-13 as double issues and no. 96 missing. Mrs. Norma E. Short was editor from no. 1, with John F. Kuhns as publisher, and both editor and publisher from January 1969 to January 1974; Dwight Connelly was editor and publisher from February 1974 to May 1976. Skylook became the official publication of the Midwest UFO Network in mid-1969 (no. 20, July 1969).
 
 - **Records listed (files and documents about the release):** 4 (2 verified, 2 verified_ocr)
+- **Where sources disagree:** `cf-mufon-journal-skylook-founder`, `cf-mufon-journal-network-founders`
 
 ### P2-HAUCK: Under Dennis William Hauck (June 1976 to August 1977), 1976-06 (15 files in the publisher's count)
 
@@ -563,6 +570,7 @@ IAPSOP files of nos. 103-117. No. 103 (June 1976) is the first under the name MU
 IAPSOP files of nos. 118-185; nos. 132, 133 and 134 are double-month issues. The mastheads of September 1977, November 1977 and July 1983 name Hall as editor. No. 117 says Hall completed the September 1977 issue, that Walter Andrus was assembling the October issue and that a new editor was still to be selected. Hall's resignation is printed in no. 185 (July 1983).
 
 - **Records listed (files and documents about the release):** 2 (2 verified_ocr)
+- **Where sources disagree:** `cf-mufon-journal-hall-term`
 
 ### P4-PRATT: Under Bob Pratt (August 1983 to September 1984), 1983-08 (12 files in the publisher's count)
 
@@ -575,6 +583,7 @@ IAPSOP files of nos. 186-197, with nos. 195 and 196 as double-month issues. By n
 IAPSOP files of nos. 198-355. The start (October 1984) and the end (November 1997) are given in nos. 354 and 355; the masthead of no. 201 (January 1985) names Stacy as editor.
 
 - **Records listed (files and documents about the release):** 2 (2 verified_ocr)
+- **Where sources disagree:** `cf-mufon-journal-stacy-start`, `cf-mufon-journal-stacy-resignation`
 
 ### P6-CONNELLY: Under Dwight Connelly (December 1997 to January 2007), 1997-12 (110 files in the publisher's count)
 
@@ -590,10 +599,10 @@ IAPSOP files of nos. 466-488. Mastheads: James Carrion interim editor (February 
 
 ### Further releases
 
-Status: unknown (checked 2026-12-29). The IAPSOP run ends with no. 488 (December 2008). MUFON's website says the magazine is still published monthly; whether IAPSOP will add later issues is not stated.
+Status: unknown (checked 2026-12-29). The IAPSOP run ends with no. 488 (December 2008). MUFON's website says the magazine is still published monthly (doc-mufon-through-the-ages); whether IAPSOP will add later issues is not stated.
 
 - **How a new release is caught:** Check the IAPSOP index page for no. 96 and for files after December 2008; 485 files were listed on 29 December 2026.
-- **Sources:** `doc-iapsop-mufon-ufo-journal-index`
+- **Sources:** `doc-iapsop-mufon-ufo-journal-index`, `doc-mufon-through-the-ages`
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:releases -->
@@ -620,3 +629,11 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | no. 466, February 2007 (`doc-mufon-journal-2007-02-no466-masthead`) | James Carrion interim editor |
 | no. 467, March 2007 (`doc-mufon-journal-2007-03-no467-masthead`) | Carrion executive editor; Sally Petersen managing editor |
 | no. 488, December 2008 (`doc-mufon-journal-2008-12-no488-masthead`) | Sally Petersen editor |
+
+## 6. Still open
+
+- No. 96 (`oq-mufon-journal-missing-96`) and the labels of the unopened files (`oq-mufon-journal-labels`).
+- Who edited the issues of late 1977 (`oq-mufon-journal-1977-editors`) and the change of editor in early 2007
+  (`oq-mufon-journal-2007-change`).
+- The issues after December 2008 (`oq-mufon-journal-after-2008`) and the print run (`oq-mufon-journal-circulation`).
+- What Brenda Denzler's book says in full (`oq-mufon-journal-denzler-pages`).

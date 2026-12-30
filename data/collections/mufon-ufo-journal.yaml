@@ -40,6 +40,9 @@ releases:
       - doc-skylook-1969-01-no14-masthead
       - doc-skylook-1969-07-no20-midwest-ufo-network
       - doc-skylook-1974-01-no74-masthead
+    conflicts:
+      - cf-mufon-journal-skylook-founder
+      - cf-mufon-journal-network-founders
   - id: P2-HAUCK
     title: Under Dennis William Hauck (June 1976 to August 1977)
     date: 1976-06
@@ -62,6 +65,8 @@ releases:
     refs:
       - doc-mufon-journal-1977-09-no118-masthead
       - doc-mufon-journal-1983-07-no185-masthead
+    conflicts:
+      - cf-mufon-journal-hall-term
   - id: P4-PRATT
     title: Under Bob Pratt (August 1983 to September 1984)
     date: 1983-08
@@ -84,6 +89,9 @@ releases:
     refs:
       - doc-mufon-journal-1985-01-no201-masthead
       - doc-mufon-journal-1997-10-no354-masthead
+    conflicts:
+      - cf-mufon-journal-stacy-start
+      - cf-mufon-journal-stacy-resignation
   - id: P6-CONNELLY
     title: Under Dwight Connelly (December 1997 to January 2007)
     date: 1997-12
@@ -106,15 +114,26 @@ releases:
 release_status:
   state: unknown
   as_of: '2026-12-29'
-  basis: The IAPSOP run ends with no. 488 (December 2008). MUFON's website says the magazine is still published monthly;
-    whether IAPSOP will add later issues is not stated.
+  basis: The IAPSOP run ends with no. 488 (December 2008). MUFON's website says the magazine is still published monthly
+    (doc-mufon-through-the-ages); whether IAPSOP will add later issues is not stated.
   refs:
     - doc-iapsop-mufon-ufo-journal-index
+    - doc-mufon-through-the-ages
   watch: Check the IAPSOP index page for no. 96 and for files after December 2008; 485 files were listed on 29 December
     2026.
 members:
   documents:
     - doc-iapsop-mufon-ufo-journal-index
+    - doc-eop-mutual-ufo-network
+    - doc-schuessler-mufon-brief-history
+    - doc-klass-1997-11-sun-48-mufon-journal-stacy
+    - doc-smith-1989-05-paranet-mufon-cufos-hard-look
+    - doc-just-cause-1988-09-no17-gulf-breeze-editorial
+    - doc-hill-2013-08-28-ufo-research-up-in-the-air
+    - doc-lear-2022-07-10-podcastufo-private-investigators
+    - doc-anomaly-archives-dennis-stacy
+    - doc-mufon-through-the-ages
+    - doc-denzler-2001-lure-of-the-edge
     - doc-skylook-1967-09-no1-masthead
     - doc-skylook-1969-01-no14-masthead
     - doc-skylook-1969-07-no20-midwest-ufo-network
@@ -130,6 +149,12 @@ members:
     - doc-mufon-journal-2007-02-no466-masthead
     - doc-mufon-journal-2007-03-no467-masthead
     - doc-mufon-journal-2008-12-no488-masthead
+  analyses:
+    - ana-denzler-2001-mufon-journal-sober-researchers
+    - ana-deveney-mufon-journal-pivotal-organizer
+    - ana-hill-2013-mufon-far-from-scientific
+    - ana-klass-1997-mufon-journal-rational-voice
+    - ana-smith-1989-mufon-journal-gulf-breeze
   people:
     - person:walter-andrus
     - person:john-f-schuessler
@@ -146,6 +171,239 @@ stats:
   masthead_records: 15
   note: Files counted from the IAPSOP index page on 29 December 2026. The 19 files opened to check the masthead or cover
     are nos. 1, 14, 20, 74, 97, 103, 117, 118, 120, 185, 186, 193 (labelled 192), 201, 354, 355, 465, 466, 467 and 488.
+timeline:
+  - when: September 1967
+    start: 1967-09
+    what: No. 1 of Skylook appears in Missouri, with John F. Kuhns as publisher and Mrs. Norma E. Short as editor.
+    records:
+      - doc-skylook-1967-09-no1-masthead
+    sources:
+      - ref: doc-skylook-1967-09-no1-masthead
+        strength: verified_primary
+  - when: January 1969
+    start: 1969-01
+    what: After a three-month suspension Skylook returns with no. 14; Mrs. Short is now publisher as well as editor.
+    records:
+      - doc-skylook-1969-01-no14-masthead
+    sources:
+      - ref: doc-skylook-1969-01-no14-masthead
+        strength: verified_primary
+  - when: 31 May 1969
+    start: '1969-05-31'
+    what: A meeting called by Walter Andrus at Quincy, Illinois, sets up the Midwest UFO Network, proposed by Allen R. Utke,
+      and agrees on Skylook as its official publication (cf-mufon-journal-network-founders).
+    records:
+      - doc-skylook-1969-07-no20-midwest-ufo-network
+      - doc-schuessler-mufon-brief-history
+      - doc-eop-mutual-ufo-network
+    sources:
+      - ref: doc-skylook-1969-07-no20-midwest-ufo-network
+        strength: verified_ocr_or_transcription
+      - ref: doc-schuessler-mufon-brief-history
+        strength: secondary_only
+      - ref: doc-eop-mutual-ufo-network
+        strength: secondary_only
+  - when: '1970'
+    start: '1970'
+    what: Walter Andrus follows Allen R. Utke as director of the network.
+    records:
+      - doc-schuessler-mufon-brief-history
+      - doc-mufon-through-the-ages
+    sources:
+      - ref: doc-schuessler-mufon-brief-history
+        strength: secondary_only
+      - ref: doc-mufon-through-the-ages
+        strength: secondary_only
+  - when: '1973'
+    start: '1973'
+    what: The Midwest UFO Network becomes the Mutual UFO Network.
+    records:
+      - doc-schuessler-mufon-brief-history
+      - doc-iapsop-mufon-ufo-journal-index
+    sources:
+      - ref: doc-schuessler-mufon-brief-history
+        strength: secondary_only
+      - ref: doc-iapsop-mufon-ufo-journal-index
+        strength: secondary_only
+  - when: February 1974
+    start: 1974-02
+    what: Dwight Connelly of Quincy, Illinois, takes over Skylook as editor and publisher.
+    records:
+      - doc-skylook-1974-01-no74-masthead
+      - doc-mufon-journal-1997-10-no354-masthead
+    sources:
+      - ref: doc-skylook-1974-01-no74-masthead
+        strength: verified_ocr_or_transcription
+      - ref: doc-mufon-journal-1997-10-no354-masthead
+        strength: verified_ocr_or_transcription
+  - when: June 1976
+    start: 1976-06
+    what: No. 103 is the first issue called MUFON UFO Journal, published from Seguin, Texas; Dennis William Hauck is editor.
+    records:
+      - doc-mufon-journal-1976-06-no103-masthead
+    sources:
+      - ref: doc-mufon-journal-1976-06-no103-masthead
+        strength: verified_ocr_or_transcription
+  - when: September 1977
+    start: 1977-09
+    what: Richard Hall is named as editor, after Hauck's resignation in August.
+    records:
+      - doc-mufon-journal-1977-08-no117-masthead
+      - doc-mufon-journal-1977-09-no118-masthead
+    sources:
+      - ref: doc-mufon-journal-1977-08-no117-masthead
+        strength: verified_ocr_or_transcription
+      - ref: doc-mufon-journal-1977-09-no118-masthead
+        strength: verified_ocr_or_transcription
+  - when: October 1983
+    start: 1983-10
+    what: Bob Pratt becomes editor; Walter Andrus had edited the August and September issues.
+    records:
+      - doc-mufon-journal-1983-08-no186-masthead
+    sources:
+      - ref: doc-mufon-journal-1983-08-no186-masthead
+        strength: verified_ocr_or_transcription
+  - when: October 1984
+    start: 1984-10
+    what: Dennis Stacy becomes editor (cf-mufon-journal-stacy-start).
+    records:
+      - doc-mufon-journal-1997-10-no354-masthead
+    sources:
+      - ref: doc-mufon-journal-1997-10-no354-masthead
+        strength: verified_ocr_or_transcription
+  - when: December 1988
+    start: 1988-12
+    what: By Willy Smith's account, the magazine prints its one critical article on the Gulf Breeze photographs (no. 248).
+    records:
+      - doc-smith-1989-05-paranet-mufon-cufos-hard-look
+    sources:
+      - ref: doc-smith-1989-05-paranet-mufon-cufos-hard-look
+        strength: secondary_only
+  - when: 28 August 1997
+    start: '1997-08-28'
+    what: Dennis Stacy resigns, with effect after the November issue (cf-mufon-journal-stacy-resignation).
+    records:
+      - doc-mufon-journal-1997-10-no354-masthead
+      - doc-klass-1997-11-sun-48-mufon-journal-stacy
+    sources:
+      - ref: doc-mufon-journal-1997-10-no354-masthead
+        strength: verified_ocr_or_transcription
+      - ref: doc-klass-1997-11-sun-48-mufon-journal-stacy
+        strength: secondary_only
+  - when: December 1997
+    start: 1997-12
+    what: Dwight Connelly becomes editor for the second time.
+    records:
+      - doc-mufon-journal-1997-10-no354-masthead
+    sources:
+      - ref: doc-mufon-journal-1997-10-no354-masthead
+        strength: verified_ocr_or_transcription
+  - when: February 2007
+    start: 2007-02
+    what: James Carrion, MUFON's international director, is interim editor; in March Sally Petersen is managing editor.
+    records:
+      - doc-mufon-journal-2007-02-no466-masthead
+      - doc-mufon-journal-2007-03-no467-masthead
+    sources:
+      - ref: doc-mufon-journal-2007-02-no466-masthead
+        strength: verified_ocr_or_transcription
+      - ref: doc-mufon-journal-2007-03-no467-masthead
+        strength: verified_ocr_or_transcription
+  - when: December 2008
+    start: 2008-12
+    what: No. 488, the last file in the IAPSOP run; Sally Petersen is editor.
+    records:
+      - doc-mufon-journal-2008-12-no488-masthead
+    sources:
+      - ref: doc-mufon-journal-2008-12-no488-masthead
+        strength: verified_ocr_or_transcription
+conflicts:
+  - id: cf-mufon-journal-skylook-founder
+    record: col-mufon-ufo-journal
+    field: who founded Skylook
+    description: The first issue calls Skylook the "brain child" of John F. Kuhns and others and names Kuhns as publisher
+      and Mrs. Short as editor; the IAPSOP entry says Kuhns put it out. Lear names Kuhns, Short and Ted Phillips Jr. together.
+      Andrus, in October 1997, calls Mrs. Short the founder.
+    status: open
+    candidates:
+      - value: John F. Kuhns, with others
+        refs:
+          - doc-skylook-1967-09-no1-masthead
+          - doc-iapsop-mufon-ufo-journal-index
+      - value: Kuhns, Norma Short and Ted Phillips Jr.
+        refs:
+          - doc-lear-2022-07-10-podcastufo-private-investigators
+      - value: Mrs. Norma E. Short
+        refs:
+          - doc-mufon-journal-1997-10-no354-masthead
+  - id: cf-mufon-journal-network-founders
+    record: col-mufon-ufo-journal
+    field: who founded the Midwest UFO Network
+    description: Andrus's report of July 1969 says Allen R. Utke proposed the network, that neither Utke nor Schuessler
+      could attend the meeting of 31 May 1969, and that Utke was chosen as director. Schuessler's history also has Utke
+      propose it at the time of a meeting that Andrus called, and does not mention the absences. The encyclopedia entry
+      names Andrus alone; MUFON's present website names Andrus and Utke; the IAPSOP entry names Utke, Andrus, Schuessler
+      and others. The same question is recorded for the APRO Bulletin as cf-apro-mufon-founding.
+    status: open
+    candidates:
+      - value: proposed by Utke, who was absent; meeting called and reported by Andrus
+        refs:
+          - doc-skylook-1969-07-no20-midwest-ufo-network
+      - value: proposed by Utke, meeting called by Andrus, no absence mentioned
+        refs:
+          - doc-schuessler-mufon-brief-history
+      - value: Walter Andrus
+        refs:
+          - doc-eop-mutual-ufo-network
+      - value: Walter Andrus and Allen Utke
+        refs:
+          - doc-mufon-through-the-ages
+      - value: Utke, Andrus, Schuessler and others
+        refs:
+          - doc-iapsop-mufon-ufo-journal-index
+  - id: cf-mufon-journal-hall-term
+    record: col-mufon-ufo-journal
+    field: how long Richard Hall was editor
+    description: The July 1983 notice says six years; Andrus, a month later, says over five and a half years. The mastheads
+      checked name Hall from September 1977, while the August 1977 issue says a new editor was still to be selected.
+    status: open
+    candidates:
+      - value: six years
+        refs:
+          - doc-mufon-journal-1983-07-no185-masthead
+      - value: over five and a half years
+        refs:
+          - doc-mufon-journal-1983-08-no186-masthead
+      - value: named on the masthead from September 1977
+        refs:
+          - doc-mufon-journal-1977-09-no118-masthead
+  - id: cf-mufon-journal-stacy-start
+    record: col-mufon-ufo-journal
+    field: when Dennis Stacy became editor
+    description: Andrus, in October 1997, gives the October 1984 issue. The Anomaly Archives page and the obituary on it
+      give 1985.
+    status: open
+    candidates:
+      - value: October 1984
+        refs:
+          - doc-mufon-journal-1997-10-no354-masthead
+      - value: '1985'
+        refs:
+          - doc-anomaly-archives-dennis-stacy
+  - id: cf-mufon-journal-stacy-resignation
+    record: col-mufon-ufo-journal
+    field: why Dennis Stacy resigned in 1997
+    description: Klass says an article on Roswell in the June 1997 issue angered members and led to the resignation. Andrus's
+      notice names no such cause; it mentions a readers' survey that included an evaluation of the editor, and says Stacy
+      will be able to explore other fields.
+    status: open
+    candidates:
+      - value: members' anger at an article on Roswell
+        refs:
+          - doc-klass-1997-11-sun-48-mufon-journal-stacy
+      - value: no cause given; a chance to explore other fields
+        refs:
+          - doc-mufon-journal-1997-10-no354-masthead
 open_questions:
   - id: oq-mufon-journal-missing-96
     question: Where can no. 96 (between October and December 1975) be read? It is the only number of the run from 1 to 488
@@ -159,6 +417,32 @@ open_questions:
     next_sources:
       - doc-iapsop-mufon-ufo-journal-index
       - doc-mufon-journal-1984-03-no193-masthead
+  - id: oq-mufon-journal-1977-editors
+    question: Who edited each issue from October 1977 on, before the choice of a new editor that the August 1977 issue announces,
+      and when was Richard Hall formally appointed?
+    next_sources:
+      - doc-mufon-journal-1977-08-no117-masthead
+      - doc-mufon-journal-1977-09-no118-masthead
+  - id: oq-mufon-journal-2007-change
+    question: Why and when did Dwight Connelly give up the editorship between the January and February 2007 issues, and
+      when did Sally Petersen become editor?
+    next_sources:
+      - doc-mufon-journal-2007-02-no466-masthead
+      - doc-mufon-journal-2007-03-no467-masthead
+      - doc-mufon-journal-2008-12-no488-masthead
+  - id: oq-mufon-journal-after-2008
+    question: Where can the issues after December 2008 be read? MUFON says the magazine is still published monthly.
+    next_sources:
+      - doc-mufon-through-the-ages
+  - id: oq-mufon-journal-circulation
+    question: How many copies were printed at different times? Klass gives about 4,300 members in 1997; the yearly postal
+      statements in the magazine have not been collected.
+    next_sources:
+      - doc-klass-1997-11-sun-48-mufon-journal-stacy
+  - id: oq-mufon-journal-denzler-pages
+    question: What does Brenda Denzler's 2001 book say about the magazine in full, and on which pages?
+    next_sources:
+      - doc-denzler-2001-lure-of-the-edge
 record_meta:
   created: '2026-12-29'
   created_by: xenograph (claude)
