@@ -71,8 +71,6 @@ Parker's 2013 and 2018 accounts are kept as their own reports, so each version s
 | `doc-klass-1974-ufos-explained`, `doc-hickson-mendez-1983-ufo-contact-at-pascagoula`, `doc-parker-2018-closest-encounter`, `doc-parker-2019-story-continues`, `doc-mantle-scott-2023-beyond-reasonable-doubt`, `doc-usm-1979-hickson-oral-history` | not read; known through other sources |
 | `doc-ap-2001-10-21-new-witness`, `doc-eszterhas-rolling-stone-pascagoula` | not found |
 
-The collector's notes were rechecked against the sources. Two of its points did not hold: the published "polygraph" images are not shown to be the 1973 test (§7, `cf-pascagoula-chart-images`), and its rough sunset of 6:10-6:20 p.m. is 18:27 by computation.
-
 ## 4. People
 
 Hickson (`person:charles-hickson`) and Parker (`person:calvin-parker`) are publicly tied to the case. Officials: Sheriff Fred Diamond (`person:fred-diamond`), Capt. Glenn Ryder (`person:glenn-ryder`), Chief Deputy Barney Mathis (`person:barney-mathis`), chief investigator Howard Ellzy (`person:howard-ellzy`), and Detective Thomas Huntley (`person:thomas-huntley`, named only in Parker's 2018 book; his department not stated). The polygraph examiner Scott Glasgow (`person:scott-glasgow`) and Raymond A. Pendleton (`person:raymond-a-pendleton`) of the New Orleans agency; the men's attorney Joe Colingo (`person:joe-colingo`). Interviewers and commentators: J. Allen Hynek (`person:j-allen-hynek`), James Harder (`person:james-harder`), Robert O'Connell (`person:robert-oconnell-lsu`), Philip Klass (`person:philip-klass`), Joe Nickell (`person:joe-nickell`), Ralph Blum (`person:ralph-blum`), William Mendez (`person:william-mendez`), Philip Mantle (`person:philip-mantle`) and Irena Scott (`person:irena-scott`). Mike Cataldo (`person:mike-cataldo`) went to the press in 2001. Callers, the station attendant, the minister's party and Cataldo's co-workers stay unnamed.
@@ -92,7 +90,6 @@ Hickson (`person:charles-hickson`) and Parker (`person:calvin-parker`) are publi
 | Raymond Pendleton, 2018-2021 | only Hickson tested; examiner qualified | `ana-pendleton-2018-polygraph` (disagrees with Klass) |
 | Joe Nickell, 2012 | a hypnagogic experience shared by suggestion | `ana-nickell-2012-hypnagogia` (partly agrees with Klass) |
 | Philip Mantle and Irena Scott, 2023 | proved beyond reasonable doubt that something happened | `ana-mantle-scott-2023-pascagoula` (book unread) |
-| Xenograph, 2026 | the published "polygraph" images are not shown to be the 1973 test | `ana-xenograph-2026-pascagoula-chart-images` |
 
 ## 6. Context
 
@@ -100,12 +97,11 @@ Hickson (`person:charles-hickson`) and Parker (`person:calvin-parker`) are publi
 
 ## 7. Conflicts
 
-- `cf-pascagoula-time`: about 7 p.m. (UPI, AP), not long after dark (tape), shortly after dusk (1986, marker), arrived about 6 p.m. (Parker 2018). The versions fit together; none gives 9 p.m.
+- `cf-pascagoula-time`: about 7 p.m. (UPI, AP), not long after dark (tape), shortly after dusk (1986, marker), arrived about 6 p.m. (Parker 2018). None gives 9 p.m.
 - `cf-pascagoula-time-aboard`: 15-20 or about 20 minutes (UPI), 20-30 (tape), half an hour to an hour and a half (1986), about 30 (2019, 2023).
 - `cf-pascagoula-polygraph-who`: Hickson only (UPI, Daily Herald, Pendleton) or both men (AP 1974, NICAP); AP 2013 says Parker passed one later.
 - `cf-pascagoula-polygraph-place`: the attorney's office (Daily Herald), possibly the sheriff's department (a garbled UPI line), or in the sheriff's presence (Hickson's book).
 - `cf-pascagoula-polygraph-examiner`: inexperienced (Klass), not yet certified (Mendez), fully qualified (Pendleton).
-- `cf-pascagoula-chart-images`: Mantle labels seven images as Hickson's polygraph; five are single-trace Dektor sheets marked "Hixon WLOX" and "Mode III", two are a multi-channel chart labelled as Sprinkle's own from 1965-66.
 - `cf-pascagoula-hypnosis-who`: Hynek (UPI) or Harder (NICAP, the APRO tape, Nickell).
 - `cf-pascagoula-parker-conscious`: passed out (1973), conscious but paralyzed (2013, 2023), or lied about passing out (2018).
 - `cf-pascagoula-ages`: Hickson 42 or 45; Parker 17, 18 or 19.
