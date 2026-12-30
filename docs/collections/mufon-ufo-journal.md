@@ -13,7 +13,7 @@ attributed analyses, side by side.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 7 | 485 files in the publisher's counts |
-| Documents | 79 | 35 verified_ocr, 20 verified, 9 secondary_only, 9 known_unlocated, 4 located, 2 sought |
+| Documents | 79 | 36 verified_ocr, 20 verified, 9 known_unlocated, 8 secondary_only, 4 located, 2 sought |
 | Events | 47 |  |
 | Analyses | 5 | 5 different authors |
 | People | 6 |  |
@@ -586,7 +586,7 @@ IAPSOP files of nos. 186-197, with nos. 195 and 196 as double-month issues. By n
 
 IAPSOP files of nos. 198-355. The start (October 1984) and the end (November 1997) are given in nos. 354 and 355; the masthead of no. 201 (January 1985) names Stacy as editor.
 
-- **Records listed (files and documents about the release):** 26 (11 verified_ocr, 6 verified, 3 located, 3 secondary_only, 2 known_unlocated, 1 sought)
+- **Records listed (files and documents about the release):** 26 (12 verified_ocr, 6 verified, 3 located, 2 secondary_only, 2 known_unlocated, 1 sought)
 - **Events with files in this release (21):** `evt-ariel-school-1994`, `evt-aviano-nato-base-1977-07-01`, `evt-boylan-groom-range-1992`, `evt-boylan-tejon-ranch-1992-04`, `evt-council-bluffs-car-stall-1980-02-11`, `evt-del-rio-texas-1950`, `evt-groom-lake-road-viewings-1989`, `evt-gulf-breeze-florida-1987-11-11`, `evt-harrisburg-pennsylvania-1989`, `evt-kingman-arizona-1953`, `evt-kirtland-afb-new-mexico-1980-08-08`, `evt-mj12-cutler-twining-find-1985-07`, `evt-mj12-public-release-1987`, `evt-montana-film-1950`, `evt-pereslavl-zalessky-1990-03-21`, `evt-phoenix-lights-1997`, `evt-roswell-1947`, `evt-spitsbergen-1947`, `evt-spitsbergen-1952`, `evt-ukraine-icbm-base`, `evt-vandenberg-big-sur-1964`
 - **Where sources disagree:** `cf-mufon-journal-stacy-start`, `cf-mufon-journal-stacy-resignation`
 
