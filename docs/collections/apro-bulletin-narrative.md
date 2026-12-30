@@ -19,8 +19,9 @@ group whose Bulletin by 1974 carried some of the most thoroughly investigated re
 (`ana-jacobs-1975-apro-small-collecting-group`); a reference work as one of the most outstanding investigation groups
 (`ana-eop-apro-outstanding-organization`); MUFON's founders as centralized and unwilling to give field workers room
 (`ana-schuessler-apro-centralized-management`). These are attributed judgements about the organization, not findings
-about any case it printed. IAPSOP publishes 257 scanned files; 48 older article records in this archive belong to the
-collection so far.
+about any case it printed. IAPSOP publishes 257 scanned files, and all 257 have been read: the archive now holds 758 article records that name
+their issue, 87 from the 1950s, 248 from the 1960s, 313 from the 1970s and 110 from the 1980s. The Bulletin was a private
+group's periodical, and its reports are the accounts of its writers and correspondents, not findings.
 
 ## 1. Founding
 
@@ -157,11 +158,11 @@ withheld a failed polygraph test (`ana-klass-1976-walton-contract-motive`, `doc-
 and APRO answered in its July 1976 Bulletin (`ana-apro-1976-07-walton-klass-reply`, `doc-apro-1976-07-bulletin`). These
 records belong to `evt-walton-arizona-1975-11-05` and are judgements about one case, not about the Bulletin.
 
-**What the Bulletin printed.** None of the sources read assesses the Bulletin's case reports as a body. In the older
-article records listed in this collection, the reports range from the Lorenzens' own site visit (Socorro, 1964,
-`doc-apro-1964-05-bulletin`) and a geologist consultant's condensed report (Redlands, 1968,
-`doc-apro-1968-05-bulletin-redlands-case`) to translated reports from Brazil and Australia and short press summaries. An
-article is the account of its writer and of APRO, not a finding.
+**What the Bulletin printed.** None of the sources read assesses the Bulletin's case reports as a body. The 758 article
+records show a mixed content: most are short sighting reports (550 of the records carry no byline, 208 a named writer),
+and the rest range from the Lorenzens' own site visit (Socorro, 1964, `doc-apro-1964-05-bulletin`) and a geologist
+consultant's condensed report (Redlands, 1968, `doc-apro-1968-05-bulletin-redlands-case`) to translated reports from
+Brazil and Australia and short press summaries. An article is the account of its writer and of APRO, not a finding.
 
 **Source mix.** UFO research and proponent: the IAPSOP entry, the four issues checked, Schuessler's MUFON history, Svahn,
 Marler. Reference: two encyclopedia entries. Academic and scientific: Jacobs (1975), Hynek (1972). Skeptic: only Klass's

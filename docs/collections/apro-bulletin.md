@@ -407,17 +407,50 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 The 1987 masthead still lists L. J. Lorenzen as international director, although the catalogue entry, the encyclopedia
 entry and Marler give 1986 for his death (`oq-apro-1987-masthead`).
 
-## 5. Member records
+## 5. The articles
 
-The 48 article records listed in the releases were made before this collection, for the events they belong to, from
-copies of single issues found elsewhere (the Archives for the Unexplained scans on the Internet Archive, CUFOS and NICAP
-pages, reprints) or from citations; some are leads not yet located (`known_unlocated`, `sought`). Twenty-seven of them
-that plainly come from one numbered issue now carry `part_of` with the issue in the form "APRO Bulletin vol. 17 no. 2
-(March/April 1969)", using the issue date the record itself gives; nothing else in them was changed. Records of a whole
-issue, records that cite more than one issue, and leads that do not pin down an issue have no `part_of`. Two lead records
-cover both the APRO Bulletin and NICAP's U.F.O. Investigator (`doc-apro-nicap-1959-late-bulletins-leads`,
-`doc-nicap-1961-ufo-investigator-leads`) and are listed for their APRO half. The 38 events these records belong to are
-the collection's events. Article records made from the IAPSOP run itself will be added as they are made.
+**All 257 files have been read.** The archive holds 758 records of articles and items that name their issue, in 243
+different issues. Of these, 728 were made from the full reading of the IAPSOP run; the other 30 were made earlier, for
+the events they belong to, from single issues found elsewhere (the Archives for the Unexplained scans on the Internet
+Archive, CUFOS and NICAP pages, reprints) or from citations. Some of the earlier ones are leads not yet located
+(`known_unlocated`, `sought`). Records of a whole issue, records that cite more than one issue, and leads that do not pin
+down an issue have no issue name.
+
+| Decade | Article records | With a named writer | Without a byline |
+|---|---|---|---|
+| 1950s | 87 | 19 | 68 |
+| 1960s | 248 | 32 | 216 |
+| 1970s | 313 | 101 | 212 |
+| 1980s | 110 | 56 | 54 |
+| Total | 758 | 208 | 550 |
+
+Counts follow the year of the issue in each record's issue name. A record without a byline is one the Bulletin printed
+unsigned, as the work of its editor and staff.
+
+**What kinds of article.** Most are short reports of one sighting or a group of sightings, many of them picked up from
+local newspapers or sent in by members, field investigators and representatives abroad (Brazil, Australia, Canada, Sweden,
+Ireland and Wales among the places). Others are follow-ups on an earlier case, longer investigation reports, series by
+Olavo Fontes on the Brazilian cases, notes on photographs and physical evidence, items on the Air Force and the Condon
+study, and APRO's own announcements. Bill Chalker, Bruce Maccabee and Coral Lorenzen are among the writers who signed
+several pieces. Each record gives the article's title, writer if signed, printed pages, date and a summary in the
+archive's words; none holds the text.
+
+**What the Bulletin is.** It is the periodical of a private membership group. What it prints are the accounts of its
+writers, correspondents and APRO's staff, retold or investigated by them; no official body checked or issued it. An article
+being in the collection says only that it appeared in an issue.
+
+**What is missing.** The numbers missing from IAPSOP stay missing (section 2): vol. 18 no. 6 (unless the file labelled
+vol. 19 no. 6, November 1970, is it), APRO Newsletter vol. 1 no. 2, any Newsletter after April 1968, vol. 20 nos. 4-6 if
+they exist, the typed sheets before July 1952, and any issue after September 1987. The 1983-1987 files that share one
+date are listed in section 2. The October 1953 special sheet bound into the September 1953 file is filed under its own
+heading.
+
+**Issue names.** Every article record names its issue in the form "APRO Bulletin vol. N no. N (Month Year)", with the
+months the cover gives (for example "March/April 1972"). Where IAPSOP's file label and the cover differ, the record
+follows the cover; the table in section 2 gives the file label. The three APRO Newsletter items keep "APRO Newsletter,
+Month Year".
+
+The 79 events listed as members are those whose records cite at least one article.
 
 ## 6. Still open
 
