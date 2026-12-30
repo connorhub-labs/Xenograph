@@ -54,7 +54,7 @@ person records for them and does not say they exist.
 
 ## 3. What was said
 
-| Who | Statement (our summary) | Source |
+| Who | Statement (summary) | Source |
 |---|---|---|
 | Robert M. Wood | Paper, ink and type examinations he reads as consistent with authenticity (2001) | `doc-wood-2001-mufon-mounting-evidence` |
 | Stanton Friedman | The Cooper papers are imitations built partly from published books; SOM1-01 very likely authentic (2004) | `doc-friedman-2004-update-mj12` |

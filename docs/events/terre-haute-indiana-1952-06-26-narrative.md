@@ -26,7 +26,7 @@ The file gives Greenwich time only. NICAP's chronology prints 2:45 a.m., which m
 
 - **Berliner's list of Blue Book unknowns** is the common origin of the entries below; the Berliner documents in the archive do not carry this case, so it is not cited directly.
 - **NICAP, 1952 chronology.** Lists "BBU 1348": 2:45 a.m., a 2nd Lt saw an object at 600 mph that then stopped; no further information in the files; credits Berliner (`doc-nicap-1952-chronology-terre-haute-entry`, relayed second-hand; the page was not re-fetched, so the wording is unconfirmed).
-- **Patrick Gross, 2015.** His list includes "1348 Terre Haute, Indiana" (`doc-patrickgross-2015-bluebook-unknowns-list`). His 1952 page is said to repeat the NICAP text and names the witness, which is not repeated here; we did not read that page.
+- **Patrick Gross, 2015.** His list includes "1348 Terre Haute, Indiana" (`doc-patrickgross-2015-bluebook-unknowns-list`). His 1952 page is said to repeat the NICAP text and names the witness, which is not repeated here; that page was not read.
 - **thinkaboutitdocs.com compilation (2026).** Repeats the case at 0845 GMT and adds that the squadron was the 782nd; it names the squadron's teletype, a Blue Book table and Berliner as its sources (`doc-thinkaboutitdocs-1952-june-16-30-sightings-archive`). The number appears in no frame we hold, so it is attributed to this page alone.
 
 ### What changed between the file and the retellings

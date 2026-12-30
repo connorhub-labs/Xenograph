@@ -26,7 +26,7 @@ Oberg places the account within a 1967 wave of reports in the southwestern USSR 
 
 **Oberg (1982)** compared dates of mass sightings with Soviet launches (`ana-oberg-1982-kislovodsk-cosmos-171`). The flights, which Western analysts called a Fractional Orbit Bombardment System, went once around the Earth, braked, and came down toward a target area near the lower Volga along a west-to-east path. Cosmos-171 flew on 8 August, with an overflight he puts at 8:45 p.m. He reads the crescent as what the descending payload's shock wave looked like from near Kislovodsk, and says McDonald may be forgiven because the explanation was not then readily available. He argues more widely that the Gindilis report's data were dominated by such flights.
 
-The compiler notes that 8:45 is five minutes after the reported 8:40, and that neither the time zone of Oberg's figure nor an independent descent track was checked (`cf-kis-time`, `oq-kis-track`).
+Neither the time zone of Oberg's figure nor an independent descent track was checked (`cf-kis-time`, `oq-kis-track`).
 
 **Oberg (1994 and 2017)** restated the explanation (`doc-oberg-1994-04-soviet-saucers`). In *Air & Space* in September 2017 he wrote that the crescents appeared about 95 minutes after launches on the same days, and that infrared images of a 2015 rocket stage braking over the Atlantic showed the same crescent form, which he takes to show that the 1967 shapes were retro-rocket exhaust (`ana-oberg-2017-crescents-retrorocket-exhaust`). That article does not name Kislovodsk. He also writes that the US Department of Defense said in November 1967, without referring to the crescents, that the Kosmos launches were part of an orbital strike weapon.
 

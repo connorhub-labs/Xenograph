@@ -26,7 +26,7 @@ Nothing in the message identifies the return, mentions a second radar, a plane, 
 
 ### Computed context
 
-These figures are ours, not the file's. A 6-rpm radar sweeps once in 10 seconds, which equals 1/6 of a minute; 17 minutes divided by 7 circuits is about 2.4 minutes for each. They are not an analysis and imply no reading of the message.
+These figures are computed, not the file's. A 6-rpm radar sweeps once in 10 seconds, which equals 1/6 of a minute; 17 minutes divided by 7 circuits is about 2.4 minutes for each. They are not an analysis and imply no reading of the message.
 
 ## 2. The paper trail
 

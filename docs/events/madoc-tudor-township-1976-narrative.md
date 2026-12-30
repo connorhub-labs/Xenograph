@@ -32,7 +32,7 @@ The private's handwritten note says the holes were cut clean, 8 to 10 inches dee
 
 ## 5. Lightning, 19 May
 
-In the second supplementary report (`doc-opp-1976-05-19-supplementary-report-second-lightning-opinion`, p. 2699) the constable sent one set of photographs to Major Carss and kept one. After viewing the scene he gave his opinion that a severe electrical storm caused the holes: it "would appear" lightning was deflected by something in the ground and removed the sod, and he pointed to damage to trees in the area from past lightning (`ana-opp-1976-05-19-lightning-tudor-holes`, family lightning). The analysis record notes what complicates this reading on its own terms: the sod was intact and placed in a pattern, and the report does not say how lightning would do that. No storm date or weather record was read (`oq-madoc-storm`). The same detachment had written a week earlier that no explanation could be given, so this is a development within one agency (`cf-madoc-cause`).
+In the second supplementary report (`doc-opp-1976-05-19-supplementary-report-second-lightning-opinion`, p. 2699) the constable sent one set of photographs to Major Carss and kept one. After viewing the scene he gave his opinion that a severe electrical storm caused the holes: it "would appear" lightning was deflected by something in the ground and removed the sod, and he pointed to damage to trees in the area from past lightning (`ana-opp-1976-05-19-lightning-tudor-holes`, family lightning). No storm date or weather record was read (`oq-madoc-storm`). The same detachment had written a week earlier that no explanation could be given, so this is a development within one agency (`cf-madoc-cause`).
 
 ## 6. Neptune Research and the press, June 1976
 

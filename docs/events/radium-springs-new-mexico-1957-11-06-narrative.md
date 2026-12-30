@@ -29,7 +29,7 @@ These are recorded together as `cf-radium-springs-evaluation`; none is ranked. T
 
 ## 5. The time (`cf-radium-springs-time`)
 
-The card reads 07/0550Z; a handwritten sum, 0550 minus 7, gives 2250 local on 6 November. A teletype header reads about 0530Z in the garbled text, which would be 2230 MST. NICAP says 10:50 p.m. and RR0 22:50 (secondary). The record leans to 2250 because three sources agree, and the exact group is still to be re-read (`oq-radium-springs-time`).
+The card reads 07/0550Z; a handwritten sum, 0550 minus 7, gives 2250 local on 6 November. A teletype header reads about 0530Z in the garbled text, which would be 2230 MST. NICAP says 10:50 p.m. and RR0 22:50 (secondary). Three sources give 2250; the exact group is still to be re-read (`oq-radium-springs-time`).
 
 ## 6. Later listings
 

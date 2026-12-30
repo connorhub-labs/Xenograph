@@ -26,7 +26,7 @@ A four-page teletype relayed the crew and base statements on 3 May, addressed to
 
 ## 5. The preparing officer's comments
 
-On the Form 112 the Goose intelligence officer wrote that a flight-plan check showed one other plane airborne and that the speed excluded a piston-engine type. The officer read the incident as an aerial object caused by meteorological phenomena and took the lack of radar contact as tending to support that (`ana-bluebook-1953-05-01-goose-afb-labrador-preparing-officer-meteorological`, p. 7). The same analysis record notes what complicates this reading: the pilot's white colour, the 30 minutes, the stated speed. The card repeats the belief and adds that after considerable study a definite conclusion cannot be reached. It is nonetheless marked Unidentified (`ana-bluebook-1953-05-01-goose-afb-labrador-af-evaluation`; `cf-goose-1953-evaluation`).
+On the Form 112 the Goose intelligence officer wrote that a flight-plan check showed one other plane airborne and that the speed excluded a piston-engine type. The officer read the incident as an aerial object caused by meteorological phenomena and took the lack of radar contact as tending to support that (`ana-bluebook-1953-05-01-goose-afb-labrador-preparing-officer-meteorological`, p. 7). The card repeats the belief and adds that after considerable study a definite conclusion cannot be reached. It is nonetheless marked Unidentified (`ana-bluebook-1953-05-01-goose-afb-labrador-af-evaluation`; `cf-goose-1953-evaluation`).
 
 A comment sheet (p. 8) asks why there was no radar contact, how the case resembles another sighting, what the Moon in the eastern sky was doing, whether a fuller report could be had, and why the report was not made sooner. None of these is answered in the pages read.
 

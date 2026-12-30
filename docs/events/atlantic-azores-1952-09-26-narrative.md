@@ -16,7 +16,7 @@ NICAP's chronology entry reads as a summary of the plane's crew: four people, tw
 
 ## 3. Where and when
 
-The listing's point, 41 degrees north and 35 degrees west, lies in the open North Atlantic. By our own computation it is west-north-west of the Azores, about 375 to 550 statute miles from Faial and Sao Miguel, while the summaries say 400 miles north-north-west. Both may be rough; this is `cf-atlantic-position`, left open. The time zone of 11:16 p.m. is not stated, so whether 26 September is the local or the Greenwich date is open (`oq-atlantic-time-zone`).
+The listing's point, 41 degrees north and 35 degrees west, lies in the open North Atlantic. By computation it is west-north-west of the Azores, about 375 to 550 statute miles from Faial and Sao Miguel, while the summaries say 400 miles north-north-west. Both may be rough; this is `cf-atlantic-position`, left open. The time zone of 11:16 p.m. is not stated, so whether 26 September is the local or the Greenwich date is open (`oq-atlantic-time-zone`).
 
 ## 4. Search for the file
 

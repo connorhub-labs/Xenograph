@@ -12,7 +12,7 @@ On 20 August 1950, around 1130Z, a liaison officer of the Military Air Transport
 
 The case file (`doc-bb-1950-08-20-nicosia-cyprus-case-file`, verified on the page images) holds a Blue Book record card and page 2 of 2 of Air Intelligence Information Report IR-296-50, prepared by the intelligence officer of the 1603rd Air Base Group, Wheelus Field, Tripoli, for Headquarters MATS at Andrews AFB. The report's page 1 is not in the scan. The report record is `bluebook-1950-08-20-nicosia-cyprus`.
 
-The card and report give the time as 1130Z; one witness statement says about 1330 local, and the file names no time zone (`cf-nicosia-start-time`). If Cyprus kept UTC+2, the two are the same moment; that is our inference, not the file's. The card puts the source as military and the type as ground-visual; no photographs and no physical evidence are noted.
+The card and report give the time as 1130Z; one witness statement says about 1330 local, and the file names no time zone (`cf-nicosia-start-time`). At UTC+2 the two are the same moment. The card puts the source as military and the type as ground-visual; no photographs and no physical evidence are noted.
 
 The witnesses are a MATS liaison officer and the confirming statements of two USAF officers, one a colonel. Names are blacked out, and the file does not make clear whether the liaison officer is one of the two, so the count is unknown (`oq-nicosia-witnesses`). One officer was walking to the parked C-47 when he drew another's attention to the object.
 

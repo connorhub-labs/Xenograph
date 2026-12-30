@@ -36,7 +36,7 @@ Grove's case 31: at about 1.15 a.m. on 19 May dock workers and a steamer's mate 
 
 ## 6. The press in May 1909
 
-The Daily Mail told the story on 20 May. A history blog by Brett Holman, our only route to other London papers of that day, says the Standard (p. 10) found it hard to credit, the Manchester Guardian (p. 7) noted the papers and that the ink was not indelible, and a Guardian leader (p. 6) was sceptical and suggested secret English inventors rather than foreign ones (`doc-airminded-2009-05-20-thursday-20-may-1909`, secondary only; `ana-standard-1909-05-20-hard-to-believe`, `ana-guardian-1909-05-20-secret-english-inventors`). No Times item is recorded, and no official answer on this case was found.
+The Daily Mail told the story on 20 May. A history blog by Brett Holman, the only route found to other London papers of that day, says the Standard (p. 10) found it hard to credit, the Manchester Guardian (p. 7) noted the papers and that the ink was not indelible, and a Guardian leader (p. 6) was sceptical and suggested secret English inventors rather than foreign ones (`doc-airminded-2009-05-20-thursday-20-may-1909`, secondary only; `ana-standard-1909-05-20-hard-to-believe`, `ana-guardian-1909-05-20-secret-english-inventors`). No Times item is recorded, and no official answer on this case was found.
 
 ## 7. Ideas offered
 

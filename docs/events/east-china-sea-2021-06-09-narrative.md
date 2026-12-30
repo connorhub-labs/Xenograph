@@ -10,7 +10,7 @@ The date and the words "East China Sea" go back to the uploader's title. AARO's 
 
 ## What it shows
 
-The official description says that from 1 to 18 seconds the sensor pans to track an area of contrast, loses it at the 18-second mark, and that the last five seconds have no content (`rpt-2021-06-09-east-china-sea-uap`). The preview frame shows a long, bright, billowing streak across the middle of the view, which looks much like a trail of condensation or exhaust, with a small mark above it. That reading of one frame is the archive's own description and not an identification: the video was not viewed, and which feature the sensor tracks is not settled by the frame.
+The official description says that from 1 to 18 seconds the sensor pans to track an area of contrast, loses it at the 18-second mark, and that the last five seconds have no content (`rpt-2021-06-09-east-china-sea-uap`). The preview frame shows a long, bright, billowing streak across the middle of the view, which looks much like a trail of condensation or exhaust, with a small mark above it. That describes one frame and is not an identification: the video was not viewed, and which feature the sensor tracks is not settled by the frame.
 
 ## Later discussion
 

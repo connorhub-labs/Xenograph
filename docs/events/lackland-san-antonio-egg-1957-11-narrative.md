@@ -35,7 +35,7 @@ NICAP lists the case under electromagnetic effects as: radio quit, headlights di
 Three analyses sit side by side, none ranked.
 - The case listing enters the case as "Astro (METEOR)" (`ana-bluebook-1957-11-05-san-antonio-texas-af-evaluation`; PDF p. 164, entry 42; the 1976 NARA index gives file 5161).
 - The record card marks "Was Astronomical", types "Meteor", adds "Other: Conflicting data" by hand, and its comments say probably the result of an over-active imagination and that the report has the characteristics of a meteor except for being stationary and hovering (`ana-bluebook-1957-11-05-san-antonio-card-evaluation`). The stationary-and-hovering remark complicates the meteor reading in the card's own words. Which entry was final is `oq-lackland-egg-final`.
-- Handwritten reviewer notes, by unnamed ATIC staff, say the account was "undoubtedly influenced" by the previous day's publicised "blue light, stops ignition" sighting, and probably an over-active imagination (`ana-atic-1957-11-san-antonio-reviewer-note-publicity`). The earlier sighting is blacked out (`oq-lackland-egg-prior`); reading it as Levelland is this archive's inference.
+- Handwritten reviewer notes, by unnamed ATIC staff, say the account was "undoubtedly influenced" by the previous day's publicised "blue light, stops ignition" sighting, and probably an over-active imagination (`ana-atic-1957-11-san-antonio-reviewer-note-publicity`). The earlier sighting is blacked out (`oq-lackland-egg-prior`).
 
 No UFO-research response or skeptic literature on this case was found.
 

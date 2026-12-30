@@ -22,7 +22,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope and time
 
-Times in the file are Z (UTC). Local Atlantic Standard Time (UTC-4) is computed by us. The record covers the two evenings (18 and 21 November 1965) and the two teletypes sent on 19 and 22 November.
+Times in the file are Z (UTC). Local Atlantic Standard Time (UTC-4) is computed. The record covers the two evenings (18 and 21 November 1965) and the two teletypes sent on 19 and 22 November.
 
 ## 2. Reports
 

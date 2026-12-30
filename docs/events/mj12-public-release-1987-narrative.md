@@ -48,7 +48,7 @@ The sources disagree on who made the papers public first, and the archive keeps 
   published first. This is Azadehdel's account of a conversation with a living person; no confirmation has been found,
   and Good's own account has not been read.
 
-The compiler leans to neither. The next sources are Good's book and The Observer of 31 May 1987.
+Neither is picked. The next sources are Good's book and The Observer of 31 May 1987.
 
 ## 4. The first press
 

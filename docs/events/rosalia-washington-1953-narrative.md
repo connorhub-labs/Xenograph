@@ -49,7 +49,7 @@ NICAP's *The UFO Evidence* (1964, `doc-nicap-1964-the-ufo-evidence`, p. 21) list
 
 On 29 July 1968 James McDonald presented "Case 33" at the House symposium (`doc-hssa-1968-07-29-symposium`, pp. 67-68; `ana-mcdonald-1968-rosalia-case-33`). He argued against the balloon explanation on four points: Rosalia is about 33 statute miles south-south-east of Fairchild, not 12.5 nautical miles; lower-level winds were from the south-west, so a balloon would have gone east-north-east and then east, passing east of Spokane; a pilot balloon's candle or flashlight would not be visible beyond a few miles; and blinking for 3-5 minutes at the B-36's speed, and a circling path, are not typical of a balloon. He concluded the explanation was not acceptable (`cf-rosalia-distance`, open: 12.5 nautical vs 33 statute miles).
 
-The record notes what complicates his own case: the distance and wind points rest on a Fairchild release, while the case file corrects the site to Geiger Field, a change his passage does not address. Menzel's and McDonald's distances are also not directly comparable until the release point and the Rosalia position are measured from a map. Neither author is ranked here.
+His distance and wind points use a Fairchild release; the case file corrects the site to Geiger Field. Neither author is ranked here.
 
 ## 8. What changed between the first report and the retellings
 

@@ -52,7 +52,7 @@ The two have the same weight and neither is ranked. No skeptic, press or academi
 
 ## 5. Conflicts
 
-- `cf-cochise-time` (open): 1344Z, 1355Z or 6:44 a.m. Local time is blank on both cards. NICAP's time matches 1344Z less 7 hours (our computation).
+- `cf-cochise-time` (open): 1344Z, 1355Z or 6:44 a.m. Local time is blank on both cards. NICAP's time matches 1344Z less 7 hours (computed).
 - `cf-cochise-identity` (open): 1 January, 30 mi E (cards, listing, NICAP) against the 1 February sighting, file 3414 (Sparks, via a secondary page). Nothing is picked.
 
 ## 6. Open questions

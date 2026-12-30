@@ -45,7 +45,7 @@ So within six weeks the disc had three diameters (48.88, 48.44 and about 47 m) a
 
 The Air Force's typed Blue Book case listing has an entry for 9 July 1952: "Spitzbergen Island, Norway", observer "Military", evaluation "AIRCRAFT", with the note "CARDS MISSING". A margin number gives file 1411, on National Archives microfilm T1206 roll 11 (`bluebook-1952-07-09-spitzbergen-island-norway`; `ana-bluebook-1952-07-09-spitzbergen-island-norway-af-evaluation`; `doc-usaf-bb-case-listing-1947-1958`, PDF p. 47). The roll has not been opened here (`doc-nara-t1206-roll-11`).
 
-Randle says the Blue Book file holds the translation of the article, an attaché teletype asking for more information with no reply in the file, and a note that the story was made up (`doc-randle-2024-05-26-spitsbergen`; `ana-randle-2024-spitsbergen`). The listing's "AIRCRAFT" evaluation does not obviously match a file about a press story. It is also unclear whether file 1411 is that file or an unrelated report from the same day (`cf-bluebook-evaluation`, `oq-bluebook-file-1411`). The entry is linked to this event on Randle's word, and the link is an open question.
+Randle says the Blue Book file holds the translation of the article, an attaché teletype asking for more information with no reply in the file, and a note that the story was made up (`doc-randle-2024-05-26-spitsbergen`; `ana-randle-2024-spitsbergen`). It is unclear whether file 1411 is that file or an unrelated report from the same day (`cf-bluebook-evaluation`, `oq-bluebook-file-1411`). The entry is linked to this event on Randle's word, and the link is an open question.
 
 ## 5. The story changes, 1953-1954
 
@@ -115,7 +115,7 @@ William Steinman and Wendelle Stevens's *UFO Crash at Aztec* (1986 by Brænne's 
 
 John Lear's public statement of 29 December 1987 says that Doolittle went to Sweden in 1946 to inspect a disc that had come down on Spitzbergen (`doc-lear-1987-12-29-statement`). That belongs to the 1946-1947 strand, `evt-spitsbergen-1947`.
 
-In "New Information on the Spitzbergen Saucer Crash" (*Focus* 5, 31 December 1990), William L. Moore translated the 1954 Le Lorrain article. He called its account of a wartime German disc recovered by Canadian commandos the best explanation he had heard (p. 18; `doc-moore-1990-12-31-focus-5-spitzbergen`; `ana-moore-1990-german-disc`). Brænne says Moore had not done the basic checking. The analysis record notes that the 1952 article's Russian markings point another way, and that Moore's text has not been read here.
+In "New Information on the Spitzbergen Saucer Crash" (*Focus* 5, 31 December 1990), William L. Moore translated the 1954 Le Lorrain article. He called its account of a wartime German disc recovered by Canadian commandos the best explanation he had heard (p. 18; `doc-moore-1990-12-31-focus-5-spitzbergen`; `ana-moore-1990-german-disc`). Brænne says Moore had not done the basic checking. The 1952 article mentions Russian markings. Moore's text has not been read here.
 
 ## 10. 1947 or 1952: Vallee and Clark, 1991-1992
 

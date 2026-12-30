@@ -30,7 +30,7 @@ All three papers are the observer's; no third-party retelling has been found.
 | Size | pencil eraser at the top of a pencil | pea (questionnaire note) | not read |
 | Duration | same place at 3:15 and 4:15, gone about 4:40 | about 4 h 15 min (statement) | 45 min (block 5); 4 hours (block 10) |
 
-The first row is `cf-manitowoc-1953-start-time`; the duration row is `cf-manitowoc-1953-duration`. Nothing is picked: the 45 minutes may be one watch and the four hours the span of repeated looks, but that is a reading, not a finding.
+The first row is `cf-manitowoc-1953-start-time`; the duration row is `cf-manitowoc-1953-duration`. Nothing is picked.
 
 ## Still open
 

@@ -23,7 +23,7 @@ An archive copy of NAID 597821 zip 1 was searched by remote reads. The PDFs arou
 | Time | not in the listing | 10:13 p.m. | 22:13 |
 | What | evaluation only | two flashes, dark cloud splitting | near-identical |
 
-The observer difference is `cf-alaska-observer-category`: an airline crew is all civilian, while the listing category names military and civilian observers. The lean is that two different items may have been matched by date and place; nothing decides it.
+The observer difference is `cf-alaska-observer-category`: an airline crew is all civilian, while the listing category names military and civilian observers. Nothing is picked.
 
 ## 5. Press, research and skeptic comment
 

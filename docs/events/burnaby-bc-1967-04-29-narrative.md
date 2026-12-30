@@ -6,7 +6,7 @@ Everything below is attributed. Record IDs are in backticks. Pages are running p
 
 ## 1. The message
 
-A priority teletype from RCC Vancouver to CANFORCEHED (ref RCWVC 3 30/07352, DTG 300730Z, about 00:30 PDT on 30 April, our conversion) is marked for the CFOC UFO report (p. 6741). It is unclassified and follows a lettered form. Two receipt stamps (09 12 and 09 18, time zone not stated) and a handwritten note name CFOC as office of primary interest and ask that the page be filed under UFO reports. The neighbouring pages are unrelated: p. 6740 is a sketch from another case and p. 6743 is the cover sheet of a different National Research Council file. Nothing runs on.
+A priority teletype from RCC Vancouver to CANFORCEHED (ref RCWVC 3 30/07352, DTG 300730Z, about 00:30 PDT on 30 April, converted) is marked for the CFOC UFO report (p. 6741). It is unclassified and follows a lettered form. Two receipt stamps (09 12 and 09 18, time zone not stated) and a handwritten note name CFOC as office of primary interest and ask that the page be filed under UFO reports. The neighbouring pages are unrelated: p. 6740 is a sketch from another case and p. 6743 is the cover sheet of a different National Research Council file. Nothing runs on.
 
 ## 2. The reported light
 
@@ -16,7 +16,7 @@ As relayed (`canada-1967-04-30-burnaby-p6741`): an oval, reddish-orange, fire-li
 
 ## 3. The RCMP remark
 
-Item H says RCMP Burnaby received several similar reports and that several RCMP cars in the area did not see the object. The message then says that "they" attribute the reports to reflection of lights from an oil refinery in the area off a low cloud (`ana-canada-1967-04-30-burnaby-p6741`, bearing neutral, explanation family `refinery_reflection`). We read "they" as the RCMP, as relayed by RCC Vancouver. The message gives no name, time or basis, and does not say which refinery or how the cars' positions and times compared with the households'. The message itself reports clear sky with some scattered cloud, while the remark names low cloud; the two are not reconciled in the file. Cloud base and the Moon and planets that evening have not been checked here (`oq-burnaby-sky`).
+Item H says RCMP Burnaby received several similar reports and that several RCMP cars in the area did not see the object. The message then says that "they" attribute the reports to reflection of lights from an oil refinery in the area off a low cloud (`ana-canada-1967-04-30-burnaby-p6741`, bearing neutral, explanation family `refinery_reflection`). "They" is recorded as the RCMP, as relayed by RCC Vancouver. The message gives no name, time or basis, and does not say which refinery or how the cars' positions and times compared with the households'. The message itself reports clear sky with some scattered cloud, while the remark names low cloud; the two are not reconciled in the file. Cloud base and the Moon and planets that evening have not been checked here (`oq-burnaby-sky`).
 
 The patrols' failure to see the light and the households' accounts are recorded as an open conflict, `cf-burnaby-observers-patrols`. No second source separates them.
 

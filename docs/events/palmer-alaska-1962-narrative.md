@@ -18,7 +18,7 @@ Page 5 is an entry by an Alaskan Air Command operational intelligence technician
 
 ## 3. The record card
 
-The Blue Book card on page 1 enters "Unidentified as Poss. Birds". A comment explains, in our paraphrase, that the case is classed unidentified only because native Alaskans must be assumed to know birds, and notes no threat to security (`ana-bluebook-1962-05-27-palmer-alaska-card-poss-birds`). The analysis record lists as unaddressed the echelon spacing, the half rolls, the sound and the 3 to 5 ft size. Who wrote the comment, and when, is not stated (`oq-palmer-card-reason`). The card and the listing agree on the classification and differ in the stated reason (`cf-palmer-classification`, open).
+The Blue Book card on page 1 enters "Unidentified as Poss. Birds". A comment explains, in paraphrase, that the case is classed unidentified only because native Alaskans must be assumed to know birds, and notes no threat to security (`ana-bluebook-1962-05-27-palmer-alaska-card-poss-birds`). Who wrote the comment, and when, is not stated (`oq-palmer-card-reason`). The card and the listing agree on the classification and differ in the stated reason (`cf-palmer-classification`, open).
 
 ## 4. The listing and the index
 
@@ -26,7 +26,7 @@ The Blue Book case listing for May 1962 carries the case as entry 16 with the ev
 
 ## 5. Later mentions
 
-NICAP's undated "1962 UFO Chronology" has a one-line entry, "Palmer, Alaska (BBU 7931)": two triangular objects diving and climbing, unidentified, credited to the Blue Book summary, with no time or witnesses (`doc-nicap-1962-chronology-palmer-entry`, secondary only). A NICAP unsolved-list page, a catalog of Blue Book unknowns and a 2015 list by Patrick Gross are known or located (`doc-nicap-bluebook-unsolved-list-palmeralaska19620527`, `doc-sparks-bluebook-unknowns-catalog`, `doc-patrickgross-2015-bluebook-unknowns-list`); only the last is recorded as listing file 7931, and none was read in full. Two web pages (`doc-web-thinkaboutitdocs-1962-may`, `doc-web-anomalien-arctic-ufos-military-sightings`) were seen only as search snippets. One snippet describes two "apparently controlled" objects the Air Force could not explain. We do not know whether these paraphrase NICAP or the file, or when they were written.
+NICAP's undated "1962 UFO Chronology" has a one-line entry, "Palmer, Alaska (BBU 7931)": two triangular objects diving and climbing, unidentified, credited to the Blue Book summary, with no time or witnesses (`doc-nicap-1962-chronology-palmer-entry`, secondary only). A NICAP unsolved-list page, a catalog of Blue Book unknowns and a 2015 list by Patrick Gross are known or located (`doc-nicap-bluebook-unsolved-list-palmeralaska19620527`, `doc-sparks-bluebook-unknowns-catalog`, `doc-patrickgross-2015-bluebook-unknowns-list`); only the last is recorded as listing file 7931, and none was read in full. Two web pages (`doc-web-thinkaboutitdocs-1962-may`, `doc-web-anomalien-arctic-ufos-military-sightings`) were seen only as search snippets. One snippet describes two "apparently controlled" objects the Air Force could not explain. Whether these paraphrase NICAP or the file, and when they were written, is not known.
 
 ## What changed between the file and the retellings
 

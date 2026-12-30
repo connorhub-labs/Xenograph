@@ -4,7 +4,7 @@
 
 ## 1. What was reported
 
-The Lubbock Evening Journal of Monday 4 November 1957, page 10, ran the item among a cluster of stories on the West Texas reports of that weekend. The page is mostly about other places: the Levelland night, a Lubbock-area account and the remarks of a NICAP member (`doc-lubbockjournal-1957-11-04-fiery-object-mystery`). In the Brenham paragraph, as the archive reads it, two residents told the Banner-Press of a large, very bright object low in the west near Burton, at about 5:50 p.m. on Saturday, visible for three or four minutes before clouds covered it (`rpt-1957-11-02-brenham-burton`).
+The Lubbock Evening Journal of Monday 4 November 1957, page 10, ran the item among a cluster of stories on the West Texas reports of that weekend. The page is mostly about other places: the Levelland night, a Lubbock-area account and the remarks of a NICAP member (`doc-lubbockjournal-1957-11-04-fiery-object-mystery`). In the Brenham paragraph two residents told the Banner-Press of a large, very bright object low in the west near Burton, at about 5:50 p.m. on Saturday, visible for three or four minutes before clouds covered it (`rpt-1957-11-02-brenham-burton`).
 
 The values are held as press values. The time is "about 5:50 p.m." with quarter-hour precision; the zone is assumed to be Central standard time, and "Saturday" is resolved to 2 November from the issue date. The location is Burton, in the Brenham area, with no coordinate because the item does not say where the witnesses stood. The two witnesses are private residents who are not named in the item and are not tied to the case beyond it, so they appear only as a group of two (`witness:brenham-two-residents-1957`).
 

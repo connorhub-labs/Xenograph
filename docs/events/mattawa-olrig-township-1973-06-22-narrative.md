@@ -6,11 +6,11 @@
 
 Both copies carry one message: "UFO REPORT", reference UNCLAS 220CC 147, date-time group P 222200Z JUN 73, from 22 NORAD Region Headquarters, North Bay, to National Defence Headquarters, Ottawa, information the NRC, "for NDCC and NRC Radio and Engineering Division". Items, as read on the page images (`canada-1973-06-22-olrig-township-p1741`):
 
-- A, date and time: 22 June 1973, 1300Z. That is 0900 EDT by our computation; the message gives no local time (`oq-mattawa-time`).
+- A, date and time: 22 June 1973, 1300Z. That is 0900 EDT by computation; the message gives no local time (`oq-mattawa-time`).
 - B, weather: clear.
 - C, witness: one man and his employer, a furniture business in Mattawa (named on the page, left out here).
 - D, place: Olrig Township.
-- E: 15 other members of the same company. The total of 16 is our sum, not a stated figure.
+- E: 15 other members of the same company. The total of 16 is a sum, not a stated figure.
 - F, description: a flat disc with a bullet-shaped object hanging below, silver, moving northward very slowly, one object, at about 10,000 to 20,000 feet. How the height was estimated is not given.
 - G, duration: 2 hours. H, remarks: "NIL".
 

@@ -5,6 +5,13 @@ The worked example to copy is Dexter-Hillsdale 1966: [event record](../data/even
 [write-up](events/dexter-hillsdale-1966.md), [narrative](events/dexter-hillsdale-1966-narrative.md).
 Read [AGENTS.md](../AGENTS.md) (rules and glossary) and [SOURCING.md](../SOURCING.md) (how to hunt and grade sources) first.
 
+**The first rule: the archive has no views of its own.** It compiles what other people reported and concluded, and never
+argues, explains, weighs or doubts in its own name. No analysis record without an outside author (a witness,
+investigator, writer, agency or critic). No "Lean" on a conflict. No explanations, arithmetic objections or doubts of our
+own in write-ups. If no published assessment exists, say that in one sentence and stop. Plain record keeping stays: what
+each source says and where, that sources differ, what was looked for and not found, and measured or computed background
+given as data.
+
 ## 1. Records
 
 Write one YAML file per record. Schemas are in `schema/`, controlled terms in `schema/vocab/`.
@@ -14,7 +21,7 @@ Write one YAML file per record. Schemas are in `schema/`, controlled terms in `s
 | 1 | documents (every source, read or not) | `data/documents/<yyyy>/` | `doc-<publisher>-<yyyy>-<mm>-<dd>-<slug>` |
 | 2 | people (officials and publicly tied people by name; everyone else pseudonymous) | `data/people/` | `person:<slug>`, `witness:<slug>`, `group:<slug>`, `anon:<slug>` |
 | 3 | reports (what was reported, no verdicts) | `data/reports/<source>/<yyyy>/` | `bluebook-<date>-<place>` or `rpt-<date>-<place>` |
-| 4 | analyses (one attributed interpretation each) | `data/analyses/<yyyy>/` | `ana-<author>-<yyyy>-<slug>` |
+| 4 | analyses (one outside author's interpretation each; none if nobody has published one) | `data/analyses/<yyyy>/` | `ana-<author>-<yyyy>-<slug>` |
 | 5 | context facts (computed sky, weather, distances...) | `data/context/<layer>/` | `ctx-<layer>-<slug>` |
 | 6 | links (judged connections) | `data/links/<yyyy>/` | `lnk-<slug>` |
 | 7 | the event itself | `data/events/<yyyy>/` | `evt-<slug>-<yyyy>` |
@@ -41,7 +48,8 @@ The event file lists every record in `members`, and holds `timeline` (each entry
 `records` and `sources` with a `strength`), `conflicts` (`cf-` IDs), `open_questions` (`oq-` IDs), `claims_ledger`
 and `narrative_drift`. Give it a `category` from `schema/vocab/category.yaml` (`uap`, `apparitions`, `cryptids`,
 `other`) so the website files it. When sources disagree on a report's value, make that value `status: conflicting` with
-`candidates`, and add a `cf-` conflict to the event. People acting in an official role get an `agency`.
+`candidates`, and add a `cf-` conflict to the event. Its `next_step` says only where to look next, never which version is
+likelier. People acting in an official role get an `agency`.
 Once the records are in, fill the fact-box fields (`case_types`, `duration`, `witnesses_summary`, `objects_summary`,
 `explanation_families`, and `family` on the analyses) from them, as in
 [how-to/fact-box-fields.md](how-to/fact-box-fields.md).
@@ -55,6 +63,8 @@ Once the records are in, fill the fact-box fields (`case_types`, `duration`, `wi
   ```
 - `docs/events/<event>-narrative.md`: the chronology as reported, one-paragraph summary at the top, every statement
   attributed to a record ID in backticks, both versions where sources disagree.
+- Both files give outside authors' assessments as theirs, by name, and add none. If no published assessment exists, one
+  sentence says so and the section ends there.
 
 ## 3. Check
 

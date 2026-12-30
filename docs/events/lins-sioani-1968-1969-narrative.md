@@ -68,7 +68,7 @@ The press version is different. Creighton, from the 14 September cutting, says A
 
 The paper said the visiting investigators were now fully convinced the couple were telling the truth. Rimes identifies them as Prof. Flávio Pereira's São Paulo group (`person:flavio-pereira`). In the paper's account the group found the circle, the rocking, the colours and the sound in agreement with reports from all over the world, and thought Lins might be an important place for UFO activity because of large magnesium deposits. This is recorded as `ana-flavio-pereira-group-1968-lins-accepted`; no geological source is cited for the deposits.
 
-That the sheet and the press describe the same sighting is the compiler's reading, from the time, the place and the married couple; the press gives no occupation. The report `rpt-1968-08-27-lins-vila-junqueira-couple-disc` keeps both versions, and `cf-lins-gallo-date-direction` holds the differences: 28 August and west to east with a roar (sheet), against 27 August and north to south with a chequered centre, spurs and a "rom-rom" (press).
+The sheet and the press are filed as one sighting by the time, the place and the married couple. Neither states the match, and the press gives no occupation. The report `rpt-1968-08-27-lins-vila-junqueira-couple-disc` keeps both versions, and `cf-lins-gallo-date-direction` holds the differences: 28 August and west to east with a roar (sheet), against 27 August and north to south with a chequered centre, spurs and a "rom-rom" (press).
 
 ## 4. The excavator driver, 2 October 1968
 

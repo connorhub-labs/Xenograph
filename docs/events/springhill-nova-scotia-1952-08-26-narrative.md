@@ -11,14 +11,14 @@ The letter is dated Halifax, 5 September 1952, from the RCAF Maritime Group head
 - The staff officer for intelligence investigated after a representative of the Amherst Sentinel-Dispatch notified him.
 - Children first saw the objects and called one adult. He doubted his eyes and called his wife and her parents, then telephoned the RCMP (who were out) and the town police, who at the time were special constables hired while the regular constables were on vacation.
 - In all, eight children and seven adults saw them. Five adults were interviewed; two others had left for the United States. The children's statements were "not too lucid", so no reports were made from them. Only one of the two special constables was questioned at length because the other agreed with him.
-- The letter assesses the observers: the first "very accurate and conscientious" and using a hand compass from army experience; a second "rather vague"; a third "known in the neighbourhood as being rather unstable". A man "known to be a very stable man" and much respected locally is said to have given the statement "considered the most accurate and trustworthy of the three". The names that go with these remarks are blacked out; the last remark appears to refer to the first form's observer (our inference).
+- The letter assesses the observers: the first "very accurate and conscientious" and using a hand compass from army experience; a second "rather vague"; a third "known in the neighbourhood as being rather unstable". A man "known to be a very stable man" and much respected locally is said to have given the statement "considered the most accurate and trustworthy of the three". The names that go with these remarks are blacked out; the form does not say which observer the last remark refers to.
 - Ottawa stamps: "Referred to DA1 Sep 8 1952", file 21-1-9; a Directorate of Operations stamp of 3 July 1968 is a later handling mark.
 
 These assessments are an attributed analysis by the staff officer for intelligence, Maritime Group HQ (`ana-rcaf-1952-09-05-springhill-letter-observer-assessments`; see also `ana-canada-1952-08-26-springhill-p6156`). They make no statement about what the objects were.
 
 ## 2. The three forms
 
-All three carry the time group 270030Z, about 2030 Atlantic daylight time on 26 August by our conversion (origin computed; the local clock time is not written, `oq-springhill-1952-clock`), identical weather lines (no cloud, wind south at 4, dew point 61, temperature 67, units not written; "possibility of an inversion" on the first) and Gurney's interview date of 29 August.
+All three carry the time group 270030Z, about 2030 Atlantic daylight time on 26 August by conversion (origin computed; the local clock time is not written, `oq-springhill-1952-clock`), identical weather lines (no cloud, wind south at 4, dew point 61, temperature 67, units not written; "possibility of an inversion" on the first) and Gurney's interview date of 29 August.
 
 | | First form (`doc-rcaf-1952-08-29-springhill-sighting-report-a`, pp. 6158-6160) | Second (`-b`, pp. 6161-6163) | Third (`-c`, pp. 6164-6166) |
 |---|---|---|---|

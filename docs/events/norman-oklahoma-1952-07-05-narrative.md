@@ -1,6 +1,6 @@
 # Norman, Oklahoma, 5 July 1952: narrative
 
-**Summary.** On the evening of 5 July 1952 an Oklahoma State Police trooper, flying a state plane alone near Norman, reported three dark disc-shaped objects in line abreast that seemed motionless, then shrank and left to the north-west within about 15 seconds. The file records a CAA check that found no jets nearby. An Air Intelligence Information Report dated 10 July 1952 forwarded the account, and Blue Book's case listing evaluates it as unidentified. All we have is that file and NICAP pages built on it; press, skeptic and book coverage has not been found. Record: `evt-norman-oklahoma-1952-07-05`.
+**Summary.** On the evening of 5 July 1952 an Oklahoma State Police trooper, flying a state plane alone near Norman, reported three dark disc-shaped objects in line abreast that seemed motionless, then shrank and left to the north-west within about 15 seconds. The file records a CAA check that found no jets nearby. An Air Intelligence Information Report dated 10 July 1952 forwarded the account, and Blue Book's case listing evaluates it as unidentified. The only sources found are that file and NICAP pages built on it; press, skeptic and book coverage has not been found. Record: `evt-norman-oklahoma-1952-07-05`.
 
 ## The sighting
 
@@ -10,7 +10,7 @@ His first thought, as written, was the wingspan of three large bombers, but ther
 
 ## What followed
 
-His radio operator asked the CAA whether jets were nearby; the answer was no. He told the radio operator, the Assistant Commissioner of Public Safety and a Major at Tinker Field (the Field O.D.). The time of these calls is given only as that evening. The report's writer says he spoke calmly and was certain he had seen something; asked what the objects were, he wrote "I don't know". A hand note on the questionnaire reads "6 July Z time". The intelligence officer at Hq Oklahoma City Air Materiel Area signed the report on 10 July 1952; its source line says civilian pilot, and its evaluation box reads Unknown on NICAP's copy (`ana-bluebook-1952-07-05-norman-oklahoma-report-evaluation`, unverified on our own frames).
+His radio operator asked the CAA whether jets were nearby; the answer was no. He told the radio operator, the Assistant Commissioner of Public Safety and a Major at Tinker Field (the Field O.D.). The time of these calls is given only as that evening. The report's writer says he spoke calmly and was certain he had seen something; asked what the objects were, he wrote "I don't know". A hand note on the questionnaire reads "6 July Z time". The intelligence officer at Hq Oklahoma City Air Materiel Area signed the report on 10 July 1952; its source line says civilian pilot, and its evaluation box reads Unknown on NICAP's copy (`ana-bluebook-1952-07-05-norman-oklahoma-report-evaluation`, unverified on the frames read).
 
 ## Official evaluation and research-side treatment
 

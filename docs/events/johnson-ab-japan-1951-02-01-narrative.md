@@ -18,7 +18,7 @@ The same report says a balloon was released at 1815 local by the meteorological 
 
 ## 3. The wing and division evaluation
 
-The 6162nd Air Base Wing intelligence officer evaluated the report, and the 314th Air Division concurred (`ana-bluebook-1951-02-01-johnson-ab-6162-abw-evaluation`). The evaluation as written reads "1. Balloon (Rising portion) 2. UNIDENTIFIED. Object." The division's comments offer, as possibilities, a pilot balloon carrying a light and, for the sudden change of position, losing the light and then seeing a bright star; the card also mentions internal reflections. The analysis record notes that the file's 1815 release time complicates the balloon suggestion, and that it does not say how a balloon accounts for the turns. The officer's name and the evaluation date were not read.
+The 6162nd Air Base Wing intelligence officer evaluated the report, and the 314th Air Division concurred (`ana-bluebook-1951-02-01-johnson-ab-6162-abw-evaluation`). The evaluation as written reads "1. Balloon (Rising portion) 2. UNIDENTIFIED. Object." The division's comments offer, as possibilities, a pilot balloon carrying a light and, for the sudden change of position, losing the light and then seeing a bright star; the card also mentions internal reflections. The officer's name and the evaluation date were not read.
 
 ## 4. Blue Book's listings
 
@@ -26,7 +26,7 @@ Blue Book's typed case listing gives the evaluation as "1. UNIDENTIFIED | 2. Bal
 
 ## 5. UFO-research sources
 
-NICAP carries a case page by Brad Sparks, "Johnson AB, Japan, Feb 1, 1951", listing the case among Blue Book Unknowns (`doc-nicap-sparks-510201-johnson-ab`). Through the summary read, it says two observers, no radar contact, no electromagnetic effects, and right turns; it names the crew, whom we do not name. These differ from the file as read here (`cf-johnson-turn-direction`, `cf-johnson-radar`); the radar remark may refer to the light, not the F-82. The page itself was not read (`oq-johnson-nicap`). On 2 May 2011 Dan Wilson posted an email to the AVCAT list giving the Blue Book page codes and a PDF of the file (`doc-nicap-2011-05-02-wilson-avcat-johnson-ab`). The analysis `ana-nicap-1951-02-01-johnson-ab-bbu-entry` records NICAP's listing and responds to the two official analyses.
+NICAP carries a case page by Brad Sparks, "Johnson AB, Japan, Feb 1, 1951", listing the case among Blue Book Unknowns (`doc-nicap-sparks-510201-johnson-ab`). Through the summary read, it says two observers, no radar contact, no electromagnetic effects, and right turns; it names the crew, who are not named here. These differ from the file as read here (`cf-johnson-turn-direction`, `cf-johnson-radar`); the radar remark may refer to the light, not the F-82. The page itself was not read (`oq-johnson-nicap`). On 2 May 2011 Dan Wilson posted an email to the AVCAT list giving the Blue Book page codes and a PDF of the file (`doc-nicap-2011-05-02-wilson-avcat-johnson-ab`). The analysis `ana-nicap-1951-02-01-johnson-ab-bbu-entry` records NICAP's listing and responds to the two official analyses.
 
 A 2015 list of Blue Book unknowns includes the case as number 886 and says the light reversed toward the F-82 (`doc-patrickgross-2015-bluebook-unknowns-list-johnson-ab`, secondary). A 2026 blog post retells the file, reports a card split and a Hynek class "NL", and is unverified on that point (`doc-thinkaboutitdocs-johnson-ab-1951`).
 

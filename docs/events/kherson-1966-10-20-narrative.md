@@ -14,7 +14,7 @@ Zigel's later Russian collection of Soviet observations (`doc-zigel-nablyudeniya
 
 ## Interpretations
 
-Zigel, as quoted, presented the account among those he held to be real and matching no known natural phenomenon (`ana-zigel-1968-kherson-disc-unexplained`). The same record notes what complicates its weight: neither printed item gives a clock time, duration or independent record. No other interpretation, official or skeptic, was found, and none is supplied here.
+Zigel, as quoted, presented the account among those he held to be real and matching no known natural phenomenon (`ana-zigel-1968-kherson-disc-unexplained`). Neither printed item gives a clock time, duration or independent record. No other interpretation, official or skeptic, was found, and none is supplied here.
 
 ## What changed between the first report and retelling
 

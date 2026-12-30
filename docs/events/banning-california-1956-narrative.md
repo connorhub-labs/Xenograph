@@ -12,7 +12,7 @@ The base is a Blue Book card and a four-page typed report (`doc-bb-1956-06-06-ba
 
 The driver, alone and with the windows closed, was three to five miles out of Banning, using no optics or glasses. He braked to a stop on seeing the object through the right window (p. 3). He described a thin oval tapered at both ends, shimmering silver with a bluish hue on the sun side; when it banked he saw an oval with a small circle in the centre and a small bubble-type canopy, and no panel lines, hatches, exhaust or tail (p. 2). It was about 100 yards away and about 100 ft up, the size of a jet fighter or a silver dollar at arm's length, hovering or very slow. It moved across the highway in front of him, circled the car counter-clockwise in 8 or 9 seconds (8-10 on the card), then climbed at about 20 degrees toward the west-north-west and was gone in under half a second. He heard nothing and noticed no exhaust, dust or wind (pp. 2-3). Weather was clear with unlimited visibility, cool, little wind; a Point Mugu weather report is listed but its figures cannot be read (p. 4).
 
-Time: the card reads 1330Z, which converts (our computation) to 6:30 a.m. PDT or 5:30 a.m. PST. The report says daylight; its local-time line is illegible (`cf-banning-1956-time`).
+Time: the card reads 1330Z, which converts (computed) to 6:30 a.m. PDT or 5:30 a.m. PST. The report says daylight; its local-time line is illegible (`cf-banning-1956-time`).
 
 ## 3. Reporting and handling
 

@@ -12,7 +12,7 @@ On the night of Sunday 27 October 1974 a family of five drove home from the wife
 
 Collins says the story reached him in August 1977, nearly three years after the night (`doc-fsr-1978-04-collins-aveley-abduction-parts-1-2`, p. 13). The family had telephoned a local UFO group after a Thurrock Express article by Collins that carried the group's number (`doc-aveley-thurrock-express-1977-collins-piece`, known only from the magazine). A colleague in the group had a note of the name and passed it on; two attempts by Collins to call failed on a bad line (pp. 13, 16). He and a UFOIN colleague, Barry King (`person:barry-king-ufoin`), interviewed the family the next day.
 
-The article prints these as "Saturday August 14" and "Sunday August 15". On the calendar 14 August 1977 was a Sunday and 15 August a Monday; the article's own September and October dates agree with the calendar. The archive records both versions without picking one (`cf-aveley-interview-weekdays`) and has not checked the page image. A printed weekday slip is the likely reading, but that is a lean, not a finding.
+The article prints these as "Saturday August 14" and "Sunday August 15". On the calendar 14 August 1977 was a Sunday and 15 August a Monday; the article's own September and October dates agree with the calendar. The archive records both versions without picking one (`cf-aveley-interview-weekdays`) and has not checked the page image.
 
 The family are described as two parents (aged 32 and 28 in the article) and three children aged 10, 11 and 7 (p. 13). They had not, Collins says, read UFO literature, apart from a quick glance at the magazine and his own 1976 Essex catalogue; they did not know of the best-known American cases (p. 17).
 
@@ -38,7 +38,7 @@ The date of the journey was fixed only in October 1977, when the wife's sister l
 
 ## 6. Checking the route (August 1977)
 
-Collins and King drove the route on 18 August 1977. It took 22 minutes and was 9 miles, against the family's usual 20 minutes (p. 15). On this basis a 21.50 departure puts the car near the first light at about 22.10, and the mist soon after; this is the archive's arithmetic from the article's figures, not a statement in it. House calls at the bend and at the pub found nobody who recalled unusual activity in 1974. Collins says sightings in the area were seldom in the local press, so the press could not help (pp. 15-16). No other check of the night has been published.
+Collins and King drove the route on 18 August 1977. It took 22 minutes and was 9 miles, against the family's usual 20 minutes (p. 15). House calls at the bend and at the pub found nobody who recalled unusual activity in 1974. Collins says sightings in the area were seldom in the local press, so the press could not help (pp. 15-16). No other check of the night has been published.
 
 ## 7. Interviews and hypnosis (September-December 1977)
 

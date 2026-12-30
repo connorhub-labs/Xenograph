@@ -46,7 +46,7 @@ Both files carry a Project Blue Book record card marked Unknown and a Northeast 
 | `cf-file-numbers` | which Blue Book file number goes with which sighting | archive.org item order: 1129 = evening, 1131 = 4 a.m.; NICAP (citing Berliner and the FUFOR Index): the reverse |
 | `cf-article-timing` | when the evening witness's humorous column appeared | record card: the day before; report text: the same day |
 | `cf-4am-description` | 4 a.m. movement | Blue Book: one 135-degree turn, left north-east; 1953 chronology citing a 19 April 1952 paper: circled the town twice, went north-west |
-| `cf-occupation` | 4 a.m. witness's work | "newspaper employee" in our earlier record; "janitor" on the card and at NICAP (consistent) |
+| `cf-occupation` | 4 a.m. witness's work | "newspaper employee" in an earlier version of the record; "janitor" on the card and at NICAP (consistent) |
 
 The record IDs for the two case files keep the inferred numbers 1129 and 1131; read them as labels, not as confirmed file numbers.
 

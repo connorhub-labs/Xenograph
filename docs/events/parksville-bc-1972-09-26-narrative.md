@@ -33,7 +33,7 @@ The camp stamped the letter on 23 February 1973 (p. 1715). That day the Commanda
 
 ## 5. Other readings
 
-The only analysis is the witness's own (`ana-parksville-1972-witness-own-statement`): he excludes the ordinary categories he names. The record also notes two points that complicate it: the Moon altitude he gives for 26 September has not been checked against an ephemeris (a rough mean-phase estimate, not an ephemeris, suggests a waning Moon about 19 days old, which may have been lower; `oq-parksville-moon`), and the delay of more than two months before reporting. No official, UFO-research or skeptic reading was found.
+The only analysis is the witness's own (`ana-parksville-1972-witness-own-statement`): he excludes the ordinary categories he names. The Moon altitude he gives for 26 September has not been checked against an ephemeris (`oq-parksville-moon`). He reported after more than two months. No official, UFO-research or skeptic reading was found.
 
 ## 6. Later sources
 

@@ -45,7 +45,7 @@ Some signatures and dates are faint: the date and signer of the Air Intelligence
 
 | ID | Point | Versions |
 |---|---|---|
-| `cf-coppermine-1961-time` | time | 1:30 p.m. MST (Northern Affairs) / about 2000 Z (RCMP); by our conversion 2000 Z is 1:00 p.m. MST |
+| `cf-coppermine-1961-time` | time | 1:30 p.m. MST (Northern Affairs) / about 2000 Z (RCMP); by conversion 2000 Z is 1:00 p.m. MST |
 | `cf-coppermine-1961-snow` | snow after the event | light snow and drift on 19 March (RCMP) / none by 21 March (Northern Affairs) |
 | `cf-coppermine-1961-reports-heard` | loud reports | two a few seconds apart for one man, one for others (RCMP) / two for most, one for one man, two from due west for another (Northern Affairs) |
 | `cf-coppermine-1961-witness-count` | witnesses | five paragraphs (RCMP) / six groups (Northern Affairs); the lists may overlap |

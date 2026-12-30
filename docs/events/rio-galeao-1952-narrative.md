@@ -4,7 +4,7 @@
 
 ## Summary
 
-On 30 May 1952 a Brazilian civil aviation inspector in Rio de Janeiro wrote in Portuguese to the Air Technical Intelligence Center at Wright-Patterson Air Force Base, replying to a request from the Center. He wrote that on 15 May, at about 11:30 at night by the archive's reading of a poor scan, he saw at Galeao airport a large, distant, rounded, bright light, pale blue and metallic-looking. It stayed still about ten minutes, moved slowly from left to right, turned back after a fairly long path and left toward the east at a speed he called indescribable. He added that several people at the airport saw it too. A Project 10073 record card holds the letter; its comment box reads "too little information" (`doc-bluebook-1952-05-15-rio-galeao-record-card`). No press, UFO-research, skeptic or academic account of the sighting was found.
+On 30 May 1952 a Brazilian civil aviation inspector in Rio de Janeiro wrote in Portuguese to the Air Technical Intelligence Center at Wright-Patterson Air Force Base, replying to a request from the Center. He wrote that on 15 May, at about 11:30 at night as read from a poor scan, he saw at Galeao airport a large, distant, rounded, bright light, pale blue and metallic-looking. It stayed still about ten minutes, moved slowly from left to right, turned back after a fairly long path and left toward the east at a speed he called indescribable. He added that several people at the airport saw it too. A Project 10073 record card holds the letter; its comment box reads "too little information" (`doc-bluebook-1952-05-15-rio-galeao-record-card`). No press, UFO-research, skeptic or academic account of the sighting was found.
 
 ## 1. The letter
 

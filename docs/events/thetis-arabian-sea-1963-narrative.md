@@ -16,7 +16,7 @@ By the letter and the sketch (pp. 3, 5): a luminous disc with no clear outline, 
 
 ## 2. The writer's comparison with Echo
 
-In the letter (`ana-thetis-1963-third-mate-echo-comparison`) the writer says he first took the light for the Echo satellite seen behind thin cloud, then called it a UFO because it moved about half again as fast as Echo. He adds that Echo passed about 30 minutes later and vanished in nearly the same place. The analysis record notes points on both sides: the speed comparison supports his reading, while his first impression and the cloud-like look complicate it. The file gives no time scale for the speed comparison and no computed Echo 1 pass for this position and time (`oq-thetis-echo`).
+In the letter (`ana-thetis-1963-third-mate-echo-comparison`) the writer says he first took the light for the Echo satellite seen behind thin cloud, then called it a UFO because it moved about half again as fast as Echo. He adds that Echo passed about 30 minutes later and vanished in nearly the same place. The file gives no time scale for the speed comparison and no computed Echo 1 pass for this position and time (`oq-thetis-echo`).
 
 ## 3. The paper trail, June-July 1963
 

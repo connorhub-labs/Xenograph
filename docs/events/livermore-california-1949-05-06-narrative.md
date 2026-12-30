@@ -1,12 +1,12 @@
 # Livermore, California, 6 May 1949: narrative
 
-**Summary.** On 6 May 1949, at about 09:35 local time, a civilian adult walking on the highway beside Livermore airport, California, saw two shiny disc-shaped objects for about five minutes and later wrote to the Air Force about it. This account is the only description of the event we have, and it comes from his handwritten letter in the Blue Book file (`doc-bb-1949-05-06-livermore-file-379`, verified on page images; his name is blacked out). Blue Book marked the case Unidentified. No contemporary press, investigator report or skeptic comment was found, so this is a short narrative. Source mix: official / press none found / UFO-research catalogues (secondary) / skeptic none found / academic none.
+**Summary.** On 6 May 1949, at about 09:35 local time, a civilian adult walking on the highway beside Livermore airport, California, saw two shiny disc-shaped objects for about five minutes and later wrote to the Air Force about it. This account is the only description of the event found, and it comes from his handwritten letter in the Blue Book file (`doc-bb-1949-05-06-livermore-file-379`, verified on page images; his name is blacked out). Blue Book marked the case Unidentified. No contemporary press, investigator report or skeptic comment was found, so this is a short narrative. Source mix: official / press none found / UFO-research catalogues (secondary) / skeptic none found / academic none.
 
 ## 1. What the observer wrote
 
 Everything in this section is the observer's own account, as recorded in `bluebook-1949-05-06-livermore-california`; none of it is a finding.
 
-The Blue Book record gives the time as 1735Z on 6 May 1949, which is 09:35 Pacific standard time; our records assume that offset. His letter says "nine thirty five" that morning. He was walking on the highway next to the airport. He saw two objects, which he called "saucers", at about 60 degrees elevation. Seen edge-on they looked several feet thick in the middle and tapering at the edges. As they banked, the top side gave a brilliant reflection, which he counted six to eight times.
+The Blue Book record gives the time as 1735Z on 6 May 1949, which is 09:35 Pacific standard time; the records assume that offset. His letter says "nine thirty five" that morning. He was walking on the highway next to the airport. He saw two objects, which he called "saucers", at about 60 degrees elevation. Seen edge-on they looked several feet thick in the middle and tapering at the edges. As they banked, the top side gave a brilliant reflection, which he counted six to eight times.
 
 He put their apparent size beside a twin-engine plane he had just been watching, and estimated about 20,000 ft. The altitude he gave for that plane is hand-read with doubt as about 8,000 ft (`oq-livermore49-plane`).
 

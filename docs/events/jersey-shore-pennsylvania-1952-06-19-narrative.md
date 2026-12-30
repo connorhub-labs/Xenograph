@@ -22,7 +22,7 @@ Loren Gross's chronology, printed p. 22, quotes a wire headed "Middletown, Pa., 
 - **Witnesses** (`cf-js52-witnesses`): one other woman, same object (AP); two other persons who saw flying objects (UP).
 - **Wire and date** (`cf-js52-wire-date`): AP printed 24 June; UP dated 23 June.
 
-All three are open. The event record leans toward two wire versions of one briefing, but nothing is picked.
+All three are open. Nothing is picked.
 
 ## 4. What the officer's remarks are
 

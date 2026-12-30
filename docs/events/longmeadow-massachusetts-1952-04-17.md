@@ -31,7 +31,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## Conflicts
 
-One, `cf-lm52-date` (resolved by the primary file): the file, the listing and NICAP give 17 April; a web retelling is reported to give "April 17 or 13". The record leans 17 April and does not find the retelling's origin.
+One, `cf-lm52-date` (resolved by the primary file): the file, the listing and NICAP give 17 April; a web retelling is reported to give "April 17 or 13". The retelling's origin was not found.
 
 ## Open questions
 

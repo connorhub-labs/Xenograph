@@ -2,7 +2,7 @@
 
 At about 22:30 Central time on 7 September 1952, several people at separate San Antonio residences saw one orange, bean-shaped light or flash in the sky. Per the Blue Book case file it did not move and then went out "the way a light goes out". The file names three observer groups: a married couple, an Air Force technical sergeant and his wife, and a third observer, a chemist. Estimates of how long it was visible run from about 3 to 20 seconds, the direction from north-west to east, and the height from about 5,000 to 20,000 ft. San Antonio Air Materiel Area, Kelly AFB, forwarded the report on 10 September 1952. The record card marks the conclusion Unknown and Blue Book's case listing says UNIDENTIFIED. Record: `evt-san-antonio-texas-1952-09-07` (new; no earlier event or stub covered it). Narrative: [san-antonio-texas-1952-09-07-narrative.md](san-antonio-texas-1952-09-07-narrative.md).
 
-**One event or three?** Blue Book's listing has three San Antonio entries for the date (`bluebook-1952-09-07-san-antonio-texas`, `-2`, `-3`). The archive treats them as one occurrence: the case file reports one sky event, at one time, seen by three groups. Which entry belongs to which group, and which one the surviving file is, is not established (`cf-sa-entry`, `oq-sa-entry`).
+**One event or three?** Blue Book's listing has three San Antonio entries for the date (`bluebook-1952-09-07-san-antonio-texas`, `-2`, `-3`). They are filed as one occurrence: the case file reports one sky event, at one time, seen by three groups. Which entry belongs to which group, and which one the surviving file is, is not established (`cf-sa-entry`, `oq-sa-entry`).
 
 Reports say what was reported. The record card's "Unknown", the Kelly AFB form's "no known activity", and two observers' own ideas (ionised air; an exploding plane) are attributed analyses, not facts about the light.
 
@@ -33,7 +33,7 @@ Times are Central Standard Time (UTC-6). The sighting is dated 7 September 1952 
 | Report | Who | What |
 |---|---|---|
 | `bluebook-1952-09-07-san-antonio-texas-file-couple` | a married couple (`witness:sanantonio-1952-couple`) | orange, bean-shaped light seen about 20 seconds per the teletype |
-| `bluebook-1952-09-07-san-antonio-texas-file-techsgt-pair` | a technical sergeant and his wife (`witness:sanantonio-1952-techsgt-pair`) | same light, about 3 seconds per the teletype; matching the 3-second statement to this group is an inference |
+| `bluebook-1952-09-07-san-antonio-texas-file-techsgt-pair` | a technical sergeant and his wife (`witness:sanantonio-1952-techsgt-pair`) | same light, about 3 seconds per the teletype; the file page read does not match the 3-second statement to a group |
 | `bluebook-1952-09-07-san-antonio-texas-file-chemist` | a chemist (`witness:sanantonio-1952-chemist`) | 15-20 seconds, facing north; questionnaire opinion on ionised air |
 | `bluebook-1952-09-07-san-antonio-texas`, `-2`, `-3` | listing entries 29, 30, 33 | index entries only; evaluation UNIDENTIFIED on 30 and 33 |
 

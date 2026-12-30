@@ -38,7 +38,7 @@ On 24 April 2025 NARA announced records transferred from four agencies (`doc-nar
 - The Federal Aviation Administration
 - The Nuclear Regulatory Commission
 
-It gave no counts. The agencies' metadata files list 575 FAA records, 30 OSD, 4 ODNI and 3 NRC at the time. A Substack tracker, HM05UAP, counted the batch the same way. It said the FAA had identified 651 records and uploaded 575, and it argued that the batch was mostly material already public (`doc-hm05uap-2025-05-01-nara-uploads`; recorded as `ana-hm05uap-2025-mostly-public`). That record also notes that AC 04.2025 had called for already-public records first. A local paper described the FAA pilot and controller reports, which run from 2007 to 2024 (`doc-signalscv-2025-05-30-newly-released`).
+It gave no counts. The agencies' metadata files list 575 FAA records, 30 OSD, 4 ODNI and 3 NRC at the time. A Substack tracker, HM05UAP, counted the batch the same way. It said the FAA had identified 651 records and uploaded 575, and it argued that the batch was mostly material already public (`doc-hm05uap-2025-05-01-nara-uploads`; recorded as `ana-hm05uap-2025-mostly-public`). AC 04.2025 had called for already-public records first. A local paper described the FAA pilot and controller reports, which run from 2007 to 2024 (`doc-signalscv-2025-05-30-newly-released`).
 
 ## 4. 2025: NSA, more NRC, and gaps
 

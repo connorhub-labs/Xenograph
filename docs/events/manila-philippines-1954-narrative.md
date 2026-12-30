@@ -8,7 +8,7 @@ Source mix: official (case file, Blue Book listing, NARA index) / UFO-research (
 
 All of this is from `doc-bb-1954-11-28-manila-philippines-file-3341` (read on seven page images) as summarised in `bluebook-1954-11-28-manila-philippines`.
 
-The file dates the sighting 0250Z on 28 November 1954. Manila is eight hours ahead of UTC, so the local time by our conversion is 10:50 a.m. The report notes, however, are read as describing night and a new moon (pp. 1, 4). The two do not fit together; see section 3.
+The file dates the sighting 0250Z on 28 November 1954. Manila is eight hours ahead of UTC, so the local time by conversion is 10:50 a.m. The report notes, however, are read as describing night and a new moon (pp. 1, 4). The two do not fit together; see section 3.
 
 The observer is described as a practising medical doctor in Manila, aged 37, with a physics degree and earlier artillery and wartime medical service, rated "fairly reliable". His name and address are confidential in the file. He was a passenger in the back seat of his car on Highway 54, south of Manila, when he noticed an orange glow approaching. He told the driver to stop and got out. No optical aids were used, and there are no photographs or physical evidence. His chauffeur, who understood little English, saw the object only in the last two seconds (p. 5). The report states that nobody else in Manila reported it.
 
@@ -40,7 +40,7 @@ Nothing is picked. Whether NICAP's second entry describes the same case is itsel
 | Time of day | 0250Z, night noted | Berliner (undated) and NICAP (2006/2022): 10:50 a.m.; NICAP second entry: 12:45 p.m. |
 | Witnesses | One 37-year-old physician; chauffeur saw the last two seconds | NICAP second entry: two 39-year-old men, one a doctor |
 | Discs | Four and part of a fifth | NICAP second entry: five portholes |
-| Setting | Back-seat passenger who told the driver to stop | NICAP first entry adds a round of golf (not in the file notes we read) |
+| Setting | Back-seat passenger who told the driver to stop | NICAP first entry adds a round of golf (not in the file notes read) |
 
 Hall (1964) and Olsen (1966) fall between the file and NICAP in date but were not read, so which of them introduced each change is unknown.
 

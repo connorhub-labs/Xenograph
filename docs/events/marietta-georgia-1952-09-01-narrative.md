@@ -47,7 +47,7 @@ The retellings are undated or dated only by when a page was captured, so the ord
 
 ## 7. Conflicts
 
-`cf-marietta-time`, `cf-marietta-duration`, `cf-marietta-formation` and `cf-marietta-witness-count`: four, all open. The record leans toward separate callers each giving their own estimates, but picks nothing.
+`cf-marietta-time`, `cf-marietta-duration`, `cf-marietta-formation` and `cf-marietta-witness-count`: four, all open. Nothing is picked.
 
 ## 8. Still open
 

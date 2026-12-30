@@ -22,7 +22,7 @@ The file states that no known activity could account for it and that there was n
 
 ### How many witnesses
 
-Page 2, the teletype, names one observer. Page 1, the Blue Book record card, gives the source as several 325th Fighter Wing people. Both are in the same file, and the card's date, time and conclusion boxes are unreadable on the scan. The archive records both versions and picks neither (`cf-mcc-witnesses`). One reading, put forward only as a lean, is that the teletype describes this one sighting while the card summarises the wing's sources for the series. The questionnaires left on 27 June might settle it, but they are not in the file.
+Page 2, the teletype, names one observer. Page 1, the Blue Book record card, gives the source as several 325th Fighter Wing people. Both are in the same file, and the card's date, time and conclusion boxes are unreadable on the scan. The archive records both versions and picks neither (`cf-mcc-witnesses`). The questionnaires left on 27 June might settle it, but they are not in the file.
 
 ## 3. The paper trail
 

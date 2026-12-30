@@ -40,7 +40,7 @@ The magazine's June 1988 item (`doc-fsr-1988-06-unsigned-stop-press-bungled-cove
 
 The Watford Observer of 18 March 1988, "No E.T. - no comment" (`doc-watford-observer-1988-03-18-no-et-no-comment`), is quoted as calling the story "pie in the sky" and saying its experts held it to be Venus. A Welwyn Garden City police crime prevention spokesman is quoted as saying the video was being kept under wraps, and an official spokesman would not be drawn on the origin. On 23 March, "UFO down to Venus" (`doc-watford-observer-1988-03-23-ufo-down-to-venus`) spoke of a "round white light", "probably Venus", and no cause for alarm. The magazine's own item says the Watford paper put the tales down to a conjunction of Venus and Jupiter; that wording was not checked against the paper. The experts are not named. This is `ana-watford-observer-1988-03-venus`.
 
-Where Venus and Jupiter stood at about 9 pm on 4 March 1988 was not computed for this record (`oq-venus-position`), so neither the Venus reading nor the conjunction remark is checked here. The analysis record notes that the officer's quoted "several lights, two moving" does not obviously match a single planet; that is a point on the analysis, not a finding.
+Where Venus and Jupiter stood at about 9 pm on 4 March 1988 was not computed for this record (`oq-venus-position`), so neither the Venus reading nor the conjunction remark is checked here.
 
 ## 6. The editor's inquiry
 

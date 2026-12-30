@@ -43,7 +43,7 @@ The farmer's account, as NICAP prints it, puts the fall on Monday afternoon, 10 
 
 ## 5. Analyses
 
-- `ana-anderson-1973-meteorite-or-space-debris`: the chemist, as quoted by NICAP, said the object could have been a meteorite or space junk that broke up on impact and heated the soil. The record notes what complicates it: no fragments found, and high copper and chromium.
+- `ana-anderson-1973-meteorite-or-space-debris`: the chemist, as quoted by NICAP, said the object could have been a meteorite or space junk that broke up on impact and heated the soil. No fragments were found, and copper and chromium were high.
 - `ana-nicap-1973-golden-egg-unexplained`: NICAP's item leaves the case open and reports that scientists it contacted did not rate the meteorite idea a strong possibility. It responds to the chemist's remark (`partly_agrees`).
 
 The two have equal weight here; neither is ranked.

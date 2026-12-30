@@ -12,12 +12,18 @@ Events stay encounter-centred. A collection does not replace them: list the even
 Read [AGENTS.md](../AGENTS.md) and [HOWTO_add_event.md](HOWTO_add_event.md) first: documents, people and analyses are
 written exactly as for an event.
 
+**The first rule: the archive has no views of its own.** It compiles what other people reported and concluded, and never
+argues, explains, weighs or doubts in its own name. No analysis record without an outside author, no "Lean" on a
+conflict, and no explanations, arithmetic objections or doubts of our own about a release or its counts. If no published
+assessment of the release exists, say that in one sentence and stop. Where two counts differ, give both and their
+sources.
+
 ## 1. Records
 
 | Record | Folder | ID pattern |
 |---|---|---|
 | documents (each file, read or not) | `data/documents/<yyyy>/` | `doc-<publisher>-<yyyy>-<mm>-<dd>-<slug>` |
-| analyses about the collection (reviews, critiques, official statements about the release) | `data/analyses/<yyyy>/` | `ana-<author>-<yyyy>-<slug>` |
+| analyses about the collection (outside authors' reviews and critiques, official statements about the release) | `data/analyses/<yyyy>/` | `ana-<author>-<yyyy>-<slug>` |
 | the collection itself | `data/collections/<slug>.yaml` | `col-<slug>` (the file name is the id without `col-`) |
 
 **Start from the template** [docs/templates/collections/example-release.yaml](templates/collections/example-release.yaml)
@@ -32,7 +38,7 @@ The rest is optional and fills in as the work goes:
 - `releases`: one entry per batch, tranche or accession: `id` (the publisher's label, e.g. `R07`; unique),
   `date`, `count` (files, as the publisher gives it), `url`, `note`, and `refs` (the document IDs in that release;
   the website groups the documents by release from these). Each release can also carry `highlights` (`text` + `refs`:
-  what stood out, in our words), `coverage` (articles and statements about that release) and `conflicts` (the
+  what the files hold, with no opinion), `coverage` (articles and statements about that release) and `conflicts` (the
   collection's `cf-` IDs that concern it). Every release gets its own section in the write-up and on the site.
 - `release_status`, for a publisher that keeps releasing (PURSUE, annual reports): `state` (`ongoing` | `ended` |
   `unknown`), `as_of` (when the publisher was last checked), `basis` (why more are expected, attributed), `refs`,
@@ -47,7 +53,8 @@ The rest is optional and fills in as the work goes:
   shapes as in an event.
 
 An analysis about the collection uses `about: [col-<slug>]` (or `scope: {collection: col-<slug>}` for a review of
-the whole program); answer it with another analysis and `responds_to` / `response_stance`, never by editing it.
+the whole program); an outside author's published answer to it is a separate analysis with
+`responds_to` / `response_stance`. Never change what an author's analysis says.
 
 ## 2. Write-ups
 

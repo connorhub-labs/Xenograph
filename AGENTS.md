@@ -16,10 +16,26 @@ rule), and `/llms-full.txt` is the expanded guide. How it is built and deployed:
 `get_record`, `list_conflicts`, `get_timeline`, `get_drift`, `list_events`; each result carries IDs, `cite_as` and
 source refs. Setup: [docs/HOWTO_mcp.md](docs/HOWTO_mcp.md).
 
+## The first rule: the archive has no views of its own
+
+This archive compiles what other people reported and concluded. It never argues, explains, weighs or doubts in its own
+name.
+
+- **No analysis record without an outside author**: a witness, investigator, writer, agency or critic who published the
+  interpretation or put it on record. If nobody has, there is no analysis record.
+- **No "Lean".** Where sources disagree, give each version and its source. `next_step` says only where to look next,
+  never which version is likelier.
+- **No explanations, arithmetic objections or doubts of our own** in records or write-ups. If no published assessment
+  exists, say that in one sentence and stop.
+- **What stays allowed is plain record keeping**: what each source says and where; that two sources (or two pages of
+  one) give different values; that something was looked for and not found; how a date or unit was converted; and
+  measured or computed background, such as sunset or a weather station's reading, given as data with no argument
+  attached.
+
 ## 1. Keep observation and interpretation apart
 
 - A **report** (`data/reports/`) says what was reported. It holds no verdict, no credibility score and no "resolved" flag.
-- An **analysis** (`data/analyses/`) is one attributed interpretation: who made it, acting for whom, by what method, with which evidence. Official findings (Project Blue Book evaluations, Air Force statements) are analyses authored by an organization. They are not facts about the report.
+- An **analysis** (`data/analyses/`) is one attributed interpretation by an outside author: who made it, acting for whom, by what method, with which evidence. Official findings (Project Blue Book evaluations, Air Force statements) are analyses authored by an organization. They are not facts about the report.
 - A **context fact** (`data/context/`) says what else was present (Moon, planets, satellites, weather, balloons, terrain). It never says what an object "was".
 - A **collection** (`data/collections/`) is a body of records released or held together (a government file release, Project Blue Book, the FBI's UFO file). It says what was released, when and by whom, and which events its files cover. Being in a collection is not a finding about a file; critiques of a release are analyses about the collection.
 - An **event** is either an **encounter** (`event_kind: encounter`, the default: an occurrence or wave of reports) or a **proceeding** (`event_kind: proceeding`: a hearing, briefing, press conference or release statement where claims were presented or answered). A proceeding's `statements` are attributed to their speakers; they are not findings about the events they cite. An event with `record_status: stub` is a placeholder that has not been compiled: say so, and do not treat its description as checked.
@@ -111,11 +127,12 @@ attribute such judgments to whoever made them. Neutral uses ("a false alarm", "f
 ## 6. Writing new records
 
 - Drafts go through review: a pull request here (or the maintainers' private staging repo); never write to `main` directly.
-- A new interpretation is a new analysis. Do not edit someone else's analysis; respond to it with `responds_to`.
-- Record what complicates your own hypothesis (`bearing: complicates`).
+- Write an analysis only for an interpretation an outside author has published or put on record, and cite where.
+  Its `points` hold only what that author says. Do not change what an author's analysis says; another outside author's
+  answer to it is a separate analysis with `responds_to`.
 - If you extracted a value from text, set `origin: extracted` and `extractor: <model>@<date>`.
 - To add a whole event, follow [docs/HOWTO_add_event.md](docs/HOWTO_add_event.md); a hearing or briefing, [docs/HOWTO_add_proceeding.md](docs/HOWTO_add_proceeding.md); a collection, [docs/HOWTO_add_collection.md](docs/HOWTO_add_collection.md); a claim or a topic, [docs/HOWTO_add_claim_topic.md](docs/HOWTO_add_claim_topic.md).
-- A new argument for or against a claim is a new analysis, listed under the claim's `proponents` or `critics`;
+- An outside author's argument for or against a claim is an analysis, listed under the claim's `proponents` or `critics`;
   link the claim from the records it relies on by listing them in `relies_on`, and add the claim to a topic.
 - A compiled encounter can carry the fact-box fields (`case_types`, `duration`, `witnesses_summary`, `objects_summary`,
   `explanation_families`, and `family` on its analyses): fill them from the event's own records only, following

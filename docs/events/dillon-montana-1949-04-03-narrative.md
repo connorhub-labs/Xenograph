@@ -16,7 +16,7 @@ The case file is Sign Incident 304, file 328 in the 1976 NARA index (`doc-nara-1
 
 **The motion.** The object rocked or rotated in semi-circular arcs, at least six of them. It then moved east and dropped to 700-1,000 ft, rocked again, went south-west to about two miles west of town at about 1,000 ft, rocked, and went on over the airport and off east over the mountains. The men put its speed above 1,000 mph, so fast it seemed to blur. Nothing was heard or smelled and no exhaust or smoke was seen (pp. 1, 5, 6, 7, 11).
 
-**The observer's standing.** The report says local bankers, police and the sheriff vouched for the observer (pp. 5-8). These are the file's statements about the man, recorded in the claims ledger as the investigators' wording, not a finding of ours.
+**The observer's standing.** The report says local bankers, police and the sheriff vouched for the observer (pp. 5-8). These are the file's statements about the man, recorded in the claims ledger as the investigators' wording, not a finding.
 
 **Conditions.** The sky was clear with about 40 miles visibility; winds aloft at 12,000 ft over Great Falls were north-west to west at 20-25 knots (pp. 3, 5, 6, 14). Local celestial-phenomena facilities reported nothing unusual.
 
@@ -26,7 +26,7 @@ The Office of Special Investigations received a memorandum from a "reliable gove
 
 ## Attributed analyses
 
-**The radio-range remark.** The cover letter draws attention to the fact that the direction of travel conforms with the radio beams of the Dillon range, shown on an enclosed sectional map (`ana-osi-1949-04-28-dillon-radio-range-direction`, p. 8). It proposes no identification and says nothing about what the alignment would mean. Against the project's unidentified evaluation, this point complicates; the file records no further analysis (`oq-dillon-range`).
+**The radio-range remark.** The cover letter draws attention to the fact that the direction of travel conforms with the radio beams of the Dillon range, shown on an enclosed sectional map (`ana-osi-1949-04-28-dillon-radio-range-direction`, p. 8). It proposes no identification and says nothing about what the alignment would mean. The file records no further analysis (`oq-dillon-range`).
 
 **Blue Book's evaluation.** The handwritten record card and the typed case listing give the evaluation UNIDENTIFIED (`ana-bluebook-1949-04-03-dillon-montana-af-evaluation`; `doc-usaf-bb-case-listing-1947-1958`, PDF p. 13). No reasons are given and the card is undated. The file has no Project Grudge summary, no Air Materiel Command opinion and no astronomer's note.
 

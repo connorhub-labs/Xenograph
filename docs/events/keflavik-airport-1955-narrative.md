@@ -10,7 +10,7 @@ The case file (`doc-bb-1955-05-04-keflavik-file-3523`, four pages, verified, rea
 
 ## 2. The sighting
 
-The two officers were on the ramp at the terminal, walking toward the new SAC hangar. The file gives coordinates, as written, of 63°58'45"N 22°35'50"W (pp. 2, 4). The time is a date-time group of about 1338Z on 4 May, described as afternoon. The report record notes that both observers checked the time and takes Iceland local time to equal Z, which is that record's reading and not an offset any other source gives (see `cf-keflavik-1955-time`).
+The two officers were on the ramp at the terminal, walking toward the new SAC hangar. The file gives coordinates, as written, of 63°58'45"N 22°35'50"W (pp. 2, 4). The time is a date-time group of about 1338Z on 4 May, described as afternoon. Both observers checked the time. Iceland local time is taken as equal to Z, an offset no source gives (see `cf-keflavik-1955-time`).
 
 Both witnesses estimated about ten objects, neither counting them. The commander says all were round, with no wing or tail; the adjutant says round and also oval. The colour is given as oxidized silver; the commander likened it to heavily diluted milk of magnesia, and the adjutant says almost translucent with a white cast and no reflected light. They were about 80 degrees up. A few moved very rapidly and jerkily around within the group while others held steady, which the commander contrasted with jet planes. The group then moved east in a straight line, dropping to about 30 degrees elevation, and went into cloud.
 

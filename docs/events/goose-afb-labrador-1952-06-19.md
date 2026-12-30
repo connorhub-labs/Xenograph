@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 Source mix: official (Blue Book file 1308, the case listing, the NARA roll index) is the core; press none found; UFO-research and proponent thin (a NICAP RADCAT page read in full, Keyhoe 1953 and Ruppelt 1956 known only as NICAP cites them); skeptic none beyond the file's own comments; academic none. Only three pages of the file (frames 00933, 00934, 00936) were read.
 
-Times: the card's time group is faint; the report gives 0607Z. NICAP's 2:37 a.m. local matches 0607Z at UTC-3:30 (our arithmetic, not a sourced value).
+Times: the card's time group is faint; the report gives 0607Z. NICAP's 2:37 a.m. local matches 0607Z at UTC-3:30 (computed, not a sourced value).
 
 ## 2. Reports
 

@@ -8,7 +8,7 @@
 
 The source is `doc-pursue-dow-uap-d054`, a seven-page PDF. Pages 1-6 were seen as text only and hold nothing but "1.4(a)" redaction markers; their page images were not viewed, so they may carry a date, unit or place names that this archive has not read. Page 7 is readable. It is headed GENTEXT/UAP. The UAP description field, marked SECRET//NOFORN, reads (source spelling) "1X UAP DETECTED WITH DESCRIPTIVE INFORMATION SUCH AS BEING A TRIANGUAR AND METALLIC UAP". The event text says that "during RTB at 1319Z" the observer saw one UAP while transiting over the coordinates above at the stated altitude and speed. RTB is return to base. The report is the basis of `rpt-undated-mediterranean-d054-triangular-metallic`; the observer is recorded only as a redacted military operator (`witness:mediterranean-d054-observer`).
 
-By the archive's computation, not stated in the file, the coordinates read as 36°34'53"N, 25°59'43"E, in the south Aegean north of Crete, near the Cyclades (`oq-d054-coords`). The speed is given in the catalog as 193 mph. The report names no unit, plane or mission, and nothing links this flight to the D025 or D035 files.
+By computation, not stated in the file, the coordinates read as 36°34'53"N, 25°59'43"E, in the south Aegean north of Crete, near the Cyclades (`oq-d054-coords`). The speed is given in the catalog as 193 mph. The report names no unit, plane or mission, and nothing links this flight to the D025 or D035 files.
 
 ## The release catalog
 
@@ -25,7 +25,7 @@ All four were read second-hand and are recorded as located.
 
 ## Where sources differ
 
-`cf-d054-location` (open): the catalog says Mediterranean Sea; the report's coordinates fall in the south Aegean on our reading; the aggregator's pin is at 35N 18E, which does not match them; IBTimes UK says between Greece and Turkey. None is picked. The date is not a conflict record: sources say N/A, redacted or nothing, and a tracker date and an unconfirmed July 2024 date from a search summary are not recorded as values (`oq-d054-date`).
+`cf-d054-location` (open): the catalog says Mediterranean Sea; the report's coordinates fall in the south Aegean, as computed; the aggregator's pin is at 35N 18E, which does not match them; IBTimes UK says between Greece and Turkey. None is picked. The date is not a conflict record: sources say N/A, redacted or nothing, and a tracker date and an unconfirmed July 2024 date from a search summary are not recorded as values (`oq-d054-date`).
 
 ## What changed between the first report and later retellings
 

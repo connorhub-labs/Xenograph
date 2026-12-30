@@ -29,7 +29,7 @@ All statements here come from `doc-usaf-1952-07-22-aiir-52-3-baltimore` (page 1,
 
 ## 4. Conflicts
 
-`cf-baltimore-0721-altitude` (open): the order and meaning of the 2,000 ft and 15,000-20,000 ft figures differ between the report and NICAP. The report is the primary text and NICAP appears to condense it; this is a lean, not a finding.
+`cf-baltimore-0721-altitude` (open): the order and meaning of the 2,000 ft and 15,000-20,000 ft figures differ between the report and NICAP. Nothing is picked.
 
 ## 5. Still open
 

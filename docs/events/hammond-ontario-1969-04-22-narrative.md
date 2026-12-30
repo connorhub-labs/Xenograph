@@ -29,7 +29,7 @@ Bray's letter refers to an Ottawa Citizen item of 24 April on "a UFO sighting by
 
 ## 5. The researcher's letter
 
-Arthur Bray, an Ottawa private researcher who describes himself as a former pilot and has studied the subject for many years, wrote to McIntosh on 27 April 1969 (`doc-lac-foia-p03-hammond-bray-letter-1969-04-27`, `ana-hammond-1969-04-27-bray-criticism`). In our paraphrase:
+Arthur Bray, an Ottawa private researcher who describes himself as a former pilot and has studied the subject for many years, wrote to McIntosh on 27 April 1969 (`doc-lac-foia-p03-hammond-bray-letter-1969-04-27`, `ana-hammond-1969-04-27-bray-criticism`). In paraphrase:
 
 - he was disturbed by the press item, noting that news items are usually distorted, and asked for a detailed report without the witnesses' names, since they wanted anonymity;
 - he found the reported helicopter conclusion unwarranted, given the quoted remark about not knowing helicopters at night;

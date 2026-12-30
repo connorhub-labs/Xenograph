@@ -16,7 +16,7 @@ The main source is a two-page Blue Book file (NARA microfilm T1206, roll 32, fil
 
 The teletype says a local investigation disclosed no missing plane, the Weather Bureau knew of no balloon or equipment of theirs, and the Civil Aeronautics Administration was notified. The report went to Air Defense Command and the Air Force.
 
-**Staff notes** (`ana-bluebook-1958-05-09-bohol-island-analyst-notes`, unsigned, undated). Little to go on: the report was not made in the form of AFR 200-2, gives no azimuths, elevations, heading or speed, and no radar or other reports exist; marked "Insuff Data". A descent of 90 seconds tends to rule out a balloon and astronomical objects. A metallic reflection and slow speed suggest a plane, "as borne out by many similar reports"; the end of that line is faint. The analysis record also notes, as a point that complicates the plane remark, that the pilot could not say it was a plane and no plane was missing.
+**Staff notes** (`ana-bluebook-1958-05-09-bohol-island-analyst-notes`, unsigned, undated). Little to go on: the report was not made in the form of AFR 200-2, gives no azimuths, elevations, heading or speed, and no radar or other reports exist; marked "Insuff Data". A descent of 90 seconds tends to rule out a balloon and astronomical objects. A metallic reflection and slow speed suggest a plane, "as borne out by many similar reports"; the end of that line is faint.
 
 **Record card and listing** (`ana-bluebook-1958-05-09-bohol-island-philippines-af-evaluation`). The Unknown box is ticked, and Blue Book's May 1958 listing, entry 6, gives Unidentified (`doc-usaf-bb-case-listing-1947-1958`). The evaluation date was not read (`oq-bohol58-card`).
 

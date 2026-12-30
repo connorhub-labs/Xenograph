@@ -103,7 +103,7 @@ The Moon, a waxing gibbous about 71 per cent lit, was 12 deg up in the west at t
 | `ana-holman-2011-04-20-small-cloud` | Brett Holman | the bright patch is a small cloud in the beams | Harnisch 9 Mar (partly agrees) |
 | `ana-boissoneault-2018-radar-weather-balloon` | Lorraine Boissoneault | the radar return most likely a stray weather balloon | AAF history (agrees) |
 
-These are not ranked. Each records what complicates its own hypothesis where a source states it; three points marked as the compiler's notes compare an analysis with the computed Moon or with dates in other records.
+These are not ranked. Each records what complicates its own hypothesis where a source states it.
 
 ## 6. Conflicts
 

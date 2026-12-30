@@ -20,7 +20,7 @@ The record card is hand-marked UNIDENTIFIED (p. 1); the date of the marking is n
 
 ## 4. The 2026 reading
 
-Orbman, writing for Think About It Docs on 3 October 2026 (`ana-orbman-2026-10-03-ft-monmouth-1950-unexplained`), treats the absence of a cable or tow apparatus and of nearby planes as leaving the case unexplained, and likens the changing positions to a school of fish. The article also remarks that kites and tow targets were the obvious candidates and that the pages show no check of weather or of plane and balloon activity. The article adds labels (a daylight-disc class, a time group) that were not seen on the card in our reading. Points that complicate a reading as unexplained: one observer, an account taken four hours later, and no follow-up in the file.
+Orbman, writing for Think About It Docs on 3 October 2026 (`ana-orbman-2026-10-03-ft-monmouth-1950-unexplained`), treats the absence of a cable or tow apparatus and of nearby planes as leaving the case unexplained, and likens the changing positions to a school of fish. The article also remarks that kites and tow targets were the obvious candidates and that the pages show no check of weather or of plane and balloon activity. The article adds labels (a daylight-disc class, a time group) that were not seen on the card.
 
 ## 5. What changed between the first record and the retellings
 
@@ -28,8 +28,8 @@ Orbman, writing for Think About It Docs on 3 October 2026 (`ana-orbman-2026-10-0
 |---|---|---|
 | Size | About 3 ft wide, 3 to 4 ft long, 1 ft thick (memorandum); 3 x 3 x 1 ft (card) | 3 ft by 4 ft (NICAP, undated) (`cf-ft-monmouth-1950-size`) |
 | Time | About 1430 (memorandum) | 2:30 p.m. (NICAP); "02:30" in some listings per Think About It Docs (2026), unverified |
-| Label | UNIDENTIFIED on the card | Daylight-disc class and time group per Think About It Docs (2026), not seen in our reading |
-| Observer's name | Blacked out in our copy | Given in NICAP and the 2026 article; not repeated |
+| Label | UNIDENTIFIED on the card | Daylight-disc class and time group per Think About It Docs (2026), not seen on the card |
+| Observer's name | Blacked out in the copy read | Given in NICAP and the 2026 article; not repeated |
 | Movement | Loose formation, places changing, group rising and falling about 1,000 ft | Likened to a school of fish (2026) |
 
 ## 6. Conflicts

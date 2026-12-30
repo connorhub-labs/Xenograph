@@ -60,7 +60,7 @@ Batches then followed every one to three months:
 | October 2016 | | 2,530 |
 | 10 November 2026 (statistics) | | 3,404 |
 
-After 2010 the site gave only running totals, so those updates carry no count (their notes give the difference from the previous total, which is our subtraction). The early batch sizes do not add up to the later totals (`cf-geipan-batch-totals`). The counts line in the table above sums only the sizes the site gave, with "more than 350" taken as 350. The archive is still growing, so the record has `release_status: ongoing`.
+After 2010 the site gave only running totals, so those updates carry no count (their notes give the difference from the previous total, which is computed). The early batch sizes do not add up to the later totals (`cf-geipan-batch-totals`). The counts line in the table above sums only the sizes the site gave, with "more than 350" taken as 350. The archive is still growing, so the record has `release_status: ongoing`.
 
 <!-- xenograph:releases col-geipan-case-archive -->
 ### R2007-03: Opening: first cases online, 2007-03-22 (350 files in the publisher's count)
@@ -162,19 +162,19 @@ Total published after this update: 1566. Earlier updates between this and the pr
 
 ### R2012-10: Total updated, 2012-10
 
-Total published after this update: 1583. About 17 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 1583. About 17 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### R2012-11: Total updated, 2012-11
 
-Total published after this update: 1611. About 28 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 1611. About 28 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### R2012-12: Total updated, 2012-12
 
-Total published after this update: 1641. About 30 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 1641. About 30 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 
@@ -186,19 +186,19 @@ Total published after this update: 1988. Earlier updates between this and the pr
 
 ### R2014-09: Total updated, 2014-09
 
-Total published after this update: 2031. About 43 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 2031. About 43 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### R2014-11: Total updated, 2014-11
 
-Total published after this update: 2096. About 65 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 2096. About 65 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### R2015-01: Total updated, 2015-01
 
-Total published after this update: 2114. About 18 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 2114. About 18 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 
@@ -210,19 +210,19 @@ Total published after this update: 2412. Earlier updates between this and the pr
 
 ### R2016-05: Total updated, 2016-05
 
-Total published after this update: 2432. About 20 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 2432. About 20 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### R2016-07: Total updated, 2016-07
 
-Total published after this update: 2489. About 57 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 2489. About 57 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 
 ### R2016-10: Total updated, 2016-10
 
-Total published after this update: 2530. About 41 more than the previous listed total (our subtraction; the site gave no batch size).
+Total published after this update: 2530. About 41 more than the previous listed total (computed; the site gave no batch size).
 
 - **Records listed (files and documents about the release):** 1 (1 verified)
 

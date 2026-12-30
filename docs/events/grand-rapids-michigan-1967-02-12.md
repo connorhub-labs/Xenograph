@@ -54,7 +54,7 @@ An archive copy of the scan was consulted; records hold pointers only.
 | `ana-bluebook-1967-02-12-grand-rapids-michigan-consultant-comment` | Blue Book astronomer-consultant (signer not read) | Birds, a reflection on wires or a plane; insufficient information; still Unidentified | the evaluation (partly agrees) |
 | `ana-bluebook-1967-02-12-grand-rapids-michigan-memo-birds` | Author of a memo page (not identified) | Low-flying birds reflecting light seems possible | |
 
-All three sit inside the Air Force file. The records note that the chirping noise and the rigid formation are not addressed by the bird suggestions. Each is recorded with equal weight. No UFO-research or independent skeptic analysis has been found.
+All three sit inside the Air Force file. Each is recorded with equal weight. No UFO-research or independent skeptic analysis has been found.
 
 ## 6. Conflicts
 

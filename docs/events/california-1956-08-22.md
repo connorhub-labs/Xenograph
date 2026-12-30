@@ -40,7 +40,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Analysis | Author | Says |
 |---|---|---|
 | `ana-bluebook-1956-08-22-fontana-la-jolla-california-af-evaluation` | USAF Project Blue Book | index evaluation "Aircraft" |
-| `ana-usaf-1956-08-22-fontana-la-jolla-card-evaluation` | USAF, ATIC (Project Blue Book) | card comments: "All three sightings evaluated as a/c"; its reasoning was not read; the "comet" tail is marked `complicates` |
+| `ana-usaf-1956-08-22-fontana-la-jolla-card-evaluation` | USAF, ATIC (Project Blue Book) | card comments: "All three sightings evaluated as a/c"; its reasoning was not read |
 | `ana-dow-2026-pursue-catalog-fontana-la-jolla-comet-afterburner` | Department of War catalog compiler, 2026 | catalog describes the red light as resembling a comet or a plane using afterburner, moving slowly west toward Catalina Island at about 115 knots; not matched to the card page |
 
 The analyses do not disagree with each other: they all fall in the plane family. No analysis arguing for another identification was found, and none was invented.

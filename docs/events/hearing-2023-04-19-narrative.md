@@ -22,7 +22,7 @@ The months before the hearing had been unusual for the subject:
 - The same month, sixteen senators led by Gillibrand and Marco Rubio wrote asking for full funding of AARO, which the administration's budget request had left without money for research (`doc-gillibrand-2023-02-16-funding-letter`; `doc-militarytimes-2023-03-31-more-funding`).
 - In January an annual report had counted 510 reports, as Roll Call recalled (`doc-rollcall-2023-04-19-gillibrand-budget`); Gillibrand referred to it at the hearing (p. 21).
 
-The committee posted the hearing for 10:30 a.m. in SR-232A of the Russell building (`doc-sasc-2023-04-19-hearing-page`). The transcript records that the subcommittee met at 11:08 a.m. (p. 1). Gillibrand's opening thanks Kirkpatrick for testifying "in today's earlier closed session" (p. 2), which most likely explains the later start. That reading is a lean, not a finding (`cf-hearing-2023-04-start`).
+The committee posted the hearing for 10:30 a.m. in SR-232A of the Russell building (`doc-sasc-2023-04-19-hearing-page`). The transcript records that the subcommittee met at 11:08 a.m. (p. 1). Gillibrand's opening thanks Kirkpatrick for testifying "in today's earlier closed session" (p. 2) (`cf-hearing-2023-04-start`).
 
 Three of the subcommittee's eleven members attended: Gillibrand, Ernst and Rosen (p. 1). The Washington Examiner remarked on the empty seats (`doc-washex-2023-04-19-decoding-testimony`).
 
@@ -163,7 +163,7 @@ No same-day pages from AP, Reuters, the New York Times or the Washington Post ha
 
 The archive records seven analyses. They sit side by side, unranked.
 
-- **Kirkpatrick's own position** (`ana-kirkpatrick-2023-04-no-et-evidence`): no evidence so far of anything extraterrestrial; the unresolved cases are mostly short of data. The record also notes what complicates it: half the cases were prioritized as of anomalous interest, and single percentages showed advanced signatures.
+- **Kirkpatrick's own position** (`ana-kirkpatrick-2023-04-no-et-evidence`): no evidence so far of anything extraterrestrial; the unresolved cases are mostly short of data. He also said half the cases were prioritized as of anomalous interest, and single percentages showed advanced signatures.
 - **On the two clips:**
   - `ana-kirkpatrick-2023-04-middle-east-unresolved`: the sphere can't be identified from the clip.
   - `ana-kirkpatrick-2023-04-south-asia-aircraft`: the trail is a sensor artifact on a commuter aircraft. It is complicated by the slide's and DoD News's "pending review".

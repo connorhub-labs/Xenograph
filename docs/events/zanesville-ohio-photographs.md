@@ -51,7 +51,7 @@ The UPI story gives the photographer's own account, which the Condon summary onl
 ## 4. Analyses
 
 - `ana-merritt-zanesville-photogrammetry` (Everitt Merritt, Raytheon Autometrics, for the Colorado project; date not stated): shadows show B before A and more than an hour apart; the negatives disagree with the photographer's story; two project letters to him went unanswered. Family: photogrammetric analysis. Limitation: his own report was not found.
-- `ana-gross-zanesville66` (Patrick Gross, 14 May 2001): says the pictures were made to please the photographer's daughter, and gives an analysis by "Rand" (about 1 h 10 min apart, object 3-4 in. across, 3-4 ft from the lens). No sources. The "Rand" account may be an altered version of Merritt's work; that is an inference by this archive, not Gross's statement. Family: later summary without sources.
+- `ana-gross-zanesville66` (Patrick Gross, 14 May 2001): says the pictures were made to please the photographer's daughter, and gives an analysis by "Rand" (about 1 h 10 min apart, object 3-4 in. across, 3-4 ft from the lens). No sources. Family: later summary without sources.
 
 The two analyses do not respond to each other (Gross does not mention Merritt). They are not ranked.
 

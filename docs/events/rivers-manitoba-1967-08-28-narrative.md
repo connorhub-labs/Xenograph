@@ -24,7 +24,7 @@ The car was held at the maintenance section. A repairman said the light dust on 
 
 ## 2. The Training Command team (29 August)
 
-Message FLYTR 5247, 291555Z (`doc-lac-foia-1967-08-29-cantraincom-tchq-team-p4778`, p. 4778; `ana-cantraincom-1967-08-29-rivers-meteorite`), lists findings: no evidence of radiation on the car; no magnetic field around it unlike similar cars; no blistered paint to indicate excessive heat; dust that "appeared" ordinary western Canadian dust, probably from a gravel pit; the airman not suffering ill effects, a white blood cell count to be done, though he had a severe headache for about 12 hours after the sighting. The team suspected a falling meteorite which may have fallen near Rivers, advised the office of Prof Leith at the University of Manitoba (away for a week) under CFAO 71-1, and contemplated no further action. The analysis record notes that no samples or witness interviews are described, and that the airman's heat and light account and the repairman's remarks are not addressed one by one.
+Message FLYTR 5247, 291555Z (`doc-lac-foia-1967-08-29-cantraincom-tchq-team-p4778`, p. 4778; `ana-cantraincom-1967-08-29-rivers-meteorite`), lists findings: no evidence of radiation on the car; no magnetic field around it unlike similar cars; no blistered paint to indicate excessive heat; dust that "appeared" ordinary western Canadian dust, probably from a gravel pit; the airman not suffering ill effects, a white blood cell count to be done, though he had a severe headache for about 12 hours after the sighting. The team suspected a falling meteorite which may have fallen near Rivers, advised the office of Prof Leith at the University of Manitoba (away for a week) under CFAO 71-1, and contemplated no further action.
 
 ## 3. The minute sheets (30 August, 4 September)
 
@@ -37,7 +37,7 @@ A 2012 blog post (`doc-rutkowski-2012-10-11-rivers-blog`; `ana-rutkowski-2012-10
 ## 5. Conflicts
 
 - `cf-rivers-time`: item A gives 0645Z; the locations and noises give 0530Z to 0710Z; the DSC sheet reads them as 5:30-7:10 AM.
-- `cf-rivers-z-local`: 0645Z as true UTC is 0145 CDT (our conversion); the minute sheet and the blog read it otherwise. The file does not say.
+- `cf-rivers-z-local`: 0645Z as true UTC is 0145 CDT (converted); the minute sheet and the blog read it otherwise. The file does not say.
 - `cf-rivers-paint-dust`: base teletype (bubbling, unusual dust) against the team (no blistered paint, ordinary dust).
 
 Explanation family: meteor or fireball (team, DSC, partly the blog). The analyses carry equal weight; none is ranked.

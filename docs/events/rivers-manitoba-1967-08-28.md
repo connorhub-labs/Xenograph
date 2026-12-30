@@ -33,7 +33,7 @@ Official: a base teletype, a Training Command team message and two Department of
 
 ## 3. Conflicts, drift and open questions
 
-Three conflicts (open, nothing picked): `cf-rivers-time` (one time against several), `cf-rivers-z-local` (whether Z is true UTC; 0645Z would be 0145 CDT by our conversion), `cf-rivers-paint-dust` (bubbled paint and unusual dust against none found). Five open questions: `oq-rivers-z`, `oq-rivers-meteorite`, `oq-rivers-wbc`, `oq-rivers-sun`, `oq-rivers-more`. The drift table is in the narrative.
+Three conflicts (open, nothing picked): `cf-rivers-time` (one time against several), `cf-rivers-z-local` (whether Z is true UTC; 0645Z would be 0145 CDT by conversion), `cf-rivers-paint-dust` (bubbled paint and unusual dust against none found). Five open questions: `oq-rivers-z`, `oq-rivers-meteorite`, `oq-rivers-wbc`, `oq-rivers-sun`, `oq-rivers-more`. The drift table is in the narrative.
 
 ## 4. People
 

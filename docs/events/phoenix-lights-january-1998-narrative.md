@@ -4,7 +4,7 @@
 
 ## 12 and 13 January
 
-Kitei, the Krzystons, Chuck Rairden and a Rainbow Valley couple filmed amber arrays toward the Sierra Estrella from 12 to 14 January, by her account (`rpt-1998-01-12-13-estrella-arrays-kitei`, `doc-kitei-2010-phoenix-lights-revised`, cited from the archive's reading notes). On 13 January Frances Emma Barwood announced a run for state office (`doc-pnt-1998-03-05-hack-and-quack`); the Republic stories Kitei cites from those days are unread (`doc-azrepublic-1998-01-13-barwood-pushes-ufos`, `doc-azrepublic-1998-01-14-ufos-invade-barwood-race`).
+Kitei, the Krzystons, Chuck Rairden and a Rainbow Valley couple filmed amber arrays toward the Sierra Estrella from 12 to 14 January, by her account (`rpt-1998-01-12-13-estrella-arrays-kitei`, `doc-kitei-2010-phoenix-lights-revised`, cited from reading notes). On 13 January Frances Emma Barwood announced a run for state office (`doc-pnt-1998-03-05-hack-and-quack`); the Republic stories Kitei cites from those days are unread (`doc-azrepublic-1998-01-13-barwood-pushes-ufos`, `doc-azrepublic-1998-01-14-ufos-invade-barwood-race`).
 
 ## 14 January
 
