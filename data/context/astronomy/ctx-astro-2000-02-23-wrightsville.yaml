@@ -1,0 +1,39 @@
+id: ctx-astro-2000-02-23-wrightsville
+record_type: context
+layer: astronomy
+about:
+  - evt-wrightsville-georgia-2000-02-23
+  - rpt-2000-02-23-wrightsville-georgia-officer
+site:
+  name: Wrightsville, Georgia
+  lat: 32.7293
+  lon: -82.7196
+time_window:
+  start: 2000-02-23T22:55-05:00
+  timezone: EST (UTC-5)
+fact: '23 February 2000 at Wrightsville: sunset 18:23 EST, end of civil twilight 18:48. The Moon, waning gibbous and 82% illuminated,
+  rose at 22:38; at 22:55 its computed altitude was 3.5 degrees and azimuth 100.5 degrees.'
+values:
+  sunset_est: '18:23'
+  civil_twilight_end_est: '18:48'
+  moonrise_est: '22:38'
+  moon_illumination_pct: 82
+  moon_alt_deg: 3.5
+  moon_az_deg: 100.5
+method: US Naval Observatory Astronomical Applications API (one-day and celestial navigation services).
+inputs:
+  - 32.7293 N, 82.7196 W
+  - 2000-02-24 03:55 UTC
+data_source:
+  - name: US Naval Observatory, one-day data
+    url: https://aa.usno.navy.mil/api/rstt/oneday?date=2000-02-23&coords=32.7293,-82.7196&tz=-5
+  - name: US Naval Observatory, celestial navigation data
+    url: https://aa.usno.navy.mil/api/celnav?date=2000-02-24&time=03:55:00&coords=32.7293,-82.7196
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Coordinates are a Wrightsville town point; the sources do not name the facility.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
