@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 141 | 106 | 77 | 272 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 91 | 360 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -179,6 +179,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Philip J. Klass, UFOs Explained (Random House, 1974)* (`doc-klass-1974-ufos-explained`) | Philip Klass | 1974 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md); [Lubbock Lights, Texas, August-November 1951](events/lubbock-1951.md); [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md); [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md); [Great Falls, Montana film (Mariana)](events/montana-film-1950.md); [Pascagoula, Mississippi, 11 October 1973 (Hickson and Parker)](events/pascagoula-1973.md); [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md); [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md); [Daytime formation report by airline crews and an FAA controller near St. Louis, and an Iowa fireball, 5 June 1969](events/st-louis-fireball-1969-06-05.md); [Project Blue Book (with Sign and Grudge)](topics/project-blue-book.md) |  |
 | *Philip J. Klass, UFOs Explained (Random House, 1974), discussion of the Lakenheath-Bentwaters case, pp. 214-215* (`doc-klass-1974-ufos-explained-lakenheath-pages`) | Philip Klass | 1974 | Known second-hand | [Lakenheath and Bentwaters, England, radar and visual reports, 13-14 August 1956](events/lakenheath-bentwaters-1956.md) |  |
 | *UFOs, Past, Present and Future* (`doc-emenegger-1974-ufos-past-present-future`) | Robert Emenegger | 1974 | Known second-hand | [Skylab crew observations, 1973](events/skylab-1973.md) |  |
+| *UFOs: Interplanetary Visitors* (`doc-fowler-1974-ufos-interplanetary-visitors`) | Raymond E. Fowler | 1974 | Known second-hand | Canterbury, New Hampshire, 13 May 1972: four boys report a low object with legs and an exhaust (`evt-canterbury-new-hampshire-1972-05-13`) |  |
 | *Delphos in The Invisible College* (`doc-delphos-vallee-1975-invisible-college`) | Jacques Vallee | 1975 | Not located | [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md) |  |
 | *Jerome Clark and Loren Coleman, The Unidentified (1975), chapter 5* (`doc-bebedouro-1975-clark-coleman-the-unidentified`) | Jerome Clark and Loren Coleman | 1975 | Not located | [Bebedouro, Matozinhos, Minas Gerais, Brazil, 4-9 May 1969](events/bebedouro-matozinhos-1969-05-04.md) |  |
 | *OVNI, dimension autre* (`doc-lob-gigi-1975-ovni-dimension-autre`) | Jacques Lob and Robert Gigi | 1975 | Not located | [Le Malmont, Draguignan: ball of light, glow and figures reported, 19 October 1973](events/draguignan-malmont-1973.md) |  |

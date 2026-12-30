@@ -1,0 +1,54 @@
+id: ctx-astro-1972-05-13-canterbury
+record_type: context
+layer: astronomy
+about:
+  - rpt-1972-05-13-canterbury-boys
+  - rpt-1972-05-13-canterbury-parents
+  - rpt-1972-05-13-canterbury-neighbour-noise
+  - rpt-1972-05-13-canterbury-neighbour-lights
+  - rpt-1972-05-13-canterbury-red-light
+  - rpt-1972-05-13-boscawen-drive-in
+site:
+  name: Canterbury town (not the witnesses' home)
+  lat: 43.337
+  lon: -71.565
+  uncertainty_mi: 5
+time_window:
+  start: 1972-05-13T20:00-04:00
+  end: 1972-05-13T23:30-04:00
+  timezone: EDT (UTC-4)
+fact: 'Saturday 13 May 1972, computed for Canterbury: sunset about 8:02 p.m. EDT. Venus (magnitude -4.7) was in
+  the west-north-west, 17.8 degrees up at azimuth 291 at 9:30 p.m. and 12.8 degrees up at azimuth 296 at 10 p.m.,
+  and set about 11:27 p.m. (flat horizon). The Moon (new that day) was below the horizon.'
+rows:
+  - time_edt: '21:30'
+    venus_alt: 17.8
+    venus_az: 291
+    moon_alt: -2
+  - time_edt: '21:40'
+    venus_alt: 16.2
+    venus_az: 293
+  - time_edt: '21:50'
+    venus_alt: 14.5
+    venus_az: 294
+    moon_alt: -5
+  - time_edt: '22:00'
+    venus_alt: 12.8
+    venus_az: 296
+method: JPL Horizons ephemeris query for a topocentric observer.
+inputs:
+  - Observer 43.337 N, 71.565 W
+  - JPL Horizons
+data_source:
+  - name: JPL Horizons
+    url: https://ssd.jpl.nasa.gov/horizons/
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Says where bodies were, not what was seen. A flat horizon is assumed; local hills and trees are not
+  modelled.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude, Sonnet 5.6)
