@@ -10,14 +10,14 @@ Reports say what was reported. The F-16, flare and airliner explanations, the Ai
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 17 | 8 known_unlocated, 4 secondary_only, 3 located, 2 verified |
+| Documents | 21 | 8 known_unlocated, 4 secondary_only, 4 verified_ocr, 3 located, 2 verified |
 | People | 8 | 8 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 6 | 6 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 4 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 17 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
