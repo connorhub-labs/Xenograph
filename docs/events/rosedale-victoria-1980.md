@@ -7,6 +7,19 @@ At about 1 a.m. on 30 September 1980 the caretaker of a cattle property between 
 Reports say what was reported. Explanations are attributed analyses, not facts about the night.
 
 <!-- xenograph:counts evt-rosedale-victoria-1980-09-30 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 3 | 0 Project Blue Book, 3 from other documents |
+| Documents | 18 | 11 verified, 3 verified_ocr, 3 known_unlocated, 1 secondary_only |
+| People | 10 | 7 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
+| Analyses | 4 | 4 different authors |
+| Links | 0 |  |
+| Context facts | 0 |  |
+| Conflicts | 8 | 8 open |
+| Open questions | 8 |  |
+| Timeline entries | 14 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## 1. Scope and time
