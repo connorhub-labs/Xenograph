@@ -1,0 +1,44 @@
+id: ctx-astro-2003-06-08-puyallup-sun-venus
+record_type: context
+layer: astronomy
+about:
+  - evt-puyallup-washington-2003-06-08
+  - rpt-2003-06-08-puyallup-couple
+site:
+  name: Puyallup town (not the witnesses' home)
+  lat: 47.185
+  lon: -122.293
+  uncertainty_mi: 5
+time_window:
+  start: 2003-06-08T16:45-07:00
+  end: 2003-06-08T17:15-07:00
+  timezone: PDT (UTC-7)
+fact: 'Computed for 8 June 2003 at Puyallup: at 5 p.m. PDT the Sun was 38.1 degrees up at azimuth 263, and Venus 21.7
+  degrees up at azimuth 275, 19.2 degrees from the Sun.'
+rows:
+  - time_pdt: '16:45'
+    sun_alt: 40.7
+    sun_az: 260.0
+    venus_alt: 24.2
+    venus_az: 271.9
+  - time_pdt: '17:00'
+    sun_alt: 38.1
+    sun_az: 263.1
+    venus_alt: 21.7
+    venus_az: 274.6
+  - time_pdt: '17:15'
+    sun_alt: 35.6
+    sun_az: 266.0
+    venus_alt: 19.2
+    venus_az: 277.3
+method: Low-precision Sun and Venus positions from Schlyter's orbital elements.
+inputs:
+  - Observer 47.185 N, 122.293 W
+generated_by:
+  script: context/sky_puyallup2003.py
+  script_status: in_repo
+  run_on: '2026-12-30'
+limitations: Says where bodies were, not what was seen. A flat horizon is assumed and refraction is ignored.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude, Sonnet 5.6)
