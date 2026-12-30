@@ -84,7 +84,6 @@ The 1967 official and police papers were read here by eye from scan images (cont
 | Ledger and Styles, 2001 onward | an unknown object entered the water and went underwater to Shelburne | `ana-ledger-styles-2001-dark-object` (disagrees with Condon; partly agrees with RCC) |
 | Hayes, 2019 | an unusually consistent story; about 25 pages survive | `ana-hayes-2019-shag-harbour` |
 | Dunning (Skeptoid), 2017 | a meteor or marine flares; later accretion | `ana-dunning-2017-skeptoid-shag-harbour` (disagrees with Ledger and Styles and with RCC) |
-| Xenograph compiler, 2026 | reading notes on the scans (time conversions, legibility) | `ana-xenograph-2026-shag-harbour-scan-notes` |
 
 ## 5. Conflicts
 
@@ -105,7 +104,6 @@ The 1967 official and police papers were read here by eye from scan images (cont
 - `cf-shag-turner-role`: CFHQ Director Operations (the memo) or Maritime Command (Hayes).
 - `cf-shag-skeptoid-telex-origin`: resolved by the scan; RCC Halifax sent the telex, not the Coast Guard cutter.
 - `cf-shag-styles-own-sighting`: the same night (Styles's own accounts) or weeks later (Skeptoid).
-- `cf-shag-dtg-conversion`: UTC-3, against roswellproof.com's captions, which assume UTC-4.
 
 ## 6. Timeline (ADT)
 

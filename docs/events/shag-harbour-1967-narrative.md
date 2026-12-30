@@ -1,6 +1,6 @@
 # Shag Harbour, Nova Scotia, 4 October 1967: narrative
 
-**Summary.** At about 11 p.m. on Wednesday 4 October 1967 young people driving near Shag Harbour saw a row of lights tilt and come down toward the water of the sound at the south-western tip of Nova Scotia. The village lies in Shelburne County. A few minutes later they saw a single light bobbing offshore. They telephoned the RCMP at Barrington Passage, thinking an aircraft had crashed. Three RCMP officers reached the shore and saw a light on the water. The light drifted with the tide and went out or sank before a boat could reach it. Lifeboat 101 and local fishing boats found foam but no debris. Within a day, the Rescue Co-ordination Centre (RCC) at Halifax reported to Canadian Forces Headquarters (CFHQ) that no aircraft, flares or other known source had been found. Its message was headed "UFO report". Maritime Command sent Navy divers, who searched for about three days and found nothing. The University of Colorado UFO project (the Condon study) took the case by telephone as Case 34; it noted that apparently no one saw anything enter the water and pursued it no further. From 1993 the researcher Chris Styles, later with Don Ledger, collected more accounts: a long foam trail smelling of sulphur, and an underwater journey to Shelburne watched by a naval flotilla, with a second object. None of these appears in the 1967 papers read here. The 1967 papers themselves disagree on the time (23:10 or 23:45), the number and colour of the lights, the size wording and the distance offshore. Twenty-one source conflicts are recorded; twenty are open and one is resolved. Record: `evt-shag-harbour-nova-scotia-1967-10-04`.
+**Summary.** At about 11 p.m. on Wednesday 4 October 1967 young people driving near Shag Harbour saw a row of lights tilt and come down toward the water of the sound at the south-western tip of Nova Scotia. The village lies in Shelburne County. A few minutes later they saw a single light bobbing offshore. They telephoned the RCMP at Barrington Passage, thinking an aircraft had crashed. Three RCMP officers reached the shore and saw a light on the water. The light drifted with the tide and went out or sank before a boat could reach it. Lifeboat 101 and local fishing boats found foam but no debris. Within a day, the Rescue Co-ordination Centre (RCC) at Halifax reported to Canadian Forces Headquarters (CFHQ) that no aircraft, flares or other known source had been found. Its message was headed "UFO report". Maritime Command sent Navy divers, who searched for about three days and found nothing. The University of Colorado UFO project (the Condon study) took the case by telephone as Case 34; it noted that apparently no one saw anything enter the water and pursued it no further. From 1993 the researcher Chris Styles, later with Don Ledger, collected more accounts: a long foam trail smelling of sulphur, and an underwater journey to Shelburne watched by a naval flotilla, with a second object. None of these appears in the 1967 papers read here. The 1967 papers themselves disagree on the time (23:10 or 23:45), the number and colour of the lights, the size wording and the distance offshore. Twenty source conflicts are recorded; nineteen are open and one is resolved. Record: `evt-shag-harbour-nova-scotia-1967-10-04`.
 
 A note on sources. The 1967 military and police papers were read here by eye from scans hosted by roswellproof.com, an advocacy site, and not from Library and Archives Canada (LAC) originals. The 1967 newspaper text comes mostly from transcriptions on the same site. Each record says how it was read.
 
@@ -20,7 +20,7 @@ The first is in an RCMP statement. On 7 October the RCMP detachment at Lunenburg
 - At about 11 p.m. the object went straight up with one red light.
 - Navy exercises were common in the area, but it sounded to him like what was being searched for off Shelburne or Barrington Passage (`rpt-1967-10-04-off-sambro-mersey`).
 
-The Condon project also spoke to him (`doc-condon-1968-scientific-study-ufos`, pp. 539-540). He told the project that he had taken the radar objects for naval vessels and the rising light for a helicopter. He reported only after hearing about the sightings on the radio. Case 34 is inconsistent about where he was: it places him "about 16 mi. from the site of the earlier reports", and then dismisses the link because his reported position was "about 175 n. mi." away. The RCMP statement puts the object far to the north-east of Shag Harbour, which fits the second figure (`cf-shag-mersey-location`).
+The Condon project also spoke to him (`doc-condon-1968-scientific-study-ufos`, pp. 539-540). He told the project that he had taken the radar objects for naval vessels and the rising light for a helicopter. He reported only after hearing about the sightings on the radio. Case 34 gives two figures for where he was: it places him "about 16 mi. from the site of the earlier reports", and then dismisses the link because his reported position was "about 175 n. mi." away. The RCMP statement puts the object far to the north-east of Shag Harbour (`cf-shag-mersey-location`).
 
 The second is in the Chronicle-Herald of 7 October (`doc-chronicle-herald-1967-10-07-something-concrete`). A woman going home from work in the Halifax-Dartmouth area saw a bright round object with an orange halo moving north to south across the harbour. The paper puts this between 9 and 10 p.m., "about an hour earlier" than Shag Harbour. Through binoculars she saw it was not a star; she assumed it was a satellite. The Shearwater control tower said its radar was not being watched at the time (`rpt-1967-10-04-dartmouth-orange-object`). The same article mentions an earlier sighting over the Armdale Rotary in Halifax about a week before (`evt-armdale-rotary-halifax-1967-09-28`).
 
@@ -101,8 +101,6 @@ The time is the sharpest disagreement among the primary papers (`cf-shag-time`):
 | Later accounts (Wikipedia, The Coast; the Canadian Press for the sinking) | about 11:20 p.m. |
 | Hayes | close to midnight |
 
-The 35-minute gap between the telex and the memo is not a time-zone slip (`ana-xenograph-2026-shag-harbour-scan-notes`). One possibility, unconfirmed, is that 23:45 is when the corporal saw the light on the water rather than the descent.
-
 How far out the light was is also disputed (`cf-shag-distance`):
 
 - about 300 yards (the diving telex, `doc-canmarcom-1967-10-05-diving-assistance-telex`);
@@ -135,7 +133,7 @@ That evening CFHQ sent a priority message to Maritime Command, with a copy to RC
 
 At 052250Z (19:50 ADT) Maritime Command ordered one diving officer and three men to investigate the object reported by the RCMP "in the vicinity of 4330N 6545W", about 300 yards off shore (`doc-canmarcom-1967-10-05-diving-assistance-telex`). The order was addressed to the Commander, Fleet Diving Unit Atlantic. The party was to go to Clarks Harbour, where cutter 101 and the RCMP corporal would show them the exact spot. Copies went to CFHQ, to HMCS Granby and to a line that reads CANFORSTA SHELBURNE on the degraded scan. The third paragraph is mostly illegible.
 
-roswellproof.com's captions give these two times as 9:20 a.m. and 6:50 p.m. That conversion assumes UTC-4; at ADT (UTC-3) they are 10:20 and 19:50 (`cf-shag-dtg-conversion`). The archive's reading notes record this and the other legibility points (`ana-xenograph-2026-shag-harbour-scan-notes`).
+roswellproof.com's captions give these two times as 9:20 a.m. and 6:50 p.m. At ADT (UTC-3) they are 10:20 and 19:50.
 
 ### The Turner memo, 6 October
 
@@ -156,7 +154,7 @@ The size wording shifts across the papers (`cf-shag-object`):
 | Herald, 9 October | a 60-foot row of lights, apparently on the edge of an object about 60 feet across |
 | Canadian Press, 9 October | a dark object more than 60 feet long |
 
-The Canadian Press in 2017 quoted a memo signed "about 36 hours" after the sighting as saying it "was not caused by a flare, float, aircraft or in fact any known object". That wording differs from the 6 October memo read here, so it may be another paper.
+The Canadian Press in 2017 quoted a memo signed "about 36 hours" after the sighting as saying it "was not caused by a flare, float, aircraft or in fact any known object". That wording differs from the 6 October memo read here.
 
 ### The press and the "something concrete" quote
 
@@ -196,7 +194,7 @@ An undated DND summary, read here on a scan whose host gives an RG 24 file refer
 - the corporal tried to reach the floating white light, but it sank first;
 - neither the surface search nor the divers found evidence that would explain or identify it.
 
-Its last two sentences match those Hayes quotes from Turner's reply to a civilian dated 25 October (`doc-dnd-1967-10-25-turner-memo-reply`, located, not read). The official view is recorded as `ana-rcc-dnd-1967-no-known-object`: no known object was found, and the case was filed as a UFO report. That record also notes, as a complication, that the telex says only "checked - nil results" and does not record how aircraft or flares were checked.
+Its last two sentences match those Hayes quotes from Turner's reply to a civilian dated 25 October (`doc-dnd-1967-10-25-turner-memo-reply`, located, not read). The official view is recorded as `ana-rcc-dnd-1967-no-known-object`: no known object was found, and the case was filed as a UFO report. The telex says only "checked - nil results" and does not record how aircraft or flares were checked.
 
 ## 3. The week after
 
@@ -247,8 +245,6 @@ Its points are recorded in `ana-condon-1969-case-34`:
 - the captain's report was judged unrelated because of the distance;
 - "No further investigation by the project was considered justifiable", given "the immediate and thorough search" by the RCMP and Maritime Command.
 
-The same text records several independent accounts of descending lights and a whistle, and a light on the water seen by officers. It also contains the watch officer's "explode upon impact" report and the 16-mile / 175-mile inconsistency. The analysis records all three as complications.
-
 NICAP's undated web page disagrees with Condon's handling (`ana-nicap-undated-shag-harbor`). It calls the investigation two long-distance calls whose recipients assured Levine there was nothing to the case. Case 34 itself records three sources.
 
 ## 5. Retellings from 1993
@@ -281,7 +277,7 @@ The largest addition is the account of a second search (`evt-government-point-sh
 
 The sources are anonymous or first-name-only: a former radar-station technician recalling what his commander told him in 1970, an Air Force identification expert, a diver, and a lighthouse keeper. All were interviewed from 1993 on. The Canadian Press in 2017 reported Styles's sources and noted that there was "no hard evidence" for their claims. Skeptoid calls the story an addition invented a quarter century later. Hayes reports Styles's second-site claim without endorsing it.
 
-No 1967 document read here records such a search. Two 1967 papers come closest. Capt. Mersey remarked on 7 October that his sighting sounded like the thing being searched for off Shelburne or Barrington Passage. And a Shelburne station appears to be an information addressee on the diving telex of 5 October (`oq-shag-government-point`).
+No 1967 document read here records such a search. Two 1967 papers mention Shelburne. Capt. Mersey remarked on 7 October that his sighting sounded like the thing being searched for off Shelburne or Barrington Passage. And a Shelburne station appears to be an information addressee on the diving telex of 5 October (`oq-shag-government-point`).
 
 ### Hayes and Skeptoid
 
@@ -293,7 +289,7 @@ Matthew Hayes's 2019 dissertation (`doc-hayes-2019-history-canadas-ufo-investiga
 - The foam is not in the official papers.
 - Only about 25 pages survive, all from DND or NRC files, and no RCMP files on the crash itself.
 
-The archive records two complications. First, the 1967 papers disagree among themselves in detail. Second, three RCMP papers on related sightings do survive in NRC files: Mersey, the Woods Harbour household, and Bear Point in 1970 (`doc-rcmp-1970-12-09-barrington-passage-bear-point`; `evt-bear-point-nova-scotia-1970-11-25`). See `cf-shag-rcmp-files`.
+Three RCMP papers on related sightings are in NRC files: Mersey, the Woods Harbour household, and Bear Point in 1970 (`doc-rcmp-1970-12-09-barrington-passage-bear-point`; `evt-bear-point-nova-scotia-1970-11-25`). See `cf-shag-rcmp-files`.
 
 Brian Dunning's Skeptoid episode of 2017 (`doc-skeptoid-2017-04-04-shag-harbour-ufo`; `ana-dunning-2017-skeptoid-shag-harbour`) argues the opposite on the story's stability:
 
@@ -303,13 +299,7 @@ Brian Dunning's Skeptoid episode of 2017 (`doc-skeptoid-2017-04-04-shag-harbour-
 
 He proposes a meteor breaking into a line of lights, or marine distress flares, as ordinary candidates. He reads the telex's "checked - nil results" as finding no evidence of aircraft or flares, not as ruling them out. His analysis disagrees with Ledger and Styles and with the RCC finding.
 
-The archive records the complications to Dunning's analysis:
-
-- The 18-year-old in 1967 said the lights were "not like flares".
-- Several witnesses reported a whistle.
-- No flare remains were reported.
-- Skeptoid attributes the telex to the Coast Guard cutter, but the scan shows it came from RCC Halifax (`cf-shag-skeptoid-telex-origin`, resolved by the scan).
-- It names the co-author "Doug Ledger".
+Skeptoid attributes the telex to the Coast Guard cutter; the scan shows it came from RCC Halifax (`cf-shag-skeptoid-telex-origin`).
 
 ## Newspaper pages added 7 December 2026
 
@@ -356,10 +346,10 @@ The Toronto Daily Star of 12 October (`doc-torontostar-1967-10-12-flying-saucers
 - **Shelburne.** Any 1967 record of a search off Shelburne, and what the Shelburne addressee on the diving telex was (`oq-shag-government-point`).
 - **APRO.** What APRO's report to the Condon project said (`oq-shag-apro`).
 - **Time zone.** Confirm that Nova Scotia kept ADT on 4 October 1967 (`oq-shag-time-zone`).
-- **Open conflicts** (20):
+- **Open conflicts** (19):
   - time and appearance: `cf-shag-time`, `cf-shag-lights`, `cf-shag-object`, `cf-shag-time-on-water`, `cf-shag-distance`, `cf-shag-impact`;
   - the search: `cf-shag-foam`, `cf-shag-dive-start`, `cf-shag-dive-team`, `cf-shag-search-end`, `cf-shag-search-boats`;
   - witnesses and names: `cf-shag-first-reporters`, `cf-shag-names`, `cf-shag-witness-count`;
-  - related reports and records: `cf-shag-mersey-location`, `cf-shag-cameron-time`, `cf-shag-rcmp-files`, `cf-shag-turner-role`, `cf-shag-styles-own-sighting`, `cf-shag-dtg-conversion`.
+  - related reports and records: `cf-shag-mersey-location`, `cf-shag-cameron-time`, `cf-shag-rcmp-files`, `cf-shag-turner-role`, `cf-shag-styles-own-sighting`.
 
   `cf-shag-skeptoid-telex-origin` is resolved by the scan.
