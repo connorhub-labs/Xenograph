@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 273 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 90 | 361 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -246,6 +246,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Let's Hope They're Friendly!* (`doc-fogarty-1982-lets-hope-theyre-friendly`) | Quentin Fogarty | 1982 | Pointer only | [Kaikoura lights, New Zealand](events/kaikoura-1978.md) |  |
 | *The Airship File: A Collection of Texts Concerning Phantom Airships and Other UFOs* (`doc-bullard-1982-airship-file`) | Thomas E. Bullard | 1982 | Pages or parts checked | [Airship wave, United States, November 1896 - May 1897 (incl. Aurora, Texas, and Le Roy, Kansas)](events/airship-wave-1896.md) |  |
 | *UFOs and Outer Space Mysteries* (`doc-oberg-1982-ufos-and-outer-space-mysteries`) | James Oberg | 1982 | Known second-hand | [Tunguska event, Central Siberia, 30 June 1908](events/tunguska-1908.md) |  |
+| *UFOs: African Encounters* (`doc-hind-1982-ufos-african-encounters`) | Cynthia Hind | 1982 | Not located | Mindalore, Krugersdorp, South Africa, 3-4 January 1979 (`evt-mindalore-krugersdorp-1979`) |  |
 | *MUFON 1983 UFO Symposium Proceedings (Richard F. Haines, aircrew sightings)* (`doc-haines-1983-mufon-symposium`) | Richard F. Haines | 1983 | Not located | [Over Lake Michigan, 4 July 1981: an airline captain and a silver disc, with Haines's reconstruction](events/lake-michigan-1981-07-04.md); [Odessa, Washington, 10 December 1952](events/odessa-washington-1952-12-10.md) |  |
 | *O Livro Branco dos Discos Voadores (Bulher and Pereira)* (`doc-bulher-pereira-1983-livro-branco-dos-discos-voadores`) | not stated | 1983 | Not located | [La Baleia hospital, Belo Horizonte (Minas Gerais), 14 September 1967](events/la-baleia-1967-09-14.md) |  |
 | *The Pennine UFO Mystery* (`doc-todmorden-1980-randles-pennine-ufo-mystery-1983`) | Jenny Randles | 1983 | Not located | [Todmorden, West Yorkshire, 28 November 1980: constable, dome-shaped object over Burnley Road, lapse in time](events/todmorden-west-yorkshire-1980-11-28.md) |  |
