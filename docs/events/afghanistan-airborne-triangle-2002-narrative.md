@@ -12,9 +12,9 @@ The form states that it holds neither recommendations nor conclusions of the FBI
 
 The form and an FBI digital rendering made from the description appeared in the release of 7 August 2026. NewsNation described a large triangle hovering over the base and quoted Avi Loeb on the size (`ana-loeb-2026-bagram-larger-than-planes`). A case page on 20 September 2026 stressed that the account is a recollection recorded two decades later (`doc-disclosurearchives-2026-09-20-bagram-triangle`). A web roundup graded it as medium (`ana-hackernoon-2026-bagram-medium-trust`).
 
-## What can and cannot be checked
+## What is not recorded
 
-No altitude or angular size is recorded, so the 500-foot size and 150-knot speed cannot be checked from the account (`ana-xenograph-2026-bagram-distance-unknown`). The night within June is not given. No log, contemporaneous note or statement from the second pilot is known.
+The form gives neither an altitude nor the night within June. No log, contemporaneous note or statement from the second pilot is known.
 
 ## What changed between first report and retelling
 
