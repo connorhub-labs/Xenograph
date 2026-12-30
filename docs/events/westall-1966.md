@@ -7,7 +7,7 @@ During morning recess on Wednesday 6 April 1966, pupils and some teachers at Wes
 - **minors as the main witnesses**: every student is pseudonymous (`group:westall-1966-students`, `witness:westall-1966-student-report-form`, `witness:westall-1966-calendar-student`, `witness:westall-1966-student-sketch`), including those who later spoke publicly as adults;
 - a **thin contemporary record** (one small item in The Age, two front pages and a column in a local weekly, a society report form, a school newsletter) set against **six decades of retelling**, so the drift table carries much of the story;
 - **one text, two copies that disagree** (a 1996 passage quoted in 2012 and 2026 with different circle sizes);
-- **a context check of a 1966 explanation**: the Laverton radiosonde balloon's drift computed from its own sounding.
+- **a context record for the Laverton radiosonde balloon**: its drift computed from its own sounding.
 
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/1966/westall-victoria-1966.yaml`, `evt-westall-victoria-1966`). Where the two disagree, the records win. Times are Australian Eastern Standard Time (UTC+10; Victoria kept no summer time in 1966). The event was a stub referenced by the Kecksburg event (`evt-kecksburg-pennsylvania-1965-12-09`) and Skeptoid #681 (`doc-skeptoid-2019-06-25-kecksburg`); it keeps its ID and those references.
 
@@ -82,9 +82,8 @@ Named in their roles: science teacher Andrew Greenwood (`person:andrew-greenwood
 | `ana-lavac-2026-no-supporting-evidence` | Grant Lavac, 2026 | No evidence for HIBAL or an experimental plane | disagrees with Basterfield and Smith |
 | `ana-latham-2026-laverton-balloon-track` | Rebecca Latham (ABC), 2026 | The 9 a.m. Laverton balloon was too high and far away | disagrees with The Age and the Bureau |
 | `ana-chalker-2026-poor-fit` | Bill Chalker, 2026 | Balloon and HIBAL fit poorly | agrees with Latham; disagrees with Basterfield 2017 and Saunders |
-| `ana-xenograph-2026-laverton-drift` | Xenograph, 2026 | The Laverton balloon's own winds took it east-north-east, 60-110 km off by recess | agrees with Latham; disagrees with The Age and the Bureau |
 
-Every analysis lists what complicates it where its author gave anything; Xenograph's own lists four limits. None is ranked.
+Every analysis lists what complicates it where its author gave anything. None is ranked.
 
 ## 6. Context
 
@@ -115,7 +114,7 @@ Scripts: `context/wx_westall1966.py` (NOAA ISD and IGRA) and `context/sky_westal
 | `cf-westall66-official-response` | no planes, no personnel (1966) vs an officer two days later vs a D.A. team at once vs police and soldiers within 20 minutes | open |
 | `cf-westall66-balloon-release` | 8.30 (The Age) vs 09:00 (IGRA) | open |
 | `cf-westall66-tv-film` | aired that night vs never aired | open |
-| `cf-westall66-calendar-author` | a boy (1966 reprint) vs a 15-year-old girl released by the science teacher (Pinkney 2000) | open (lean: a boy) |
+| `cf-westall66-calendar-author` | a boy (1966 reprint) vs a 15-year-old girl released by the science teacher (Pinkney 2000) | open |
 | `cf-westall66-moorabbin-distance` | 3.5 miles vs 45 miles vs 4-7 km | open |
 
 ## 8. Source register
@@ -145,6 +144,6 @@ See `claims_ledger` and `narrative_drift` in the event record and the narrative'
 ## 11. What this example adds to the design
 
 - A case whose main witnesses were minors, with every student pseudonymous and document IDs and labels kept free of private names (a 1990 letter's ID was renamed so it does not carry the writer's surname).
-- A 1966 identification tested against computed context: the radiosonde's drift from its own sounding (`ctx-balloon-1966-04-06-laverton-radiosonde`, `ana-xenograph-2026-laverton-drift`).
+- A context record computed from a radiosonde's own sounding (`ctx-balloon-1966-04-06-laverton-radiosonde`).
 - Two copies of one text that disagree on a number (the prefect's circle, 10 m vs 30 feet), recorded as a drift row rather than a witness conflict.
 - Absence of records recorded as records: a sought RAAF file, a destroyed series, a lost TV film.
