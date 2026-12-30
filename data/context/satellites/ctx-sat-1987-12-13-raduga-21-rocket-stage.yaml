@@ -1,0 +1,74 @@
+id: ctx-sat-1987-12-13-raduga-21-rocket-stage
+record_type: context
+layer: satellites
+about:
+  - evt-eudora-climax-springs-oskaloosa-1987-12-12
+  - rpt-1987-12-12-climax-springs-witness
+site:
+  name: Lake of the Ozarks near Climax Springs, Missouri (computed pass)
+  note: The pass figures are for the site used by Molczan; no pass was computed for the other places.
+time_window:
+  start: 1987-12-13T02:47Z
+  end: 1987-12-13T02:52Z
+  timezone: UTC
+  as_written: 8:47 to 8:52 p.m. CST on 12 December
+fact: 'Catalogued decay of object 18632 (1987-100B), the 8S812 rocket stage of the Proton launch of Raduga 21 (launched
+  10 December 1987): 13 December 1987, about 02:49 UTC (8:49 p.m. CST on 12 December). The times, azimuths, elevations and
+  ranges in the rows are a trajectory computed by Ted Molczan for the Climax Springs site, as printed by Fernandez, to within
+  about 30 seconds.'
+values:
+  decay_utc: 1987-12-13T02:49Z
+  catalogue_number: 18632
+  international_designator: 1987-100B
+  mass_kg: 3500
+rows:
+  - cst: '20:47:10'
+    azimuth_deg: 302
+    note: rose above the horizon
+  - cst: '20:49:10'
+    azimuth_deg: 273
+    elevation_deg: 15
+    range_km: 300
+    altitude_km: 83
+  - cst: '20:49:40'
+    azimuth_deg: 224
+    elevation_deg: 24
+    range_km: 197
+    altitude_km: 80
+    note: culmination
+  - cst: '20:50:10'
+    azimuth_deg: 173
+    elevation_deg: 15
+    range_km: 286
+    altitude_km: 77
+  - cst: '20:50:27'
+    azimuth_deg: 161
+    elevation_deg: 10
+    range_km: 382
+  - cst: '20:51:56'
+    azimuth_deg: 144
+    note: set below the horizon
+method: Catalogue data from Molczan (2025) and CelesTrak; pass computed by Molczan and transcribed from Fernandez (2015).
+  Nothing computed here.
+inputs:
+  - doc-molczan-2025-09-07-visually-observed-reentries
+  - doc-celestrak-satcat-1987-100
+  - doc-fernandez-2015-01-21-space-re-entry-ce3
+data_source:
+  - name: Molczan, Visually Observed Natural Re-entries (draft 2025-09-07)
+    url: https://www.satobs.org/reentry/Visually_Observed_Natural_Re-entries_latest_draft.pdf
+    retrieved: '2026-12-30'
+    ref: doc-molczan-2025-09-07-visually-observed-reentries
+  - name: CelesTrak SATCAT
+    url: https://celestrak.org/satcat/records.php?INTDES=1987-100
+    retrieved: '2026-12-30'
+    ref: doc-celestrak-satcat-1987-100
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+  note: Transcribed by hand.
+limitations: States what was catalogued and computed; it does not say what any witness saw.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
