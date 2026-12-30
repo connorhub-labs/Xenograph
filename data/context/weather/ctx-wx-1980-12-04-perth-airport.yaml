@@ -1,0 +1,34 @@
+id: ctx-wx-1980-12-04-perth-airport
+record_type: context
+layer: weather
+about:
+- evt-perth-airport-1980
+site:
+  name: Perth Airport weather station (ASN00009021)
+  lat: -31.9275
+  lon: 115.9764
+time_window:
+  start: '1980-12-03'
+  end: '1980-12-04'
+  timezone: AWST (UTC+8)
+fact: 'Station daily values at Perth Airport: 4 December 1980, maximum 35.3 C, minimum 11.8 C, precipitation 0 mm; 3 December,
+  maximum 30.4 C.'
+values:
+  tmax_c_1980_12_04: 35.3
+  tmin_c_1980_12_04: 11.8
+  precip_mm_1980_12_04: 0
+  tmax_c_1980_12_03: 30.4
+method: Read from the GHCN-Daily station file; tenths of a degree converted to degrees.
+inputs:
+- NOAA GHCN-Daily station ASN00009021, rows for 1980-12-03 and 1980-12-04
+data_source:
+- name: NOAA NCEI GHCN-Daily
+  url: https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/ASN00009021.csv
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+limitations: Daily surface values only; no upper-air, wind or cloud data were read.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
