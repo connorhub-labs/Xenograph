@@ -145,8 +145,8 @@ movement's field investigations in the United States and abroad and as a publish
 this work was surrounded by turmoil over leadership and direction (`ana-deveney-mufon-journal-pivotal-organizer`).
 
 **A former board member.** Willy Smith wrote in May 1989 that Andrus had built a very effective network out of the magazine's
-subscribers. He also wrote that none of his papers on the Gulf Breeze case was printed or acknowledged, that one critical article,
-written with Richard Hall, appeared after Hall pressed for it, and that a reply more than three times as long followed
+subscribers. He also wrote that none of his papers on the Gulf Breeze case was printed or acknowledged, that one critical article
+of under five pages, written with Richard Hall, appeared after Hall pressed for it, and that a reply of eighteen pages followed
 (`ana-smith-1989-mufon-journal-gulf-breeze`). Smith says he had been expelled from MUFON over the case. The case itself is
 `evt-gulf-breeze-florida-1987-11-11`.
 

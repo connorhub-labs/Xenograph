@@ -13,8 +13,8 @@ attributed analyses, side by side.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 7 | 485 files in the publisher's counts |
-| Documents | 26 | 14 verified_ocr, 11 verified, 1 secondary_only |
-| Events | 0 |  |
+| Documents | 79 | 35 verified_ocr, 20 verified, 9 secondary_only, 9 known_unlocated, 4 located, 2 sought |
+| Events | 47 |  |
 | Analyses | 5 | 5 different authors |
 | People | 6 |  |
 | Conflicts | 5 | 5 open |
@@ -556,46 +556,53 @@ agree with their labels has not been checked (`oq-mufon-journal-labels`).
 
 Grouped by this archive; the magazine had no releases in the archival sense. Count is the IAPSOP files of nos. 1-102, with nos. 6-7 and 12-13 as double issues and no. 96 missing. Mrs. Norma E. Short was editor from no. 1, with John F. Kuhns as publisher, and both editor and publisher from January 1969 to January 1974; Dwight Connelly was editor and publisher from February 1974 to May 1976. Skylook became the official publication of the Midwest UFO Network in mid-1969 (no. 20, July 1969).
 
-- **Records listed (files and documents about the release):** 4 (2 verified, 2 verified_ocr)
+- **Records listed (files and documents about the release):** 9 (5 verified_ocr, 2 verified, 1 known_unlocated, 1 sought)
+- **Events with files in this release (6):** `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-eaton-indiana-police-1973-10-09`, `evt-kazakhstan-1960-08-16`, `evt-south-russia-crescent-1967-07-17`, `evt-spitsbergen-1952`
 - **Where sources disagree:** `cf-mufon-journal-skylook-founder`, `cf-mufon-journal-network-founders`
 
 ### P2-HAUCK: Under Dennis William Hauck (June 1976 to August 1977), 1976-06 (15 files in the publisher's count)
 
 IAPSOP files of nos. 103-117. No. 103 (June 1976) is the first under the name MUFON UFO Journal and names Hauck as editor; he announces his resignation in no. 117 (August 1977).
 
-- **Records listed (files and documents about the release):** 2 (2 verified_ocr)
+- **Records listed (files and documents about the release):** 3 (3 verified_ocr)
+- **Events with files in this release (1):** `evt-nemingha-1976-03-22`
 
 ### P3-HALL: Under Richard Hall (September 1977 to July 1983), 1977-09 (68 files in the publisher's count)
 
 IAPSOP files of nos. 118-185; nos. 132, 133 and 134 are double-month issues. The mastheads of September 1977, November 1977 and July 1983 name Hall as editor. No. 117 says Hall completed the September 1977 issue, that Walter Andrus was assembling the October issue and that a new editor was still to be selected. Hall's resignation is printed in no. 185 (July 1983).
 
-- **Records listed (files and documents about the release):** 2 (2 verified_ocr)
+- **Records listed (files and documents about the release):** 11 (5 verified_ocr, 2 secondary_only, 2 verified, 2 known_unlocated)
+- **Events with files in this release (14):** `evt-cape-kamenny-1967-12-03`, `evt-hill-new-hampshire-1961-09-19`, `evt-kislovodsk-1967-08-08`, `evt-laredo-mexico-1948`, `evt-linke-gleimershausen-1952`, `evt-roswell-1947`, `evt-santa-maria-azores-1954-09-21`, `evt-south-russia-crescent-1967-07-17`, `evt-spitsbergen-1947`, `evt-spitsbergen-1952`, `evt-ussr-crescents-1967-09-04`, `evt-ussr-crescents-1967-09-19`, `evt-ussr-crescents-1967-10-18`, `evt-valentich-bass-strait-1978-10-21`
 - **Where sources disagree:** `cf-mufon-journal-hall-term`
 
 ### P4-PRATT: Under Bob Pratt (August 1983 to September 1984), 1983-08 (12 files in the publisher's count)
 
 IAPSOP files of nos. 186-197, with nos. 195 and 196 as double-month issues. By no. 186, Walter Andrus edited the August and September 1983 issues as interim editor and Pratt began with October 1983. The file labelled no. 192 for March 1984 is printed as no. 193 on its cover. Pratt's last issue is taken from the October 1984 start that no. 354 gives for Stacy.
 
-- **Records listed (files and documents about the release):** 2 (2 verified_ocr)
+- **Records listed (files and documents about the release):** 4 (3 verified_ocr, 1 known_unlocated)
+- **Events with files in this release (2):** `evt-burkes-flat-victoria-1966-04-04`, `evt-cash-landrum-texas-1980-12-29`
 
 ### P5-STACY: Under Dennis Stacy (October 1984 to November 1997), 1984-10 (158 files in the publisher's count)
 
 IAPSOP files of nos. 198-355. The start (October 1984) and the end (November 1997) are given in nos. 354 and 355; the masthead of no. 201 (January 1985) names Stacy as editor.
 
-- **Records listed (files and documents about the release):** 2 (2 verified_ocr)
+- **Records listed (files and documents about the release):** 26 (11 verified_ocr, 6 verified, 3 located, 3 secondary_only, 2 known_unlocated, 1 sought)
+- **Events with files in this release (21):** `evt-ariel-school-1994`, `evt-aviano-nato-base-1977-07-01`, `evt-boylan-groom-range-1992`, `evt-boylan-tejon-ranch-1992-04`, `evt-council-bluffs-car-stall-1980-02-11`, `evt-del-rio-texas-1950`, `evt-groom-lake-road-viewings-1989`, `evt-gulf-breeze-florida-1987-11-11`, `evt-harrisburg-pennsylvania-1989`, `evt-kingman-arizona-1953`, `evt-kirtland-afb-new-mexico-1980-08-08`, `evt-mj12-cutler-twining-find-1985-07`, `evt-mj12-public-release-1987`, `evt-montana-film-1950`, `evt-pereslavl-zalessky-1990-03-21`, `evt-phoenix-lights-1997`, `evt-roswell-1947`, `evt-spitsbergen-1947`, `evt-spitsbergen-1952`, `evt-ukraine-icbm-base`, `evt-vandenberg-big-sur-1964`
 - **Where sources disagree:** `cf-mufon-journal-stacy-start`, `cf-mufon-journal-stacy-resignation`
 
 ### P6-CONNELLY: Under Dwight Connelly (December 1997 to January 2007), 1997-12 (110 files in the publisher's count)
 
 IAPSOP files of nos. 356-465. Connelly's second term: no. 354 announces the start with December 1997, and the masthead of no. 465 (January 2007) still names him.
 
-- **Records listed (files and documents about the release):** 0
+- **Records listed (files and documents about the release):** 9 (4 verified_ocr, 3 secondary_only, 1 located, 1 known_unlocated)
+- **Events with files in this release (8):** `evt-air-defense-alert-1950-12-06`, `evt-air-france-3532-1994-01-28`, `evt-del-rio-texas-1950`, `evt-fox-lake-carmacks-pelly-crossing-yukon-1996-12-11`, `evt-phoenix-lights-1997`, `evt-phoenix-lights-january-1998`, `evt-phoenix-paradise-valley-1995-02-06`, `evt-roswell-1947`
 
 ### P7-CARRION-PETERSEN: Under James Carrion and Sally Petersen (February 2007 to December 2008), 2007-02 (23 files in the publisher's count)
 
 IAPSOP files of nos. 466-488. Mastheads: James Carrion interim editor (February 2007); Carrion executive editor and Sally Petersen managing editor (March 2007); Sally Petersen editor (December 2008).
 
-- **Records listed (files and documents about the release):** 3 (3 verified_ocr)
+- **Records listed (files and documents about the release):** 5 (3 verified_ocr, 1 verified, 1 known_unlocated)
+- **Events with files in this release (4):** `evt-ohare-chicago-2006-11-07`, `evt-ohare-tower-sighting-1951`, `evt-ohare-united-employees-2001`, `evt-stephenville-texas-2008-01-08`
 
 ### Further releases
 
@@ -629,6 +636,21 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | no. 466, February 2007 (`doc-mufon-journal-2007-02-no466-masthead`) | James Carrion interim editor |
 | no. 467, March 2007 (`doc-mufon-journal-2007-03-no467-masthead`) | Carrion executive editor; Sally Petersen managing editor |
 | no. 488, December 2008 (`doc-mufon-journal-2008-12-no488-masthead`) | Sally Petersen editor |
+
+## 5. Member records
+
+The 53 article records listed as members were made before this collection, for the events they belong to, from copies
+found elsewhere (the Internet Archive, The Black Vault, web transcriptions) or from citations; some are leads not yet located.
+Those that plainly come from one numbered issue carry `part_of` with the issue, in the form "MUFON UFO Journal no. 254 (June
+1989)" or "Skylook no. 1 (September 1967)"; nothing else in them was changed. The number comes from the date the record gives,
+read against the table above. Six records have no `part_of` of this form because they cover more than one issue or do not settle
+which one: `doc-skylook-1973-11-mufon-monthly`, `doc-gulfbreeze1987-mufon-journal-1988-1992-other-items`,
+`doc-mufon-ufo-journal-1989-harrisburg-lead`, `doc-moore-1989-07-01-mufon-speech`, `doc-deuley-1999-05-muj-other-side-of-mj12` and
+`doc-keller-2010-05-mufon-journal-ben-rich`. The last is from May 2010, after the IAPSOP run, and stands in no period.
+`doc-mufon-journal-1976-11-hall-nemingha` had a `part_of` already, without the number (108), and was left as it was.
+
+MUFON's symposium papers, case files and web pages are not in this collection. The 47 events these records belong to are
+the collection's events. Article records made from the IAPSOP run itself will be added as they are made.
 
 ## 6. Still open
 
