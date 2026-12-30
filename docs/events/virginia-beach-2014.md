@@ -2,10 +2,10 @@
 
 > **Narrative:** the full account in event order, with how the stories shifted, is in [virginia-beach-2014-narrative.md](virginia-beach-2014-narrative.md).
 
-Super Hornet crews flying from Naval Air Station Oceana, Virginia, reported unidentified objects in the Navy's offshore training airspace, mostly in warning area W-72 east of Virginia Beach. Two bodies of evidence sit side by side and do not line up. The first is official: seven Navy hazard reports from June 2013 to April 2014, released under FOIA to the New York Times in May 2019 and published by The War Zone and The Black Vault in 2020. They describe a white drone- or missile-like object with a contrail passing a jet at about 200 ft, small white or silver objects at 12,000-19,000 ft, radar tracks hanging at 0.0 Mach that crews could not see, two fast objects crossing an infrared view at night, and a near mid-air with a "balloon like object"; every report puts the cause down to an unknown operator flying drones without coordination, and none found the operator. The second is testimony: in May 2019 the New York Times quoted VFA-11 pilots Ryan Graves and Danny Accoin, with three unnamed colleagues, on objects seen almost daily from summer 2014 to March 2015, after a radar upgrade, during work-ups for the carrier Theodore Roosevelt, from Virginia to Florida, on radar, infrared and sometimes by eye. Graves relays a squadron mate's near miss with an object like a dark cube inside a clear sphere. The Naval Safety Center told the Times it had no report from November 2014 to February 2015; a year later the Times tied the near miss to the June 2013 report (an article known here only as quoted by The Black Vault). Graves told Congress in 2023 that the object sat motionless at the W-72 entry point and came within 50 ft. The Navy has spoken of "unauthorized and/or unidentified aircraft" in its ranges, some perhaps drones; Tyler Rogoway (The War Zone) proposed reflector balloons and later adversary drones, Mick West a radar decoy, others sensor faults; Graves says the objects were physical, beyond known technology, most probably someone's observation programme. This example exercises:
+Super Hornet crews flying from Naval Air Station Oceana, Virginia, reported unidentified objects in the Navy's offshore training airspace, mostly in warning area W-72 east of Virginia Beach. There are two bodies of evidence. The first is official: seven Navy hazard reports from June 2013 to April 2014, released under FOIA to the New York Times in May 2019 and published by The War Zone and The Black Vault in 2020. They describe a white drone- or missile-like object with a contrail passing a jet at about 200 ft, small white or silver objects at 12,000-19,000 ft, radar tracks hanging at 0.0 Mach that crews could not see, two fast objects crossing an infrared view at night, and a near mid-air with a "balloon like object"; every report puts the cause down to an unknown operator flying drones without coordination, and none found the operator. The second is testimony: in May 2019 the New York Times quoted VFA-11 pilots Ryan Graves and Danny Accoin, with three unnamed colleagues, on objects seen almost daily from summer 2014 to March 2015, after a radar upgrade, during work-ups for the carrier Theodore Roosevelt, from Virginia to Florida, on radar, infrared and sometimes by eye. Graves relays a squadron mate's near miss with an object like a dark cube inside a clear sphere. The Naval Safety Center told the Times it had no report from November 2014 to February 2015; a year later the Times tied the near miss to the June 2013 report (an article known here only as quoted by The Black Vault). Graves told Congress in 2023 that the object sat motionless at the W-72 entry point and came within 50 ft. The Navy has spoken of "unauthorized and/or unidentified aircraft" in its ranges, some perhaps drones; Tyler Rogoway (The War Zone) proposed reflector balloons and later adversary drones, Mick West a radar decoy, others sensor faults; Graves says the objects were physical, beyond known technology, most probably someone's observation programme. This example exercises:
 
-- **official records and later testimony about the same airspace that do not overlap in time**: every released hazard report predates the period the pilots describe, and the records hold both without picking one;
-- a **second-hand near miss** whose date, geometry and paperwork changed between tellings, with the candidate source documents named but not matched (`cf-vb-near-miss-date`, `cf-vb-near-miss-geometry`, `cf-vb-safety-report`);
+- **official records and later testimony about the same airspace**: the released hazard reports run from June 2013 to April 2014, the pilots' accounts from summer 2014, and the records hold both;
+- a **second-hand near miss** whose date, geometry and paperwork changed between tellings (`cf-vb-near-miss-date`, `cf-vb-near-miss-geometry`, `cf-vb-safety-report`);
 - a **FOIA release that is itself a document about the press**: the Times's own request file, read to show what the paper had been told before and after it published;
 - a **primary record corrected against a secondary reading** (`cf-vb-hazard-report-3-date`, resolved on the page image);
 - **links instead of duplicates**: the Gimbal and Go Fast videos of January 2015 come from the same work-ups and keep their own records (`evt-gimbal-2015-01-21`, `evt-gofast-roosevelt-2015-01`, `evt-navy-videos-release-2020-04-27`).
@@ -18,11 +18,11 @@ Super Hornet crews flying from Naval Air Station Oceana, Virginia, reported unid
 | Reports | 11 | 0 Project Blue Book, 11 from other documents |
 | Documents | 33 | 19 verified, 12 located, 1 verified_ocr, 1 secondary_only |
 | People | 11 | 8 named (public role or publicly tied to the case), 2 groups, 1 pseudonymous individuals |
-| Analyses | 12 | 10 different authors |
+| Analyses | 11 | 9 different authors |
 | Links | 1 |  |
 | Context facts | 0 |  |
 | Conflicts | 8 | 7 open, 1 resolved_by_primary |
-| Open questions | 8 |  |
+| Open questions | 7 |  |
 | Timeline entries | 27 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -81,14 +81,13 @@ No Newspapers.com pages were supplied for this event. Local evidence copies are 
 | `ana-greenewald-2020-nyt-claims-unsupported` | Greenewald, 2020 | The Times was told no records existed for the period; the near-miss date later moved to 2013 | |
 | `ana-rogoway-2021-adversary-drones-balloons` | Rogoway, 2021 | Adversary drones and reflector balloons probing U.S. air defences | revises Rogoway 2019 |
 | `ana-graves-2019-2023-unidentified-physical-objects` | Graves, 2019-2023 | Physical objects on several sensors, beyond known technology; most probably an observation programme | partly agrees with Rogoway 2021 |
-| `ana-xenograph-2026-hazard-report-correspondence` | Xenograph, 2026 | Which released report, if any, matches each account; none matches cleanly | |
 | `ana-graves-2021-gimbal-formation` (existing) | Graves, 2021 | A formation of objects near the Gimbal object | disagrees with West 2020 |
 
-The video analyses (`ana-west-2020-navy-videos-explained`, `ana-nasa-2023-gofast-slow`, `ana-aaro-2025-gofast-parallax`, `ana-dod-2020-04-27-unidentified`) stay with the video release record. Every analysis lists what complicates it, as its author gives it or as noted by the compiler. None is ranked.
+The video analyses (`ana-west-2020-navy-videos-explained`, `ana-nasa-2023-gofast-slow`, `ana-aaro-2025-gofast-parallax`, `ana-dod-2020-04-27-unidentified`) stay with the video release record. Every analysis lists what complicates it, as its author gives it. None is ranked.
 
 ## 6. Context
 
-No context facts were computed. Most reports are daytime radar and visual contacts at sea with printed coordinates; weather is given only where the reports give it (100+ kt winds at 18,000 ft on 26 March 2014; clear skies on 23-24 April 2014). A useful next layer would be upper-air winds over W-72 on the hazard-report dates (Wallops Island radiosonde) to compare the 0.0-Mach tracks with drift speeds.
+No context facts were computed. Most reports are daytime radar and visual contacts at sea with printed coordinates; weather is given only where the reports give it (100+ kt winds at 18,000 ft on 26 March 2014; clear skies on 23-24 April 2014).
 
 ## 7. Conflicts
 
@@ -97,8 +96,8 @@ No context facts were computed. Most reports are daytime radar and visual contac
 | `cf-vb-near-miss-date` | late 2014 (NYT 2019; Aerospace America) vs 27 June 2013 (NYT 2020 via The Black Vault; Kean) vs undated (Graves 2023) | open |
 | `cf-vb-near-miss-geometry` | flew between two jets 100 ft apart vs motionless at the entry point, within 50 ft vs (2013 report) a contrail-trailing object 200 ft to one side | open |
 | `cf-vb-safety-report` | filed by the squadron vs filed by Graves vs no record for Nov 2014-Feb 2015 vs the 2013 report | open |
-| `cf-vb-speed` | hypersonic vs up to Mach 1 vs Mach 1.1-1.2 and Mach 2 vs 0.0-0.1 Mach in the released reports | open |
-| `cf-vb-period` | summer 2014-March 2015 vs a couple of years vs to 2019-2020 vs the released reports' 2013-2014 | open |
+| `cf-vb-speed` | hypersonic vs up to Mach 1 vs Mach 1.1-1.2 and Mach 2 | open |
+| `cf-vb-period` | summer 2014-March 2015 vs a couple of years vs to 2019-2020 | open |
 | `cf-vb-notam` | NOTAMs posted (unnamed source; Graves) vs none found (TWZ) and none issued (2013-14 reports) | open |
 | `cf-vb-hazard-report-3-date` | 18 December 2013 (the report) vs 18 November 2013 (TWZ) | resolved by primary |
 | `cf-vb-gimbal-date-place` | 20 January 2015 off Jacksonville (NYT) vs 21 January 2015 (Navy via The Black Vault; Aerospace America) | open; belongs to the Gimbal stub when compiled |
@@ -136,13 +135,12 @@ The full timeline, with sources and strengths, is in the event record. In brief:
 
 ## 10. Claims ledger and drift
 
-See `claims_ledger` and `narrative_drift` in the event record and the narrative's comparison table. The largest drifts: the near-miss object goes from flying between two jets (2019) to sitting motionless at the entry point (2023); its date goes from late 2014 to June 2013 in the same newspaper; the speeds go from "hypersonic" to Mach 1, then Mach 1.1-1.2 and Mach 2 in a single day of testimony; and the sightings' span grows from nine months to "a couple years" to "2019, 2020, and beyond".
+See `claims_ledger` and `narrative_drift` in the event record and the table in the narrative.
 
 ## 11. What this example adds to the design
 
 - Vocabulary term `cube_in_sphere` (shape).
 - A FOIA case file recorded as one document with a page map, cited page by page from each report it supports, with `verified_ocr` kept even where a page was checked on the image (the note says which).
-- A compiler analysis (`ana-xenograph-2026-hazard-report-correspondence`) that lays out candidate matches between official reports and testimony without asserting any.
 - An event that links sibling stubs (Gimbal, Go Fast) and a proceeding (the 2020 video release) through members and timeline entries rather than copying their records.
 
 ## Newspaper pages added, December 2026
