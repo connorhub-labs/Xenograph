@@ -33,9 +33,9 @@ claims and collections that hold or cite it.
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 3 | 6 | 149 | 110 | 77 | 277 | 622 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 9 | 26 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 10 | 25 | 5 | 80 | 121 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 10 | 25 | 6 | 80 | 122 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 23 | 7 | 5 | 72 |
-| **All** | 4 | 10 | 193 | 172 | 91 | 371 | **841** |
+| **All** | 4 | 10 | 193 | 172 | 92 | 371 | **842** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -785,6 +785,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *CNN Headline News segment with an O'Hare mechanic witness (Gary Tuchman), 6 Jan 2007* (`doc-cnn-2007-01-06-tuchman-ohare`) | CNN | 2007 | Television | Not located | [O'Hare International Airport, Chicago, 7 November 2006](events/ohare-2006.md) |  |
 | *CNN The Situation Room clip on Carter's UFO sighting (2 November 2007)* (`doc-cnn-2007-11-02-situation-room-carter`) | CNN | 2007 | Television | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md) |  |
 | *Air Force Alters Texas UFO Explanation* (`doc-npr-2008-01-24-air-force-alters-explanation`) | NPR | 2008 | Radio | Not located | [Stephenville, Texas, 8 January 2008](events/stephenville-texas-2008-01-08.md) |  |
+| *Britain's Closest Encounters: Alderney Lights* (`doc-five-2008-07-30-britains-closest-encounters-alderney-lights`)<br>Episode of Britain's Closest Encounters | not stated | 2008 | Television | Known second-hand | RAF Sopley radar returns, England, 1971 (date uncertain) (`evt-raf-sopley-radar-1971`) |  |
 | *CNN affiliate 10 p.m. news item on the April lights, 2 May 2008* (`doc-cnn-affiliate-2008-05-02-lights-report`) | CNN affiliate station (not named) | 2008 | Television | Not located | [Red lights over north Phoenix (Deer Valley), 21 April 2008](events/phoenix-lights-2008-04.md) |  |
 | *Dozens Claim They Spotted UFO in Texas* (`doc-npr-2008-01-16-dozens-claim-ufo-texas`) | NPR | 2008 | Radio | Not located | [Stephenville, Texas, 8 January 2008](events/stephenville-texas-2008-01-08.md) |  |
 | *KLTV television report on Charlette Mann (Tyler, Texas)* (`doc-kltv-2008-02-sheridan-mann`) | KLTV (Gillian Sheridan) | 2008 | Television | Not located | [Reported crash and recovery near Cape Girardeau, Missouri, 1941](events/cape-girardeau-missouri-1941.md); [Crash retrievals](topics/crash-retrievals.md) |  |
