@@ -1,0 +1,36 @@
+id: ctx-astro-1992-07-28-alton-priors-sun
+record_type: context
+layer: astronomy
+about:
+  - evt-alton-barnes-pewsey-1992-07-28
+  - rpt-1992-07-28-alton-priors-orange-globes
+site:
+  name: Near Alton Priors, Wiltshire (hand-set)
+  lat: 51.36
+  lon: -1.81
+  uncertainty_mi: 1.5
+time_window:
+  start: 1992-07-28T22:15+01:00
+  end: 1992-07-28T22:40+01:00
+  timezone: BST (UTC+1)
+fact: Sunset on 28 July 1992 was about 21:01 BST. Civil twilight ended about 21:43 and nautical twilight about 22:39.
+  Between 22:15 and 22:40 the Sun was about 10 to 12 degrees below the horizon.
+values:
+  sunset_bst: '21:01'
+  civil_twilight_end_bst: '21:43'
+  nautical_twilight_end_bst: '22:39'
+method: NOAA solar position formulas; times rounded to the minute.
+inputs:
+  - Observer 51.36 N, 1.81 W (hand-set)
+  - Date 1992-07-28
+data_source:
+  - name: NOAA solar calculator formulas
+    license: public domain (NOAA)
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: The Moon, planets and air traffic were not computed or checked.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
