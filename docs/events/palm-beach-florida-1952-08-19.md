@@ -2,7 +2,7 @@
 
 On the night of 19 August 1952 a scoutmaster and three boy scouts stopped on Military Trail near Lantana, south-west of West Palm Beach, after seeing lights in scrub. The man went in alone with a machete and flashlight. In his account (`rpt-1952-08-19-palm-beach-scoutmaster-account`) he met a dark disc-shaped object and a red fireball that scorched his arm and cap; a deputy and a constable found him with singed hair and small burns (`rpt-1952-08-19-palm-beach-officials-findings`). An Air Force intelligence report followed on 20 August and the Project Blue Book chief flew down. Laboratory work found charred grass roots and holes in the cap. Ruppelt (1956) judged the account made up, though he said it could not be proved (`ana-ruppelt-1956-palm-beach-fabrication`); Pflock (1997) leaves the question open (`ana-pflock-1997-palm-beach-open-question`); Keyhoe (1953) retells the account as given (`ana-keyhoe-1953-palm-beach-witness-account`). Record: `evt-palm-beach-florida-1952-08-19` (new; no event or stub existed). Narrative: [palm-beach-florida-1952-08-19-narrative.md](palm-beach-florida-1952-08-19-narrative.md).
 
-Reports say what was reported. The fabrication view, the laboratory results, the open-question view and the witness-literal reading are attributed analyses, not facts about the night. Two CIA memoranda of December 1952 mention a "Florida Scout Master" and a Florida ground contact; linking them to this case is an inference (`oq-palm-beach-1952-cia`).
+Reports say what was reported. The fabrication view, the laboratory results, the open-question view and the witness-literal reading are attributed analyses, not facts about the night. Two CIA memoranda of December 1952 mention a "Florida Scout Master" and a Florida ground contact, without a name, date or place (`oq-palm-beach-1952-cia`).
 
 <!-- xenograph:counts evt-palm-beach-florida-1952-08-19 -->
 | Kind | Count | Breakdown |
@@ -40,7 +40,7 @@ Source mix: official thin (the Blue Book entry `bluebook-1952-08-19-palm-beach-f
 - `ana-fbi-1952-palm-beach-lab-report`: per Pflock, no residue identifying a cause.
 - `ana-pflock-1997-palm-beach-open-question` (responds to Ruppelt, partly agrees): question left open.
 - `ana-keyhoe-1953-palm-beach-witness-account`, `ana-keyhoe-1953-hands-off`, `ana-chop-1953-palm-beach-no-final-conclusion`: the witness-literal reading and an Air Force spokesman's remark.
-- `ana-cia-1952-palm-beach-intelligence-mentions`, `ana-usaf-1952-10-03-soil-sample-priority`: the December 1952 CIA mentions and the 3 October routing sheet.
+- `ana-usaf-1952-10-03-soil-sample-priority`: the 3 October routing sheet.
 
 These point in different directions and are not ranked.
 
