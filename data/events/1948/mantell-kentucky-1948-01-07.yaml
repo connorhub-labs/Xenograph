@@ -81,6 +81,7 @@ members:
     - doc-fsr-1955-11-leslie-captain-mantell-no-further-doubts
     - doc-apro-1954-09-unsigned-the-mantell-case
     - doc-apro-1977-06-unsigned-new-information-on-mantell-case
+    - doc-apro-1977-07-unsigned-new-information-on-mantell-case-conclusion
     - doc-fsr-1984-06-crain-mantell-oberg-and-balloons
     - doc-bb-1948-01-07-godman-incident-33
     - doc-amc-1948-01-07-report-of-unusual-incident
@@ -660,6 +661,19 @@ timeline:
     sources:
       - ref: doc-apro-1977-06-unsigned-new-information-on-mantell-case
         strength: verified_ocr_or_transcription
+  - when: Jul 1977 (APRO Bulletin)
+    start: 1977-07
+    what: 'The APRO Bulletin (Jul 1977, pp. 5-8) prints the conclusion of the interview. The former controller says the round red-orange
+      object was in view a little better than 20 minutes from about 7:10 p.m., circled the whole base in a loop he puts at more than
+      6 miles at a speed of at least 1,000 mph, came down to the grass at the field edge for 10 or 15 seconds, left no marks he found,
+      and rose into the overcast just before a plane from Wright Field arrived. He says three civilians were flown to Wright Field three times
+      and questioned by officers who, he says, were from Blue Book. Asked the date, he says it was something like the 27th of
+      February 1948. The investigator adds bracketed comments; the speaker is not named.'
+    records:
+      - rpt-1948-01-07-lockbourne-aab
+    sources:
+      - ref: doc-apro-1977-07-unsigned-new-information-on-mantell-case-conclusion
+        strength: verified_ocr_or_transcription
   - when: Jun 1984
     start: 1984-06
     what: 'Flying Saucer Review (vol. 29 no. 5, pp. 27-28) prints an excerpt from T. Scott Crain Jr. (Search, Summer 1983)
@@ -1064,7 +1078,19 @@ conflicts:
           a hundred feet, for about five minutes (a former controller's interview of 12 April 1977, APRO Bulletin, Jun 1977, p. 8)
         refs:
           - doc-apro-1977-06-unsigned-new-information-on-mantell-case
-    next_step: 'the second part of the interview, in the next APRO Bulletin.'
+    next_step: 'the Wright Field interview reports the speaker describes.'
+  - id: cf-mantell-lockbourne-date
+    record: rpt-1948-01-07-lockbourne-aab
+    field: observed.start
+    description: The day of the Lockbourne sighting the former controller links to the day Mantell was killed.
+    status: open
+    candidates:
+      - value: 7 January 1948, the day of the Mantell crash (the event's date)
+        refs:
+          - doc-bb-1948-01-07-wilmington-incident-48
+      - value: Something like the 27th of February 1948, which he says was the day of Mantell's accident (APRO Bulletin, Jul 1977, p. 6)
+        refs:
+          - doc-apro-1977-07-unsigned-new-information-on-mantell-case-conclusion
   - id: cf-mantell-clinton-start
     record: rpt-1948-01-07-clinton-county-aab
     field: observed.start
