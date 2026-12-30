@@ -7,6 +7,19 @@ Shortly before noon on Thursday 25 February 1999, forestry workers planting tree
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/1999/mt-st-helens-elk-1999-02-25.yaml`, `evt-mt-st-helens-elk-1999-02-25`). Where the two disagree, the records win. Times are Pacific Standard Time (UTC-8).
 
 <!-- xenograph:counts evt-mt-st-helens-elk-1999-02-25 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 1 | 0 Project Blue Book, 1 from other documents |
+| Documents | 15 | 8 verified_ocr, 4 verified, 1 secondary_only, 1 located, 1 known_unlocated |
+| People | 12 | 8 named (public role or publicly tied to the case), 1 groups, 3 pseudonymous individuals |
+| Analyses | 6 | 5 different authors |
+| Links | 0 |  |
+| Context facts | 0 |  |
+| Conflicts | 10 | 10 open |
+| Open questions | 6 |  |
+| Timeline entries | 17 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 **Source mix:** official, none found; press, one local newspaper item of 2026 about a talk, and no 1999 coverage found; UFO research and proponents, most of the record (the Reporting Center's case brief, six MUFON UFO Journal items, a FATE article, a radio show page, a newsletter known by quotation, a conference programme); skeptical or critical, one web article of 2024; academic, none found.
