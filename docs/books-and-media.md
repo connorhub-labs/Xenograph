@@ -32,10 +32,10 @@ claims and collections that hold or cite it.
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
-| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
+| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 15 | 2 | 8 | 26 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 167 | 90 | 360 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -671,6 +671,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The Nimitz Encounters (documentary film by Dave Beaty, 2019)* (`doc-beaty-2019-nimitz-encounters`) | Dave Beaty | 2019 | Documentary film | Not located | [Nimitz carrier group 'Tic Tac' encounter, 14 November 2004](events/nimitz-tic-tac-2004.md) |  |
 | *The Phenomenon* (`doc-fox-2020-the-phenomenon`) | James Fox | 2020 | Documentary film | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Ariel Phenomenon* (`doc-nickerson-2022-ariel-phenomenon`) | Randall Nickerson | 2022 | Documentary film | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
+| *Missing 411: The U.F.O. Connection* (`doc-paulides-2022-missing-411-ufo-connection`) | David Paulides | 2022 | Documentary film | Pointer only | Mt. St. Helens area elk report, 25 February 1999 (`evt-mt-st-helens-elk-1999-02-25`) |  |
 | *Moment of Contact* (`doc-fox-2022-moment-of-contact`) | James Fox | 2022 | Documentary film | Pointer only | [Varginha, Brazil, January 1996 (reported creature sightings, captures and transfer)](events/varginha-1996.md) |  |
 | *The Age of Disclosure* (`doc-ageofdisclosure-2025-film`) | Dan Farah | 2025 | Documentary film | Pointer only | [Red square object reported at Vandenberg Air Force Base, California, 14 October 2003](events/vandenberg-2003.md); [Crash retrievals](topics/crash-retrievals.md) |  |
 | *S4: The Bob Lazar Story (documentary, dir. Luigi Vendittelli)* (`doc-vendittelli-2026-s4-lazar-story`) | Luigi Vendittelli (director) | 2026 | Documentary film | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
