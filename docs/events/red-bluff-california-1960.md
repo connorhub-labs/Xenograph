@@ -10,14 +10,14 @@ Reports say what was reported. The Air Force refraction explanation, Menzel and 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 1 Project Blue Book, 3 from other documents |
-| Documents | 27 | 12 known_unlocated, 5 secondary_only, 4 verified_ocr, 3 verified, 2 located, 1 sought |
+| Documents | 28 | 12 known_unlocated, 5 verified_ocr, 5 secondary_only, 3 verified, 2 located, 1 sought |
 | People | 15 | 14 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 7 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 6 | 6 open |
 | Open questions | 8 |  |
-| Timeline entries | 18 |  |
+| Timeline entries | 19 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

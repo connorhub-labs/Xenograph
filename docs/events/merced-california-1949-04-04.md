@@ -8,14 +8,14 @@ At 2220 local on the Blue Book card, a former Air Force major and pilot standing
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 9 | 3 verified, 3 located, 2 verified_ocr, 1 secondary_only |
+| Documents | 10 | 3 verified, 3 verified_ocr, 3 located, 1 secondary_only |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 5 |  |
-| Timeline entries | 7 |  |
+| Timeline entries | 8 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

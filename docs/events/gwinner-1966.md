@@ -10,14 +10,14 @@ On the morning of Tuesday 13 September 1966 a boy of 11, waiting for a school bu
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 21 | 9 known_unlocated, 5 secondary_only, 3 located, 2 verified, 2 verified_ocr |
+| Documents | 22 | 9 known_unlocated, 5 secondary_only, 3 verified_ocr, 3 located, 2 verified |
 | People | 6 | 3 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 7 | 7 open |
+| Conflicts | 8 | 8 open |
 | Open questions | 8 |  |
-| Timeline entries | 16 |  |
+| Timeline entries | 17 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
