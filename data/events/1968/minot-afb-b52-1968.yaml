@@ -9,6 +9,7 @@ period:
   end: '1968-10-24'
 region: North Dakota, United States
 category: uap
+write_up: docs/events/minot-afb-b52-1968.md
 case_types:
   - radar_visual
   - aircrew
@@ -97,6 +98,7 @@ members:
     - person:brad-sparks
     - person:tim-hebert
     - person:robert-hastings
+    - person:michael-shermer
     - group:minot-1968-other-observers
   analyses:
     - ana-bluebook-1968-10-24-minot-afb-north-dakota-af-evaluation
@@ -113,6 +115,7 @@ members:
     - ana-hebert-2013-minot
     - ana-hebert-2014-minot-ground
     - ana-mcneff-2008-minot-against-plasma
+    - ana-shermer-2008-minot-radar-comment
   context:
     - ctx-wx-1968-10-24-minot
     - ctx-astro-1968-10-24-minot
@@ -366,6 +369,9 @@ conflicts:
       - value: stars visible (Partin)
         refs:
           - doc-bb-1968-10-24-minot-af117-statements
+      - value: some observers could see stars and others could not (Werlich, 31 October)
+        refs:
+          - doc-bb-1968-10-minot-ftd-memos
   - id: cf-minot68-5
     record: rpt-1968-10-24-minot-b52-radar-radio
     field: observed
@@ -402,10 +408,16 @@ conflicts:
       - value: weather radar paint at 03:52
         refs:
           - doc-bb-1968-10-24-minot-rapcon-transcript
-      - value: one (airborne) radar only; no SAGE contact
+      - value: one radar set cited (airborne); no unidentified paint remembered at the SAGE site
         refs:
           - doc-bb-1968-10-29-minot-basic-reporting-data
           - doc-bb-1968-10-minot-ftd-memos
+      - value: approach radar was painting the plane, and an object close to it would be inside its blip (Werlich)
+        refs:
+          - doc-bb-1968-10-minot-ftd-memos
+      - value: ground radar tracked the object (catalogue entry)
+        refs:
+          - doc-sparks-2026-bluebook-unknowns-catalog
   - id: cf-minot68-7
     record: rpt-1968-10-24-minot-november-7-maintenance-team
     field: alarms
@@ -430,9 +442,13 @@ conflicts:
       - value: nine named service members and nine others
         refs:
           - doc-bb-1968-10-29-minot-basic-reporting-data
-      - value: fourteen missile crew members
+      - value: fourteen other people (first-day memo); fourteen missile crew members (Hynek)
         refs:
+          - doc-bb-1968-10-24-minot-marano-memo
           - doc-nicap-hynek-minot-excerpt
+      - value: 16 or more (catalogue entry)
+        refs:
+          - doc-sparks-2026-bluebook-unknowns-catalog
       - value: 18 Air Force personnel and some civilians
         refs:
           - doc-mufon-2008-11-mcneff-ufo-incident-at-minot-nd-october-24-1968
@@ -488,12 +504,55 @@ conflicts:
         refs:
           - doc-bb-1968-10-29-minot-basic-reporting-data
           - doc-bb-1968-10-24-minot-rapcon-transcript
+      - value: passed from the right to the left, then held off the left wing (first-day memo)
+        refs:
+          - doc-bb-1968-10-24-minot-marano-memo
       - value: return off to the right (McCaslin, 2008 recollection)
         refs:
           - doc-gfherald-2008-10-23-olson-68-ufo-run
       - value: glow off the right wing (second-hand, 1969)
         refs:
           - doc-mcneff-1969-12-03-letter-nicap
+  - id: cf-minot68-13
+    record: rpt-1968-10-24-minot-november-7-maintenance-team
+    field: sky
+    description: Temperature and wind that morning.
+    status: open
+    candidates:
+      - value: 32 to 34 F, wind 3 to 5 knots (base message)
+        refs:
+          - doc-bb-1968-10-29-minot-basic-reporting-data
+      - value: misty, 28 to 29 F, wind 5 to 10 knots (first-day memo)
+        refs:
+          - doc-bb-1968-10-24-minot-marano-memo
+  - id: cf-minot68-14
+    record: rpt-1968-10-24-minot-b52-visual
+    field: location
+    description: Where the plane was at the cockpit sighting.
+    status: open
+    candidates:
+      - value: 14 nautical miles, 320 radial (base message)
+        refs:
+          - doc-bb-1968-10-29-minot-basic-reporting-data
+      - value: 16 nautical miles, 320 radial (Werlich by telephone, 31 October)
+        refs:
+          - doc-bb-1968-10-minot-ftd-memos
+      - value: 10 miles north-east of the base (pilot statement)
+        refs:
+          - doc-bb-1968-10-24-minot-af117-statements
+  - id: cf-minot68-15
+    record: rpt-1968-10-24-minot-security-police-n1-n7
+    field: observed.end
+    description: When the November-1 controller last saw the light.
+    status: open
+    candidates:
+      - value: 05:00 (time written on the form)
+        refs:
+          - doc-bb-1968-10-24-minot-af117-statements
+          - doc-bb-1968-11-13-minot-final-case-report
+      - value: 05:34 (start of 03:08 plus the form's stated 2 hours 26 minutes)
+        refs:
+          - doc-tulien-minot-b52-narrative
 open_questions:
   - id: oq-minot68-1
     question: What does the rest of the 145-page Blue Book file hold, including legible scope prints and weather sheets?
@@ -613,6 +672,12 @@ narrative_drift:
       - doc-bb-1968-10-29-minot-basic-reporting-data
       - doc-mcneff-1969-12-03-letter-nicap
       - doc-mufon-2008-11-mcneff-ufo-incident-at-minot-nd-october-24-1968
+  - topic: How the cockpit sighting ended
+    earliest: '1968 pilot statement: the light did not move; lost as the plane turned to land.'
+    later: '2008 feature: it rose quickly into the sky and disappeared.'
+    refs:
+      - doc-bb-1968-10-24-minot-af117-statements
+      - doc-gfherald-2008-10-23-olson-68-ufo-run
 record_meta:
   created: '2026-12-30'
   created_by: xenograph (claude)
