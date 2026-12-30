@@ -22,7 +22,7 @@ Asked whether it was US technology, Borland said they had once thought so, but t
 
 ## Press and later retellings
 
-Stars and Stripes reported the account the next day as a cigarette break on overnight duty and a triangle overhead for several minutes, and said Borland described AARO as having dismissed the claims (`doc-stripes-2025-09-10-lack-of-transparency`). UPI gave the summer as 2021 (`doc-upi-2025-09-10-congress-probes`); the witness's service dates fit 2012.
+Stars and Stripes reported the account the next day as a cigarette break on overnight duty and a triangle overhead for several minutes, and said Borland described AARO as having dismissed the claims (`doc-stripes-2025-09-10-lack-of-transparency`). UPI gave the summer as 2021 (`doc-upi-2025-09-10-congress-probes`; `cf-langley12-year`).
 
 WEAPONIZED posted an interview with Borland on 24 September 2025; it was not heard for this record (`doc-weaponized-2025-09-24-borland-part-1`).
 
@@ -40,11 +40,9 @@ In an American Alchemy interview of 5 August 2026, read only for this passage an
 | Telephone | interfered with | hot and frozen; call ended, battery drained | testimony; 2026 interview |
 | Year | 2012 | 2021 | `doc-upi-2025-09-10-congress-probes` |
 
-The core elements (summer 2012, about 01:30, the NASA hangar, an equilateral triangle, silence, the telephone) stay the same across the three tellings read (`ana-xenograph-2026-langley-triangle-record-check`).
-
 ## What is not known
 
-Nothing contemporaneous has been produced: no log, no balloon or test schedule, no telephone record, no note to a colleague. Borland speaks of a classified memorandum, which cannot be read. The press reports that AARO set the account aside come from Borland's own telling. Weather and sky conditions were not computed, because no date within the summer is given.
+Nothing contemporaneous has been produced: no log, no balloon or test schedule, no telephone record, no note to a colleague. Borland speaks of a classified memorandum, which cannot be read. Weather and sky conditions were not computed, because no date within the summer is given.
 
 ## Still open
 
