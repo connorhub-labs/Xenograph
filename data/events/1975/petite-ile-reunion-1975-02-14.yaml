@@ -55,6 +55,7 @@ members:
     - doc-bourret-nouveau-defi-des-ovni-pv-reprint-petite-ile
     - doc-rsv-no4-kervendal-enquete-en-question-petite-ile
     - doc-fsr-1969-01-unsigned-contact-casualty-on-reunion
+    - doc-mufon-1976-09-unsigned-occupant-witness-experienced-physiological-effects
   people:
     - witness:petite-ile-1975-principal-witness
     - group:petite-ile-1975-family-and-colleagues
@@ -219,6 +220,21 @@ timeline:
     sources:
       - ref: doc-fsr-1979-03-lobet-another-close-contact-on-reunion-pt1
         strength: verified_ocr_or_transcription
+  - when: September 1976
+    start: 1976-09
+    what: 'MUFON UFO Journal no. 106 (p. 12) prints a short translation, by a Canadian translator, of an account from the
+      French periodical Ouranos no. 14 (second quarter 1975), investigated by a M. J. Bertil. It gives a 21-year-old clerk
+      walking home beside a corn field at Petite-Ile at about 1:30 p.m. on 14 February, with the year printed as 1974; a
+      pull from behind like a magnet, a white car-sized object like "two half-eggs on a plate" hovering 50 cm above the ground
+      and directing a luminous ray at him, stairs with three steps, small beings 1 to 1.2 m tall in bright white metallic-looking
+      suits with antennae, a fourth being that saw him, the opening closing and the object leaving; the witness lost his voice
+      and had headaches and impaired vision for two days.'
+    records:
+      - rpt-1975-02-14-petite-ile-reunion-principal-witness
+    sources:
+      - ref: doc-mufon-1976-09-unsigned-occupant-witness-experienced-physiological-effects
+        strength: verified_ocr_or_transcription
+        text: MUFON UFO Journal no. 106 (September 1976), p. 12.
   - when: March-April and May-June 1979 issues of FSR
     start: 1979-03
     what: Flying Saucer Review prints the translation in two parts, with notes by the translator and a comment by the French
@@ -253,7 +269,38 @@ conflicts:
       - value: about 13:00, the hour of the 'apparition' in the gendarmerie report
         refs:
           - doc-gross-2005-10-29-rr3-petite-ile-reunion-1975
+      - value: about 1:30 p.m. (translation of Ouranos no. 14, MUFON UFO Journal no. 106, Sep 1976, p. 12)
+        refs:
+          - doc-mufon-1976-09-unsigned-occupant-witness-experienced-physiological-effects
     next_step: 'the original report.'
+  - id: cf-petite-ile-1975-year
+    record: rpt-1975-02-14-petite-ile-reunion-principal-witness
+    field: observed.start
+    description: The year of the encounter, 14 February.
+    status: open
+    candidates:
+      - value: 1975 (the gendarmerie dates, the FSR translation and the other sources used here)
+        refs:
+          - doc-fsr-1979-03-lobet-another-close-contact-on-reunion-pt1
+          - doc-gross-2005-10-29-rr3-petite-ile-reunion-1975
+      - value: 14 February 1974 as printed (translation of Ouranos no. 14, second quarter 1975, in MUFON UFO Journal no. 106,
+          Sep 1976, p. 12)
+        refs:
+          - doc-mufon-1976-09-unsigned-occupant-witness-experienced-physiological-effects
+    next_step: 'the Ouranos original.'
+  - id: cf-petite-ile-1975-height
+    record: rpt-1975-02-14-petite-ile-reunion-principal-witness
+    field: features.position
+    description: How high above the ground the object hung.
+    status: open
+    candidates:
+      - value: about 1.5 m above the maize field
+        refs:
+          - doc-fsr-1979-03-lobet-another-close-contact-on-reunion-pt1
+      - value: 50 cm from the ground (translation of Ouranos no. 14, MUFON UFO Journal no. 106, Sep 1976, p. 12)
+        refs:
+          - doc-mufon-1976-09-unsigned-occupant-witness-experienced-physiological-effects
+    next_step: 'the Ouranos original.'
   - id: cf-petite-ile-1975-holes
     record: rpt-1975-02-14-petite-ile-reunion-principal-witness
     field: details
@@ -358,6 +405,10 @@ conflicts:
       - value: able to talk once more on the 17th (French editor, as printed)
         refs:
           - doc-fsr-1979-05-lobet-another-close-contact-on-reunion-2
+      - value: voice lost and vision impaired for two days (translation of Ouranos no. 14, MUFON UFO Journal no. 106, Sep 1976,
+          p. 12)
+        refs:
+          - doc-mufon-1976-09-unsigned-occupant-witness-experienced-physiological-effects
     next_step: 'none.'
     related_analyses:
       - ana-petite-ile-1975-lagarde-reading

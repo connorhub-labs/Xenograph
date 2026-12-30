@@ -27,6 +27,7 @@ members:
     - doc-young-1989-harrisburg-ufo-incident-venus-ms
     - doc-harrisburg-patriot-news-1988-12-lead
     - doc-mufon-ufo-journal-1989-harrisburg-lead
+    - doc-mufon-1989-05-gordon-pennsylvania-law-officer-ce2
   analyses:
     - ana-pasu-1989-harrisburg-unexplained
     - ana-young-1991-harrisburg-venus
@@ -102,6 +103,28 @@ timeline:
     sources:
       - ref: doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
         strength: verified_ocr_or_transcription
+  - when: May 1989
+    start: 1989-05
+    what: 'MUFON UFO Journal no. 253 (pp. 10-12, 23) prints Gordon''s account, as PASU director of operations and MUFON state
+      director. He says the officer (a pseudonym is used) telephoned the PASU hotline on the afternoon of 4 December, that
+      he left for work at 5:25 a.m. and saw a bright light and then an object about 75 ft long hovering about 125 ft away over
+      power lines and a traffic light, with 40-mile-per-hour wind gusts under a clear sky; it moved left and right, rose and
+      fell, shot upward and left to the southwest with a whitish trail and a humming. The officer reported a feeling of mist,
+      a bluish haze in the car, dull paint, and effects on himself (warmth, dizziness, a headache, smarting eyes, burning of
+      the face); he saw another car parked about 75 ft away with a man in it, and a colleague reported a humming over his house
+      at about the same hour. A MUFON member who is a telecommunications engineer interviewed him that evening and noted what
+      she took for first-degree sunburn on his face; her photographs were lost to a film jam and his wife''s video was washed
+      out. Gordon says the effects lasted several weeks, that the officer did not seek medical help, and that dust taken from
+      the car with sampling tape was analysed by a laboratory arranged by PASU, which reported clay, sodium, carbon covered
+      with salt and potassium chloride; he reports checks with the state transportation department and the Salt Institute on
+      road salt, notes a similar dust reported from a car in the Mundrabilla, Western Australia, case of 20 January 1988, and
+      writes that a normal source cannot be ruled out. The case was said to be still under study.'
+    records:
+      - rpt-1988-12-04-harrisburg-dauphin-county-officer
+    sources:
+      - ref: doc-mufon-1989-05-gordon-pennsylvania-law-officer-ce2
+        strength: verified_ocr_or_transcription
+        text: MUFON UFO Journal no. 253 (May 1989), pp. 10-12, continued on p. 23.
   - when: Spring 1991
     start: '1991'
     what: Young's Skeptical Inquirer article mentions the Harrisburg item (pp. 283-284).
@@ -123,11 +146,44 @@ conflicts:
       - refs:
           - doc-si-1991-young-kecksburg-incident
         value: a Harrisburg, Pennsylvania, policeman
+      - refs:
+          - doc-mufon-1989-05-gordon-pennsylvania-law-officer-ce2
+        value: a law-enforcement officer from Dauphin County, given a pseudonym, who had been a U.S. Army aviation mechanic
+          (Gordon, MUFON UFO Journal no. 253, May 1989, pp. 10, 23)
     status: open
     related_analyses:
       - ana-pasu-1989-harrisburg-unexplained
       - ana-young-1991-harrisburg-venus
-    next_step: 'find the Harrisburg press coverage of December 1988 or the MUFON Journal item.'
+    next_step: 'find the Harrisburg press coverage of December 1988.'
+  - id: cf-harrisburg89-distance
+    record: rpt-1988-12-04-harrisburg-dauphin-county-officer
+    field: features.distance
+    description: How far away, or how high, the object was.
+    status: open
+    candidates:
+      - refs:
+          - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
+        value: about 150 feet up, 75 feet long (PASU release)
+      - refs:
+          - doc-mufon-1989-05-gordon-pennsylvania-law-officer-ce2
+        value: hovering about 125 feet away, almost directly above the power lines and a traffic light, about 75 feet long
+          (Gordon, MUFON UFO Journal no. 253, May 1989, p. 10)
+    next_step: 'the witness''s report on file with the research groups.'
+  - id: cf-harrisburg89-residue
+    record: rpt-1988-12-04-harrisburg-dauphin-county-officer
+    field: sensors
+    description: What the laboratory found in the dust taken from the car.
+    status: open
+    candidates:
+      - refs:
+          - doc-si-1991-young-kecksburg-incident
+        value: a common fertilizer (Young, 1991)
+      - refs:
+          - doc-mufon-1989-05-gordon-pennsylvania-law-officer-ce2
+        value: particles of clay, sodium and carbon covered with salt, and much potassium chloride, from a professional laboratory
+          arranged by PASU (name on file); Gordon adds that potassium chloride is used as a fertilizer (MUFON UFO Journal no.
+          253, May 1989, pp. 12, 23)
+    next_step: 'the laboratory report.'
 open_questions:
   - id: oq-harrisburg89-venus
     question: Was Venus above the horizon, and where, at about 05:25 on 4 December 1988 at Harrisburg, and how would it account
@@ -138,8 +194,9 @@ open_questions:
     next_sources:
       - doc-young-1989-harrisburg-ufo-incident-venus-ms
   - id: oq-harrisburg89-residue
-    question: 'What was the laboratory result for the residue: "being conducted" in the release, a common fertilizer in Young;
-      which laboratory?'
+    question: 'What was the laboratory result for the residue: "being conducted" in the release, a common fertilizer in Young,
+      potassium chloride among other particles in Gordon (MUFON UFO Journal, May 1989); which laboratory (Gordon says the name
+      is on file with MUFON)?'
     records:
       - rpt-1988-12-04-harrisburg-dauphin-county-officer
     next_sources:
@@ -180,7 +237,8 @@ claims_ledger:
     refs:
       - doc-latrobe-bulletin-1989-01-09-pasu-1988-reports
       - doc-si-1991-young-kecksburg-incident
-    status_as_written: 'Release: under laboratory study. Young: fertilizer. Laboratory not named.'
+      - doc-mufon-1989-05-gordon-pennsylvania-law-officer-ce2
+    status_as_written: 'Release: under laboratory study. Young: fertilizer. Gordon (MUFON UFO Journal no. 253, May 1989, pp. 12, 23): clay, sodium, salt-covered carbon and potassium chloride. Laboratory not named.'
   - claim: The witness had been looking at Venus.
     refs:
       - doc-si-1991-young-kecksburg-incident

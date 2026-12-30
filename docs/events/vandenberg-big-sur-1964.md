@@ -10,14 +10,14 @@ Nearly everything rests on Jacobs's own account as relayed by others. No 1964 do
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 10 | 3 located, 3 secondary_only, 2 known_unlocated, 1 verified, 1 verified_ocr |
+| Documents | 12 | 3 located, 3 verified_ocr, 3 secondary_only, 2 known_unlocated, 1 verified |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 8 | 8 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

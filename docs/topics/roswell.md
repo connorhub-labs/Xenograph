@@ -11,7 +11,7 @@ have their own write-up, [af1994-gao1995-roswell-reports.md](../events/af1994-ga
 |---|---|---|
 | Events | 13 | 5 encounters, 8 proceedings |
 | Claims | 11 | 3 testimony_claim, 3 identification, 2 allegation, 2 other, 1 theory |
-| Documents | 96 | 42 verified, 16 located, 14 verified_ocr, 13 secondary_only, 11 known_unlocated |
+| Documents | 96 | 42 verified, 16 located, 15 verified_ocr, 12 secondary_only, 11 known_unlocated |
 | People | 59 |  |
 | Collections | 2 |  |
 | Analyses | 41 |  |

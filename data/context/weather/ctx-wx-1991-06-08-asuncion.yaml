@@ -1,0 +1,48 @@
+id: ctx-wx-1991-06-08-asuncion
+record_type: context
+layer: weather
+about:
+  - evt-paraguay-asuncion-1991-06-08
+  - rpt-1991-06-08-paraguay-cessna-concepcion-asuncion
+  - rpt-1991-06-08-asuncion-airport-tower
+site:
+  name: Silvio Pettirossi airport weather station
+  lat: -25.24
+  lon: -57.52
+time_window:
+  start: 1991-06-08T18:00-04:00
+  end: 1991-06-08T20:00-04:00
+  timezone: UTC-4
+fact: 'Hourly observations at Asunción airport: at 18:00 and 19:00, ceiling and visibility reported as good, temperature
+  14 and 13 C, south wind 1.5 and 3.1 m/s; at 20:00, 12 C, south wind 2.1 m/s, visibility 20 km. Sea-level pressure
+  1027.1 hPa.'
+values:
+  temperature_c:
+    - 14
+    - 13
+    - 12
+  dewpoint_c:
+    - 11
+    - 10
+    - 10
+  wind_from_deg: 180
+  wind_ms:
+    - 1.5
+    - 3.1
+    - 2.1
+  sea_level_pressure_hpa: 1027.1
+method: Decoded from the NOAA Integrated Surface Database hourly file for station 86218099999, 22:00, 23:00 and
+  00:00 UTC.
+inputs:
+  - https://noaa-global-hourly-pds.s3.amazonaws.com/1991/86218099999.csv
+data_source:
+  - name: NOAA Integrated Surface Database
+    license: public domain (U.S. government)
+generated_by:
+  script: null
+  script_status: manual
+  note: Read from the file and decoded by hand.
+limitations: Surface conditions at the airport only; nothing about conditions along the flight routes or over Filadelfia.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

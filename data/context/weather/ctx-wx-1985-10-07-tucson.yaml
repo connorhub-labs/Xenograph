@@ -1,0 +1,47 @@
+id: "ctx-wx-1985-10-07-tucson"
+record_type: "context"
+layer: "weather"
+about:
+  - "rpt-1985-10-07-tucson-airport-radar"
+  - "rpt-1985-10-07-tucson-police-helicopter"
+  - "rpt-1985-10-07-tucson-parked-plane-weather-radar"
+  - "rpt-1985-10-06-avra-valley-lights"
+  - "rpt-1985-10-07-agua-caliente-canyon-light"
+site:
+  name: "Tucson International Airport weather station (ISD 72274023160)"
+  lat: 32.131
+  lon: -110.955
+time_window:
+  start: "1985-10-06T22:00-07:00"
+  end: "1985-10-07T03:00-07:00"
+  timezone: "MST (UTC-7)"
+fact: "Hourly observations at the Tucson airport: cloud increased from 3/8 at 22:00 to 8/8 from 01:00, with a base at 6,500 ft; wind 150-230 degrees at 2-6 m/s until 02:00; about 24-27 C; visibility 48 km; the hourly precipitation group reads 0.0 mm and no present-weather code is given."
+values:
+  cloud_eighths:
+    2200: 3
+    2300: 2
+    0000: 6
+    0100: 8
+    0200: 8
+    0300: 8
+  cloud_base_ft: 6500
+  temp_c:
+    - 24.4
+    - 26.7
+  visibility_km: 48
+  precipitation_mm: 0.0
+method: "Hourly observations read from the NOAA Integrated Surface Database (global-hourly file for 1985) and converted to MST."
+inputs:
+  - "Station 72274023160, hourly, 6 Oct 1985 22:00 to 7 Oct 03:00 MST"
+data_source:
+  - name: "NOAA Integrated Surface Database (global-hourly)"
+    identifier: "72274023160"
+    license: "public domain (NOAA)"
+generated_by:
+  script: null
+  script_status: "not_in_repo"
+  run_on: "2026-12-30"
+limitations: "One station, south of the city; winds aloft were not obtained. Conditions at Avra Valley or in the canyons may have differed."
+record_meta:
+  created: "2026-12-30"
+  created_by: "xenograph (claude)"

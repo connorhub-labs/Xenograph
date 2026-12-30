@@ -10,14 +10,14 @@ This is a date in a list. Feliks Zigel, quoted by a US newspaper in January 1968
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 4 | 2 verified, 1 secondary_only, 1 verified_ocr |
+| Documents | 5 | 2 verified, 2 verified_ocr, 1 secondary_only |
 | People | 2 | 2 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 1 | 1 open |
 | Open questions | 4 |  |
-| Timeline entries | 7 |  |
+| Timeline entries | 8 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
