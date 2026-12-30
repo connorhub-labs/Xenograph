@@ -1,0 +1,36 @@
+id: ctx-wx-1960-08-11-boulder
+record_type: context
+layer: weather
+about:
+- evt-boulder-colorado-1960-08-11
+- rpt-1960-08-11-boulder-left-hand-canyon
+site:
+  name: Boulder, Colorado (NCEI station USC00050848)
+  lat: 40.015
+  lon: -105.27
+  note: Approximate city position; the station is several miles from the canyon.
+time_window:
+  start: 1960-08-10T00:00-07:00
+  end: 1960-08-12T23:59-07:00
+  timezone: Mountain Standard Time (UTC-7)
+fact: 'The Boulder daily summaries give for 11 August 1960 a high of 87 F, a low of 58 F, no precipitation and 76 F at
+  observation time. For 10 August: high 78 F, low 54 F, 0.07 in of precipitation. For 12 August: high 92 F, low 65 F,
+  none.'
+values:
+  tmax_f_aug11: 87
+  tmin_f_aug11: 58
+  precip_in_aug11: 0.0
+method: Daily station values read from the NCEI data service; not computed.
+inputs:
+- NCEI daily summaries, station USC00050848, 1960-08-10 to 1960-08-12
+data_source:
+- name: NOAA NCEI daily summaries
+  license: public domain (U.S. government)
+generated_by:
+  script: null
+  script_status: manual
+  note: Copied from the data service response.
+limitations: 'Daily values only: they say nothing about cloud at 3:10 p.m. or conditions in the canyon.'
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
