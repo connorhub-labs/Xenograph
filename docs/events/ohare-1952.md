@@ -14,7 +14,7 @@ Reports say what was reported. The wing's "no known cause", Blue Book's listing 
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
 | Documents | 10 | 6 verified, 2 secondary_only, 1 verified_ocr, 1 known_unlocated |
 | People | 9 | 7 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
-| Analyses | 5 | 5 different authors |
+| Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 5 | 5 open |

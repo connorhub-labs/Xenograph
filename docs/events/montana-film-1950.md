@@ -36,10 +36,10 @@ Mariana said from 1952 on that the Air Force cut the best frames. The file denie
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 36 | 15 verified_ocr, 15 verified, 5 located, 1 known_unlocated |
 | People | 41 | 37 named (public role or publicly tied to the case), 1 groups, 3 pseudonymous individuals |
-| Analyses | 28 | 24 different authors |
+| Analyses | 27 | 23 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 17 | 17 open |
+| Conflicts | 16 | 16 open |
 | Open questions | 9 |  |
 | Timeline entries | 47 |  |
 
@@ -102,7 +102,7 @@ Some people stay unnamed:
 
 - **The Blue Book file** (`doc-bb-1950-08-15-great-falls-mariana-file`, Black Vault copy of the NARA microfilm, 114 pages):
   - The text layer is unusable, so a Sonnet reader read every page from page images.
-  - The compiler rechecked these pages on the image: the record card (p001), the OSI report (p019-p024), the January 1953 interview (p072-p074), the December 1950 message (p106), the May 1952 Hearst letter (p107) and the Leader letter (p082).
+  - These pages were rechecked on the image: the record card (p001), the OSI report (p019-p024), the January 1953 interview (p072-p074), the December 1950 message (p106), the May 1952 Hearst letter (p107) and the Leader letter (p082).
   - Mariana's name is redacted throughout.
   - Separate records cover the OSI report (`doc-osi-1950-10-06-brynildsen-great-falls-report`, also in PURSUE file D105), the 1953 interview (`doc-atw-1953-01-09-mariana-interrogation`) and the Douglas report (`doc-douglas-1956-baker-montana-film-analysis`).
 - **The Navy report** (`doc-pursue-dow-uap-d098`): read on page images, because the text layer is garbled. Now `verified`, dated 4 May 1953.

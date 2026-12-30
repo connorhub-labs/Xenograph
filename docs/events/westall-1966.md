@@ -17,7 +17,7 @@ During morning recess on Wednesday 6 April 1966, pupils and some teachers at Wes
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
 | Documents | 64 | 29 verified, 14 secondary_only, 10 located, 5 known_unlocated, 5 sought, 1 verified_ocr |
 | People | 30 | 21 named (public role or publicly tied to the case), 2 groups, 7 pseudonymous individuals |
-| Analyses | 20 | 17 different authors |
+| Analyses | 19 | 16 different authors |
 | Links | 0 |  |
 | Context facts | 3 | astronomy 1, balloons 1, weather 1 |
 | Conflicts | 19 | 19 open |

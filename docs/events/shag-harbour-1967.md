@@ -10,10 +10,10 @@ Reports say what was reported. The 1967 military finding ("no known object"), th
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
 | Documents | 54 | 25 verified, 10 verified_ocr, 9 located, 7 known_unlocated, 3 sought |
 | People | 24 | 16 named (public role or publicly tied to the case), 6 groups, 2 pseudonymous individuals |
-| Analyses | 10 | 10 different authors |
+| Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 21 | 20 open, 1 resolved_by_primary |
+| Conflicts | 20 | 19 open, 1 resolved_by_primary |
 | Open questions | 9 |  |
 | Timeline entries | 25 |  |
 

@@ -16,7 +16,7 @@ At 0845 MST on 16 March 1967 all ten Minuteman I missiles of Echo Flight, 341st 
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
 | Documents | 52 | 42 verified, 5 located, 3 known_unlocated, 1 sought, 1 secondary_only |
 | People | 33 | 29 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
-| Analyses | 21 | 18 different authors |
+| Analyses | 20 | 17 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 12 | 12 open |

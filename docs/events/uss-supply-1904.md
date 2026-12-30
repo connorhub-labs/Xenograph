@@ -16,12 +16,12 @@ At about 6:10 a.m. on Sunday 28 February 1904, about twenty minutes before sunri
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 20 | 11 verified, 8 verified_ocr, 1 known_unlocated |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 9 | 8 different authors |
+| Analyses | 8 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 9 | 5 open, 4 resolved_by_primary |
 | Open questions | 8 |  |
-| Timeline entries | 19 |  |
+| Timeline entries | 18 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

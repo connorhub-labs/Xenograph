@@ -10,11 +10,11 @@ The report says what was reported. The author's reading and the magazine editor'
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 7 | 4 verified, 2 located, 1 verified_ocr |
 | People | 5 | 2 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
-| Analyses | 4 | 3 different authors |
+| Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 1, weather 1 |
-| Conflicts | 3 | 3 open |
-| Open questions | 4 |  |
+| Conflicts | 1 | 1 open |
+| Open questions | 2 |  |
 | Timeline entries | 4 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._

@@ -10,7 +10,7 @@ Reports say what was reported. The fabrication view, the laboratory results, the
 | Reports | 4 | 1 Project Blue Book, 3 from other documents |
 | Documents | 14 | 4 verified_ocr, 4 located, 3 verified, 2 known_unlocated, 1 secondary_only |
 | People | 12 | 11 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 9 | 8 different authors |
+| Analyses | 8 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 6 | 6 open |

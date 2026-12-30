@@ -17,7 +17,7 @@ A story that an object of unknown origin came down in northern Italy in 1933 and
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 40 | 27 verified, 5 secondary_only, 5 known_unlocated, 2 located, 1 sought |
 | People | 17 | 16 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
-| Analyses | 16 | 15 different authors |
+| Analyses | 15 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 10 | 10 open |

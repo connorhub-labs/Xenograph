@@ -10,10 +10,10 @@ Reports say what was reported. The sheriff's office's view, Hynek's and Harder's
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
 | Documents | 42 | 29 verified, 8 located, 2 secondary_only, 2 known_unlocated, 1 verified_ocr |
 | People | 27 | 23 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
-| Analyses | 12 | 12 different authors |
+| Analyses | 11 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 22 | 22 open |
+| Conflicts | 21 | 21 open |
 | Open questions | 8 |  |
 | Timeline entries | 28 |  |
 

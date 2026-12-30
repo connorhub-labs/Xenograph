@@ -19,7 +19,7 @@ This is a historical report, not a sighting. The event files it under category `
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
 | Documents | 25 | 12 verified_ocr, 7 verified, 4 located, 1 sought, 1 known_unlocated |
 | People | 21 | 19 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
-| Analyses | 15 | 11 different authors |
+| Analyses | 14 | 10 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 22 | 19 open, 3 resolved_by_primary |

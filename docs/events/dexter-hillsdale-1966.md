@@ -36,11 +36,11 @@ Everything marked `TBD` must come from the Blue Book case file or a computed con
 | Reports | 16 | 2 Project Blue Book, 14 from other documents |
 | Documents | 106 | 71 verified, 11 verified_ocr, 8 known_unlocated, 6 sought, 5 located, 5 secondary_only |
 | People | 36 | 24 named (public role or publicly tied to the case), 9 groups, 3 pseudonymous individuals |
-| Analyses | 26 | 19 different authors |
+| Analyses | 25 | 18 different authors |
 | Links | 5 |  |
 | Context facts | 31 | astronomy 7, aviation 1, balloons 1, geography 10, satellites 5, topography 2, weather 5 |
-| Conflicts | 15 | 13 open, 2 resolved_by_primary |
-| Open questions | 18 |  |
+| Conflicts | 14 | 12 open, 2 resolved_by_primary |
+| Open questions | 17 |  |
 | Timeline entries | 41 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._

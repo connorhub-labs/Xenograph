@@ -21,7 +21,7 @@ The case exercises:
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
 | Documents | 53 | 27 verified, 15 known_unlocated, 5 verified_ocr, 4 located, 2 sought |
 | People | 28 | 28 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 25 | 22 different authors |
+| Analyses | 24 | 21 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 10 | 10 open |

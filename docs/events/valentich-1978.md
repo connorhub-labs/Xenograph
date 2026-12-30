@@ -10,11 +10,11 @@ Reports say what was reported. The Department of Transport's opinions (the publi
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
 | Documents | 54 | 17 verified, 15 verified_ocr, 11 known_unlocated, 10 located, 1 secondary_only |
 | People | 34 | 27 named (public role or publicly tied to the case), 4 groups, 3 pseudonymous individuals |
-| Analyses | 21 | 20 different authors |
+| Analyses | 20 | 19 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 16 | 12 open, 4 resolved_by_primary |
-| Open questions | 12 |  |
+| Open questions | 11 |  |
 | Timeline entries | 56 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
