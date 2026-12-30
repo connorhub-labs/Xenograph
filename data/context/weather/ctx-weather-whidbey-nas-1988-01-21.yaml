@@ -1,0 +1,64 @@
+id: ctx-weather-whidbey-nas-1988-01-21
+record_type: context
+layer: weather
+about:
+  - evt-whidbey-island-1988
+  - rpt-1988-01-21-whidbey-island-earlier-light
+  - rpt-1988-01-21-whidbey-island-ring
+  - rpt-1988-01-21-oak-harbor-navy-enlisted-car
+site:
+  name: Naval Air Station Whidbey Island (station NUW / KNUW)
+time_window:
+  start: 1988-01-21T20:00-08:00
+  end: 1988-01-22T00:00-08:00
+  timezone: PST (UTC-8)
+fact: 'Hourly reports from the air station: wind from calm to 6 knots; visibility 7 statute miles; at 20:00 and 21:00
+  scattered cloud at 12,000 ft and broken at 18,000 ft; at 22:00 calm, scattered at 6,000 and 12,000 ft and broken at
+  18,000 ft; at 23:00 scattered at 4,000 ft, broken at 12,000 ft, overcast at 18,000 ft; at midnight broken at 4,000
+  ft and overcast at 12,000 ft. Haze is noted from 21:00.'
+rows:
+  - time_pst: 1988-01-21 20:00
+    wind_dir_deg: 100
+    wind_kt: 1
+    vis_sm: 7
+    sky: SCT120 BKN180
+    temp_c: 3
+  - time_pst: 1988-01-21 21:00
+    wind_dir_deg: 80
+    wind_kt: 6
+    vis_sm: 7
+    sky: SCT120 BKN180
+    temp_c: 4
+  - time_pst: 1988-01-21 22:00
+    wind_dir_deg: 0
+    wind_kt: 0
+    vis_sm: 7
+    sky: SCT060 SCT120 BKN180
+    temp_c: 3
+  - time_pst: 1988-01-21 23:00
+    wind_dir_deg: 120
+    wind_kt: 2
+    vis_sm: 7
+    sky: SCT040 BKN120 OVC180
+    temp_c: 3
+  - time_pst: 1988-01-22 00:00
+    wind_dir_deg: 200
+    wind_kt: 1
+    vis_sm: 7
+    sky: BKN040 OVC120
+    temp_c: 5
+method: METAR reports 04:00 to 08:00 UTC on 22 January 1988, converted to PST.
+limitations: Surface reports at the air station, not at the house; hourly.
+inputs:
+  - METAR KNUW, 220400Z to 220800Z January 1988
+data_source:
+  - name: Iowa Environmental Mesonet, ASOS/AWOS archive
+    url: https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=NUW&data=metar&year1=1988&month1=1&day1=22&year2=1988&month2=1&day2=22&tz=Etc/UTC&format=onlycomma
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  note: Transcribed from the downloaded reports.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
