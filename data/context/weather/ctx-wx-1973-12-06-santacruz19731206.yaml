@@ -1,0 +1,28 @@
+id: ctx-wx-1973-12-06-santacruz19731206
+record_type: context
+layer: weather
+about:
+- evt-santa-cruz-california-1973-12-06
+site:
+  name: NOAA daily stations USC00047916 (Santa Cruz) and USC00045795 (Monterey)
+time_window:
+  start: '1973-12-06'
+  end: '1973-12-06'
+fact: 'NOAA daily summaries for 6 December 1973: Santa Cruz high 64 F, low 38 F, no precipitation; Monterey high
+  64 F, low 43 F, no precipitation.'
+method: NOAA NCEI daily summaries data service.
+inputs:
+- Stations USC00047916 and USC00045795
+- 5 to 7 December 1973
+data_source:
+- name: NOAA NCEI daily summaries
+  url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00047916,USC00045795&startDate=1973-12-05&endDate=1973-12-07&format=json&units=standard&includeStationName=true
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Daily values, not readings for the hour of the report; they say nothing about cloud.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

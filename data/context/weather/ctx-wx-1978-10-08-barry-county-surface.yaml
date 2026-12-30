@@ -1,0 +1,41 @@
+id: ctx-wx-1978-10-08-barry-county-surface
+record_type: context
+layer: weather
+about:
+  - rpt-1978-10-08-cato-jenkins-family-object
+site:
+  name: Joplin, Monett and Springfield, Missouri (reporting stations)
+time_window:
+  start: 1978-10-08T06:00-05:00
+  end: 1978-10-08T10:00-05:00
+  timezone: CDT (UTC-5)
+fact: 'Joplin at 7:00 a.m.: wind from 150 degrees at 8 knots, visibility 15 miles, scattered cloud at 10,000 and
+  25,000 feet, as given by the flight service (MUFON). The International UFO Reporter gives Joplin 50 F at 7:00 and
+  56 F at 9:00 with wind from 160 degrees at 7 knots at 9:00, and further Monett and Springfield readings.'
+values:
+  joplin_0700_wind_deg: 150 (MUFON)
+  joplin_0700_wind_kt: 8 (MUFON)
+  joplin_0900_wind_deg: 160 (IUR)
+  joplin_0900_wind_kt: 7 (IUR)
+  visibility_mi: 15
+  joplin_temp_f: 50 at 07:00, 56 at 09:00 (IUR; one 2006 column gives 49)
+method: As printed in the cited articles; no station records were consulted.
+inputs:
+  - MUFON UFO Journal no. 135, pp. 6-7
+  - International UFO Reporter 3(12), p. 12
+data_source:
+  - name: MUFON UFO Journal no. 135
+    ref: doc-mufon-1979-05-seneker-missouri-landing-trace-case
+    license: copyright
+  - name: International UFO Reporter 3(12)
+    ref: doc-iur-1978-12-v3n12-physical-trace-case-missouri
+    license: copyright
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+  note: Transcribed from the pages.
+limitations: Readings from stations away from the farm, as printed by the investigators.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

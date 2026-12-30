@@ -1,0 +1,66 @@
+id: rpt-1980-12-04-perth-airport-overhead-object
+record_type: report
+source: document
+source_ref:
+  document: doc-perth-atc-daily-journal-1980-12-04
+  also:
+  - ref: doc-ufora-newsletter-1981-03-australia-1980
+  note: Journal entry 0422 GMT.
+category: aerial
+observed:
+  start:
+    status: conflicting
+    candidates:
+    - value: 1980-12-04T12:22+08:00
+      as_written: 0422 GMT
+      precision: minute
+      origin: computed
+      ref: doc-perth-atc-daily-journal-1980-12-04
+    - value: 1980-12-04T13:20+08:00
+      as_written: 1.20 pm
+      precision: approx_minute
+      origin: secondary
+      ref: doc-ufora-newsletter-1981-03-australia-1980
+location:
+  as_written: Above runway 20 at Perth Airport; Pearce radar return 18 nm due south of Pearce
+  verbatim: false
+  precision: site
+  status: known
+  origin: source_text
+  ref: doc-perth-atc-daily-journal-1980-12-04
+witnesses:
+  count:
+    status: not_stated
+    note: Tower controllers.
+  kind:
+  - official
+  - military
+features:
+  motion:
+  - term: transit
+    detail: Paralleling the runway centreline to the south.
+    origin: source_text
+    ref: doc-perth-atc-daily-journal-1980-12-04
+  altitude:
+    status: conflicting
+    candidates:
+    - value: 26,000 ft, then 72,000 ft five minutes later
+      origin: source_text
+      ref: doc-perth-atc-daily-journal-1980-12-04
+    - value: 8,000 m, then 3,400 m five minutes later
+      origin: secondary
+      ref: doc-ufora-newsletter-1981-03-australia-1980
+sensors:
+- kind: radar
+  status: known
+  detail: RAAF Pearce quadrant radar return, passed on by Perth radar.
+  refs:
+  - ref: doc-perth-atc-daily-journal-1980-12-04
+  - ref: doc-ufora-newsletter-1981-03-australia-1980
+summary: RAAF Pearce had a radar return south of the base and the airport tower saw an object vertically above a runway, moving
+  south; five minutes later a new altitude was given.
+privacy:
+  names_removed: true
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
