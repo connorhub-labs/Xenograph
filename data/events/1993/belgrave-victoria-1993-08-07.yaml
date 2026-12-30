@@ -197,18 +197,18 @@ timeline:
     sources:
       - ref: doc-theozfiles-2016-03-02-chalker-cahill-case-revisited
         strength: secondary_only
-  - when: late 1995 to early 1996
-    start: '1995'
-    what: The second group speaks on public radio, according to Basterfield.
-    sources:
-      - ref: doc-mufon-1996-11-basterfield-independently-witnessed-abduction
-        strength: verified_ocr_or_transcription
   - when: 24 Mar 1995
     start: '1995-03-24'
     what: Basterfield writes that Part 2 cannot be submitted, having been told the second party sold rights to a
       German magazine.
     sources:
       - ref: doc-fsr-1995-09-basterfield-abducted-australian-event
+        strength: verified_ocr_or_transcription
+  - when: late 1995 to early 1996
+    start: 1995-10
+    what: The second group speaks on public radio, according to Basterfield.
+    sources:
+      - ref: doc-mufon-1996-11-basterfield-independently-witnessed-abduction
         strength: verified_ocr_or_transcription
   - when: '1996'
     start: '1996'
@@ -425,6 +425,34 @@ conflicts:
       - ana-chalker-2002-06-pra-unverified
       - ana-chalker-2016-03-lost-opportunity
     next_step: 'Next: PRA Journal issues 16 and 17.'
+  - id: cf-belgrave-recall
+    record: rpt-1993-08-08-belgrave-cahill
+    field: details
+    description: The drive on which Cahill’s memory of the stop returned.
+    status: open
+    candidates:
+      - value: 1 October 1993, driving past by day on the way to the friend’s place
+        refs:
+          - doc-mufon-1995-01-basterfield-abducted-independently-witnessed-event
+          - doc-mufon-1996-11-basterfield-independently-witnessed-abduction
+          - doc-mufon-2000-04-connelly-australian-abduction-case
+      - value: in October, on the way home from bingo at night
+        refs:
+          - doc-iur-1994-09-chalker-encounter-dandenong-foothills
+    next_step: 'Next: Cahill’s book.'
+  - id: cf-belgrave-red-eyes
+    record: rpt-1993-08-08-belgrave-second-car
+    field: features.shape
+    description: Whether the figures the second group described had red eyes.
+    status: open
+    candidates:
+      - value: the second group’s description had no red eyes
+        refs:
+          - doc-iur-1994-09-chalker-encounter-dandenong-foothills
+      - value: red glowing eyes, in a caption to drawings by Cahill and two of the second group
+        refs:
+          - doc-mufon-2000-04-connelly-australian-abduction-case
+    next_step: 'Next: PRA report and the original drawings.'
 open_questions:
   - id: oq-belgrave-report
     question: Where are PRA’s report and site data, and who analysed the soil and magnetic readings?
@@ -548,6 +576,7 @@ narrative_drift:
       - doc-iur-1994-09-chalker-encounter-dandenong-foothills
       - doc-theozfiles-2016-03-02-chalker-cahill-case-revisited
       - doc-abc-2020-09-26-neal-kelly-cahill
+write_up: docs/events/belgrave-victoria-1993.md
 record_meta:
   created: '2026-12-30'
   created_by: xenograph (claude)
