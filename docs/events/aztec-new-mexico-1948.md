@@ -9,7 +9,7 @@ The case exercises:
 - a story whose **place moves**: from the Mojave (1949) to "New Mexico" (March 1950), then to "east of Aztec" (the book) and Hart Canyon (2012). Each move is dated to the earliest source read (`cf-aztec48-first-saucer-site`);
 - **official records that only relay**: FBI teletypes and memos repeat what OSI, informants and a state attorney general said. Each is an attributed analysis or report, not a finding about a saucer;
 - a **court case known only second-hand** (`ana-denver-court-1953-11-newton-gebauer-verdict`, `secondary_only`) and an FBI arrest record that does not list the conviction (`cf-aztec48-newton-conviction`);
-- an **official claim whose citation does not support it**: the Air Force's 1997 statement about a 1948 Aztec newspaper story (`cf-aztec48-1948-aztec-paper`);
+- an **official claim and its footnote**: the Air Force's 1997 statement about a 1948 Aztec newspaper story cites a page that does not mention one (`cf-aztec48-1948-aztec-paper`);
 - a **revival forty years on**, with witnesses who first appear from 1987, and responses from inside UFO research (Clark, Randle) as well as from skeptics (Sheaffer);
 - a **book at the centre that was not read**. Scully's book is known here only through Cahn, the SMU summary, Layne and the FBI file (`doc-scully-1950-behind-the-flying-saucers`, `located`).
 
@@ -198,13 +198,11 @@ Each interpretation is one attributed analysis. Their order below is by date, no
 | `ana-randle-2016-return-to-aztec` | 2016-05-01 | witness_account_review | `ana-ramsey-2012-hart-canyon-landing` (disagrees) |
 | `ana-colavito-2022-howe-garbled` | 2022-08-08 | identification_hypothesis | `ana-radford-2011-hottel-aztec` (partly_agrees) |
 | `ana-ramsey-thayer-2023-government-engineered` | 2023-06-01 | identification_hypothesis | `ana-ramsey-2012-hart-canyon-landing` (revises); `ana-cahn-1952-09-true-mysterious-little-men` (disagrees) |
-| `ana-xenograph-2026-aztec-earliest-tellings` | 2026-12-07 | compiler_interpretation | `ana-clark-2012-aztec-incident-review` (agrees); `ana-usaf-1997-aztec-story-catalyst` (partly_agrees) |
 
 - The **1949-1950 tellings** (`ana-scully-1949-variety-interplanetary-disks`, `ana-scully-1950-behind-the-flying-saucers`, `ana-layne-1950-10-bsra-scully-confirms`) say the saucers were interplanetary. The book is known only through others' summaries (`secondary_only`).
 - **Official voices**, as relayed by the FBI: OSI Denver on Koehler (`ana-osi-1950-03-koehler-no-verifiable-information`, wording in `evaluation_as_written`), OSI Washington on the book (`ana-osi-1951-scully-book-assertions`), and the California Attorney General's office (`ana-calag-1951-04-newton-swindle-suspected`).
 - **Cahn** (`ana-cahn-1952-09-true-mysterious-little-men`, revised by `ana-cahn-1956-08-true-saucer-bait`) records what complicates his own reading: GeBauer's signed denial, Scully's refusal to confirm, and that he could give no motive beyond profit.
 - **The Ramseys** (`ana-ramsey-2012-hart-canyon-landing`, revised by `ana-ramsey-thayer-2023-government-engineered`) answer Cahn and the Air Force. **Clark**, **Sheaffer** and **Randle** answer the Ramseys.
-- **Compiler analysis** (`ana-xenograph-2026-aztec-earliest-tellings`): in the sources read, the saucer was in the Mojave until March 1950, "New Mexico" first appears in the 9 March 1950 teletype, and "Aztec" first appears in Cahn's account of the book. It lists the unread sources that could move each of these firsts.
 
 ## 6. Context
 
@@ -264,4 +262,3 @@ The claims ledger in the record lists seven claims with their support as written
 
 - An **official claim checked against its own footnote** and recorded as a conflict, not repeated.
 - **Court outcomes known only through a journalist**, recorded as an organizational analysis with `secondary_only` verification and a conflict with the FBI arrest record.
-- A **compiler analysis about first appearances** that names the unread sources that could overturn it.
