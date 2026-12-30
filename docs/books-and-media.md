@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 141 | 106 | 77 | 272 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 91 | 360 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -464,6 +464,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Neil Armstrong: A Life of Flight* (`doc-barbree-2014-neil-armstrong-life-of-flight`) | Jay Barbree | 2014 | Known second-hand | [Apollo 11 crew observations, 1969](events/apollo-11-1969.md) |  |
 | *Becoming Westerly* (`doc-brisick-2015-becoming-westerly`) | Jamie Brisick | 2015 | Not located | [Surfers Paradise, Queensland, 1969: a close-range sighting on a night street (told in 2020)](events/surfers-paradise-1969-close-range.md) |  |
 | *David Clarke, 2015 book discussing the Channel Islands sighting* (`doc-clarke-2015-book`) | David Clarke | 2015 | Not located | [Aurigny flight 544 and Blue Islands 832: yellow objects near the Casquets, 23 April 2007](events/channel-islands-aurigny-2007-04.md) |  |
+| *Estancia La Aurora, el enigma* (`doc-cuitino-2016-estancia-la-aurora-el-enigma`) | Eduardo Cuitiño | 2016 | Known second-hand | La Aurora ranch sightings, Salto, Uruguay, 1977 (`evt-la-aurora-ranch-salto-1977`) |  |
 | *George Dudding, The Levelland UFO Case (GSD Publications, 2016)* (`doc-dudding-2016-levelland-ufo-case`) | George Dudding | 2016 | Known second-hand | [Levelland, Texas, 24 August 1952 (five residents report two spinning-top-shaped red, yellow and blue spheres about an hour apart)](events/levelland-texas-1952-08-24.md) |  |
 | *Georgia Myths & Legends* (`doc-rhodes-2016-georgia-myths-legends`) | Don Rhodes | 2016 | Pointer only | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md); [Lights over South Carolina, Georgia and Florida, 6-7 January 1969](events/southeast-lights-1969-01-06.md) |  |
 | *MO41: The Bombshell Before Roswell* (`doc-smith-2016-mo41`) | Paul Blake Smith | 2016 | Not located | [Reported crash and recovery near Cape Girardeau, Missouri, 1941](events/cape-girardeau-missouri-1941.md); [Crash retrievals](topics/crash-retrievals.md) |  |
