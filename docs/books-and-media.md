@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 273 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 90 | 361 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -396,6 +396,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Dark Object: The World's Only Government-Documented UFO Crash* (`doc-ledger-styles-2001-dark-object`) | Don Ledger and Chris Styles | 2001 | Not located | [Air Canada flight 305 crew sighting near Sherbrooke, Quebec, 4 October 1967 (later accounts)](events/air-canada-305-quebec-1967.md); [Bear Point and Smithville, Nova Scotia, 25 November 1970](events/bear-point-nova-scotia-1970-11-25.md); [Government Point / Shelburne Harbour underwater search claim, October 1967 (later claim)](events/government-point-1967.md); [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md); An object that entered the water at Shag Harbour travelled to Shelburne and was watched or worked by the military (`clm-shag-harbour-underwater-recovery`) |  |
 | *Kevin Randle, Invasion Washington, pp. 171-177 (excerpt shown on a NICAP page)* (`doc-randle-2001-invasion-washington-ennis-pp171-177`) | Kevin D. Randle | 2001 | Known second-hand | [Ennis, Montana, 29 July 1952 (reserve Major, objects and clouds over the Madison Range; film sent to ATIC)](events/ennis-montana-1952-07-29.md) |  |
 | *Kevin Randle, Invasion Washington: UFOs over the Capitol (book), p. 64* (`doc-randle-2001-invasion-washington`) | Kevin D. Randle | 2001 | Not located | [Orange lights over Trenton and Bordentown, New Jersey, 22 July 1952 (Blue Book file 1572)](events/trenton-new-jersey-1952-07-22.md) |  |
+| *Los OVNIs y la aviación mexicana* (`doc-book-guzman-salazar-ovnis-aviacion-mexicana`) | not stated | 2001 | Not located | Lake Tequesquitengo to Mexico City, 3 May 1975: a private pilot's report of three objects around a light plane, with radar accounts (`evt-tequesquitengo-mexico-city-1975`) |  |
 | *Mothman: The Facts Behind the Legend* (`doc-sergent-wamsley-2001-mothman-the-facts-behind-the-legend`) | Donnie Sergent Jr. and Jeff Wamsley | 2001 | Not located | [Point Pleasant, West Virginia, November 1966 to November 1967](events/point-pleasant-west-virginia-1966-1967.md) |  |
 | *Mussolini e gli UFO. Gli X-Files del nazifascismo* (`doc-pinotti-lissoni-2001-mussolini-e-gli-ufo`) | Roberto Pinotti and Alfredo Lissoni | 2001 | Not located | [Reported recovery of an object at Magenta, Italy, 1933](events/magenta-1933.md); [Reported objects over Venice and Mestre, August 1936 (the 'files fascisti' letter)](events/mestre-venice-1936.md) |  |
 | *Roswell: Inconvenient Facts and the Will to Believe* (`doc-pflock-2001-inconvenient-facts`) | Karl T. Pflock | 2001 | Not located | [Manned balloon training mishap north-west of Roswell, New Mexico, 21 May 1959](events/holloman-balloon-mishap-1959.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Alien technology and reverse engineering](topics/alien-technology.md); [Roswell](topics/roswell.md); Corso's account of Roswell technology seeded into U.S. industry (`clm-roswell-reverse-engineering-corso`) |  |
