@@ -108,6 +108,7 @@ members:
     - doc-aanews-1966-04-13-losh-stars
     - doc-aanews-1966-04-18-portage-county-chase
     - doc-aanews-1966-04-23-garden-city-group
+    - doc-apro-1966-03-unsigned-the-michigan-cases
     - doc-aanews-1966-05-16-hillsdale-official-report
     - doc-aanews-1966-05-21-treml-moseley
     - doc-pontiac-press-1966-03-25-independence-radar
@@ -464,6 +465,16 @@ timeline:
     sources:
       - {ref: doc-aanews-1966-04-12-hynek-urges-study, strength: verified_primary}
       - {ref: doc-aanews-1966-04-13-losh-stars, strength: verified_primary}
+  - when: Mar-Apr 1966 issue
+    start: 1966-04
+    what: 'The APRO Bulletin (Mar-Apr 1966, pp. 1, 3-4; issued after early May) prints The Michigan Cases. For Dexter it gives
+      about 7:30 p.m. on 20 March, the Mannors'' walk toward the object, five objects in the police reports and about 20 deputies
+      in the search, and says the size, details and maneuvers do not fit "swamp gas". For Hillsdale it says the civil defense
+      director''s account reached APRO''s director by telephone the day after, a student''s taped account is on file, and lists
+      what was not done (no camera, no floodlights switched on, no closer approach). It reports the director''s 24-page report
+      of early May and Hynek''s reply on the schoolboys'' plant tests.'
+    sources:
+      - {ref: doc-apro-1966-03-unsigned-the-michigan-cases, strength: verified_ocr_or_transcription}
   - when: May 1966
     start: 1966-05
     what: Van Horn's 24-page report; Rep. Hutchinson's H. Res. 866 (May 24).
@@ -573,9 +584,17 @@ conflicts:
     description: The March wire stories say 87 coeds (plus their housemother); the UPI and AP stories on Van Horn's May report both say he watched with 17.
     status: open
     candidates:
-      - {value: "87 (+ housemother)", refs: [doc-upi-1966-03-22-flying-object-sightings-continue, doc-nyt-1966-03-23-87-coeds], note: "UPI the day after; NYT headline"}
+      - {value: "87 (+ housemother)", refs: [doc-upi-1966-03-22-flying-object-sightings-continue, doc-nyt-1966-03-23-87-coeds, doc-apro-1966-03-unsigned-the-michigan-cases], note: "UPI the day after; NYT headline; APRO Bulletin Mar-Apr 1966 p. 3 says the director, the housemother and about 87 coeds"}
       - {value: "17", refs: [doc-upi-1966-05-16-hillsdale-official-blasts, doc-aanews-1966-05-16-hillsdale-official-report], note: "UPI and AP, 16 May, both summarising Van Horn's report (AP: he and 17 girls in the dormitory watched)"}
     next_step: Read Van Horn's report itself (CUFON transcription or the original) and the Hillsdale Daily News for 22 Mar.
+  - id: cf-dexter-mannor-first-sight-time
+    record: bluebook-1966-03-20-dexter
+    field: observed.start
+    description: The time the Mannor family first saw the object on 20 March.
+    status: open
+    candidates:
+      - {value: "about 7:30 p.m.", refs: [doc-apro-1966-03-unsigned-the-michigan-cases, doc-detnews-1966-03-21-objects-elude-pursuers], note: "APRO Bulletin Mar-Apr 1966 p. 1; Detroit News 21 Mar"}
+      - {value: "about 8:30 p.m.", refs: [doc-aanews-1966-03-24-pranksters-busy], note: "deputies, Ann Arbor News 24 Mar; the sheriff's complaint was logged at 20:35"}
   - id: cf-windmill-photo-date
     record: doc-collegian-2016-hillsdale-windmill-photo
     field: date (of the photograph)
@@ -647,6 +666,7 @@ conflicts:
     candidates:
       - {value: "1966-05-12 (sent to Hutchinson)", refs: [], note: press}
       - {value: mid/late May 1966 (public release), refs: [], note: press dates differ}
+      - {value: "early May 1966", refs: [doc-apro-1966-03-unsigned-the-michigan-cases], note: "APRO Bulletin Mar-Apr 1966 p. 3: the director released a 24-page report in early May"}
       - {value: "1966-05-16 (issued)", refs: [doc-upi-1966-05-16-hillsdale-official-blasts], note: UPI datelined Hillsdale 16 May says he issued it "today"}
     next_step: Confirm via H. Res. 866 material at the Ford Library.
 
