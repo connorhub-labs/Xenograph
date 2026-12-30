@@ -85,7 +85,7 @@ The briefing's Roswell passage (`evt-roswell-1947`) is what the press reports le
 |---|---|---|
 | `cf-mj12-first-publisher` | Who made the papers public first | Moore's newsletter (30 April), then Good's press briefing (mid-May), then the US release (29 May), per Klass / Good published first, from papers he said came from a CIA source, per Azadehdel's 1989 allegation |
 
-Lean: neither is settled. Next: Good's book and The Observer of 31 May 1987.
+Next: Good's book and The Observer of 31 May 1987.
 
 No narrative drift is recorded on this event.
 

@@ -28,7 +28,7 @@ NICAP lists the case among its Blue Book unknowns (`doc-nicap-berliner-bluebook-
 
 ## Conflict
 
-`cf-westlake-1954-time-zone` (open): the card's local time 1717 against its GMT 2217Z. Eastern Daylight Time in August would make 1717 equal 2117Z. The letter and every later source give only the local time. Lean: the clock time is stated in all sources; next: find the original spot report or press reports.
+`cf-westlake-1954-time-zone` (open): the card's local time 1717 against its GMT 2217Z. Eastern Daylight Time in August would make 1717 equal 2117Z. The letter and every later source give only the local time. Next: find the original spot report or press reports.
 
 ## What changed between first report and retelling
 

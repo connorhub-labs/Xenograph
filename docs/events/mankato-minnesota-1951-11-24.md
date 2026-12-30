@@ -42,7 +42,7 @@ Flight of two F-51s on patrol at 25,000 ft, 210 knots indicated, heading west un
 
 ## 3. Conflicts (2 open)
 
-- `cf-mankato-location`: the card says Mankato, the report "40 SW of Minneapolis", the status extracts Minneapolis; NICAP says Mankato. Lean: consistent with a point near Mankato; next, decode the grid reference.
+- `cf-mankato-location`: the card says Mankato, the report "40 SW of Minneapolis", the status extracts Minneapolis; NICAP says Mankato. Next: decode the grid reference.
 - `cf-mankato-flight-organisation`: the file says the flight was "flying CAP" under the 31st Air Division, which reads as combat air patrol but is not expanded; NARCAP calls it a Civil Air Patrol flight. Open.
 - Naming only, not a conflict: F-51 (file) and P-51 (NICAP); the plane was renamed in 1948. Speed is "undetermined" in the report and "hovering" in the extracts (noted in the report).
 
