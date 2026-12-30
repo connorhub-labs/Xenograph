@@ -156,6 +156,8 @@ members:
     - doc-wikipedia-mystery-airship
     - doc-mufon-1973-07-unsigned-aurora-texas-airship-inquiry
     - doc-mufon-1973-09-andrus-aurora-texas-investigation-report
+    - doc-mufon-1999-03-andrus-ladonia-skeleton-report
+    - doc-mufon-1999-06-andrus-alien-skeleton-investigation
   people:
     - anon:aurora-1966-elderly-resident
     - anon:beaumont-1897-04-19-brewery-agent
@@ -684,6 +686,15 @@ timeline:
     sources:
       - ref: doc-mufon-1973-09-andrus-aurora-texas-investigation-report
         strength: verified_ocr_or_transcription
+  - when: 16-17 Apr 1897 (reported Mar and Jun 1999)
+    start: '1897-04-16'
+    what: 'MUFON''s International Director (Andrus, MUFON UFO Journal no. 371, Mar 1999, pp. 3-7) recaps the Aurora, Texas story of 17 April 1897 and prints a paleontologist''s account of a small skeleton from a creek bank north of Ladonia, Texas, with a quoted 1925 letter about lights and small figures near Ladonia on the night of 16 April 1897; the same letter mentions a farmer''s report of a cigar-shaped object on the ground near Stephenville on 17 April. In no. 374 (Jun 1999, pp. 3-4) he reports a visit to Ladonia on 14 April, says he could not find that letter. In no. 371 he says MUFON makes no claim about the skeleton''s origin.'
+    records: []
+    sources:
+      - ref: doc-mufon-1999-03-andrus-ladonia-skeleton-report
+        strength: verified_ocr_or_transcription
+      - ref: doc-mufon-1999-06-andrus-alien-skeleton-investigation
+        strength: verified_ocr_or_transcription
 conflicts:
   - id: cf-airship-sacramento-first-time
     record: rpt-1896-11-17-sacramento-first-night
@@ -1106,6 +1117,19 @@ conflicts:
           - doc-wikipedia-mystery-airship
           - doc-omahabee-1897-02-06-inavale
           - doc-omahabee-1897-02-02-hastings
+  - id: cf-airship-ladonia-letter
+    record: evt-airship-wave-1896-1897
+    field: event
+    description: Whether a 1925 letter describing lights and small figures near Ladonia, Texas, on the night of 16 April 1897 exists, as MUFON's International Director gave it in two issues of the MUFON UFO Journal in 1999.
+    status: open
+    candidates:
+      - value: a letter written in 1925, found in a Ladonia house by its new owner and transcribed in part, in which one of three men on horseback says they saw two lit cigar-shaped objects with several small figures moving between them on the night of 16 April 1897 and next day found two disturbed patches of ground (Andrus, MUFON UFO Journal no. 371, Mar 1999, pp. 3-7, from a paleontologist's account)
+        refs:
+          - doc-mufon-1999-03-andrus-ladonia-skeleton-report
+      - value: on a visit to the owner on 14 April 1999 the writer found many letters from the same man to the house's former resident but none about airships near Ladonia, and says the finder named in the book and the letter appear not to exist (Andrus, MUFON UFO Journal no. 374, Jun 1999, pp. 3-4)
+        refs:
+          - doc-mufon-1999-06-andrus-alien-skeleton-investigation
+    next_step: the paleontologist's book and the owner's collection of letters.
 open_questions:
   - id: oq-airship-sacramento-papers
     question: What did the Sacramento Bee and Record-Union of 18-24 Nov 1896 actually print (times, witnesses' names, the
