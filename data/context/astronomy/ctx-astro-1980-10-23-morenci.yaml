@@ -1,0 +1,42 @@
+id: ctx-astro-1980-10-23-morenci
+record_type: context
+layer: astronomy
+about:
+- rpt-1980-10-23-morenci-smelter-workers
+- rpt-1980-10-23-morenci-second-sighting
+- rpt-1980-10-23-morenci-officer-binoculars
+- rpt-1980-10-23-morenci-high-school-band
+site:
+  name: Morenci, Arizona
+  lat: 33.08
+  lon: -109.36
+  uncertainty_mi: 3
+time_window:
+  start: 1980-10-23T17:00-07:00
+  end: 1980-10-23T22:00-07:00
+  timezone: MST (UTC-7)
+fact: On 23 October 1980 at Morenci the Sun set at 17:35 MST, civil twilight ended at 18:00, and the Moon rose at
+  17:58. The Moon was full at 13:52 MST that day and 100 percent lit.
+values:
+  sunset_mst: '17:35'
+  civil_twilight_end_mst: '18:00'
+  moonrise_mst: '17:58'
+  full_moon_mst: '13:52'
+  moon_illumination_pct: 100
+method: U.S. Naval Observatory one-day Sun and Moon data for 33.08 N, 109.36 W, UTC-7.
+inputs:
+- Date 1980-10-23
+- Coordinates 33.08, -109.36
+- Time zone UTC-7
+data_source:
+- name: U.S. Naval Observatory Astronomical Applications API
+  url: https://aa.usno.navy.mil/api/rstt/oneday?date=1980-10-23&coords=33.08,-109.36&tz=-7
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: The local horizon (hills and pit walls) is not modelled. Says nothing about clouds.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
