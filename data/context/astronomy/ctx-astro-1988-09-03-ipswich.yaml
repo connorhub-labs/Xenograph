@@ -1,0 +1,33 @@
+id: ctx-astro-1988-09-03-ipswich
+record_type: context
+layer: astronomy
+about:
+- rpt-1988-09-03-ipswich-field-lights
+site:
+  name: Ipswich, Massachusetts (town-level point)
+  lat: 42.68
+  lon: -70.84
+time_window:
+  start: 1988-09-03T01:00-04:00
+  end: 1988-09-03T01:30-04:00
+  timezone: EDT (UTC-4)
+fact: 'At 01:00 and 01:30 EDT on 3 September 1988: Moon altitude 22.6 and 27.8 deg, azimuth 73.6 and 77.8, 49% lit;
+  Jupiter altitude 23.0 and 28.5 deg, azimuth 83 and 88, magnitude -2.4; Mars altitude 41.1 and 43.9 deg, azimuth
+  145 and 155, magnitude -2.4. Venus and Saturn were below the horizon.'
+method: Apparent altitude and azimuth from the JPL Horizons service for a surface observer at the site.
+inputs:
+- Observer 42.68 N, 70.84 W
+- 05:00 and 05:30 UTC, 3 September 1988
+data_source:
+- name: JPL Horizons
+  url: https://ssd.jpl.nasa.gov/api/horizons.api
+  license: public domain (NASA/JPL)
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Positions for a town-level point; it does not say what the witnesses saw.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
