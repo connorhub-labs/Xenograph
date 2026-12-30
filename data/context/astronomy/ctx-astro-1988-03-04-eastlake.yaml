@@ -1,0 +1,75 @@
+id: ctx-astro-1988-03-04-eastlake
+record_type: context
+layer: astronomy
+about:
+  - rpt-1988-03-04-eastlake-couple
+  - rpt-1988-03-04-fairport-coast-guard
+  - rpt-1988-03-04-perry-woman-triangle
+  - rpt-1988-03-04-perry-photographer
+  - rpt-1988-03-05-eastlake-couple
+site:
+  name: Eastlake, Ohio lake shore
+  lat: 41.66
+  lon: -81.45
+time_window:
+  start: 1988-03-04T18:30-05:00
+  end: 1988-03-05T18:30-05:00
+  timezone: EST (UTC-5)
+fact: 'On 4 March Venus and Jupiter were about 2.3 degrees apart in the west-south-west and west: about 39 degrees
+  up at 18:30, about 22 degrees at 20:00, at the horizon at 22:00 and below it at 22:30. The Moon, about two days
+  past full, rose in the east: below the horizon at 18:30, about 4 degrees up at 20:00 and 25 degrees at 22:00.
+  On 5 March at 18:30 the planets were again about 39 degrees up in the west-south-west.'
+rows:
+  - time_est: 4 Mar 18:30
+    sun_alt: -2.6
+    venus_alt: 38.8
+    venus_az: 249
+    jupiter_alt: 38.8
+    jupiter_az: 246
+    moon_alt: -12.0
+    moon_az: 80
+  - time_est: 4 Mar 20:00
+    sun_alt: -19.4
+    venus_alt: 22.4
+    venus_az: 266
+    jupiter_alt: 22.5
+    jupiter_az: 264
+    moon_alt: 4.0
+    moon_az: 95
+  - time_est: 4 Mar 22:00
+    sun_alt: -40.1
+    venus_alt: 0.3
+    venus_az: 286
+    jupiter_alt: 0.2
+    jupiter_az: 284
+    moon_alt: 24.7
+    moon_az: 117
+  - time_est: 4 Mar 22:30
+    sun_alt: -44.5
+    venus_alt: -5.1
+    venus_az: 291
+    jupiter_alt: -5.2
+    jupiter_az: 289
+    moon_alt: 29.4
+    moon_az: 123
+  - time_est: 5 Mar 18:30
+    sun_alt: -2.4
+    venus_alt: 39.1
+    venus_az: 249
+    jupiter_alt: 38.3
+    jupiter_az: 247
+    moon_alt: -23.0
+    moon_az: 78
+method: Low-precision ephemeris (P. Schlyter's method); apparent altitude and azimuth without refraction.
+inputs:
+  - Site 41.66 N, 81.45 W
+  - Times in EST
+generated_by:
+  script: context/sky_eastlake1988.py
+  script_status: in_repo
+  run_on: '2026-12-30'
+limitations: Gives where the Sun, Moon, Venus and Jupiter were; it does not say what anyone saw. Good to about a
+  degree; no allowance for terrain, trees or refraction.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

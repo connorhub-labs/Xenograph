@@ -1,0 +1,39 @@
+id: ctx-wx-1988-03-04-cleveland-hopkins
+record_type: context
+layer: weather
+about:
+  - rpt-1988-03-04-eastlake-couple
+  - rpt-1988-03-04-fairport-coast-guard
+  - rpt-1988-03-04-perry-woman-triangle
+  - rpt-1988-03-04-perry-photographer
+site:
+  name: Cleveland Hopkins airport, about 43 km (27 mi) south-west of Eastlake
+  lat: 41.41
+  lon: -81.85
+time_window:
+  start: 1988-03-04T17:00-05:00
+  end: 1988-03-04T23:00-05:00
+  timezone: EST (UTC-5)
+fact: 'Hourly observations for the evening of 4 March: at 17:00, -1.7 C with broken or scattered low cloud and a
+  ceiling of 579 m; at 18:00, -2.8 C with few clouds; from 19:00 to 23:00 clear, about -3.3 to -3.9 C (-6.1 C at
+  23:00), visibility 16 km and a light northerly wind of 2 to 3 m/s.'
+values:
+  temperature_c: -6.1 to -1.7
+  wind_m_s: 2-3
+  visibility_km: 16
+method: Read from the hourly record; UTC times converted to EST.
+inputs:
+  - NOAA NCEI global-hourly, station 72524014820, 1988-03-04T22:00 to 1988-03-06T06:00 UTC
+data_source:
+  - name: NOAA NCEI Global Hourly
+    url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=72524014820&startDate=1988-03-04T22:00:00&endDate=1988-03-06T06:00:00&format=csv
+    license: public data
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  note: Transcribed by hand.
+limitations: An airfield west of Cleveland, not the Eastlake shore; lake-shore cloud and ice conditions may differ.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
