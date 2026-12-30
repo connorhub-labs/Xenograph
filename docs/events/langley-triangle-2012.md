@@ -12,7 +12,7 @@ Dylan Borland, a former Air Force geospatial intelligence specialist, testified 
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 7 | 5 verified, 1 located, 1 verified_ocr |
 | People | 2 | 2 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 3 | 3 different authors |
+| Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
@@ -29,7 +29,6 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 - `rpt-2012-summer-langley-afb-triangle`: the account.
 - `ana-borland-2025-langley-triangle-own-view`: the witness's own reading.
 - `ana-mcconnell-2026-black-triangles-probably-us`: a different reading, about black triangles generally.
-- `ana-xenograph-2026-langley-triangle-record-check`: what the record rests on.
 
 ## Conflicts
 

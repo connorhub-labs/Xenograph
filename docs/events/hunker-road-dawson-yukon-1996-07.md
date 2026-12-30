@@ -12,11 +12,11 @@ About the last weekend of July 1996, two sisters driving home to their gold clai
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 4 | 2 verified_ocr, 2 verified |
 | People | 1 | 0 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 3 | 3 open |
-| Open questions | 7 |  |
+| Open questions | 6 |  |
 | Timeline entries | 12 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -54,9 +54,8 @@ The two sisters are recorded together as `group:hunker-road-1996-sisters`. The p
 | Analysis | Author, year | Reading | Responds to |
 |---|---|---|---|
 | `ana-jasek-2002-hunker-road-size-terrain` | Martin Jasek, 2002 | There is room behind Haystack Mountain to hide the object; it was at least 0.6 km long | |
-| `ana-xenograph-2026-hunker-road-sky-positions` | Xenograph compiler, 2026 | A question to test: a nearly full Moon stood low in roughly the direction of the sight lines. The described form and size, and the lack of any separate mention of the Moon, count against a simple match | partly agrees with Jasek |
 
-The second is a desk comparison made for this record from computed positions, with bearings and heights read by eye from small figures. It does not identify the object. Neither analysis is ranked.
+No other published assessment was found.
 
 ## 6. Context
 
@@ -75,7 +74,6 @@ The second is a desk comparison made for this record from computed positions, wi
 | `oq-hunker-night` | Which night was it, and did anyone else report anything? |
 | `oq-hunker-watch` | When did the watch stop, and is the recalled 11:55 p.m. right? |
 | `oq-hunker-motion` | Did the object move? |
-| `oq-hunker-moon` | Has anyone compared the direction with the Moon's position? |
 | `oq-hunker-notes` | Do the next-day drawings or the cook interview notes survive? |
 | `oq-hunker-official` | Was anything told to officials, or printed in 1996? |
 | `oq-hunker-quarterly` | Was there an earlier printing in a UFO*BC Quarterly? |

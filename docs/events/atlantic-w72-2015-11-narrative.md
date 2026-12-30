@@ -24,7 +24,7 @@ Each file is an FAA operations record from HQ DEN (the agency as printed) with a
 
 ## 5. Analyses
 
-The only interpretation in the files is the FAA's own "re-occurring issue" wording, with no identification (`ana-faa-skywatch-2015-2016-recurring-issue`). A comparison in this archive notes the shared area and relaying facility with the 2013-2014 reports and that no file connects them (`ana-xenograph-2026-w72-2015-2016-vs-2013-2014`, responding to `ana-xenograph-2026-hazard-report-correspondence`).
+The only interpretation in the files is the FAA's own "re-occurring issue" wording, with no identification (`ana-faa-skywatch-2015-2016-recurring-issue`).
 
 ## What changed between first report and retelling
 
@@ -41,8 +41,7 @@ First public appearance of all four files: 11 December 2026. No earlier retellin
 2. The 25 November 2015 event cited only by D002.
 3. Redacted plane types, units and the cut-off D002 longitude.
 4. Whether the radar returns and helmet-camera footage were reviewed, and any follow-up.
-5. Any link to the 2013-2014 reports.
-6. Files D005-D012 were not read.
+5. Files D005-D012 were not read.
 
 ## Source mix and thinness
 

@@ -31,7 +31,6 @@ members:
     - rpt-2016-02-03-faa-w72-multiple-fast-objects
   analyses:
     - ana-faa-skywatch-2015-2016-recurring-issue
-    - ana-xenograph-2026-w72-2015-2016-vs-2013-2014
   documents: &id002
     - doc-pursue-faa-uap-d001
     - doc-pursue-faa-uap-d002
@@ -124,7 +123,7 @@ conflicts:
     record: rpt-2015-11-23-faa-w72-six-black-objects
     field: observed.start
     description: D001 is stamped 24 Nov 2015 02:52 but its text and D003/D004 give the sighting day as 23 Nov 2015; the time
-      base of the stamp is not stated (possibly UTC).
+      base of the stamp is not stated.
     candidates:
       - value: '2015-11-23'
         refs:
@@ -137,7 +136,7 @@ conflicts:
           - doc-pursue-faa-uap-d001
         note: Header stamp of D001.
     status: open
-    next_step: 'Lean: none. Next: an FAA SkyWatch format guide or the original facility log to fix the stamp time base.'
+    next_step: 'Next: an FAA SkyWatch format guide or the original facility log to fix the stamp time base.'
   - id: cf-w72-d002-speed
     record: rpt-2016-01-12-faa-w72-fl230-object-and-silver-pair
     field: features.motion
@@ -152,7 +151,7 @@ conflicts:
           - col-pursue
         note: Catalog summary of D002 in the PURSUE release listing.
     status: open
-    next_step: 'Lean: none. Next: recheck the printed figure on the page image; the catalog may have corrected a typo.'
+    next_step: 'Next: recheck the printed figure on the page image.'
   - id: cf-w72-prior-event-date
     record: rpt-2016-01-12-faa-w72-fl230-object-and-silver-pair
     field: observed.start
@@ -169,7 +168,7 @@ conflicts:
           - doc-pursue-faa-uap-d004
         note: Later files list 11/23/2015 and later dates only.
     status: open
-    next_step: 'Lean: none. Next: facility logs for 23-25 November 2015.'
+    next_step: 'Next: facility logs for 23-25 November 2015.'
 open_questions:
   - id: oq-w72-stamp-time-base
     question: Are the header stamps Zulu or local time (D001 stamp is the day after its sighting date)?
@@ -193,12 +192,6 @@ open_questions:
       - rpt-2015-11-23-faa-w72-six-black-objects
       - rpt-2016-01-21-faa-w72-mach-1-1-then-8-10-objects
     next_sources: *id002
-  - id: oq-w72-link-2013-2014
-    question: Do these reports relate to the 2013-2014 W-72 reports (same area and facility)? No file links them.
-    records:
-      - rpt-2015-11-23-faa-w72-six-black-objects
-    next_sources:
-      - evt-virginia-beach-2014
   - id: oq-w72-other-faa-files
     question: Do the other FAA SkyWatch files in the same release (D005-D012, not read here) bear on these four?
     records: []
