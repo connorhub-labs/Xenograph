@@ -1,0 +1,35 @@
+id: ctx-astro-1973-01-02-santa-ana-sun-moon
+record_type: context
+layer: astronomy
+about:
+  - evt-santa-ana-california-1973-01-02
+site:
+  name: Santa Ana, California (approximate)
+  lat: 33.75
+  lon: -117.87
+time_window:
+  start: 1973-01-02T18:00-08:00
+  end: 1973-01-02T19:00-08:00
+  timezone: PST (UTC-8)
+fact: At Santa Ana on 2 January 1973 the Sun set at 4:55 p.m. PST and civil twilight ended at 5:22 p.m. The Moon,
+  3 per cent lit, had set at 3:21 p.m.
+values:
+  sunset: '16:55'
+  civil_twilight_end: '17:22'
+  moonset: '15:21'
+  moon_illuminated_pct: 3
+method: U.S. Naval Observatory one-day sun and moon data for the site.
+inputs:
+  - Date 1973-01-02, coordinates 33.75, -117.87, UTC-8
+data_source:
+  - name: U.S. Naval Observatory, Sun and Moon Data for One Day
+    url: https://aa.usno.navy.mil/api/rstt/oneday?date=1973-01-02&coords=33.75,-117.87&tz=-8
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  note: Queried from the USNO service.
+limitations: Witness positions within the city are not known.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
