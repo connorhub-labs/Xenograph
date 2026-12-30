@@ -35,7 +35,7 @@ Waller later enclosed a meteorological summary for Western Junction (PDF p. 27).
 
 ## 3. The same evening
 
-Browning's statement says he telephoned the control tower at Western Junction (`doc-naa-a703-580-1-1-pt2`). The Examiner also says he told Launceston Airport at once (`doc-examiner-1960-10-10-flying-saucer-seen-at-cressy`). In 1967 he told McDonald that the airport knew of no aircraft in the area and that he had also telephoned The Age, which did not follow it up (`doc-basterfield-clarke-2016-mcdonald-australia-audio-summaries`, pp. 86-87).
+Browning's statement says he telephoned the control tower at Western Junction (`doc-naa-a703-580-1-1-pt2`). The Examiner also says he told Launceston Airport at once (`doc-examiner-1960-10-10-flying-saucer-seen-at-cressy`). In 1967 he told McDonald that the airport knew of no plane in the area and that he had also telephoned The Age, which did not follow it up (`doc-basterfield-clarke-2016-mcdonald-australia-audio-summaries`, pp. 86-87).
 
 The Examiner reported an explosion heard in the district about two hours after the sighting. The 1967 recording summary has Browning hearing two, between eight and nine o'clock. An APRO item of November 1960 quotes a resident who said he heard very loud explosions at about the time of the sighting itself (`doc-apro-1960-11-unsigned-australian-uao-sightings-continue`).
 
@@ -49,7 +49,7 @@ The press account differs from the statement in several ways:
 - The speed is lower. The Flying Saucer Review reprint of the front page reads under 50 mph (`doc-fsr-1961-03-unsigned-flying-saucers-over-tasmania`); the figure on the file's cutting is unclear (`cf-cressy60-speed`).
 - The small objects are discs about 30 ft across with domed tops and flat undersides.
 - The return into the storm is faster (`cf-cressy60-return-speed`).
-- Civil Aviation had reported to its headquarters, and no aircraft was in the vicinity.
+- Civil Aviation had reported to its headquarters, and no plane was in the vicinity.
 
 The statement also disputes a claim in the story that Browning knew of other witnesses, and says the drawn objects should have been below the skyline.
 
@@ -115,7 +115,7 @@ He also cited a letter from Waller describing the couple as mature, stable and m
 
 Three later accounts add or change detail.
 
-McDonald's paper (`doc-mcdonald-1968-03-12-casi-ufos-international-problem`) has the large object emerging nearly due east, taken at first for an aircraft, moving north for about a minute and hovering at 400 to 500 ft. About half a dozen discs arrive much faster, perhaps near jet speed. The large object is dull grey and the discs "shiny metallic" (`cf-cressy60-disc-colour`). The discs are some tens of feet across and the large object perhaps ten times longer. Paul Norman quoted this account at length in 1979 (`doc-fsr-1979-03-norman-over-australia`, pp. 11-13).
+McDonald's paper (`doc-mcdonald-1968-03-12-casi-ufos-international-problem`) has the large object emerging nearly due east, taken at first for a plane, moving north for about a minute and hovering at 400 to 500 ft. About half a dozen discs arrive much faster, perhaps near jet speed. The large object is dull grey and the discs "shiny metallic" (`cf-cressy60-disc-colour`). The discs are some tens of feet across and the large object perhaps ten times longer. Paul Norman quoted this account at length in 1979 (`doc-fsr-1979-03-norman-over-australia`, pp. 11-13).
 
 The summary of McDonald's 1967 recording (`doc-basterfield-clarke-2016-mcdonald-australia-audio-summaries`) has the heavy rain clearing about 15 minutes before sunset, the Sun over the Western Tiers, rain still to the east, south and north, the object coming out about a mile and a half, and one disc dipping as it went back.
 
