@@ -1,0 +1,41 @@
+id: ctx-sat-1984-07-27-cosmos-1569-reentry
+record_type: context
+layer: satellites
+about:
+  - evt-clarion-county-pennsylvania-1984-07-27
+  - rpt-1984-07-27-clarion-county
+site:
+  name: Central and eastern United States
+  note: Re-entry observations listed from several states; no track over Clarion County is computed here.
+time_window:
+  start: 1984-07-28T02:30Z
+  end: 1984-07-28T03:45Z
+  timezone: UTC
+fact: The rocket body of Cosmos 1569 (1984-055B, catalogue number 15028), launched 6 June 1984, decayed on 28 July
+  1984 UTC. A NORAD spokesman quoted by the Associated Press put its re-entry at about 11 p.m. EDT on 27 July; a
+  compiled re-entry list gives 03:00 UTC on 28 July.
+values:
+  reentry_utc_approx: 03:00
+  decay_date: '1984-07-28'
+  inclination_deg: 62.81
+  catalogue_number: 15028
+method: Taken from a satellite catalogue row, a press item and a compiled list. 11 p.m. EDT converted to 03:00 UTC
+  on the following day.
+inputs:
+  - doc-ap-1984-07-28-soviet-rocket-source-of-lights
+  - doc-molczan-2025-09-07-visually-observed-reentries-cosmos-1569
+  - doc-celestrak-satcat-15028
+data_source:
+  - name: CelesTrak SATCAT 15028
+    url: https://celestrak.org/satcat/records.php?CATNR=15028&FORMAT=JSON
+    retrieved: '2026-12-30'
+    ref: doc-celestrak-satcat-15028
+limitations: States when the rocket body came down; it does not say what any witness saw.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+  note: Transcribed by hand.
