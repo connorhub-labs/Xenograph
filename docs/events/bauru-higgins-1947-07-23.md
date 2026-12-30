@@ -10,14 +10,14 @@ A surveyor, José Carlos Higgins (`person:jose-higgins`), is said in Brazilian a
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 15 | 8 secondary_only, 4 known_unlocated, 2 verified_ocr, 1 located |
+| Documents | 16 | 8 secondary_only, 4 known_unlocated, 3 verified_ocr, 1 located |
 | People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 3 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

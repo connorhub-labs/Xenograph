@@ -12,12 +12,12 @@ Reports say what was reported. The Air Force reading (`ana-bluebook-1965-08-cher
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 1 Project Blue Book, 0 from other documents |
-| Documents | 12 | 6 located, 3 secondary_only, 2 verified_ocr, 1 verified |
+| Documents | 13 | 6 located, 3 secondary_only, 3 verified_ocr, 1 verified |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 8 | 8 open |
+| Conflicts | 9 | 9 open |
 | Open questions | 9 |  |
 | Timeline entries | 14 |  |
 

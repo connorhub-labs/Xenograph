@@ -56,9 +56,12 @@ members:
     - doc-oni-1958-03-11-ir-39-58-trindade
     - doc-up-1958-02-25-trindade-navy-vouched
     - doc-apro-1960-03-bulletin-trindade
+    - doc-apro-1960-05-fontes-uao-sightings-trindade-part-3
+    - doc-apro-1960-05-unsigned-igy-photo-analysis
     - doc-fontes-1960-uao-sightings-trindade
     - doc-brazil-navy-1958-03-03-trindade-report
     - doc-apro-1965-01-bulletin-new-evidence-trindade
+    - doc-apro-1983-03-lorenzen-what-is-a-skeptic
     - doc-camara-1958-02-27-ric-2957-magalhaes
     - doc-diariodesaopaulo-1958-02-22-nao-foi-balao
     - doc-folhadatarde-1958-02-25-tripulantes
@@ -278,6 +281,33 @@ timeline:
     sources:
       - ref: doc-apro-1960-03-bulletin-trindade
         strength: verified_primary
+  - when: May 1960
+    start: 1960-05
+    what: 'The APRO Bulletin (vol. 8 no. 3, pp. 4 and 6-8) prints Part III of Olavo Fontes''s inquiry. As Fontes gives it, it
+      sets out the Navy Ministry release of 22 February 1958 and statements by the Navy minister and others, the written
+      declaration of the commander of the island post (as printed in O Cruzeiro, 3 May 1958), and a photo laboratory report
+      that found the negatives normal and no photographic trick involved. Fontes also writes that Navy radar technicians,
+      at his request, confirmed a report of a target at supersonic speed the day before the photographs, and he relays
+      a report of a hovering object of about 40 minutes seen at a beach house in Espirito Santo on the same day. The
+      conclusions about purpose in the last section are Fontes''s own.'
+    records:
+      - rpt-1958-01-16-trindade-saldanha-object
+    sources:
+      - ref: doc-apro-1960-05-fontes-uao-sightings-trindade-part-3
+        strength: verified_ocr_or_transcription
+  - when: May 1960
+    start: 1960-05
+    what: 'The APRO Bulletin (vol. 8 no. 3, pp. 1 and 4) prints an unsigned analysis of the four photographs made for APRO by
+      its photo analyst from 8x10 enlargements; APRO could not obtain the negatives. The article lists six conclusions, among
+      them an overcast day, the density and contrast of a solid object at a distance, and a likely size of 120 x 24 ft taken
+      from the Brazilian studies. The shutter speed appears as 1/125 second in the camera data and as 1/25 second in the
+      fourth conclusion (see cf-trindade58-shutter). An editor''s note says APRO regards its case for the extraterrestrial
+      nature of the object as complete.'
+    records:
+      - rpt-1958-01-16-trindade-saldanha-object
+    sources:
+      - ref: doc-apro-1960-05-unsigned-igy-photo-analysis
+        strength: verified_ocr_or_transcription
   - when: 1 Aug 1960
     start: '1960-08-01'
     what: Air Force intelligence sends the attache report to its information office.
@@ -317,6 +347,17 @@ timeline:
     sources:
       - ref: doc-hssa-1968-07-29-symposium
         strength: verified_primary
+  - when: Mar 1983 (APRO Bulletin)
+    start: 1983-03
+    what: 'The APRO editor, Coral Lorenzen (APRO Bulletin, Mar 1983, p. 3), answering James Oberg''s 1982 book, says the photographer was a professional marine
+      photographer who had come to photograph Navy exercises and who admitted, when asked, that he had made trick photographs, not a professional trick
+      photographer. She also sets Donald Menzel''s quotation of a Brazilian Navy statement beside what she gives as the original wording,
+      and argues that Menzel changed three phrases, citing the file of APRO''s representative Olavo Fontes. The judgments are hers.'
+    records:
+      - rpt-1958-01-16-trindade-saldanha-object
+    sources:
+      - ref: doc-apro-1983-03-lorenzen-what-is-a-skeptic
+        strength: verified_ocr_or_transcription
   - when: '2003'
     start: '2003'
     what: Vieira Filho is interviewed (published 2008).
@@ -364,12 +405,28 @@ conflicts:
       - value: 12:20 (Viegas)
         refs:
           - doc-apro-1960-03-bulletin-trindade
+      - value: 12:20 p.m. (camera data as printed in the APRO Bulletin, May 1960, p. 1)
+        refs:
+          - doc-apro-1960-05-unsigned-igy-photo-analysis
       - value: 1200 (Blue Book card)
         refs:
           - doc-bluebook-1958-01-16-trindade-record-card
       - value: About 11 a.m. (Barauna, 1967)
         refs:
           - doc-barauna-1967-01-30-letter-keviczy
+  - id: cf-trindade58-shutter
+    record: rpt-1958-01-16-trindade-saldanha-object
+    field: details
+    description: Shutter speed of the photographs, as printed in one APRO Bulletin article.
+    status: open
+    candidates:
+      - value: 1/125 second (camera data line, p. 1)
+        refs:
+          - doc-apro-1960-05-unsigned-igy-photo-analysis
+      - value: 1/25 second (fourth conclusion, p. 4)
+        refs:
+          - doc-apro-1960-05-unsigned-igy-photo-analysis
+    next_step: The page images of the May 1960 issue and the earlier Bulletin printing of the camera data.
   - id: cf-trindade58-witnesses
     record: rpt-1958-01-16-trindade-saldanha-object
     field: witnesses.count
@@ -469,6 +526,12 @@ conflicts:
       - value: Earlier montage cannot be excluded (intelligence report, 3 March)
         refs:
           - doc-brazil-navy-1958-03-03-trindade-report
+      - value: 'Menzel''s quotation (World of Flying Saucers, p. 210, as the APRO editor gives it): the Ministry could not pronounce on
+          the reality of the object, the photographs not being sufficient proof; the original statement, as she gives it: the Ministry
+          cannot make any statement about the object seen over the island, the photographs not being evidence enough (APRO Bulletin,
+          Mar 1983, p. 3)'
+        refs:
+          - doc-apro-1983-03-lorenzen-what-is-a-skeptic
     related_analyses:
       - ana-brazil-navy-1958-03-03-indications
   - id: cf-trindade58-how-made

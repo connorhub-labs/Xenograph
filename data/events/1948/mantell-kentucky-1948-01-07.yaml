@@ -79,6 +79,9 @@ members:
     - rpt-1948-01-08-godman-west
   documents:
     - doc-fsr-1955-11-leslie-captain-mantell-no-further-doubts
+    - doc-apro-1954-09-unsigned-the-mantell-case
+    - doc-apro-1977-06-unsigned-new-information-on-mantell-case
+    - doc-apro-1977-07-unsigned-new-information-on-mantell-case-conclusion
     - doc-fsr-1984-06-crain-mantell-oberg-and-balloons
     - doc-bb-1948-01-07-godman-incident-33
     - doc-amc-1948-01-07-report-of-unusual-incident
@@ -606,6 +609,17 @@ timeline:
     sources:
       - ref: doc-limanews-1952-08-21-saucer-pursuit-report
         strength: verified_primary
+  - when: Sep 1954
+    start: 1954-09
+    what: 'The APRO Bulletin (vol. 3 no. 2, p. 8) prints a member''s report to the organization on the case. As the article
+      gives it, the object was first seen at 2 p.m. moving slowly, had stopped by 2.30 p.m. when officers at Godman were
+      told, did not move for two hours, and was shaped like an inverted cone with a red tip; Mantell''s plane pulled up
+      in a sharp arc before it crashed. The editors add their own analysis: that Mantell chased an object and was probably
+      overcome by lack of oxygen, and that the position of Venus and the absence of balloons in the area rule out both. The
+      article does not print the date of the crash.'
+    sources:
+      - ref: doc-apro-1954-09-unsigned-the-mantell-case
+        strength: verified_ocr_or_transcription
   - when: Nov-Dec 1955
     start: 1955-11
     what: 'Desmond Leslie (Flying Saucer Review vol. 1 no. 5, pp. 7 and 30) reports a talk, at the end of September 1955 on
@@ -635,6 +649,31 @@ timeline:
     sources:
       - ref: doc-bb-1948-01-07-godman-incident-33
         strength: verified_primary
+  - when: Jun 1977 (APRO Bulletin)
+    start: 1977-06
+    what: 'The APRO Bulletin (Jun 1977, p. 8) prints the first part of a transcript of an APRO field investigator''s interview, on 12 April
+      1977 in Columbus, Ohio, with a man who says he was an air traffic controller at Lockbourne in January 1948. He says that on the night of the
+      day Mantell was killed, with an overcast at 1,200 feet, a large round red object came down through the cloud nearly overhead and
+      hovered, circling within about a hundred feet, for about five minutes while the tower and he tried to raise aircraft by radio. The
+      speaker is not named here; the transcript continues in the next issue.'
+    records:
+      - rpt-1948-01-07-lockbourne-aab
+    sources:
+      - ref: doc-apro-1977-06-unsigned-new-information-on-mantell-case
+        strength: verified_ocr_or_transcription
+  - when: Jul 1977 (APRO Bulletin)
+    start: 1977-07
+    what: 'The APRO Bulletin (Jul 1977, pp. 5-8) prints the conclusion of the interview. The former controller says the round red-orange
+      object was in view a little better than 20 minutes from about 7:10 p.m., circled the whole base in a loop he puts at more than
+      6 miles at a speed of at least 1,000 mph, came down to the grass at the field edge for 10 or 15 seconds, left no marks he found,
+      and rose into the overcast just before a plane from Wright Field arrived. He says three civilians were flown to Wright Field three times
+      and questioned by officers who, he says, were from Blue Book. Asked the date, he says it was something like the 27th of
+      February 1948. The investigator adds bracketed comments; the speaker is not named.'
+    records:
+      - rpt-1948-01-07-lockbourne-aab
+    sources:
+      - ref: doc-apro-1977-07-unsigned-new-information-on-mantell-case-conclusion
+        strength: verified_ocr_or_transcription
   - when: Jun 1984
     start: 1984-06
     what: 'Flying Saucer Review (vol. 29 no. 5, pp. 27-28) prints an excerpt from T. Scott Crain Jr. (Search, Summer 1983)
@@ -1026,6 +1065,32 @@ conflicts:
         refs:
           - doc-bb-1948-01-07-godman-incident-33
     next_step: 'the original theodolite sheet.'
+  - id: cf-mantell-lockbourne-description
+    record: rpt-1948-01-07-lockbourne-aab
+    field: features
+    description: What was seen at Lockbourne that evening.
+    status: open
+    candidates:
+      - value: A light to the SW and WSW, flashing and dipping, gone by 1955 EST (Blue Book file extract)
+        refs:
+          - doc-bb-1948-01-07-wilmington-incident-48
+      - value: A large round red object that came down through an overcast at 1,200 feet nearly overhead and hovered, circling within about
+          a hundred feet, for about five minutes (a former controller's interview of 12 April 1977, APRO Bulletin, Jun 1977, p. 8)
+        refs:
+          - doc-apro-1977-06-unsigned-new-information-on-mantell-case
+    next_step: 'the Wright Field interview reports the speaker describes.'
+  - id: cf-mantell-lockbourne-date
+    record: rpt-1948-01-07-lockbourne-aab
+    field: observed.start
+    description: The day of the Lockbourne sighting the former controller links to the day Mantell was killed.
+    status: open
+    candidates:
+      - value: 7 January 1948, the day of the Mantell crash (the event's date)
+        refs:
+          - doc-bb-1948-01-07-wilmington-incident-48
+      - value: Something like the 27th of February 1948, which he says was the day of Mantell's accident (APRO Bulletin, Jul 1977, p. 6)
+        refs:
+          - doc-apro-1977-07-unsigned-new-information-on-mantell-case-conclusion
   - id: cf-mantell-clinton-start
     record: rpt-1948-01-07-clinton-county-aab
     field: observed.start
