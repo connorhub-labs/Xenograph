@@ -65,7 +65,9 @@ members:
     - doc-apro-1953-11-unsigned-port-moresby-drury
     - doc-apro-1954-01-unsigned-australian-enigma
     - doc-apro-1954-03-unsigned-australian-films-refused
+    - doc-apro-1954-07-unsigned-port-moresby-films-jarrold
     - doc-apro-1961-07-cruttwell-new-guinea-sightings
+    - doc-fsr-1969-05-seers-lasich-north-queensland-saga
     - doc-apro-1982-11-chalker-australian-af-ufo-report-files-conclusion
     - doc-mufon-1982-09-chalker-ufos-and-the-raaf-the-inside-story-part-1
     - doc-chalker-2014-ozfiles-drury-film-story
@@ -79,7 +81,7 @@ members:
     - doc-naa-a705-114-1-197
     - doc-naa-a703-580-1-1-pt5
   people:
-    - person:t-c-drury
+    - person:t-p-drury
     - witness:port-moresby-1953-drury-spouse
     - person:j-s-arthur
     - person:john-l-sullivan-usaf
@@ -218,6 +220,14 @@ timeline:
         strength: secondary_only
       - ref: doc-chalker-2014-ozfiles-drury-film-story
         strength: secondary_only
+  - when: 20 Jul 1954
+    start: '1954-07-20'
+    what: The APRO Bulletin reports that the films have been released to Jarrold by the navy department.
+    records:
+      - rpt-1953-08-23-port-moresby-drury-film
+    sources:
+      - ref: doc-apro-1954-07-unsigned-port-moresby-films-jarrold
+        strength: verified_primary
   - when: Feb 1955
     start: 1955-02
     what: Jarrold publishes an account with two right-angle turns.
@@ -262,6 +272,15 @@ timeline:
         strength: secondary_only
       - ref: doc-basterfield-dean-2017-drury-film-cold-case
         strength: secondary_only
+  - when: May 1969
+    start: 1969-05
+    what: Seers and Lasich repeat a list saying the five best of nine photographs were lost after a loan to the
+      US Air Force.
+    records:
+      - rpt-1953-08-23-port-moresby-drury-film
+    sources:
+      - ref: doc-fsr-1969-05-seers-lasich-north-queensland-saga
+        strength: verified_ocr_or_transcription
   - when: 15 Jan 1973
     start: '1973-01-15'
     what: ASIO writes to Air Force intelligence about where the film went.
@@ -411,6 +430,9 @@ conflicts:
           - doc-apro-1961-07-cruttwell-new-guinea-sightings
         value: a silver bullet shape about one inch at arm's length
       - refs:
+          - doc-chalker-2014-ozfiles-drury-film-story
+        value: a long silver cylindrical pointed shape (Drury, 1982)
+      - refs:
           - doc-basterfield-dean-2017-drury-film-cold-case
         value: a disc-like object (from prints)
     related_analyses:
@@ -491,23 +513,47 @@ conflicts:
       - refs:
           - doc-apro-1982-11-chalker-australian-af-ufo-report-files-conclusion
         value: the departmental file and film copies destroyed (Air Secretary, 1966)
+      - refs:
+          - doc-apro-1954-07-unsigned-port-moresby-films-jarrold
+        value: the films released to Jarrold by the navy department (July 1954)
+      - refs:
+          - doc-fsr-1969-05-seers-lasich-north-queensland-saga
+        value: the five best of nine photographs lost after a loan to the US Air Force (1969)
     related_analyses:
       - ana-basterfield-dean-2017-port-moresby-meteor
     next_step: read the Australian archive files and look for the original film.
-  - id: cf-port-moresby-1953-prints
+  - id: cf-port-moresby-1953-handover
     record: rpt-1953-08-23-port-moresby-drury-film
     field: sensors
-    description: What the 1973 envelope marked for the Drury film held.
+    description: How and when the film left Drury.
     status: open
     candidates:
       - refs:
-          - doc-apro-1982-11-chalker-australian-af-ufo-report-files-conclusion
-        value: five negatives of single frames (1982 article)
+          - doc-chalker-2014-ozfiles-drury-film-story
+        value: handed to the security service the morning after the sighting (Drury, 1982)
       - refs:
           - doc-basterfield-dean-2017-drury-film-cold-case
-        value: an envelope marked for prints and negatives with no prints in it
+        value: sent undeveloped to Melbourne by the Regional Director on 5 September 1953 (memo quoted)
     related_analyses: []
-    next_step: inspect RAAF file 574/3/88.
+    next_step: read the Civil Aviation file in the National Archives of Australia.
+  - id: cf-port-moresby-1953-initials
+    record: rpt-1953-08-23-port-moresby-drury-film
+    field: witnesses
+    description: Drury's initials in print.
+    status: open
+    candidates:
+      - refs:
+          - doc-apro-1953-11-unsigned-port-moresby-drury
+        value: T. C. Drury
+      - refs:
+          - doc-apro-1954-01-unsigned-australian-enigma
+        value: C. T. Drury
+      - refs:
+          - doc-apro-1961-07-cruttwell-new-guinea-sightings
+          - doc-basterfield-dean-2017-drury-film-cold-case
+        value: T. P. Drury (Cruttwell; Basterfield and Dean, who call this the correct form)
+    related_analyses: []
+    next_step: check civil aviation staff lists for 1953.
 open_questions:
   - id: oq-port-moresby-1953-film
     question: Where is the original film, and was any part of it cut?
@@ -560,6 +606,7 @@ claims_ledger:
     refs:
       - doc-apro-1961-07-cruttwell-new-guinea-sightings
       - doc-basterfield-dean-2017-drury-film-cold-case
+      - doc-fsr-1969-05-seers-lasich-north-queensland-saga
     status_as_written: Stated by Drury; the 1966 RAAF search did not recover frames; Basterfield and Dean doubt
       it.
   - claim: The object made two right-angle turns.
