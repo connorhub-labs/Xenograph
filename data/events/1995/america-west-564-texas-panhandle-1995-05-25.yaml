@@ -3,6 +3,7 @@ record_type: event
 event_kind: encounter
 title: America West flight 564, Texas panhandle, 25 May 1995
 category: uap
+write_up: docs/events/america-west-564-texas-panhandle-1995-05-25.md
 period:
   start: '1995-05-25'
   end: '1995-05-25'
@@ -90,7 +91,8 @@ timeline:
         strength: verified_ocr_or_transcription
   - when: May 25, evening
     start: '1995-05-25'
-    what: A military plane, Hawk 85, is asked to look and replies that something is a little lower off its left wing.
+    what: A military plane, Hawk 85, is asked to look. The digest gives its reply, that something was a little lower
+      off the left wing; the NICAP transcript prints the request but no such reply.
     records:
       - rpt-1995-05-25-america-west-564-hawk85
     sources:
@@ -218,6 +220,20 @@ timeline:
       - ref: doc-cenap-2003-12-report-287-flight-564
         strength: verified_ocr_or_transcription
 conflicts:
+  - id: cf-aw564-first-witness
+    record: rpt-1995-05-25-america-west-564-crew
+    field: witnesses
+    description: The sources differ on which crew members saw the lights first.
+    status: open
+    candidates:
+      - value: the lead flight attendant saw them first, then the first officer
+        refs:
+          - doc-mufon-1996-04-hall-america-west-airline-case
+          - doc-lawhon-america-west-564-article
+      - value: initial sighting by the captain and first officer
+        refs:
+          - doc-good-1998-alien-base-america-west
+    next_step: 'Next: read the final report for the order of the observations.'
   - id: cf-aw564-time
     record: rpt-1995-05-25-america-west-564-crew
     field: observed.start
@@ -341,7 +357,7 @@ conflicts:
       - value: NORAD might not have tracked the object
         refs:
           - doc-fufor-1996-q1-quarterly-america-west-note
-      - value: a large object without transponder at 28,000 ft confirmed (Roe)
+      - value: a large object without transponder at 28,000 ft, on both Albuquerque and NORAD radar (Roe)
         refs:
           - doc-narcap-2002-05-29-tr8-roe
     related_analyses:
@@ -459,7 +475,8 @@ narrative_drift:
       - doc-lawhon-america-west-564-article
   - topic: Light sequence
     earliest: 'On the radio: a strobe going counter-clockwise.'
-    later: 'Digest and later accounts: lights going on and off from left to right.'
+    later: 'A later radio line has it start from the left and go right, "counter-clockwise"; the digest and later
+      accounts give left to right only.'
     refs:
       - doc-nicap-america-west-564-atc-transcript
       - doc-mufon-1996-04-hall-america-west-airline-case
