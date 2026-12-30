@@ -1,0 +1,31 @@
+id: ctx-astro-1968-01-12-carlisle-sun
+record_type: context
+layer: astronomy
+about:
+  - evt-mechanicsburg-carlisle-pennsylvania-1968
+  - rpt-1968-01-12-mechanicsburg-trindle-road-pacing
+  - rpt-1968-01-13-mechanicsburg-nursing-home-employees
+site:
+  name: Carlisle, Pennsylvania
+  lat: 40.2015
+  lon: -77.1889
+time_window:
+  start: 1968-01-12T06:00-05:00
+  end: 1968-01-13T07:30-05:00
+  timezone: EST (UTC-5)
+fact: At Carlisle civil twilight began at about 07:00 EST and the Sun rose at about 07:30 EST on both 12 and 13 January
+  1968.
+values:
+  civil_twilight_begin_est: 07:00
+  sunrise_est: 07:30
+method: Computed by a public sunrise and sunset service for the coordinates given.
+inputs:
+  - https://api.sunrise-sunset.org (lat 40.2015, lng -77.1889, 1968-01-12 and 1968-01-13)
+generated_by:
+  script: null
+  script_status: manual
+  note: Read from the service output.
+limitations: Times rounded; terrain horizon not taken into account.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
