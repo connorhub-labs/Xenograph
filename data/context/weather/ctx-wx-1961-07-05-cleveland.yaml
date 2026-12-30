@@ -1,0 +1,41 @@
+id: ctx-wx-1961-07-05-cleveland
+record_type: context
+layer: weather
+about:
+  - rpt-1961-07-05-hopkins-approach-second-night
+site:
+  name: Cleveland Weather Bureau observations (station position not given in the file)
+time_window:
+  start: 1961-07-05T20:00-05:00
+  end: 1961-07-05T21:00-05:00
+  timezone: EST
+fact: 'Cleveland, 5 July 1961: cloud scattered at 4,000 ft and high scattered, visibility 10 then 8 miles, north
+  wind.'
+rows:
+  - time_est: '20:00'
+    sky: 4,000 ft scattered, high scattered
+    visibility_mi: 10
+    wind: N 8 kt
+  - time_est: '21:00'
+    sky: 4,000 ft scattered, high scattered
+    visibility_mi: 8
+    wind: N 6 kt
+values:
+  pittsburgh_lapse_rate_note: '5 July: normal at all altitudes.'
+method: Transcribed from the typed observations in the Blue Book case file, PDF p. 23.
+inputs:
+  - doc-usaf-1961-07-bluebook-cleveland-akron-case-file
+data_source:
+  - name: Weather observations typed in the Blue Book case file
+    ref: doc-usaf-1961-07-bluebook-cleveland-akron-case-file
+    url: https://archive.org/details/1961-07-8693605-Cleveland-Ohio
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+  note: Typed from the page; no script.
+limitations: Observations at 20:00 and 21:00 EST, more than an hour before the reported time, and not at the plane's
+  position. Wind direction for 21:00 on 4 July is unsure in the typescript.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
