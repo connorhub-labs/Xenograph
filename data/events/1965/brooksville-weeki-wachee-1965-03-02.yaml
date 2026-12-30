@@ -4,12 +4,13 @@ event_kind: encounter
 title: Brooksville and Weeki Wachee, Florida, 2 March 1965
 description: A private witness reported a disc-shaped object on legs and a suited figure in woods between Brooksville and
   Weeki Wachee Springs, with holes, footprints and two sheets of writing left behind. MacDill officers, a Pan American scientist
-  and Project Blue Book examined it; the Air Force and NICAP concluded it was staged, APRO's Bulletin left it open, and later
-  writers differ.
+  and Project Blue Book examined it. The Air Force and NICAP concluded it was staged; APRO's Bulletin said the facts pointed to
+  a staged event with help but did not treat the case as closed. Later writers differ.
 period:
   start: '1965-03-02'
   end: '1965-03-02'
 region: Florida, United States
+write_up: docs/events/brooksville-weeki-wachee-1965.md
 category: uap
 case_types:
   - landing_trace
@@ -272,9 +273,13 @@ conflicts:
       - value: 'E. J. Edwards, 13 May 1965: no deception on any pertinent question'
         refs:
           - doc-apro-1965-03-unsigned-florida-landing-incident
+      - value: 'Dunn: graphs of tests from early March 1965 on showed a consistent intent'
+        refs:
+          - doc-saucer-news-1966-06-dunn-brooksville
     related_analyses:
       - ana-nicap-1965-brooksville-conclusion
       - ana-edwards-1965-brooksville-polygraph
+      - ana-dunn-1966-brooksville
     next_step: Look for NICAP's test records and any Life magazine file.
   - id: cf-bkv65-thickness
     record: rpt-1965-03-02-brooksville-observer
@@ -285,8 +290,10 @@ conflicts:
       - value: 6 ft body, 10 ft with legs
         refs:
           - doc-bb-casefile-1965-brooksville
-      - value: About 6 ft (press, Flying Saucer Review)
+      - value: About 6 ft (radio tape, press, Flying Saucer Review)
         refs:
+          - doc-bb-casefile-1965-brooksville
+          - doc-times-1965-03-brooksville-chastain-bowden
           - doc-upi-1965-03-05-brooksville-man-recounts
           - doc-fsr-1965-05-unsigned-opposition-flap-1965
       - value: About 8 ft
@@ -322,7 +329,8 @@ conflicts:
       - value: Figure 10 to 15 minutes, 20 to 25 minutes in all
         refs:
           - doc-bb-casefile-1965-brooksville
-      - value: 1 to 2 minutes (tape), about 1.5 minutes (press)
+      - value: About 1.5 to 2 minutes of the figure looking, before the first flash (radio tape, press; a file staff note
+          reads this as the watch time)
         refs:
           - doc-bb-casefile-1965-brooksville
           - doc-times-1965-03-brooksville-chastain-bowden
@@ -361,6 +369,7 @@ conflicts:
           - doc-lorenzen-1976-encounters-brooksville
       - value: Three
         refs:
+          - doc-times-1965-03-brooksville-chastain-bowden
           - doc-upi-1965-03-05-brooksville-man-recounts
           - doc-fsr-1965-05-unsigned-opposition-flap-1965
           - doc-saucer-news-1965-06-brooksville
@@ -385,24 +394,27 @@ conflicts:
     description: How the two sheets came to the witness.
     status: open
     candidates:
-      - value: Found after the object left
+      - value: Found after the object left (APRO; the radio tape of 3 March)
         refs:
+          - doc-bb-casefile-1965-brooksville
           - doc-apro-1965-03-unsigned-florida-landing-incident
-      - value: Seen dropped as the figure left
+      - value: Dropped by the figure as it left (press, Flying Saucer Review; the Air Force says "allegedly" or "reportedly")
         refs:
+          - doc-times-1965-03-brooksville-chastain-bowden
           - doc-fsr-1965-05-unsigned-opposition-flap-1965
           - doc-upi-1965-03-05-brooksville-man-recounts
           - doc-bb-casefile-1965-brooksville
   - id: cf-bkv65-rain
     record: rpt-1965-03-02-brooksville-observer
     field: trace
-    description: When rain removed the prints.
+    description: When rain removed the prints. The phone note does not say which day its "day afterwards" counts from, so
+      the three may describe one rain.
     status: open
     candidates:
       - value: Night of 3 March
         refs:
           - doc-apro-1965-03-unsigned-florida-landing-incident
-      - value: The next day (MacDill phone note)
+      - value: The day afterwards (MacDill phone note)
         refs:
           - doc-bb-casefile-1965-brooksville
       - value: Hard rain about dark
@@ -420,6 +432,30 @@ conflicts:
       - value: APRO disputes this from what it was told by telephone
         refs:
           - doc-apro-1965-03-unsigned-florida-landing-incident
+  - id: cf-bkv65-sheriff-visit
+    record: rpt-1965-03-02-brooksville-observer
+    field: investigation
+    description: Whether the county sheriff had been to the scene.
+    status: open
+    candidates:
+      - value: The sheriff was seen driving from the scene of the sighting toward the Brooksville office (press)
+        refs:
+          - doc-times-1965-03-brooksville-chastain-bowden
+      - value: A deputy said on 16 March that the sheriff did not go out to the sighting (file note)
+        refs:
+          - doc-bb-casefile-1965-brooksville
+  - id: cf-bkv65-release-date
+    record: rpt-1965-03-02-brooksville-observer
+    field: investigation
+    description: The day the Air Force announced its conclusion.
+    status: open
+    candidates:
+      - value: 1 April 1965
+        refs:
+          - doc-apro-1965-03-unsigned-florida-landing-incident
+      - value: A 6 April paper prints the statement as issued that day
+        refs:
+          - doc-greenville-advocate-1965-04-06-brooksville
 open_questions:
   - id: oq-bkv65-second-sheet
     question: What does the second sheet say? The Air Force did not pursue it and no result from the NICAP member working
@@ -526,7 +562,7 @@ narrative_drift:
       - doc-cox-2021-risky-business-of-looking-back
   - topic: Figure's actions
     earliest: Figure returns to the object after flashes (file, APRO 1965)
-    later: Figure returns the witness's glasses and helps them up, and says it will return (Dunn 1966)
+    later: Figure returns the witness's glasses and helps them up, and conveys that it will return (Dunn 1966)
     refs:
       - doc-apro-1965-03-unsigned-florida-landing-incident
       - doc-saucer-news-1966-06-dunn-brooksville
