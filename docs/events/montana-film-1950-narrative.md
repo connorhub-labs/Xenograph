@@ -31,7 +31,7 @@ Later retellings added more:
 
 ## 1. The morning at the ball park
 
-The fullest early account is the report written by Capt. John P. Brynildsen, District Commander of the 15th District Office of Special Investigations at Great Falls Air Force Base, on 6 October 1950 (`doc-osi-1950-10-06-brynildsen-great-falls-report`). It is about seven weeks after the date it gives. It is in the Project Blue Book file (`doc-bb-1950-08-15-great-falls-mariana-file`, scans p019-p024) and again in the Department of War's 2026 PURSUE file D105 (`doc-pursue-dow-uap-d105`).
+The fullest early account is the report written by Capt. John P. Brynildsen, District Commander of the 15th District Office of Special Investigations at Great Falls Air Force Base, on 6 October 1950 (`doc-osi-1950-10-06-brynildsen-great-falls-report`). It is in the Project Blue Book file (`doc-bb-1950-08-15-great-falls-mariana-file`, scans p019-p024) and again in the Department of War's 2026 PURSUE file D105 (`doc-pursue-dow-uap-d105`).
 
 **When and where.** In Mariana's questionnaire answers, the pictures were taken between 11:25 and 11:30 Mountain Standard Time on 15 August 1950. He first saw the objects from the grandstand of the ball park. There were two bright, disc-shaped objects heading south, to the west of him. He put them at about 10,000 ft, about three-quarters of a mile away, and about 35 degrees above the horizon.
 
@@ -70,7 +70,7 @@ The single report record, `rpt-1950-08-great-falls-mariana-film`, keeps both ver
 
 **The film.** All accounts agree on what the film shows. Ruppelt (1956, `doc-ruppelt-1956-report-on-ufos`, ch. 16) describes two large bright lights in echelon formation passing behind a water tower. Baker's 1956 study for Douglas (`doc-douglas-1956-baker-montana-film-analysis`) found the images uniformly round white dots with no detail even under a microscope.
 
-**The sky.** A sky computation for this event (`ctx-astro-1950-08-great-falls-sun`) puts the Sun about 54 degrees up at azimuth 153-155 at 11:25-11:30 MST on 15 August, and about 57 degrees up at azimuth 151-153 on 5 August. The 15 August figures match the Sun angle Baker used (about 55 degrees up, azimuth 154).
+**The sky.** A sky computation for this event (`ctx-astro-1950-08-great-falls-sun`) puts the Sun about 54 degrees up at azimuth 153-155 at 11:25-11:30 MST on 15 August, and about 57 degrees up at azimuth 151-153 on 5 August. Baker used a Sun angle of about 55 degrees up, azimuth 154.
 
 ## 2. The first press, and when it was
 
@@ -88,7 +88,7 @@ The single report record, `rpt-1950-08-great-falls-mariana-film`, keeps both ver
 - Patrick Gross's press page (`doc-gross-montana50-dossier`) gives the same text under the Berkshire Eagle of 6 August 1950. He says the first article put the sighting on the day before, so 5 August.
 - Roy Craig of the Condon project wrote that neither Great Falls paper mentioned the sighting before 12 September 1950 (`doc-condon-1968-scientific-study-ufos`, Case 47).
 
-Only the page image can settle this. Newspapers.com holds the Leader; that is a lead still to be followed.
+Neither page image has been seen. Newspapers.com holds the Leader; that is a lead still to be followed.
 
 **The following weeks.** By mid-September the film had become local news:
 
@@ -120,7 +120,7 @@ Craig later quoted a written statement to Mariana in the same vein. The photo an
 - Mariana had reported seeing two jets just after filming and had admitted they were going the same general way as the objects;
 - the most probable explanation was "REFLECTION OF THE SUN ON THE TWO AIRCRAFT IN THE VICINITY".
 
-This is the first recorded identification (`ana-amc-1950-12-19-f94-sun-reflection`). It relies on landing records for 15 August while dating the incident to 5 August; the message itself does not comment on that. On 28 December Watson sent headquarters an outline of the case with twelve photographs (scan p004).
+This is the first recorded identification (`ana-amc-1950-12-19-f94-sun-reflection`). On 28 December Watson sent headquarters an outline of the case with twelve photographs (scan p004).
 
 **Ruppelt's later summary.** Ruppelt (1956) gives the 1950 handling as Project Grudge writing the film off, after a quick viewing, as reflections from two F-94s in the area.
 
@@ -181,7 +181,7 @@ A handwritten ATIC note beside the frame complaint reads, as far as it is legibl
 
 - Its analysts read the densities of the whole film. Because buildings in the frames gave fixed points, they treated these measurements as more reliable than the Utah ones.
 - Assuming the objects were five miles away and moving across the line of sight, they computed speeds of about 361 to 1,374 mph for the left object and about 189 to 1,117 mph for the right, with accelerations of several hundred g.
-- The speed values come in multiples of about 12.5, so the figures are coarse.
+- The speed values come in multiples of about 12.5.
 - The report's general answers are written mainly about Utah. By majority opinion the objects were light sources, not identifiable as natural phenomena or commonly known man-made objects.
 - The work was limited by equipment, money and staff, and was not the Navy's official position (`ana-npic-1953-montana-film-measurements`).
 
@@ -258,7 +258,7 @@ He allowed that the first frames alone fit two F-94s at 6-8 miles on a curved pa
 
 ## 9. Later retellings, 1973-2026
 
-**Klass, 1973-74.** Philip Klass went through the Blue Book files in 1973, as Hall and Connors report it. He confirmed that the F-94s were in the area and landed minutes after the filming, and found a photo comparison with a sunlit airliner that gave a similar image (`ana-klass-1974-f94-reflections`, `secondary_only`). Klass's own text was not read. The comparison photo matches the Douglas test figures now in the file.
+**Klass, 1973-74.** Philip Klass went through the Blue Book files in 1973, as Hall and Connors report it. He confirmed that the F-94s were in the area and landed minutes after the filming, and found a photo comparison with a sunlit airliner that gave a similar image (`ana-klass-1974-f94-reflections`, `secondary_only`). Klass's own text was not read.
 
 **Randle, 1980.** Kevin Randle's encyclopedia entry (`doc-story-1980-encyclopedia-randle-great-falls`; `ana-randle-1980-unidentified`) says:
 
@@ -272,7 +272,7 @@ He allowed that the first frames alone fit two F-94s at 6-8 miles on a curved pa
 - He moved to Portland, Oregon, within two months to work for the Forest Service.
 - The editor added that MUFON could not vouch for the facts.
 
-The Air Force file shows Mariana interviewed at Great Falls in January 1953, and Baker phoned him in 1955. These records are set against the story in `cf-mtfilm-residence`; they do not rule out a later move.
+The Air Force file shows Mariana interviewed at Great Falls in January 1953, and Baker phoned him in 1955.
 
 **Greenwood, 2000.** Barry Greenwood counted the National Archives print (`ana-greenwood-2000-film-cut-twice`):
 
@@ -290,7 +290,7 @@ He set this against the other counts: about 15 ft sent in 1950, 8 ft in a Tribun
 
 **Mariana's death and the film's rights.** Film Threat (2013) gives Mariana's death as 20 August 1999 and says his family's own 16 mm print is lost (`doc-filmthreat-2013-01-11-bootleg-montana-film`).
 
-**The secretary, 2008.** Nick Mitchell's 2023 article for Distinctly Montana (`doc-distinctlymontana-2023-09-12-ufos-great-falls`; `ana-mitchell-2023-secretary-pressure-report`) reports a 2008 Great Falls Tribune piece. In it, the secretary's husband told a reporter that Mariana had threatened her job if she did not cooperate. The 2008 article was not found; the husband was not a witness, and the secretary herself is not quoted.
+**The secretary, 2008.** Nick Mitchell's 2023 article for Distinctly Montana (`doc-distinctlymontana-2023-09-12-ufos-great-falls`; `ana-mitchell-2023-secretary-pressure-report`) reports a 2008 Great Falls Tribune piece. In it, the secretary's husband told a reporter that Mariana had threatened her job if she did not cooperate. The 2008 article was not found.
 
 **The Malmstrom historian, 2026.** In May 2026 the historian of the 341st Missile Wing, Troy Hallsell, told KRTV that to a modern viewer the film looks like jets (`ana-hallsell-2026-looks-like-jets`).
 

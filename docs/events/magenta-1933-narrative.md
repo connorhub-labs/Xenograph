@@ -2,7 +2,7 @@
 
 > Companion to [magenta-1933.md](magenta-1933.md) and the event record `evt-magenta-1933`. Every statement is attributed to the record it comes from. Where this page and the records disagree, the records win.
 
-**Summary.** No newspaper, diary or witness account from 1933 is known to describe an object coming down at Magenta, west of Milan. The story starts with anonymous papers that ufologist Roberto Pinotti received by post from 1996 (`doc-misterx-papers-rs33`). Among them are telegram forms dated 13 June 1933 telling Italian newspapers to treat an "aeromobile" of unknown nature as a meteor, and then to stop mentioning it. Another page sets out a secret study group, the "Gabinetto RS/33". None of these pages names a place. Pinotti presented the papers on Italian television in April 2000 as evidence of a landing in Lombardy (`doc-repubblica-2000-04-11-mussolini-ufo`). His colleague Alfredo Lissoni wrote in 2001 that the place was not known (`doc-lissoni-2001-fsr-new-documents`). Later tellings put it at Milan, at Vergiate or at Magenta. They also added two tall fair occupants, a Pope who told the Americans, and a transfer of the object to the United States in 1944-45. In June 2023 the former US official David Grusch named "Magenta, Italy" in 1933 as the first recovery in Europe (`doc-newsnation-2023-06-11-grusch-interview`), and the story went worldwide. Since 2003, Italian critics at CISU, and later van Erp, Randle and Dunning, have pointed to the papers' anonymous origin and missing archival marks, and traced the occupants and the Vatican to a 2010 American family story (`ana-stilo-2003-fascisti-su-marte`, `ana-grandi-2004-archivist`, `ana-vanerp-2023-mussolinis-ufo`). The only forensic test covered a single 1936 sheet, not the 1933 telegrams (`doc-garavaglia-2000-03-15-perizia`). The one thing on record from Magenta in summer 1933 is a lightning strike that hurt five workers cycling home on the Trecate-Magenta road (`doc-azione-1933-06-30-muratori-fulmine`, `doc-domenicacorriere-1933-07-09-fulmine`). Since 2001 Pinotti and Lissoni have read it as a cover story. Neither forgery nor authenticity of the papers has been shown (`ana-grandi-2004-archivist`, `ana-ufofeed-2026-what-documents-establish`).
+**Summary.** No newspaper, diary or witness account from 1933 is known to describe an object coming down at Magenta, west of Milan. The story starts with anonymous papers that ufologist Roberto Pinotti received by post from 1996 (`doc-misterx-papers-rs33`). Among them are telegram forms dated 13 June 1933 telling Italian newspapers to treat an "aeromobile" of unknown nature as a meteor, and then to stop mentioning it. Another page sets out a secret study group, the "Gabinetto RS/33". None of these pages names a place. Pinotti presented the papers on Italian television in April 2000 as evidence of a landing in Lombardy (`doc-repubblica-2000-04-11-mussolini-ufo`). His colleague Alfredo Lissoni wrote in 2001 that the place was not known (`doc-lissoni-2001-fsr-new-documents`). Later tellings put it at Milan, at Vergiate or at Magenta. They also added two tall fair occupants, a Pope who told the Americans, and a transfer of the object to the United States in 1944-45. In June 2023 the former US official David Grusch named "Magenta, Italy" in 1933 as the first recovery in Europe (`doc-newsnation-2023-06-11-grusch-interview`), and the story went worldwide. Since 2003, Italian critics at CISU, and later van Erp, Randle and Dunning, have pointed to the papers' anonymous origin and missing archival marks, and traced the occupants and the Vatican to a 2010 American family story (`ana-stilo-2003-fascisti-su-marte`, `ana-grandi-2004-archivist`, `ana-vanerp-2023-mussolinis-ufo`). The only forensic test covered a single 1936 sheet, not the 1933 telegrams (`doc-garavaglia-2000-03-15-perizia`). Two printed items of summer 1933 tell of a lightning strike that hurt five workers cycling home on the Trecate-Magenta road (`doc-azione-1933-06-30-muratori-fulmine`, `doc-domenicacorriere-1933-07-09-fulmine`). Since 2001 Pinotti and Lissoni have read it as a cover story. Grandi (2004) and UFO Feed (2026) both write that the papers have not been shown to be forged; UFO Feed adds that they have not been authenticated (`ana-grandi-2004-archivist`, `ana-ufofeed-2026-what-documents-establish`).
 
 ## 1. What a reader should know first
 
@@ -35,7 +35,7 @@ The same papers hold an undated typed note on Senato del Regno letterhead, heade
 
 A typed covering note to one "De Santi" accompanies it. A handwritten sheet on Chamber of Deputies press-gallery paper carries sketches: a finned, torpedo-like cylinder, a disc and a ringed, Saturn-like sphere, with the words "avvistato alle ore 15.30". The sheet gives no date and no place (`doc-misterx-papers-rs33`).
 
-The exclusion of the "Pontifical University" matters later. In 2023 Pepijn van Erp set it against the claim that a Pope was told of the event (`ana-vanerp-2023-mussolinis-ufo`; `cf-mg33-pope`).
+In 2023 Pepijn van Erp set the exclusion of the "Pontifical University" against the claim that a Pope was told of the event (`ana-vanerp-2023-mussolinis-ufo`; `cf-mg33-pope`).
 
 ### 2.3 Lightning on the Trecate-Magenta road
 
@@ -97,7 +97,7 @@ The earliest dated public account found is a La Repubblica web article of 11 Apr
 
 **No town is named. Magenta does not appear.** The writer adds that Mussolini was more likely worried about spying by hostile nations' new aeroplanes than by visitors from space.
 
-The record takes Pinotti's position from this account as `ana-pinotti-2000-gabinetto-rs33`. The compiler adds two complicating points: the telegram forms name no place, and the journalist offered another reading.
+The record takes Pinotti's position from this account as `ana-pinotti-2000-gabinetto-rs33`.
 
 CUN's magazine UFO Notiziario began its series on the "files fascisti" in issue no. 10 (March 2000) and printed the conclusions of Garavaglia's report in no. 11 (`doc-cun-2000-03-ufo-notiziario-10`, `doc-cun-2000-04-ufo-notiziario-11`). Neither issue was read here.
 
@@ -109,7 +109,7 @@ Lissoni's article appeared first in Il Giornale dei Misteri (no. 353, March 2001
 - **Who led RS/33.** The Cabinet sat at La Sapienza under Marconi, but Marconi never attended and sent the astronomer Gino Cecchini (`cf-mg33-rs33-head`).
 - **Lombardy.** That Lombardy was the region is Lissoni's own reasoning, from the Milan Stefani office, the prefect changes and the Milan prefecture telegrams.
 - **Vergiate.** A trail he calls the "Moretti" lead suggests the object went to the SIAI-Marchetti works at Vergiate or Sesto Calende, in the province of Varese.
-- **Magenta.** As indirect confirmation, he cites a Domenica del Corriere item of "4 July 1937" on lightning that hurt five pedestrians on the Magenta-Novara road. This is the first link between the story and Magenta found in the sources read. It is a link to the lightning item, not a statement that the object came down there.
+- **Magenta.** As indirect confirmation, he cites a Domenica del Corriere item of "4 July 1937" on lightning that hurt five pedestrians on the Magenta-Novara road. This is the first link between the story and Magenta found in the sources read.
 
 Creighton's editorial notes say he does not think the files are a fake. He reports that Pinotti told him by telephone the files were "100% certain" authentic (`ana-creighton-2001-fsr`). The same autumn, Pinotti and Lissoni published "Mussolini e gli UFO. Gli X-Files del nazifascismo" with Idea Libri, Rimini (`doc-pinotti-lissoni-2001-mussolini-e-gli-ufo`). Per the archive's rule on books, it is a pointer only; it was not read.
 
@@ -124,8 +124,6 @@ Giuseppe Stilo of the Centro Italiano Studi Ufologici (CISU) reviewed the book, 
 - **The Milan folders.** In Stilo's reading, these hold ordinary reports of unidentified aeroplanes.
 - **Older legends.** The book folds the papers into stories with their own history: Nazi discs, the "V-7", and Marconi's "death ray", which he traces to 1935 radar trials and earlier ray stories.
 
-The compiler adds that Stilo does not show any page to be forged. His case is about provenance and method.
-
 ### 4.2 Grandi and the archivist, July 2004
 
 Massimiliano Grandi, an archivist and CISU member, discussed the photocopies in Rome in November 2003 with Paola Carucci, a former superintendent at the Italian state archives (`doc-grandi-2004-07-files-fascisti-sotto-esame`). His findings, recorded as `ana-grandi-2004-archivist`:
@@ -136,7 +134,7 @@ Massimiliano Grandi, an archivist and CISU member, discussed the photocopies in 
 - **The forensic report.** Only its conclusions had been published, so its method could not be judged. CUN has since posted the full report, and the record notes this on the analysis.
 - **The Milan folders.** They were easy to find, and their content was misread.
 
-Grandi ends by saying the papers have "numerous and serious weaknesses", but that no forgery has been demonstrated "for the time being". The record keeps both halves of that sentence. His analysis responds to Garavaglia's with `partly_agrees` and to Pinotti's with `disagrees`.
+Grandi ends by saying the papers have "numerous and serious weaknesses", but that no forgery has been demonstrated "for the time being". His analysis responds to Garavaglia's with `partly_agrees` and to Pinotti's with `disagrees`.
 
 ### 4.3 The Domenica del Corriere date
 
@@ -146,7 +144,7 @@ The lightning item is cited three ways (`cf-mg33-ddc-date`):
 - 9 July 1937, five pedestrians (Pinotti 2020);
 - 9 July 1933, page 16, five workers cycling home (the copy Lissoni posted, and UFO Feed 2026).
 
-The record leans to 1933. The note on the copy says so, the caption speaks of cyclists, and a Novara paper of late June 1933 tells the same story (`doc-azione-1933-06-30-muratori-fulmine`). A library run of the 1933 volume would settle the issue number (`oq-mg33-ddc-issue`). If the 1933 date holds, the item is no longer an event four years later that echoes 1933; it falls within a month of the date on the telegram forms. Neither item mentions anything in the sky but a storm.
+A library run of the 1933 volume has not been checked (`oq-mg33-ddc-issue`).
 
 ## 5. 2003-2010: the American thread
 
@@ -162,9 +160,9 @@ Filer's Files of 16 June 2010 carried Brophy's summary of a talk he gave at a UF
 - a cardinal was present because "Pope Pius 11" had told Roosevelt about "the Nordic 1933 Magenta, Italy crash";
 - the Italian public was interested in "the Magenta-Milano crash of 1933".
 
-This is the earliest place in the sources read where the object is said to have come down at Magenta. It is also the earliest place where occupants and a Pope appear (`ana-xenograph-2026-magenta-place`; `cf-mg33-occupants`; `cf-mg33-pope`). Johnson finds no record tying Brophy's father to any of these cases. That point is recorded as complicating Brophy's own account (`ana-brophy-2010-nordic-crash`).
+This is the earliest place in the sources read where the object is said to have come down at Magenta. It is also the earliest place where occupants and a Pope appear (`cf-mg33-place`; `cf-mg33-occupants`; `cf-mg33-pope`). Johnson finds no record tying Brophy's father to any of these cases. Brophy's own account is `ana-brophy-2010-nordic-crash`.
 
-"Earliest found" is not "earliest". The 2001 book and the UFO Notiziario series were not read, and Pinotti may have used the town name earlier (`oq-mg33-first-magenta`).
+The 2001 book and the UFO Notiziario series were not read (`oq-mg33-first-magenta`).
 
 ## 6. 2017-2021: Vergiate, bodies and the US
 
@@ -192,14 +190,7 @@ In August 2020 The Black Vault posted an English excerpt from Pinotti's book "UF
 - it says the US 1st Armored Division captured the plant in April 1945, after which the object "probably" went to the United States;
 - it says Telarico considered the material fake and that Il Resto del Carlino ignored it.
 
-The record treats this as Pinotti revising his 2000 view (`ana-pinotti-2020-ufo-files-mussolini`, `response_stance: revises`) and answering Stilo and Grandi (`disagrees`). The compiler adds four complicating points:
-
-- the Domenica del Corriere page is from 1933 and describes cyclists;
-- the ink test covered only the 1936 sheet;
-- the telegram forms name no place;
-- the text itself gives two dates.
-
-One possible source of the 11 April date is 11 April 2000, the day of the Tg3 broadcast. That is only a possibility, recorded as such in `cf-mg33-date`.
+The record treats this as Pinotti revising his 2000 view (`ana-pinotti-2020-ufo-files-mussolini`, `response_stance: revises`) and answering Stilo and Grandi (`disagrees`).
 
 ### 6.3 The 2020-21 press
 
@@ -228,7 +219,7 @@ The versions of Grusch's account differ:
 - **House Oversight hearing, 26 July 2023** (`doc-house-2023-07-26-uap-hearing`, p. 30). Under oath, Grusch said only that recoveries went back to the 1930s. That hearing is the proceeding `evt-house-oversight-uap-hearing-2023`, which cites this event.
 - **CUN interview, November 2023**, as summarised by UFO Feed (`doc-ufofeed-2026-10-01-magenta-documents`). The object was first described to him as lenticular, and the people who briefed him recalled no bodies.
 
-`ana-grusch-2023-magenta-recovery` records these statements as one attributed interpretation. Its points carry the verification of each source, and the November 2023 point complicates the June account.
+`ana-grusch-2023-magenta-recovery` records these statements as one attributed interpretation. Its points carry the verification of each source.
 
 ### 7.3 The anniversary note
 
@@ -244,7 +235,7 @@ On 14 June 2023 Il Messaggero (Paolo Ricci Bitti) printed in full a note by Pino
 
 The journalist added that the papers invite justified doubt until archives confirm them. He also placed Magenta a little north of Vergiate, which it is not: Magenta lies about 35 km to the south-east.
 
-The note is `ana-cun-2023-06-13-anniversary-note`, which agrees with Grusch. The compiler adds that the forensic report covered one 1936 sheet.
+The note is `ana-cun-2023-06-13-anniversary-note`, which agrees with Grusch.
 
 ### 7.4 Researchers respond
 
@@ -255,9 +246,9 @@ Brian Dunning's Skeptoid episode #900 (5 September 2023; `doc-skeptoid-2023-09-0
 - the 1996 mailings;
 - Lissoni's FSR article;
 - Brophy's letters and his 2010 talk, as the source of the Nordic bodies, the Pope and the US transfer;
-- Luis Elizondo, who met Pinotti in Italy, as a likely route to Grusch. That last link is Dunning's inference; neither man confirms it in the sources read.
+- Luis Elizondo, who met Pinotti in Italy, as a likely route to Grusch. That last link is Dunning's inference.
 
-Dunning dates the FSR article to 2003 in his text, while his reference list gives 2001. The record notes the slip as a complicating point.
+Dunning dates the FSR article to 2003 in his text, while his reference list gives 2001.
 
 A Metabunk thread opened in December 2023 (`doc-metabunk-2023-12-15-thread-13282`) gathered translations of the papers, Garavaglia's report, Telarico's 1999 article and a bibliography. Only its first page was read (`oq-mg33-metabunk`).
 
@@ -292,11 +283,11 @@ A Metabunk thread opened in December 2023 (`doc-metabunk-2023-12-15-thread-13282
 
 ## 10. Still open
 
-- **The Stefani dispatch.** Did a Stefani dispatch, or a meteor item crediting the Brera observatory, appear in Lombard papers on 13-14 June 1933 (`oq-mg33-stefani`)? A meteor item would show that something was reported. Finding nothing would not settle the question either way.
+- **The Stefani dispatch.** Did a Stefani dispatch, or a meteor item crediting the Brera observatory, appear in Lombard papers on 13-14 June 1933 (`oq-mg33-stefani`)?
 - **Cronaca Prealpina, 20 June 1933.** What does it say (`oq-mg33-prealpina`)?
 - **The Milan folders.** What do prefecture folders 400-401 hold for June 1933 (`oq-mg33-asmi`)?
 - **The originals.** Where are the original papers, and have the 1933 telegram forms ever been examined by anyone other than their recipients (`oq-mg33-originals`)?
-- **The first "Magenta".** Where does Magenta first appear as the place of the event (`oq-mg33-first-magenta`)? The earliest found is Brophy 2010. The 2001 book and the UFO Notiziario series may say otherwise.
+- **The first "Magenta".** Where does Magenta first appear as the place of the event (`oq-mg33-first-magenta`)? The earliest found is Brophy 2010. The 2001 book and the UFO Notiziario series were not read.
 - **Telarico, 1999.** What did his article show and argue (`oq-mg33-telarico`)?
 - **Metabunk.** What do pages 2-3 of the thread add (`oq-mg33-metabunk`)?
 - **The Domenica del Corriere issue.** Which issue and page carry the lightning drawing (`oq-mg33-ddc-issue`)?

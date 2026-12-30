@@ -4,7 +4,7 @@
 
 At 0845 MST on 16 March 1967 all ten Minuteman I missiles of Echo Flight, 341st Strategic Missile Wing, Malmstrom AFB, Montana, lost strategic alert within seconds of each other. The wing, Strategic Air Command, the Ogden Air Materiel Area (OOAMA), Boeing and Autonetics investigated for almost a year. Power tests came back negative. The suspected cause was a noise pulse of an EMP or electrostatic kind reaching the logic coupler, and pulse-suppression fixes followed. The wing history says rumours of UFOs around Echo were "disproven". Twenty-nine years later, a former launch officer, Robert Salas, with Jim Klotz, said UFOs had been reported at Echo and at his own flight as the missiles failed. He first named that flight as November, and later as Oscar. Since 2006 his date has moved from 16 March to the night of 24/25 March 1967, the night a truck driver reported a landing near Belt (Blue Book: unidentified). The Echo crew disagree with each other: Walter Figel recalls a guard's UFO report, and Eric Carlson recalls none. The case reached the House intelligence hearing of May 2022, Grusch's 2023 interview, AARO in 2023 and a House task force hearing in 2025. The event exercises:
 
-- **a contemporary record against later memory:** the five released quarterly histories and the SAC message document one full-flight shutdown (Echo, 16 March) and nothing at Oscar or November (`ana-xenograph-2026-malm67-records-and-retellings`);
+- **a contemporary record against later memory:** the five released quarterly histories and the SAC message document one full-flight shutdown (Echo, 16 March) and nothing at Oscar or November (`doc-usaf-2001-06-14-malmstrom-foia-release`);
 - **a date that moved:** the Oscar account was first published for 16 March, then re-dated in 2006 from another veteran's memory of the Belt landing (`cf-malm67-oscar-date`, `cf-malm67-which-flight`);
 - **an official explanation with no single answer:** "no logical cause" (Q1 1967), then "EMP or electrostatic nature" (OOAMA, June 1967), then adverse-power tests "negative" (Q4 1967), then "an electronic noise pulse" (Nalty, 1969). Later analysts on each side cite these lines (`ana-341smw-1967-q1-echo-no-logical-cause`, `ana-ooama-1967-06-02-emp-or-electrostatic`, `ana-341smw-1968-echo-power-tests-negative-emp-tests`, `ana-nalty-1969-09-electronic-noise-pulse`).
 
@@ -16,7 +16,7 @@ At 0845 MST on 16 March 1967 all ten Minuteman I missiles of Echo Flight, 341st 
 | Reports | 8 | 0 Project Blue Book, 8 from other documents |
 | Documents | 52 | 42 verified, 5 located, 3 known_unlocated, 1 sought, 1 secondary_only |
 | People | 33 | 29 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
-| Analyses | 21 | 18 different authors |
+| Analyses | 20 | 17 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 12 | 12 open |
@@ -129,7 +129,6 @@ The analyses are listed in date order. They are not ranked.
 | `ana-dunning-2022-07-26-commercial-power-fault` | Dunning, Jul 2022 | a commercial power fault; Salas honestly mistaken | 2000, 2006 (disagrees), Q1 (partly agrees) |
 | `ana-wsj-2025-06-air-force-emp-tests` | WSJ, Jun 2025 (not read; `unverified`) | Air Force EMP-generator tests; witnesses kept in the dark | |
 | `ana-metabunk-2025-06-emp-test-timing` | Metabunk, Jun 2025 | the WSJ only suggests a test at Echo; the system dates from 1973 | WSJ (disagrees) |
-| `ana-xenograph-2026-malm67-records-and-retellings` | Xenograph, Dec 2026 | what the records do and do not show, point by point | Dunning, Hastings 2006 and 2010, Sheaffer (partly agrees) |
 
 `ana-mellon-2022-questions-unasked` (already in the archive) lists Malmstrom among the questions left unasked at the 2022 hearing.
 
@@ -255,7 +254,7 @@ The full dated timeline is in the event record. In outline:
 | UFO reports came in at Echo as the missiles failed | Figel (via Salas, Hastings) and Kaminski's recollection say yes; Carlson says no; the history says "disproven", on an unreleased report. |
 | A second flight (Oscar) lost missiles under a UFO | Salas since 1996, re-dated in 2006. Meiwald's 1996 letter has a UFO report but no missiles. Figel and Carlson deny it. No record found. |
 | The investigation found the cause | No logical cause (Q1); appears EMP or electrostatic (OOAMA); adverse-power tests negative (Q4); a noise pulse (Nalty). No source of the pulse named. |
-| It was a commercial power failure | Dunning and Hebert. The history logs the power fault at 1450, six hours after the shutdown, and found power switching not the cause. |
+| It was a commercial power failure | Dunning and Hebert. The history logs the power fault at 1450 and the shutdown at 0845, and found power switching not the cause. |
 | The Pentagon attributed it to an EMP test | Attributed to the WSJ (2025) by Wikipedia; as quoted, the article neither names Malmstrom nor states it. |
 
 | Topic | Earliest | Later |
@@ -272,7 +271,7 @@ The full dated timeline is in the event record. In outline:
 ## 10. What this example adds to the design
 
 - **A conflict about place, not only time.** `cf-malm67-which-flight` records the same account set at three different launch control centers in succession.
-- **An official statement whose basis is withheld.** The history's "disproven" (`ana-341smw-1967-q1-echo-no-logical-cause`) rests on an engineering report that has not been released. The analysis records that gap as a `complicates` point, without weighing it.
+- **An official statement whose basis is withheld.** The history's "disproven" (`ana-341smw-1967-q1-echo-no-logical-cause`) rests on an engineering report that has not been released.
 - **A context report kept in the event.** Belt has no missile element in its own file. It is included because a retelling dates itself by it. It is not merged with the Oscar report.
 
 ## Newspaper pages added, December 2026

@@ -4,7 +4,7 @@
 
 ## Summary
 
-Over eleven days in March 1966, sheriff's deputies, village police, a farm family, a county civil defense director and dozens of college women in southern Michigan reported coloured lights moving low over the countryside. The two best-known nights were Sunday 20 March, at Frank Mannor's farm near Dexter, and Monday 21 March, beside a women's dormitory at Hillsdale College. The Air Force sent its scientific consultant, J. Allen Hynek of Northwestern University. On 25 March, at a crowded Detroit press conference, he said marsh gas was the likely cause of those two sightings, and that a deputy's photograph from near Milan showed the rising Moon and Venus. The reaction made the phrase "swamp gas" a national joke, brought calls from Congressman Gerald Ford for hearings, and fed into the Air Force's decision that October to fund the University of Colorado study. The contemporary papers show the stories changing fast: dates, times, shapes and even witnesses' positions shift between the first reports and the retellings, and some claims that later became fixtures (radar tracking at Selfridge, Hynek blaming pranksters for Hillsdale) trace to second-hand or garbled reporting. This account follows the order in which things happened, and notes where each version first appeared.
+Over eleven days in March 1966, sheriff's deputies, village police, a farm family, a county civil defense director and dozens of college women in southern Michigan reported coloured lights moving low over the countryside. The two best-known nights were Sunday 20 March, at Frank Mannor's farm near Dexter, and Monday 21 March, beside a women's dormitory at Hillsdale College. The Air Force sent its scientific consultant, J. Allen Hynek of Northwestern University. On 25 March, at a crowded Detroit press conference, he said marsh gas was the likely cause of those two sightings, and that a deputy's photograph from near Milan showed the rising Moon and Venus. The reaction made the phrase "swamp gas" a national joke, brought calls from Congressman Gerald Ford for hearings, and fed into the Air Force's decision that October to fund the University of Colorado study. The contemporary papers show the stories changing fast: dates, times, shapes and even witnesses' positions shift between the first reports and the retellings, and some claims that later became fixtures (radar tracking at Selfridge, Hynek blaming pranksters for Hillsdale) trace to second-hand reporting. This account follows the order in which things happened, and notes where each version first appeared.
 
 ## 1. Before Dexter: 14–19 March
 
@@ -20,9 +20,9 @@ Other accounts give the span differently. The Ann Arbor News that afternoon has 
 
 Early on Thursday 17 March, Sgt. Nuel Schneider and Deputy David Fitzpatrick were at a traffic accident on US-12 east of Saline when, by Fitzpatrick's own account, Milan village police radioed about 4:25 a.m. that they had spotted a strange object (`doc-aanews-1966-03-25-deputy-recounts-filming`). The deputies drove south, borrowed a colleague's field glasses at Arkona and Carpenter Roads north of Milan, and described the object as like a child's top: yellowish and blue-green on top, red below (`doc-aanews-1966-03-17-flying-saucers-return`, `doc-dfp-1966-04-03-ball-of-fire`). Fitzpatrick set a small camera on a tripod and made time exposures of ten to twelve minutes between about 5:30 and 6:15; the lights were last seen climbing in daylight about 7:05 (`rpt-1966-03-16or17-milan`).
 
-**The date drift.** The Ann Arbor News reported the sighting the same afternoon, saying it happened "today", which settles the date as 17 March (`cf-milan-date`, resolved). Yet a UPI telephoto caption, an AP caption and a letter to Blue Book all said 16 March, and several later accounts repeat it. The papers of 25 March carried both dates, sometimes on the same page (caption against story).
+**The date drift.** The Ann Arbor News reported the sighting the same afternoon, saying it happened "today" (`cf-milan-date`). A UPI telephoto caption, an AP caption and a letter to Blue Book all said 16 March, and several later accounts repeat it. The papers of 25 March carried both dates, sometimes on the same page (caption against story).
 
-**The photograph.** Two astronomers identified the streaks as the Moon and Venus. Robert Victor of Adrian College did so from astronomy records in the Toledo Blade on the morning of 25 March (`ana-victor-1966-milan-photo`), and Hynek did so at his press conference that afternoon (`ana-hynek-1966-milan-photos`). The geometry computed for this archive fits 17 March about 5:45 a.m. The sheriff's own photographer, who printed the negative, told the Blade that Fitzpatrick said he had used the Moon as a reference point while photographing. Neither identification addressed what the deputies said they saw with their eyes, a point James Moseley of Saucer News made in May (`ana-moseley-1966-05-critique`).
+**The photograph.** Two astronomers identified the streaks as the Moon and Venus. Robert Victor of Adrian College did so from astronomy records in the Toledo Blade on the morning of 25 March (`ana-victor-1966-milan-photo`), and Hynek did so at his press conference that afternoon (`ana-hynek-1966-milan-photos`). The sheriff's own photographer, who printed the negative, told the Blade that Fitzpatrick said he had used the Moon as a reference point while photographing. Neither identification addressed what the deputies said they saw with their eyes, a point James Moseley of Saucer News made in May (`ana-moseley-1966-05-critique`).
 
 ### Friday 18 March
 
@@ -44,7 +44,7 @@ His description changed with each telling:
 - **21 Apr (Ann Arbor News):** pyramid-shaped, with red, blue and white lights.
 - **1983 (Ann Arbor News retrospective):** brown, quilted, sphere-like.
 
-The Mannor family's own times also differ from the police times. The sheriff's complaint was logged at 8:35 p.m. and a sighting time of 8:30 appears in the Ann Arbor News; Mannor's 7:30 is the earliest version and is first-person. The two need not conflict: 7:30 is when he says he first saw a light, and 8:30–8:35 is when it was reported.
+The Mannor family's own times also differ from the police times. The sheriff's complaint was logged at 8:35 p.m. and a sighting time of 8:30 appears in the Ann Arbor News; Mannor's 7:30 is the earliest version and is first-person.
 
 ### What the police said
 
@@ -56,15 +56,15 @@ Around 11:15 p.m., Deputy Bushroe (first name given as BuFord by the Detroit New
 
 **Where Hunawill was.** Patrolman Hunawill's position moved with each retelling. UPI (21 Mar) has an object passing over his car to join four others. The Ann Arbor News (29 Mar) has it hovering over his patrol car near the Mannors' road. The Free Press (3 Apr) has him with his wife, watching four objects over the farm while deputies searched, and one later passing over their house. The 1983 retrospective has him parked at Quigley and Brand Roads.
 
-Two satellites, Echo 1 and Echo 2, crossed high overhead, sunlit, between about 8:29 and 8:41 that evening. They are bright, slow-moving points, not low coloured lights, and no source connects them with the reports. In Chelsea, nine miles west, two officers saw red, green and orange-yellow lights about 11:30 p.m.; the Air Force team judged that one an aircraft on 24 March (`ana-bb-investigators-1966-chelsea-aircraft`).
+Two satellites, Echo 1 and Echo 2, crossed high overhead, sunlit, between about 8:29 and 8:41 that evening. No source found connects them with the reports. In Chelsea, nine miles west, two officers saw red, green and orange-yellow lights about 11:30 p.m.; the Air Force team judged that one an aircraft on 24 March (`ana-bb-investigators-1966-chelsea-aircraft`).
 
 ## 3. Hillsdale, Monday 21 March
 
 The next night, about 65 miles southwest, women at a Hillsdale College dormitory began watching glowing lights over a low, wooded area by the campus arboretum (`bluebook-1966-03-21-hillsdale`). The county civil defense director, William Van Horn, was called; the call was logged at 10:32 p.m. He watched through binoculars from a second-floor window for about three hours and left about 1:30 a.m. with it still there, according to UPI. The women described a light that glowed red, white and other colours, rose and sank over the hollow 1,000 to 1,500 yards away, dimmed when police cars approached and brightened when they left, and stopped each time it neared the glow of an airport beacon. The housemother, an assistant dean, had them take notes. Two Hillsdale police officers reported radio interference; three squad cars could not see the light from the road (`rpt-1966-03-21-hillsdale-police`).
 
-**How many watched.** The March wire stories said 87 coeds and their housemother, and the New York Times headline used 87. In May, both AP and UPI, summarising Van Horn's own report, said he watched with 17 girls (`doc-aanews-1966-05-16-hillsdale-official-report`). Two wire services agreeing makes a simple typo less likely; 17 may have been the group at his window. The question is open (`cf-hillsdale-coed-count`).
+**How many watched.** The March wire stories said 87 coeds and their housemother, and the New York Times headline used 87. In May, both AP and UPI, summarising Van Horn's own report, said he watched with 17 girls (`doc-aanews-1966-05-16-hillsdale-official-report`). The question is open (`cf-hillsdale-coed-count`).
 
-**The setting and the weather.** Van Horn later said the site was a park, not a marsh; the Air Force called it a swampy depression; the 1959 topographic map shows woods, a pond and a marshy stream at the arboretum (both partly right). UPI's first story said thunderstorms lashed the area during the watch; the nearest hourly record found so far, at Selfridge, shows overcast with a light wind (`cf-hillsdale-weather`).
+**The setting and the weather.** Van Horn later said the site was a park, not a marsh; the Air Force called it a swampy depression; the 1959 topographic map shows woods, a pond and a marshy stream at the arboretum. UPI's first story said thunderstorms lashed the area during the watch; the nearest hourly record found so far, at Selfridge, shows overcast with a light wind (`cf-hillsdale-weather`).
 
 ## 4. The week of 22–25 March
 
@@ -82,11 +82,11 @@ On the night of 23 March, teenagers planted a foil "saucer" in Northfield Townsh
 
 Thursday 24 March brought a burst of new reports:
 
-- **Delhi.** Four carloads of Washtenaw deputies, with Hynek called out to join them, watched a light near Delhi, west of Ann Arbor, for 45 minutes after an 8:30 p.m. call (`doc-detnews-1966-03-25-radar-picks-up`). A man walking on Huron River Drive near West Delhi Road told deputies he saw a disc with an iridescent glow and red end lights floating over the river, less than 40 yards away; the paper gives no date, but this was probably the same night (`rpt-1966-03-scio-huron-river`).
+- **Delhi.** Four carloads of Washtenaw deputies, with Hynek called out to join them, watched a light near Delhi, west of Ann Arbor, for 45 minutes after an 8:30 p.m. call (`doc-detnews-1966-03-25-radar-picks-up`). A man walking on Huron River Drive near West Delhi Road told deputies he saw a disc with an iridescent glow and red end lights floating over the river, less than 40 yards away; the paper gives no date (`rpt-1966-03-scio-huron-river`).
 - **Holland.** A couple near Holland reported a red-and-white circle crossing the highway in front of their car about 6:15 p.m. (`rpt-1966-03-24-holland`).
 - **Independence Township.** In Oakland County, two deputies and a crowd of residents watched colour-changing lights for about an hour from just before midnight (`rpt-1966-03-24-independence-twp`).
 
-**The radar claim.** This is where the wave's first radar story appeared. The Pontiac Press said flatly that Selfridge tracked the Independence object on radar. The Detroit News gave the chain: Oakland County deputies said Selfridge officers told them they had "something on the radar" in that area but would not say whether it could be identified; the AP had the sheriff's dispatcher quoting Selfridge to the same effect. At his press conference the next day, Hynek denied that Selfridge radar had picked up anything near Milford (`doc-dfp-1966-03-26-just-marsh-gas`). No Air Force record of the track has been found (`cf-independence-radar`). Whether later "Selfridge radar" retellings about 14 March drew on this 24 March claim is not known.
+**The radar claim.** This is where the wave's first radar story appeared. The Pontiac Press said flatly that Selfridge tracked the Independence object on radar. The Detroit News gave the chain: Oakland County deputies said Selfridge officers told them they had "something on the radar" in that area but would not say whether it could be identified; the AP had the sheriff's dispatcher quoting Selfridge to the same effect. At his press conference the next day, Hynek denied that Selfridge radar had picked up anything near Milford (`doc-dfp-1966-03-26-just-marsh-gas`). No Air Force record of the track has been found (`cf-independence-radar`).
 
 ### Friday 25 March: the press conference
 
@@ -112,7 +112,7 @@ Gerald Ford, the House Republican leader, whose district included Grand Rapids, 
 
 ### A story turns within a week
 
-On 31 March, an Ann Arbor News round-up reported that Hynek's initial report put the Hillsdale College sightings down to pranksters, because flares had been found nearby. That is not what he said at the conference, nor what his July report says. The flare prank of the 23rd had become, in print, the explanation for the sighting of the 21st (narrative drift, §13 of the worked example).
+On 31 March, an Ann Arbor News round-up reported that Hynek's initial report put the Hillsdale College sightings down to pranksters, because flares had been found nearby. At the conference, and in his July report, he gave marsh gas as the most likely cause (narrative drift, §13 of the worked example).
 
 ### More reports, fewer as April went on
 

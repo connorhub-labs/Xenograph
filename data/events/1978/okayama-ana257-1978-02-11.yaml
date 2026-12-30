@@ -37,8 +37,6 @@ objects_summary:
 explanation_families:
   - id: cigar_object
     label: A large cigar-shaped object
-  - id: plane_or_cloud
-    label: A distant plane's trail or a cloud
 members:
   reports:
     - rpt-1978-02-11-ana257-crew
@@ -53,8 +51,6 @@ members:
   analyses:
     - ana-matsumura-2001-ana257-cigar-smoke-trail
     - ana-creighton-2001-ana257-editor-note
-    - ana-xenograph-2026-ana257-figures
-    - ana-xenograph-2026-ana257-sky-and-air
   context:
     - ctx-astro-1978-02-11-okayama-sun
     - ctx-wx-1978-02-11-western-japan-upper-air
@@ -103,54 +99,19 @@ timeline:
       - ref: doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
         strength: secondary_only
 conflicts:
-  - id: cf-okayama-first-altitude
-    record: rpt-1978-02-11-ana257-crew
-    field: features.altitude
-    description: 'Where the object stood when first seen: at the plane''s height 10-20 nautical miles ahead, or
-      about 3,000 ft below (same page).'
-    status: open
-    candidates:
-      - value: Same altitude, 10-20 nautical miles ahead (p.12, first column)
-        refs:
-          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
-      - value: At first about 3,000 ft below, stationary (p.12, second column)
-        refs:
-          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
-    related_analyses:
-      - ana-xenograph-2026-ana257-figures
-    next_step: 'Lean: none; both are on one page. Next: look for an earlier Japanese printing of the account.'
-  - id: cf-okayama-bearing
-    record: rpt-1978-02-11-ana257-crew
-    field: details
-    description: 'Direction of the object: first seen ahead, or at 10 o''clock throughout.'
-    status: open
-    candidates:
-      - value: Ahead at first sight (p.12; first cockpit view, p.16)
-        refs:
-          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
-      - value: 10 o'clock unchanged from beginning to end (caption of the plan view, p.15)
-        refs:
-          - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
-    related_analyses:
-      - ana-xenograph-2026-ana257-figures
-    next_step: 'Lean: ahead at first, 10 o''clock once close. Next: find the original sketches or notes.'
   - id: cf-okayama-distance-size
     record: rpt-1978-02-11-ana257-crew
     field: features.size
-    description: 'Distance against apparent size: about 500 m off, or an apparent size like a Boeing 727 seen at
-      10 and later 7 miles.'
+    description: Two printed statements on how far off the object was and how large it looked.
     status: open
     candidates:
-      - value: About 500 m away and much larger than a DC-8 (pp.12, 14)
+      - value: About 500 m away and much larger than a DC-8 (captain, pp.12, 14)
         refs:
           - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
-      - value: Apparent size of a Boeing 727 at 10, later 7 miles (flight engineer, p.12)
+      - value: Apparent size of a Boeing 727 ten miles off, later seven miles off (flight engineer, p.12)
         refs:
           - doc-fsr-2001-12-matsumura-boeing-727-huge-cigar-over-japan
-    related_analyses:
-      - ana-xenograph-2026-ana257-figures
-    next_step: 'Lean: not resolved; the figures may come from different moments or from translation. Next: the interview
-      notes, if they survive.'
+    next_step: 'Next: the interview notes, if they survive.'
 open_questions:
   - id: oq-okayama-1978-record
     question: 'Is there any record made in 1978: a captain''s report to the airline, an area control log, a civil
@@ -158,16 +119,9 @@ open_questions:
     records:
       - rpt-1978-02-11-ana257-crew
   - id: oq-okayama-interview-date
-    question: When were the three interviews held, and did the account appear in Japanese before 2001?
-    records:
-      - rpt-1978-02-11-ana257-crew
-  - id: oq-okayama-flight-time
-    question: Why was the plane only over Okayama 83 minutes after the stated departure time?
-    records:
-      - rpt-1978-02-11-ana257-crew
-  - id: oq-okayama-traffic
-    question: Was other civil or military traffic, for instance from Japanese or United States bases, flying south
-      or south-west of the route at the time?
+    question: When were the three interviews held, and did the account appear in Japanese before 2001? The contents
+      lists of the monthly UFO to Uchu, nos. 30 to 60 (January 1978 to 1980), show no entry; the issues themselves
+      were not read.
     records:
       - rpt-1978-02-11-ana257-crew
 claims_ledger:
