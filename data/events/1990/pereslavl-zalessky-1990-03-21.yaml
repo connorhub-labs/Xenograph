@@ -37,6 +37,7 @@ members:
     - doc-knapp-1993-10-mufon-journal-soviet-ufo
     - doc-knapp-1994-mufon-proceedings-what-the-russians-know
     - doc-fsr-1990-09-unsigned-soviet-air-defences-baffled
+    - doc-mufon-2001-11-ilyin-kgb-blue-folder-reports
   analyses:
     - ana-maltsev-1990-04-unidentified-disc-statement
     - ana-rabochaya-tribuna-1990-04-editorial-reading
@@ -171,6 +172,7 @@ timeline:
       - ana-rabochaya-tribuna-1990-04-editorial-reading
     sources:
       - ref: doc-mufon-1990-06-journal-266-soviet-air-defenses
+        text: 'MUFON UFO Journal no. 266, printed pp. 8-9'
         strength: verified_ocr_or_transcription
   - when: 21 Jun 1990
     start: '1990-06-21'
@@ -201,6 +203,22 @@ timeline:
       - ana-hesemann-1991-popovich-lecture-retelling
     sources:
       - ref: doc-stringfield-1991-status-report-vi-inner-sanctum
+        strength: verified_ocr_or_transcription
+  - when: Nov 2001
+    start: 2001-11
+    what: 'The MUFON UFO Journal prints an article by a St. Petersburg engineer and translator (printed pp. 8-9) on reports
+      he says come from a KGB "Blue Folder" of UFO documents, his material said to be unpublished. Its last item is for
+      21 March 1990: town police in Alexandrov took calls, residents of Alexandrov, Strunino, Karabanov and villages
+      saw one or two objects between 20:00 and 23:30 with white flashes two or three seconds apart that resembled arc welding,
+      and in Karabanov one object is said to have hovered over a memorial with a ray lighting the ground. It adds that a
+      fighter flown by a lieutenant colonel (spelt Sementchenko) saw "a black body with two white flashing lights" against the
+      lights of Pereyaslavl-Zalessky and that the target changed direction and altitude within a range of 1000 m, and says
+      the Soviet military newspaper Krasnaya Zvezda published the pilot''s report. These are the translated report as the
+      writer prints it; the originals are not seen.'
+    records: []
+    sources:
+      - ref: doc-mufon-2001-11-ilyin-kgb-blue-folder-reports
+        text: 'MUFON UFO Journal no. 403, printed pp. 8-9'
         strength: verified_ocr_or_transcription
   - when: Dec 1995
     start: 1995-12
@@ -283,7 +301,25 @@ conflicts:
       - value: a different spelling in a Russian-language snippet seen in research (page not read)
         refs:
           - doc-ufonews-su-191-rabochaya-tribuna-reports
+      - value: Sementchenko, 'Lt. Col. A. A. Sementchenko' (a translated KGB report printed in the MUFON UFO Journal of
+          November 2001, p. 9)
+        refs:
+          - doc-mufon-2001-11-ilyin-kgb-blue-folder-reports
     next_step: Decode the Russian page or read the newspaper.
+  - id: cf-pz90-time-source
+    record: rpt-1990-03-21-pereslavl-semenchenko
+    field: observed.start
+    description: The period of the civilian sightings and the newspaper that printed the pilot's report.
+    status: open
+    candidates:
+      - value: radar post log from 21:19 to 22:05, the pilot's visual contact at 22:05 and a captain watching until 22:40; the
+          report printed in Rabochaya Tribuna of 19 April 1990 (Journal translation of June 1990, printed pp. 8-9)
+        refs:
+          - doc-mufon-1990-06-journal-266-soviet-air-defenses
+      - value: civilian sightings between 20:00 and 23:30; the pilot's report published by Krasnaya Zvezda (a translated KGB
+          report in the MUFON UFO Journal of November 2001, printed p. 9)
+        refs:
+          - doc-mufon-2001-11-ilyin-kgb-blue-folder-reports
   - id: cf-pz90-location
     record: rpt-1990-03-21-pereslavl-radar-post
     field: location
@@ -299,6 +335,10 @@ conflicts:
       - value: over a highway near Moscow (Hesemann)
         refs:
           - doc-stringfield-1991-status-report-vi-inner-sanctum
+      - value: the towns of Alexandrov, Strunino and Karabanov and nearby villages, with the pilot seeing the target against the
+          lights of Pereyaslavl-Zalessky (a translated KGB report, MUFON UFO Journal November 2001, p. 9)
+        refs:
+          - doc-mufon-2001-11-ilyin-kgb-blue-folder-reports
     next_step: The newspaper original.
 open_questions:
   - id: oq-pz90-original

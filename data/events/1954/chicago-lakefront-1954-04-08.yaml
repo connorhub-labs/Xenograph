@@ -53,6 +53,7 @@ members:
   - doc-davis-bloecher-1978-close-encounter-at-kelly
   - doc-leslie-adamski-1953-flying-saucers-have-landed
   - doc-chicago-dailies-1954-04-09-lakefront-lead
+  - doc-mufon-1981-05-bloecher-humanoid-report-from-chicago
   analyses:
   - ana-bluebook-1954-04-08-chicago-illinois-af-evaluation
   - ana-chicago-lakefront-1954-04-08-neighbour-balloon-remark
@@ -120,6 +121,23 @@ timeline:
     sources:
     - ref: doc-bb-1954-04-08-chicago-illinois-file-2962
       strength: verified_ocr_or_transcription
+  - when: May 1981
+    start: 1981-05
+    what: 'The MUFON UFO Journal prints Ted Bloecher''s "A Humanoid Report from Chicago, Illinois", from the Humanoid Study
+      Group''s archive (printed pp. 9-14). He says he and Richard Hall examined Blue Book case files in the autumn of 1974, and
+      reprints in full four papers: the Project 10073 record sheet, the Air Force district commander''s letter of 26 May 1954,
+      the Fifth Army letter of 26 April 1954 and the 16 April 1954 Summary of Information. His heading gives 4:30 p.m. (1640
+      CST), 30 minutes, closest proximity uncertain but probably no more than 500 feet, and a HumCat classification of
+      Type B. The printed record sheet gives 2230Z, 30 minutes and Unidentified. He adds a map, and a clipping of 6 March 1965
+      from a Florida newspaper about a robot-type creature at Brooksville and a Chicago tourist who says he saw a similar
+      one on the Lake Michigan shore. The heading and comments are Bloecher''s; the file papers are the Army''s and the
+      Air Force''s.'
+    records:
+      - bluebook-1954-04-08-chicago-illinois
+    sources:
+      - ref: doc-mufon-1981-05-bloecher-humanoid-report-from-chicago
+        text: 'MUFON UFO Journal no. 159, printed pp. 9-14'
+        strength: verified_ocr_or_transcription
   - when: '1976'
     start: '1976'
     what: NARA index of the Blue Book microfilm lists the case as file 2962.
@@ -164,6 +182,10 @@ conflicts:
   - value: 2203Z
     refs:
     - doc-bb-1954-04-08-chicago-illinois-file-2962
+  - value: 2230Z on the record sheet, and 4:30 p.m. (1640 CST) in Bloecher's heading (MUFON UFO Journal May 1981, printed
+      pp. 10 and 9)
+    refs:
+    - doc-mufon-1981-05-bloecher-humanoid-report-from-chicago
   - value: about 1630-1650 local
     refs:
     - doc-bb-1954-04-08-chicago-illinois-file-2962
@@ -182,14 +204,31 @@ conflicts:
     about 10 minutes later.
   status: open
   candidates:
-  - value: about 20 minutes
+  - value: about 20 minutes (also in the typed reprint of the summary, MUFON UFO Journal May 1981, printed p. 11)
     refs:
     - doc-bb-1954-04-08-chicago-illinois-file-2962
+    - doc-mufon-1981-05-bloecher-humanoid-report-from-chicago
   - value: about 10 minutes
     refs:
     - doc-nicap-1954-chronology
   related_analyses: []
   next_step: 'recheck the page image.'
+- id: cf-chicago-lakefront-distance
+  record: bluebook-1954-04-08-chicago-illinois
+  field: distance
+  description: How far away the object was.
+  status: open
+  candidates:
+  - value: about 3000 feet at her window; the Coast Guard report puts it 2000 to 3000 feet offshore at 200 to 300 feet up
+      (the Army summary, reprinted in the MUFON UFO Journal May 1981, printed p. 11)
+    refs:
+    - doc-mufon-1981-05-bloecher-humanoid-report-from-chicago
+  - value: closest proximity uncertain, probably no more than 500 feet (Bloecher's heading, MUFON UFO Journal May 1981,
+      printed p. 9)
+    refs:
+    - doc-mufon-1981-05-bloecher-humanoid-report-from-chicago
+  related_analyses: []
+  next_step: 'none beyond the file.'
 - id: cf-chicago-lakefront-neighbours
   record: bluebook-1954-04-08-chicago-illinois
   field: witnesses
