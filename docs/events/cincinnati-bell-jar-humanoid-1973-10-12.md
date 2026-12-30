@@ -12,14 +12,14 @@ A humanoid being was reported inside a transparent object like a "bell jar" at C
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 5 | 3 secondary_only, 1 located, 1 known_unlocated |
+| Documents | 6 | 3 secondary_only, 1 located, 1 known_unlocated, 1 verified_ocr |
 | People | 1 | 0 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 1 | 1 open |
 | Open questions | 3 |  |
-| Timeline entries | 2 |  |
+| Timeline entries | 3 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

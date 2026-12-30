@@ -52,14 +52,14 @@ The two readings have the same standing; neither is the answer. The editor's com
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 11 | 4 known_unlocated, 3 verified, 2 sought, 1 verified_ocr, 1 located |
+| Documents | 12 | 4 known_unlocated, 3 verified, 2 verified_ocr, 2 sought, 1 located |
 | People | 8 | 3 named (public role or publicly tied to the case), 0 groups, 5 pseudonymous individuals |
 | Analyses | 4 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
-| Conflicts | 7 | 7 open |
+| Conflicts | 8 | 8 open |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

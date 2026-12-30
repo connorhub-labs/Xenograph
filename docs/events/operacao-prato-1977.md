@@ -10,14 +10,14 @@ The intelligence section of the Brazilian Air Force's First Regional Air Command
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 15 | 0 Project Blue Book, 15 from other documents |
-| Documents | 29 | 20 verified, 7 verified_ocr, 1 located, 1 secondary_only |
+| Documents | 30 | 20 verified, 8 verified_ocr, 1 located, 1 secondary_only |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 10 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 9 | 9 open |
 | Open questions | 6 |  |
-| Timeline entries | 27 |  |
+| Timeline entries | 28 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
