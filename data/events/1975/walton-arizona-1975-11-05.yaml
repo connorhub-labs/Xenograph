@@ -60,6 +60,7 @@ members:
     - doc-apro-1976-03-bulletin
     - doc-apro-1976-07-bulletin
     - doc-apro-1976-08-unsigned-controversy-conclusion
+    - doc-apro-1983-03-lorenzen-what-is-a-skeptic
     - doc-azdailysun-1975-11-10-lie-detector-tests-face-6
     - doc-azdailysun-1975-11-15-saucer-man-offered-stress-test
     - doc-azdps-1975-11-10-polygraph-charts
@@ -522,6 +523,19 @@ timeline:
     sources:
       - ref: doc-si-1984-krai-review-klass
         strength: verified_primary
+  - when: Mar 1983 (APRO Bulletin)
+    start: 1983-03
+    what: 'The APRO editor, Coral Lorenzen, replying to a 1982 book by James Oberg (APRO Bulletin, Mar 1983, pp. 1-3), says the woodcutters did not
+      see the television programme he links them to and were not in a financial bind. Answering a question she says Klass put, why the
+      officer set to watch for the Waltons'' return did not see them re-enter Snowflake, she writes that she telephoned the man delegated to
+      watch, who told her the message to set up the watch came well after 2 a.m. and that no one knew what car to look for; she sets
+      this beside Duane Walton''s and Travis Walton''s account of a call at midnight and arrival in Snowflake by 1 a.m. The judgments of
+      Oberg and Klass in the article are hers.'
+    records:
+      - rpt-1975-11-11-heber-phone-call
+    sources:
+      - ref: doc-apro-1983-03-lorenzen-what-is-a-skeptic
+        strength: verified_ocr_or_transcription
   - when: 1 or 4 Feb 1993
     start: '1993-02-01'
     what: Cy Gilson retests Walton and two others for Jerry Black; all judged truthful.
@@ -790,6 +804,21 @@ conflicts:
           - doc-klass-1988-ufo-abductions-a-dangerous-game
           - doc-pnt-1993-03-03-wheres-walton
           - doc-kjzz-2025-07-03-walton-50-years
+  - id: cf-walton-return-watch
+    record: rpt-1975-11-11-heber-phone-call
+    field: details
+    description: Whether a watch for the Waltons' return was in place when they came back to Snowflake.
+    status: open
+    candidates:
+      - value: the call came at midnight, the men left for Heber at once and had Travis Walton back in Snowflake by 1 a.m. (Duane
+          Walton and Travis Walton, as relayed in APRO Bulletin, Mar 1983, p. 2)
+        refs:
+          - doc-apro-1983-03-lorenzen-what-is-a-skeptic
+      - value: the man delegated to watch did not see them enter; the message to set up the watch reached him well after 2 a.m.
+          and no one knew what car to look for (his answer to the APRO editor's telephone call, APRO Bulletin, Mar 1983, pp. 2-3)
+        refs:
+          - doc-apro-1983-03-lorenzen-what-is-a-skeptic
+    next_step: the sheriff's dispatch log.
   - id: cf-walton-pfeifer-date
     record: ana-pfeifer-1976-walton-polygraph
     field: date
