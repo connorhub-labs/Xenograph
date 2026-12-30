@@ -1,0 +1,40 @@
+id: ctx-astro-1974-03-01-vesta-evening
+record_type: context
+layer: astronomy
+about:
+  - evt-vesta-virginia-1974-03-01
+  - rpt-1974-03-01-vesta-hillside-object
+  - rpt-1974-03-01-vesta-neighbours-sound
+site:
+  name: Vesta, Patrick County, Virginia
+  lat: 36.72
+  lon: -80.36
+  note: Approximate, set by hand.
+time_window:
+  start: 1974-03-01T19:15-04:00
+  end: 1974-03-01T20:11-04:00
+  timezone: EDT (UTC-4)
+fact: On 1 March 1974 the Sun set at about 19:15 EDT and civil twilight ended at about 19:41, so 20:00 was in nautical
+  twilight (it ended about 20:11). At 20:00 the Moon, 53% lit, stood about 75 deg up in the south-west (azimuth
+  203 deg).
+values:
+  sunset_edt: '19:15'
+  civil_twilight_end_edt: '19:41'
+  nautical_twilight_end_edt: '20:11'
+  moon_altitude_deg_2000: 75
+  moon_azimuth_deg_2000: 203
+  moon_illuminated_fraction: 0.53
+method: Sunset and twilight from the NOAA solar formulae; Moon position and phase from a truncated low-precision
+  lunar series (good to about a degree).
+inputs:
+  - Site 36.72 N 80.36 W
+  - 1974-03-01 20:00 EDT
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Says what was in the sky, not what anyone saw. No weather record was consulted; hills around the site
+  are not modelled.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
