@@ -7,6 +7,19 @@ On the evening of Saturday 12 December 1987 fiery objects crossed the central Un
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/1987/eudora-climax-springs-oskaloosa-1987-12-12.yaml`, `evt-eudora-climax-springs-oskaloosa-1987-12-12`). Where the two disagree, the records win. Times are Central Standard Time.
 
 <!-- xenograph:counts evt-eudora-climax-springs-oskaloosa-1987-12-12 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 7 | 0 Project Blue Book, 7 from other documents |
+| Documents | 10 | 5 verified_ocr, 3 known_unlocated, 1 secondary_only, 1 verified |
+| People | 14 | 4 named (public role or publicly tied to the case), 5 groups, 5 pseudonymous individuals |
+| Analyses | 5 | 5 different authors |
+| Links | 0 |  |
+| Context facts | 1 | satellites 1 |
+| Conflicts | 4 | 4 open |
+| Open questions | 6 |  |
+| Timeline entries | 16 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 **Source mix.** Official: no official text read; NORAD's and the U.S. Air Force's attributions are known only as others relay them. Press: none read (three headlines of 14 December 1987 are listed). UFO-research: Gribble's article, a letter by Dan Wright, the recorded telephone call of one witness (as transcribed) and a web report of 2000 (second-hand). Skeptic: Fernandez, on the Climax Springs account only. Satellite observation: Molczan's catalogue and the CelesTrak catalogue. Academic: none. The official and press sides are thin, and everything about Eudora, Linn, St. Louis, Chesterfield and Oskaloosa rests on the one article.
