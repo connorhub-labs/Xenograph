@@ -1,0 +1,36 @@
+id: ctx-astro-1985-07-22-bulawayo-sun
+record_type: context
+layer: astronomy
+about:
+  - evt-bulawayo-1985
+  - rpt-1985-07-22-hawk-pilots-intercept
+  - rpt-1985-07-22-bulawayo-airport-object
+site:
+  name: Bulawayo, Zimbabwe
+  lat: -20.15
+  lon: 28.58
+  note: Approximate city position.
+time_window:
+  start: 1985-07-22T17:30+02:00
+  end: 1985-07-22T19:00+02:00
+  timezone: UTC+2
+fact: At Bulawayo on 22 July 1985 the Sun set at about 17:45 local time; civil twilight ended about 18:09 and nautical
+  twilight about 18:36.
+values:
+  sunset_local: '17:45'
+  civil_twilight_end_local: '18:09'
+  nautical_twilight_end_local: '18:36'
+method: Low-precision solar position formula, stepped by the minute; sunset at altitude -0.833 degrees, twilight at -6
+  and -12 degrees, sea-level horizon.
+inputs:
+  - 20.15 S, 28.58 E
+  - 22 July 1985, UTC+2
+generated_by:
+  script: sun.py
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Approximate to a few minutes. Says nothing about cloud or about the height at which an object would still
+  be in sunlight.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
