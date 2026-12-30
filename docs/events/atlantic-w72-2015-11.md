@@ -12,11 +12,11 @@ Four FAA "SkyWatch Incident Report" files, released on 11 December 2026 in PURSU
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
 | Documents | 4 | 4 located |
 | People | 2 | 0 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
-| Open questions | 6 |  |
+| Open questions | 5 |  |
 | Timeline entries | 7 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -38,7 +38,6 @@ The event is the four files and what they say; files D005-D012 of the same relea
 ## 3. Analyses
 
 - `ana-faa-skywatch-2015-2016-recurring-issue` (FAA, as printed): the files call the sightings a re-occurring issue and propose no identification (bearing neutral).
-- `ana-xenograph-2026-w72-2015-2016-vs-2013-2014`: a comparison of these files with the 2013-2014 Navy reports (same area and relaying facility; no file links them), responding to `ana-xenograph-2026-hazard-report-correspondence` (partly agrees).
 
 The analyses of the earlier W-72 period (Navy hazard-report cause factors, The War Zone, Mick West and others) are in `evt-virginia-beach-2014`; none addresses these four files.
 
@@ -52,7 +51,7 @@ The analyses of the earlier W-72 period (Navy hazard-report cause factors, The W
 
 ## 5. Open questions
 
-Six: stamp time base (`oq-w72-stamp-time-base`), the 25 November event (`oq-w72-25-nov-event`), redactions (`oq-w72-redactions`), whether radar and camera data were reviewed (`oq-w72-radar-camera`), any link to 2013-2014 (`oq-w72-link-2013-2014`), and the other FAA files (`oq-w72-other-faa-files`).
+Five: stamp time base (`oq-w72-stamp-time-base`), the 25 November event (`oq-w72-25-nov-event`), redactions (`oq-w72-redactions`), whether radar and camera data were reviewed (`oq-w72-radar-camera`), and the other FAA files (`oq-w72-other-faa-files`).
 
 ## 6. Source mix
 
