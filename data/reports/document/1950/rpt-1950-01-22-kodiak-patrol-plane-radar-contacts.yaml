@@ -1,0 +1,88 @@
+id: rpt-1950-01-22-kodiak-patrol-plane-radar-contacts
+record_type: report
+source: document
+source_ref:
+  document: doc-navy-1950-02-10-dio17nd-4-50-kodiak-phenomena
+  pages: 2-3
+  also:
+    - ref: doc-mufon-1979-09-maccabee-fbi-file-part-6-kodiak-alaska
+      pages: '8'
+      verification: verified_ocr
+category: aerial
+observed:
+  start:
+    origin: source_text
+    ref: doc-navy-1950-02-10-dio17nd-4-50-kodiak-phenomena
+    pages: '2'
+    verification: verified
+    as_written: 220240W January
+    value: 1950-01-22T02:40-10:00
+    precision: minute
+    status: known
+    note: Time suffix W read as the zone ten hours behind UTC.
+  end:
+    origin: source_text
+    ref: doc-navy-1950-02-10-dio17nd-4-50-kodiak-phenomena
+    pages: '2'
+    verification: verified
+    as_written: 0248W (second contact)
+    value: 1950-01-22T02:48-10:00
+    precision: minute
+    status: known
+    note: Time of the second contact; interference went on after it.
+location:
+  as_written: 20 miles north, then 10 miles southeast, of Naval Air Station Kodiak
+  verbatim: false
+  status: known
+  origin: manual
+  ref: doc-navy-1950-02-10-dio17nd-4-50-kodiak-phenomena
+  lat: 57.75
+  lon: -152.49
+  precision: region
+  uncertainty_mi: 25
+  note: Point set at Kodiak by hand; the contacts were at the stated offsets.
+witnesses:
+  count:
+    origin: source_text
+    ref: doc-navy-1950-02-10-dio17nd-4-50-kodiak-phenomena
+    pages: '2'
+    verification: verified
+    value: 2
+    as_written: patrol plane commander and radar operator
+    precision: lower_bound
+    status: known
+  kind:
+    - military
+  people:
+    - ref: person:smith-usn-vp1-1950
+      role: witness
+    - ref: person:gaskey-usn-1950
+      role: witness
+sensors:
+  - kind: radar
+    status: known
+    detail: 'Airborne radar: two contacts and intermittent interference; a sketch of the interference was an enclosure.'
+    refs:
+      - ref: doc-navy-1950-02-10-dio17nd-4-50-kodiak-phenomena
+        pages: '2'
+        verification: verified
+details:
+  - origin: source_text
+    ref: doc-navy-1950-02-10-dio17nd-4-50-kodiak-phenomena
+    pages: '2'
+    verification: verified
+    text: The commander asked the control tower about known traffic in the area and was told there was none.
+  - origin: source_text
+    ref: doc-navy-1950-02-10-dio17nd-4-50-kodiak-phenomena
+    pages: '2'
+    verification: verified
+    text: Contact was lost, but intermittent interference continued.
+summary: A Navy report says that on 22 January 1950 a patrol plane on the Kodiak security patrol had an unidentified radar
+  contact 20 miles north of the naval air station at 0240 and another 10 miles southeast of it at 0248, with intermittent
+  radar interference of a kind the operator had not met before.
+privacy:
+  names_removed: false
+  note: Navy personnel on duty, named by surname as already published.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude, Sonnet 5.6)

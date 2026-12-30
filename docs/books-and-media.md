@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 142 | 106 | 76 | 272 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 185 | 166 | 90 | 360 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -614,6 +614,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *UFOs Over Arizona (Preston Dennett)* (`doc-dennett-ufos-over-arizona`) | Preston Dennett | n.d. | Known second-hand | [Reported crash and recovery near Kingman, Arizona](events/kingman-arizona-1953.md) |  |
 | *UFOs Over Nevada (book): pointer only* (`doc-unknown-ufos-over-nevada-book`) | not checked | n.d. | Not located | [Lathrop Wells, Nevada, 26 August 1952](events/lathrop-wells-1952.md) |  |
 | *UFOs, African Encounters* (`doc-hind-ufos-african-encounters`) | Cynthia Hind | n.d. | Not located | [Umvuma to Beit Bridge road, Rhodesia, 30-31 May 1974](events/umvuma-beit-bridge-1974.md) |  |
+| *UFOs: A History, 1950 January-March (pages on Kodiak)* (`doc-gross-ufos-a-history-1950-jan-mar-kodiak`) | Loren E. Gross | n.d. | Pages or parts checked | Kodiak, Alaska, 22-23 January 1950 (`evt-kodiak-alaska-1950-01-22`) |  |
 | *UFOs: A History, 1952 August (Loren E. Gross), San Antonio entry cited on pp. 15, 30-31* (`doc-gross-1952-ufos-history-aug-sanantonio19520807`) | Loren E. Gross | n.d. | Not located | [Four round objects seen over about 70 minutes from a yard in San Antonio, Texas, 7 August 1952](events/san-antonio-texas-1952-08-07.md) |  |
 | *UFOs: A History, 1952 June-July 20 (Loren E. Gross), pp. 35-36 cited for Lexington* (`doc-gross-1952-ufos-history-jun-jul20`) | Loren E. Gross | n.d. | Not located | [Lexington (Hanscom Field), Massachusetts, 1 July 1952](events/lexington-massachusetts-1952-07-01.md) |  |
 | *UFOs: A History, 1952 June-July 20 (Loren E. Gross), printed p. 24 (McChord AFB section)* (`doc-gross-1952-ufos-history-jun-jul20-mcchord-p24`)<br>Section of UFOs: A History, 1952 June-July 20 (Loren E. Gross) | Loren E. Gross | n.d. | Pages or parts checked | [McChord AFB, Washington, 17 June 1952 (lights near the base seen by many observers, with F-94s in the air)](events/mcchord-afb-washington-1952-06-17.md) |  |
