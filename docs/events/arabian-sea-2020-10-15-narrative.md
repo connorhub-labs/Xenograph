@@ -1,4 +1,4 @@
-# Arabian Sea, 15 October 2020: one form that disagrees with itself
+# Arabian Sea, 15 October 2020: one range fouler form
 
 *Companion to `evt-arabian-sea-2020-10-15` and [arabian-sea-2020-10-15.md](arabian-sea-2020-10-15.md). The sources are thin: one official page, a paired clip not viewed and a few later pages. This account is short for that reason.*
 
@@ -12,21 +12,17 @@ The page is a range fouler form (`doc-pursue-dow-uap-d044`), released to AARO in
 
 ## 2. Two motions and two places
 
-The box labelled direction/speed reads 261/30, which is a different heading and speed from the narrative (`cf-arabian1015-motion`). The grid, 40Q BD with digits partly redacted, is about 54.5 degrees east, 17 degrees north (computed), off the coast of Oman. The Gulf of Aden is west of 52 degrees east. The unit's form of 4 September uses the same wording and that one does sit in the Gulf of Aden (`rpt-2020-09-04-gulf-of-aden-range-fouler`); a reused sentence is a possible cause but is not shown (`cf-arabian1015-place`).
+The box labelled direction/speed reads 261/30, which is a different heading and speed from the narrative (`cf-arabian1015-motion`). The grid, 40Q BD with digits partly redacted, is about 54.5 degrees east, 17 degrees north (computed), off the coast of Oman. The narrative on the form says the plane was over the Gulf of Aden (`cf-arabian1015-place`).
 
-## 3. Geometry
+## 3. The paired clip
 
-A slant range of 4.06 nautical miles at 50 degrees down means the line of sight drops about 18,900 feet, close to the plane's whole height. The range therefore reaches roughly to the sea. The form does not say whether it was measured to the object or to the water behind it (`ana-xenograph-2026-arabian-sea-2020-10-15-file-check`).
+The catalog pairs D044 with `doc-pursue-dow-uap-pr040`, a 63-second infrared clip. AARO's text, as published with it, says an area of contrast brightens, the original reporter paused the playback to circle it and label it a small thermal signature, and the sensor then pans to keep it in view. The place given is Arabian Gulf and the date is not stated; the DVIDS page carries 1 January 2020. The clip was not viewed (`cf-arabian1015-clip`).
 
-## 4. The paired clip
+## 4. Readings
 
-The catalog pairs D044 with `doc-pursue-dow-uap-pr040`, a 63-second infrared clip. AARO's text, as published with it, says an area of contrast brightens, the original reporter paused the playback to circle it and label it a small thermal signature, and the sensor then pans to keep it in view. The place given is Arabian Gulf and the date is not stated; the DVIDS page carries 1 January 2020, which looks like a placeholder. The clip was not viewed (`cf-arabian1015-clip`).
+An independent page reads the case as unresolved and remarks that the cold appearance would fit a metallic or non-thermal object (`ana-uapanalysis-2026-arabian-sea-2020-10-15`). It quotes the heading as 31.9 degrees while its commentary says 319. A second independent listing gives place Arabian Sea under a Gulf of Aden title (`doc-uapatlas-2026-d044`). A preprint by Jacob Haqq-Misra and Ravi Kopparapu, on all the videos of the release, concludes that speed cannot be recovered without range, observer velocity and viewing angles; it does not name PR040 in its abstract (`ana-haqqmisra-kopparapu-2026-pursue-velocity-limits`).
 
-## 5. Readings
-
-An independent page reads the case as unresolved and remarks that the cold appearance would fit a metallic or non-thermal object, which is its own suggestion; the form does not tick "metallic" (`ana-uapanalysis-2026-arabian-sea-2020-10-15`). It quotes the heading as 31.9 degrees while its commentary says 319. A second independent listing gives place Arabian Sea under a Gulf of Aden title (`doc-uapatlas-2026-d044`). A preprint by Jacob Haqq-Misra and Ravi Kopparapu, on all the videos of the release, concludes that speed cannot be recovered without range, observer velocity and viewing angles; it does not name PR040 in its abstract (`ana-haqqmisra-kopparapu-2026-pursue-velocity-limits`).
-
-## 6. What changed between first report and retelling
+## 5. What changed between first report and retelling
 
 | Topic | The form (October 2020) | Later (2026) |
 |---|---|---|
@@ -36,7 +32,6 @@ An independent page reads the case as unresolved and remarks that the cold appea
 
 ## Still open
 
-- Which motion is correct, and the plane's own course.
+- The object's motion, and the plane's own course.
 - Whether PR040 is this contact.
-- Whether the range was to the object.
 - Any AARO assessment, newspaper account or case-specific skeptic study: none found.

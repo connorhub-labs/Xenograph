@@ -4,7 +4,7 @@
 
 ## Summary
 
-A U.S. Air Force surveillance flight that left at 22:49Z on 1 October 2020 and landed at 19:53Z on 2 October reported observing one UAP at 18:29Z. The mission narrative points to "observation line 1" for the details. No observation section appears in the eight pages the Department of War released, so nothing is known about the object's look, motion, height, position or the sensor that saw it. The catalog dates the file 1 October and places it at the Strait of Hormuz. No recording, official assessment, press account or skeptic study of this file was found.
+A U.S. Air Force surveillance flight that left at 22:49Z on 1 October 2020 and landed at 19:53Z on 2 October reported observing one UAP at 18:29Z. The mission narrative points to "observation line 1" for the details. No observation section appears in the eight pages the Department of War released, and the released pages give no look, motion, height or position for the object and do not name the sensor that saw it. The catalog dates the file 1 October and places it at the Strait of Hormuz. No recording, official assessment, press account or skeptic study of this file was found.
 
 ## 1. The report
 
@@ -16,11 +16,11 @@ The narrative reads that at 18:29Z the flight observed one UAP, "see observation
 
 ## 3. Date and place
 
-The catalog gives 1 October. The report's own times put the observation on 2 October, and the take-off was on 1 October (`cf-hormuz1001-date`). The catalog's "Strait of Hormuz" is the report's mission area, which also covers the Arabian Gulf and the Gulf of Oman; no position for the sighting is released.
+The catalog gives 1 October. The report's own times put the observation on 2 October, and the take-off was on 1 October (`cf-hormuz1001-date`). The catalog gives the place as the Strait of Hormuz. The report's mission area is the Arabian Gulf, the Strait of Hormuz and the Gulf of Oman; no position for the sighting is released.
 
 ## 4. Readings
 
-An independent page on the released files notes that the observation text did not survive its text extraction and lowers its confidence (`ana-uapanalysis-2026-strait-of-hormuz-2020-10-02`). Reading the page images shows the section is absent from the released copy, not merely garbled (`ana-xenograph-2026-strait-of-hormuz-2020-10-01-file-check`). Neither proposes any identification.
+An independent page on the released files notes that the observation text did not survive its text extraction and lowers its confidence (`ana-uapanalysis-2026-strait-of-hormuz-2020-10-02`). It proposes no identification.
 
 ## 5. What changed between first report and retelling
 

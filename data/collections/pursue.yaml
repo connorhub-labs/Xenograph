@@ -879,8 +879,7 @@ release_status:
   next_expected:
     status: not_stated
     note: no date announced as of 21 December 2026; the department said it is working on the next release and posts
-      files on a rolling basis every few weeks (doc-militaryspot-2026-12-14-dow-statement-release-9, doc-aa-2026-12-11-release-9);
-      at the pace so far, early to mid-January 2027 would fit, which is our arithmetic, not an announcement
+      files on a rolling basis every few weeks (doc-militaryspot-2026-12-14-dow-statement-release-9, doc-aa-2026-12-11-release-9)
   watch: a scheduled check (Mondays and Thursdays) downloads the site's catalog (uap-data.csv)
     and, when a release date appears that is not recorded, keeps a dated copy of the catalog, puts a NEW RELEASE
     item at the top of the event queue and logs a hub timeline event; the release then gets its own entry here (id,
@@ -1712,7 +1711,6 @@ members:
     - evt-california-2024-09-17
     - evt-minot-north-dakota-1960s
   analyses:
-    - ana-xenograph-2026-pursue-catalog-quality
     - ana-dow-2026-pursue-caveats
     - ana-west-2026-pursue-old-and-weak
     - ana-kirkpatrick-2026-context
@@ -1963,8 +1961,7 @@ conflicts:
       - value: about 160, at least 100 redacted (DefenseScoop)
         refs:
           - doc-defensescoop-2026-05-14-first-pursue-drop
-    next_step: '"Lean: the catalog may have been revised after launch (merged or moved entries). Next: compare an
-      archived copy of the 8 May catalog or The Black Vault''s release-1 archive."'
+    next_step: 'Next: compare an archived copy of the 8 May catalog or The Black Vault''s release-1 archive.'
   - id: cf-pursue-r06-count
     record: col-pursue
     field: releases
@@ -2011,8 +2008,21 @@ conflicts:
         refs:
           - doc-tnnd-2026-12-11-smoke-object
           - doc-earthsky-2026-12-16-release-9
-    next_step: '"Lean: none. The memorandum is dated 2026 in its title; the incident date may be a catalog error of the
-      kind in oq-pursue-incident-dates. Next: read the memorandum (downloaded, not yet read)."'
+    next_step: 'Next: read the memorandum (downloaded, not yet read).'
+  - id: cf-pursue-incident-dates
+    record: doc-pursue-catalog-2026
+    field: incident date
+    description: The year of the incident for seven catalog entries (DOW-UAP-D051, D165, D186, D201, PR166, PR168, PR169).
+    status: open
+    candidates:
+      - value: 'the year in the entry title: D051 2023, D165 2023, D186 2010, D201 1957, PR166 2020, PR168 2026, PR169 2023'
+        refs:
+          - doc-pursue-catalog-2026
+      - value: 'the incident-date column: D051 3/23/26, D165 7/15/05, D186 12/10/26, D201 5/10/05, PR166 7/12/05, PR168
+          7/18/05, PR169 7/15/05'
+        refs:
+          - doc-pursue-catalog-2026
+    next_step: 'Next: the dates in the files themselves.'
 open_questions:
   - id: oq-pursue-incident-dates
     question: For the entries whose catalog incident date disagrees with the year in their own title (e.g. DOW-UAP-D201,

@@ -12,11 +12,11 @@ A U.S. Air Force crew's one-page range fouler form records a round, cold object 
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 6 | 4 verified, 2 located |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 3 | 3 different authors |
+| Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
-| Open questions | 3 |  |
+| Open questions | 2 |  |
 | Timeline entries | 4 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -40,7 +40,6 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Analysis | Author | Reading |
 |---|---|---|
 | `ana-uapanalysis-2026-arabian-sea-2020-10-15` | UAP Analysis | unresolved; a cold look could fit a metallic object |
-| `ana-xenograph-2026-arabian-sea-2020-10-15-file-check` | Xenograph | motion and place disagree within the form |
 | `ana-haqqmisra-kopparapu-2026-pursue-velocity-limits` | Haqq-Misra and Kopparapu | speed cannot be recovered from the videos without range (all clips, not this one) |
 
 ## Leads not yet followed

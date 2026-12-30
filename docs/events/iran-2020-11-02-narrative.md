@@ -16,7 +16,7 @@ The first line gives one unidentified aerial phenomenon near a grid in square 39
 
 ## 3. The place
 
-Square 39R WK lies roughly 51 to 52 degrees east and 26 to 27 degrees north: the central Persian Gulf (computed from the grid letters). The digits that would narrow it are redacted. "Iran" in the catalog is not said of the observations by the report (`cf-iran1102-place`, `ana-xenograph-2026-iran-2020-11-02-file-check`).
+Square 39R WK lies roughly 51 to 52 degrees east and 26 to 27 degrees north: the central Persian Gulf (computed from the grid letters). The digits that would narrow it are redacted. The catalog gives the place as Iran (`cf-iran1102-place`).
 
 ## 4. The two clips
 
@@ -37,5 +37,5 @@ An independent page treats the first line as a sighting at unknown altitude over
 ## Still open
 
 - Whether the clips match the two lines.
-- What the bearing means, and the objects' heights, sizes and speeds.
+- Whether 080 is a bearing from the plane or a course, and the objects' heights, sizes and speeds.
 - Any AARO assessment, newspaper account or case-specific skeptic study: none found.

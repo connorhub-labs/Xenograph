@@ -24,7 +24,6 @@ members:
     - doc-uapanalysis-2026-strait-of-hormuz-2020-09-16
   analyses:
     - ana-uapanalysis-2026-strait-of-hormuz-2020-09-16
-    - ana-xenograph-2026-strait-of-hormuz-2020-09-16-file-check
 timeline:
   - when: 15 September 2020, 23:02Z
     start: '2020-09-15T23:02:00Z'
@@ -59,19 +58,6 @@ timeline:
       - ref: doc-pursue-dow-uap-d062
         strength: verified_primary
 conflicts:
-  - id: cf-hormuz0916-altitude
-    record: rpt-2020-09-16-persian-gulf-uap-misrep
-    field: features.altitude
-    description: The object's altitude.
-    status: open
-    candidates:
-      - value: An estimated 1,800 feet (catalog description)
-        refs:
-          - doc-pursue-dow-uap-d062
-      - value: No altitude for the object on any page of the file
-        refs:
-          - doc-pursue-dow-uap-d062
-    next_step: Ask the publisher which page the figure comes from; FL180 (18,000 ft) is the reporting plane's height.
   - id: cf-hormuz0916-place
     record: rpt-2020-09-16-persian-gulf-uap-misrep
     field: location
@@ -84,7 +70,6 @@ conflicts:
       - value: Grid 39R VM, northern Persian Gulf (page 000008; position computed)
         refs:
           - doc-pursue-dow-uap-d062
-    next_step: The mission area covered the Gulf, the Strait and the Gulf of Oman; the grid is the observation line itself.
 open_questions:
   - id: oq-hormuz0916-video
     question: Is the video of the 17:32Z observation held, and does it match any released clip?
@@ -93,7 +78,7 @@ open_questions:
   - id: oq-hormuz0916-figure
     question: Where does the catalog's 1,800 feet come from?
     records:
-      - ana-xenograph-2026-strait-of-hormuz-2020-09-16-file-check
+      - doc-pursue-dow-uap-d062
   - id: oq-hormuz0916-aaro
     question: Has AARO assessed this report? No case-specific assessment was found.
     records:
