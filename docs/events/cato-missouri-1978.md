@@ -62,7 +62,7 @@ All 16 are open. Each version and its source is set out in the record.
 | `cf-cato-child` | a 16-year-old or a 3-year-old grandson at the window |
 | `cf-cato-ages` | daughter 36 or 37; grandson 16 or 15 |
 | `cf-cato-call-time` | call to the sheriff at 11:00 a.m. or about 11:30 p.m. |
-| `cf-cato-balloon-distance` | launch site to farm: 14 to about 19.5 miles |
+| `cf-cato-balloon-distance` | launch site to farm: 14 or 17 miles, or 15 to Jenkins with the farm 4.5 miles beyond the town |
 | `cf-cato-radiation-survey` | whose 44-foot radiation survey it was |
 | `cf-cato-weekday` | Sunday, or Thursday |
 
