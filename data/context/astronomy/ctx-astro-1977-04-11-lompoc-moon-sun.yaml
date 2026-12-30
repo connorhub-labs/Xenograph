@@ -1,0 +1,41 @@
+id: ctx-astro-1977-04-11-lompoc-moon-sun
+record_type: context
+layer: astronomy
+about:
+- evt-lompoc-california-1977-04-11
+- rpt-1977-04-11-lompoc-airliner-film
+site:
+  name: Lompoc, California
+  lat: 34.64
+  lon: -120.46
+  note: Town position; the airliner position is only approximately known.
+time_window:
+  start: 1977-04-11T00:00-08:00
+  end: 1977-04-11T23:59-08:00
+  timezone: Pacific Standard Time (UTC-8); daylight time began on 24 April 1977
+fact: On 11 April 1977 at this position the Moon was a waning crescent, 39 percent illuminated; it rose at 01:28, made its
+  upper transit at 06:55 and set at 12:27 PST. The last quarter was on 10 April. The Sun rose at 05:35 PST.
+values:
+  moon_illum_pct: 39
+  moon_rise_pst: 01:28
+  moon_transit_pst: 06:55
+  moon_set_pst: '12:27'
+  sun_rise_pst: 05:35
+method: Values returned by the U.S. Naval Observatory one-day rise, set and transit service for the date and position (ground
+  level).
+inputs:
+- Date 1977-04-11
+- 34.64 N, 120.46 W
+- UTC-8
+data_source:
+- name: U.S. Naval Observatory, Astronomical Applications API (rstt/oneday)
+  url: https://aa.usno.navy.mil/api/rstt/oneday?date=1977-04-11&coords=34.64,-120.46&tz=-8
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Computed for ground level, not for an airliner at altitude; says nothing about what anyone saw.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
