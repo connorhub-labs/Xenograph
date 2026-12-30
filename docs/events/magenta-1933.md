@@ -96,13 +96,12 @@ The workers hurt by lightning in 1933 are not named.
 | `ana-giovanelli-marconi-2024-rs33` | Giovanelli Marconi | Agrees that RS/33 existed |
 | `ana-vatican-archive-2024-no-document` | Grilli (Vatican archive) | No such document |
 | `ana-ufofeed-2026-what-documents-establish` | UFO Feed | Neither forgery nor authenticity shown |
-| `ana-xenograph-2026-magenta-place` | compilers | No 1933 source read names Magenta |
 
 They are listed by date, not ranked.
 
 ## 6. Conflicts
 
-`cf-mg33-date`, `cf-mg33-place`, `cf-mg33-landing-or-crash`, `cf-mg33-shape`, `cf-mg33-occupants`, `cf-mg33-us-transfer`, `cf-mg33-pope`, `cf-mg33-ddc-date`, `cf-mg33-rs33-head` and `cf-mg33-forensic-scope`, all open. Each has its candidates and a "Lean / Next" line in the event record.
+`cf-mg33-date`, `cf-mg33-place`, `cf-mg33-landing-or-crash`, `cf-mg33-shape`, `cf-mg33-occupants`, `cf-mg33-us-transfer`, `cf-mg33-pope`, `cf-mg33-ddc-date`, `cf-mg33-rs33-head` and `cf-mg33-forensic-scope`, all open. Each has its candidates in the event record.
 
 ## 7. Open questions
 
