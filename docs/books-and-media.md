@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
-| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
+| [Books](#books) | 3 | 5 | 141 | 108 | 76 | 272 | 605 |
+| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 15 | 2 | 8 | 26 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 169 | 90 | 360 | **816** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -300,6 +300,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *An Early U.F.O. Scrap Book (Girard), p. 118: a clipping on the Norwegian denial* (`doc-girard-1989-early-ufo-scrapbook`) | Girard | 1989 | Known second-hand | [Press story of a disc recovered on Spitsbergen](events/spitsbergen-1952.md) |  |
 | *Controversy of the Circles* (`doc-bufora-1989-controversy-of-the-circles`) | BUFORA | 1989 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *MUFON 1989 International UFO Symposium Proceedings, pp. 13-30 (Coyne case)* (`doc-mufon-1989-symposium-coyne`)<br>Section of MUFON 1989 International UFO Symposium Proceedings | Mutual UFO Network | 1989 | Not located | [Army Reserve helicopter near Mansfield, Ohio (the Coyne incident), 18 October 1973](events/coyne-1973.md) |  |
+| *Nighteyes* (`doc-reeves-stevens-1989-nighteyes`) | Garfield Reeves-Stevens | 1989 | Pointer only | Brooklyn Bridge, Manhattan, New York, 30 November 1989 (the "Linda Cortile" case) (`evt-new-york-brooklyn-bridge-1989`) |  |
 | *The Circles Effect and its Mysteries* (`doc-meaden-1989-circles-effect`) | G. T. Meaden | 1989 | Not located | [Tully, Queensland: object reported rising from a lagoon and a 'nest' of flattened reeds](events/tully-reed-nest-1966.md) |  |
 | *The UFO Casebook (pp. 135-138, Crittenden, Virginia entry)* (`doc-randle-1989-ufo-casebook`) | Kevin D. Randle | 1989 | Not located | [Crittenden, Virginia: hum and amber lights over houses, 17 January 1969](events/crittenden-virginia-1969-01-17.md) |  |
 | *Visitations? Manitoba UFO Experiences (Chris A. Rutkowski, 1989)* (`doc-rutkowski-visitations-manitoba-1989`) | Chris A. Rutkowski | 1989 | Known second-hand | [Landed oval object and small figure near MacGregor, Manitoba, 24 October 1970](events/macgregor-manitoba-1970.md) |  |
@@ -357,6 +358,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The OZ Files* (`doc-chalker-1996-oz-files-sea-fury`) | Bill Chalker | 1996 | Known second-hand | [Sea Fury lights and Nowra radar, New South Wales, 31 August 1954](events/nowra-1954.md) |  |
 | *The Oz Files: The Australian UFO Story* (`doc-chalker-1996-the-oz-files`) | Bill Chalker | 1996 | Not located | [Grafton, New South Wales, August 1969: a fall of white filaments over the Clarence River and an elongated white mass](events/grafton-filament-fall-1969.md) |  |
 | *Top Secret/Majic* (`doc-friedman-1996-top-secret-majic`) | Stanton T. Friedman | 1996 | Pointer only | [MJ-12: the Cutler-Twining memo reported found at the National Archives](events/mj12-cutler-twining-find-1985-07.md); [MJ-12: undeveloped film with the 'Eisenhower briefing' reaches Jaime Shandera](events/mj12-film-shandera-1984-12.md); [MJ-12: the papers are made public and first reported, 1987](events/mj12-public-release-1987.md); [MJ-12 (the Majestic 12 documents)](topics/mj-12.md) |  |
+| *Witnessed: The True Story of the Brooklyn Bridge UFO Abductions* (`doc-hopkins-1996-witnessed`) | Budd Hopkins | 1996 | Pointer only | Brooklyn Bridge, Manhattan, New York, 30 November 1989 (the "Linda Cortile" case) (`evt-new-york-brooklyn-bridge-1989`) |  |
 | *Chupacabras and Other Mysteries* (`doc-moca-1997-corrales-chupacabras-and-other-mysteries`) | Scott Corrales | 1997 | Not located | [Moca, San Juan and Ponce, Puerto Rico, January to July 1975](events/moca-puerto-rico-1975.md) |  |
 | *Karl T. Pflock, "The Best Hoax in UFO History?" (1997)* (`doc-pflock-1997-nicap-palm-beach-scoutmaster`) | Karl T. Pflock | 1997 | Read in full | [Palm Beach County, Florida, 19 August 1952 (the "Florida scoutmaster": lights in scrub, a dark disc, a fireball, burns)](events/palm-beach-florida-1952-08-19.md) |  |
 | *Kevin D. Randle, Project Blue Book Exposed (1997), pp. 65-75* (`doc-randle-1997-project-blue-book-exposed-palm-beach`) | Kevin D. Randle | 1997 | Not located | [Palm Beach County, Florida, 19 August 1952 (the "Florida scoutmaster": lights in scrub, a dark disc, a fireball, burns)](events/palm-beach-florida-1952-08-19.md) |  |
@@ -672,6 +674,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The Phenomenon* (`doc-fox-2020-the-phenomenon`) | James Fox | 2020 | Documentary film | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Ariel Phenomenon* (`doc-nickerson-2022-ariel-phenomenon`) | Randall Nickerson | 2022 | Documentary film | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Moment of Contact* (`doc-fox-2022-moment-of-contact`) | James Fox | 2022 | Documentary film | Pointer only | [Varginha, Brazil, January 1996 (reported creature sightings, captures and transfer)](events/varginha-1996.md) |  |
+| *The Manhattan Alien Abduction* (`doc-netflix-2024-10-30-manhattan-alien-abduction`) | Netflix | 2024 | Documentary film | Pointer only | Brooklyn Bridge, Manhattan, New York, 30 November 1989 (the "Linda Cortile" case) (`evt-new-york-brooklyn-bridge-1989`) |  |
 | *The Age of Disclosure* (`doc-ageofdisclosure-2025-film`) | Dan Farah | 2025 | Documentary film | Pointer only | [Red square object reported at Vandenberg Air Force Base, California, 14 October 2003](events/vandenberg-2003.md); [Crash retrievals](topics/crash-retrievals.md) |  |
 | *S4: The Bob Lazar Story (documentary, dir. Luigi Vendittelli)* (`doc-vendittelli-2026-s4-lazar-story`) | Luigi Vendittelli (director) | 2026 | Documentary film | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Film: The Shag Harbour U.F.O. Incident (LAC film item 418947)* (`doc-lac-film-418947-shag-harbour-incident`) | not stated | n.d. | Documentary film | Pointer only | [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md) |  |
