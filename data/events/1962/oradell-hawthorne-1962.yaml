@@ -298,6 +298,8 @@ conflicts:
         refs:
           - doc-bb-1962-09-oradell-new-jersey-file
           - doc-nicap-1962-10-ufo-investigator-new-jersey
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
+          - doc-njaap-1963-02-bulletin-v2n1
   - id: cf-orh62-water
     record: rpt-1962-09-15-oradell-reservoir-three-boys
     field: features.motion
@@ -325,8 +327,9 @@ conflicts:
       - value: Men working on the Haworth side
         refs:
           - doc-bb-1962-09-oradell-new-jersey-file
-      - value: One man working
+      - value: One man working near the Haworth side
         refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
           - doc-njaap-1963-02-bulletin-v2n1
           - doc-nicap-1962-10-ufo-investigator-new-jersey
   - id: cf-orh62-count15
@@ -352,6 +355,7 @@ conflicts:
     candidates:
       - value: 15 September
         refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
           - doc-njaap-1962-09-bulletin-v1n6
       - value: 16 September
         refs:
@@ -372,6 +376,7 @@ conflicts:
           - doc-bb-1962-09-hawthorne-new-jersey-file
       - value: Five, among nine persons
         refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
           - doc-njaap-1963-02-bulletin-v2n1
       - value: Over a dozen
         refs:
@@ -398,9 +403,10 @@ conflicts:
       - value: The Record; balloon with balsa frame and radio-controlled motor
         refs:
           - doc-njaap-1962-09-bulletin-v1n6
-      - value: Oradell police; aluminum-coated model planes on helium balloons
+      - value: Oradell police (NICAP, which describes aluminum-coated model planes on helium balloons; Collins)
         refs:
           - doc-nicap-1962-10-ufo-investigator-new-jersey
+          - doc-collins-2020-new-jersey-flap
     related_analyses:
       - ana-pranksters-1962-balloon-letter
   - id: cf-orh62-vecchio
@@ -447,6 +453,120 @@ conflicts:
       - value: About 1,000 ft (24 September)
         refs:
           - doc-njaap-1963-02-bulletin-v2n1
+  - id: cf-orh62-description
+    record: rpt-1962-09-15-oradell-reservoir-three-boys
+    field: features.shape
+    description: Which sighting the description of a band, spots and a fin belongs to.
+    status: open
+    candidates:
+      - value: The 15 September object
+        refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
+          - doc-collins-2020-new-jersey-flap
+      - value: The 16 September object
+        refs:
+          - doc-njaap-1963-02-bulletin-v2n1
+  - id: cf-orh62-tracks
+    record: rpt-1962-09-15-oradell-reservoir-three-boys
+    field: details
+    description: When and by whom tracks were found.
+    status: open
+    candidates:
+      - value: Banana-shaped tracks reported in Emerson, dated 15 September
+        refs:
+          - doc-njaap-1962-09-bulletin-v1n6
+      - value: Found by the 15 September boys the next morning
+        refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
+      - value: Found by the 16 September youths on returning later
+        refs:
+          - doc-njaap-1963-02-bulletin-v2n1
+  - id: cf-orh62-manran
+    record: rpt-1962-09-16-oradell-reservoir-second-sighting
+    field: details
+    description: On which evening a man shown the object ran off.
+    status: open
+    candidates:
+      - value: 15 September
+        refs:
+          - doc-bb-1962-09-oradell-new-jersey-file
+      - value: 16 September, a fisherman
+        refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
+          - doc-njaap-1963-02-bulletin-v2n1
+  - id: cf-orh62-teterboro
+    record: rpt-1962-09-15-oradell-reservoir-three-boys
+    field: details
+    description: What Teterboro Airport said about planes.
+    status: open
+    candidates:
+      - value: No missing plane, with some still in the air
+        refs:
+          - doc-bb-1962-09-oradell-new-jersey-file
+      - value: No planes scheduled in the area
+        refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
+          - doc-njaap-1963-02-bulletin-v2n1
+  - id: cf-orh62-departure21
+    record: rpt-1962-09-21-hawthorne-braen-quarry
+    field: features.motion
+    description: Which way the lights left on 21 September.
+    status: open
+    candidates:
+      - value: West, behind the hill (watchman)
+        refs:
+          - doc-njaap-1962-09-bulletin-v1n6
+          - doc-njaap-1963-02-bulletin-v2n1
+      - value: Back the way it came, from a southerly direction (Patrolman Saal)
+        refs:
+          - doc-apro-1963-05-unsigned-object-seen-again-near-quarry
+          - doc-njaap-1963-02-bulletin-v2n1
+  - id: cf-orh62-motor
+    record: ana-pranksters-1962-balloon-letter
+    field: evidence
+    description: Motor power given for the device in the letter.
+    status: open
+    candidates:
+      - value: 1/8 horsepower, in the wording quoted by APRO and Collins
+        refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
+          - doc-collins-2020-new-jersey-flap
+      - value: One horsepower
+        refs:
+          - doc-njaap-1962-09-bulletin-v1n6
+          - doc-njaap-1963-02-bulletin-v2n1
+    related_analyses:
+      - ana-pranksters-1962-balloon-letter
+  - id: cf-orh62-sounds
+    record: rpt-1962-09-15-oradell-reservoir-three-boys
+    field: features.sound
+    description: Whether sounds were heard; two pages of one source differ.
+    status: open
+    candidates:
+      - value: 'APRO: a big splash on 15 September and a bang heard by the Emerson youths'
+        refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
+      - value: 'APRO, commenting on the letter: no sounds were heard during any of the sightings'
+        refs:
+          - doc-apro-1963-05-unsigned-saucer-dunks-in-reservoir
+    related_analyses:
+      - ana-apro-1963-oradell-letter-response
+  - id: cf-orh62-press
+    record: ana-pranksters-1962-balloon-letter
+    field: evidence
+    description: How the press received the letter.
+    status: open
+    candidates:
+      - value: Rejected by police and newspapers that checked the facts (NICAP)
+        refs:
+          - doc-nicap-1962-10-ufo-investigator-new-jersey
+      - value: Accepted for the most part (Collins)
+        refs:
+          - doc-collins-2020-new-jersey-flap
+    related_analyses:
+      - ana-pranksters-1962-balloon-letter
+      - ana-nicap-1962-oradell-letter-response
+      - ana-collins-2020-new-jersey-flap
   - id: cf-orh62-evaluation
     record: rpt-1962-09-15-oradell-reservoir-three-boys
     field: evaluation
