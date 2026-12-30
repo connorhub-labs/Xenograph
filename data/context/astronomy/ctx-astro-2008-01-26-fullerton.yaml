@@ -1,0 +1,35 @@
+id: ctx-astro-2008-01-26-fullerton
+record_type: context
+layer: astronomy
+about:
+- evt-fullerton-california-2008-01-26
+site:
+  name: Fullerton, California
+  lat: 33.882
+  lon: -117.885
+time_window:
+  start: 2008-01-26T17:00-08:00
+  end: 2008-01-26T19:00-08:00
+  timezone: PST (UTC-8)
+fact: On 26 January 2008 at Fullerton the Sun set at 17:16 PST and civil twilight ended at 17:43. The Moon (waning,
+  81% lit) rose at 21:49.
+values:
+  sunset: '17:16'
+  civil_twilight_end: '17:43'
+  moonrise: '21:49'
+method: Values read from the U.S. Naval Observatory data service.
+inputs:
+- Site 33.882 N, 117.885 W; date 2008-01-26; time zone UTC-8
+data_source:
+- name: U.S. Naval Observatory, Astronomical Applications API
+  url: https://aa.usno.navy.mil/api/rstt/oneday?date=2008-01-26&coords=33.882,-117.885&tz=-8
+  license: public domain (U.S. government)
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+  note: Transcribed by hand from the data service.
+limitations: Computed values for one point.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

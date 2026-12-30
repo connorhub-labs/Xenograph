@@ -1,0 +1,37 @@
+id: ctx-wx-2008-01-26-fullerton
+record_type: context
+layer: weather
+about:
+- evt-fullerton-california-2008-01-26
+site:
+  name: Fullerton, California
+  lat: 33.882
+  lon: -117.885
+time_window:
+  start: 2008-01-26T17:00-08:00
+  end: 2008-01-26T19:00-08:00
+  timezone: PST (UTC-8)
+fact: 'Fullerton airport (KFUL) at 17:53 PST: wind from 080 degrees at 7 kt, visibility 10 miles, broken cloud at
+  6,000 ft, overcast at 7,500 ft, 66 F; rain had been recorded from 17:11 to 17:25. At 18:53: wind 080 degrees at
+  9 kt, broken at 6,000 ft, overcast at 8,000 ft.'
+values:
+  station: KFUL
+  visibility_mi: 10
+  broken_ft: 6000
+  overcast_ft: 7500
+method: Hourly station reports read from the Iowa Environmental Mesonet archive.
+inputs:
+- Station KFUL, 26 January 2008
+data_source:
+- name: Iowa Environmental Mesonet ASOS archive
+  url: https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=FUL
+  license: public data
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+  note: Transcribed by hand from the data service.
+limitations: One station; conditions at each observer were not measured.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
