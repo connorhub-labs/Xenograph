@@ -76,6 +76,7 @@ members:
     - doc-apro-1960-07-bulletin-fontes-ne-brazil
     - doc-apro-1960-09-bulletin-fontes-ne-brazil
     - doc-apro-1960-11-bulletin-fontes-ne-brazil
+    - doc-apro-1961-01-bulletin-v9n1-masthead
     - doc-apovo-1960-05-17-fortaleza-review
     - doc-oestado-1960-05-18-fortaleza-airbase-statement
   people:
@@ -207,15 +208,23 @@ timeline:
         strength: located
   - when: September 1960
     start: 1960-09
-    what: The APRO Bulletin prints part two, including the landing report and the alignment count (reprinted May/June
-      1961).
+    what: The APRO Bulletin (vol. 8 no. 5, pp. 5-8) prints part two, including the landing report and the alignment count
+      (reprinted May/June 1961). It carries the text of a report by the mayor of Petrolina giving 7:00 p.m., and gives
+      the farmer's road sighting as about 18 km west of Paracuru (see cf-ne-brazil-road-distance).
     sources:
       - ref: doc-fsr-1961-05-fontes-ufo-survey-of-brazil-part-2
         strength: verified_ocr_or_transcription
       - ref: doc-apro-1960-09-bulletin-fontes-ne-brazil
-        strength: located
+        strength: verified_ocr_or_transcription
       - ref: doc-gross-urecat-000315-1960-05-14-paracuru
         strength: secondary_only
+  - when: January 1961
+    start: 1961-01
+    what: The APRO Bulletin (vol. 9 no. 1, p. 6) prints a correction saying that an item in the first column of page 5 of the
+      September 1960 issue should read 1.8 kilometers, not 18 kilometers.
+    sources:
+      - ref: doc-apro-1961-01-bulletin-v9n1-masthead
+        strength: verified_ocr_or_transcription
   - when: November 1960
     start: 1960-11
     what: The APRO Bulletin prints part three, with his reading of a coordinated survey (reprinted July/August 1961).
@@ -251,9 +260,13 @@ conflicts:
       - value: 51 straight lines
         refs:
           - doc-fsr-1961-03-fontes-brazil-under-ufo-survey
+      - value: 51 alignments from 33 observations (figure heading, APRO Bulletin Sept 1960, p. 8)
+        refs:
+          - doc-apro-1960-09-bulletin-fontes-ne-brazil
       - value: 36 alignments from 27 sightings
         refs:
           - doc-fsr-1961-05-fontes-ufo-survey-of-brazil-part-2
+          - doc-apro-1960-09-bulletin-fontes-ne-brazil
       - value: 33 points
         refs:
           - doc-fsr-1961-07-fontes-brazil-under-ufo-survey-part-3
@@ -293,6 +306,7 @@ conflicts:
         refs:
           - doc-fsr-1961-03-fontes-brazil-under-ufo-survey
           - doc-fsr-1961-05-fontes-ufo-survey-of-brazil-part-2
+          - doc-apro-1960-09-bulletin-fontes-ne-brazil
       - value: 6.35 p.m. Petrolina (travellers)
         refs:
           - doc-fsr-1961-05-fontes-ufo-survey-of-brazil-part-2
@@ -300,6 +314,19 @@ conflicts:
       - ana-apovo-1960-05-17-ne-brazil-zigzag
       - ana-fontes-1960-ne-brazil-alignments
     next_step: 'the Fortaleza press.'
+  - id: cf-ne-brazil-road-distance
+    record: rpt-1960-05-13-paracuru-road-fsr
+    field: location
+    description: Distance of the farmer's road sighting from Paracuru, and the length of the pursuit, in the APRO Bulletin.
+    status: open
+    candidates:
+      - value: About 18 km west of Paracuru, and a pursuit of about 18 km (APRO Bulletin, Sept 1960, p. 5)
+        refs:
+          - doc-apro-1960-09-bulletin-fontes-ne-brazil
+      - value: 1.8 km, not 18 km (printed correction, APRO Bulletin, Jan 1961, p. 6)
+        refs:
+          - doc-apro-1961-01-bulletin-v9n1-masthead
+    next_step: The Fontes text as reprinted in Flying Saucer Review, May/June 1961.
   - id: cf-ne-brazil-acarau-date
     record: rpt-1960-05-13-acarau-fsr
     field: date of the Acarau sightings
