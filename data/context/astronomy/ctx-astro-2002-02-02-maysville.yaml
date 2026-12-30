@@ -1,0 +1,36 @@
+id: ctx-astro-2002-02-02-maysville
+record_type: context
+layer: astronomy
+about:
+- evt-maysville-2002
+site:
+  name: Maysville, Kentucky
+  lat: 38.64
+  lon: -83.74
+time_window:
+  start: 2002-02-02T19:00-05:00
+  end: 2002-02-02T21:00-05:00
+  timezone: EST (UTC-5)
+fact: At Maysville on 2 February 2002 the Sun set at 17:58 EST and civil twilight ended at 18:26. The Moon (waning, 70%
+  lit) set at 10:51 and rose at 23:48, so it was below the horizon at 19:00.
+values:
+  sunset_est: '17:58'
+  civil_twilight_end_est: '18:26'
+  moonset_est: '10:51'
+  moonrise_est: '23:48'
+  moon_illumination_pct: 70
+method: Rise and set times from the U.S. Naval Observatory data service.
+inputs:
+- 38.64 N 83.74 W, 2002-02-02, UTC-5
+data_source:
+- name: U.S. Naval Observatory, Astronomical Applications API
+  license: public domain (USNO)
+  url: https://aa.usno.navy.mil/api/rstt/oneday?date=2002-02-02&coords=38.64,-83.74&tz=-5
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+limitations: Planets and stars were not computed.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
