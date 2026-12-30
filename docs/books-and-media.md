@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 273 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 90 | 361 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -401,6 +401,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *Roswell: Inconvenient Facts and the Will to Believe* (`doc-pflock-2001-inconvenient-facts`) | Karl T. Pflock | 2001 | Not located | [Manned balloon training mishap north-west of Roswell, New Mexico, 21 May 1959](events/holloman-balloon-mishap-1959.md); [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Alien technology and reverse engineering](topics/alien-technology.md); [Roswell](topics/roswell.md); Corso's account of Roswell technology seeded into U.S. industry (`clm-roswell-reverse-engineering-corso`) |  |
 | *The Disclosure Project Briefing Document (Greer and Loder, April 2001)* (`doc-disclosure-2001-04-briefing-document`) | The Disclosure Project (Steven M. Greer and Theodore C. Loder III) | 2001 | Pages or parts checked | [Briefing of congressional staff on UFOs organised by Steven Greer, Washington](events/cseti-congressional-briefing-1997-04.md); [Disclosure Project press conference, National Press Club, Washington, 9 May 2001](events/disclosure-project-npc-2001-05-09.md) |  |
 | *The Lure of the Edge: Scientific Passions, Religious Beliefs, and the Pursuit of UFOs* (`doc-denzler-2001-lure-of-the-edge`) | Brenda Denzler | 2001 | Known second-hand | [MUFON UFO Journal](collections/mufon-ufo-journal.md) |  |
+| *The UFO Evidence, Volume II: A Thirty-Year Report (Carlisle 1968 entry, p. 414)* (`doc-hall-ufo-evidence-vol2-carlisle-1968-lead`)<br>Section of The UFO Evidence, Volume II: A Thirty-Year Report (Hall) | Richard H. Hall | 2001 | Not located | Mechanicsburg and Carlisle, Pennsylvania, 12-13 January 1968 (`evt-mechanicsburg-carlisle-pennsylvania-1968`) |  |
 | *William F. Hamilton, The Phoenix Lights Mystery (2001)* (`doc-hamilton-2001-phoenix-lights-mystery`) | William F. Hamilton | 2001 | Pointer only | [Phoenix Lights, Arizona, 13 March 1997](events/phoenix-lights-1997.md) |  |
 | *Bad Astronomy (Philip Plait), passage on the STS-48 video* (`doc-plait-2002-bad-astronomy-sts-48`) | Phil Plait | 2002 | Known second-hand | [STS-48 payload-bay video of moving lights, 1991](events/sts-48-1991.md) |  |
 | *Case MJ-12* (`doc-randle-2002-case-mj12`) | Kevin D. Randle | 2002 | Pointer only | [MJ-12: the later Majestic documents appear and are argued over, 1992-2007](events/mj12-majestic-documents-1994.md); [MJ-12 (the Majestic 12 documents)](topics/mj-12.md) |  |

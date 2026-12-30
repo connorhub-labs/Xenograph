@@ -1,0 +1,38 @@
+id: ctx-wx-1968-01-12-capital-city-airport
+record_type: context
+layer: weather
+about:
+  - evt-mechanicsburg-carlisle-pennsylvania-1968
+  - rpt-1968-01-12-camp-hill-willingham
+  - rpt-1968-01-12-mechanicsburg-trindle-road-pacing
+  - rpt-1968-01-12-summerdale-red-orange-ball
+  - rpt-1968-01-13-mechanicsburg-nursing-home-employees
+  - rpt-1968-01-13-dillsburg-bowmansdale-minister
+site:
+  name: Capital City airport (CXY), New Cumberland area, Pennsylvania
+time_window:
+  start: 1968-01-12T06:00-05:00
+  end: 1968-01-13T22:00-05:00
+  timezone: EST (UTC-5)
+fact: 'Routine observations at Capital City airport, times EST. 12 January 06:00: 5 F, wind 310 degrees 10 kt, visibility
+  15 miles; 07:00: 2 F, 270 degrees 8 kt, few clouds. 12 January 21:00: 9 F, 260 degrees 4 kt, 15 miles; 22:00: 11 F, 300
+  degrees 3 kt, overcast, 15 miles. 13 January 06:00: 9 F, 110 degrees 4 kt, 15 miles; 07:00: 9 F, 120 degrees 6 kt, few,
+  scattered and broken cloud. 13 January 20:00: 27 F, ice pellets, 8 miles; 21:00: 27 F, 080 degrees 14 kt, 9 miles, sky
+  not given; 22:00: 27 F, light freezing rain, overcast, 9 miles.'
+values:
+  temperature_f: 2-27
+  visibility_miles: 8-15
+method: Copied from the station archive; UTC converted to EST by subtracting five hours.
+inputs:
+  - https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=CXY&station=MDT&station=THV&station=LNS&data=all&year1=1968&month1=1&day1=12&year2=1968&month2=1&day2=15&tz=Etc%2FUTC&format=onlycomma
+data_source:
+  - name: Iowa Environmental Mesonet ASOS/METAR archive
+    license: public data
+generated_by:
+  script: null
+  script_status: manual
+  note: Transcribed by hand.
+limitations: One airfield some distance from several of the places reported; values are for the airfield only.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
