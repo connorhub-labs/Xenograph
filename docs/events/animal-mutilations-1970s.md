@@ -10,14 +10,14 @@ A wave of reports of dead livestock with parts missing, what officials did about
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
-| Documents | 26 | 18 verified, 4 located, 3 verified_ocr, 1 known_unlocated |
+| Documents | 27 | 18 verified, 4 verified_ocr, 4 located, 1 known_unlocated |
 | People | 9 | 9 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 13 | 13 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 8 | 8 open |
 | Open questions | 5 |  |
-| Timeline entries | 18 |  |
+| Timeline entries | 19 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

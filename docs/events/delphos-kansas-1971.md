@@ -10,14 +10,14 @@ At about 7 p.m. Central Standard Time on 2 November 1971 a boy, 16, tending shee
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 5 | 0 Project Blue Book, 5 from other documents |
-| Documents | 22 | 11 known_unlocated, 5 verified_ocr, 5 located, 1 verified |
+| Documents | 29 | 11 verified_ocr, 11 known_unlocated, 5 located, 2 verified |
 | People | 13 | 2 named (public role or publicly tied to the case), 0 groups, 11 pseudonymous individuals |
 | Analyses | 3 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 6 |  |
-| Timeline entries | 16 |  |
+| Timeline entries | 21 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

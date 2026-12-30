@@ -8,14 +8,14 @@ Reports say what was reported. The planes-in-formation account, the "advertising
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 29 | 0 Project Blue Book, 29 from other documents |
-| Documents | 99 | 61 verified_ocr, 26 verified, 7 located, 3 known_unlocated, 2 secondary_only |
+| Documents | 100 | 62 verified_ocr, 26 verified, 7 located, 3 known_unlocated, 2 secondary_only |
 | People | 65 | 49 named (public role or publicly tied to the case), 5 groups, 11 pseudonymous individuals |
 | Analyses | 33 | 27 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 21 | 21 open |
 | Open questions | 10 |  |
-| Timeline entries | 51 |  |
+| Timeline entries | 52 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
