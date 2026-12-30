@@ -1,0 +1,29 @@
+id: ctx-wx-1992-07-28-alton-barnes-rainfall
+record_type: context
+layer: weather
+about:
+  - evt-alton-barnes-pewsey-1992-07-28
+site:
+  name: A farm in the Alton Barnes area (rainfall record printed in the Project Argus report)
+time_window:
+  start: '1992-07-28'
+  end: '1992-07-29'
+  as_written: 24 hours to 9 am on 29 July
+  timezone: BST (UTC+1)
+fact: A farm rainfall record printed in the Project Argus report shows no rain for 28 July 1992.
+values:
+  rain_mm: 0
+method: Read from the printed table (text layer).
+inputs:
+  - Project Argus report, p. 81
+data_source:
+  - name: Farm rainfall record in the Project Argus report
+    ref: doc-argus-1993-chorost-project-argus-report
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Rainfall only; no cloud, wind or visibility observations were collected.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
