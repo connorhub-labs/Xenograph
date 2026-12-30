@@ -26,14 +26,14 @@ On 11 November 1987 a resident of Gulf Breeze, Santa Rosa County, on the Florida
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 19 | 10 located, 5 known_unlocated, 3 verified_ocr, 1 secondary_only |
+| Documents | 42 | 26 verified_ocr, 10 located, 5 known_unlocated, 1 secondary_only |
 | People | 18 | 17 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 14 | 12 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 10 | 10 open |
+| Conflicts | 18 | 18 open |
 | Open questions | 6 |  |
-| Timeline entries | 26 |  |
+| Timeline entries | 47 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
