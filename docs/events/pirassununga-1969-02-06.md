@@ -10,14 +10,14 @@ On 6 February 1969 a fruit seller near a tractor-drivers' school at Pirassununga
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 6 | 4 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 7 | 4 verified, 2 verified_ocr, 1 known_unlocated |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 0 | 0 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 6 | 6 open |
 | Open questions | 5 |  |
-| Timeline entries | 5 |  |
+| Timeline entries | 6 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

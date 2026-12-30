@@ -12,14 +12,14 @@ The story was not published in 1957 or 1958. The physician Olavo Fontes and the 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 14 | 8 verified_ocr, 3 secondary_only, 2 verified, 1 known_unlocated |
+| Documents | 15 | 9 verified_ocr, 3 secondary_only, 2 verified, 1 known_unlocated |
 | People | 6 | 5 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 5 |  |
-| Timeline entries | 14 |  |
+| Timeline entries | 15 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

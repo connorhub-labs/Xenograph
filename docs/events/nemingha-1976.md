@@ -21,14 +21,14 @@ The couple, the woman driver, a utility truck driver and the nearby woman are no
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 11 | 7 verified_ocr, 3 secondary_only, 1 verified |
+| Documents | 12 | 8 verified_ocr, 3 secondary_only, 1 verified |
 | People | 7 | 3 named (public role or publicly tied to the case), 1 groups, 3 pseudonymous individuals |
 | Analyses | 2 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 6 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

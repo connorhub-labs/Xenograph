@@ -12,7 +12,7 @@ attributed analyses, side by side.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 5 | 257 files in the publisher's counts |
-| Documents | 58 | 28 verified_ocr, 13 verified, 10 known_unlocated, 3 located, 3 sought, 1 secondary_only |
+| Documents | 58 | 30 verified_ocr, 13 verified, 8 known_unlocated, 3 located, 3 sought, 1 secondary_only |
 | Events | 38 |  |
 | Analyses | 5 | 5 different authors |
 | People | 5 |  |
@@ -361,7 +361,7 @@ Grouped by the town APRO worked from; the Bulletin had no releases in the archiv
 
 IAPSOP files of vols. 3-8 (July 1954 to November 1960). The January 1957 dateline reads Alamogordo. Vol. 3 has eight numbers (July 1954 to December 1955) and vol. 4 four (one file for January-March 1956). The printed Bulletin began in November 1956 by the January 1957 editorial. The encyclopedia entry puts a stay in Los Angeles in 1954 before Alamogordo; the IAPSOP entry puts Alamogordo after 1960 (cf-apro-locations). Exactly when in 1960 APRO moved to Tucson is not settled.
 
-- **Records listed (files and documents about the release):** 16 (7 verified_ocr, 5 known_unlocated, 3 verified, 1 located)
+- **Records listed (files and documents about the release):** 16 (9 verified_ocr, 3 verified, 3 known_unlocated, 1 located)
 - **Events with files in this release (13):** `evt-banning-california-1956`, `evt-boianai-new-guinea-1959-06-26`, `evt-brazil-magnesium-fragments`, `evt-campinas-brazil-1954-12-14`, `evt-catete-palace-rio-1954-12-18`, `evt-ne-brazil-1960-05-13`, `evt-new-mexico-1957-11-04`, `evt-new-mexico-1957-11-13`, `evt-plainville-kansas-1959`, `evt-pontal-sao-paulo-1954-11-04`, `evt-santa-maria-air-base-1954-11-22`, `evt-trindade-island-1958-01-16`, `evt-varig-santa-catarina-1954-08-06`
 
 ### P3-TUCSON-1960S: Tucson, Arizona, the 1960s (1961-1969), 1961-01 (58 files in the publisher's count)
@@ -369,7 +369,7 @@ IAPSOP files of vols. 3-8 (July 1954 to November 1960). The January 1957 datelin
 IAPSOP files of vols. 9-17 (January 1961 to November 1969), every two months, with the October 1961 special report (filed as vol. 9 no. 6) and three APRO Newsletters (April and July 1967, April 1968). The January 1961 dateline and masthead give Tucson. The Midwest UFO Network was founded on 31 May 1969, between vol. 17 no. 3 and no. 4.
 
 - **Records listed (files and documents about the release):** 21 (8 verified_ocr, 5 known_unlocated, 4 verified, 3 sought, 1 secondary_only)
-- **Events with files in this release (20):** `evt-barra-da-tijuca-1952-05-07`, `evt-beallsville-ohio-1968-03-19`, `evt-brazil-magnesium-fragments`, `evt-carter-georgia-1969`, `evt-dallas-texas-1965-08-04`, `evt-damon-texas-1965-09-03`, `evt-eagle-river-wisconsin-1961-04-18`, `evt-kansas-city-kansas-1961-08-12`, `evt-la-madera-new-mexico-1964-04-26`, `evt-meridian-idaho-1963-10-23`, `evt-new-winchester-ohio-1967`, `evt-presque-isle-erie-1966-07-31`, `evt-redlands-california-1968-02-04`, `evt-socorro-new-mexico-1964-04-24`, `evt-southeast-lights-1969-01-06`, `evt-temple-oklahoma-1966-03-23`, `evt-trindade-island-1958-01-16`, `evt-trinidad-colorado-1966-03`, `evt-westall-victoria-1966`, `evt-willow-grove-victoria-1963-02-15`
+- **Events with files in this release (21):** `evt-barra-da-tijuca-1952-05-07`, `evt-beallsville-ohio-1968-03-19`, `evt-brazil-magnesium-fragments`, `evt-carter-georgia-1969`, `evt-dallas-texas-1965-08-04`, `evt-damon-texas-1965-09-03`, `evt-eagle-river-wisconsin-1961-04-18`, `evt-kansas-city-kansas-1961-08-12`, `evt-la-madera-new-mexico-1964-04-26`, `evt-meridian-idaho-1963-10-23`, `evt-ne-brazil-1960-05-13`, `evt-new-winchester-ohio-1967`, `evt-presque-isle-erie-1966-07-31`, `evt-redlands-california-1968-02-04`, `evt-socorro-new-mexico-1964-04-24`, `evt-southeast-lights-1969-01-06`, `evt-temple-oklahoma-1966-03-23`, `evt-trindade-island-1958-01-16`, `evt-trinidad-colorado-1966-03`, `evt-westall-victoria-1966`, `evt-willow-grove-victoria-1963-02-15`
 
 ### P4-TUCSON-1970S: Tucson, Arizona, the 1970s (1970-1979), 1970-01 (89 files in the publisher's count)
 

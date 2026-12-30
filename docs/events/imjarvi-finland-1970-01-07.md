@@ -10,14 +10,14 @@ Reports say what was reported. The Chalmers, Uppsala, physics and doctors' remar
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 4 | 0 Project Blue Book, 4 from other documents |
-| Documents | 20 | 7 located, 6 verified_ocr, 4 known_unlocated, 3 sought |
+| Documents | 21 | 7 verified_ocr, 7 located, 4 known_unlocated, 3 sought |
 | People | 7 | 2 named (public role or publicly tied to the case), 0 groups, 5 pseudonymous individuals |
 | Analyses | 10 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 7 | 6 open, 1 resolved_by_primary |
 | Open questions | 7 |  |
-| Timeline entries | 15 |  |
+| Timeline entries | 16 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

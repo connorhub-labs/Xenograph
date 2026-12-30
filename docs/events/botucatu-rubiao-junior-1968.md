@@ -6,14 +6,14 @@ Record: `evt-botucatu-rubiao-junior-1968-07-01`.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 0 Project Blue Book, 3 from other documents |
-| Documents | 13 | 4 known_unlocated, 3 verified_ocr, 3 located, 2 verified, 1 secondary_only |
+| Documents | 14 | 4 verified_ocr, 4 known_unlocated, 3 located, 2 verified, 1 secondary_only |
 | People | 8 | 2 named (public role or publicly tied to the case), 0 groups, 6 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 7 | 7 open |
 | Open questions | 6 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

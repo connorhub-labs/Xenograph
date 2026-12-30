@@ -10,14 +10,14 @@ An Air Force sergeant, Charles Moody, told the Lorenzens of APRO that on 13 Augu
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 7 | 3 verified_ocr, 2 known_unlocated, 2 secondary_only |
+| Documents | 9 | 5 verified_ocr, 2 known_unlocated, 2 secondary_only |
 | People | 4 | 4 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 2 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 5 | 5 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 5 |  |
-| Timeline entries | 11 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

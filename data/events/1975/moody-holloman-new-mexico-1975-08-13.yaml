@@ -12,14 +12,14 @@ description: 'An Air Force sergeant, Charles Moody, told the Lorenzens of APRO t
   in the New Mexico desert. APRO printed a first account, with the witness unnamed (''Mr. X''), in its September
   1975 Bulletin: at 1:20 a.m. a dull metal disc about 50 ft across hovered near his car, which would not start,
   and about an hour and a quarter was unaccounted for. In March 1976 APRO said Moody was Mr. X; Jerome Clark (2000)
-  compares his later description of the beings with Travis Walton''s. The record rests on two APRO issues and one
-  encyclopedia entry; no official file, local newspaper or independent account was found, and no source read gives
-  the place.'
+  compares his later description of the beings with Travis Walton''s. The record rests on four APRO issues and one
+  encyclopedia entry; no official file, local newspaper or independent account was found. The witness''s own letter,
+  printed in the June 1976 APRO Bulletin, puts it outside Alamogordo.'
 referenced_by:
   - evt-walton-arizona-1975-11-05
   - doc-apro-1976-03-bulletin
   - doc-clark-2000-extraordinary-encounters
-region: New Mexico, United States (place not stated in the sources read)
+region: New Mexico, United States (outskirts of Alamogordo, per the witness's letter printed in APRO Bulletin, Jun 1976)
 case_types:
   - close_encounter
   - abduction_account
@@ -44,6 +44,8 @@ members:
   documents:
     - doc-apro-1975-09-bulletin
     - doc-apro-1976-03-bulletin
+    - doc-apro-1976-06-lorenzen-the-moody-case
+    - doc-apro-1976-07-lorenzen-the-moody-case-conclusion
     - doc-clark-2000-extraordinary-encounters
     - doc-lorenzen-1977-abducted
     - doc-sachs-1980-ufo-encyclopedia
@@ -101,6 +103,16 @@ timeline:
     sources:
       - ref: doc-apro-1975-09-bulletin
         strength: verified_ocr_or_transcription
+  - when: 1975-08-20 and 21
+    start: '1975-08-20'
+    what: APRO receives the sergeant's letter, forwarded by the editor of another magazine, and its director telephones him on 21 August
+      (APRO Bulletin, Jun 1976, p. 6). The letter, printed there, gives about 01:20, a hover 70-80 ft away and 15-20 ft up, a car
+      that would not start, and about 1 h 25 min unaccounted for; on the 21st he reports a heat-rash-like eruption and back pain.
+    records:
+      - rpt-1975-08-13-apro-mr-x
+    sources:
+      - ref: doc-apro-1976-06-lorenzen-the-moody-case
+        strength: verified_ocr_or_transcription
   - when: 1975-09
     start: 1975-09
     what: APRO Bulletin Vol. 24 No. 3 prints the account as case three in 'New Abduction Cases', witness unnamed.
@@ -108,6 +120,16 @@ timeline:
       - rpt-1975-08-13-apro-mr-x
     sources:
       - ref: doc-apro-1975-09-bulletin
+        strength: verified_ocr_or_transcription
+  - when: 1975-09-02
+    start: '1975-09-02'
+    what: APRO's director and a field investigator fly to Alamogordo and are taken by the sergeant to the site; the director writes that
+      they found no physical evidence, that the sergeant became agitated at the site, and that his wife, a nurse, said he came home
+      about 3 a.m. looking pale and sick (APRO Bulletin, Jul 1976, pp. 2, 5).
+    records:
+      - rpt-1975-08-13-apro-mr-x
+    sources:
+      - ref: doc-apro-1976-07-lorenzen-the-moody-case-conclusion
         strength: verified_ocr_or_transcription
   - when: 1975-11 early
     start: 1975-11
@@ -126,6 +148,17 @@ timeline:
     sources:
       - ref: doc-clark-2000-extraordinary-encounters
         strength: secondary_only
+  - when: 1975-11-14 (letter received)
+    start: '1975-11-14'
+    what: The APRO director writes that he found in his mail on 15 November a letter from the sergeant, received the day before, saying
+      he had been aboard the object and met beings about five feet tall with larger hairless heads; the Bulletin prints the letter
+      (Jul 1976, pp. 5-6), and the director adds that Moody's and Walton's accounts describe the same type of being and that neither
+      knew of the other's.
+    records:
+      - rpt-1975-11-moody-letter-occupants
+    sources:
+      - ref: doc-apro-1976-07-lorenzen-the-moody-case-conclusion
+        strength: verified_ocr_or_transcription
   - when: 1976-03
     start: 1976-03
     what: APRO Bulletin Vol. 24 No. 9 (p. 1) says Sgt. Moody was Mr. X; after a National Enquirer article it had
@@ -166,8 +199,39 @@ conflicts:
         refs:
           - doc-ufocasebook-moody
           - doc-arclein-2013-moody
-    next_step: No source read names Holloman AFB, so the base in this record's earlier title was unsupported; look
-      for a source that does.
+      - value: A dirt road on the outskirts of Alamogordo, New Mexico; the sergeant works at Holloman Air Force Base (his own letter, APRO
+          Bulletin, Jun 1976, p. 6)
+        refs:
+          - doc-apro-1976-06-lorenzen-the-moody-case
+    next_step: The letter printed in APRO Bulletin, Jun 1976, p. 6, names Alamogordo and Holloman AFB; look for a source that
+      names the road.
+  - id: cf-moody-hover-distance
+    record: rpt-1975-08-13-apro-mr-x
+    field: features.distance
+    description: How far away and how high the disc hovered.
+    status: open
+    candidates:
+      - value: Hovered about 100 ft away at an altitude of about 15-20 ft (APRO Bulletin, Sep 1975, p. 3)
+        refs:
+          - doc-apro-1975-09-bulletin
+      - value: About 100 ft in front and 10-15 ft up when it began to hover; about 70-80 ft away and 15-20 ft up when it stopped (the
+          sergeant's letter, APRO Bulletin, Jun 1976, p. 6)
+        refs:
+          - doc-apro-1976-06-lorenzen-the-moody-case
+    next_step: The letter is the witness's own wording; the Sept 1975 text is APRO's retelling of an interview.
+  - id: cf-moody-letter-date
+    record: rpt-1975-11-moody-letter-occupants
+    field: date
+    description: When the letter describing the beings reached the Lorenzens.
+    status: open
+    candidates:
+      - value: Early November 1975 (the entry in this record taken from Clark 2000)
+        refs:
+          - doc-clark-2000-extraordinary-encounters
+      - value: Received the day before 15 November 1975 (APRO Bulletin, Jul 1976, p. 5)
+        refs:
+          - doc-apro-1976-07-lorenzen-the-moody-case-conclusion
+    next_step: Check Clark's wording on the page.
   - id: cf-moody-time-of-disc
     record: rpt-1975-08-13-apro-mr-x
     field: observed.start
@@ -192,10 +256,15 @@ conflicts:
         refs:
           - doc-apro-1975-09-bulletin
           - doc-apro-1976-03-bulletin
+      - value: Two or three humanoid shadows at an oblong window, with no being seen at close range (the sergeant's August 1975 letter,
+          APRO Bulletin, Jun 1976, p. 6)
+        refs:
+          - doc-apro-1976-06-lorenzen-the-moody-case
       - value: About five feet tall, large hairless heads, very small eyes, thin lips; taken aboard (Moody letter
           of Nov 1975 and Clark 2000)
         refs:
           - doc-clark-2000-extraordinary-encounters
+          - doc-apro-1976-07-lorenzen-the-moody-case-conclusion
       - value: Two beings about six feet tall in black and a five-foot leader in a silvery suit, speaking telepathically
           (2013 blog, second-hand)
         refs:
@@ -210,11 +279,14 @@ conflicts:
       - value: 400 miles and 6,000 miles, both reported (UFO Casebook, second-hand)
         refs:
           - doc-ufocasebook-moody
-      - value: No distance in the APRO text of 1975-76
+      - value: No distance in the APRO text of Sept 1975 or Mar 1976
         refs:
           - doc-apro-1975-09-bulletin
           - doc-apro-1976-03-bulletin
-    next_step: Nothing in the APRO text of 1975-76 gives a distance.
+      - value: The "main craft" about 400 of our miles above the earth (Moody's November 1975 letter, APRO Bulletin, Jul 1976, p. 5)
+        refs:
+          - doc-apro-1976-07-lorenzen-the-moody-case-conclusion
+    next_step: Only the November 1975 letter, printed in APRO Bulletin, Jul 1976, p. 5, gives a distance in the APRO text.
   - id: cf-moody-witness-identity
     record: rpt-1975-08-13-apro-mr-x
     field: witnesses
@@ -231,8 +303,8 @@ conflicts:
     next_step: Only APRO's later statement links the two; the 1975 text does not mention military service.
 open_questions:
   - id: oq-moody-place
-    question: Which base or town was the sergeant stationed at or near, and where did the event happen? No source
-      read names Holloman or Alamogordo.
+    question: Where exactly was the dirt road? The sergeant's letter, printed in APRO Bulletin, Jun 1976, p. 6, names
+      Alamogordo and Holloman Air Force Base but no road.
   - id: oq-moody-enquirer
     question: When did the National Enquirer article appear that APRO says brought many calls, and what did it say?
   - id: oq-moody-lorenzen-book

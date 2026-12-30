@@ -12,14 +12,14 @@ Between 6 and 11 March 1967 several people in Knox and Henry counties and in Mol
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 7 Project Blue Book, 0 from other documents |
-| Documents | 19 | 8 located, 4 verified, 3 secondary_only, 2 verified_ocr, 2 known_unlocated |
+| Documents | 20 | 8 located, 4 verified, 3 verified_ocr, 3 secondary_only, 2 known_unlocated |
 | People | 7 | 7 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 7 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 6 | 6 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 5 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

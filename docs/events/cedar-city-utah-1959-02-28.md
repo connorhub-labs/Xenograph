@@ -10,14 +10,14 @@ This is a thin record. It says what the later retellings say, attributed, and no
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 10 | 7 secondary_only, 2 known_unlocated, 1 verified |
+| Documents | 11 | 7 secondary_only, 2 known_unlocated, 1 verified_ocr, 1 verified |
 | People | 8 | 7 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 6 | 6 open |
 | Open questions | 4 |  |
-| Timeline entries | 13 |  |
+| Timeline entries | 14 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

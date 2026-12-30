@@ -54,6 +54,7 @@ members:
     - doc-moeadvocate-1963-02-20-willow-grove
     - doc-age-1963-04-23-moe-sighting
     - doc-apro-1963-07-bulletin-moe
+    - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
     - doc-vfsrs-1963-farmer-interview-transcript
     - doc-mcdonald-1968-03-12-casi-ufos-international-problem
     - doc-mcdonald-1967-farmer-audio-interview
@@ -149,6 +150,17 @@ timeline:
     sources:
       - ref: doc-apro-1963-07-bulletin-moe
         strength: verified_ocr_or_transcription
+  - when: Sep 1963
+    start: 1963-09
+    what: 'The APRO Bulletin front page (pp. 1, 3-4) gives the sighting as 15 February at about 7 a.m. and prints a tape-recorded
+      interview of the farmer by the society''s president. In it he says "10 past 7", an object coming down at about 45 degrees
+      and leaving at about the same angle, a hover of 4 or 5 seconds, and an awful headache that lasted the day; that CSIRO staff
+      came about 4 days later and took rock samples, and RAAF officers about a week later. The issue also prints the Department
+      of Air letter of 1 April 1963 and a letter of 8 April 1963 from the CSIRO officer, who says he visited the farm and took
+      no rock sample.'
+    sources:
+      - ref: doc-apro-1963-09-unsigned-case-of-the-frightened-cows
+        strength: verified_ocr_or_transcription
   - when: June-July 1967
     start: 1967-06
     what: McDonald interviews the farmer and his son at the farm with society members and records the interview.
@@ -216,6 +228,9 @@ conflicts:
       - value: 16 February 1963 (APRO Bulletin, July 1963, drawing on a report in The Sun)
         refs:
           - doc-apro-1963-07-bulletin-moe
+      - value: 15 February 1963, about 7 a.m. (APRO Bulletin, September 1963)
+        refs:
+          - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
   - id: cf-willow-grove-figures
     record: rpt-1963-02-15-willow-grove-moe
     field: details
@@ -243,6 +258,7 @@ conflicts:
         refs:
           - doc-basterfield-2015-01-29-moe-raaf-investigation
           - doc-basterfield-2015-01-moe-vfsrs-investigation
+          - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
       - value: 0700 / about 7 a.m. (McDonald 1967 notes and 1968 talk; Chalker 1997)
         refs:
           - doc-basterfield-2015-01-moe-mcdonald-investigation
@@ -269,6 +285,7 @@ conflicts:
       - value: Hover 4 or 5 seconds (society 1963)
         refs:
           - doc-basterfield-2015-01-moe-vfsrs-investigation
+          - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
       - value: Hover about 10 seconds, whole sighting 15-16 seconds (McDonald 1967 notes)
         refs:
           - doc-basterfield-2015-01-moe-mcdonald-investigation
@@ -287,6 +304,45 @@ conflicts:
           a thrown ruler)
         refs:
           - doc-basterfield-2016-09-15-moe-mcdonald-audio
+  - id: cf-willow-grove-raaf-visit
+    record: rpt-1963-02-15-willow-grove-moe
+    field: details
+    status: open
+    description: When RAAF officers came to the farm.
+    candidates:
+      - value: 4 March 1963 (RAAF report, as quoted by Basterfield)
+        refs:
+          - doc-basterfield-2015-01-29-moe-raaf-investigation
+      - value: About a week after the sighting, the farmer says (tape interview, APRO Bulletin September 1963 p. 4)
+        refs:
+          - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
+  - id: cf-willow-grove-rock-samples
+    record: rpt-1963-02-15-willow-grove-moe
+    field: details
+    status: open
+    description: Whether CSIRO staff took rock samples at the farm.
+    candidates:
+      - value: The CSIRO man took away samples of rock (the farmer, tape interview, APRO Bulletin September 1963 p. 4)
+        refs:
+          - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
+      - value: The CSIRO writer, visiting with a friend, took no rock sample; he knew somebody else did (his letter of 8 April
+          1963, printed in APRO Bulletin September 1963 p. 4)
+        refs:
+          - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
+  - id: cf-willow-grove-height
+    record: rpt-1963-02-15-willow-grove-moe
+    field: features.altitude
+    status: open
+    description: Height and distance of the object when it hovered, as the one APRO issue gives it.
+    candidates:
+      - value: Descended out of the rain at about 70 to 100 ft (front-page summary from the society's secretary, APRO Bulletin
+          September 1963 p. 1)
+        refs:
+          - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
+      - value: About 5 feet away and about the same distance up, with the height judged against trees of about 75 ft (tape
+          interview, same issue p. 3)
+        refs:
+          - doc-apro-1963-09-unsigned-case-of-the-frightened-cows
 open_questions:
   - id: oq-willow-grove-naa
     question: What do the page images of the RAAF report, sketch, map and letters (NAA A703, 580/1/1 part 4, pp. 373-390)
