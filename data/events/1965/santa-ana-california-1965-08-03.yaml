@@ -35,6 +35,9 @@ members:
     - doc-condon-1968-scientific-study-ufos
     - doc-usaf-bb-case-listing-1959-1965
     - doc-fsr-1968-01-rankow-heflin-photographs
+    - doc-mufon-1977-02-epperson-the-heflin-controversy
+    - doc-mufon-2006-01-druffel-heflin-1965-photos-among-the-best
+    - doc-mufon-2006-02-druffel-heflin-1965-photos-validated
   people:
     - person:rex-heflin
     - person:william-k-hartmann
@@ -131,6 +134,13 @@ timeline:
     sources:
       - ref: doc-condon-1968-case-52-santa-ana
         strength: secondary_only
+  - when: 3 Aug 1967 and 4 Sept 1967 (reported Feb 1977)
+    start: '1967-08-03'
+    what: 'Epperson (MUFON UFO Journal no. 111, Feb 1977, pp. 7-8), who was acting chairman of the Los Angeles NICAP subcommittee during the investigation, writes that on 3 August 1967 an anonymous scientist who had examined the photographs, the witness and three NICAP aerospace engineers met at the Myford Road site, photographed a wood model on a pole and took measurements, and that on 4 September 1967 a private pilot flying near the El Toro Marine Corps Air Station reported a saucer-like object. She lists six photographic examiners who pronounced the photographs authentic.'
+    records: []
+    sources:
+      - ref: doc-mufon-1977-02-epperson-the-heflin-controversy
+        strength: verified_ocr_or_transcription
   - when: '1968'
     start: '1968'
     what: 'Condon Report, Case 52 (Hartmann): inconclusive.'
@@ -163,6 +173,20 @@ timeline:
     sources:
       - ref: doc-druffel-wood-kelson-2000-jse
         strength: secondary_only
+  - when: Jan 2006 (MUFON UFO Journal no. 453)
+    start: '2006-01'
+    what: 'Druffel (no. 453, pp. 3-7) writes that the witness photographed the object shortly after 12 noon, that an Air Force captain copied and returned the photographs, and that two men claiming to be from NORAD borrowed three of them in September 1965 and did not return them; she gives the witness as a highway maintenance engineer with the Orange County Road Department.'
+    records: []
+    sources:
+      - ref: doc-mufon-2006-01-druffel-heflin-1965-photos-among-the-best
+        strength: verified_ocr_or_transcription
+  - when: Feb 2006 (MUFON UFO Journal no. 454)
+    start: '2006-02'
+    what: 'Druffel (no. 454, pp. 3-9), in the second part of her memorial article, describes a Los Angeles NICAP subcommittee meeting of November 1967, a computer enhancement of photo 2, a later analysis by a Ground Saucer Watch director and the challenge to it, the return of three original Polaroids to the photographer in 1993 after 28 years, and a 2000 re-analysis by herself and two others which she says found no string, the same overcast in all four photos, and an object about 20 ft across more than 100 ft from the camera.'
+    records: []
+    sources:
+      - ref: doc-mufon-2006-02-druffel-heflin-1965-photos-validated
+        strength: verified_ocr_or_transcription
 conflicts:
   - id: cf-santa-ana-time
     record: rpt-1965-08-03-santa-ana-heflin-photos
@@ -183,6 +207,9 @@ conflicts:
       - value: '''around noon'' in Tustin (a blog)'
         refs:
           - doc-parasearcher-2009-11-02
+      - value: shortly after 12 noon (Druffel, MUFON UFO Journal no. 453, Jan 2006)
+        refs:
+          - doc-mufon-2006-01-druffel-heflin-1965-photos-among-the-best
   - id: cf-santa-ana-duration
     record: rpt-1965-08-03-santa-ana-heflin-photos
     field: observed.duration
@@ -223,6 +250,12 @@ conflicts:
       - value: NORAD and the Air Force denied sending anyone (Gross)
         refs:
           - doc-gross-heflin65
+      - value: a man calling himself a NORAD colonel phoned on 20 Sept 1965; two men in civilian clothes claiming to be from NORAD came on the evening of the 22nd and took three photographs, which were not returned; NORAD disclaimed knowledge of them (Druffel, MUFON UFO Journal no. 453, Jan 2006)
+        refs:
+          - doc-mufon-2006-01-druffel-heflin-1965-photos-among-the-best
+      - value: in 1993 a woman telephoned the photographer twice asking if he had checked his mailbox, and a plain envelope with the three original Polaroids, numbered 1 to 3 on the back and with other markings, was found there; he took them to be the originals the 'NORAD' men took in 1965 (Druffel, MUFON UFO Journal no. 454, Feb 2006)
+        refs:
+          - doc-mufon-2006-02-druffel-heflin-1965-photos-validated
   - id: cf-santa-ana-photo4-clouds
     record: evt-santa-ana-california-1965-08-03
     field: event
@@ -263,6 +296,22 @@ conflicts:
       - value: '"really there" on Maccabee''s test print; origin unresolved'
         refs:
           - doc-maccabee-1997-heflin-update
+  - id: cf-santa-ana-job-title
+    record: rpt-1965-08-03-santa-ana-heflin-photos
+    field: witnesses
+    description: The witness's job title.
+    status: open
+    candidates:
+      - value: county traffic inspector (Case 52)
+        refs:
+          - doc-condon-1968-case-52-santa-ana
+      - value: highway maintenance engineer for the Orange County Road Department (Druffel, MUFON UFO Journal no. 453, Jan 2006)
+        refs:
+          - doc-mufon-2006-01-druffel-heflin-1965-photos-among-the-best
+      - value: worked for the Orange County Traffic department for 15 more years after the sighting (Druffel, MUFON UFO Journal no. 454, Feb 2006)
+        refs:
+          - doc-mufon-2006-02-druffel-heflin-1965-photos-validated
+    next_step: the Blue Book file and the Register's September 1965 account.
 open_questions:
   - id: oq-santa-ana-bluebook-file
     question: What do the Blue Book file (file 9654, 43 pages) and the NICAP scans of its pages say?

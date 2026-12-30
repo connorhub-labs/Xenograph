@@ -12,14 +12,14 @@ A young woman and her mother-in-law say that in the early hours of 25 November 1
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 8 | 4 verified_ocr, 2 located, 1 secondary_only, 1 known_unlocated |
+| Documents | 10 | 6 verified_ocr, 2 located, 1 secondary_only, 1 known_unlocated |
 | People | 4 | 2 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 3 | 2 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 6 | 6 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 7 |  |
-| Timeline entries | 18 |  |
+| Timeline entries | 20 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

@@ -12,8 +12,8 @@ attributed analyses, side by side.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 5 | 257 files in the publisher's counts |
-| Documents | 58 | 30 verified_ocr, 13 verified, 8 known_unlocated, 3 located, 3 sought, 1 secondary_only |
-| Events | 38 |  |
+| Documents | 786 | 758 verified_ocr, 13 verified, 8 known_unlocated, 3 located, 3 sought, 1 secondary_only |
+| Events | 79 |  |
 | Analyses | 5 | 5 different authors |
 | People | 5 |  |
 | Conflicts | 4 | 4 open |
@@ -354,36 +354,36 @@ then bimonthly".
 
 Grouped by the town APRO worked from; the Bulletin had no releases in the archival sense and one editor, Coral Lorenzen, throughout. Count is the IAPSOP files of vols. 1-2 (July 1952 to May 1954), with the October 1952 special issue (filed as vol. 1 no. 1). The masthead of vol. 1 no. 1 gives Sturgeon Bay. When APRO left Sturgeon Bay is approximate (1954 by the encyclopedia entry); the mastheads of 1953-1954 were not checked.
 
-- **Records listed (files and documents about the release):** 2 (1 verified_ocr, 1 located)
+- **Records listed (files and documents about the release):** 16 (15 verified_ocr, 1 located)
 - **Events with files in this release (1):** `evt-palm-beach-florida-1952-08-19`
 
 ### P2-ALAMOGORDO: Alamogordo, New Mexico (1954-1960), 1954-07 (36 files in the publisher's count)
 
 IAPSOP files of vols. 3-8 (July 1954 to November 1960). The January 1957 dateline reads Alamogordo. Vol. 3 has eight numbers (July 1954 to December 1955) and vol. 4 four (one file for January-March 1956). The printed Bulletin began in November 1956 by the January 1957 editorial. The encyclopedia entry puts a stay in Los Angeles in 1954 before Alamogordo; the IAPSOP entry puts Alamogordo after 1960 (cf-apro-locations). Exactly when in 1960 APRO moved to Tucson is not settled.
 
-- **Records listed (files and documents about the release):** 16 (9 verified_ocr, 3 verified, 3 known_unlocated, 1 located)
-- **Events with files in this release (13):** `evt-banning-california-1956`, `evt-boianai-new-guinea-1959-06-26`, `evt-brazil-magnesium-fragments`, `evt-campinas-brazil-1954-12-14`, `evt-catete-palace-rio-1954-12-18`, `evt-ne-brazil-1960-05-13`, `evt-new-mexico-1957-11-04`, `evt-new-mexico-1957-11-13`, `evt-plainville-kansas-1959`, `evt-pontal-sao-paulo-1954-11-04`, `evt-santa-maria-air-base-1954-11-22`, `evt-trindade-island-1958-01-16`, `evt-varig-santa-catarina-1954-08-06`
+- **Records listed (files and documents about the release):** 94 (87 verified_ocr, 3 verified, 3 known_unlocated, 1 located)
+- **Events with files in this release (17):** `evt-alamogordo-1957-11-07-speedometer`, `evt-banning-california-1956`, `evt-boianai-new-guinea-1959-06-26`, `evt-brazil-magnesium-fragments`, `evt-campinas-brazil-1954-12-14`, `evt-catete-palace-rio-1954-12-18`, `evt-cedar-city-utah-1959-02-28`, `evt-mantell-kentucky-1948-01-07`, `evt-ne-brazil-1960-05-13`, `evt-new-mexico-1957-11-04`, `evt-new-mexico-1957-11-13`, `evt-plainville-kansas-1959`, `evt-pontal-sao-paulo-1954-11-04`, `evt-red-bluff-california-1960`, `evt-santa-maria-air-base-1954-11-22`, `evt-trindade-island-1958-01-16`, `evt-varig-santa-catarina-1954-08-06`
 
 ### P3-TUCSON-1960S: Tucson, Arizona, the 1960s (1961-1969), 1961-01 (58 files in the publisher's count)
 
 IAPSOP files of vols. 9-17 (January 1961 to November 1969), every two months, with the October 1961 special report (filed as vol. 9 no. 6) and three APRO Newsletters (April and July 1967, April 1968). The January 1961 dateline and masthead give Tucson. The Midwest UFO Network was founded on 31 May 1969, between vol. 17 no. 3 and no. 4.
 
-- **Records listed (files and documents about the release):** 21 (8 verified_ocr, 5 known_unlocated, 4 verified, 3 sought, 1 secondary_only)
-- **Events with files in this release (21):** `evt-barra-da-tijuca-1952-05-07`, `evt-beallsville-ohio-1968-03-19`, `evt-brazil-magnesium-fragments`, `evt-carter-georgia-1969`, `evt-dallas-texas-1965-08-04`, `evt-damon-texas-1965-09-03`, `evt-eagle-river-wisconsin-1961-04-18`, `evt-kansas-city-kansas-1961-08-12`, `evt-la-madera-new-mexico-1964-04-26`, `evt-meridian-idaho-1963-10-23`, `evt-ne-brazil-1960-05-13`, `evt-new-winchester-ohio-1967`, `evt-presque-isle-erie-1966-07-31`, `evt-redlands-california-1968-02-04`, `evt-socorro-new-mexico-1964-04-24`, `evt-southeast-lights-1969-01-06`, `evt-temple-oklahoma-1966-03-23`, `evt-trindade-island-1958-01-16`, `evt-trinidad-colorado-1966-03`, `evt-westall-victoria-1966`, `evt-willow-grove-victoria-1963-02-15`
+- **Records listed (files and documents about the release):** 239 (226 verified_ocr, 5 known_unlocated, 4 verified, 3 sought, 1 secondary_only)
+- **Events with files in this release (42):** `evt-barra-da-tijuca-1952-05-07`, `evt-bauru-higgins-1947-07-23`, `evt-beallsville-ohio-1968-03-19`, `evt-boianai-new-guinea-1959-06-26`, `evt-botucatu-rubiao-junior-1968-07-01`, `evt-brazil-magnesium-fragments`, `evt-carter-georgia-1969`, `evt-cherry-creek-1965`, `evt-cussac-france-1967-08`, `evt-dallas-texas-1965-08-04`, `evt-damon-texas-1965-09-03`, `evt-dexter-hillsdale-1966`, `evt-duas-pontes-1962-08-19`, `evt-eagle-river-wisconsin-1961-04-18`, `evt-falcon-lake-manitoba-1967-05-20`, `evt-galesburg-moline-1967`, `evt-gwinner-north-dakota-1966-09-13`, `evt-hill-new-hampshire-1961-09-19`, `evt-kansas-city-kansas-1961-08-12`, `evt-la-madera-new-mexico-1964-04-26`, `evt-mariannelund-sweden-1959`, `evt-meridian-idaho-1963-10-23`, `evt-ne-brazil-1960-05-13`, `evt-new-winchester-ohio-1967`, `evt-pirassununga-1969-02-06` and 17 more
 
 ### P4-TUCSON-1970S: Tucson, Arizona, the 1970s (1970-1979), 1970-01 (89 files in the publisher's count)
 
 IAPSOP files from vol. 18 no. 1 (January 1970) to vol. 28 no. 6 (December 1979). Every two months to March 1975, then monthly from vol. 23 no. 6 (April 1975). Doubtful labels in this period (vol. 19 no. 6 for November 1970; two files of vol. 21 dated November 1972) are listed in the write-up and in oq-apro-doubtful-labels. Mastheads not checked.
 
-- **Records listed (files and documents about the release):** 11 (10 verified_ocr, 1 located)
-- **Events with files in this release (6):** `evt-apollo-11-1969`, `evt-brazil-magnesium-fragments`, `evt-hammond-louisiana-flashing-lights-1973-10-15`, `evt-moody-holloman-new-mexico-1975-08-13`, `evt-nemingha-1976-03-22`, `evt-walton-arizona-1975-11-05`
+- **Records listed (files and documents about the release):** 320 (319 verified_ocr, 1 located)
+- **Events with files in this release (21):** `evt-airship-wave-1896-1897`, `evt-animal-mutilations-1970s`, `evt-apollo-11-1969`, `evt-aztec-new-mexico-1948`, `evt-barra-da-tijuca-1952-05-07`, `evt-beckley-west-virginia-airport-1973-10-15`, `evt-brazil-magnesium-fragments`, `evt-delphos-kansas-1971`, `evt-duncan-bc-1970-01-01`, `evt-hammond-louisiana-flashing-lights-1973-10-15`, `evt-hill-new-hampshire-1961-09-19`, `evt-imjarvi-finland-1970-01-07`, `evt-kaikoura-new-zealand-1978-12`, `evt-mantell-kentucky-1948-01-07`, `evt-merced-california-1949-04-04`, `evt-moody-holloman-new-mexico-1975-08-13`, `evt-nemingha-1976-03-22`, `evt-new-berlin-new-york-1964-11-25`, `evt-pascagoula-mississippi-1973-10-11`, `evt-valentich-bass-strait-1978-10-21`, `evt-walton-arizona-1975-11-05`
 
 ### P5-TUCSON-1980S: Tucson, Arizona, the 1980s (1980-1987), 1980-01 (61 files in the publisher's count)
 
 IAPSOP files from vol. 28 no. 7 (January 1980) to vol. 33 no. 7 (September 1987). Monthly to 1982, then irregular; from 1983 many pairs of numbers carry one date (listed in the write-up). The last masthead (September 1987) gives Tucson, Coral E. Lorenzen as editor and Richard Heiden as assistant editor.
 
-- **Records listed (files and documents about the release):** 2 (2 verified_ocr)
-- **Events with files in this release (1):** `evt-council-bluffs-car-stall-1980-02-11`
+- **Records listed (files and documents about the release):** 111 (111 verified_ocr)
+- **Events with files in this release (9):** `evt-cash-landrum-texas-1980-12-29`, `evt-council-bluffs-car-stall-1980-02-11`, `evt-hudson-valley-1982-1986`, `evt-kaikoura-new-zealand-1978-12`, `evt-livingston-dechmont-1979-11-09`, `evt-nowra-australia-1954-09`, `evt-rauma-1979-06-19`, `evt-trindade-island-1958-01-16`, `evt-walton-arizona-1975-11-05`
 
 ### Further releases
 
@@ -407,17 +407,50 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 The 1987 masthead still lists L. J. Lorenzen as international director, although the catalogue entry, the encyclopedia
 entry and Marler give 1986 for his death (`oq-apro-1987-masthead`).
 
-## 5. Member records
+## 5. The articles
 
-The 48 article records listed in the releases were made before this collection, for the events they belong to, from
-copies of single issues found elsewhere (the Archives for the Unexplained scans on the Internet Archive, CUFOS and NICAP
-pages, reprints) or from citations; some are leads not yet located (`known_unlocated`, `sought`). Twenty-seven of them
-that plainly come from one numbered issue now carry `part_of` with the issue in the form "APRO Bulletin vol. 17 no. 2
-(March/April 1969)", using the issue date the record itself gives; nothing else in them was changed. Records of a whole
-issue, records that cite more than one issue, and leads that do not pin down an issue have no `part_of`. Two lead records
-cover both the APRO Bulletin and NICAP's U.F.O. Investigator (`doc-apro-nicap-1959-late-bulletins-leads`,
-`doc-nicap-1961-ufo-investigator-leads`) and are listed for their APRO half. The 38 events these records belong to are
-the collection's events. Article records made from the IAPSOP run itself will be added as they are made.
+**All 257 files have been read.** The archive holds 758 records of articles and items that name their issue, in 243
+different issues. Of these, 728 were made from the full reading of the IAPSOP run; the other 30 were made earlier, for
+the events they belong to, from single issues found elsewhere (the Archives for the Unexplained scans on the Internet
+Archive, CUFOS and NICAP pages, reprints) or from citations. Some of the earlier ones are leads not yet located
+(`known_unlocated`, `sought`). Records of a whole issue, records that cite more than one issue, and leads that do not pin
+down an issue have no issue name.
+
+| Decade | Article records | With a named writer | Without a byline |
+|---|---|---|---|
+| 1950s | 87 | 19 | 68 |
+| 1960s | 248 | 32 | 216 |
+| 1970s | 313 | 101 | 212 |
+| 1980s | 110 | 56 | 54 |
+| Total | 758 | 208 | 550 |
+
+Counts follow the year of the issue in each record's issue name. A record without a byline is one the Bulletin printed
+unsigned, as the work of its editor and staff.
+
+**What kinds of article.** Most are short reports of one sighting or a group of sightings, many of them picked up from
+local newspapers or sent in by members, field investigators and representatives abroad (Brazil, Australia, Canada, Sweden,
+Ireland and Wales among the places). Others are follow-ups on an earlier case, longer investigation reports, series by
+Olavo Fontes on the Brazilian cases, notes on photographs and physical evidence, items on the Air Force and the Condon
+study, and APRO's own announcements. Bill Chalker, Bruce Maccabee and Coral Lorenzen are among the writers who signed
+several pieces. Each record gives the article's title, writer if signed, printed pages, date and a summary in the
+archive's words; none holds the text.
+
+**What the Bulletin is.** It is the periodical of a private membership group. What it prints are the accounts of its
+writers, correspondents and APRO's staff, retold or investigated by them; no official body checked or issued it. An article
+being in the collection says only that it appeared in an issue.
+
+**What is missing.** The numbers missing from IAPSOP stay missing (section 2): vol. 18 no. 6 (unless the file labelled
+vol. 19 no. 6, November 1970, is it), APRO Newsletter vol. 1 no. 2, any Newsletter after April 1968, vol. 20 nos. 4-6 if
+they exist, the typed sheets before July 1952, and any issue after September 1987. The 1983-1987 files that share one
+date are listed in section 2. The October 1953 special sheet bound into the September 1953 file is filed under its own
+heading.
+
+**Issue names.** Every article record names its issue in the form "APRO Bulletin vol. N no. N (Month Year)", with the
+months the cover gives (for example "March/April 1972"). Where IAPSOP's file label and the cover differ, the record
+follows the cover; the table in section 2 gives the file label. The three APRO Newsletter items keep "APRO Newsletter,
+Month Year".
+
+The 79 events listed as members are those whose records cite at least one article.
 
 ## 6. Still open
 

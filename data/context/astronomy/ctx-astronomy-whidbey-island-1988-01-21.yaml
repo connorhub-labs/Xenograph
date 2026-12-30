@@ -1,0 +1,37 @@
+id: ctx-astronomy-whidbey-island-1988-01-21
+record_type: context
+layer: astronomy
+about:
+  - evt-whidbey-island-1988
+  - rpt-1988-01-21-whidbey-island-earlier-light
+  - rpt-1988-01-21-whidbey-island-ring
+site:
+  name: About Dugualla Bay, Whidbey Island
+  lat: 48.36
+  lon: -122.62
+  note: An approximate point chosen for the calculation.
+time_window:
+  start: 1988-01-21T16:00-08:00
+  end: 1988-01-21T23:00-08:00
+  timezone: PST (UTC-8)
+fact: On 21 January 1988 the Sun set at 16:52 and civil twilight ended at 17:26. The Moon, a waxing crescent about 10%
+  lit, set at 20:31.
+values:
+  sunset_pst: '16:52'
+  civil_twilight_end_pst: '17:26'
+  moonset_pst: '20:31'
+  moon_illum: 0.1
+method: US Naval Observatory one-day rise and set data for the site.
+inputs:
+  - Date 1988-01-21, 48.36 N 122.62 W, UTC-8
+data_source:
+  - name: US Naval Observatory Astronomical Applications API
+    url: https://aa.usno.navy.mil/api/rstt/oneday?date=1988-01-21&coords=48.36,-122.62&tz=-8
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  note: Values copied from the service.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

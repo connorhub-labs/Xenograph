@@ -8,14 +8,14 @@ Reports say what was reported. The RNZAF and DSIR findings, Bruce Maccabee's rep
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 12 | 0 Project Blue Book, 12 from other documents |
-| Documents | 80 | 44 verified_ocr, 16 located, 14 verified, 6 known_unlocated |
+| Documents | 85 | 49 verified_ocr, 16 located, 14 verified, 6 known_unlocated |
 | People | 50 | 46 named (public role or publicly tied to the case), 3 groups, 1 pseudonymous individuals |
 | Analyses | 31 | 28 different authors |
 | Links | 0 |  |
 | Context facts | 2 | astronomy 2 |
 | Conflicts | 26 | 25 open, 1 resolved_by_primary |
 | Open questions | 13 |  |
-| Timeline entries | 60 |  |
+| Timeline entries | 65 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

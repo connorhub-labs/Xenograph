@@ -43,6 +43,9 @@ members:
     - doc-peoria-journal-star-1969-06-06-fireball-photo
     - doc-cedar-rapids-gazette-1969-06-07-meteorite-search
     - doc-faa-1969-06-05-beardsley-flight-report
+    - doc-mufon-1969-07-unsigned-flaming-objects-missouri-illinois-june-5
+    - doc-mufon-1969-07-unsigned-another-view-of-the-meteors
+    - doc-mufon-1969-08-unsigned-letters-on-the-june-5-sighting
   analyses:
     - ana-bluebook-1969-06-05-illinois-iowa-missouri-area-af-evaluation
     - ana-sao-1969-06-meteor-identification
@@ -134,6 +137,46 @@ timeline:
     sources:
       - ref: doc-apro-1969-07-unsigned-object-seen-over-several-states
         strength: verified_ocr_or_transcription
+  - when: July 1969 (Skylook no. 20)
+    start: 1969-07
+    what: 'Skylook (no. 20, July 1969, PDF pp. 7-8) prints an unsigned compilation on flaming objects seen in Missouri and Illinois
+      on 5 June. It quotes the Quincy Herald-Whig (a few seconds in view, about 5:52), the Alton Evening Telegraph (more than 50
+      callers; one witness at about 5:55 p.m. heading east to west) and the St. Louis Post-Dispatch, and an Omaha World-Herald
+      item (four men at a Glenwood, Iowa, golf course about 5:30 p.m.). It adds the magazine''s Palmyra, Missouri, correspondent''s
+      account of a family who saw a large orange round object at 5:55 p.m. with four smaller objects trailing, and says checks
+      with scientists and other sources seem to indicate the break-up of a meteor.'
+    records:
+      - rpt-1969-06-05-iowa-illinois-fireball-peoria
+    sources:
+      - ref: doc-mufon-1969-07-unsigned-flaming-objects-missouri-illinois-june-5
+        strength: verified_ocr_or_transcription
+  - when: July 1969 (Skylook no. 20)
+    start: 1969-07
+    what: 'Skylook (no. 20, July 1969, PDF pp. 9-10) prints "Another View of the Meteors", the magazine editor''s write-up of an
+      APRO field investigator''s report of his interview with an Air Force major who was flying a T-33 at 33,000 ft, 138 miles
+      west of Scott Air Force Base. In the major''s words as printed he saw at 5:52 p.m. CDT a very bright chrome-green object
+      crossing the sky from east to west about 4,000 ft above him, as large as the largest airliner, with a tail about 200 ft long, in
+      view 35 to 45 seconds; he put its speed at 200 to 700 mph and says Scott did not see it on their screen. The investigator
+      concludes it was a valid sighting of an unidentified flying object and gives five reasons; the editor says both views are
+      printed to give equal time.'
+    records:
+      - rpt-1969-06-05-iowa-illinois-fireball-peoria
+    sources:
+      - ref: doc-mufon-1969-07-unsigned-another-view-of-the-meteors
+        strength: verified_ocr_or_transcription
+  - when: August 1969 (Skylook no. 21)
+    start: 1969-08
+    what: 'Skylook (no. 21, August 1969, PDF pp. 18-19) prints two letters on the July article. The major lists seven errors in it,
+      among them one object rather than several, the time as 2252Z, a flight path with no other radar return seen by Kansas City
+      Center, and a speed of 500 to 700 mph in the opposite direction rather than 200 to 700. The APRO investigator writes
+      that the July account is the major''s story and not his own view, and in a postscript gives the speed as 692 to 807 mph,
+      calculated from the major''s 600-700 nautical miles per hour. An editor''s note says the editor wrote the July article from
+      the investigator''s report and apologises for errors in it.'
+    records:
+      - rpt-1969-06-05-iowa-illinois-fireball-peoria
+    sources:
+      - ref: doc-mufon-1969-08-unsigned-letters-on-the-june-5-sighting
+        strength: verified_ocr_or_transcription
   - when: February 1972
     start: 1972-02
     what: NICAP's UFO Investigator prints the controller's account.
@@ -201,6 +244,13 @@ conflicts:
       - value: 5:52 p.m. CDT, from the Air Force major in a T-33 (APRO Bulletin, Jul-Aug 1969, p. 6)
         refs:
           - doc-apro-1969-07-unsigned-object-seen-over-several-states
+      - value: 2252Z, from the major's own letter, whereas the July article printed 22527 and 5:52 PM CDT (Skylook, July 1969, PDF p. 9, and August 1969, PDF p. 18)
+        refs:
+          - doc-mufon-1969-07-unsigned-another-view-of-the-meteors
+          - doc-mufon-1969-08-unsigned-letters-on-the-june-5-sighting
+      - value: about 5:52 (Quincy Herald-Whig as quoted); about 5:55 p.m. (an Alton Evening Telegraph witness and the Palmyra, Missouri, family); about 5:30 p.m. (four men at a Glenwood, Iowa, golf course, Omaha World-Herald) (Skylook, July 1969, PDF pp. 7-8)
+        refs:
+          - doc-mufon-1969-07-unsigned-flaming-objects-missouri-illinois-june-5
   - id: cf-sl69-route
     record: rpt-1969-06-05-aa112-beardsley-st-louis
     field: location
@@ -273,6 +323,22 @@ conflicts:
         refs:
           - doc-ufoskies-2022-02-22-june-5-1969-sky-was-falling
     next_step: Read the file pages.
+  - id: cf-sl69-t33-speed
+    record: rpt-1969-06-05-iowa-illinois-fireball-peoria
+    field: details
+    description: The speed given for the object seen from the T-33 differs between the Skylook article, the major's letter and the APRO investigator's postscript.
+    status: open
+    candidates:
+      - value: between 200 and 700 miles per hour (Skylook, July 1969, PDF p. 9)
+        refs:
+          - doc-mufon-1969-07-unsigned-another-view-of-the-meteors
+      - value: about 500 to 700 mph, in the opposite direction (the major's letter, Skylook, August 1969, PDF p. 18)
+        refs:
+          - doc-mufon-1969-08-unsigned-letters-on-the-june-5-sighting
+      - value: 692 to 807 mph, calculated from the major's 600-700 nautical miles per hour (the APRO investigator's postscript, Skylook, August 1969, PDF p. 19)
+        refs:
+          - doc-mufon-1969-08-unsigned-letters-on-the-june-5-sighting
+    next_step: the investigator's original report, which the July article was written from.
 open_questions:
   - id: oq-sl69-same
     question: Is the daylight formation report of about 4 p.m. the same stimulus as the evening fireball, or two events? The
