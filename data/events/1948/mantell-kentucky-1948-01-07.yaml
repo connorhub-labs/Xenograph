@@ -80,6 +80,7 @@ members:
   documents:
     - doc-fsr-1955-11-leslie-captain-mantell-no-further-doubts
     - doc-apro-1954-09-unsigned-the-mantell-case
+    - doc-apro-1977-06-unsigned-new-information-on-mantell-case
     - doc-fsr-1984-06-crain-mantell-oberg-and-balloons
     - doc-bb-1948-01-07-godman-incident-33
     - doc-amc-1948-01-07-report-of-unusual-incident
@@ -647,6 +648,18 @@ timeline:
     sources:
       - ref: doc-bb-1948-01-07-godman-incident-33
         strength: verified_primary
+  - when: Jun 1977 (APRO Bulletin)
+    start: 1977-06
+    what: 'The APRO Bulletin (Jun 1977, p. 8) prints the first part of a transcript of an APRO field investigator''s interview, on 12 April
+      1977 in Columbus, Ohio, with a man who says he was an air traffic controller at Lockbourne in January 1948. He says that on the night of the
+      day Mantell was killed, with an overcast at 1,200 feet, a large round red object came down through the cloud nearly overhead and
+      hovered, circling within about a hundred feet, for about five minutes while the tower and he tried to raise aircraft by radio. The
+      speaker is not named here; the transcript continues in the next issue.'
+    records:
+      - rpt-1948-01-07-lockbourne-aab
+    sources:
+      - ref: doc-apro-1977-06-unsigned-new-information-on-mantell-case
+        strength: verified_ocr_or_transcription
   - when: Jun 1984
     start: 1984-06
     what: 'Flying Saucer Review (vol. 29 no. 5, pp. 27-28) prints an excerpt from T. Scott Crain Jr. (Search, Summer 1983)
@@ -1038,6 +1051,20 @@ conflicts:
         refs:
           - doc-bb-1948-01-07-godman-incident-33
     next_step: 'the original theodolite sheet.'
+  - id: cf-mantell-lockbourne-description
+    record: rpt-1948-01-07-lockbourne-aab
+    field: features
+    description: What was seen at Lockbourne that evening.
+    status: open
+    candidates:
+      - value: A light to the SW and WSW, flashing and dipping, gone by 1955 EST (Blue Book file extract)
+        refs:
+          - doc-bb-1948-01-07-wilmington-incident-48
+      - value: A large round red object that came down through an overcast at 1,200 feet nearly overhead and hovered, circling within about
+          a hundred feet, for about five minutes (a former controller's interview of 12 April 1977, APRO Bulletin, Jun 1977, p. 8)
+        refs:
+          - doc-apro-1977-06-unsigned-new-information-on-mantell-case
+    next_step: 'the second part of the interview, in the next APRO Bulletin.'
   - id: cf-mantell-clinton-start
     record: rpt-1948-01-07-clinton-county-aab
     field: observed.start
