@@ -1,0 +1,36 @@
+id: ctx-wx-1968-08-23-ofallon
+record_type: context
+layer: weather
+about:
+  - rpt-1968-08-23-ofallon-day-camp-object
+  - rpt-1968-08-23-ofallon-pulsating-light
+site:
+  name: St. Louis Lambert airport (station STL)
+time_window:
+  start: 1968-08-23T00:00-05:00
+  end: 1968-08-23T03:00-05:00
+  timezone: CDT (UTC-5)
+fact: At 01:00 local time station STL recorded 80 F, dew point 71 F, wind from 220 degrees at 8 knots, visibility 10 miles
+  and scattered cloud with no height given. The 02:00 observation has no cloud group. Skylook's account calls the night warm,
+  humid and clear.
+values:
+  temperature_f_0100: 80
+  dew_point_f_0100: 71
+  wind_direction_deg_0100: 220
+  wind_speed_kt_0100: 8
+  visibility_mi_0100: 10
+  cloud_0100: scattered, height not given
+method: Read from the archived observations; nothing computed.
+inputs:
+  - doc-iem-kstl-1968-08-23-observations
+data_source:
+  - name: Iowa Environmental Mesonet ASOS/METAR archive
+    license: see the publisher
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: An airport station, not the camp site.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
