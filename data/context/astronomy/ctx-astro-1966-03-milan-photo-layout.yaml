@@ -17,36 +17,28 @@ values:
     moon_alt_deg: [5.5, 6.2]
     venus_alt_deg: [10.8, 11.6]
     moon_to_venus_line_deg: [27, 28]
-    trail_px_at_photo_scale_10_12min: [55, 66]
   mar16_0530_0600:
     venus_left_of_moon_deg: 20
     moon_to_venus_line_deg: [-1, 3]
     venus_alt_deg: [8, 13]
-    trail_px_at_photo_scale_10_12min: [31, 37]
 method: >-
   Moon and Venus alt/az for Milan from Skyfield with JPL DE421 at the listed
   times; separation and position angle of the Moon-Venus line computed from the
-  alt/az pairs; expected trail length for a 10-12 minute exposure converted to
-  pixels at the scale of the Ann Arbor News scan (from the measured streak
-  separation).
+  alt/az pairs.
 inputs:
   - "Site Milan 42.0853, -83.6822"
   - "16 Mar 1966 05:30-06:00 EST; 17 Mar 1966 ~05:40-05:50 EST"
-  - "Exposure length 10-12 min (AP, via doc-hillsdale-daily-news-1966-03-25-fitzpatrick-photo)"
-  - "Pixel scale from the streak separation on doc-aanews-1966-03-25-saucer-pictures-intrigue-nation"
 data_source:
   - {name: JPL DE421 ephemeris, license: public domain (NASA/JPL)}
-  - {name: "Ann Arbor News, 25 Mar 1966 scan (AADL)", ref: doc-aanews-1966-03-25-saucer-pictures-intrigue-nation}
 generated_by:
   script: context/sky.py
   script_status: in_repo
   run_on: "2026-12-05"
   note: >-
-    Positions use sky.py's functions. The code for the Moon-Venus angle,
-    separation and pixel-scale conversion is not in the repo (method as
-    described in the write-up, section 14b).
-limitations: Pixel figures depend on a scale measured by eye on a cropped halftone.
+    Positions use sky.py's functions. The code for the Moon-Venus angle
+    and separation is not in the repo.
+limitations: Computed for the town of Milan, not the camera position.
 record_meta:
   created: "2026-12-05"
   created_by: xenograph (claude)
-  derived_from: docs/events/dexter-hillsdale-1966.md sections 8 (Milan date), 14b
+  derived_from: docs/events/dexter-hillsdale-1966.md section 8 (Milan date)

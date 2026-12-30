@@ -1,10 +1,10 @@
-# Gulf of Aden, 4 September 2020: one form and what it fixes
+# Gulf of Aden, 4 September 2020: one range fouler form
 
 *Companion to `evt-gulf-of-aden-2020-09-04` and [gulf-of-aden-2020-09-04.md](gulf-of-aden-2020-09-04.md). The sources are thin: one official page and one independent page. This account is short for that reason.*
 
 ## Summary
 
-On the night of 4 September 2020 a U.S. Air Force crew of the 172nd Attack Squadron, on a surveillance mission, filled in a Range Fouler Reporting Form about a contact over the Gulf of Aden. From 21:09Z to 21:17Z they tracked one object on an infrared sensor, which they describe as round and cold, bright white with the sensor set to black hot. They give its movement as 168 degrees at 277 mph and say it made a few abrupt changes of direction. The form carries a figure of 23,819 both as the contact's altitude and as the plane's own height, and gives a sensor range and angle that reach almost to sea level. The form was released in March 2026 and published on 8 May 2026. No recording, official assessment, press account or skeptic study of this file was found.
+On the night of 4 September 2020 a U.S. Air Force crew of the 172nd Attack Squadron, on a surveillance mission, filled in a Range Fouler Reporting Form about a contact over the Gulf of Aden. From 21:09Z to 21:17Z they tracked one object on an infrared sensor, which they describe as round and cold, bright white with the sensor set to black hot. They give its movement as 168 degrees at 277 mph and say it made a few abrupt changes of direction. The form carries a figure of 23,819 both as the contact's altitude and as the plane's own height. The form was released in March 2026 and published on 8 May 2026. No recording, official assessment, press account or skeptic study of this file was found.
 
 ## 1. The form
 
@@ -14,9 +14,9 @@ The description reads, in the writer's words, that "we tracked a round, cold obj
 
 ## 2. The altitude figure
 
-The box labelled "Contact Altitude" holds 23819. The narrative says "While at 23,819 HAT over the Gulf of Aden", which reads as the height of the reporting plane. Both cannot be taken at face value unless the object flew at the same height as the plane while the sensor looked 39 degrees down at it. The conflict is recorded as `cf-aden0904-altitude`.
+The box labelled "Contact Altitude" holds 23819. The narrative says "While at 23,819 HAT over the Gulf of Aden", which gives the figure as the height of the reporting plane.
 
-The form also gives the geometry: sensor aimed 39 degrees below, slant range 6.17 nautical miles, ground range 8.81 km. Computed from the angle and slant range, the line of sight drops about 23,600 feet, which is close to the whole height of the plane. So the range reaches roughly to the sea surface. The form does not say how it was measured, or whether it is the range to the object or to the water behind it (`ana-xenograph-2026-gulf-of-aden-2020-09-04-file-check`). That matters for the 277 mph: a nearer object seen against a distant background can appear to move because the sensor platform moves.
+The form also gives the sensor angle, 39 degrees below, a slant range of 6.17 nautical miles and a ground range of 8.81 km. It does not say how the range was measured.
 
 ## 3. How it was published
 
@@ -24,7 +24,7 @@ The page carries a declassification stamp of 16 March 2026 and a release note to
 
 ## 4. Readings
 
-An independent site that summarises the released files calls the case unresolved, notes that only one sensor channel is reported, and says this lowers confidence in an anomalous classification (`ana-uapanalysis-2026-gulf-of-aden-2020-09-04`). It proposes no identification. The compiler's check agrees on the single channel and adds the altitude and range questions above (`ana-xenograph-2026-gulf-of-aden-2020-09-04-file-check`). The release's general caveats say the files were screened for security and not analysed to resolve anomalies; no assessment of this file was found.
+An independent site that summarises the released files calls the case unresolved, notes that only one sensor channel is reported, and says this lowers confidence in an anomalous classification (`ana-uapanalysis-2026-gulf-of-aden-2020-09-04`). It proposes no identification. The release's general caveats say the files were screened for security and not analysed to resolve anomalies; no assessment of this file was found.
 
 ## 5. What changed between first report and retelling
 
@@ -37,6 +37,5 @@ An independent site that summarises the released files calls the case unresolved
 ## Still open
 
 - Whether a recording exists, and whether it is among the released clips.
-- Whether the range was to the object or the background, and the plane's course and speed.
-- The object's own altitude.
+- The plane's course and speed.
 - Any AARO assessment, newspaper account, or study by researchers or skeptics: none found.

@@ -8,7 +8,7 @@ Record: `evt-california-1956-08-21`. Write-up with tables: [california-1956-08-2
 
 The only account of the sighting is the pair of forms in `doc-pursue-dow-uap-d211`, read as OCR text of a scan (so some words are uncertain). The observer was a civilian Ground Observer Corps supervisor, who is named on the teletype; the name, age and address are left out here (`witness:fontana-1956-08-21-goc-supervisor`). The sighting was by eye, from the ground, at night, with no photographs.
 
-What was reported: one round object, red, with a tail; about the apparent size of a basketball at arm's length; moving east; disappearing into fog; visible about two minutes. Speed, altitude and any colour change are recorded as unknown or negative. The form gives no clock time. The teletype's date-time group, read as "22 0645Z", converts to about 23:45 PDT on 21 August, which is our computation, not a stated time.
+What was reported: one round object, red, with a tail; about the apparent size of a basketball at arm's length; moving east; disappearing into fog; visible about two minutes. Speed, altitude and any colour change are recorded as unknown or negative. The form gives no clock time. The teletype's date-time group, read as "22 0645Z", converts to about 23:45 PDT on 21 August, which is computed, not a stated time.
 
 The place is Fontana on the card. An item on the teletype appears to give a point about 8 miles east of Fontana and a grid number, but the OCR is too garbled to rely on (`oq-fontana56-place`).
 

@@ -14,7 +14,7 @@ According to the list entries (`bluebook-1964-08-18-200-mile-e-dover`): at 12:35
 
 ## 3. The 1965 letter
 
-A 56-page Black Vault copy of the Harrisonburg, Virginia, case file of 21 December 1964 holds, at PDF p. 17, a letter dated 23 February 1965 on Northwestern University letterhead to Maj. Quintanilla at the Foreign Technology Division (`doc-bb-1965-02-23-dover-query-letter-in-harrisonburg-file`, read as poor OCR text on that page only; `ana-1965-02-23-northwestern-letter-dover-balloon-possibility`). In our paraphrase, the letter:
+A 56-page Black Vault copy of the Harrisonburg, Virginia, case file of 21 December 1964 holds, at PDF p. 17, a letter dated 23 February 1965 on Northwestern University letterhead to Maj. Quintanilla at the Foreign Technology Division (`doc-bb-1965-02-23-dover-query-letter-in-harrisonburg-file`, read as poor OCR text on that page only; `ana-1965-02-23-northwestern-letter-dover-balloon-possibility`). In paraphrase, the letter:
 
 - asks for the names of the crew so that each could give an independent statement and drawing, adding that this might allow the case to be taken off the unidentified list;
 - says the crew were apparently between two cloud decks;

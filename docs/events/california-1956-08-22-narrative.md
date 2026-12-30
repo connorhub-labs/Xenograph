@@ -28,7 +28,7 @@ The PURSUE catalog description, written for the 2026 release, says the first two
 
 ## 4. The Air Force evaluation
 
-Two analyses record the Air Force's identification. The index listing in the 1976 NARA copy of the Blue Book case list gives "Multi (3 sightings)", evaluation "Aircraft", file 4333 (`bluebook-1956-08-22-fontana-la-jolla-california`, `ana-bluebook-1956-08-22-fontana-la-jolla-california-af-evaluation`). The card itself says "a/c" for all three (`ana-usaf-1956-08-22-fontana-la-jolla-card-evaluation`). Neither states which planes, or why they fit. The archive notes one point that complicates the evaluation as far as the card page goes: the observers' tail is described as comet-like, and the page gives no reason a plane would look so. That is a gap in what was read, not a finding against the evaluation. The catalog's "afterburner" phrasing would be one way to bridge it, but the archive cannot say whether that reasoning is in the file.
+Two analyses record the Air Force's identification. The index listing in the 1976 NARA copy of the Blue Book case list gives "Multi (3 sightings)", evaluation "Aircraft", file 4333 (`bluebook-1956-08-22-fontana-la-jolla-california`, `ana-bluebook-1956-08-22-fontana-la-jolla-california-af-evaluation`). The card itself says "a/c" for all three (`ana-usaf-1956-08-22-fontana-la-jolla-card-evaluation`). Neither states which planes, or why they fit. The catalog's "afterburner" phrasing would be one way to bridge it, but the archive cannot say whether that reasoning is in the file.
 
 ## 5. What changed between the card and the retelling
 

@@ -14,7 +14,7 @@ It moved from the western horizon across the zenith to low in the east, about 15
 
 ## 2. Which night
 
-The record card gives 6 July 1965, 07/0330Z, which is 22:30 CDT on 6 July (p. 1). The typed summary gives about 21:30 on 6 July (p. 7). The witness's letter, dated 8 July, says "last night" and 7 July at about 9:30 (p. 2). In the astronomer's telephone note she consulted her diary, gave 6 July and recalled a frost that night (p. 5). NICAP's chronology gives about 9:30 p.m. (`doc-nicap-1965-chronology-kiel-entry`, read second-hand). The record keeps all versions as candidates in `cf-kiel-date-time`; the event record leans to 6 July because of the diary check, but nothing is settled.
+The record card gives 6 July 1965, 07/0330Z, which is 22:30 CDT on 6 July (p. 1). The typed summary gives about 21:30 on 6 July (p. 7). The witness's letter, dated 8 July, says "last night" and 7 July at about 9:30 (p. 2). In the astronomer's telephone note she consulted her diary, gave 6 July and recalled a frost that night (p. 5). NICAP's chronology gives about 9:30 p.m. (`doc-nicap-1965-chronology-kiel-entry`, read second-hand). The record keeps all versions as candidates in `cf-kiel-date-time`. Nothing is settled.
 
 ## 3. The file
 

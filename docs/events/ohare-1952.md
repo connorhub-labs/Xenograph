@@ -2,11 +2,11 @@
 
 From 17:45 to 18:30 CDST on Sunday 29 June 1952 three Air Policemen of the 83rd Air Base Squadron, on duty on the flight line at O'Hare International Airport, watched a bright, highly polished silver oval with a blue haze around it. It first seemed to hang over two radio towers to the west. Over 45 minutes it moved south-west and back, rose and fell, rocked on its long axis, and finally left at high speed, vanishing "like shutting off a light". The 4706th Defense Wing reported it by teletype on 3 July and on AF Form 112 on 16 July 1952. It found no known cause, and said that scientists at the Adler Planetarium ruled out an inversion or refraction. Later lists number it 1364 among Blue Book's unexplained cases. Record: `evt-ohare-tower-sighting-1951` (promoted from a stub; the id keeps the stub's 1951 date). Narrative: [ohare-1952-narrative.md](ohare-1952-narrative.md).
 
-**Why the id says 1951.** The stub was opened from one sentence by Sam Maranto in the MUFON UFO Journal of February 2007 (`doc-maranto-2007-02-mufon-journal-incident-at-ohare`, p. 5): O'Hare "tower personnel" reported a UFO on 29 June 1951, and it went into Blue Book. No 1951 O'Hare record has turned up. The Blue Book O'Hare file that does exist is dated 29 June 1952, and its witnesses are Air Police on the flight line, not tower staff. The record keeps both versions (`cf-ohare52-year`, `cf-ohare52-witnesses`). The compiler's reading that Maranto meant this case is an attributed analysis with what complicates it (`ana-xenograph-2026-maranto-1951-points-to-1952`), not a finding.
+**Why the id says 1951.** The stub was opened from one sentence by Sam Maranto in the MUFON UFO Journal of February 2007 (`doc-maranto-2007-02-mufon-journal-incident-at-ohare`, p. 5): O'Hare "tower personnel" reported a UFO on 29 June 1951, and it went into Blue Book. No 1951 O'Hare record has turned up. The Blue Book O'Hare file that does exist is dated 29 June 1952, and its witnesses are Air Police on the flight line, not tower staff. The record keeps both versions (`cf-ohare52-year`, `cf-ohare52-witnesses`).
 
 Reports say what was reported. The wing's "no known cause", Blue Book's listing as unexplained, Sparks's queries and Gross's question are attributed analyses, not facts about the evening.
 
-**Source mix.** Official: one Blue Book file (five pages read: teletype and AF Form 112). Press: none naming the sighting found; one 1952 feature for context and one undated UP item. UFO research and proponents: Sparks's catalogue, NICAP's chronology, Loren Gross's history, the UAP Discovery Forum, and Maranto's MUFON article. Skeptic: none found. No skeptic treatment of this case turned up (Menzel and Boyd 1963 and Ruppelt 1956 were searched; neither mentions it). Academic: none. The press and skeptic sides are missing, not just thin.
+**Source mix.** Official: one Blue Book file (five pages read: teletype and AF Form 112). Press: none naming the sighting found; one 1952 feature for context and one undated UP item. UFO research and proponents: Sparks's catalogue, NICAP's chronology, Loren Gross's history, the UAP Discovery Forum, and Maranto's MUFON article. Skeptic: none found. No skeptic treatment of this case turned up (Menzel and Boyd 1963 and Ruppelt 1956 were searched; neither mentions it). Academic: none. The press and skeptic sides are missing.
 
 <!-- xenograph:counts evt-ohare-tower-sighting-1951 -->
 | Kind | Count | Breakdown |
@@ -14,7 +14,7 @@ Reports say what was reported. The wing's "no known cause", Blue Book's listing 
 | Reports | 2 | 1 Project Blue Book, 1 from other documents |
 | Documents | 10 | 6 verified, 2 secondary_only, 1 verified_ocr, 1 known_unlocated |
 | People | 9 | 7 named (public role or publicly tied to the case), 2 groups, 0 pseudonymous individuals |
-| Analyses | 5 | 5 different authors |
+| Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 5 | 5 open |
@@ -69,7 +69,6 @@ The Sun stood in the west throughout: 28 deg up at azimuth 277 at 17:45, 20 deg 
 | `ana-bluebook-1952-ohare-unidentified` | Project Blue Book (via later lists) | unexplained, case 1364; card not seen | wing (agrees) |
 | `ana-gross-ohare-1952-trick-of-light-question` | Loren Gross | size came from the towers; asks whether the vanishing means a trick of light | wing (partly agrees) |
 | `ana-sparks-2020-ohare-unknown` | Brad Sparks | a Blue Book unknown; Sun and tower geometry; size and distance queried; firemen as witnesses | Blue Book (agrees), wing (partly agrees) |
-| `ana-xenograph-2026-maranto-1951-points-to-1952` | Xenograph compiler | Maranto's 1951 tower report most likely means this 1952 case | |
 
 These are not ranked. No analysis identifying the object (a balloon, plane, mirage or the like) was found in the sources read.
 
@@ -109,7 +108,6 @@ These are not ranked. No analysis identifying the object (a balloon, plane, mira
 
 | Topic | Earliest | Later |
 |---|---|---|
-| Year and witnesses | 29 June 1952, three Air Police on the flight line (1952 file) | 29 June 1951, "tower personnel" (Maranto 2007) |
 | Size and distance | 2-3 ft at 2-3 mi (teletype); 30 ft at 7 mi (AF 112) | "30 ft [150? ft]", "7 miles [2-3 mi?]" (Sparks 2020); 30 ft at 2-3 mi between towers 7 mi away (NICAP) |
 | Towers | WGN and WBBM (AF 112, sketch) | "WGR and WBBM" in the OCR of Gross; WGN and "WBBN" (Sparks, NICAP) |
 | Haze | blue, first 25-30 min | first 20-25 min (Sparks, NICAP); white (UAP Discovery 2025) |

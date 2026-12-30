@@ -12,7 +12,6 @@ description: At 9:52 pm EDT on 21 April 2022 (01:52 UTC, 22 April) the pilot of 
   The Black Vault obtained the MOR and ATC audio under FOIA (May 2022). A Metabunk thread proposed the Starlink 4-14 satellite
   train, launched that afternoon. Ryan Graves retold the case as a "commercial aircraft" in December 2022 and in a written
   testimony for the July 2023 House hearing; an AIAA committee paper (2025) lists it as a failure 'caused' by a bright light.
-  This record was a stub titled 'airliner', from Graves's wording.
 period:
   start: '2022-04-21'
   end: '2022-04-21'
@@ -67,8 +66,6 @@ members:
     - ana-graves-2022-12-31-uap-safety-incident
     - ana-graves-2023-07-26-wv-safety-of-flight
     - ana-aiaa-uapioc-2025-04-electrical-failure-incident
-    - ana-xenograph-2026-wv22-graves-alert-is-lxj359
-    - ana-xenograph-2026-wv22-sky-check
   context:
     - ctx-astro-2022-04-22-kessel
     - ctx-launches-2022-04-21-starlink-4-14
@@ -219,13 +216,7 @@ conflicts:
         refs:
           - doc-debrief-2022-12-31-graves-science-not-stigma
           - doc-graves-2023-07-26-written-testimony
-      - value: an airliner
-        refs: []
-        note: Xenograph's own stub title (December 2026), drawn from Graves's wording; changed when compiled.
-    related_analyses:
-      - ana-xenograph-2026-wv22-graves-alert-is-lxj359
-    next_step: 'Lean: a business jet, as the FAA type code and the only source naming a model agree. ''Commercial'' may describe
-      the operation rather than the plane. Next: the ATC audio (callsign and any company name), an FAA registry or operator
+    next_step: 'Next: the ATC audio (callsign and any company name), an FAA registry or operator
       check for the callsign that night.'
   - id: cf-wv22-failure-link
     record: rpt-2022-04-21-kessel-lxj359
@@ -250,7 +241,6 @@ conflicts:
     related_analyses:
       - ana-faa-zdc-2022-04-mor-classification
       - ana-aiaa-uapioc-2025-04-electrical-failure-incident
-      - ana-xenograph-2026-wv22-sky-check
     next_step: 'Next: the ATC audio, the final MOR, any operator maintenance entry or crew report.'
   - id: cf-wv22-date
     record: rpt-2022-04-21-kessel-lxj359
@@ -273,7 +263,7 @@ conflicts:
         refs:
           - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
         note: The date of the FAA's FOIA letter.
-    next_step: 'Lean: one instant, 01:52 UTC on 22 April = 9:52 pm EDT on 21 April. Next: none.'
+    next_step: 'Next: none.'
   - id: cf-wv22-local-time
     record: rpt-2022-04-21-kessel-lxj359
     field: observed.start (local time)
@@ -286,7 +276,7 @@ conflicts:
       - value: 0152Z, which is 9:52 pm EDT (computed)
         refs:
           - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
-    next_step: 'Lean: both are 01:52 UTC; the poster used EST although Eastern Daylight Time applied in April. Next: none.'
+    next_step: 'Next: none.'
   - id: cf-wv22-release-recipient
     record: doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
     field: availability (who received the FOIA release)
@@ -301,7 +291,7 @@ conflicts:
         refs:
           - doc-aiaa-2025-04-uapioc-uap-reporting-aviation-safety
         note: The paper's own link is to The Black Vault's PDF.
-    next_step: 'Lean: The Black Vault, per the FAA letter. Next: none.'
+    next_step: 'Next: none.'
   - id: cf-wv22-alert-recipients
     record: doc-faa-2022-04-22-zdc-mor-alert-lxj359
     field: summary (who the alert went to)
@@ -315,8 +305,7 @@ conflicts:
         refs:
           - doc-debrief-2022-12-31-graves-science-not-stigma
           - doc-graves-2023-07-26-written-testimony
-    next_step: 'Lean: compatible (an automated MOR alert to facility staff); the screenshot does not show the list. Next:
-      FAA distribution rules for CEDAR MOR alerts.'
+    next_step: 'Next: FAA distribution rules for CEDAR MOR alerts.'
 open_questions:
   - id: oq-wv22-atc-audio
     question: What do the ATC recordings say (the pilot's words, the controller's, the other flights' reports and the guard
@@ -347,8 +336,8 @@ open_questions:
       - ctx-astro-2022-04-22-kessel
     next_sources: []
   - id: oq-wv22-lwb
-    question: Why does the MOR give LWB (Lewisburg, about 105 nm south-west of ESL) as the nearest airport when the jet was
-      3 miles from ESL? Is LWB only the chosen weather station, or does the position need checking?
+    question: Why does the MOR give LWB (Lewisburg, about 105 nm south-west of ESL) as the nearest airport and
+      the jet's position as 3 miles from ESL?
     records:
       - rpt-2022-04-21-kessel-lxj359
     next_sources:
@@ -361,10 +350,10 @@ open_questions:
     next_sources:
       - doc-faa-2022-lxj359-cedar-mor-entry
 claims_ledger:
-  - claim: An airliner (or "commercial aircraft") lost its instruments under a UAP over West Virginia.
+  - claim: A "commercial aircraft" lost its instruments under a UAP over West Virginia.
     status_as_written: 'The FAA MOR records a plane with type code E55 (called a Flexjet Phenom business jet by the Reddit poster)
       reporting double ARS and double autopilot failures while passing beneath a light it reported; "commercial aircraft"
-      is Graves''s term, ''airliner'' was Xenograph''s stub title.'
+      is Graves''s term.'
     refs:
       - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
       - doc-reddit-2022-04-23-faa-memo-ufo-sighting
@@ -389,14 +378,14 @@ claims_ledger:
       - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
   - claim: It was the Starlink 4-14 satellite train.
     status_as_written: Proposed on Metabunk from the launch date, the wording and same-evening Starlink sightings in Michigan;
-      the train's position relative to the jet has not been computed, and the failures are not addressed.
+      the thread gives no position for the train relative to the jet and does not discuss the failures.
     refs:
       - doc-metabunk-2022-05-19-blackvault-starlink-thread
       - doc-fox2detroit-2022-04-22-starlink-string
 narrative_drift:
   - topic: The plane
     earliest: LXJ359, type E55 (MOR, Apr 2022); a Flexjet Embraer Phenom business jet (Reddit, 23 Apr 2022)
-    later: '"A commercial aircraft" (Graves, Dec 2022 and Jul 2023); an airliner (Xenograph stub, Dec 2026)'
+    later: '"A commercial aircraft" (Graves, Dec 2022 and Jul 2023)'
     refs:
       - doc-faa-2022-05-09-foia-2022-06785-lxj359-mor
       - doc-reddit-2022-04-23-faa-memo-ufo-sighting

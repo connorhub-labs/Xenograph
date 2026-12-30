@@ -49,7 +49,7 @@ The Parte mixes local (P) and Zulu times and does not reconcile them: the teleph
 | Witnesses | two tower staff, "the population", crews of four flights | 2015 summary: thousands of people, five airliners (`cf-foz85-flights`) |
 | Radar | nothing said | catalogue: "yes"; 2015 summary: not detected (`cf-foz85-radar`) |
 | First time | 11:30P | catalogue: 11:30 PM (`cf-foz85-time`) |
-| Classification | not recorded in this archive's reading of the Parte | catalogue: CONFIDENCIAL |
+| Classification | not recorded from the Parte | catalogue: CONFIDENCIAL |
 
 ## 7. Still open
 

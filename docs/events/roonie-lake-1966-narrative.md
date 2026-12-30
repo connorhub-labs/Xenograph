@@ -18,7 +18,7 @@ Comox's teletype, message A045, went to Canadian Forces Headquarters and Nationa
 - The packages were held by three or four nylon rope slings in a nylon web basket, attached by stainless steel cables to a 30-inch release-gear shackle.
 - Before recovery the team checked for radiation and got nil readings; no instrument is named. It recovered the electronic boxes, one bottle of clear liquid and a small sample of the black substance, and asked for disposal action and advice on whether further investigation was needed.
 
-The message does not give when or by whom the object was found, nor does it say what the team thought it was. The time group 022120Z is 1420 Pacific daylight time by our computation.
+The message does not give when or by whom the object was found, nor does it say what the team thought it was. The time group 022120Z is 1420 Pacific daylight time by computation.
 
 ## 3. Headquarters answers
 

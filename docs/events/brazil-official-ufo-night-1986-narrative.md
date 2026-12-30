@@ -2,7 +2,7 @@
 
 **Summary.** On the night of 19-20 May 1986 lights and radar contacts were reported over the states of São Paulo, Rio de Janeiro and Goiás. A tower operator at São José dos Campos saw small coloured lights. The crew of an Embraer Xingu, with the newly named head of Petrobras aboard, saw red lights and turned toward them. Radar at São Paulo and at Anápolis showed scattered plots. Five fighters took off between 22:34 and 23:36. The first Santa Cruz pilot saw a light that pulsed three colours and had one matching onboard radar contact. The second saw a red light that went out. The first Anápolis pilot had five radar locks and saw nothing. The other two had no contact at all. The Minister of Aeronautics spoke to reporters on 21 May and put the pilots and controllers before the press on 23 May. The papers of the night itself survive in the Arquivo Nacional: the operations centre's chronology and working papers, the Anápolis base reports, two pilots' own accounts, a letter sending eight recorded tapes, and the Air Defence Command's report of 2 June 1986. That report calls the phenomena solid and says they showed intelligence "in a certain way". The chief controller's own report of 27 May counts about twenty radar plots that never formed tracks. Space debris, solar-disturbed plasma and stars seen through pollution were proposed at the time. A UFO society concluded the objects were extraterrestrial. Event record: `evt-brazil-official-ufo-night-1986`.
 
-Times below are local (UTC-3). The military papers give them in UTC ("Z"); the conversion is the compiler's.
+Times below are local (UTC-3). The military papers give them in UTC ("Z"); the conversion is computed.
 
 ## 1. What the sources are
 

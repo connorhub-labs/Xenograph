@@ -32,7 +32,7 @@ NICAP's 1949 casebook has one line: 2 p.m., a witness on the ground, a flat whit
 
 ## 7. Identification suggestions
 
-SUNlite 1/2021, summarized by hjkc.de, proposes a balloon, citing Honolulu upper winds (surface about 13 knots from the south, about 10 knots above 150 m), notes that only one person saw it, and suggests removing the case from the unknowns list (`ana-sunlite-2021-hickam-balloon`; the article itself was not seen, `doc-sunlite-2021-01-hickam-balloon-analysis`). The analysis record notes that the summary does not say how a drifting balloon fits the reported circles, turns and climb. An undated aggregator page labels the case "Explained", mentioning light debris over cane fields; that wording was not found in the case file as read, and the page gives no source (`doc-uap-analysis-hickam-incident-page`, `cf-hickam49-evaluation`). All five analyses sit side by side with the same weight.
+SUNlite 1/2021, summarized by hjkc.de, proposes a balloon, citing Honolulu upper winds (surface about 13 knots from the south, about 10 knots above 150 m), notes that only one person saw it, and suggests removing the case from the unknowns list (`ana-sunlite-2021-hickam-balloon`; the article itself was not seen, `doc-sunlite-2021-01-hickam-balloon-analysis`). An undated aggregator page labels the case "Explained", mentioning light debris over cane fields; that wording was not found in the case file as read, and the page gives no source (`doc-uap-analysis-hickam-incident-page`, `cf-hickam49-evaluation`). All five analyses sit side by side with the same weight.
 
 ## 8. What changed between the first report and retelling
 

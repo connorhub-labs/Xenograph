@@ -14,7 +14,7 @@ According to Lyubushkin (`doc-tayny-2008-12-15-lyubushkin-derzhavinsk`), the epi
 
 Alekperov (`doc-vk-2019-05-27-alekperov-derzhavinsk`) gives about 20 children and their leader, four tall dark figures and a later figure near the canteen. His numerological reading of the date is his own view and is not part of the report.
 
-The Times (`doc-timesca-2026-05-25-sary-shagan`) describes pioneers and an adult educator, a flash at a forest edge, and figures "tall, dark, and slender" with large pink eyes. It dates the incident 27 June 1979 in the translation and 26 June in older accounts, says older versions come from a letter of 19 July 1979 to the magazine *Tekhnika Molodezhi* and later reporting in *Turgayskaya Nov'*, and notes Knapp's 2025 House Oversight testimony. It says the account has not been verified through an official archive (`ana-timesca-2026-05-25-derzhavinsk-unconfirmed`). The letter and the regional reports were not seen by us.
+The Times (`doc-timesca-2026-05-25-sary-shagan`) describes pioneers and an adult educator, a flash at a forest edge, and figures "tall, dark, and slender" with large pink eyes. It dates the incident 27 June 1979 in the translation and 26 June in older accounts, says older versions come from a letter of 19 July 1979 to the magazine *Tekhnika Molodezhi* and later reporting in *Turgayskaya Nov'*, and notes Knapp's 2025 House Oversight testimony. It says the account has not been verified through an official archive (`ana-timesca-2026-05-25-derzhavinsk-unconfirmed`). The letter and the regional reports were not seen.
 
 The data record for what was reported is `rpt-1979-06-26-derzhavinsk-camp`. The camp children are a group record and are not named; the adults appear by role (`group:derzhavinsk-1979-06-camp-adults`).
 

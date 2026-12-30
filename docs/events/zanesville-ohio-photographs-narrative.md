@@ -28,7 +28,7 @@ No first-hand statement by the photographer was found. His account exists only a
 
 ## 5. A later summary
 
-Patrick Gross's page "Zanesville 1966" (updated 14 May 2001, unsigned in the copy read, no sources; `doc-gross-zanesville66`) gives the date 13 November 1966, names Ditter as a barber and amateur astronomer, and says the pictures were made to please his daughter. It also cites an analysis by "Rand" that puts the object at 3-4 inches across and 3-4 feet from the lens, the shots about 1 h 10 min apart, and the numbers on the backs of the prints out of sequence (`ana-gross-zanesville66`). None of this is sourced. The "Rand" account resembles Merritt's work in kind (shadows and an interval of over an hour), so it may be an altered version; that is an inference by this archive and Gross does not say so. The daughter is not named in any record, and nothing is known of her age.
+Patrick Gross's page "Zanesville 1966" (updated 14 May 2001, unsigned in the copy read, no sources; `doc-gross-zanesville66`) gives the date 13 November 1966, names Ditter as a barber and amateur astronomer, and says the pictures were made to please his daughter. It also cites an analysis by "Rand" that puts the object at 3-4 inches across and 3-4 feet from the lens, the shots about 1 h 10 min apart, and the numbers on the backs of the prints out of sequence (`ana-gross-zanesville66`). None of this is sourced. The daughter is not named in any record, and nothing is known of her age.
 
 ## 6. Where sources disagree
 

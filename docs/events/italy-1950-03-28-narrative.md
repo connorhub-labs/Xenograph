@@ -14,7 +14,7 @@ A 2022 compilation, "Advent of the Flying Saucers - 1950", credits the Hamilton 
 
 ## 3. Carrara on 27 March?
 
-A snippet of the Florence CUN catalogue for Massa Carrara says a driver saw a "disco" on 27 March at about 09:00, citing La Nazione of 29 March (`doc-cun-massa-carrara-catalogue`). That is one object two days before the wire's four saucers. The archive does not choose: `cf-italy-1950-carrara` stays open, with a lean toward a separate or earlier observation, pending the La Nazione text.
+A snippet of the Florence CUN catalogue for Massa Carrara says a driver saw a "disco" on 27 March at about 09:00, citing La Nazione of 29 March (`doc-cun-massa-carrara-catalogue`). That is one object two days before the wire's four saucers. The archive does not choose: `cf-italy-1950-carrara` stays open, pending the La Nazione text.
 
 ## 4. Other Italian reports of the same weeks
 

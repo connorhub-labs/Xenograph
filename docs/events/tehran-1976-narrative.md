@@ -123,7 +123,7 @@ The DIA evaluator ticked "Confirmed by other sources" for reliability and "High 
 - physiological effects (loss of night vision);
 - a great deal of manoeuvrability.
 
-The record notes what complicates the rating from inside the same file. The message rests on a source, a sub-source and one pilot. Its only radar contact is the second jet's own lock. It does not record the Mehrabad tower operators seeing anything until the end, when they were told where to look.
+The message rests on a source, a sub-source and one pilot. Its only radar contact is the second jet's own lock. It does not record the Mehrabad tower operators seeing anything until the end, when they were told where to look.
 
 ## 12. The leak, the releases and the spread
 

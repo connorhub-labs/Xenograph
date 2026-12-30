@@ -10,7 +10,7 @@ The core is Blue Book file 1308 (`doc-bb-1952-06-19-goose-afb-labrador-file-1308
 
 ## 2. The visual sighting
 
-According to the report, the officer was 3-4 miles north of the base facing southeast when he saw a light about 5 miles east-northeast at about 60 degrees, comparable in size to Venus (`bluebook-1952-06-19-goose-afb-labrador`). It was red and wobbling, moved northeast to southwest, turned white and vanished, all in about a minute. The card's time group is faint; the report gives 0607Z. NICAP gives 2:37 a.m. local, which matches 0607Z at UTC-3:30 by our arithmetic. The report says the source did not mention weather (`oq-goose-1952-weather`).
+According to the report, the officer was 3-4 miles north of the base facing southeast when he saw a light about 5 miles east-northeast at about 60 degrees, comparable in size to Venus (`bluebook-1952-06-19-goose-afb-labrador`). It was red and wobbling, moved northeast to southwest, turned white and vanished, all in about a minute. The card's time group is faint; the report gives 0607Z. NICAP gives 2:37 a.m. local, which matches 0607Z at UTC-3:30 by arithmetic. The report says the source did not mention weather (`oq-goose-1952-weather`).
 
 ## 3. The radar target
 

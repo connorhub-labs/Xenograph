@@ -4,7 +4,7 @@
 
 ## 1. What the Air Force file holds
 
-The file has seven pages (read on the page images; the first teletype page is faint). Page 1 is the Blue Book record card, page 2 a summary, pages 3-4 the teletype report, page 5 an ATIC query of 14 January, page 6 the cover of AF Form 112 dated 19 January 1953 (report 53-1), page 7 Part II of the form. Everything in this section is the file's wording in our paraphrase, recorded in report `bluebook-1953-01-08-larson-afb-washington`.
+The file has seven pages (read on the page images; the first teletype page is faint). Page 1 is the Blue Book record card, page 2 a summary, pages 3-4 the teletype report, page 5 an ATIC query of 14 January, page 6 the cover of AF Form 112 dated 19 January 1953 (report 53-1), page 7 Part II of the form. Everything in this section is the file's wording in paraphrase, recorded in report `bluebook-1953-01-08-larson-afb-washington`.
 
 **When and who.** First seen about 0715 PST (1515Z) on 8 January and not observable after about 0730. The file counts about sixty observers, members of the 82d Fighter Interceptor Squadron and others, military and civilian by the summary page. The squadron commander is said to have been among those who saw it; no name is given in the pages read (`oq-moses-lake-1953-commander`). It was seen from the base and from the road from Ephrata, which the file puts about 14 miles north-northwest (`cf-moses-lake-1953-ephrata`).
 

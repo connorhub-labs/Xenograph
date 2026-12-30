@@ -24,7 +24,7 @@ Blue Book's listing has a second Nouasseur entry for March 1954: entry 17, "Noua
 
 ## 5. What the sources disagree on
 
-- **Evaluation (`cf-nouasseur54-evaluation`, open).** Unidentified on the file 2937 card and listing entry 18; Insufficient Data on file 2936 and listing entry 17. The archive picks neither. A lean, not a finding: the two may be one sighting; the next step is to read the 2936 images.
+- **Evaluation (`cf-nouasseur54-evaluation`, open).** Unidentified on the file 2937 card and listing entry 18; Insufficient Data on file 2936 and listing entry 17. The archive picks neither. The next step is to read the 2936 images.
 - **Time.** The card and report use 0935Z. The researcher's list and the web page give "9:35 a.m." with no zone. No local time is computed (`oq-nouasseur54-clock`).
 - **Place wording.** "Nouasseur", "Nouasseur AFB" and the report's area "Boulhaut" with coordinates are different wordings of place; this is a note on the report, not a conflict record.
 

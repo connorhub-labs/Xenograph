@@ -22,7 +22,7 @@ NICAP's 1955 casebook lists the case under 1 January 1955, gives 6:44 a.m., name
 
 ## 4. The Sparks view
 
-A secondary page on January 1955 cases cites the Blue Book cards, gives both card times and relays Brad Sparks's catalog view that the date, time and location are wrong and the case is the 1 February 1955 sighting by the same pair (`doc-thinkaboutit-2015-1955-january`; `ana-sparks-cochise-1955-01-01-refiled-feb`, secondary only). That sighting is Blue Book file 3414: about 20 miles east of Cochise, 0255Z on 2 February, a TB-25, three pilots and a red and white sphere that hovered and then climbed (`bluebook-1955-02-01-chochise-new-mexico`). The two entries differ in object description, witness count, time and distance; the archive's own comparison notes this as a point that complicates the view. Sparks's catalog has not been read, so his reasoning is unknown. This is `cf-cochise-identity`, left open.
+A secondary page on January 1955 cases cites the Blue Book cards, gives both card times and relays Brad Sparks's catalog view that the date, time and location are wrong and the case is the 1 February 1955 sighting by the same pair (`doc-thinkaboutit-2015-1955-january`; `ana-sparks-cochise-1955-01-01-refiled-feb`, secondary only). That sighting is Blue Book file 3414: about 20 miles east of Cochise, 0255Z on 2 February, a TB-25, three pilots and a red and white sphere that hovered and then climbed (`bluebook-1955-02-01-chochise-new-mexico`). The two entries differ in object description, witness count, time and distance. Sparks's catalog has not been read, so his reasoning is unknown. This is `cf-cochise-identity`, left open.
 
 ## 5. What changed between versions
 

@@ -24,7 +24,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope and time
 
-The alleged event has no date in the source: the email says "mid 1960's, I believe", and the span 1964-1966 in the record is our reading of that wording. The email is dated 28 March 2006 and the release 11 December 2026. No conflicts between sources are recorded, because there is only one account; the looseness is listed under open questions.
+The alleged event has no date in the source: the email says "mid 1960's, I believe", and the span 1964-1966 in the record stands for that wording. The email is dated 28 March 2006 and the release 11 December 2026. No conflicts between sources are recorded, because there is only one account; the looseness is listed under open questions.
 
 ## 2. Report
 

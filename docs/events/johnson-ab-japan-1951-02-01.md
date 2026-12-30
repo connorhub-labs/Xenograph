@@ -71,5 +71,5 @@ They point in different directions and are not ranked.
 ## 7. Notes for readers
 
 - The NICAP page was read only through a summary; its statements are marked secondary_only.
-- The file names the crew only in blacked-out form; NICAP names them, and we do not repeat the names.
+- The file names the crew only in blacked-out form; NICAP names them; the names are not repeated here.
 - The Hynek class "NL" appears only in the 2026 blog post and is unverified here.

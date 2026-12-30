@@ -12,7 +12,7 @@ The remarks say, in summary, that the crew reported an unidentified aerial pheno
 
 ## 2. The date and place
 
-The date field says 9 March; the occurrence ID, the newspaper list and the NUFORC title say 8 March (`cf-wa22-date`). If the field were UTC, 03:17 would be about 7:17 p.m. Pacific on 8 March, which would fit both; this is an inference, and no source states the zone (`oq-wa22-tz`). The place is Washington in the catalog, "Pacific Ocean" in the file name and Trout Lake, WA in the NUFORC entry if it is the same occurrence (`cf-wa22-place`). The form itself gives only the offset from LTJ.
+The date field says 9 March; the occurrence ID, the newspaper list and the NUFORC title say 8 March (`cf-wa22-date`). No source states the time zone of the field (`oq-wa22-tz`). The place is Washington in the catalog, "Pacific Ocean" in the file name and Trout Lake, WA in the NUFORC entry if it is the same occurrence (`cf-wa22-place`). The form itself gives only the offset from LTJ.
 
 ## 3. The Trout Lake list line
 

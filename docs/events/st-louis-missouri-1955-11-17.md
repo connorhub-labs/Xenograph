@@ -29,7 +29,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | `bluebook-1955-11-17-st-louis-missouri` | the report: two observers, twelve objects, 45 seconds, 1210Z |
 | `doc-bb-1955-11-17-st-louis-file-3860` | Blue Book file 3860, four page images read: record card (p. 1) and a three-part teletype of 18 November 1955 (pp. 2-4) with the account, weather and winds aloft, and the wing officer's comment; names are blacked out |
 | `doc-usaf-bb-case-listing-1947-1958`, `doc-nara-1976-t1206-roll-1-index`, `doc-nara-t1206-roll-24` | listing and NARA microfilm entries for file 3860 (OCR text) |
-| `doc-nicap-berliner-bluebook-unknowns-list`, `doc-nicap-1955-chronology-st-louis-entry`, `doc-nicap-1955-casebook-st-louis-entry` | NICAP pages with the 6:10 a.m. entry; known from a summary, not read by us |
+| `doc-nicap-berliner-bluebook-unknowns-list`, `doc-nicap-1955-chronology-st-louis-entry`, `doc-nicap-1955-casebook-st-louis-entry` | NICAP pages with the 6:10 a.m. entry; known from a summary, not read |
 | `doc-patrickgross-2008-bluebook-unknowns-1955`, `doc-patrickgross-2015-bluebook-unknowns-list` | Gross lists; second-hand. A text search of Gross's 1955 history for September to December found no St. Louis or Missouri entry, so nothing is cited from it |
 
 The NICAP and Gross pages name a witness; this record does not repeat that name.

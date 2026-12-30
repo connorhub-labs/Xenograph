@@ -12,7 +12,7 @@ The message states the position as 40-00N, longitude 174-54W, the object as one 
 
 ## 2. The record card
 
-The card lists the case as air-visual, military source, one object, course east (p. 1). Its typed analysis says, in our paraphrase, that an object entered as "unknown" in reports like this is read to mean it was at considerable height or distance above the reporting plane, that the CIRVIS format leaves out intensity and the manner of disappearance, and that with that information there is a slight possibility of an evaluation. It then says that a light blinking a few times a second for 15 seconds across a considerable part of the sky does not fall into any known category, and lists the case as Unidentified. This is Blue Book's reading, recorded as an analysis; it is not a finding about the light. The reasoning rests on the message alone: no witness was questioned in the pages read.
+The card lists the case as air-visual, military source, one object, course east (p. 1). Its typed analysis says, in paraphrase, that an object entered as "unknown" in reports like this is read to mean it was at considerable height or distance above the reporting plane, that the CIRVIS format leaves out intensity and the manner of disappearance, and that with that information there is a slight possibility of an evaluation. It then says that a light blinking a few times a second for 15 seconds across a considerable part of the sky does not fall into any known category, and lists the case as Unidentified. This is Blue Book's reading, recorded as an analysis; it is not a finding about the light. The reasoning rests on the message alone: no witness was questioned in the pages read.
 
 ## 3. The case listing and the archive indexes
 

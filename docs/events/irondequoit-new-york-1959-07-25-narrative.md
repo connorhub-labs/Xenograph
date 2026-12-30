@@ -24,7 +24,7 @@ The record card gives 5-10 seconds (p. 1); the questionnaire gives 10 to 15 seco
 
 ## 5. The letter and the Air Force reply
 
-The witness wrote to the Air Force Public Information Division; the letter is undated and sits at pp. 9-12. He says he had delayed writing for fear of ridicule, and that he would call what he saw a solid flying machine with a silent engine. That is his opinion, recorded as an attributed analysis (`ana-irondequoit-1959-07-25-witness-solid-machine`); the same record notes, as bearing that complicates it, that his size and speed figures rest on seconds of viewing. On 2 September 1959 Major Lawrence J. Tacker of the Public Information Division replied that the letter held insufficient data for a valid conclusion and enclosed the ATIC questionnaire (p. 15, `person:lawrence-tacker`). The witness completed it on 6 September (pp. 16-17).
+The witness wrote to the Air Force Public Information Division; the letter is undated and sits at pp. 9-12. He says he had delayed writing for fear of ridicule, and that he would call what he saw a solid flying machine with a silent engine. That is his opinion, recorded as an attributed analysis (`ana-irondequoit-1959-07-25-witness-solid-machine`). On 2 September 1959 Major Lawrence J. Tacker of the Public Information Division replied that the letter held insufficient data for a valid conclusion and enclosed the ATIC questionnaire (p. 15, `person:lawrence-tacker`). The witness completed it on 6 September (pp. 16-17).
 
 ## 6. Blue Book's evaluation
 

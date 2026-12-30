@@ -6,7 +6,7 @@
 
 All case facts come from `doc-bb-1952-09-14-white-lake-file-2089` (read in full; NARA T1206 roll 15, file 2089; seven scan pages that hold this case only), summarized in `bluebook-1952-09-14-white-lake-south-dakota`.
 
-The observer was the supervisor of a Ground Observer Corps post, designator Golf Papa 14 Black on his sketch. His name and occupation are blacked out; he asked for no publicity, and the preparing officer thought him reliable. The report gives 1900 CST on the record card and 1900 to 1930 on the form, and the sketch says late afternoon; we treat this as a time window, not a conflict.
+The observer was the supervisor of a Ground Observer Corps post, designator Golf Papa 14 Black on his sketch. His name and occupation are blacked out; he asked for no publicity, and the preparing officer thought him reliable. The report gives 1900 CST on the record card and 1900 to 1930 on the form, and the sketch says late afternoon; this is recorded as a time window, not a conflict.
 
 Using high-power binoculars he saw a reddish object shaped like a stick or cigar, its axis parallel to the horizon, visible in daylight, for 30 to 40 minutes. He judged it too large and close for a star and not a plane. Three puffs of what could have been smoke, vapor or cloud were behind it. It moved west, then seemed to veer south and was lost. No sound is stated and the file has no weather information. A handwritten line beside paragraph 7 could not be read (`oq-whitelake52-handwriting`).
 

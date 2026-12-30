@@ -18,7 +18,7 @@ It moved slowly at about 100 m up and stopped over the spring for about 10 s. It
 
 The investigators added a geology note: the southern hills are Jurassic dolomite with scree at the spring; Bargemon sits on Keuper marl, with lignite to the north and gypsum to the north-east; a large east-west fault starts at the spring and two small north-south faults frame the village. A sketch of the object is on p. 5.
 
-The editors, in a note signed N.D.L.R., called the observation remarkable because the object came from deep sky toward one precise point, a spring on a fault, and said faults and springs are what they study (`ana-ldln-1971-bargemon-spring-fault`). That is the editors' reading. The same record notes what complicates it: one group of witnesses, none named, no second inquiry and no measurement.
+The editors, in a note signed N.D.L.R., called the observation remarkable because the object came from deep sky toward one precise point, a spring on a fault, and said faults and springs are what they study (`ana-ldln-1971-bargemon-spring-fault`). That is the editors' reading.
 
 The item does not mention the Moon, weather, radar, photographs, officials or the press.
 

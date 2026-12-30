@@ -36,7 +36,7 @@ No skeptic or identification hypothesis was found, and none is recorded.
 
 ## 3. Conflicts
 
-1. `cf-sunbury-time` (open): 4:30 p.m. on the card, first clipping copy and status extract, against a blurred hour on the second copy that reads like 1:30 p.m. Lean: 4:30 p.m.
+1. `cf-sunbury-time` (open): 4:30 p.m. on the card, first clipping copy and status extract, against a blurred hour on the second copy that reads like 1:30 p.m.
 
 ## 4. Open questions
 

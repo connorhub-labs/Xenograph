@@ -14,7 +14,7 @@ France-Soir, Paris, page 7, in a piece reviewing earlier saucer reports (`doc-fr
 
 ## 3. Earlier hints, 1954
 
-Le Provençal of 8 January 1954 (`doc-leprovencal-1954-01-08-customs-aside`) mentions in passing a customs officer who, two years earlier, saw a saucer land and leave. It gives no name and no detail, and it is the earliest mention found, nine months before France-Soir. Whether it is the same man is the natural reading but is not stated.
+Le Provençal of 8 January 1954 (`doc-leprovencal-1954-01-08-customs-aside`) mentions in passing a customs officer who, two years earlier, saw a saucer land and leave. It gives no name and no detail, and it is the earliest mention found, nine months before France-Soir. Whether it is the same man is not stated.
 
 A separate report of 4 January 1954, from the same airfield, involved a fireman (the CIA's foreign-press digest `doc-cia-1954-04-30-oo-v-29903-foreign-press-sightings` records that case). The Gross page about it (`doc-patrickgross-1954-01-04-marignane-page`) cites the customs report three times, from Loren Gross (who dates it 27 October 1952), from Figuet and Ruchon and from Mauge. It also quotes La Bourgogne républicaine of 4 February 1954 (`doc-bourgogne-republicaine-1954-02-04`), which groups the customs officer with the fireman as "the hallucinated". Whether that paper names him is not known. The two airfield cases are different events.
 

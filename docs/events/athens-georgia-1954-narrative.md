@@ -26,7 +26,7 @@ Page 7 is a Weather Bureau certificate of 28 April 1954 for Athens Municipal Air
 
 ## 5. The time
 
-Four renderings exist (`cf-start-time`, open). The report and statement say 2035 local. The card's group, 270035Z, would be 0035 Greenwich on the 27th; on a literal reading that is 1935 EST, an hour before 2035, and 2035 EST would be 0135Z. NICAP gives 8:35 p.m. EDT, adding a zone the file does not state. The UFO Casebook list gives 7:35 p.m. The archive did not check whether Athens kept standard or daylight time in April 1954. The file's 2035 is the earliest and agrees with the commander's statement, which is why the record leans to it without picking it (`oq-athens54-time`).
+Four renderings exist (`cf-start-time`, open). The report and statement say 2035 local. The card's group, 270035Z, would be 0035 Greenwich on the 27th; on a literal reading that is 1935 EST, an hour before 2035, and 2035 EST would be 0135Z. NICAP gives 8:35 p.m. EDT, adding a zone the file does not state. The UFO Casebook list gives 7:35 p.m. The archive did not check whether Athens kept standard or daylight time in April 1954. The file's 2035 is the earliest and is also the time in the commander's statement. Nothing is picked (`oq-athens54-time`).
 
 ## 6. Evaluation and listings
 

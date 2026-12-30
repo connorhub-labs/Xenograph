@@ -22,7 +22,7 @@ The papers and later reports give three dates for when ORNL got the specimen, an
 - **ORNL's synopsis:** DEVCOM gave the laboratory access to a parent sample and three subsamples "beginning in February 2023" (p. 1).
 - **The Black Vault, May 2025:** citing an AARO synopsis, it wrote that ORNL received the sample in June 2021 (`doc-blackvault-2025-05-29-ttsa-artifact-closeout`).
 
-The record leans to the laboratory's own date but leaves the conflict open. The WSJ says Sean Kirkpatrick's team procured the metal and sent it to Oak Ridge. Kirkpatrick appears on the proceeding as AARO's director at the time, not as a speaker at the release.
+The conflict is left open. The WSJ says Sean Kirkpatrick's team procured the metal and sent it to Oak Ridge. Kirkpatrick appears on the proceeding as AARO's director at the time, not as a speaker at the release.
 
 AARO's historical report, released 8 March 2024 (`evt-aaro-hrr-release-2024-03-08`), summarized the sample before the papers came out. It said AARO had acquired it from "a private UAP investigating organization and the U.S. Army" and that it was a manufactured terrestrial alloy (p. 8). It also said, in the words that later changed, "possibly of USAF origin" (p. 32). ORNL finished its summary in April 2024, according to the supplement.
 

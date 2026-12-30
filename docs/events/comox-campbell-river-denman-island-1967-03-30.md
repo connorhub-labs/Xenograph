@@ -4,7 +4,7 @@
 
 A priority teletype from CFB Comox to Canadian Forces Headquarters, filed at 1705Z on 31 March 1967, passes on three UFO sightings in one message. At Campbell River an oblong object showing red, green and white lights was reported for 45 minutes (0630Z); on Denman Island a bright red object was reported (0430Z); and a pink, red and orange object heading south east was reported, also on Denman Island, by four people (no time). The base adds that the night was black, with no moon or cloud, and says those conditions set the scene for optical illusions created by any passing airline. The message is one page of Canada's government UFO files (running page 6721 of the FOIA release). The archive found no press report, UFO-research case file or skeptic comment on the case.
 
-> **Records are authoritative.** This is the readable companion to the records in `data/` (event `evt-comox-campbell-river-denman-bc-1967-03-30`). Where the two disagree, the records win. Local times are computed by the archive from the Z groups, assuming Pacific standard time (UTC-8).
+> **Records are authoritative.** This is the readable companion to the records in `data/` (event `evt-comox-campbell-river-denman-bc-1967-03-30`). Where the two disagree, the records win. Local times are computed from the Z groups, assuming Pacific standard time (UTC-8).
 
 <!-- xenograph:counts evt-comox-campbell-river-denman-bc-1967-03-30 -->
 | Kind | Count | Breakdown |

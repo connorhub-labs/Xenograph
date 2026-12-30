@@ -14,7 +14,7 @@ The wife's account describes two bright red, round objects, each with a halo abo
 
 ## 2. The telephone call
 
-Within the seven seconds the couple telephoned Perrin intelligence; no intercept was possible. An inquiry at Perrin found no known planes or weather balloons in the area (frame 1119; time of the inquiry not stated). The report page calls the warrant officer reliable; that is the file's wording, not our assessment.
+Within the seven seconds the couple telephoned Perrin intelligence; no intercept was possible. An inquiry at Perrin found no known planes or weather balloons in the area (frame 1119; time of the inquiry not stated). The report page calls the warrant officer reliable; that is the file's wording.
 
 ## 3. Times, date and count
 

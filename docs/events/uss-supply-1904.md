@@ -6,7 +6,7 @@ At about 6:10 a.m. on Sunday 28 February 1904, about twenty minutes before sunri
 
 - **an investigator who was not a witness:** Schofield compiled the report from three observers' accounts and says so; the 1904 headlines and later retellings make him the observer (`cf-usssupply-who-saw`);
 - **two contemporary accounts of one sighting:** the officer of the deck's log entry and the published report agree on most details but differ on duration, colour and direction (`cf-usssupply-duration`, `cf-usssupply-color`, `cf-usssupply-direction`);
-- **one sentence carrying a dispute:** whether "below the clouds" put the objects in front of a low cloud layer or behind gaps in it is the point on which the meteor and non-meteor analyses divide (`oq-usssupply-clouds`, `cf-usssupply-height`).
+- **one sentence read two ways:** Maccabee takes "below the clouds" to put the objects in front of a low cloud layer, Sparks behind gaps in it (`oq-usssupply-clouds`, `cf-usssupply-height`).
 
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/1904/uss-supply-meteors-1904.yaml`, `evt-uss-supply-meteors-1904`). Where the two disagree, the records win. The event was a stub drawn from Klass's newsletter (`doc-klass-1997-07-sun-46`); it keeps its ID and that reference.
 
@@ -16,12 +16,12 @@ At about 6:10 a.m. on Sunday 28 February 1904, about twenty minutes before sunri
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 20 | 11 verified, 8 verified_ocr, 1 known_unlocated |
 | People | 11 | 10 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
-| Analyses | 9 | 8 different authors |
+| Analyses | 8 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 1 | astronomy 1 |
 | Conflicts | 9 | 5 open, 4 resolved_by_primary |
 | Open questions | 8 |  |
-| Timeline entries | 19 |  |
+| Timeline entries | 18 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
@@ -40,7 +40,7 @@ There is one report. Its main source is the Review page, Schofield's composite o
 
 ## 3. People
 
-- **Witnesses:** Acting Boatswain Frank Garvey, U.S. Navy, the officer of the deck (`person:frank-garvey`), named in his role in the Review and in the log he signed; and the two other observers, never named (`group:usssupply-1904-02-28-other-observers`). The Review says three people observed; that Garvey is one of the three is the natural reading, not a statement.
+- **Witnesses:** Acting Boatswain Frank Garvey, U.S. Navy, the officer of the deck (`person:frank-garvey`), named in his role in the Review and in the log he signed; and the two other observers, never named (`group:usssupply-1904-02-28-other-observers`). The Review says three people observed and names Garvey as the officer who sighted the objects.
 - **Investigator:** Lieut. Frank H. Schofield, U.S. Navy (`person:frank-h-schofield`), who questioned the observers and wrote the report; later Commander in Chief of the U.S. Fleet (1931-1932, per Wikipedia, `doc-wikipedia-frank-herman-schofield`).
 - **Later writers:** Charles Fort (`person:charles-fort`), Edward J. Ruppelt (`person:edward-ruppelt`, the 1952 draft as titled by NICAP), Richard Hall (`person:richard-hall`, editor of NICAP's 1964 book), Charles Cooke (`person:charles-cooke`), Philip Klass (`person:philip-klass`), Bruce Maccabee (`person:bruce-maccabee`), Brad Sparks (`person:brad-sparks`) and Francis Ridge (`person:francis-ridge`, NICAP case page).
 - The log page is headed as under the command of Commander W. E. Sewell; he is not a witness and has no record (`cf-usssupply-command`).
@@ -69,13 +69,12 @@ Local evidence copies are kept (not published); records hold pointers only.
 | `ana-maccabee-1997-uss-supply-not-meteors` | Maccabee, 1997 | below 9/10 stratus, turned upward, about three minutes: not meteors | Klass (disagrees) |
 | `ana-maccabee-2005-uss-supply-not-meteors` | Maccabee, 2003-2005 | three reasons against meteors; grants the fireball reading if the report had major errors | Maccabee 1997 (revises), Klass (disagrees) |
 | `ana-sparks-2006-uss-supply-meteors` | Sparks, 19 Dec 2006 | meteors seen through breaks in the cloud, burning out near 75 deg; duration untimed | Maccabee 2005 (disagrees) |
-| `ana-xenograph-2026-usssupply-source-review` | Xenograph, Dec 2026 | source comparison; no identification | Maccabee 2005, Sparks 2006 (partly agrees with each on the facts each cites) |
 
-These sit side by side. The two lines of argument rest on the same two documents and read the same sentence of the Review differently; the archive does not rank them.
+These sit side by side; the archive does not rank them.
 
 ## 6. Context
 
-`ctx-astro-1904-02-28-uss-supply` (script `context/sky_usssupply1904.py`): at 6:10 local mean time the Sun was 5.4 deg below the eastern horizon (sunrise about 6:32), so the sky was in twilight; the Moon, 91 per cent lit, had already set in the north-west. The Review's "Greenwich mean time 3 hours 12 minutes" does not match 6:10 a.m. at that longitude under the readings tried. The observation position is about 361 statute miles from the Golden Gate on a bearing of 251 deg; the position printed in the Review's heading is 61 miles east-north-east of it.
+`ctx-astro-1904-02-28-uss-supply` (script `context/sky_usssupply1904.py`): at 6:10 local mean time the Sun was 5.4 deg below the eastern horizon (sunrise about 6:32); the Moon, 91 per cent lit, had already set in the north-west. The observation position is about 361 statute miles from the Golden Gate on a bearing of 251 deg; the position printed in the Review's heading is 61 miles east-north-east of it.
 
 ## 7. Conflicts
 
@@ -157,7 +156,7 @@ These sit side by side. The two lines of argument rest on the same two documents
 | Schofield saw the objects | No: he arrived after they were hidden (his own text); the headlines and later retellings say he saw them |
 | They were about a mile up | The mile is his estimate of the clouds; the wire made it the objects' height |
 | In view more than two minutes | Over two (Review), about three (log); not timed |
-| They were meteors | Schofield's word; Klass and Sparks for, NICAP and Maccabee against; no verdict here |
+| They were meteors | Schofield's word; Klass and Sparks for, NICAP and Maccabee against |
 | They changed course and climbed away | Review: appeared to soar and move away from the earth; Sparks reads burn-out |
 
 | Topic | Earliest | Later |

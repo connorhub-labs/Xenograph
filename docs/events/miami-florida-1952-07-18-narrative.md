@@ -6,7 +6,7 @@ Record: `evt-miami-florida-1952-07-18`. Write-up with tables: [miami-florida-195
 
 ## 1. The account in the case file
 
-The file (`doc-bb-1952-07-18-miami-florida-file-1483`, five pages) gives the time as about 1100 and the place as the yard of the observer's home in Miami. The record card labels its times EST while the officer writes the balloon release as 1045 EDT; the archive assumes daylight time for the sighting (`cf-time-zone`).
+The file (`doc-bb-1952-07-18-miami-florida-file-1483`, five pages) gives the time as about 1100 and the place as the yard of the observer's home in Miami. The record card labels its times EST while the officer writes the balloon release as 1045 EDT; daylight time is assumed for the sighting (`cf-time-zone`).
 
 The observer heard a noise he took for a plane, looked up and saw one object. He first judged it a transparent bubble of about five feet. Looking longer he judged it opaque and silvery, and later estimated 50 to 200 feet across at about two miles, and a speed above 1,000 mph. It moved from west to east to the south of the yard, over about 75 degrees of sky at about 45 degrees elevation, and entered or passed behind a large cloud. He heard no sound from it and saw no exhaust. The sky had 3/8 cumulus between 2,000 and 6,500 feet. The five-foot and 50-200 foot figures are two estimates by one witness, not a conflict between sources.
 

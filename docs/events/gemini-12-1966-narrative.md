@@ -24,7 +24,7 @@ Keel's article in a Dell magazine is known only through Condon's quotation (`doc
 
 ## 5. Roach, 1969
 
-Franklin Roach, writing in the Condon Report, replies that four objects were discarded: the ELSS and three bags, so Keel's count leaves out the ELSS (`ana-roach-1969-gemini-12-four-discards-elss-plus-three-bags`). The record notes what complicates this view: Lovell's remark that he saw no objects other than the ones the crew had put out.
+Franklin Roach, writing in the Condon Report, replies that four objects were discarded: the ELSS and three bags, so Keel's count leaves out the ELSS (`ana-roach-1969-gemini-12-four-discards-elss-plus-three-bags`). Lovell had remarked that he saw no objects other than the ones the crew had put out.
 
 ## 6. Oberg, 1978
 

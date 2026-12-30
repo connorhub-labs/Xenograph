@@ -16,7 +16,7 @@ The Blue Book record card (p. 1) carries typed comments (`ana-bluebook-1958-06-2
 
 ## 3. The Moon
 
-A computation made for the archive (`ctx-astro-1958-06-21-fort-bragg-moon`, low-precision series, not checked against an almanac) gives a waxing crescent about 16 per cent lit, 12 to 14 degrees below the horizon at azimuth about 293 during the sighting, setting about 0300 UT. The p. 3 remark, as read, places the Moon near the northern horizon. The two differ (`cf-fortbragg58-moon`, open, `oq-fortbragg58-moon`). The computation places the Moon only; no one in the file identified the object as the Moon.
+A computation (`ctx-astro-1958-06-21-fort-bragg-moon`, low-precision series, not checked against an almanac) gives a waxing crescent about 16 per cent lit, 12 to 14 degrees below the horizon at azimuth about 293 during the sighting, setting about 0300 UT. The p. 3 remark, as read, places the Moon near the northern horizon. The two differ (`cf-fortbragg58-moon`, open, `oq-fortbragg58-moon`). The computation places the Moon only; no one in the file identified the object as the Moon.
 
 ## 4. Later listings and retellings
 

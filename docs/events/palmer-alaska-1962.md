@@ -46,7 +46,7 @@ The two witnesses (`witness:palmer-1962-05-27-engineer`, `witness:palmer-1962-05
 
 ## 5. Conflicts
 
-- `cf-palmer-classification` (open): the card enters "Poss. Birds" yet card and listing keep the case unidentified. Lean: the two agree on the classification and differ in the stated reason.
+- `cf-palmer-classification` (open): the card enters "Poss. Birds" yet card and listing keep the case unidentified.
 - `cf-palmer-explanation` (open): the card comment (birds) and the technician's models are separate hypotheses; the technician does not mention birds.
 
 Shape wording on the file (triangular, cone with flat bottom, miniature swept-wing plane) stays as detail in the report; it is one source and is not recorded as a conflict.

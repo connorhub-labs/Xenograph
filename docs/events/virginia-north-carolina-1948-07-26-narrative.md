@@ -19,7 +19,7 @@ Police stations, newspaper offices and weather bureaus were reported swamped wit
 
 **Pilots and radio operators** (`ana-ap-1948-07-27-pilots-caa-meteor`; people `group:virginia-1948-07-26-eastern-airlines-pilots`, `group:virginia-1948-07-26-caa-radio-operators`). Under the heading "Meteor Probably", two Eastern Airlines pilots and CAA radio operators at Lynchburg, Pulaski and Roanoke are said to have reported a meteor falling with a bright blue light. None is named, and the article does not say whether they saw it from the air or the ground.
 
-**Air Force sources and the CAA** (`ana-ap-1948-07-27-air-force-caa-no-planes`). They knew of no planes in the area that might give off such exhaust flames, and the objects might all have been the meteor seen through dazzled eyes. In the archive's reading the word naming who held that second view is missing from the print (`oq-vanc-word`). No basis is given for either statement.
+**Air Force sources and the CAA** (`ana-ap-1948-07-27-air-force-caa-no-planes`). They knew of no planes in the area that might give off such exhaust flames, and the objects might all have been the meteor seen through dazzled eyes. The word naming who held that second view is missing from the print as read (`oq-vanc-word`). No basis is given for either statement.
 
 **Robert Coles** (`ana-coles-1948-07-27-delta-aquarid-flying-cigars`; `person:robert-coles-hayden-planetarium`). Under "Meteor Shower", the assistant curator at the Hayden Planetarium said the North Carolina "flying cigars" might be Delta Aquarid falling stars. He gave 28 July as the maximum and said preliminary showers were possible two or three days either side. This was offered as a possibility.
 

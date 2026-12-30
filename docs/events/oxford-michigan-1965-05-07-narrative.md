@@ -8,7 +8,7 @@ By the witness's letter and the record card (`bluebook-1965-05-07-oxford-michiga
 
 Through 6x30 binoculars it appeared as two. The second was copper or red tinged and tumbled like a maple seed. Three smaller objects then separated, and a fourth appeared farther out: six in all, fading over about a minute. The children saw only the two larger ones by eye. There was no sound. The letter carries a sketch, and says a finger at arm's length covered the whole group. The binoculars are not settled: the file reads 6x30, an 8x30 pair is mentioned in the statement, and a search snippet gave 6x15 that was not seen on the NICAP page (`oq-oxford1965-binoculars`).
 
-The letter describes unlimited visibility, the sun below the horizon, the moon visible and no stars; scanty cumulus from the west-north-west covered the area afterwards (p. 8). The archive's own approximate computation puts the moon at about 6.9 days old at 00:30 UTC on 8 May, a waxing moon near first quarter (origin computed); that is consistent with "moon visible" and says nothing about the object.
+The letter describes unlimited visibility, the sun below the horizon, the moon visible and no stars; scanty cumulus from the west-north-west covered the area afterwards (p. 8). An approximate computation puts the moon at about 6.9 days old at 00:30 UTC on 8 May, a waxing moon near first quarter (origin computed).
 
 ## 2. Time, duration and motion
 

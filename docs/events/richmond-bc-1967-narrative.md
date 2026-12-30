@@ -6,13 +6,13 @@ Everything below is attributed. Record IDs are in backticks. Pages are running p
 
 ## 1. The report
 
-Message AT0382, sent 9 October (DTG 090515Z), is marked for the Canadian Forces Operations Centre's UFO report (`doc-rcc-vancouver-1967-10-09-richmond-at0382`, pp. 4854-4855). It gives 1140Z-1230Z on 8 October (about 0440-0530 PDT, our conversion), 50 minutes, cloud in the north-east and clear in the south-east, observers at their residence.
+Message AT0382, sent 9 October (DTG 090515Z), is marked for the Canadian Forces Operations Centre's UFO report (`doc-rcc-vancouver-1967-10-09-richmond-at0382`, pp. 4854-4855). It gives 1140Z-1230Z on 8 October (about 0440-0530 PDT, converted), 50 minutes, cloud in the north-east and clear in the south-east, observers at their residence.
 
 The witnesses said three lights stood still, two in the east at about 45 and 60 degrees and one south-east. Each brightened and faded to nothing, every 3-4 minutes at first, every 10 by the end. They looked silvery white and round when bright, yellowish and cylindrical ("long bright star") when faint. The 45-degree light seemed nearest. At the end the sky lightened, cloud grew, and the lights vanished while stars were still visible (`canada-1967-10-08-richmond-p4853`).
 
 The woman took seven exposures with what the message calls an "ancient Brownie Reflex camera", said she would have them developed herself, and would send prints if they came out.
 
-A handwritten note to the CFOC on p. 4855 reads, as we read it, that no action is needed unless photographs arrive (`ana-cfoc-1967-richmond-no-action-unless-photos`, an administrative note with no hypothesis).
+A handwritten note to the CFOC on p. 4855 reads, as read, that no action is needed unless photographs arrive (`ana-cfoc-1967-richmond-no-action-unless-photos`, an administrative note with no hypothesis).
 
 ## 2. Follow-up
 

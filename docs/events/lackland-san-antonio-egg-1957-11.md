@@ -26,7 +26,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 1. Scope
 
-One sighting. The same file holds cards for 7, 9 and 12 November San Antonio reports; they are separate observations and are not members (`bluebook-1957-11-07-san-antonio-texas`, `bluebook-1957-11-09-san-antonio-texas`, `bluebook-1957-11-12-san-antonio-texas`). The Boerne report of 6 November (`bluebook-1957-11-06-boerne-texas`) is a different case. The Levelland wave (`evt-levelland-texas-1957-11-02`) is context: the reviewers' note mentions a publicised "blue light, stops ignition" report without naming it, and linking it to Levelland is this archive's reading.
+One sighting. The same file holds cards for 7, 9 and 12 November San Antonio reports; they are separate observations and are not members (`bluebook-1957-11-07-san-antonio-texas`, `bluebook-1957-11-09-san-antonio-texas`, `bluebook-1957-11-12-san-antonio-texas`). The Boerne report of 6 November (`bluebook-1957-11-06-boerne-texas`) is a different case. The Levelland wave (`evt-levelland-texas-1957-11-02`) is context: the reviewers' note mentions a publicised "blue light, stops ignition" report without naming it.
 
 ## 2. Reports
 

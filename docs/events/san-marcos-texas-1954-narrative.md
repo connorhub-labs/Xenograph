@@ -6,7 +6,7 @@
 
 The file (three scans, NARA T1206 roll 21, `doc-nara-t1206-roll-21`) is the only primary source. Page numbers are scan numbers.
 
-**Record card (p. 1).** The card gives GMT 16/0420, which is about 23:20 on 15 August in local daylight-saving time (our conversion; the card states only GMT). Duration 5 minutes, one object, evaluation "UNIDENTIFIED".
+**Record card (p. 1).** The card gives GMT 16/0420, which is about 23:20 on 15 August in local daylight-saving time (converted; the card states only GMT). Duration 5 minutes, one object, evaluation "UNIDENTIFIED".
 
 **Message (pp. 2-3).** The message is stamped received 17 August 1954, 08:54, with an ACTION stamp. Its addressees include Scott AFB, ATIC and the Director of Intelligence, USAF; the header, the position and the time in the message are partly unreadable. The plane was a C-47 from Gary AFB on heading 245 at about 155 mph indicated. The observers saw one dark blue oblong silhouette with no discernible features, of nickel-size apparent diameter, flying at the same level, in the same direction and at a slight angle toward the plane. It then turned 45 degrees away, came back, crossed in front of the plane and disappeared. The sighting was air-visual with no optical aids. Weather was clear, ceiling unlimited, visibility 10 miles. The message's items on other checks are answered in the negative. The wing intelligence officer, a major, gives the possible cause as unknown. The two observers are rated "fairly reliable" (`group:sanmarcos-1954-08-15-observers`). The file mentions no intercept, no radar contact and no reply from ATIC (`oq-sm54-atic`).
 

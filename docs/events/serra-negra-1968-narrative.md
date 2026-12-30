@@ -38,7 +38,7 @@ The drawing on the sheet shows a domed disc with short rays standing out around 
 
 ## 4. The weekly's account
 
-The *O Serrano* article (`rpt-1968-10-20-oserrano-serra-negra-pear-object`) is shorter and differs in several points. It speaks of a Saturday night without giving a date. The issue is dated Sunday 20 October, so the Saturday could be the 12th or the 19th. The archive takes it to be this case because the park, the family and the object match (`oq-sn68-saturday`).
+The *O Serrano* article (`rpt-1968-10-20-oserrano-serra-negra-pear-object`) is shorter and differs in several points. It speaks of a Saturday night without giving a date. The issue is dated Sunday 20 October, so the Saturday could be the 12th or the 19th. It is filed with this case by the park, the family and the object (`oq-sn68-saturday`).
 
 In the weekly's telling the witnesses were the administrator, his wife and his daughter. The object was silent and bluish. It is likened to a pear, or to the glass ball hung on a Christmas tree, and was the size of a large car, with many lit antennas. It stayed about fifteen minutes above a pine tree, about 15 m up, and then came down after a short movement. The article says nothing of a ravine, a 400 m move or any failure of the lights.
 

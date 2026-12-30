@@ -18,7 +18,7 @@ The report went out from Scott AFB in a message in two parts. Part one covers an
 
 ## 3. The Blue Book evaluation
 
-The record card is marked UNIDENTIFIED with the Unknown box ticked. Blue Book's later case listing carries the case as entry 35 of July 1954, Unidentified (`doc-usaf-bb-case-listing-1947-1958`, read from OCR), and the NARA index to the microfilm lists the file (`doc-nara-1976-t1206-roll-1-index`). The evaluation is recorded as `ana-bluebook-1954-07-18-normandy-missouri-af-evaluation`. No reasoning is given beyond the mark. The major's reflection suggestion and the Blue Book mark point in different directions; the archive does not rank them. The major's analysis record notes that the lightning and the F-86s on the card complicate his suggestion.
+The record card is marked UNIDENTIFIED with the Unknown box ticked. Blue Book's later case listing carries the case as entry 35 of July 1954, Unidentified (`doc-usaf-bb-case-listing-1947-1958`, read from OCR), and the NARA index to the microfilm lists the file (`doc-nara-1976-t1206-roll-1-index`). The evaluation is recorded as `ana-bluebook-1954-07-18-normandy-missouri-af-evaluation`. No reasoning is given beyond the mark. The major's reflection suggestion and the Blue Book mark point in different directions; the archive does not rank them.
 
 ## 4. Later retellings
 

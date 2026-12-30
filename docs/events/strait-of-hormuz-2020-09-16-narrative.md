@@ -16,11 +16,11 @@ The summary says that at 17:32Z the flight observed "noteworthy activity", and r
 
 ## 3. The place
 
-Grid square 39R VM, with the first digits 51 and 70 that remain visible, sits at about 50.5 degrees east, 28.7 degrees north: the northern Persian Gulf. This position is computed from the grid reference (`ana-xenograph-2026-strait-of-hormuz-2020-09-16-file-check`). The Strait of Hormuz is near 56 degrees east. The mission's stated area was the Arabian Gulf, the Strait of Hormuz and the Gulf of Oman, so the title may name the mission area rather than the sighting. The conflict is recorded as `cf-hormuz0916-place`.
+Grid square 39R VM, with the first digits 51 and 70 that remain visible, sits at about 50.5 degrees east, 28.7 degrees north: the northern Persian Gulf. This position is computed from the grid reference. The catalog gives the place as the Strait of Hormuz (`cf-hormuz0916-place`). The mission's stated area was the Arabian Gulf, the Strait of Hormuz and the Gulf of Oman.
 
 ## 4. The 1,800 feet
 
-The catalog description says one UAP was observed at an estimated altitude of 1,800 feet. None of the nine pages gives that number. The heights in the file are those of the reporting plane (FL180, FL040) in the observation and guard-call lines. FL180 means 18,000 feet. A slip between the two is possible but cannot be shown from the file (`cf-hormuz0916-altitude`). An independent page summarising the file also gives no 1,800-foot figure and reads FL180 as the plane's (`ana-uapanalysis-2026-strait-of-hormuz-2020-09-16`).
+The catalog description says one UAP was observed at an estimated altitude of 1,800 feet. None of the nine pages gives that number. The heights in the file are those of the reporting plane (FL180, FL040) in the observation and guard-call lines. An independent page summarising the file also gives no 1,800-foot figure and reads FL180 as the plane's (`ana-uapanalysis-2026-strait-of-hormuz-2020-09-16`).
 
 ## 5. What changed between first report and retelling
 

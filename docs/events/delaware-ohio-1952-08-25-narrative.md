@@ -18,7 +18,7 @@ The Blue Book record card (`doc-bb-1952-08-25-delaware-ohio-file-1975`, p. 1) gi
 - There was no sound. He watched with the unaided eye and a 5-inch telescope at about 60 times, under a clear sky with no wind and no halo. At times the lights were seen through trees and moved behind something.
 - The sighting lasted about an hour and a quarter, intermittently.
 
-He added that he could rule out astronomical possibilities completely and was absolutely certain that the lights were attached to planes of some type; the file does not say which type (`ana-delaware-ohio-1952-08-25-observer-aircraft-view`). That analysis is his reading, not a fact about the lights: the archive marks his no-sound and change-of-direction answers as points that complicate a plane reading, but he makes no such remark himself.
+He added that he could rule out astronomical possibilities completely and was absolutely certain that the lights were attached to planes of some type; the file does not say which type (`ana-delaware-ohio-1952-08-25-observer-aircraft-view`). That analysis is his reading, not a fact about the lights.
 
 He also says he saw five similar objects at the observatory on 29 July 1952, between 23:45 and 23:50. The answer is hard to read on the page and what exactly he saw on that night is not recoverable from the file (`oq-delaware-29-july`).
 
@@ -39,7 +39,7 @@ The replies come from the senders and are not checked against any log in the fil
 
 ## 4. Blue Book's evaluation
 
-The card marks the conclusion Unknown; the box is faint, which is why the archive notes it. The August 1952 list in Blue Book's case listing has the entry as "UNIDENTIFIED" (`doc-usaf-bb-case-listing-1947-1958`, PDF p. 69, entry 22; `ana-bluebook-1952-08-25-delaware-ohio-af-evaluation`). Those two agree. The file holds no written reasoning beyond the card and the replies, and the evaluation has no date that could be read, so why Blue Book chose Unknown is not stated (`oq-delaware-no-reasoning`). Neither Ruppelt's published book nor Hynek's writings were searched in full for this case; a search of about a quarter of Ruppelt's text found nothing.
+The card marks the conclusion Unknown; the box is faint. The August 1952 list in Blue Book's case listing has the entry as "UNIDENTIFIED" (`doc-usaf-bb-case-listing-1947-1958`, PDF p. 69, entry 22; `ana-bluebook-1952-08-25-delaware-ohio-af-evaluation`). Those two agree. The file holds no written reasoning beyond the card and the replies, and the evaluation has no date that could be read, so why Blue Book chose Unknown is not stated (`oq-delaware-no-reasoning`). Neither Ruppelt's published book nor Hynek's writings were searched in full for this case; a search of about a quarter of Ruppelt's text found nothing.
 
 ## 5. Later mentions
 

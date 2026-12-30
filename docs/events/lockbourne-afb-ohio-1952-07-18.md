@@ -44,7 +44,7 @@ The core is the 18 July 1952 sighting from the base ramp and its paperwork (tele
 | `doc-usaf-bb-case-listing-1947-1958` | verified_ocr (PDF p. 51, July 1952 list) | the UNIDENTIFIED entry |
 | `doc-nicap-1952-07-18-lockbourne-case-page` | verified (web page text) | 2006 transcription; source of the time, file-number and date variants |
 | `doc-patrickgross-2015-bluebook-unknowns-list` | secondary_only | item number 1482 |
-| `doc-thinkaboutitdocs-1952-july-15-21-archive` | pages checked (Lockbourne entries only) | file-number labels that differ from ours |
+| `doc-thinkaboutitdocs-1952-july-15-21-archive` | pages checked (Lockbourne entries only) | file-number labels that differ from the file number used here |
 | `doc-nicap-1952-july-casebook-listings` | pages checked | listings without case numbers |
 | `doc-nicap-1952-07-23-springfield-lockbourne-submission` | located (search snippet only) | lead on a 23 July hovering-objects claim; unread |
 | `doc-nara-t1206-roll-11`, `doc-nara-1976-t1206-roll-1-index` | holder and index records | where the file sits |

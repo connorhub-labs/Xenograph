@@ -28,7 +28,7 @@ These are different kinds of statement and are not ranked. No skeptic text on th
 
 ## 4. Later lists and what changed
 
-NICAP's 1955 chronology and casebook (`doc-nicap-1955-chronology-st-louis-entry`, `doc-nicap-1955-casebook-st-louis-entry`), Berliner's list (`doc-nicap-berliner-bluebook-unknowns-list`) and Gross's lists (`doc-patrickgross-2008-bluebook-unknowns-1955`, `doc-patrickgross-2015-bluebook-unknowns-list`) were not read by us in full; their content is known from summaries and the analysis records. A text search of Gross's history of 1955 (September to December) found no St. Louis entry. The NICAP and Gross pages name a witness; that name is not repeated here.
+NICAP's 1955 chronology and casebook (`doc-nicap-1955-chronology-st-louis-entry`, `doc-nicap-1955-casebook-st-louis-entry`), Berliner's list (`doc-nicap-berliner-bluebook-unknowns-list`) and Gross's lists (`doc-patrickgross-2008-bluebook-unknowns-1955`, `doc-patrickgross-2015-bluebook-unknowns-list`) were not read in full; their content is known from summaries and the analysis records. A text search of Gross's history of 1955 (September to December) found no St. Louis entry. The NICAP and Gross pages name a witness; that name is not repeated here.
 
 | Detail | Blue Book file, 1955 | NICAP, Berliner, Gross (1974 to 2015, mostly undated) |
 |---|---|---|
@@ -37,7 +37,7 @@ NICAP's 1955 chronology and casebook (`doc-nicap-1955-chronology-st-louis-entry`
 | Explanation | wing officer: new type of plane in formation; card: Unidentified, "Birds??" | Air Force listed it unidentified but suggested birds; the plane hypothesis is not repeated |
 | Observers | a man of 64 and a woman of 60, names blacked out | a witness is named; ages dropped |
 
-The birds wording and the omission of the plane hypothesis suggest Berliner worked from the card rather than the teletype. That is an inference and stays open (`oq-st-louis-1955-berliner`).
+Which page Berliner worked from is not stated (`oq-st-louis-1955-berliner`).
 
 ## 5. Press and other leads
 

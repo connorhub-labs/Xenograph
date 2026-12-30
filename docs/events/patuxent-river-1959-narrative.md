@@ -28,7 +28,7 @@ Don Berliner's compilation of Blue Book unknowns, reviewed at Maxwell AFB in Jan
 
 ## 6. The CENAP post
 
-On 10 November 2020 a CENAP blog post (part 58 of a Blue Book series, crediting SUNlite 3/2020, author not named) listed the case as insufficient information because it lacked good position and direction data. It gives about 4,000 ft and one mile north, notes the sighting came about ten minutes before sunset, and suggests a plane reflecting the low sun, speaking of one commander (`ana-cenap-2020-patuxent-river-insufficient-information`, `doc-cenap-2020-11-10-blue-book-teil-58`). This partly agrees with the card's reflection comment. The archive notes, as bearing that complicates it, that the message records two observers and that the observer said he had ruled out the setting sun and the local traffic. The post was read through a summarising fetch; SUNlite itself was not opened.
+On 10 November 2020 a CENAP blog post (part 58 of a Blue Book series, crediting SUNlite 3/2020, author not named) listed the case as insufficient information because it lacked good position and direction data. It gives about 4,000 ft and one mile north, notes the sighting came about ten minutes before sunset, and suggests a plane reflecting the low sun, speaking of one commander (`ana-cenap-2020-patuxent-river-insufficient-information`, `doc-cenap-2020-11-10-blue-book-teil-58`). This partly agrees with the card's reflection comment. The message records two observers, and the observer said he had ruled out the setting sun and the local traffic. The post was read through a summarising fetch; SUNlite itself was not opened.
 
 ## 7. What changed between the file and later retellings
 

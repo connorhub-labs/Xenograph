@@ -8,9 +8,9 @@ The Department of War's continuing publication of UAP files from several agencie
 | Releases | 9 | 602 files in the publisher's counts |
 | Documents | 640 | 420 located, 134 verified, 86 verified_ocr |
 | Events | 182 |  |
-| Analyses | 11 | 11 different authors |
+| Analyses | 10 | 10 different authors |
 | People | 14 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 4 |  |
 | Timeline entries | 17 |  |
 
@@ -153,7 +153,7 @@ Catalog count; by type: 78 PDF, 3 audio; agencies: Department of War 67, Federal
 Not published as of 2026-12-21, when the publisher was last checked. The collection is treated as ongoing: DNI Gabbard called the launch the first of an ongoing joint declassification effort (doc-debrief-2026-05-08-pursue-launch), releases have come every two to six weeks, and no source read so far announces an end.
 
 - **Pace so far:** nine releases from 8 May to 11 December 2026, 14 to 42 days apart (median 28); 28 to 158 files each
-- **Next expected:** not announced (no date announced as of 21 December 2026; the department said it is working on the next release and posts files on a rolling basis every few weeks (doc-militaryspot-2026-12-14-dow-statement-release-9, doc-aa-2026-12-11-release-9); at the pace so far, early to mid-January 2027 would fit, which is our arithmetic, not an announcement)
+- **Next expected:** not announced (no date announced as of 21 December 2026; the department said it is working on the next release and posts files on a rolling basis every few weeks (doc-militaryspot-2026-12-14-dow-statement-release-9, doc-aa-2026-12-11-release-9))
 - **How a new release is caught:** a scheduled check (Mondays and Thursdays) downloads the site's catalog (uap-data.csv) and, when a release date appears that is not recorded, keeps a dated copy of the catalog, puts a NEW RELEASE item at the top of the event queue and logs a hub timeline event; the release then gets its own entry here (id, date, count, refs, highlights, coverage), its files become documents, places and dates get stubs, and tidy adds its section to the write-up
 - **Sources:** `doc-debrief-2026-05-08-pursue-launch`, `doc-pursue-catalog-2026`, `doc-militaryspot-2026-12-14-dow-statement-release-9`
 
@@ -162,7 +162,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ### All releases together
 
-By agency (catalog, nine releases): Department of War 386, FBI 105, NASA 40, CIA 29, FAA 12, State 9, local law enforcement 8, Energy 5, National Archives 2, others 6. The catalog marks 304 entries as redacted. The catalog itself has errors: incident dates that disagree with the year in the entry's own title, 84 entries with no place, misspellings (`ana-xenograph-2026-pursue-catalog-quality`, `oq-pursue-incident-dates`).
+By agency (catalog, nine releases): Department of War 386, FBI 105, NASA 40, CIA 29, FAA 12, State 9, local law enforcement 8, Energy 5, National Archives 2, others 6. The catalog marks 304 entries as redacted. Seven entries carry an incident date whose year differs from the year in their own title (`cf-pursue-incident-dates`, `oq-pursue-incident-dates`). In the first eight releases (521 entries), 84 entries give no incident place (`doc-pursue-catalog-2026`).
 
 ## 3. What the files cover
 
@@ -201,6 +201,7 @@ The launch itself is recorded as a proceeding (`evt-pursue-launch-2026-05-08`): 
 - `cf-pursue-r06-count`: 75, 72 or 71 files.
 - `cf-pursue-mandate`: a social media post (NPR) or an executive order (CBS).
 - `cf-pursue-r09-d276-date`: the AARO smoke-object memorandum dates the sighting to 2026 in title and description, but the catalog's incident date reads 7/18/05, which coverage followed.
+- `cf-pursue-incident-dates`: seven entries whose title gives one year and whose incident-date column gives another.
 
 ## 6. Still open
 

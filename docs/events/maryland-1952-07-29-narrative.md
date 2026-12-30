@@ -6,7 +6,7 @@
 
 ## 1. Why one record
 
-The stub this record grew from joined the two observations by date and state, because both PURSUE files are catalogued under "Maryland, 1952". That grouping is ours, not a source's. They are kept as two reports (`rpt-1952-07-29-silver-spring-d245`, `rpt-1952-07-29-negro-mountain-d249`) under one event. Whether they relate is `oq-md-link`; nothing read suggests it. Other 29 July 1952 records in the archive (Annandale, Port Huron, Miami, the Samford press conference) are separate events and are not part of this one.
+The stub this record grew from joined the two observations by date and state, because both PURSUE files are catalogued under "Maryland, 1952". No source groups them. They are kept as two reports (`rpt-1952-07-29-silver-spring-d245`, `rpt-1952-07-29-negro-mountain-d249`) under one event. Whether they relate is `oq-md-link`; nothing read suggests it. Other 29 July 1952 records in the archive (Annandale, Port Huron, Miami, the Samford press conference) are separate events and are not part of this one.
 
 ## 2. Silver Spring, 00:36
 

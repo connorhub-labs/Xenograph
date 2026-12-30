@@ -228,10 +228,9 @@ Air Force's 701 (`doc-sparks-2026-bluebook-unknowns-catalog`; `ana-sparks-2026-b
 reasons in the catalogue's introduction have not been read and are a topic gap). Hynek's 1966 point that "possible"
 became "probable" bears on the same count (`ana-hynek-1966-12-sep-possible-probable`).
 
-**The archive's own gap check.** Separately from all of these, the collection compares Blue Book's case listing (the
+**Counting the listing.** Separately from all of these, the collection compares Blue Book's case listing (the
 "SIGHTINGS" lists, `doc-usaf-bb-case-listing-1947-1958`, `-1959-1965`, `-1966-1969`) with the fact sheet's yearly
-counts. They differ in most years, by a few entries in some and by large margins in others. The comparison is the
-archive's own, the differences are left open year by year, and no year's gap is read as a finding about the reports.
+counts. They differ in most years, by a few entries in some and by large margins in others. The differences are left open year by year; no source read explains them.
 The table summarizes it; each year links to its section in the collection write-up, where the matching events and the
 evaluations as written are listed.
 
@@ -300,8 +299,7 @@ The analyses below have the same structure and weight. Each `bearing` is relativ
   does not deny it existed (`ana-randle-2012-estimate-cases`, unverified, filed under other analyses).
 - *Official answer.* The Pentagon's denial is known only as Swords reports it (status note).
 
-Whether the estimate existed as described is `cf-estimate-existence` on the claim. The compiler leans to neither; the next
-step is a surviving copy or a contemporaneous reference in Record Group 341 (`oq-pbb-estimate-copy`).
+Whether the estimate existed as described is `cf-estimate-existence` on the claim. Neither is picked; the next step is a surviving copy or a contemporaneous reference in Record Group 341 (`oq-pbb-estimate-copy`).
 
 **The unidentified remainder** (`clm-blue-book-unknowns-explainable`).
 

@@ -23,7 +23,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 ## 1. What the form says
 
 - Report `rpt-2023-03-20-california-skywatch-nid`: date and time written "21 :19 03/20/2023"; status Closed; operator type Military; paged YES; primary code "UNIDENTIFIED AERIAL PHENOMENON". The callsign, plane, tail number and operator fields are blank in the text layer (the catalog marks the file as redacted).
-- Remarks (our paraphrase): the plane detected the phenomenon off its right side while westbound at FL200, 41 NM northwest of "N ID", with the phenomenon at about FL190.
+- Remarks (paraphrased): the plane detected the phenomenon off its right side while westbound at FL200, 41 NM northwest of "N ID", with the phenomenon at about FL190.
 
 ## 2. What it does not say
 

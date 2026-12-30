@@ -10,10 +10,10 @@ Reports say what was reported. The 1967 military finding ("no known object"), th
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
 | Documents | 54 | 25 verified, 10 verified_ocr, 9 located, 7 known_unlocated, 3 sought |
 | People | 24 | 16 named (public role or publicly tied to the case), 6 groups, 2 pseudonymous individuals |
-| Analyses | 10 | 10 different authors |
+| Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 21 | 20 open, 1 resolved_by_primary |
+| Conflicts | 20 | 19 open, 1 resolved_by_primary |
 | Open questions | 9 |  |
 | Timeline entries | 25 |  |
 
@@ -84,7 +84,6 @@ The 1967 official and police papers were read here by eye from scan images (cont
 | Ledger and Styles, 2001 onward | an unknown object entered the water and went underwater to Shelburne | `ana-ledger-styles-2001-dark-object` (disagrees with Condon; partly agrees with RCC) |
 | Hayes, 2019 | an unusually consistent story; about 25 pages survive | `ana-hayes-2019-shag-harbour` |
 | Dunning (Skeptoid), 2017 | a meteor or marine flares; later accretion | `ana-dunning-2017-skeptoid-shag-harbour` (disagrees with Ledger and Styles and with RCC) |
-| Xenograph compiler, 2026 | reading notes on the scans (time conversions, legibility) | `ana-xenograph-2026-shag-harbour-scan-notes` |
 
 ## 5. Conflicts
 
@@ -105,7 +104,6 @@ The 1967 official and police papers were read here by eye from scan images (cont
 - `cf-shag-turner-role`: CFHQ Director Operations (the memo) or Maritime Command (Hayes).
 - `cf-shag-skeptoid-telex-origin`: resolved by the scan; RCC Halifax sent the telex, not the Coast Guard cutter.
 - `cf-shag-styles-own-sighting`: the same night (Styles's own accounts) or weeks later (Skeptoid).
-- `cf-shag-dtg-conversion`: UTC-3, against roswellproof.com's captions, which assume UTC-4.
 
 ## 6. Timeline (ADT)
 

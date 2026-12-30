@@ -36,11 +36,11 @@ Everything marked `TBD` must come from the Blue Book case file or a computed con
 | Reports | 16 | 2 Project Blue Book, 14 from other documents |
 | Documents | 106 | 71 verified, 11 verified_ocr, 8 known_unlocated, 6 sought, 5 located, 5 secondary_only |
 | People | 36 | 24 named (public role or publicly tied to the case), 9 groups, 3 pseudonymous individuals |
-| Analyses | 26 | 19 different authors |
+| Analyses | 25 | 18 different authors |
 | Links | 5 |  |
 | Context facts | 31 | astronomy 7, aviation 1, balloons 1, geography 10, satellites 5, topography 2, weather 5 |
-| Conflicts | 15 | 13 open, 2 resolved_by_primary |
-| Open questions | 18 |  |
+| Conflicts | 14 | 12 open, 2 resolved_by_primary |
+| Open questions | 17 |  |
 | Timeline entries | 41 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -358,12 +358,6 @@ Facts only. Nothing here says what anything "was"; analyses may cite these rows.
 | **Mar 20, 20:30–22:30**, Dexter | **1% lit** (new moon): no moonlight | Not up | Jupiter bright, high WSW → W |
 | **Mar 21, 21:00–00:30**, Hillsdale | **0% lit** (new moon) | Not up | Jupiter W → WNW, setting |
 
-What this does and doesn't settle:
-
-- **Milan photo:** a waning crescent Moon and Venus were both rising low in the ESE–SE before sunrise on **both** March 16 and March 17. The Air Force's Moon-and-Venus identification is astronomically possible on either date, so the date conflict stays open.
-- **Milan visual sighting:** at the 4:25 a.m. time given in later accounts for March 17, neither the Moon nor Venus had risen (Venus came up 13 minutes later, the Moon 38 minutes later). If that time is right, what the deputies first reported can't have been those two bodies. The margin for Venus is small and the time comes from secondary sources, so this hinges on finding the original report time. It's a separate question from what the photo shows.
-- **Dexter and Hillsdale:** both nights were moonless, with Jupiter the brightest object in the western sky.
-
 ### 7.2 Weather (NOAA Integrated Surface Database, hourly)
 
 **Limitation:** Selfridge AFB is the only station in this area with digitized 1966 hourly data in NOAA's database. It is **60 mi from Dexter and 104 mi from Hillsdale**, so it shows the regional pattern, not conditions at either site.
@@ -376,13 +370,7 @@ What this does and doesn't settle:
 | **Mar 20, 19:00–22:00** (Dexter) | SE wind **~5 mph**; **31–32 °F**; mostly clear |
 | **Mar 21, 21:00–00:00** (Hillsdale) | ESE wind **~6–11 mph**; **41–43 °F**; **overcast** |
 
-What this does and doesn't settle:
-
-- The two nights were different at Selfridge: near-freezing, light wind and clear skies on March 20; milder, breezier and overcast on March 21.
-- **Van Horn's "too windy" claim** can't be confirmed or refuted from a station 104 mi away. A moderate breeze is present regionally that night. Closer records are needed (below).
-- **Near-freezing at Dexter** matches one of Hynek's own stated objections to marsh gas, but again, the station is 60 mi away.
-
-**Closer records to find:** original Weather Bureau surface observation forms for Willow Run, Detroit City Airport, Jackson and Toledo (NCEI's scanned-image archive), and the Hillsdale cooperative observer's daily record. Van Horn said he used Weather Bureau records; identifying which station would make his claim directly testable.
+**Closer records to find:** original Weather Bureau surface observation forms for Willow Run, Detroit City Airport, Jackson and Toledo (NCEI's scanned-image archive), and the Hillsdale cooperative observer's daily record. Van Horn said he used Weather Bureau records; which station is not known.
 
 ### 7.3 Satellites (Echo 1 and Echo 2)
 
@@ -397,13 +385,6 @@ Source: Space-Track.org historical orbit records (gp_history), fetched 5 Dec 202
 | Mar 17, 03:30–06:45, Milan | Possibly 06:37, low in the ENE (21°), at sunrise | No pass | **Runs disagree:** unresolved |
 | **Mar 20, 19:30–23:30, Dexter** | **~20:37–20:41**, nearly overhead (77–81°), sunlit in a dark sky; again ~22:26–22:31, low in the WNW (19°), sunlit | **~20:29–20:31**, high in the NNE (72–75°), sunlit; ~22:30 high in the SW, but in Earth's shadow (not visible) | Both runs agree within ~2–4 min |
 | **Mar 21, 20:30–01:00, Hillsdale** | ~21:50–21:53, W (31°), sunlit | **~20:59–21:01**, nearly overhead (86–88°), sunlit; later passes in Earth's shadow | Both runs agree within ~2–3 min |
-
-What this does and doesn't settle:
-
-- **No Echo passes** during the March 14 police sighting or the March 16 Milan pre-dawn window. Echo is ruled out for those, within the limits of month-old orbit records.
-- **Dexter:** both Echo satellites crossed high overhead, sunlit against a dark sky, within roughly 10 minutes of the reported start (sheriff's complaint received 20:35). That's a coincidence in time worth recording. Whether it bears on what the Mannors and the police reported (lights described near the ground in a swamp) is a question for analyses, not this layer.
-- **Hillsdale:** Echo 1 passed nearly overhead at about 21:00, around when the students' watch began, and Echo 2 crossed the western sky about 50 minutes later. Same caveat.
-- **Milan, March 17:** unresolved, and any pass would have been at sunrise in a bright sky.
 
 **To tighten this:** look for other 1966 orbit sources covering March (e.g. Smithsonian Astrophysical Observatory Baker-Nunn tracking reports, or contemporary visibility predictions published in local newspapers, which often listed Echo pass times).
 
@@ -494,17 +475,17 @@ observed:
       - {value: 1966-03-17T04:25-05:00, origin: secondary, ref_status: not_identified, verification: secondary_only}
 ```
 
-The investigators' trip log also describes the photo: the crescent Moon "low on the eastern horizon and rising", with Venus "a little to the left and slightly higher than the moon". Computed for Milan (§14a), that fits 17 March (Venus ~10° left, 4–6° higher, Moon just rising) better than 16 March (Venus ~20° left and level with or below the Moon until ~5:45 a.m.). This is evidence about the photo, not proof of the date: the photo itself still has to be read from a clean copy.
+The investigators' trip log also describes the photo: the crescent Moon "low on the eastern horizon and rising", with Venus "a little to the left and slightly higher than the moon".
 
 **Selfridge radar.** The same-day Ann Arbor News says Selfridge observers *saw* the objects but could *not* pick them up on radar. A later compilation of the sheriff's log quotes the base as having "some objects over Lake Erie" and adds the bracketed words "[presumably on radar]". That bracket is a later compiler's interpretation, not the log. So:
 
 - the report records `sensors: {radar: conflicting}` with both documents cited
 - the "[presumably on radar]" reading becomes its own **analysis** authored by the compiler, not a fact in the report
-- **open until the original log is read.** The same-day newspaper (verified) says no radar contact. If the log itself mentions radar, the conflict is real; if it doesn't, the radar claim was introduced by the compiler.
+- **open until the original log is read.** The same-day newspaper (verified) says no radar contact.
 
 ### Analyses this adds
 
-- **Hynek on the Milan photos:** he attributed Fitzpatrick's photos to the Moon and Venus (identification hypothesis on `rpt-1966-03-16or17-milan`; checked against the astronomy context layer).
+- **Hynek on the Milan photos:** he attributed Fitzpatrick's photos to the Moon and Venus (identification hypothesis on `rpt-1966-03-16or17-milan`).
 - **Ypsilanti:** the dry-cleaning-bag identification, a contemporary identification hypothesis. It belongs in the archive just as much as the unexplained cases.
 - **Hynek's press conference, 25 March 1966:** now its own proceeding record, `evt-hynek-press-conference-1966-03-25` (Blue Book phone log: scheduled 1 p.m. at the Detroit Press Club, earlier planned for Selfridge; UPI: he read the statement to the Pentagon "as a courtesy"; the statement text is still not located).
 - **House Armed Services hearing, 5 April 1966:** now its own proceeding record, `evt-hasc-ufo-hearing-1966-04-05` (full text read: Brown's statement, the O'Brien committee report, Hynek's call for a civilian panel, and Hynek in questioning calling the Michigan sightings "a localized phenomenon" in "the swamp area", p. 6071).
@@ -536,8 +517,8 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | UPI, "'Saucer' at Hillsdale: Flying Object Sightings Continue", 22 Mar 1966 | Kalamazoo Gazette p.32 (Newspapers.com image 1147199478, paywalled) | **verified** (page image). Earliest wire account of Hillsdale: 87 coeds + housemother; Van Horn watched by binoculars ~3 h from a 2nd-floor window, left ~1:30 a.m.; wavering orange/red/white lights hovering over the swamp 1,000–1,500 yd away; **thunderstorms** during the watch (conflicts with the Selfridge record); 3 squad cars couldn't see it from the road; the coeds said it kept stopping short of **the glow of a nearby airport beacon**; Van Horn saw three objects on Fri 18 Mar. |
 | UPI, "Hillsdale Official Blasts Air Force Saucer Probe", 16 May 1966 | Detroit News p.3-A (Newspapers.com image 1382556769, paywalled) | **verified** (page image). Van Horn issues his 24-page report "today" (16 May): sighting by himself and **17** co-eds (vs 87 in March); radiation the day after and boron, tested by two teenage amateur chemists (minors, not named); wind tables + temperature charts against marsh gas; Hynek's probe 2 h 45 min, never visited the site; "convex surface between lights". Hynek still backs marsh gas. Carries the windmill photo, dated July 1965 (§14b). |
 | AP, "Deputy's Photo Spurs New Flying Saucer Flurry", 25 Mar 1966 | Daily Oklahoman p.1 (Newspapers.com image 451537620, paywalled) | **verified** (page image). Clean wirephoto of a Milan photo (§14b); 5:30 a.m., Minox model B; Holland-area couple's sighting. |
-| Ann Arbor News, 22 Mar 1966, "U.S. Asked To Probe 'Saucers'" | Newspapers.com image 1178932246 (not in AADL) | **verified** (page image). Vivian's inquiry; CD director Miller and State Police join; Mannor: red and green lights ~500 yd off; Det. Kerr's Geiger counter found nothing; Harvey combines reports from deputies who saw objects "last Wednesday night" (= pre-dawn 17 Mar, likely the root of the 16 March dates) and 14 Mar, and a rumored film = deputies' pictures sent to New York; **thunder, lightning and drenching rain** at the farm on the night of 21 Mar; Van Horn, binoculars 3 h, ~1,000 yd; AF calling in Hynek "today" (22 Mar). Caption calls Ronald Mannor a "teen-age son" (age to confirm). |
-| Ann Arbor News, 17 Mar 1966, "Spotted Again By Police: 'Flying Saucers' Return" | Newspapers.com image 1178931560 (full Ann Arbor News run, publication 42177; not in the AADL selection) | **verified** (page image). **Same-day report of Milan:** "today at 4 a.m." deputies at an accident on US-12 near Dell Rd saw three objects (two in formation; green and white lights); Schneider and Fitzpatrick at Arkona and Carpenter Rds north of Milan saw one "like a child's top", yellow-green top, bright red bottom, hovering and bobbing, climbing away after 6:30 a.m. over US-23/I-94; Milan village police verified; Willow Run tower and Fort Custer radar saw nothing. **Settles 17 March** (cf-milan-date resolved). |
+| Ann Arbor News, 22 Mar 1966, "U.S. Asked To Probe 'Saucers'" | Newspapers.com image 1178932246 (not in AADL) | **verified** (page image). Vivian's inquiry; CD director Miller and State Police join; Mannor: red and green lights ~500 yd off; Det. Kerr's Geiger counter found nothing; Harvey combines reports from deputies who saw objects "last Wednesday night" and 14 Mar, and a rumored film = deputies' pictures sent to New York; **thunder, lightning and drenching rain** at the farm on the night of 21 Mar; Van Horn, binoculars 3 h, ~1,000 yd; AF calling in Hynek "today" (22 Mar). Caption calls Ronald Mannor a "teen-age son" (age to confirm). |
+| Ann Arbor News, 17 Mar 1966, "Spotted Again By Police: 'Flying Saucers' Return" | Newspapers.com image 1178931560 (full Ann Arbor News run, publication 42177; not in the AADL selection) | **verified** (page image). **Same-day report of Milan:** "today at 4 a.m." deputies at an accident on US-12 near Dell Rd saw three objects (two in formation; green and white lights); Schneider and Fitzpatrick at Arkona and Carpenter Rds north of Milan saw one "like a child's top", yellow-green top, bright red bottom, hovering and bobbing, climbing away after 6:30 a.m. over US-23/I-94; Milan village police verified; Willow Run tower and Fort Custer radar saw nothing. Dates the sighting to 17 March (cf-milan-date). |
 | Ann Arbor News, 25 Mar 1966, "Deputy Recounts 'Saucer' Filming" | AADL Old News (`aa_news_19660325-deputy_recounts`, scan only, open access) | **verified** (page scan). **Fitzpatrick's own account of Milan:** he and Sgt. Schneider were on US-12 ~3 mi east of Saline, waiting for a wrecker, when Milan police radioed "about 4:25 a.m. on March 17"; drove south to Arkona Rd ~½ mi west of US-23 (York Twp); one object hovering, two diving; about a dozen exposures, the first ~10 min at f/3.5, a ~12-min one at dawn; shape like a child's top, blue-green light on top, yellowish-white lights along it; last seen ~7:05 a.m. climbing over US-23/I-94; Saline and Milan police and two troopers from the Erie post also watched. **The primary source for 4:25 a.m. and 17 March.** |
 | Ann Arbor News, 24 Mar 1966, "Pranksters Busy After UFO Talk" (Treml) | AADL Old News (scan + OCR) | **verified.** Hynek walked the Mannor swamp on the afternoon of 23 Mar; the deputies' time for the Mannor sighting is 8:30 p.m.; vandalism and crank calls at the farm; teenagers (minors, not named) planted a foil "saucer" in Northfield Twp on 23 Mar; Van Horn and helpers "tracked pranksters last night" (23 Mar) with flares near the college, and says what he saw on 21 Mar was not marsh gas; Schneider flying to New York for TV; 20+ taped statements. |
 | Ann Arbor News, 23 Mar 1966, "Vivian Says 'Saucers' May Be Research Craft" | AADL Old News (OCR) | **verified.** Vivian names turbine helicopters, vertical-lift aircraft, flying platforms; no service admits testing. **Hynek interviewed about a dozen people, deputies included, on 22 Mar**, expected at Hillsdale 23 Mar. New report by a 12-year-old in Bridgewater Twp the night of 22 Mar (not named). |
@@ -561,7 +542,7 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 | Detroit Free Press, 3 Apr 1966, Treloar & Serrin, "'This Thing Like a Ball of Fire'... Just Gas?" | Newspapers.com image 97787084 | **verified** (page image). Map of 12 Washtenaw sightings; quotes the sheriff's 14 Mar reports 3:50–5:30 a.m. (no radar mentioned); Hunawill and his wife watching four objects over the farm on the 20th; Mannor's "ball of fire"; Hynek "may have said something facetious"; Detroit Air Defense Sector: no unusual radar sightings; FAA flight plans for 1,142 aircraft one night. Gives "Robert" Bushroe. |
 | Detroit Free Press, 26 Mar 1966, Hansen, "Those Saucers? Just Marsh Gas, Expert Finds" | Newspapers.com images 97737700, 97737797 | **verified** (front page image). Press Club conference; photo dated 17 Mar; **Hynek denies a Selfridge radar contact near Milford on 24 Mar** (`cf-independence-radar`); Van Horn says Hynek never went into the swamp. |
 | Detroit News, 21 Mar 1966, p.6-A, "Washtenaw 'Spaceships'? Objects Elude Pursuers" | Newspapers.com image 1382620956 | **verified** (page image). Mannor first saw lights at **7:30 p.m.**; Taylor and Lee arrive shortly after 9; Deputy "BuFord" Bushroe's 11:15 p.m. five-mile chase (`cf-bushroe-first-name`). Front page not yet read. |
-| Detroit News, 25 Mar 1966, p.1-A, "Radar Picks Up 'Something' as Sky Phantoms Return" | Newspapers.com image 1382624194 | **verified** (page image). Source of the radar story: Oakland County deputies say Selfridge officers told them they had "something on the radar" near Milford about midnight but wouldn't say if it was identified (`cf-independence-radar`). Washtenaw deputies and Hynek watched a light near Delhi 45 min after an 8:30 p.m. call on 24 Mar (probably the Scio Twp river report's night). |
+| Detroit News, 25 Mar 1966, p.1-A, "Radar Picks Up 'Something' as Sky Phantoms Return" | Newspapers.com image 1382624194 | **verified** (page image). Source of the radar story: Oakland County deputies say Selfridge officers told them they had "something on the radar" near Milford about midnight but wouldn't say if it was identified (`cf-independence-radar`). Washtenaw deputies and Hynek watched a light near Delhi 45 min after an 8:30 p.m. call on 24 Mar. |
 | The Blade (Toledo), 25 Mar 1966, p.3 | Newspapers.com image 1208902561 | **verified** (page image). Adrian College astronomer Robert Victor: Milan photo = Moon + Venus (`ana-victor-1966-milan-photo`); the department photographer says Fitzpatrick told him he used the Moon as a reference point; Chicago Daily News: Hynek, before the conference, convinced there was "a light of some sort" in the swamp; Lucas County, Ohio deputies' midnight sighting 24 Mar (airport radar saw nothing). |
 | The Monroe Evening News, 23 & 25 Mar 1966, p.1 | Newspapers.com images 1281309066, 1281309835 | **verified** (page images). Grand Beach family's 18 and 24 Mar sightings (`rpt-1966-03-18-monroe-photo`); AP: the Oakland sheriff's dispatcher quoted Selfridge as having the object on radar but unable to identify it. Flint Journal 21 Mar p.1 (image 1102744870) located, probably the UPI story; not read. |
 | Detroit News, 14 & 23 Mar; Lansing State Journal, 26 Mar | Newspapers.com images 1383565863, 1382621894, 208559546 | **verified** (delegated reading). AP 14 Mar: ~3:30–5:30 a.m., Howell patrolman put them at 10,000 ft+; 23 Mar staff: Monroe-area photo (`rpt-1966-03-18-monroe-photo`), Van Horn "some type of vehicle", ~20 ft; LSJ all wire. |
@@ -613,16 +594,12 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
 - **Only Flint launched soundings that week.** Of the nearby upper-air stations (Flint, Detroit Metro, Toledo), only **Flint Bishop Airport** has soundings on file for March 13–23, 1966: two a day, at the standard 00Z and 12Z observation times, every day.
 - **Release times aren't recorded** in the archive. Standard practice was to release about an hour before the nominal time, so roughly **06:00 and 18:00 EST**. Treat these as approximate.
 - **Geography:** Flint is ~42 mi north of Dexter and ~60 mi north of Milan.
-- **What lines up in time:**
-  - The **morning launches on March 14, 16 and 17** fall at the end of the Lima Twp. sighting (03:50–05:30, which ended before the launch) and in the Milan "just before sunrise" window (~06:00–06:43).
-  - The **evening launches** (~18:00) were about 2.5 hours before the Dexter and Hillsdale sightings. A typical sounding flight lasts well under that.
-- **What this doesn't settle:** whether a Flint balloon could have been visible from Milan at dawn depends on its drift (upper winds, which are in the archive) and on whether it carried a light. Neither is checked yet.
 
 ### 10.2 The Hillsdale "blimp"
 
 - **What we have:** the case file (verified_ocr) says Hynek identified a Hillsdale photo as a blimp.
 - **Context:** Goodyear's blimps in 1966 were the *Mayflower* (wintering at Miami's Watson Island base) and the *Columbia* (Los Angeles), with home operations at Wingfoot Lake near Akron, Ohio (~180 mi from Hillsdale).
-- **Open:** a blimp over southern Michigan in March would be unusual, but no day-by-day blimp log has been found. Also missing are which photo it was, when it was taken, and whether it was daytime.
+- **Open:** no day-by-day blimp log has been found. Also missing are which photo it was, when it was taken, and whether it was daytime.
 - **Next sources:** the photo itself and its caption in the case file; Goodyear's *Wingfoot Clan* newsletter and the *Akron Beacon Journal* for March 1966.
 
 ### 10.3 Swamp or park (USGS historical topographic maps)
@@ -633,8 +610,8 @@ Statuses follow SOURCING.md. `verified_ocr` = read via OCR of a scan; confirm wo
   - **Dexter, MI 1964**
 - **Prepared:** georeferenced crops are kept locally (not published).
 - **Examined 5 Dec 2026 (map symbols read from the crops):**
-  - **Hillsdale 1959, at the arboretum point (41.9354, -84.6278):** a small pond, wooded ground to the east, a dotted trail line, and **marsh symbols along a small stream** running north-east from the low ground just north of the point, below the college blocks on the higher ground. A wooded hollow with a marshy drainage: Van Horn's "park" and the AF's "swampy depression" can both describe it. The map does not settle whether the glow was marsh gas; it only shows wet ground was there.
-  - **Pinckney 1965, Quigley & Brand Rds:** south and south-east of the corner, open fields, then a **band of mapped marsh along a creek running SW–NE with a branch**, then wooded patches. This matches the witness sketch in the case file (p.148, §14a): fence and corn field by the corner, woods, two creeks, then the spot. The "swamp" in the 1966 Dexter reports is real mapped marsh, about a quarter to half a mile from the corner (distance read off the crop; measure on the georeferenced sheet before quoting).
+  - **Hillsdale 1959, at the arboretum point (41.9354, -84.6278):** a small pond, wooded ground to the east, a dotted trail line, and **marsh symbols along a small stream** running north-east from the low ground just north of the point, below the college blocks on the higher ground.
+  - **Pinckney 1965, Quigley & Brand Rds:** south and south-east of the corner, open fields, then a **band of mapped marsh along a creek running SW–NE with a branch**, then wooded patches. The witness sketch in the case file (p.148, §14a) shows a fence and corn field by the corner, woods, two creeks, then the spot. The mapped marsh is about a quarter to half a mile from the corner (distance read off the crop; measure on the georeferenced sheet before quoting).
 - **Next:** measure the sketch's circled spot onto the georeferenced Pinckney sheet, and read the Dexter 1964 sheet for the same ground (edition check).
 
 ### 10.4 Echo pass times in 1966 newspapers
@@ -701,29 +678,29 @@ Independence counts, not repetition. "Independent" means a separate first-hand o
 | Claim | Status | Independent sources | Notes |
 |---|---|---|---|
 | Selfridge saw the March 14 objects but had no radar contact | **Supported** | 1 (AA News same day) | The "tracked on radar" version traces to a compiler's bracketed insertion |
-| Selfridge tracked the objects on radar | **Contradicted** for 14 Mar by the same-day report; unresolved until the sheriff's log is read | 0 primary | See §8. A contemporary radar claim does exist, for a different sighting: the Pontiac Press says Selfridge tracked the Independence Twp lights of 24 Mar (no Air Force source found); whether later radar retellings drew on it is not known |
+| Selfridge tracked the objects on radar | **Contradicted** for 14 Mar by the same-day report; unresolved until the sheriff's log is read | 0 primary | See §8. A contemporary radar claim does exist, for a different sighting: the Pontiac Press says Selfridge tracked the Independence Twp lights of 24 Mar (no Air Force source found) |
 | "40 persons, including 12 policemen" saw the Dexter object | **Single source** | 1 (UPI 21 Mar) | Not the same as "40+ police searched" (AA News). Counted as one source however many papers reprinted it |
 | 12 law-enforcement witnesses, ~60 total at Dexter | **Secondary only** | — | Wikipedia's figures; primary source not identified |
-| 87 Hillsdale witnesses | **Conflicting** | NYT/UPI March (87) vs. AP and UPI 16 May on Van Horn's report (17) | "More than 80" elsewhere; 17 may be only the girls at his window (`cf-hillsdale-coed-count`) |
-| Milan photo shows Moon + Venus | **Supported by the photo itself** | AF statement; AA News 25 Mar print measured against astronomy (⚙, §14b) | Geometry fits 17 Mar ~5:45 a.m., not 16 Mar; sources still disagree on the date |
+| 87 Hillsdale witnesses | **Conflicting** | NYT/UPI March (87) vs. AP and UPI 16 May on Van Horn's report (17) | "More than 80" elsewhere (`cf-hillsdale-coed-count`) |
+| Milan photo shows Moon + Venus | **Stated by the Air Force, Hynek and an Adrian College astronomer** | AF statement; Hynek (25 Mar); Robert Victor (Toledo Blade, 25 Mar) | Sources disagree on the date of the photo |
 | The Dexter lights were marsh gas | **Contested** | Hynek (Mar & Jul 1966), AF statement, Blue Book card vs. Selfridge teletype, Van Horn, Hynek's own 1972 retraction | Kept as competing analyses |
 | Flare pranks at Hillsdale | **Disputed date** | AF statement (implies Mar 21) vs. Van Horn (Mar 23) | Van Horn's version is secondary only |
-| Hillsdale site was a park, not a marsh | **Both partly supported** | Van Horn (○) vs. AF statement ("swampy depression"); 1959 topo shows woods, a pond and a marshy stream at the arboretum | §10.3 |
+| Hillsdale site was a park, not a marsh | **Contested** | Van Horn (○) vs. AF statement ("swampy depression"); 1959 topo shows woods, a pond and a marshy stream at the arboretum | §10.3 |
 | Dexter object was in a swamp | **Supported for the setting** | Witness sketch (case file p.148) + 1965 topo marsh band SE of Quigley & Brand | §10.3, §14a |
 
 ## 13. Narrative drift record
 
 | Topic | Earliest version found | Later versions | Note |
 |---|---|---|---|
-| Selfridge radar | "unable to pick them up on their radar" (AA News, 14 Mar 1966); AP the same day: Selfridge "confirmed sighting the objects, but … could not pick them up on radar", under the headline "Selfridge AFB Confirms" | "[presumably on radar]" inserted into the log text → "confirmed tracking UFOs over Lake Erie" | Interpretation became "fact" through retelling; the same-day AP headline already invited the misreading |
+| Selfridge radar | "unable to pick them up on their radar" (AA News, 14 Mar 1966); AP the same day: Selfridge "confirmed sighting the objects, but … could not pick them up on radar", under the headline "Selfridge AFB Confirms" | "[presumably on radar]" inserted into the log text → "confirmed tracking UFOs over Lake Erie" | The bracketed words are the later compiler's |
 | Dexter numbers | "40+ police officers … joined … search" (AA News) and "at least 40 persons, including 12 policemen" saw it (UPI) | "More than 40 law officers … searching" (2014); "12 law enforcement … ~60 people" (Wikipedia) | Searchers and witnesses get conflated |
 | What "swamp gas" covered | AF statement: both Dexter and Hillsdale; Hynek in later accounts: only some sightings | Popular memory: "Hynek said the Michigan UFOs were swamp gas"; some say Hillsdale only, some Dexter only | |
 | Hynek's report date | Report cover letter: 30 Jul 1966 | Often treated as the same thing as the 25 Mar press statement | Two separate documents |
 | Mannor's name | "Manner" (AA News 21 Mar 1966) | "Mannor" (most later sources); "Manor [sic]" (NICAP chronology) | Kept as aliases |
 | McFadden's description | "red-green lights … movements which could not possibly be made by any aircraft" and "the size of a small house, kind of pushed down flat" (both already in 1966 AA News coverage) | Repeated in the 1983 retrospective | **Corrected 5 Dec 2026:** not drift. The "small house" detail is contemporary, not a 1983 addition |
-| Milan photo date | AF trip log (case file p.52): photos "taken on 17 March 1966"; UPI caption (Daily News clipping, p.162): "Mar. 16 near Milan" | Both dates in later accounts; the AP story of 25 Mar says only "nine days ago" (15 or 16 Mar, depending on the day counted from) | The wire caption is the earliest 16 March source found; the log's description of the photo fits 17 March better (§14a) |
+| Milan photo date | AF trip log (case file p.52): photos "taken on 17 March 1966"; UPI caption (Daily News clipping, p.162): "Mar. 16 near Milan" | Both dates in later accounts; the AP story of 25 Mar says only "nine days ago" | The wire caption is the earliest 16 March source found |
 | Mannor object shape | "football-shaped" (UPI 21 Mar); "flat bottom, cone top" (AA News 21 Mar) | "pyramid-shaped" with red, blue, white lights (AA News 21 Apr 1966); brown "quilted" sphere-like (AA News 1983) | Same paper, three shapes over 17 years |
-| Mannor sighting time | ~7:30 p.m. (Mannor via UPI); 8:30 p.m. (deputies, AA News 24 Mar) | ~8:30 p.m. (1983) | Complaint logged 20:35 fits the police time, not necessarily the family's first sighting |
+| Mannor sighting time | ~7:30 p.m. (Mannor via UPI); 8:30 p.m. (deputies, AA News 24 Mar) | ~8:30 p.m. (1983) | Complaint logged 20:35 |
 | Hunawill's car on 20 Mar | one passed over his car (UPI 21 Mar); parked near the Mannors' road, object over it (AA News 29 Mar 1966) | at home with his wife, four objects over the farm, one later over the house (Detroit Free Press 3 Apr 1966); parked at Quigley-Brand (1983) | |
 | 1983 retrospective | Van Horn's binoculars "more than three hours"; conference 25 Mar (1966) | "more than an hour"; Hillsdale "70 miles"; conference "March 26" | The original reporter's own retelling drifts |
 | Hillsdale prank attribution | Flare pranksters tracked on the night of 23 Mar (AA News 24 Mar); Hynek 25 Mar: marsh gas possible | 31 Mar AA News: Hynek's initial report said to put the 21 Mar sightings down to pranksters because flares were found | Within a week the later prank was reported as the explanation of the sighting itself |
@@ -747,7 +724,7 @@ Every page of the Blue Book case file (Project 10073, 172 pp, ufoscans.com mirro
 
 | Case-file page | What it is | Who made it | What can be read | Status |
 |---|---|---|---|---|
-| p.147 (copy p.153) | Drawing of the Dexter object: a ribbed dome over a flat, banded base; "QUILTED TYPE SURFACE / BROWN COLOR"; "lights" at both ends; "LARGEST LIGHT BETWEEN lights" with arrows to the underside | Not signed; matches the Mannors' description in the AA News of 21 Mar ("brown", "quilted", flat bottom, lights at the edges) | Hand lettering; not the same drawing as Severance's | **Composite from testimony** (likely the witnesses' drawing; which one is open) |
+| p.147 (copy p.153) | Drawing of the Dexter object: a ribbed dome over a flat, banded base; "QUILTED TYPE SURFACE / BROWN COLOR"; "lights" at both ends; "LARGEST LIGHT BETWEEN lights" with arrows to the underside | Not signed; matches the Mannors' description in the AA News of 21 Mar ("brown", "quilted", flat bottom, lights at the edges) | Hand lettering; not the same drawing as Severance's | **Composite from testimony** (author not known) |
 | p.148 (copy p.154) | Hand-drawn site map: N. Territorial Rd, Quigley Rd and the Brand corner, "Patrol Car Parked", a fence, corn field, two woods, two creeks, a dashed walking route to a circled spot near "Hill" and "Woods thinned out", and a farm (name blacked out) | Margin note, partly legible: possibly "F. Mannor's drawing" | Puts the sighting south of the Quigley/Brand corner, past the creeks: the place to check against the 1965 Pinckney topo (§10.3) | **Witness sketch**; author reading uncertain |
 | p.89 | Ann Arbor News, 21 Mar 1966, "Landing of 'Saucer'…" with "How 'It' Looks": an eye-shaped body ruled in a grid, a dome on top, a light at each end and a larger round light in the middle, and angled lines below | Drawing by Sheriff's Cpl. David Severance "from descriptions provided by a half-dozen" witnesses (caption) | Same article as the AADL copy; confirms the caption wording | **Composite from testimony**; doc status → verified |
 | p.101 | Washington Star (William Hines), "Flying Object Reports Have an Unusually Good Week", reprinting the Severance drawing with "LIGHT" labels | Severance drawing, second use | Shows how far the drawing travelled within a week | Reprint |
@@ -763,20 +740,10 @@ Local copies are kept (not published).
 | Item | Where | What it shows | Status |
 |---|---|---|---|
 | **Fitzpatrick's two Milan photos, printed clearly** | Ann Arbor News, 25 Mar 1966, "'Saucer' Pictures Intrigue Nation" (AADL `aa_news_19660325-Saucer_Pictures_Intrigue_Nation.jpg`, scan 4322×5072) | Left: two short parallel streaks rising to the upper right above a row of ground lights, the upper-left streak thinner. Right: same place, brightening sky, one faint streak. Caption: taken **March 16**, left at 5:30 a.m., right 45 min later, ~15 mi SE of Ann Arbor. **The article body on the same page says "early on the morning of March 17"**, camera set up on Arkona Rd west of US-23, exposures 5:30–6:15 a.m. | **Primary press reproduction, readable.** The date conflict sits inside one page |
-| **AP wirephoto of a Milan photo** ("Deputy Fitzpatrick's photo") | The Daily Oklahoman, 25 Mar 1966, p.1, "Deputy's Photo Spurs New Flying Saucer Flurry" (Newspapers.com image 451537620; paywalled, read 5 Dec 2026, no copy kept). Same AP story in the Salt Lake Tribune p.8, Toledo Blade p.3, Marion (Ind.) Leader-Tribune p.1 | Clean halftone: two separate streaks tilted up to the right over a dark sky, ground lights along the bottom, the lower-right streak shorter, brighter and thicker; the line joining them runs ~25° from horizontal (by eye). Story: photos taken at 5:30 a.m. just outside Milan with a Minox model B, two streaks "high above street lights of Carpenter Road leading into Milan", the light "brilliant", "yellow-white"; sighting "nine days ago". Also carries the Holland-area couple's sighting (`rpt-1966-03-24-holland`) | **Wire reproduction, readable**; the same frame as the AA News left photo, and consistent with the geometry below |
+| **AP wirephoto of a Milan photo** ("Deputy Fitzpatrick's photo") | The Daily Oklahoman, 25 Mar 1966, p.1, "Deputy's Photo Spurs New Flying Saucer Flurry" (Newspapers.com image 451537620; paywalled, read 5 Dec 2026, no copy kept). Same AP story in the Salt Lake Tribune p.8, Toledo Blade p.3, Marion (Ind.) Leader-Tribune p.1 | Clean halftone: two separate streaks tilted up to the right over a dark sky, ground lights along the bottom, the lower-right streak shorter, brighter and thicker. Story: photos taken at 5:30 a.m. just outside Milan with a Minox model B, two streaks "high above street lights of Carpenter Road leading into Milan", the light "brilliant", "yellow-white"; sighting "nine days ago". Also carries the Holland-area couple's sighting (`rpt-1966-03-24-holland`) | **Wire reproduction, readable**; the same frame as the AA News left photo |
 | UPI photo of the crowd at the Dexter site | Kalamazoo Gazette, 22 Mar 1966, p.32 | Night: onlookers by bare trees scanning the sky; no object | Context photo (press) |
 | Fitzpatrick at the sheriff's office holding a print | AADL photo N037_0423_002 (Ann Arbor News negative, March 1966) | The print he holds is one of the time exposures | Context photo |
-| "UFO over a windmill", captioned Hillsdale 1966 | Hillsdale Collegian, 2016 (`hillsdalelarge.jpg`, 260×329); also a Bettmann/Getty news photo listed with Van Horn's May 1966 report | Daytime: blue sky, sun low behind trees, a windmill, a small white blob upper right | **Provenance found (5 Dec 2026):** the UPI Telephoto of the same picture (Detroit News, 16 May 1966, p.3-A) says it shows an object over Hillsdale County in **July 1965**, taken by a county resident and released by Van Horn with his May report. So the "Hillsdale 1966" caption is doubtful (one contemporary caption against one later one; logged as open); whether it is the photo Hynek called a blimp is still open |
-
-**Analysis of the left Milan photo (measured from the newspaper scan).** The ground lights are level, so the camera was level. The thinner streak (Venus) sits up and to the left of the brighter one (Moon), on a line ~28° above horizontal; both streaks are parallel, as stars and planets trail together in a time exposure.
-
-| Measure | Photo | March 17, ~5:45 a.m. | March 16, 5:30–6:00 a.m. |
-|---|---|---|---|
-| Angle of the line from Moon to Venus | ~28° | 27–28° | −1° to +3° (Venus level or lower) |
-| Altitudes (scaled from the separation) | Moon ~6°, Venus ~11.5° | Moon 5.5–6.2°, Venus 10.8–11.6° | Venus would have to be ~20° up; it was 8–13° |
-| Trail length for a 10–12 min exposure | ~72 px | 55–66 px | 31–37 px |
-
-All three agree with Moon + Venus on the morning of **March 17** at about 5:40–5:50 EST, and none fits March 16. This supports the Air Force identification and the March 17 date, from the photo itself. Limits: measured by eye on a printed halftone that is cropped (about half the Minox's ~40° field); it does not speak to what the officers saw by eye at 4:25 a.m., before either body had risen (§7.1).
+| "UFO over a windmill", captioned Hillsdale 1966 | Hillsdale Collegian, 2016 (`hillsdalelarge.jpg`, 260×329); also a Bettmann/Getty news photo listed with Van Horn's May 1966 report | Daytime: blue sky, sun low behind trees, a windmill, a small white blob upper right | **Provenance found (5 Dec 2026):** the UPI Telephoto of the same picture (Detroit News, 16 May 1966, p.3-A) says it shows an object over Hillsdale County in **July 1965**, taken by a county resident and released by Van Horn with his May report. The two captions are logged as an open conflict (`cf-windmill-photo-date`); whether it is the photo Hynek called a blimp is still open |
 
 **Still missing:** the original negatives or a first-generation print of Fitzpatrick's photos (the Ann Arbor News copy and the AP wirephoto in the Daily Oklahoman are now the best known); the Hillsdale photo Hynek called a blimp (not in this file); the LIFE recreation (copyrighted, cite only); the witnesses' group drawing as printed in the Hillsdale Daily News of 23 Mar (to tell whether it is the p.147 drawing).
 

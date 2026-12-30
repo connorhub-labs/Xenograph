@@ -43,18 +43,14 @@ features:
       ref: doc-pursue-dow-uap-d075
       verification: verified_ocr
   object_count:
-    status: conflicting
-    as_written: '"1X UAP" in the narrative; "Number of UAP Sighted" left blank'
+    value: 1
+    as_written: OBSERVED 1X UAP AT 140517ZJUL24
+    status: known
+    origin: source_text
+    ref: doc-pursue-dow-uap-d075
     precision: exact
-    candidates:
-      - value: 1
-        as_written: OBSERVED 1X UAP AT 140517ZJUL24
-        origin: source_text
-        ref: doc-pursue-dow-uap-d075
-      - value: blank
-        as_written: 'Number of UAP sighted: (blank)'
-        origin: source_text
-        ref: doc-pursue-dow-uap-d075
+    verification: verified_ocr
+    note: The form field "Number of UAP Sighted" is blank.
 sensors:
   - kind: video
     status: known

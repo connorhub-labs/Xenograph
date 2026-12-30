@@ -14,7 +14,7 @@ academic literature side by side. Being listed here is not a finding about any c
 | Documents | 75 | 35 verified, 15 known_unlocated, 10 verified_ocr, 9 located, 6 secondary_only |
 | People | 60 |  |
 | Collections | 0 |  |
-| Analyses | 103 |  |
+| Analyses | 100 |  |
 | Gaps (not in the archive yet) | 21 | 8 document, 4 source_hunt, 3 claim, 3 analysis, 2 event, 1 topic |
 | Timeline entries | 18 |  |
 

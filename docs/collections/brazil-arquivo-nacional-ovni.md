@@ -40,7 +40,7 @@ The fundo description names many sources, including the 4th and 5th Air Zones, t
 
 ## 2. Series (grouped by subject and date; SIAN numbers them flat)
 
-The grouping is ours, from the listing's titles and dates. Counts per range are approximate because of letter suffixes.
+The dossiers are grouped here from the listing's titles and dates. Counts per range are approximate because of letter suffixes.
 
 | Codes (ARX.0.0.) | Dates | Content | Dossiers | Read so far |
 |---|---|---|---|---|
@@ -79,7 +79,7 @@ Since Portaria 551/GC3 (9 August 2010), the Air Defence Command catalogues repor
 <!-- xenograph:releases col-brazil-arquivo-nacional-ovni -->
 ### T2008-10: First transfer (October 2008), 2008-10-31 (9 files in the publisher's count)
 
-Nine folders of copies, 213 pages, sent by the Ministry of Defence to COREG (CBU's count): Barra da Tijuca 1952; a Varig captain's account and summary of 1954; Araras 1955; São Sebastião 1956; Duas Pontes (Diamantina) 1962; São Paulo accounts of 1968; accounts from São Paulo, Minas Gerais and Rio of 1969; the SIOANI bulletins; cuttings of April-June 1969. The ARX dossiers listed here match those folders by subject and date; that match is ours, not the archive's.
+Nine folders of copies, 213 pages, sent by the Ministry of Defence to COREG (CBU's count): Barra da Tijuca 1952; a Varig captain's account and summary of 1954; Araras 1955; São Sebastião 1956; Duas Pontes (Diamantina) 1962; São Paulo accounts of 1968; accounts from São Paulo, Minas Gerais and Rio of 1969; the SIOANI bulletins; cuttings of April-June 1969. The ARX dossiers listed here match those folders by subject and date; the Arquivo Nacional does not state the match.
 
 - The oldest papers in the fundo, the 1952 Barra da Tijuca photographs and the Air Force's study of them. (`doc-fab-1952-barra-da-tijuca-photographs`, `doc-fab-1952-barra-da-tijuca-technical-study`, `doc-an-2021-04-29-ovnis-no-arquivo-nacional`)
 - The two bulletins of SIOANI, the IV Air Zone's investigation system of 1969 (March and August), and case sheets for about 45 of its first 70 cases (ARX.0.0.13-57), one of them with a police statement. (`doc-fab-1969-sioani-boletim-1`, `doc-fab-1969-sioani-boletim-arx-0059`, `doc-sioani-1969-ibiuna-ci-038`, `doc-schramm-2016-fab-objetos-aereos`)

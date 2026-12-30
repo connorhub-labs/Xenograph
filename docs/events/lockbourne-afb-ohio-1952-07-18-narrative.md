@@ -38,7 +38,7 @@ The NICAP case page (`doc-nicap-1952-07-18-lockbourne-case-page`, posted 14 Marc
 | File number | none seen on the pages | 1482 (2015 list); 1476 (2006 NICAP page, Think About It Docs, with 1482 given to another case) |
 | Date | 18 July on every page | "18 [17?]" in the 2006 heading |
 | Duration | 90 seconds | about 1.5 minutes (the same figure) |
-| Witness names | withheld in the archive's reading | named on the 2006 NICAP page |
+| Witness names | withheld in the file as read | named on the 2006 NICAP page |
 
 ## Still open
 

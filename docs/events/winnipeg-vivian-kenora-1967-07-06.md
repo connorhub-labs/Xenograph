@@ -6,7 +6,7 @@ Canada's government UFO files (Library and Archives Canada, RG 77, scanned as Pa
 
 The three papers are on adjacent pages but their times are spread over about three and a half hours, and the file does not say they are one occurrence. This write-up keeps them together as one event record and says so (`oq-winnipeg-one-case`).
 
-> **Records are authoritative.** This is the readable companion to the records in `data/` (event `evt-winnipeg-vivian-kenora-1967-07-06`, file `data/events/1967/winnipeg-vivian-kenora-1967-07-06.yaml`). Where the two disagree, the records win. Times are given in Zulu as in the messages, with local time (GMT minus 5 h) as our conversion.
+> **Records are authoritative.** This is the readable companion to the records in `data/` (event `evt-winnipeg-vivian-kenora-1967-07-06`, file `data/events/1967/winnipeg-vivian-kenora-1967-07-06.yaml`). Where the two disagree, the records win. Times are given in Zulu as in the messages, with local time (GMT minus 5 h) as a conversion.
 
 <!-- xenograph:counts evt-winnipeg-vivian-kenora-1967-07-06 -->
 | Kind | Count | Breakdown |

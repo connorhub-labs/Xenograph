@@ -16,7 +16,7 @@ Blue Book's typed case listing (`doc-usaf-bb-case-listing-1947-1958`, PDF p. 110
 
 ## 3. Time
 
-The card's 0245Z is overstruck and tied to no occasion. NICAP's casebook (`doc-nicap-1954-ufo-casebook-kingfisher`), UFOCAT entry 137 (`doc-nicap-1954-ufocat-kingfisher`) and the 2026 Substack (`doc-custodianmatt-2026-08-23-state-uap-index-30-oklahoma`) give 8:45 p.m. on successive nights. This is recorded as `cf-kingfisher54-time`, open. The two figures agree if 0245Z is read as Central standard time (our arithmetic; no source says so), but that would put the clock time on the evening before the UTC calendar date, so which night it belongs to stays unclear.
+The card's 0245Z is overstruck and tied to no occasion. NICAP's casebook (`doc-nicap-1954-ufo-casebook-kingfisher`), UFOCAT entry 137 (`doc-nicap-1954-ufocat-kingfisher`) and the 2026 Substack (`doc-custodianmatt-2026-08-23-state-uap-index-30-oklahoma`) give 8:45 p.m. on successive nights. This is recorded as `cf-kingfisher54-time`, open. The two figures agree if 0245Z is read as Central standard time (computed; no source says so), but that would put the clock time on the evening before the UTC calendar date, so which night it belongs to stays unclear.
 
 ## 4. Later catalogues and retellings
 

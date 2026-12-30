@@ -24,7 +24,7 @@ The file (`doc-bb-1952-03-22-yakima-file-1076`, NARA T1206 roll 9, frames 0545-0
 
 The preparing officer (identified in the file by role only) wrote that the track's speed and direction coincided with the wind, that the fighter was south of Yakima only at 0300Z, that no balloon had been released from McChord at that position and that other installations had not been contacted, and that it "appears" the object was drifting with the wind rather than being propelled (`ana-4704dw-1952-04-21-yakima-intel-officer-comment`, frames 0548-0549). The sketch marks an estimated drift position at 0300Z at 80 knots (frame 0550). The record card repeats the balloon idea: launches were at 2100 and 0300, only a balloon in the area was a possible source, and a low sun could cause a flash (frame 0545).
 
-The analysis record notes what the file leaves unexplained, relative to a drifting-balloon reading: the pilot saw the flash twice at different altitudes and headings; the radar observer saw nothing; the flashes were estimated after the track had ended; and the sun angle is not worked out. It also notes that no balloon release was confirmed.
+In the file the pilot saw the flash twice, at different altitudes and headings, and the radar observer saw nothing. No balloon release was confirmed.
 
 ## 4. The Blue Book conclusion and the listing
 

@@ -2,7 +2,7 @@
 
 > **Records are authoritative.** This is the readable companion to `data/events/1969/watson-lake-whitehorse-1969-03-04.yaml`.
 
-On the evening of 4 March 1969 RCMP detachments in the Yukon took reports of lights: a bright white ball with an orange or red tail at Watson Lake (`doc-lac-foia-part27-1969-03-04-watson-lake-rcmp-report`) and a bluish ball, a blue flash and a Ski-Doo cut-out at Fish Lake near Whitehorse (`doc-lac-foia-part27-1969-03-04-whitehorse-rcmp-report`). The file does not join the two; the grouping is ours.
+On the evening of 4 March 1969 RCMP detachments in the Yukon took reports of lights: a bright white ball with an orange or red tail at Watson Lake (`doc-lac-foia-part27-1969-03-04-watson-lake-rcmp-report`) and a bluish ball, a blue flash and a Ski-Doo cut-out at Fish Lake near Whitehorse (`doc-lac-foia-part27-1969-03-04-whitehorse-rcmp-report`). The file does not join the two; they are grouped here by date.
 
 > **Narrative:** the full account in event order, with how the details shifted, is in [watson-lake-whitehorse-1969-03-04-narrative.md](watson-lake-whitehorse-1969-03-04-narrative.md).
 

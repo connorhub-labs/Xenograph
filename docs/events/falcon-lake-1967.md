@@ -114,7 +114,7 @@ No context records yet. Michalak described the sky as partly cloudy with good vi
 | `cf-falcon67-radiation` | .3 vs 0.54 microcurie; a small smear vs a "highly radioactive" site | open |
 | `cf-falcon67-contamination-origin` | undetermined vs luminous paint vs disposal vs crushed uranium ore vs placed | open |
 | `cf-falcon67-metal` | 4.25 vs 4.5 in; 93-96 per cent vs 95 per cent silver; not radioactive vs radioactive metal | open |
-| `cf-falcon67-1968-paper` | 17 Jan 1968 story in the Free Press vs the Tribune | open (lean: Free Press) |
+| `cf-falcon67-1968-paper` | 17 Jan 1968 story in the Free Press vs the Tribune | open |
 | `cf-falcon67-official-conclusion` | CFHQ vs RCMP vs Health and Welfare vs Condon vs Bissky vs later "officially unexplained" | open |
 
 ## 8. Source register

@@ -70,7 +70,7 @@ Local evidence copies are kept (not published); records hold pointers only.
 | `ana-oberg-2020-barium-clouds` | Oberg, 2020 | A barium cloud seen across the South-East | agrees with Justus 2020; disagrees with Sheaffer 1977 |
 | `ana-sheaffer-2020-08-carter-space-cloud` | Sheaffer, 2020 | Same-night reports point to a barium cloud, not Venus | revises Sheaffer 1977 and 2017; agrees with Justus 2016 |
 
-Each analysis lists what complicates it; points the compiler added (for example the form's "sharply outlined" against the 1977 Venus reading, or the AP launch times against the 2020 readings) are marked as the compiler's.
+Each analysis lists what complicates it.
 
 ## 6. Context
 

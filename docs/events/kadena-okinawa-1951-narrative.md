@@ -26,7 +26,7 @@ The station estimated about 4,800 mph in the first minute from five pencilled pl
 
 ## 4. The analyses in the file
 
-**Far East Air Forces analyst** (`ana-kadena-1951-feaf-analyst-wide-formation`, scan p. 62-65). He wrote that the width of the display fits only a wide target, possibly a wide formation of several objects. He judged the turn gradual rather than square and doubted the station's lobe calibration. A supplementary report had suggested a beacon on the object, which he found hard to justify because the beacon equipment was not tied to the scopes used for plotting. A check the next day found the high and low beams out of coordination by several degrees, so the apparent bearing shift is not a true picture. This complicates the formation idea as well as the beacon idea.
+**Far East Air Forces analyst** (`ana-kadena-1951-feaf-analyst-wide-formation`, scan p. 62-65). He wrote that the width of the display fits only a wide target, possibly a wide formation of several objects. He judged the turn gradual rather than square and doubted the station's lobe calibration. A supplementary report had suggested a beacon on the object, which he found hard to justify because the beacon equipment was not tied to the scopes used for plotting. A check the next day found the high and low beams out of coordination by several degrees, so the apparent bearing shift is not a true picture.
 
 **20th Air Force indorsement of 9 October 1951** (`ana-kadena-1951-20af-natural-object`, scan p. 64). The indorsement attempted to support a natural-object track, noted that special calibration was needed, and was left incomplete.
 

@@ -51,7 +51,7 @@ The second is mostly a difference of wording.
 
 ## 5. Sources and verification
 
-The case file `doc-bb-1952-07-05-norman-oklahoma-file-1390` (Blue Book microfilm, verified) is the base. NICAP's compilation of the same pages (`doc-nicap-520705-norman-bluebook-pages`) was read only as page images and is `located`; its readings (the "Unknown" box, the questionnaire direction, the 19:58 digit) are unverified against our own frames. NICAP's case and report pages, the chronology and the casebook entry (`doc-nicap-520705-norman-case-page`, `doc-nicap-520705-norman-report-page`, `doc-nicap-1952-chronology`, `doc-nicap-casebook-1952-07`) are the UFO-research side. A published unknowns list (`doc-patrickgross-2015-bluebook-unknowns-list`) is secondary only. Contemporary press is a `sought` lead (`doc-press-1952-07-norman-oklahoma-sought`).
+The case file `doc-bb-1952-07-05-norman-oklahoma-file-1390` (Blue Book microfilm, verified) is the base. NICAP's compilation of the same pages (`doc-nicap-520705-norman-bluebook-pages`) was read only as page images and is `located`; its readings (the "Unknown" box, the questionnaire direction, the 19:58 digit) are unverified against the frames read. NICAP's case and report pages, the chronology and the casebook entry (`doc-nicap-520705-norman-case-page`, `doc-nicap-520705-norman-report-page`, `doc-nicap-1952-chronology`, `doc-nicap-casebook-1952-07`) are the UFO-research side. A published unknowns list (`doc-patrickgross-2015-bluebook-unknowns-list`) is secondary only. Contemporary press is a `sought` lead (`doc-press-1952-07-norman-oklahoma-sought`).
 
 ## 6. Open questions
 

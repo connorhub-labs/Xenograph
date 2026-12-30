@@ -42,7 +42,7 @@ The couple are unnamed (`group:rainbow-valley-couple-1997-04`). Publicly tied th
 
 ## 4. Documents and how they were read
 
-- `doc-kitei-2010-phoenix-lights-revised`: read through the archive's reading notes of the book, not the book page by page; no page numbers (`secondary_only` for these facts).
+- `doc-kitei-2010-phoenix-lights-revised`: read through reading notes of the book, not the book page by page; no page numbers (`secondary_only` for these facts).
 - `doc-ksaz-1997-08-01-rainbow-valley-video`: `sought`; the broadcast was not located. A Fox 10 archive clip of Hook from 1997 was looked at and does not mention this item, so it is not cited as it.
 - `doc-dilettoso-1998-01-14-witness-report`: `located`; a web text read once, saying Buckeye witnesses were getting tapes of the orbs over Rainbow Valley, "including daylight footage", with no couple or date.
 - `doc-truthcontrol-forum-kitei-excerpt-rainbow-valley`: `known_unlocated`; only a search snippet was seen. Not used as fact.
