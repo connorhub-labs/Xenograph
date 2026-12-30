@@ -9,6 +9,19 @@ On the evening of Friday 9 October 1992 a very bright fireball, mostly reported 
 > **Records are authoritative.** Event record: `evt-peekskill-fireball-1992-10-09`.
 
 <!-- xenograph:counts evt-peekskill-fireball-1992-10-09 -->
+| Kind | Count | Breakdown |
+|---|---|---|
+| Reports | 5 | 0 Project Blue Book, 5 from other documents |
+| Documents | 13 | 9 verified, 2 located, 1 verified_ocr, 1 known_unlocated |
+| People | 21 | 17 named (public role or publicly tied to the case), 2 groups, 2 pseudonymous individuals |
+| Analyses | 8 | 8 different authors |
+| Links | 0 |  |
+| Context facts | 1 | astronomy 1 |
+| Conflicts | 10 | 10 open |
+| Open questions | 6 |  |
+| Timeline entries | 15 |  |
+
+_Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
 ## Key points
