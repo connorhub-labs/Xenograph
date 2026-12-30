@@ -1,0 +1,59 @@
+id: ctx-geo-maysville-2002-power-stations
+record_type: context
+layer: geography
+about:
+- evt-maysville-2002
+site:
+  name: Maysville, Kentucky
+  lat: 38.64
+  lon: -83.74
+fact: 'Distances and directions from Maysville to power stations named in the sources, or near it: Hugh L. Spurlock station
+  (East Kentucky Power Cooperative), Mason County, Kentucky: 5.8 mi NW; East Bend station, Boone County, Kentucky, near
+  Rabbit Hash: 62.4 mi WNW; Stuart station, Ohio: 2.5 mi E; Killen station, Ohio: 14.5 mi ENE.'
+rows:
+- station: Hugh L. Spurlock station (East Kentucky Power Cooperative), Mason County, Kentucky
+  lat: 38.6986
+  lon: -83.8167
+  distance_mi: 5.8
+  bearing_deg: 314
+  bearing_compass: NW
+- station: East Bend station, Boone County, Kentucky, near Rabbit Hash
+  lat: 38.9
+  lon: -84.85
+  distance_mi: 62.4
+  bearing_deg: 287
+  bearing_compass: WNW
+- station: Stuart station, Ohio
+  lat: 38.6378
+  lon: -83.6931
+  distance_mi: 2.5
+  bearing_deg: 93
+  bearing_compass: E
+- station: Killen station, Ohio
+  lat: 38.6917
+  lon: -83.4797
+  distance_mi: 14.5
+  bearing_deg: 76
+  bearing_compass: ENE
+method: Haversine great-circle distance and initial bearing, mean Earth radius 3958.8 mi.
+inputs:
+- Maysville 38.64 N 83.74 W
+- 'Hugh L. Spurlock station (East Kentucky Power Cooperative), Mason County, Kentucky: 38.6986, -83.8167'
+- 'East Bend station, Boone County, Kentucky, near Rabbit Hash: 38.9, -84.85'
+- 'Stuart station, Ohio: 38.6378, -83.6931'
+- 'Killen station, Ohio: 38.6917, -83.4797'
+data_source:
+- name: Wikipedia station articles (coordinates)
+  url: https://en.wikipedia.org/wiki/Hugh_L._Spurlock_Generating_Station
+  retrieved: '2026-12-30'
+- name: Wikipedia station articles (coordinates)
+  url: https://en.wikipedia.org/wiki/East_Bend_Generating_Station
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+limitations: Station coordinates are from secondary reference pages and are site-level. Which station the guard stood at
+  is disputed between the sources' wordings and is not settled here.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
