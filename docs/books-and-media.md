@@ -33,9 +33,9 @@ claims and collections that hold or cite it.
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 76 | 115 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 90 | 361 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -713,6 +713,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *SABC Agenda: Ariel School segment (Nicky Carter)* (`doc-sabc-1994-agenda-ariel`)<br>Segment of Agenda (SABC) | SABC (producer Nicky Carter) | 1994 | Television | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Alien Autopsy: Fact or Fiction?* (`doc-fox-1995-08-28-alien-autopsy-fact-or-fiction`) | Fox Broadcasting | 1995 | Television | Not located | [Roswell, New Mexico, 1947: the 'flying disc' recovery and its retellings](events/roswell-1947.md); [Roswell](topics/roswell.md); Film of an autopsy on a body from the Roswell crash (`clm-alien-autopsy-film`) |  |
 | *Sightings (television series), episode of 9 April 1995, with Story Musgrave* (`doc-sightings-1995-04-09-musgrave`) | Sightings (television series) | 1995 | Television | Not located | [STS-61 Musgrave elongated object account, 1993](events/sts-61-1993.md) |  |
+| *Heston & Steve, programme of 26 September 1996 (TV-33, LaGrange, Georgia)* (`doc-tv33-1996-09-26-heston-and-steve`) | TV-33 LaGrange | 1996 | Television | Not located | Valley, Alabama, photographs (`evt-valley-alabama-1996-09-16`) |  |
 | *Russian UFO documents (KLAS-TV reports, April 1996)* (`doc-klas-1996-04-knapp-russia-ufo-reports`) | KLAS-TV (George Knapp); posted by Mystery Wire / 8newsnow | 1996 | Television | Pages or parts checked | [Missile division near Byelokoroviche and Usovo, Ukraine, 4 October 1982 (reported lights and command-post board)](events/ukraine-icbm-base-1982.md) |  |
 | *Sightings, season 4 episode 24 (Ruwa segment)* (`doc-sightings-1996-s4e24-ruwa`)<br>Segment of Sightings | Sightings (Paramount / Fox) | 1996 | Television | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |
 | *Tineke en de Paranormale Wereld: Ariel School segment* (`doc-nooij-1996-03-paranormale-wereld-ariel`)<br>Segment of Tineke en de Paranormale Wereld | Dutch television (presenter Tineke de Nooij) | 1996 | Television | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |

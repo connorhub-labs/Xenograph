@@ -1,0 +1,44 @@
+id: ctx-wx-1996-09-16-lawson-field
+record_type: context
+layer: weather
+about:
+- rpt-1996-09-16-valley-alabama-photographs
+site:
+  name: Fort Benning Lawson Field, Georgia
+  lat: 32.337322
+  lon: -84.991283
+  note: Station elevation 70.7 m.
+time_window:
+  start: '1996-09-16'
+  end: '1996-09-16'
+  as_written: daily summary
+fact: 'Daily summary at Lawson Field for 16 September 1996: maximum 84.2 F, minimum 71.6 F, mean 76.8 F, dew point 71.8 F,
+  precipitation 0.02 in, visibility 6.6 miles, mean wind 5.4 knots, maximum sustained wind 11.8 knots, gust 20.0 knots (about
+  23 mph); rain and thunder flagged.'
+values:
+  temp_max_f: 84.2
+  temp_min_f: 71.6
+  temp_mean_f: 76.8
+  dew_point_f: 71.8
+  precip_in: 0.02
+  visibility_mi: 6.6
+  wind_mean_kt: 5.4
+  wind_max_sustained_kt: 11.8
+  wind_gust_kt: 20.0
+method: Values copied from the NOAA Global Summary of the Day record.
+inputs:
+- station 72225013829
+- date 1996-09-16
+data_source:
+- name: NOAA NCEI Global Summary of the Day
+  identifier: '72225013829'
+  retrieved: '2026-12-30'
+  ref: doc-ncei-1996-09-16-lawson-gsod
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: The station is at Fort Benning, Georgia, not at Valley; values are for the whole day, not the hour of the photographs.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
