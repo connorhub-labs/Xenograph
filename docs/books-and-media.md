@@ -34,8 +34,8 @@ claims and collections that hold or cite it.
 | [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
-| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 23 | 7 | 5 | 72 |
+| **All** | 4 | 9 | 184 | 167 | 90 | 360 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -808,6 +808,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The National Archives UFO Files (August 2011): podcast transcript* (`doc-tna-2011-08-clarke-podcast-transcript`) | David Clarke | 2011 | Podcast | Pages or parts checked | [Ministry of Defence UFO files at The National Archives (UFO files release programme, 2008-2013, and later openings)](collections/tna-mod-ufo-files.md) |  |
 | *Citizen Hearing on Disclosure testimony videos (organiser channel)* (`doc-chd-2013-youtube-testimony-videos`) | Paradigm Research Group | 2013 | Online video | Pointer only | [Citizen Hearing on Disclosure, National Press Club, Washington, 29 April to 3 May 2013](events/citizen-hearing-disclosure-2013-05.md) |  |
 | *The Braxton County Monster* (`doc-haupt-2014-skeptoid-434`)<br>Episode of Skeptoid | Ryan Haupt | 2014 | Podcast | Episode transcript read in full (not the whole series) | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
+| *The St. Clair Triangle UFO* (`doc-skeptoid-435-st-clair-triangle`) | Brian Dunning | 2014 | Podcast | Pointer only | Scott Air Force Base area (St. Clair County), Illinois, police sightings, 5 January 2000 (`evt-scott-afb-illinois-2000`) |  |
 | *The Skeptics' Guide to the Universe, episode 561 (Carter UFO follow-up)* (`doc-sgu-2016-04-06-episode-561`)<br>Episode of The Skeptics' Guide to the Universe | The Skeptics' Guide to the Universe | 2016 | Podcast | Pages or parts checked | [Jimmy Carter's UFO report, Leary, Georgia, 1969](events/carter-georgia-1969.md); [Lights over South Carolina, Georgia and Florida, 6-7 January 1969](events/southeast-lights-1969-01-06.md) |  |
 | *Lonnie Zamora and the Socorro UFO* (`doc-skeptoid-2017-08-01-zamora`)<br>Episode of Skeptoid | Brian Dunning | 2017 | Podcast | Pages or parts checked | [Socorro, New Mexico, 24 April 1964 (Lonnie Zamora)](events/socorro-1964.md) |  |
 | *The Hudson Valley UFO Mystery (Skeptoid #598)* (`doc-skeptoid-2017-11-21-hudson-valley-ufo-mystery`)<br>Episode of Skeptoid | Brian Dunning | 2017 | Podcast | Episode transcript read in full (not the whole series) | [Hudson Valley sightings ('Westchester boomerang'), New York and Connecticut, 1982-1986](events/hudson-valley-1983.md) |  |
