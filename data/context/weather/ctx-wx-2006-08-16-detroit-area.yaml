@@ -1,0 +1,70 @@
+id: ctx-wx-2006-08-16-detroit-area
+record_type: context
+layer: weather
+about:
+  - evt-plymouth-michigan-2006-08-16
+  - rpt-2006-08-16-plymouth-driver-photo
+  - rpt-2006-08-16-detroit-southgate
+  - rpt-2006-08-16-windsor-river-drive
+  - rpt-2006-08-16-windsor-living-room
+site:
+  name: 'Airport weather stations around Detroit: KYIP (Willow Run), KDTW, KARB (Ann Arbor), KDET (Detroit City),
+    CYQG (Windsor)'
+time_window:
+  start: 2006-08-16T21:53-04:00
+  end: 2006-08-16T23:00-04:00
+  timezone: EDT (UTC-4)
+fact: Around 21:53-22:00 EDT the five stations reported clear skies or a few clouds at 20,000 ft or higher, visibility
+  10 statute miles or more, winds of 3-7 kt from the south-east to south and temperatures of 19-23 C. By 22:53-23:00
+  all five reported calm. Detroit Metro had reported 2 miles in haze at 20:54 and 10 miles at 21:06.
+rows:
+  - station: KYIP
+    time_edt: '21:53'
+    wind: 170 deg 4 kt
+    visibility_sm: 10
+    sky: clear
+    temp_c: 19.4
+    dewpoint_c: 15.0
+  - station: KDTW
+    time_edt: '21:53'
+    wind: 140 deg 3 kt
+    visibility_sm: 10
+    sky: few at 20,000 ft
+    temp_c: 22.2
+    dewpoint_c: 14.4
+  - station: KARB
+    time_edt: '21:53'
+    wind: 120 deg 4 kt
+    visibility_sm: 10
+    sky: clear
+    temp_c: 20.0
+    dewpoint_c: 15.6
+  - station: KDET
+    time_edt: '21:53'
+    wind: 150 deg 7 kt
+    visibility_sm: 10
+    sky: clear
+    temp_c: 22.8
+    dewpoint_c: 15.0
+  - station: CYQG
+    time_edt: '22:00'
+    wind: 180 deg 3 kt
+    visibility_sm: 15
+    sky: few at 27,600 ft
+    temp_c: 20
+    dewpoint_c: 15
+method: Hourly METAR observations read from the Iowa Environmental Mesonet ASOS archive.
+inputs:
+  - METARs of the five stations for the evening of 16 August 2006 (UTC 17 August)
+data_source:
+  - name: Iowa Environmental Mesonet ASOS archive
+    url: https://mesonet.agron.iastate.edu/request/download.phtml
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Surface observations at airports only; winds aloft were not read.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

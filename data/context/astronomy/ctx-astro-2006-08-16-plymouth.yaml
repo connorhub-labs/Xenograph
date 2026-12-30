@@ -1,0 +1,39 @@
+id: ctx-astro-2006-08-16-plymouth
+record_type: context
+layer: astronomy
+about:
+  - evt-plymouth-michigan-2006-08-16
+  - rpt-2006-08-16-plymouth-driver-photo
+  - rpt-2006-08-16-detroit-southgate
+  - rpt-2006-08-16-windsor-river-drive
+  - rpt-2006-08-16-windsor-living-room
+site:
+  name: Plymouth, Michigan
+  lat: 42.371
+  lon: -83.47
+time_window:
+  start: 2006-08-16T21:43-04:00
+  end: 2006-08-16T23:30-04:00
+  timezone: EDT (UTC-4)
+fact: On 16 August 2006 at Plymouth the Sun set at about 20:34 EDT and civil twilight ended about 21:04; at 21:43
+  the Sun was about 12 degrees below the horizon. The Moon (about 39% lit) was below the horizon throughout the
+  reported times (about 19 degrees below at 21:43) and rose at about 00:26 on 17 August.
+values:
+  sunset_edt: '20:34'
+  civil_dusk_edt: '21:04'
+  sun_alt_deg_2143: -12
+  moon_alt_deg_2143: -19
+  moonrise_edt_17_aug: 00:26
+  moon_lit_pct: 39
+method: Low-precision solar and lunar position formulae.
+inputs:
+  - Site 42.371 N 83.470 W
+  - 16 August 2006, EDT
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Approximate to a few tenths of a degree and a few minutes. Planets and stars were not computed.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
