@@ -1,0 +1,33 @@
+id: ctx-wx-2004-02-22-gaffney
+record_type: context
+layer: weather
+about:
+  - rpt-2004-02-22-gaffney-corinth-road-couple
+  - evt-gaffney-south-carolina-2004-02-22
+site:
+  name: Gaffney, South Carolina (computed or looked up for 35.07 N, 81.65 W)
+  lat: 35.07
+  lon: -81.65
+time_window:
+  start: 2004-02-22T17:50-05:00
+  end: 2004-02-22T18:41-05:00
+  timezone: EST (UTC-5)
+fact: 'Surface stations near Gaffney around 6:15 p.m. EST on 22 February 2004 reported clear sky and 10 miles visibility:
+  Shelby (EHO, 23:20 UTC) 55 F, dew point 27 F, calm; Gastonia (AKH, 22:54) 56 F, dew point 27 F, wind 3 kt from 140 degrees;
+  Greenville-Spartanburg (GSP, 22:53) 56 F, dew point 32 F, wind 4 kt from 150 degrees; Rock Hill (UZA, 22:54) 59 F, dew
+  point 29 F, calm. The co-operative station Gaffney 6 E recorded 0.02 inch of precipitation on 21 February and none on
+  19-20 or 22-25 February; earlier amounts were 0.49 (12th), 0.12 (13th), 0.16 (15th) and 0.29 inch (16th).'
+method: Readings looked up in station archives.
+inputs:
+  - Iowa Environmental Mesonet ASOS archive (https://mesonet.agron.iastate.edu)
+  - ACIS daily data for Gaffney 6 E, USC00383356 (https://data.rcc-acis.org)
+limitations: Surface observations at stations away from the site; the observation hour of the daily precipitation figures
+  is not given.
+generated_by:
+  script: null
+  script_status: manual
+  note: Values transcribed by hand from the services named in inputs.
+  run_on: '2026-12-30'
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
