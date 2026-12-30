@@ -1,0 +1,39 @@
+id: ctx-wx-2004-03-06-centerville
+record_type: context
+layer: weather
+about:
+  - evt-centerville-ohio-2004-03-06
+site:
+  name: Dayton-Wright Brothers (KMGY), Dayton (KDAY) and Wright-Patterson AFB (KFFO) observing stations
+time_window:
+  start: 2004-03-06T04:53-05:00
+  end: 2004-03-06T05:57-05:00
+  timezone: EST (UTC-5)
+fact: 'Hourly observations (EST; wind direction in degrees, speed in knots; no gusts reported). KMGY: 04:53 290 at 9 kt (about
+  10 mph), 49 F, overcast 1,300 ft; 05:53 300 at 9 kt, 46 F, overcast 1,100 ft. KDAY: 04:54 300 at 10 kt, 43 F; 05:54 290
+  at 13 kt (about 15 mph), 42 F. KFFO: 04:57 310 at 6 kt (estimated), 48 F; 05:57 290 at 8 kt, 45 F. Visibility 7 to 10 miles;
+  no rain reported in these observations. The National Weather Service office at Wilmington had a wind advisory covering Montgomery
+  County on 5 March until 10 p.m. EST, for sustained winds of 25 to 35 mph and gusts around 50 mph.'
+method: METAR values read from the Iowa Environmental Mesonet ASOS archive; advisory text read from its archive of National
+  Weather Service products.
+inputs:
+  - KMGY, KDAY and KFFO observations, 6 March 2004
+  - NWS Wilmington NPWILN products, 4 to 7 March 2004
+data_source:
+  - name: Iowa Environmental Mesonet ASOS archive (NOAA/FAA observations)
+    identifier: MGY, DAY, FFO
+    url: https://mesonet.agron.iastate.edu/request/download.phtml
+    license: public domain (NOAA)
+  - name: Iowa Environmental Mesonet NWS text archive
+    identifier: NPWILN
+    url: https://mesonet.agron.iastate.edu/cgi-bin/afos/retrieve.py?pil=NPWILN&sdate=2004-03-04&edate=2004-03-07&limit=40&fmt=text
+    license: public domain (NOAA)
+generated_by:
+  script: manual reading of the published data
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: The stations are some miles from the neighborhood and report once an hour; short gusts between reports are not
+  shown.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
