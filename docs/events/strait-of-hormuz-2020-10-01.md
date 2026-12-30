@@ -12,7 +12,7 @@ A U.S. Air Force mission report states that at 18:29Z on 2 October 2020 one UAP 
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 2 | 2 verified |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 1 | 1 open |
@@ -36,7 +36,6 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Analysis | Author | Reading |
 |---|---|---|
 | `ana-uapanalysis-2026-strait-of-hormuz-2020-10-02` | UAP Analysis | observation text missing; nothing to say about the object |
-| `ana-xenograph-2026-strait-of-hormuz-2020-10-01-file-check` | Xenograph | the observation page is absent; the date is 2 October |
 
 ## Leads not yet followed
 
