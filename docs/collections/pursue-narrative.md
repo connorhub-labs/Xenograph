@@ -14,7 +14,7 @@ NPR reported on 20 February that the President had, the day before, used a socia
 
 war.gov/UFO opened on 8 May with the first release. The Debrief gave the name as the Presidential Unsealing and Reporting System for UAP Encounters, quoted Secretary Hegseth that it was time the public saw the material, and quoted DNI Gabbard calling it the first of an ongoing joint effort (`doc-debrief-2026-05-08-pursue-launch`). TheWrap added FBI Director Patel, who called it a landmark, and NASA Administrator Isaacman, who said NASA would share what it learns (`doc-thewrap-2026-05-08-pursue-statements`). The War Zone reported that officials gave no briefing and declined to discuss specific files (`doc-twz-2026-05-08-shrugging`). These statements are recorded as a release proceeding, attributed to their speakers (`evt-pursue-launch-2026-05-08`).
 
-How many files there were is itself a disagreement. The AP said the first release included 162 files (`doc-ap-2026-05-08-pentagon-ufo-files`); The Next Web counted 162, 108 of them partly redacted (`doc-tnw-2026-05-08-pursue-redacted`); DefenseScoop said about 160, at least 100 redacted (`doc-defensescoop-2026-05-14-first-pursue-drop`). The site's catalog, as downloaded in December, dates 158 entries to 8 May (`doc-pursue-catalog-2026`). The catalog may have been revised after launch; that is not established (`cf-pursue-r01-count`).
+How many files there were is itself a disagreement. The AP said the first release included 162 files (`doc-ap-2026-05-08-pentagon-ufo-files`); The Next Web counted 162, 108 of them partly redacted (`doc-tnw-2026-05-08-pursue-redacted`); DefenseScoop said about 160, at least 100 redacted (`doc-defensescoop-2026-05-14-first-pursue-drop`). The site's catalog, as downloaded in December, dates 158 entries to 8 May (`doc-pursue-catalog-2026`). The counts are kept side by side (`cf-pursue-r01-count`).
 
 The AP highlighted an FBI interview with a drone pilot who saw a linear object in September 2023 and the Apollo 17 three-dot photograph (`doc-ap-2026-05-08-pentagon-ufo-files`). The Albuquerque Journal pointed to the FBI teletype about a flying disc near Roswell, a 1950 green fireballs memo and the 1964 Socorro case, noting that the official balloon account of Roswell is unchanged (`doc-abqjournal-2026-05-10-new-mexico`).
 
@@ -70,7 +70,7 @@ Luis Elizondo called the files a treasure trove pointing to non-human origin; th
 
 ## 6. What the archive found in the files so far
 
-Only the Roswell items have been read on the page. The FBI's 62-HQ-83894 file, which the catalog says carries fewer redactions than the FBI Vault's copy, includes the 8 July 1947 Dallas teletype with the caller's name typed as "Major Curtan" (`doc-fbi-1947-07-08-dallas-teletype`, `oq-rw-curtan`); a 2008 BAASS plan carries Haut's 2002 affidavit; a NASA file holds the 1999 COMETA report. The catalog itself has date and place errors (`ana-xenograph-2026-pursue-catalog-quality`).
+Only the Roswell items have been read on the page. The FBI's 62-HQ-83894 file, which the catalog says carries fewer redactions than the FBI Vault's copy, includes the 8 July 1947 Dallas teletype with the caller's name typed as "Major Curtan" (`doc-fbi-1947-07-08-dallas-teletype`, `oq-rw-curtan`); a 2008 BAASS plan carries Haut's 2002 affidavit; a NASA file holds the 1999 COMETA report. Seven catalog entries carry an incident date whose year differs from the year in their own title (`cf-pursue-incident-dates`), and 84 of the first 521 entries give no incident place (`doc-pursue-catalog-2026`).
 
 ## 7. What changed between the announcement and the files
 
@@ -83,6 +83,6 @@ Only the Roswell items have been read on the page. The FBI's 62-HQ-83894 file, w
 
 ## Still open
 
-- `cf-pursue-r01-count`, `cf-pursue-r06-count`, `cf-pursue-mandate`.
+- `cf-pursue-r01-count`, `cf-pursue-r06-count`, `cf-pursue-mandate`, `cf-pursue-incident-dates`.
 - `oq-pursue-incident-dates`, `oq-pursue-new-vs-public`, `oq-pursue-dia-six-files`, `oq-pursue-luna-46`.
 - The 131 stub events: each needs compiling from its files.

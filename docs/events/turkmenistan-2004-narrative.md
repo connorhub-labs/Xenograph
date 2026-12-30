@@ -75,8 +75,7 @@ The cable was released on 25 February 2026 and published in PURSUE Release 01 on
 catalog lists it under the State Department, incident date 11/5/04, place Turkmenistan, with no redaction. Its
 description says "UFOlogists of Turkmenistan" and speaks of help to "build up" civil society organizations. The cable
 names the Union of UFOlogists of Turkmenabat and describes NGO registration help, small-business advice and aid
-distribution (`cf-tm04-org`; `ana-xenograph-2026-uou-catalog-location`, which responds to
-`ana-xenograph-2026-pursue-catalog-quality` and revises it). The two are compatible in part, but the catalog omits the
+distribution (`cf-tm04-org`; `ana-xenograph-2026-uou-catalog-location`). The two are compatible in part, but the catalog omits the
 city and the specifics. The catalog's date is the meeting date, the cable's is the sending date; the record treats these
 as two dates, not a conflict.
 
