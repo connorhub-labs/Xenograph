@@ -32,10 +32,10 @@ claims and collections that hold or cite it.
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
 | [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
-| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
-| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
+| [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 9 | 26 |
+| [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 76 | 115 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 166 | 90 | 362 | **815** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -675,6 +675,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The Age of Disclosure* (`doc-ageofdisclosure-2025-film`) | Dan Farah | 2025 | Documentary film | Pointer only | [Red square object reported at Vandenberg Air Force Base, California, 14 October 2003](events/vandenberg-2003.md); [Crash retrievals](topics/crash-retrievals.md) |  |
 | *S4: The Bob Lazar Story (documentary, dir. Luigi Vendittelli)* (`doc-vendittelli-2026-s4-lazar-story`) | Luigi Vendittelli (director) | 2026 | Documentary film | Pointer only | [Area 51 (Groom Lake)](topics/area-51.md); Bob Lazar's account of alien discs at S-4 (`clm-lazar-s4-account`) |  |
 | *Film: The Shag Harbour U.F.O. Incident (LAC film item 418947)* (`doc-lac-film-418947-shag-harbour-incident`) | not stated | n.d. | Documentary film | Pointer only | [Shag Harbour, Nova Scotia, 4 October 1967](events/shag-harbour-1967.md) |  |
+| *Nippon Television documentary including the Anderson and Pickens County sightings* (`doc-nippon-tv-1980-anderson-pickens-documentary`) | Nippon Television | n.d. | Documentary film | Not located | Anderson, South Carolina, 11 September 1980: object over a back yard, a distant light watched by deputies (`evt-anderson-south-carolina-1980-09-11`) |  |
 | *Terry Halstead's video documentary interviews with Paul and Evelyn Trent* (`doc-halstead-1990s-trent-documentary`) | Terry Halstead | n.d. | Documentary film | Not located | [McMinnville (Trent) photographs, Oregon, 11 May 1950](events/mcminnville-1950.md) |  |
 
 ## TV and radio
@@ -792,6 +793,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *KWRC radio, Pendleton: Kenneth Arnold interviewed by Ted Smith, 26 June 1947 (recording)* (`doc-kwrc-1947-06-26-ted-smith-interview`) | KWRC radio, Pendleton | n.d. | Radio | Pages or parts checked | [Kenneth Arnold's sighting near Mount Rainier, Washington, 24 June 1947](events/arnold-mount-rainier-1947.md) |  |
 | *Long John Nebel radio interview with Ivan Sanderson about Flatwoods (tape)* (`doc-nebel-sanderson-flatwoods-tape`) | Long John Nebel (host) | n.d. | Radio | Not located | [Flatwoods, Braxton County, West Virginia, 12 September 1952 (the 'Flatwoods monster')](events/flatwoods-1952.md) |  |
 | *NBC UFO documentary of 1965, for which Hynek re-interviewed the Elmwood Park witnesses* (`doc-nbc-1965-ufo-documentary-elmwood-park-reinterview`) | NBC | n.d. | Television | Not located | [Elmwood Park, Illinois, object followed by a police squad car, 4 November 1957](events/elmwood-park-1957.md) |  |
+| *That's Incredible! segment on the Anderson sighting* (`doc-abc-thats-incredible-anderson-segment`) | ABC | n.d. | Television | Not located | Anderson, South Carolina, 11 September 1980: object over a back yard, a distant light watched by deputies (`evt-anderson-south-carolina-1980-09-11`) |  |
 | *UFO Files: "Black Box UFO Secrets" (History Channel)* (`doc-historychannel-ufo-files-black-box-ufo-secrets`)<br>Episode of UFO Files | History Channel | n.d. | Television | Not located | [US Air Force KC-135 sighting between Anchorage and Fairbanks, 30 January 1987](events/kc135-alaska-1987-01-30.md) |  |
 | *Unsolved Mysteries segment on the Hudson Valley sightings* (`doc-unsolved-mysteries-hudson-valley`)<br>Segment of Unsolved Mysteries | Cosgrove/Meurer Productions (NBC) | n.d. | Television | Not located | [Hudson Valley sightings ('Westchester boomerang'), New York and Connecticut, 1982-1986](events/hudson-valley-1983.md) |  |
 | *ZBC News report from Ariel School (presenter Jill Darke)* (`doc-zbc-1994-darke-ariel`) | Zimbabwe Broadcasting Corporation | n.d. | Television | Pointer only | [Ariel School, Ruwa, Zimbabwe, 16 September 1994](events/ariel-school-1994.md) |  |

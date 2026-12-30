@@ -1,0 +1,58 @@
+id: ctx-astro-1980-09-11-anderson
+record_type: context
+layer: astronomy
+about:
+  - evt-anderson-south-carolina-1980-09-11
+  - rpt-1980-09-11-anderson-backyard
+  - rpt-1980-09-11-anderson-deputies-distant-light
+  - rpt-1980-09-11-pickens-county-daylight
+  - rpt-1980-09-11-cheddar-light
+site:
+  name: Anderson, South Carolina
+  lat: 34.5
+  lon: -82.65
+time_window:
+  start: 1980-09-11T03:30-04:00
+  end: 1980-09-11T08:05-04:00
+  timezone: EDT (UTC-4)
+fact: 'Computed for Anderson on 11 September 1980: Venus stood 2 deg below the horizon at 03:30 EDT (azimuth 67 deg), 7.7
+  deg up at 04:20 (azimuth 74), 15.7 deg at 05:00 (79), 27.9 deg at 06:00 (87), 41.3 deg at 07:05 (96) and 53.4 deg at 08:05
+  (108). The Sun was 33.7 deg below the horizon at 04:20 and 2.1 deg below it at 07:05.'
+rows:
+  - time_edt: 1980-09-11 03:30
+    venus_alt: -2.0
+    venus_az: 67
+  - time_edt: 1980-09-11 04:20
+    venus_alt: 7.7
+    venus_az: 74
+    sun_alt: -33.7
+  - time_edt: 1980-09-11 05:00
+    venus_alt: 15.7
+    venus_az: 79
+  - time_edt: 1980-09-11 06:00
+    venus_alt: 27.9
+    venus_az: 87
+  - time_edt: 1980-09-11 07:00
+    venus_alt: 40.3
+    venus_az: 96
+    sun_alt: -3.1
+  - time_edt: 1980-09-11 07:05
+    venus_alt: 41.3
+    venus_az: 96
+    sun_alt: -2.1
+  - time_edt: 1980-09-11 08:05
+    venus_alt: 53.4
+    venus_az: 108
+method: Low-precision Keplerian orbital elements (the formulas published by Paul Schlyter), geocentric positions, no refraction;
+  good to about 1 deg.
+inputs:
+  - Site 34.50 N 82.65 W
+  - 11 September 1980, EDT (UTC-4)
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Approximate positions only. Other stars and planets were not computed.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
