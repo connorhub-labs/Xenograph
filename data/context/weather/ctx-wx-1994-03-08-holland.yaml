@@ -1,0 +1,41 @@
+id: ctx-wx-1994-03-08-holland
+record_type: context
+layer: weather
+about:
+  - rpt-1994-03-08-holland-first-callers
+  - rpt-1994-03-08-holland-police-officer
+  - rpt-1994-03-08-muskegon-nws-radar
+site:
+  name: Muskegon airport weather station, about 30 miles north of Holland
+time_window:
+  start: 1994-03-08T19:00-05:00
+  end: 1994-03-08T23:00-05:00
+  timezone: EST (UTC-5)
+fact: 'At Muskegon on the evening of 8 March 1994 the hourly observations gave: 19:00, 24 F, clear, visibility 15 miles,
+  wind from 340 degrees at 10 knots; 20:00, 24 F, 040 at 4; 21:00, 20 F, 150 at 3; 22:00, 18 F, 120 at 5; 23:00, 17 F,
+  130 at 4. Grand Rapids reported clear or few clouds and calm at 22:00 to 23:00. Soundings at 00 UTC on 9 March show
+  no surface inversion at Green Bay or Flint and elevated inversions at about 1,240 to 1,360 m (Green Bay) and 1,280
+  to 1,800 m (Flint).'
+values:
+  temp_f_2100: 20
+  temp_f_2200: 18
+  wind_dir_deg_2200: 120
+  wind_kt_2200: 5
+method: Read from archived hourly observations and soundings; no calculation of radar refraction was made.
+inputs:
+  - Hourly observations for Muskegon and Grand Rapids, 8-9 March 1994
+  - Soundings of 9 March 1994 00 UTC, Green Bay and Flint
+data_source:
+  - name: Iowa Environmental Mesonet ASOS archive
+    url: https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py
+    retrieved: '2026-12-30'
+  - name: University of Wyoming upper-air soundings
+    url: https://weather.uwyo.edu/
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+limitations: Neither sounding station is near Holland or the lake shore.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
