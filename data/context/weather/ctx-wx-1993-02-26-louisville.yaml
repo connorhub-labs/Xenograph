@@ -1,0 +1,41 @@
+id: ctx-wx-1993-02-26-louisville
+record_type: context
+layer: weather
+about:
+  - evt-louisville-helicopter-1993
+site:
+  name: Louisville Standiford Field (SDF), NOAA station 72423093821
+  lat: 38.174
+  lon: -85.736
+time_window:
+  start: 1993-02-26T22:00-05:00
+  end: 1993-02-27T00:00-05:00
+  timezone: EST (UTC-5)
+fact: 'Standiford Field observations. 22:00 EST 26 Feb: visibility 12,800 m, ceiling 610 m. 23:00: temperature -3.3 C
+  (26 F), wind from 350 degrees at 4.1 m/s (9 mph), visibility 16,000 m (10 mi), ceiling 732 m (2,400 ft), sky cover
+  8 of 8. 00:00 27 Feb: -3.3 C, wind from 350 degrees at 2.6 m/s (6 mph), visibility 16,000 m, ceiling 884 m (2,900 ft).
+  Daily data: snowfall 7.9 in dated 25 Feb and 0.2 in on 26 Feb; snow depth 8 in on 26 Feb and 7 in on 27 Feb; 26 Feb
+  maximum 31 F, minimum 26 F.'
+values:
+  temp_c_2300: -3.3
+  wind_dir_deg_2300: 350
+  wind_ms_2300: 4.1
+  visibility_m_2300: 16000
+  ceiling_m_2300: 732
+method: CSV observations read from the NOAA NCEI data service; UTC times converted to EST by subtracting five hours.
+inputs:
+  - NCEI global-hourly, station 72423093821, 27 Feb 1993 03:00-06:59 UTC
+  - NCEI daily-summaries, USW00093821, 25-27 Feb 1993
+data_source:
+  - name: NOAA NCEI Access Data Service
+    identifier: '72423093821'
+    url: https://www.ncei.noaa.gov/access/services/data/v1
+    license: public domain (NOAA)
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: Surface observations at the airport, not at the helicopter; no upper-air winds are given.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

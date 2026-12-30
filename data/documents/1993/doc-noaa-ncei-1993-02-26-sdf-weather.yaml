@@ -1,0 +1,31 @@
+id: doc-noaa-ncei-1993-02-26-sdf-weather
+record_type: document
+title: Hourly and daily observations, Louisville Standiford Field, 25-27 February 1993
+kind: data_record
+author:
+  type: organization
+  name: NOAA National Centers for Environmental Information
+date: '1993-02-27'
+license: public domain
+summary: Station observations of temperature, wind, visibility, ceiling and sky cover for the night of 26-27 February
+  1993, and daily snowfall and snow depth.
+availability:
+  status: verified
+  checked_by: xenograph (claude)
+  checked_on: '2026-12-30'
+  access: open
+  locations:
+    - holder: NOAA NCEI
+      identifier: global-hourly 72423093821
+      url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=72423093821&startDate=1993-02-27T03:00:00&endDate=1993-02-27T06:59:00&format=csv&dataTypes=WND,CIG,VIS,TMP,GA1,GF1
+      form: CSV
+      retrieved: '2026-12-30'
+    - holder: NOAA NCEI
+      identifier: daily-summaries USW00093821
+      url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093821&startDate=1993-02-25&endDate=1993-02-27&units=standard&format=csv&dataTypes=TMAX,TMIN,SNOW,SNWD,AWND
+      form: CSV
+      retrieved: '2026-12-30'
+  notes: Read as CSV from the NOAA NCEI data service. Hourly times are UTC in the data.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
