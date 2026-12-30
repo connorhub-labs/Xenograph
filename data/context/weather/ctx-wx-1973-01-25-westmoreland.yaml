@@ -1,0 +1,48 @@
+id: ctx-wx-1973-01-25-westmoreland
+record_type: context
+layer: weather
+about:
+  - evt-westmoreland-county-pennsylvania-1973-01-25
+  - rpt-1973-01-25-westmoreland-new-stanton-light
+  - rpt-1973-01-25-westmoreland-west-point-dome
+  - rpt-1973-01-25-westmoreland-irwin-jeannette-orange-formation
+  - rpt-1973-01-25-westmoreland-irwin-low-cigar
+  - rpt-1973-01-25-westmoreland-crabtree-five
+  - rpt-1973-01-25-westmoreland-derry-cigar
+  - rpt-1973-01-25-westmoreland-apollo-amber
+  - rpt-1973-01-25-westmoreland-trauger-ball-of-light
+site:
+  name: Pittsburgh (PIT) and Allegheny County (AGC) airports, west of the area; upper air from station 72520
+  note: Latrobe's last report found that evening was at 18:00.
+time_window:
+  start: 1973-01-25T19:00-05:00
+  end: 1973-01-25T23:00-05:00
+  timezone: EST (UTC-5)
+fact: 'From 19:00 to 23:00 EST the sky was reported clear with no weather. Pittsburgh airport: 41 to 38 F, wind 230 to
+  270 degrees at 9 to 12 kt, visibility 15 miles, sea-level pressure 1020.5 to 1020.9 mb. Allegheny County airport: 45
+  to 42 F, wind 210 to 240 degrees at 8 to 12 kt, visibility 10 to 15 miles. The 00 UTC sounding of 26 January (19:00
+  EST) has temperature rising with height from 3.0 C at 962 m to 6.8 C at 1386 m. Gordon''s report gives a temperature
+  in the upper forties and an apparent temperature inversion.'
+values:
+  pit_temperature_f: 38-41
+  agc_temperature_f: 42-45
+  sounding_962m_c: 3.0
+  sounding_1386m_c: 6.8
+method: Copied from the station and sounding archives.
+inputs:
+  - https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=PIT&station=AGC&station=LBE&data=all&year1=1973&month1=1&day1=25&year2=1973&month2=1&day2=27&tz=Etc%2FUTC&format=onlycomma&latlon=yes
+  - https://weather.uwyo.edu/wsgi/sounding?datetime=1973-01-26%2000:00:00&id=72520&type=TEXT:LIST
+data_source:
+  - name: Iowa Environmental Mesonet ASOS archive
+    license: public data
+  - name: University of Wyoming upper-air archive
+    license: public data
+generated_by:
+  script: null
+  script_status: manual
+  note: Transcribed by hand.
+limitations: The stations are some distance from the reported places. The values cover the evening of 25 January only,
+  not the other date computed from the Standard-Observer item.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

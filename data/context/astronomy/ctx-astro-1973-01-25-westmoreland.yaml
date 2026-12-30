@@ -1,0 +1,49 @@
+id: ctx-astro-1973-01-25-westmoreland
+record_type: context
+layer: astronomy
+about:
+  - evt-westmoreland-county-pennsylvania-1973-01-25
+  - rpt-1973-01-25-westmoreland-new-stanton-light
+  - rpt-1973-01-25-westmoreland-west-point-dome
+  - rpt-1973-01-25-westmoreland-irwin-jeannette-orange-formation
+  - rpt-1973-01-25-westmoreland-irwin-low-cigar
+  - rpt-1973-01-25-westmoreland-crabtree-five
+  - rpt-1973-01-25-westmoreland-derry-cigar
+  - rpt-1973-01-25-westmoreland-apollo-amber
+  - rpt-1973-01-25-westmoreland-trauger-ball-of-light
+site:
+  name: Central Westmoreland County, near Greensburg
+  lat: 40.3
+  lon: -79.54
+time_window:
+  start: 1973-01-25T19:00-05:00
+  end: 1973-01-25T23:00-05:00
+  timezone: EST (UTC-5)
+fact: 'Sunset was at 17:28 EST and astronomical twilight ended about 19:03. The Moon was below the horizon from 18:00
+  to midnight (it rose at 01:11 on 26 January, near last quarter). Venus, Jupiter and Mars were below the horizon from
+  19:00 to 22:00. Saturn (magnitude -0.2) was high: 60 degrees up at azimuth 122 at 19:00, 71 at azimuth 188 at 21:00,
+  65 at azimuth 224 at 22:00. Sirius stood 13 degrees up at azimuth 126 at 19:00, 28 at azimuth 152 at 21:00 and 32 at
+  azimuth 168 at 22:00.'
+values:
+  sunset: 17:28 EST
+  moonrise: 01:11 (26 Jan)
+  saturn_magnitude: -0.2
+method: Planet positions from JPL Horizons; Sun and Moon times from the USNO service; Sirius computed.
+inputs:
+  - https://aa.usno.navy.mil/api/rstt/oneday?date=1973-01-25&coords=40.30,-79.54&tz=-5
+  - https://aa.usno.navy.mil/api/rstt/oneday?date=1973-01-26&coords=40.30,-79.54&tz=-5
+  - Site 40.30, -79.54; 25 January 1973, 19:00-23:00 EST
+data_source:
+  - name: JPL Horizons
+    license: public domain (NASA/JPL)
+  - name: US Naval Observatory astronomical applications
+    license: public domain
+generated_by:
+  script: null
+  script_status: manual
+  note: Queried and transcribed by hand.
+limitations: One point stands for places several miles apart. It says where bodies stood, not what any light was, and
+  covers 25 January only.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
