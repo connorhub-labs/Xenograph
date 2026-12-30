@@ -17,7 +17,7 @@ At mid-morning break on Friday 16 September 1994, at about 10:15, pupils of Arie
 | Reports | 6 | 0 Project Blue Book, 6 from other documents |
 | Documents | 53 | 28 verified, 14 located, 5 secondary_only, 4 known_unlocated, 2 verified_ocr |
 | People | 24 | 18 named (public role or publicly tied to the case), 3 groups, 3 pseudonymous individuals |
-| Analyses | 20 | 14 different authors |
+| Analyses | 18 | 13 different authors |
 | Links | 0 |  |
 | Context facts | 4 | astronomy 2, launches 1, weather 1 |
 | Conflicts | 20 | 18 open, 2 resolved_by_primary |
@@ -84,8 +84,6 @@ No Newspapers.com pages were supplied for this event. Local evidence copies are 
 | `ana-herald-1994-10-08-russian-rocket` | The Herald (RAF, RGO), 8 Oct 1994 | Most likely the spent rocket of Cosmos 2290 | revises its 15 Sept reading; partly agrees with Nisbet |
 | `ana-hind-1995-14-september-nose-cone` | Hind, 1994-96 | Mostly the nose-cone, but some reports conflict with it | disagrees with the meteor reading; partly agrees with the rocket |
 | `ana-reid-2023-cosmos-2290-rocket-body` | Reid, 2023 | Rocket body 23219, identified at the time | agrees with the Herald of 8 Oct; disagrees with Hind and the meteor reading |
-| `ana-xenograph-2026-ariel-context-review` | Xenograph, 2026 | The rocket-body track fits the fireball reports; nothing about the school | partly agrees with the Herald of 8 Oct and with Hind |
-| `ana-xenograph-2026-ariel-account-sequence` | Xenograph, 2026 | Details were added in retelling, but the figure is in the earliest accounts | partly agrees with Wiser and Nickerson |
 
 Every analysis lists what complicates it, as its author gives it. None is ranked.
 
@@ -113,7 +111,7 @@ Scripts: `context/sky_ariel1994.py`, `context/wx_ariel1994.py`, `context/reentry
 | `cf-ariel94-teachers` | in a meeting, did not come out vs alerted during it and refused (Clark 2000) | open |
 | `cf-ariel94-how-hind-learned` | Leach phoned her vs she heard it on ZBC radio vs she was invited by the school | open |
 | `cf-ariel94-mack-dates` | November vs 2-3 December vs from 30 November | open |
-| `cf-ariel94-temperature` | about 38 C vs 33 C vs Harare airport maximum 28.2 C | open |
+| `cf-ariel94-temperature` | about 38 C vs 33 C | open |
 | `cf-ariel94-leach-role` | BBC correspondent vs war reporter and cameraman | open |
 | `cf-ariel94-afrinews-date` | UFO Afrinews 11: February 1995 vs December 1995 vs "1994" | open |
 | `cf-ariel94-hesemann-citation` | Magazin 2000 no. 118 (1997) vs no. 119 (1997) vs no. 117 (2000) | open |
@@ -147,7 +145,7 @@ The full timeline, with sources and their strength, is in the event record. In b
 
 ## 10. Claims ledger and drift
 
-See `claims_ledger` and `narrative_drift` in the event record and the narrative's comparison table. The largest drifts: no account filmed in September 1994 mentions a message, yet by 2014 the press summary is of telepathic contact "through eye contact" and a warning about the planet; the figure moves from a thin man a little taller than an eleven-year-old to a one-metre being; the distance runs from about 100 m to 200 m and, for one pupil, a metre; multicoloured lights, dead birds and a black mark arrive in 1996-97; teachers who were in a meeting become teachers who refused to come out; pupils who were questioned three and four days later, after a class discussion of UFOs, become children with "little or no exposure" to the subject who were interviewed "the day after".
+See `claims_ledger` and `narrative_drift` in the event record and the table in the narrative.
 
 ## 11. What this example adds to the design
 
