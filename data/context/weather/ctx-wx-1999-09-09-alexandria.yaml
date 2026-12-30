@@ -1,0 +1,40 @@
+id: ctx-wx-1999-09-09-alexandria
+record_type: context
+layer: weather
+about:
+- evt-alexandria-virginia-1999-09-09
+site:
+  name: Alexandria, Virginia
+  lat: 38.8048
+  lon: -77.0469
+  uncertainty_mi: 20
+  note: Hand-set point.
+time_window:
+  start: 1999-09-09T19:50-04:00
+  end: 1999-09-09T19:50-04:00
+  timezone: EDT (UTC-4); 23:50Z
+fact: 'Airport weather reports around 7:50 p.m. EDT (23:50Z) on 9 September 1999. Dulles (KIAD, 23:51Z): wind from 230 degrees
+  at 12 knots; visibility 1.5 statute miles; thunderstorm with rain and mist; scattered cloud at 500 feet, broken at 1,200,
+  overcast with cumulonimbus at 2,200; thunderstorm overhead to north-east, moving north-east; continuous lightning. Dulles
+  (23:02Z): wind 270 degrees at 13 knots, gusting to 21; visibility 1 mile; heavy thunderstorm and rain; scattered or few
+  cloud at 200 feet, broken at 800, overcast with cumulonimbus at 1,600. Reagan National (KDCA, 23:51Z): wind 170 degrees
+  at 9 knots; visibility 8 miles; thunderstorm; scattered cumulonimbus at 3,000 feet, broken at 4,800, overcast at 10,000;
+  frequent lightning in the vicinity, west to north-east. Davison Army Airfield (KDAA, 23:47Z): wind 190 degrees at 3 knots;
+  visibility 7 miles; scattered cumulonimbus at 4,000 feet, broken at 8,000 and 25,000; frequent lightning; cumulonimbus north-west
+  to north-east.'
+method: Values decoded by hand from the archived METAR lines.
+inputs:
+- doc-iem-metar-1999-09-09-washington-area
+data_source:
+- name: Iowa Environmental Mesonet ASOS archive
+  url: https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=IAD&data=all&year1=1999&month1=9&day1=9&year2=1999&month2=9&day2=11&tz=UTC&format=onlycomma
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+  note: Values copied from the retrieved data.
+limitations: Station readings, not observations at the observer's position; the stations are at various distances from it.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

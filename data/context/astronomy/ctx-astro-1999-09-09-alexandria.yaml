@@ -1,0 +1,42 @@
+id: ctx-astro-1999-09-09-alexandria
+record_type: context
+layer: astronomy
+about:
+- evt-alexandria-virginia-1999-09-09
+site:
+  name: Alexandria, Virginia
+  lat: 38.8048
+  lon: -77.0469
+  uncertainty_mi: 20
+  note: Hand-set point.
+time_window:
+  start: 1999-09-09T19:50-04:00
+  end: 1999-09-09T19:50-04:00
+  timezone: EDT (UTC-4); 23:50Z
+fact: 'Computed for Alexandria on 9 September 1999 (EDT): sunset 19:27; end of civil twilight 19:53; new Moon at 18:02, 0
+  percent lit; Moon set 19:37. At 19:50 the Sun was about 5.3 degrees below the horizon and Mars about 23 degrees up at azimuth
+  207.'
+values:
+  sunset_edt: '19:27'
+  civil_twilight_end_edt: '19:53'
+  moon_set_edt: '19:37'
+  moon_illumination_pct: 0
+  sun_alt_deg: -5.3
+  mars_alt_deg: 23.4
+  mars_az_deg: 206.9
+method: Values from the US Naval Observatory web services.
+inputs:
+- doc-usno-1999-09-09-alexandria-sky
+data_source:
+- name: US Naval Observatory astronomical data services
+  url: https://aa.usno.navy.mil/api/rstt/oneday?date=1999-09-09&coords=38.8048,-77.0469&tz=-4
+  retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+  note: Values copied from the retrieved data.
+limitations: Positions only; cloud is not taken into account.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
