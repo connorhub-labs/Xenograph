@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 141 | 107 | 76 | 272 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 184 | 167 | 90 | 360 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -222,6 +222,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *The Kaikoura UFO controversy* (`doc-wood-1979-kaikoura-ufo-controversy`) | Rocky Wood (ed.) | 1979 | Pointer only | [Kaikoura lights, New Zealand](events/kaikoura-1978.md) |  |
 | *The UFO Handbook: A Guide to Investigating, Evaluating and Reporting UFO Sightings* (`doc-hendry-1979-ufo-handbook`) | Allan Hendry | 1979 | Pointer only | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md); [Delphos, Kansas: a glowing object near a sheep pen and a ground ring, 2 November 1971](events/delphos-kansas-1971.md) |  |
 | *UFO Sightings, Landings and Abductions* (`doc-bondarchuk-1979-ufo-sightings`) | Yurko Bondarchuk | 1979 | Not located | [Parliament Hill, Ottawa, 4 March 1969 (object watched by RCMP officers for 1 hour 49 minutes)](events/parliament-hill-ottawa-1969-03-04.md); [Falconbridge and Sudbury, Ontario, 11 to 15 November 1975: lights seen by police and nurses, and a radar-visual report at CFS Falconbridge](events/sudbury-falconbridge-1975-11.md) |  |
+| *UFO: Sightings, Landings and Abductions (passage on the Victoria photographs of 1968)* (`doc-bondarchuk-1979-victoria-1968`) | Yurko Bondarchuk | 1979 | Pointer only | Victoria, British Columbia, 29 September 1968: two neighbours photograph a glowing object that lets down smaller lights (`evt-victoria-british-columbia-1968-09-29`) |  |
 | *Visitants* (`doc-stow-1979-visitants`) | Randolph Stow | 1979 | Pages or parts checked | [Boianai (Rev. William Gill), Papua, 26-28 June 1959](events/boianai-1959.md) |  |
 | *Yurko Bondarchuk, UFO Sightings, Landings, and Abductions (Methuen, 1979), pp. 92-94* (`doc-bondarchuk-1979-ufo-sightings-landings-abductions`) | Yurko Bondarchuk | 1979 | Not located | [Amber light that stopped and reversed over RCAF Station North Bay, Ontario, 12 April 1952](events/north-bay-ontario-1952.md) |  |
 | *Alien Honeycomb* (`doc-pinkney-ryzman-1980-alien-honeycomb`) | John Pinkney and Leonard Ryzman | 1980 | Not located | [Westall, Victoria, Australia, 6 April 1966](events/westall-1966.md) |  |
