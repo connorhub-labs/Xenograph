@@ -12,11 +12,11 @@ A U.S. Air Force crew's one-page range fouler form records a round, cold object 
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
 | Documents | 2 | 2 verified |
 | People | 0 | 0 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
-| Analyses | 2 | 2 different authors |
+| Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 2 | 2 open |
-| Open questions | 3 |  |
+| Conflicts | 1 | 1 open |
+| Open questions | 2 |  |
 | Timeline entries | 3 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
@@ -36,7 +36,6 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 | Analysis | Author | Reading |
 |---|---|---|
 | `ana-uapanalysis-2026-gulf-of-aden-2020-09-04` | UAP Analysis | unresolved; a single sensor channel lowers confidence in an anomalous reading |
-| `ana-xenograph-2026-gulf-of-aden-2020-09-04-file-check` | Xenograph | the altitude figure and the range leave the object's height and speed open |
 
 ## Leads not yet followed
 

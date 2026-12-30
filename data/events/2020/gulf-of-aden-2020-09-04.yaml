@@ -24,7 +24,6 @@ members:
     - doc-uapanalysis-2026-gulf-of-aden-2020-09-04
   analyses:
     - ana-uapanalysis-2026-gulf-of-aden-2020-09-04
-    - ana-xenograph-2026-gulf-of-aden-2020-09-04-file-check
 timeline:
   - when: 4 September 2020, 21:09Z
     start: '2020-09-04T21:09:00Z'
@@ -47,19 +46,6 @@ timeline:
       - ref: doc-pursue-dow-uap-d057
         strength: verified_primary
 conflicts:
-  - id: cf-aden0904-altitude
-    record: rpt-2020-09-04-gulf-of-aden-range-fouler
-    field: details
-    description: Whose height 23,819 is.
-    status: open
-    candidates:
-      - value: The contact's altitude (the box labelled Contact Altitude)
-        refs:
-          - doc-pursue-dow-uap-d057
-      - value: The reporting plane's height (the narrative)
-        refs:
-          - doc-pursue-dow-uap-d057
-    next_step: The sensor recording or the mission log would show it.
   - id: cf-aden0904-doctype
     record: doc-pursue-dow-uap-d057
     field: kind
@@ -72,23 +58,18 @@ conflicts:
       - value: Mission report (the PDF's file name)
         refs:
           - doc-pursue-dow-uap-d057
-    next_step: The page itself is a range fouler form; the file name appears to be a publishing slip.
 open_questions:
   - id: oq-aden0904-video
     question: Is there a sensor recording of this contact, and was it released under another title?
     records:
       - rpt-2020-09-04-gulf-of-aden-range-fouler
-  - id: oq-aden0904-range
-    question: Was the 6.17 NM range measured to the object or to the sea behind it?
-    records:
-      - ana-xenograph-2026-gulf-of-aden-2020-09-04-file-check
   - id: oq-aden0904-aaro
     question: Has AARO assessed this form? No case-specific assessment was found.
     records:
       - rpt-2020-09-04-gulf-of-aden-range-fouler
 claims_ledger:
   - claim: A round, cold object moved at 277 mph on 168 degrees.
-    status_as_written: The reporter's own words; one sensor, unmeasured range
+    status_as_written: The reporter's own words
     refs:
       - doc-pursue-dow-uap-d057
   - claim: It made abrupt changes of direction.
