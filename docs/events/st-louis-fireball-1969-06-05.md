@@ -10,14 +10,14 @@ Reports say what was reported. The Smithsonian meteor identification, Klass's fi
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 18 | 5 known_unlocated, 4 verified_ocr, 4 secondary_only, 3 located, 2 verified |
+| Documents | 19 | 5 verified_ocr, 5 known_unlocated, 4 secondary_only, 3 located, 2 verified |
 | People | 3 | 3 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 5 | 5 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 6 | 6 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 6 |  |
-| Timeline entries | 9 |  |
+| Timeline entries | 10 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

@@ -11,14 +11,14 @@ Full account: [narrative](nowra-1954-narrative.md).
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 17 | 11 verified, 4 secondary_only, 2 located |
+| Documents | 18 | 11 verified, 4 secondary_only, 2 located, 1 verified_ocr |
 | People | 7 | 6 named (public role or publicly tied to the case), 1 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 9 | 6 open, 3 resolved_by_primary |
 | Open questions | 5 |  |
-| Timeline entries | 12 |  |
+| Timeline entries | 13 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

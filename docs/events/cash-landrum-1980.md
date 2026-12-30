@@ -8,14 +8,14 @@ Reports say what the witnesses reported. The radiation survey, the Army inquiry,
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 49 | 38 verified, 5 located, 3 known_unlocated, 3 verified_ocr |
+| Documents | 53 | 38 verified, 7 verified_ocr, 5 located, 3 known_unlocated |
 | People | 50 | 42 named (public role or publicly tied to the case), 3 groups, 5 pseudonymous individuals |
 | Analyses | 14 | 14 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 19 | 17 open, 2 resolved_by_primary |
+| Conflicts | 20 | 18 open, 2 resolved_by_primary |
 | Open questions | 11 |  |
-| Timeline entries | 50 |  |
+| Timeline entries | 54 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

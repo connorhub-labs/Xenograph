@@ -62,6 +62,7 @@ members:
     - doc-fsr-1980-03-world-roundup-scotland-west-lothian-sunday-express
     - doc-fsr-1980-09-editorial-on-livingston-letters
     - doc-fsr-1980-11-keatman-collins-letter-livingston-copyright
+    - doc-apro-1980-07-unsigned-scottish-landing-case
     - doc-sundayexpress-1979-11-11-forester-attacked-by-visitors-from-space
     - doc-livingston-1979-west-lothian-council-dechmont-law-sheet
     - doc-livingston-1979-nicap-case-page
@@ -179,6 +180,17 @@ timeline:
     sources:
       - ref: doc-fsr-1980-04-keatman-collins-physical-assault-at-livingston-1
         strength: verified_ocr_or_transcription
+  - when: July 1980 (APRO Bulletin)
+    start: 1980-07
+    what: 'The APRO Bulletin (Jul 1980, pp. 1-3) prints an unsigned retelling from clippings and from the March 1980 Journal of Transient
+      Aerial Phenomena: the forester leaves home at 1000 GMT, comes on the object at about 10:15 and gets home at 11:30 a.m. The Bulletin
+      repeats the journal''s account of two ladder-like tracks about 2.5 m long, 40 holes at about 30 degrees to the horizontal, and
+      trouser tears 65 cm and 76 cm up the legs, with the clothes taken by police for forensic examination.'
+    records:
+      - rpt-1979-11-09-livingston-dechmont-taylor
+    sources:
+      - ref: doc-apro-1980-07-unsigned-scottish-landing-case
+        strength: verified_ocr_or_transcription
   - when: September 1980
     start: 1980-09
     what: Part III and the editor's comment on letters appear.
@@ -236,6 +248,20 @@ conflicts:
         refs:
           - doc-fsr-1980-04-keatman-collins-physical-assault-at-livingston-1
     next_step: 'police log, if one exists.'
+  - id: cf-livingston-1979-times
+    record: rpt-1979-11-09-livingston-dechmont-taylor
+    field: observed.start
+    description: When the forester left home, met the object and reached home.
+    status: open
+    candidates:
+      - value: leaves for the woods about 09:45, encounter about 10:00 (Part I)
+        refs:
+          - doc-fsr-1980-04-keatman-collins-physical-assault-at-livingston-1
+      - value: leaves home at 1000 GMT, comes on the object at about 10:15, reaches home at 11:30 a.m. (APRO Bulletin, Jul 1980,
+          pp. 1-2, retelling the journal and clippings)
+        refs:
+          - doc-apro-1980-07-unsigned-scottish-landing-case
+    next_step: 'the March 1980 journal article cited by the Bulletin.'
   - id: cf-livingston-1979-marks
     record: rpt-1979-11-09-livingston-dechmont-taylor
     field: details
@@ -256,6 +282,10 @@ conflicts:
       - value: two ladder-like indentations and forty small holes (council sheet)
         refs:
           - doc-livingston-1979-west-lothian-council-dechmont-law-sheet
+      - value: two ladder-type tracks about 2.5 m long and as far apart, rungs 2 or 3 cm wide and deep and about 30 cm long, and 40 tapered
+          holes of at most about 10 cm width, at about 30 degrees (journal excerpts, APRO Bulletin, Jul 1980, p. 3)
+        refs:
+          - doc-apro-1980-07-unsigned-scottish-landing-case
     next_step: 'the police photographs, if found.'
     related_analyses:
       - ana-livingston-1979-campbell-pipes-and-venus
@@ -287,6 +317,10 @@ conflicts:
       - value: large metallic sphere about 20 ft across (council sheet)
         refs:
           - doc-livingston-1979-west-lothian-council-dechmont-law-sheet
+      - value: dark grey, sandpaper-like surface, about 20 ft (6 m) across, with a rim-like appendage (APRO Bulletin, Jul 1980, p. 1,
+          after the journal)
+        refs:
+          - doc-apro-1980-07-unsigned-scottish-landing-case
     next_step: 'the witness''s own drawings, if published.'
   - id: cf-livingston-1979-aftermath
     record: rpt-1979-11-09-livingston-dechmont-taylor

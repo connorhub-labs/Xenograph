@@ -28,6 +28,7 @@ members:
     - doc-nicap-690605stlouis-case-page
     - doc-nicap-690605stlouis-file-index
     - doc-nicap-690605stlouis-narcap
+    - doc-apro-1969-07-unsigned-object-seen-over-several-states
     - doc-pbs-klass-st-louis-fireball-chapter
     - doc-ufoscans-1969-06-illinois-iowa-missouri-area-file
     - doc-ufoskies-2022-02-22-june-5-1969-sky-was-falling
@@ -123,6 +124,16 @@ timeline:
     sources:
       - ref: doc-stlouis-post-dispatch-1969-06-06-fireball
         strength: located
+  - when: Jul-Aug 1969 issue of the APRO Bulletin
+    start: 1969-07
+    what: 'The APRO Bulletin (Jul-Aug 1969, p. 6) prints Object Seen Over Several States, on many witnesses on 5 June from
+      Illinois to Colorado to an elongated green object with a long fragmented tail. It reports an interview with an Air Force major, who with an observer in a T-33 trainer at 33,000 ft saw it at 5:52 p.m.
+      CDT, flat across the sky for 35 to 45 seconds, and put the green body at about 30 ft and the tail at about 200 ft.'
+    records:
+      - rpt-1969-06-05-iowa-illinois-fireball-peoria
+    sources:
+      - ref: doc-apro-1969-07-unsigned-object-seen-over-several-states
+        strength: verified_ocr_or_transcription
   - when: February 1972
     start: 1972-02
     what: NICAP's UFO Investigator prints the controller's account.
@@ -178,6 +189,18 @@ conflicts:
         refs:
           - doc-ufoscans-1969-06-illinois-iowa-missouri-area-file
     next_step: Find the controller's FAA report and the press of 5 to 6 June 1969.
+  - id: cf-sl69-fireball-time
+    record: rpt-1969-06-05-iowa-illinois-fireball-peoria
+    field: observed.start
+    description: The time of the fireball.
+    status: open
+    candidates:
+      - value: 22:50 Z, about 5:50 p.m. CDT (scan-site text of the Blue Book file)
+        refs:
+          - doc-ufoscans-1969-06-illinois-iowa-missouri-area-file
+      - value: 5:52 p.m. CDT, from the Air Force major in a T-33 (APRO Bulletin, Jul-Aug 1969, p. 6)
+        refs:
+          - doc-apro-1969-07-unsigned-object-seen-over-several-states
   - id: cf-sl69-route
     record: rpt-1969-06-05-aa112-beardsley-st-louis
     field: location

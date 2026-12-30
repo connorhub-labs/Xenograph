@@ -12,14 +12,14 @@ On 4 November 1957 the Air Force's 1006th Air Intelligence Service Squadron (100
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 6 | 3 Project Blue Book, 3 from other documents |
-| Documents | 34 | 10 verified, 9 known_unlocated, 6 verified_ocr, 6 secondary_only, 3 located |
+| Documents | 34 | 10 verified, 8 known_unlocated, 7 verified_ocr, 6 secondary_only, 3 located |
 | People | 16 | 11 named (public role or publicly tied to the case), 1 groups, 4 pseudonymous individuals |
 | Analyses | 9 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 16 | 16 open |
 | Open questions | 14 |  |
-| Timeline entries | 21 |  |
+| Timeline entries | 22 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
