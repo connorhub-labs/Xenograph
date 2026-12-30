@@ -1,0 +1,37 @@
+id: ctx-astro-1994-03-08-holland
+record_type: context
+layer: astronomy
+about:
+  - rpt-1994-03-08-holland-first-callers
+  - rpt-1994-03-08-holland-police-officer
+  - rpt-1994-03-08-muskegon-nws-radar
+site:
+  name: Holland, Michigan
+  lat: 42.79
+  lon: -86.11
+time_window:
+  start: 1994-03-08T19:00-05:00
+  end: 1994-03-08T23:00-05:00
+  timezone: EST (UTC-5)
+fact: At Holland on 8 March 1994 Venus stood about 7 degrees up at 19:00 EST and 4 degrees below the horizon at 20:00,
+  setting about 19:40. Jupiter was 26 degrees below the horizon at 21:00 and 4 below at 23:00, rising about 23:20 in
+  the east-southeast. The Moon was below the horizon all evening.
+values:
+  venus_alt_deg_1900: 7.1
+  venus_alt_deg_2000: -3.9
+  jupiter_alt_deg_2100: -26
+  jupiter_alt_deg_2300: -4
+method: Altitudes taken from an ephemeris for the site.
+inputs:
+  - JPL Horizons tables for Venus, Jupiter and the Moon
+data_source:
+  - name: JPL Horizons
+    url: https://ssd.jpl.nasa.gov/api/horizons.api
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: manual
+limitations: Stars and artificial satellites are not covered.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
