@@ -31,11 +31,11 @@ claims and collections that hold or cite it.
 <!-- xenograph:media -->
 | Section | Whole work in full | One part in full | Pages or parts checked | Pointer only | Known second-hand | Not located | Total |
 |---|---|---|---|---|---|---|---|
-| [Books](#books) | 3 | 5 | 141 | 106 | 76 | 272 | 603 |
+| [Books](#books) | 3 | 5 | 142 | 106 | 76 | 272 | 604 |
 | [Films and documentaries](#films-and-documentaries) | 0 | 0 | 1 | 14 | 2 | 8 | 25 |
 | [TV and radio](#tv-and-radio) | 1 | 0 | 9 | 24 | 5 | 75 | 114 |
 | [Online video and podcasts](#online-video-and-podcasts) | 0 | 4 | 33 | 22 | 7 | 5 | 71 |
-| **All** | 4 | 9 | 184 | 166 | 90 | 360 | **813** |
+| **All** | 4 | 9 | 185 | 166 | 90 | 360 | **814** |
 
 Not listed: 198 footage and recording documents (medium `recording`: sensor video, amateur film, official recordings of hearings). They are evidence, listed on their events.
 
@@ -506,6 +506,7 @@ Not listed: 198 footage and recording documents (medium `recording`: sensor vide
 | *UFOs: A Scientist Explains What We Know (And Don't Know) (Damon passage)* (`doc-powell-2024-ufos-scientist-damon`)<br>Section of UFOs: A Scientist Explains What We Know (And Don't Know) (Powell, 2024) | Robert Powell | 2024 | Pages or parts checked | [Damon, Texas, 3 September 1965 (two deputies)](events/damon-1965.md) |  |
 | *UFOs: A Scientist Explains What We Know (And Don't Know) (RB-47 passage)* (`doc-powell-2024-ufos-scientist-explains-rb47`)<br>Section of UFOs: A Scientist Explains What We Know (And Don't Know) (Powell, 2024) | Robert Powell | 2024 | Pages or parts checked | [RB-47 radar/ELINT case, Mississippi, Louisiana, Texas and Oklahoma, 17 July 1957](events/rb47-1957.md) |  |
 | *Wilhelm Reich versus the Flying Saucers: An American Tragedy* (`doc-reich-2024-reich-versus-flying-saucers`) | James Reich | 2024 | Pointer only | [Rangeley, Maine: two lights moving into a valley, seen from a research station, 28 January 1954](events/rangeley-maine-1954-01-28.md) |  |
+| *Argentina X* (`doc-agostinelli-2025-argentina-x`) | Alejandro Agostinelli | 2025 | Pages or parts checked | Bahia Blanca (Villa Bordeu, Route 3), Argentina, 28 October 1973 (`evt-bahia-blanca-1973-10-28`) |  |
 | *"UFOE, p. 160" as cited by NICAP for the 18 July 1952 radio engineer entry (pointer only)* (`doc-nicap-ufoe-p160-pointer-washington-orange-discs`) | NICAP (as cited; work not identified in the entry) | n.d. | Not located | [Washington, D.C., suburbs, about 2 a.m. on 18 July 1952 (orange discs in single file)](events/washington-suburbs-dc-1952-07-18-orange-discs.md) |  |
 | *A History of Canada's UFO Investigation, 1950-1995 (Trent University dissertation)* (`doc-clanlake-undated-trent-history-canada-ufo-investigation`) | Trent University (dissertation) | n.d. | Pointer only | [Clan Lake, Northwest Territories, 22 June 1960](events/clan-lake-northwest-territories-1960-06-22.md) |  |
 | *Advanced Aerial Devices Reported During the Korean War, chapter 3, "American Pilots Report UFOs over Korea" (NICAP web copy)* (`doc-haines-1990-advanced-aerial-devices-ch3`)<br>Chapter of Advanced Aerial Devices Reported During the Korean War | Richard F. Haines | n.d. | Pages or parts checked | [West-central Korea, 20 June 1952 (four of five Marine fighter pilots watch an oval object orbit their target area)](events/korea-1952-06-20.md) |  |
