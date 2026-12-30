@@ -7,7 +7,7 @@ Between January 1972 and March 1974 people within about 12 km of Trans-en-Proven
 - a **grouped event** whose members are linked only by place and period, with the grouping itself recorded as an attributed analysis (`ana-lagarde-1981-draguignan-cluster`) rather than as a fact;
 - a 1973 primary account and its **1981 abridgement**, compared line by line in the drift table;
 - **two press versions of one dawn sighting** that disagree on the witnesses, the shape and the motion (`cf-drag74-dawn-*`);
-- **computed sky context** set beside the accounts, with the compiler's reading as a separate analysis that lists what complicates it.
+- **computed sky context** (Sun, Moon and planets at four reported times), kept as background data.
 
 > **Records are authoritative.** This is the readable companion to the records in `data/` (event snapshot: `data/events/1972/draguignan-area-sightings-1972-1974.yaml`, `evt-draguignan-area-sightings-1972-1974`). Where the two disagree, the records win. Times are Central European Time (UTC+1); France had no summer time from 1946 to 1975. The event was a stub referenced by LDLN 207 (`doc-ldln-1981-207-trans-en-provence`); it keeps its ID and that reference.
 
@@ -27,7 +27,7 @@ Between January 1972 and March 1974 people within about 12 km of Trans-en-Proven
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
 
-**Source mix.** Official: none found (GEPAN, the French space agency's UFO office, was created only in 1977; no gendarmerie file surfaced). Press: four Var-Matin articles, read in Patrick Gross's transcriptions, and one Nice-Matin item known only through LDLN. UFO research and proponents: LDLN nos. 125, 132, 136 and 207, FSR via NOUFORS. Ordinary readings: Var-Matin's own questions about planes and balloons, Patrick Gross's jet-trail note (2007) and the compiler's sky comparison. No skeptic author or academic study discusses these sightings, as far as this search found. The skeptic side is the thinnest: Rossoni, Maillot and Déguillaume (2007) wrote about the 1981 case, not these.
+**Source mix.** Official: none found (GEPAN, the French space agency's UFO office, was created only in 1977; no gendarmerie file surfaced). Press: four Var-Matin articles, read in Patrick Gross's transcriptions, and one Nice-Matin item known only through LDLN. UFO research and proponents: LDLN nos. 125, 132, 136 and 207, FSR via NOUFORS. Ordinary readings: Var-Matin's own questions about planes and balloons and Patrick Gross's jet-trail note (2007). No skeptic author or academic study discusses these sightings, as far as this search found. The skeptic side is the thinnest: Rossoni, Maillot and Déguillaume (2007) wrote about the 1981 case, not these.
 
 ## 1. Scope
 
@@ -74,7 +74,6 @@ Local evidence copies are kept (not published). The records hold pointers only.
 | `ana-varmatin-1974-03-03-balloon-question` | Var-Matin, 1974 | A balloon lit by the rising sun? The witness answered that it was 6 a.m. | |
 | `ana-lagarde-1981-draguignan-cluster` | F. Lagarde, 1981 | A concentration since 1945 within 12 km; the environment (epicentre, power lines) may be involved | agrees with LDLN 1973 |
 | `ana-gross-2007-draguignan-1974-jet-trails` | Patrick Gross, 2007 | The 10 Feb account fits jet trails in the setting sun | disagrees with 12 Feb; partly agrees with 17 Feb |
-| `ana-xenograph-2026-draguignan-sky-comparison` | Xenograph compiler, 2026 | Venus fits the timing at Figanières and on 2 March 1974; sunset fits Gross's reading; each with what complicates it | partly agrees with Gross and with Var-Matin 3 Mar |
 
 Every analysis lists what complicates it. None is ranked.
 
@@ -82,7 +81,7 @@ Every analysis lists what complicates it. None is ranked.
 
 There are four computed astronomy records (`context/sky_draguignan1972_1974.py`, Skyfield with JPL DE421; observer points set by hand):
 
-- `ctx-astro-1972-01-25-draguignan`: a 76%-lit Moon about 72 degrees up in the south, the direction the witness looked; he reported an overcast sky.
+- `ctx-astro-1972-01-25-draguignan`: a 76%-lit Moon about 72 degrees up in the south at 20:50. The witness reported an overcast sky.
 - `ctx-astro-1973-11-26-figanieres`: Venus 13 degrees up in the south-west and Jupiter 25 degrees up to the south-south-west at 18:15.
 - `ctx-astro-1974-02-10-draguignan-sunset`: sunset at 17:57; at 18:00 the Sun was just below the west-south-west horizon.
 - `ctx-astro-1974-03-02-draguignan-dawn`: Venus rising east-south-east, 10 degrees up at 06:00 and 28 degrees up at 08:30; sunrise at 07:09.
@@ -109,7 +108,7 @@ The full timeline, with sources and their strength, is in the event record. In b
 - 1972: 25 January, 20:50 descent and 21:50 departure; the repeat departure about three weeks later.
 - 1973: May, LDLN 125. 19 October, Le Malmont (`evt-draguignan-malmont-1973`). November, Figanières on three evenings and on 26 November. 29 November, Var-Matin and the Radio Monte-Carlo item. 19 December, Valbourgès.
 - 1974: Le Peïcal (year only). 10 February, Draguignan, with Var-Matin on 12 and 17 February. February, LDLN 132. Late February, the Nartuby valley. 2 March, the Draguignan dawn object, with Var-Matin and Nice-Matin on 3 March. June-July, LDLN 136.
-- Later: August-September 1981, LDLN 207 with Lagarde's comments. 2007, Gross's note. 2026, the sky computation.
+- Later: August-September 1981, LDLN 207 with Lagarde's comments. 2007, Gross's note.
 
 ## 10. Claims ledger and drift
 
@@ -124,4 +123,3 @@ See `claims_ledger` and `narrative_drift` in the event record, and the narrative
 
 - A **grouped stub promoted to a short write-up**, with the grouping argument kept as an analysis (Lagarde) and the neighbouring cases split off as their own events (`evt-draguignan-malmont-1973`, `evt-les-nourradons-1971`).
 - An **earliest-found print seven to eight years after the sighting** (three reports first printed in 1981), stated in each report's `source_ref` note and in `oq-drag-ldln-files`, with the LDLN issues searched in between listed.
-- A **compiler analysis built on computed context** that names its own complications for each report it touches.
