@@ -213,6 +213,7 @@ members:
     - doc-foxnews-2007-11-pilots-urge-government
     - doc-networkworld-2007-11-13-mcnamara-10-reasons
     - doc-villagevoice-2007-11-12-symington-ufo
+    - doc-mufon-2007-12-unsigned-choy-chulucanas-incident-press-conference
   people:
     - person:fife-symington
     - person:wilfried-de-brouwer
@@ -295,6 +296,18 @@ timeline:
     sources:
       - ref: doc-networkworld-2007-11-13-mcnamara-10-reasons
         strength: verified_primary
+  - when: December 2007 (MUFON UFO Journal)
+    start: 2007-12
+    what: 'The MUFON UFO Journal reports the conference (by Sally Petersen) as a gathering of officials, scientists and
+      researchers from nine countries, lists the nine, quotes Symington''s account and prints, in the first person, one
+      speaker''s statement: Choy says eight red-orange spheres of light were video-recorded over Chulucanas on 13 October
+      2001, that a tear-shaped luminous object about 25 meters across was recorded on 25 October, and that the Peruvian Air
+      Force office OIFAA ordered him to investigate in February 2002.'
+    records: []
+    sources:
+      - ref: doc-mufon-2007-12-unsigned-choy-chulucanas-incident-press-conference
+        text: 'MUFON UFO Journal no. 476, printed pp. 3 and 22'
+        strength: verified_ocr_or_transcription
   - when: '2008'
     start: '2008'
     what: A Mercury Rapids article by Steve Johnson reproduces the statements and notes little reaction.
@@ -319,6 +332,30 @@ conflicts:
       - value: two dozen
         refs:
           - doc-reuters-2007-11-13-former-pilots-call-for-ufo-study
+  - id: cf-npc2007-country-count
+    record: evt-npc-pilots-press-conference-2007-11-12
+    field: how many countries were represented
+    description: The organizers' advance release names seven countries; the MUFON UFO Journal report names nine.
+    status: open
+    candidates:
+      - value: experts from seven countries (advance release, 1 November)
+        refs:
+          - doc-cfi-2007-11-01-news-advisory
+      - value: participants from nine countries, listed as Belgium, Canada, Chile, France, Iran, Peru, Russia, the United Kingdom and the United States (MUFON UFO Journal Dec 2007, p. 3)
+        refs:
+          - doc-mufon-2007-12-unsigned-choy-chulucanas-incident-press-conference
+  - id: cf-npc2007-symington-year
+    record: evt-npc-pilots-press-conference-2007-11-12
+    field: year of Symington's sighting
+    description: The Journal report gives a different year for the Phoenix sighting Symington described than his own commentary does.
+    status: open
+    candidates:
+      - value: '1997'
+        refs:
+          - doc-cnn-2007-11-09-symington-commentary
+      - value: '1977, during his second term as governor (MUFON UFO Journal Dec 2007, p. 3)'
+        refs:
+          - doc-mufon-2007-12-unsigned-choy-chulucanas-incident-press-conference
   - id: cf-npc2007-callahan-duration
     record: evt-npc-pilots-press-conference-2007-11-12
     field: how long the Alaska object was reported
