@@ -1,0 +1,45 @@
+id: ctx-wx-1968-10-24-minot
+record_type: context
+layer: weather
+about:
+  - rpt-1968-10-24-minot-november-7-maintenance-team
+  - rpt-1968-10-24-minot-security-police-n1-n7
+  - rpt-1968-10-24-minot-oscar-1-security
+  - rpt-1968-10-24-minot-b52-radar-radio
+  - rpt-1968-10-24-minot-b52-visual
+site:
+  name: Minot AFB area
+  lat: 48.42
+  lon: -101.36
+  uncertainty_mi: 25
+time_window:
+  start: 1968-10-24T03:00-05:00
+  end: 1968-10-24T05:15-05:00
+  timezone: CDT (UTC-5)
+fact: 'The base message gives: at 02:55, broken and overcast cloud (the overcast layer is printed as 2100), visibility
+  25 miles, 32 F, wind 160 at 3; at 03:55, overcast at 9,000 feet; at 04:55, overcast at 10,000 feet, 34 F, wind 200 at
+  5. Radar cloud tops were about 19,000 to 28,000 feet, with a moderate inversion about 2,000 to 5,000 feet above the
+  surface and no thunderstorms.'
+values:
+  visibility_mi: 25
+  temp_f_0255: 32
+  temp_f_0455: 34
+  ceiling_ft_0355: 9000
+  ceiling_ft_0455: 10000
+  inversion_base_ft_agl: 2000
+  inversion_top_ft_agl: 5000
+method: Values copied from the cited official document; not recomputed.
+inputs:
+  - doc-bb-1968-10-29-minot-basic-reporting-data
+data_source:
+  - name: Project Blue Book file 12548
+    ref: doc-bb-1968-10-29-minot-basic-reporting-data
+    license: U.S. government work
+generated_by:
+  script: none (copied from document)
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Read from a transcription; one cloud figure appears garbled.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

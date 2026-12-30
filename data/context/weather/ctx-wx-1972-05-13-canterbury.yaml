@@ -1,0 +1,44 @@
+id: ctx-wx-1972-05-13-canterbury
+record_type: context
+layer: weather
+about:
+  - rpt-1972-05-13-canterbury-boys
+  - rpt-1972-05-13-canterbury-parents
+  - rpt-1972-05-13-canterbury-neighbour-noise
+  - rpt-1972-05-13-canterbury-neighbour-lights
+  - rpt-1972-05-13-canterbury-red-light
+  - rpt-1972-05-13-boscawen-drive-in
+site:
+  name: Concord Municipal Airport, about 10 miles south of Canterbury
+time_window:
+  start: 1972-05-13T20:00-04:00
+  end: 1972-05-13T23:30-04:00
+  timezone: EDT (UTC-4)
+fact: 'Concord airport observations for 13 May 1972: at 8 p.m. EDT wind from 140 degrees at 2.6 m/s, visibility
+  32 km, unlimited ceiling, 21.7 C; at 11 p.m. wind from 170 degrees at 2.6 m/s, visibility 11 km, unlimited ceiling,
+  17.2 C. The day had no precipitation, average cloud about 3/10 and 90 percent of possible sunshine.'
+values:
+  wind_from_deg_2000: 140
+  wind_m_per_s_2000: 2.6
+  visibility_km_2000: 32
+  temp_c_2000: 21.7
+  wind_from_deg_2300: 170
+  wind_m_per_s_2300: 2.6
+  visibility_km_2300: 11
+  temp_c_2300: 17.2
+method: Read from the NOAA hourly (ISD) and daily (GHCN) station data.
+inputs:
+  - NOAA ISD station 99999914745
+  - NOAA GHCN daily USW00014745
+data_source:
+  - name: NOAA NCEI global-hourly (ISD)
+    url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-hourly&stations=99999914745&startDate=1972-05-13&endDate=1972-05-14&format=json
+    retrieved: '2026-12-30'
+generated_by:
+  script: null
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Surface readings at an airport some miles away; winds aloft are not given.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude, Sonnet 5.6)

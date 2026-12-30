@@ -1,0 +1,43 @@
+id: ctx-astro-1968-10-24-minot
+record_type: context
+layer: astronomy
+about:
+  - rpt-1968-10-24-minot-november-7-maintenance-team
+  - rpt-1968-10-24-minot-security-police-n1-n7
+  - rpt-1968-10-24-minot-oscar-1-security
+  - rpt-1968-10-24-minot-b52-radar-radio
+  - rpt-1968-10-24-minot-b52-visual
+site:
+  name: Minot AFB area
+  lat: 48.42
+  lon: -101.36
+  uncertainty_mi: 25
+time_window:
+  start: 1968-10-24T03:00-05:00
+  end: 1968-10-24T05:15-05:00
+  timezone: CDT (UTC-5)
+fact: The Blue Book final report tables Sirius at azimuth 138, elevation 28 at 03:00 and azimuth 152, elevation 24 at
+  04:00, and Vega at azimuth 331, elevation 4 at 03:00 and on the horizon at azimuth 341 at 04:00. The base message says
+  the Moon was not visible.
+values:
+  sirius_az_deg_0300: 138
+  sirius_alt_deg_0300: 28
+  sirius_az_deg_0400: 152
+  sirius_alt_deg_0400: 24
+  vega_az_deg_0300: 331
+  vega_alt_deg_0300: 4
+method: Values copied from the cited official document; not recomputed.
+inputs:
+  - doc-bb-1968-11-13-minot-final-case-report
+data_source:
+  - name: Project Blue Book file 12548
+    ref: doc-bb-1968-11-13-minot-final-case-report
+    license: U.S. government work
+generated_by:
+  script: none (copied from document)
+  script_status: not_in_repo
+  run_on: '2026-12-30'
+limitations: Figures as printed in the 1968 report; other published figures differ (see the event's conflicts).
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

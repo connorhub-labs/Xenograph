@@ -1,0 +1,72 @@
+id: ctx-astro-1991-06-08-paraguay
+record_type: context
+layer: astronomy
+about:
+  - evt-paraguay-asuncion-1991-06-08
+  - rpt-1991-06-08-paraguay-lap-airliner-filadelfia
+  - rpt-1991-06-08-paraguay-cessna-concepcion-asuncion
+  - rpt-1991-06-08-asuncion-airport-tower
+site:
+  name: Silvio Pettirossi airport, Asunción
+  lat: -25.24
+  lon: -57.52
+time_window:
+  start: 1991-06-08T17:00-04:00
+  end: 1991-06-08T19:30-04:00
+  timezone: UTC-4
+fact: Sunset was about 17:09 at Asunción and 17:25 at Filadelfia. At 18:30 from Asunción, Venus (magnitude -4.4)
+  stood at azimuth 309, elevation 22 degrees, with Jupiter (311, 29) and Mars (311, 27) close by in the north-west;
+  at 19:22 they were at about azimuth 301-303, elevations 12, 20 and 17. The Moon was below the horizon.
+rows:
+  - site: Asunción
+    time_local: '18:30'
+    venus_az_alt:
+      - 309.0
+      - 21.7
+    jupiter_az_alt:
+      - 311.3
+      - 29.0
+    mars_az_alt:
+      - 310.7
+      - 26.6
+    moon_alt: -62
+  - site: Asunción
+    time_local: '19:22'
+    venus_az_alt:
+      - 301.4
+      - 12.2
+    jupiter_az_alt:
+      - 302.5
+      - 19.6
+    mars_az_alt:
+      - 302.3
+      - 17.2
+    moon_alt: -73
+  - site: Filadelfia (-22.35, -60.03)
+    time_local: '18:30'
+    venus_az_alt:
+      - 309.7
+      - 25.3
+    jupiter_az_alt:
+      - 311.9
+      - 32.7
+    mars_az_alt:
+      - 311.3
+      - 30.2
+    moon_alt: -61
+method: Positions from the JPL Horizons service, refracted azimuth and elevation in degrees.
+inputs:
+  - Asunción airport -25.24, -57.52; Filadelfia -22.35, -60.03
+  - Local time UTC-4
+data_source:
+  - name: JPL Horizons (https://ssd.jpl.nasa.gov/api/horizons.api)
+    license: public domain (NASA/JPL)
+generated_by:
+  script: null
+  script_status: manual
+  note: Queried from the service and transcribed.
+  run_on: '2026-12-30'
+limitations: Says what was above the horizon, not what anyone saw. The sighting times are those the accounts give.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)

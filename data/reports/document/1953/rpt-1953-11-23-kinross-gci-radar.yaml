@@ -1,0 +1,145 @@
+id: rpt-1953-11-23-kinross-gci-radar
+record_type: report
+source: document
+source_ref:
+  document: doc-usaf-1953-kinross-statement-stuart
+  pages: 1-3
+  also:
+  - ref: doc-usaf-1953-form14-kinross-f89c
+    pages: 1-3
+    verification: verified
+  - ref: doc-usaf-1953-kinross-accident-file-cufon-transcription
+    verification: verified_ocr
+  - ref: doc-mufon-2006-10-watson-kinross-deadly-encounter
+    pages: 3-5
+    verification: verified_ocr
+  note: What ground radar showed, as given in the controller's statement and the accident report.
+category: aerial
+observed:
+  start:
+    as_written: 2317Z (scramble of Avenger Red)
+    verbatim: false
+    value: 1953-11-23T18:17-05:00
+    precision: minute
+    status: known
+    origin: source_text
+    ref: doc-usaf-1953-kinross-statement-stuart
+    verification: verified
+    note: First timed entry in the controller's statement; the unknown track was already on radar. Watson puts its
+      first detection shortly after 18:00 EST. EST is Z minus 5 hours.
+  end:
+    status: conflicting
+    origin: source_text
+    ref: doc-usaf-1953-kinross-statement-stuart
+    candidates:
+    - value: 1953-11-23T18:52-05:00
+      as_written: merge after the 2352Z position report
+      verbatim: false
+      precision: minute
+      origin: source_text
+      ref: doc-usaf-1953-kinross-statement-stuart
+      verification: verified
+      note: The merge follows that report; no time is given for it.
+    - value: 1953-11-23T18:55-05:00
+      as_written: radio and radar contact lost 1855 EST
+      verbatim: false
+      precision: minute
+      origin: source_text
+      ref: doc-usaf-1953-kinross-accident-file-cufon-transcription
+      verification: verified_ocr
+      note: RCAF search report; the transcribed Form 14 narrative puts the merge about 2355Z.
+    - value: 1953-11-23T18:39-05:00
+      as_written: contact lost at 2339 Zulu
+      verbatim: false
+      precision: minute
+      origin: source_text
+      ref: doc-usaf-1953-kinross-accident-file-cufon-transcription
+      verification: verified_ocr
+      note: Missing-plane message; earlier than the hand-over time in the controller's statement.
+location:
+  as_written: over northern Lake Superior
+  verbatim: false
+  status: conflicting
+  origin: source_text
+  ref: doc-usaf-1953-form14-kinross-f89c
+  candidates:
+  - value: 48 00 N 86 49 W
+    as_written: contact lost at 48 00 N 86 49 W
+    verbatim: false
+    origin: source_text
+    ref: doc-usaf-1953-kinross-accident-file-cufon-transcription
+    verification: verified_ocr
+  - value: about 150 miles northeast of Kinross at the start of the descent
+    as_written: approximately 150 miles northeast of Kinross AFB
+    verbatim: false
+    origin: source_text
+    ref: doc-usaf-1953-form14-kinross-f89c
+    verification: verified
+  - value: 160 miles northwest of the Soo Locks, 70 miles off Keweenaw Point
+    as_written: 70 miles off Keeweenaw Point, and about 160 miles north west of Soo Locks
+    origin: secondary
+    ref: doc-nicap-1964-the-ufo-evidence
+    verification: verified_ocr
+witnesses:
+  count:
+    value: 1
+    status: known
+    origin: source_text
+    ref: doc-usaf-1953-kinross-statement-stuart
+    note: The controller whose statement was read; other stations' operators are not counted.
+  kind:
+  - military
+  people:
+  - ref: person:douglas-a-stuart
+    role: witness
+    source: doc-usaf-1953-kinross-statement-stuart
+    verification: verified
+features:
+  motion:
+  - term: merging
+    origin: source_text
+    ref: doc-usaf-1953-form14-kinross-f89c
+    pages: '2'
+    verification: verified
+    detail: Radar returns of the F-89 and the unknown; the other return then continued on its path.
+sensors:
+- kind: radar
+  status: known
+  detail: Ground-controlled intercept radar; the F-89 carried IFF and also gave a skin return.
+  refs:
+  - ref: doc-usaf-1953-kinross-statement-stuart
+    pages: 1-3
+    verification: verified
+  - ref: doc-usaf-1953-form14-kinross-f89c
+    pages: '2'
+    verification: verified
+details:
+- text: The unknown, track A-27-T, was believed to be RCAF VC-912 but was classed Unknown because it was about 30
+    miles off its flight plan.
+  origin: source_text
+  ref: doc-usaf-1953-kinross-statement-stuart
+  pages: '1'
+  verification: verified
+- text: The last acknowledged report placed the bogey at 11 o'clock, ten miles, about 2352Z; the next was not acknowledged.
+  origin: source_text
+  ref: doc-usaf-1953-kinross-statement-stuart
+  pages: '2'
+  verification: verified
+- text: The F-89's IFF return disappeared shortly after the returns merged, and no skin return was picked up afterwards.
+  origin: source_text
+  ref: doc-usaf-1953-kinross-statement-stuart
+  pages: '3'
+  verification: verified
+- text: Before the loss the crew had acknowledged a steer to base of 150 degrees true and a new track of 020 degrees
+    magnetic.
+  origin: source_text
+  ref: doc-usaf-1953-kinross-accident-file-cufon-transcription
+  verification: verified_ocr
+summary: On the evening of 23 November 1953 ground radar tracked an unknown target over Lake Superior and directed
+  an F-89C from Kinross toward it. The two returns merged on the scope; the other return continued and the F-89's
+  did not. The jet and its two crew were not found.
+privacy:
+  names_removed: false
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
