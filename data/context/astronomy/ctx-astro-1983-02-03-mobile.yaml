@@ -1,0 +1,35 @@
+id: ctx-astro-1983-02-03-mobile
+record_type: context
+layer: astronomy
+about:
+  - evt-mobile-alabama-1983
+  - rpt-1983-02-03-mobile-highway90
+site:
+  name: Mobile area, Alabama (approximate)
+  lat: 30.55
+  lon: -88.2
+  note: Hand-set.
+time_window:
+  start: 1983-02-03T17:00-06:00
+  end: 1983-02-04T01:30-06:00
+  timezone: CST (UTC-6)
+fact: On 3 February 1983 (CST) the Sun set at 17:31, civil twilight ended at 17:56, and the Moon (waning gibbous, about
+  61 percent lit) had set at 10:44 and rose at 23:52. At 20:00 the Moon and Mercury, Venus, Mars, Jupiter and Saturn were
+  all below the horizon. At 00:00 on 4 February Saturn stood about 5 degrees up (azimuth 106) and the Moon about 1 degree
+  (azimuth 103); the other four were below the horizon.
+method: US Naval Observatory one-day data for rise and set times; JPL Horizons for altitude and azimuth.
+inputs:
+  - https://aa.usno.navy.mil/api/rstt/oneday?date=1983-02-03&coords=30.55,-88.2&tz=-6
+  - https://ssd.jpl.nasa.gov/api/horizons.api (bodies 199, 299, 499, 599, 699, 301; 1983-02-04 02:00 and 06:00 UT; site
+    88.2 W 30.55 N)
+data_source:
+  - name: US Naval Observatory and JPL Horizons
+    license: public data
+generated_by:
+  script: null
+  script_status: manual
+  note: Copied from the two services.
+limitations: Positions for an approximate site; they do not say what was seen.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude, Sonnet 5.6)
