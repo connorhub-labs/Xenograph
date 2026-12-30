@@ -1,0 +1,68 @@
+id: ctx-launches-1986-08-12-h-i-tf1
+record_type: context
+layer: launches
+about:
+  - rpt-1986-08-12-buffalo-amateur-astronomer
+  - rpt-1986-08-12-buffalo-second-observer
+  - rpt-1986-08-12-huntsville-family
+  - rpt-1986-08-12-lanesboro-photographer
+  - rpt-1986-08-12-houston-observer
+  - rpt-1986-08-12-rochester-resident
+  - rpt-1986-08-12-syracuse-society-officer
+  - rpt-1986-08-12-maine-amateur-astronomer
+  - rpt-1986-08-12-syracuse-amateur-astronomer
+  - rpt-1986-08-12-troy-michigan-naturalist
+  - rpt-1986-08-12-massachusetts-amateur
+  - rpt-1986-08-12-richmond-hill-observatory
+  - rpt-1986-08-12-nuforc-callers
+  - rpt-1986-08-12-syracuse-controller-lights
+site:
+  name: Tanegashima Space Center, Japan
+  lat: 30.4
+  lon: 130.97
+  note: Coordinates approximate.
+time_window:
+  start: '1986-08-12'
+  end: '1986-08-13'
+  timezone: UTC
+fact: The first two-stage H-I test rocket left Tanegashima at 05:45 Japan time on 13 August 1986 (20:45 UTC on 12 August
+  by conversion). The second stage ignited about 283 s after launch, cut off about 614 s, coasted about 2,659 s and restarted;
+  Ajisai separated about 3,561 s after launch and Fuji about 3,727 s (21:44 and 21:47 UTC, computed from those offsets),
+  into orbits near 1,500 km at 50 degrees inclination. The flywheel experiment stayed on the second stage.
+values:
+  launch_utc: 1986-08-12T20:45Z
+  azimuth_deg: 127
+  ajisai_perigee_km_measured: 1484.0
+  ajisai_apogee_km_measured: 1496.6
+  ajisai_inclination_deg: 50.013
+  ajisai_period_min: 115.8
+  ajisai_diameter_m: 2.15
+  ajisai_mirrors: 318
+  ajisai_spin_rpm: 40
+method: Read the official Japanese evaluation report and the catalogue rows; converted Japan time to UTC and added the report's
+  offsets to the launch time.
+inputs:
+  - Space Activities Commission evaluation report of 12 December 1986
+  - GCAT satellite catalogue rows for 1986-061
+  - Hashimoto et al. 2012 on Ajisai
+data_source:
+  - name: Space Activities Commission evaluation report
+    url: https://www.mext.go.jp/content/19861217-mxt_uchukai01-000026358_3.pdf
+    retrieved: '2026-12-30'
+    ref: doc-sac-1986-12-12-h1-test-flight-evaluation
+  - name: GCAT satellite catalogue
+    url: https://planet4589.org/space/gcat/tsv/cat/satcat.tsv
+    retrieved: '2026-12-30'
+    ref: doc-gcat-satcat-1986-061
+  - name: Hashimoto et al. on Ajisai
+    url: https://www.jstage.jst.go.jp/article/sokuchi/58/1/58_9/_pdf
+    retrieved: '2026-12-30'
+    ref: doc-hashimoto-2012-ajisai
+generated_by:
+  script: null
+  script_status: manual
+limitations: Says what was launched and where it was placed. It gives no ground track over North America and no time of
+  any propellant release after satellite separation; neither was found in the records read.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude)
