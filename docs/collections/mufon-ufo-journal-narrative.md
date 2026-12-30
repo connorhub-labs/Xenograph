@@ -92,9 +92,9 @@ in 2000 and Carrion followed Schuessler in November 2006 (`doc-schuessler-mufon-
 
 ## 4. What the magazine printed
 
-All 485 files were read, and the archive holds 1,477 article records tied to a numbered issue: 54 from the 1960s, 535 from the
-1970s, 303 from the 1980s, 248 from the 1990s and 337 from the 2000s (the 1960s count starts in September 1967). About a
-quarter (381) are unsigned items, most of them the short news items of Skylook in its first years; the rest carry a writer's
+All 485 files were read, and the archive holds 1,487 article records tied to a numbered issue: 54 from the 1960s, 539 from the
+1970s, 304 from the 1980s, 251 from the 1990s and 339 from the 2000s (the 1960s count starts in September 1967). About a
+quarter (383) are unsigned items, most of them the short news items of Skylook in its first years; the rest carry a writer's
 name. Some titles come back month after month as regular columns, among them "Current Cases", "UFOs Behind the Iron Curtain",
 "Filer's Files", "Current Case Log", "Report from Sweden" and the "Physical Traces" column. Many records are case reports
 by MUFON's state directors and investigators, translations or reprints of reports from other countries, and conference
