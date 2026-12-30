@@ -76,7 +76,6 @@ No Newspapers.com pages were supplied for this event and none were used; there w
 | `ana-burr-1914-calef-careful-and-exact` | George L. Burr, 1914 | Calef (the elder) careful and exact, no prior grievance | disagrees with Poole 1869 |
 | `ana-ford-1914-calef-notes-matter-of-fact` | Worthington C. Ford, 1914 | The notes were a matter-of-fact record | disagrees with Mather 1694 |
 | `ana-eire-2026-forum-rule-testimony` | Carlos Eire, 2026 | Signed testimony very hard to dismiss | |
-| `ana-xenograph-2026-boston1693-testimony-transmission` | Xenograph compiler, 2026 | How the testimony reached us; what complicates each reading | |
 
 Every analysis lists what complicates it. None is ranked. Norton, Rosenthal and Eire's book were not read, and Silverman and Hansen only in part, so none has an analysis (`oq-boston1693-modern-historians`).
 
@@ -141,5 +140,5 @@ See `claims_ledger` and `narrative_drift` in the event record and the narrative'
 
 - Motion term `levitation_reported`, for a person (or object) reported held above a support, with no cause implied.
 - A 1700 book read on its page images, with Old Style dates kept as written and the Gregorian offset in notes.
-- A claim resting on papers known only through an opponent's printed copies: the originals are a `known_unlocated` document of their own, so "we have them" can be checked against the record.
+- A claim resting on papers known through an opponent's printed copies: the originals are a `known_unlocated` document of their own.
 - Point-by-point rebuttals between two parties kept as paired conflicts on one report (`cf-boston1693-live-thing-location` and the others), with the rebuttals also recorded as attributed analyses.
