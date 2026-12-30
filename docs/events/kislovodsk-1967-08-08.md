@@ -10,14 +10,14 @@ Staff of a mountain astronomical station near Kislovodsk reported a reddish-yell
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 9 | 7 verified, 1 known_unlocated, 1 verified_ocr |
+| Documents | 10 | 7 verified, 2 verified_ocr, 1 known_unlocated |
 | People | 4 | 4 named (public role or publicly tied to the case), 0 groups, 0 pseudonymous individuals |
 | Analyses | 4 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 3 | 3 open |
 | Open questions | 4 |  |
-| Timeline entries | 14 |  |
+| Timeline entries | 15 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

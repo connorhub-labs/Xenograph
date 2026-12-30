@@ -12,14 +12,14 @@ The U.S. account is one message from the Defense Attache Office in Tehran. By it
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 9 | 0 Project Blue Book, 9 from other documents |
-| Documents | 33 | 18 verified, 7 verified_ocr, 6 known_unlocated, 1 sought, 1 secondary_only |
+| Documents | 34 | 18 verified, 8 verified_ocr, 6 known_unlocated, 1 sought, 1 secondary_only |
 | People | 25 | 20 named (public role or publicly tied to the case), 5 groups, 0 pseudonymous individuals |
 | Analyses | 9 | 9 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 19 | 18 open, 1 resolved_by_primary |
 | Open questions | 10 |  |
-| Timeline entries | 30 |  |
+| Timeline entries | 31 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

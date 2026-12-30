@@ -7,14 +7,14 @@
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 7 | 0 Project Blue Book, 7 from other documents |
-| Documents | 20 | 16 verified, 3 secondary_only, 1 known_unlocated |
+| Documents | 21 | 16 verified, 3 secondary_only, 1 verified_ocr, 1 known_unlocated |
 | People | 16 | 11 named (public role or publicly tied to the case), 5 groups, 0 pseudonymous individuals |
 | Analyses | 7 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 4 | 4 open |
 | Open questions | 5 |  |
-| Timeline entries | 17 |  |
+| Timeline entries | 18 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

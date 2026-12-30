@@ -16,14 +16,14 @@ None of these is ranked.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 20 | 10 verified, 7 known_unlocated, 1 verified_ocr, 1 located, 1 secondary_only |
+| Documents | 21 | 10 verified, 7 known_unlocated, 2 verified_ocr, 1 located, 1 secondary_only |
 | People | 15 | 13 named (public role or publicly tied to the case), 0 groups, 2 pseudonymous individuals |
 | Analyses | 6 | 6 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 10 | 10 open |
 | Open questions | 9 |  |
-| Timeline entries | 25 |  |
+| Timeline entries | 26 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

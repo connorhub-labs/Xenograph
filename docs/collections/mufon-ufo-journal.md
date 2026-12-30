@@ -557,7 +557,7 @@ agree with their labels has not been checked (`oq-mufon-journal-labels`).
 Grouped by this archive; the magazine had no releases in the archival sense. Count is the IAPSOP files of nos. 1-102, with nos. 6-7 and 12-13 as double issues and no. 96 missing. Mrs. Norma E. Short was editor from no. 1, with John F. Kuhns as publisher, and both editor and publisher from January 1969 to January 1974; Dwight Connelly was editor and publisher from February 1974 to May 1976. Skylook became the official publication of the Midwest UFO Network in mid-1969 (no. 20, July 1969).
 
 - **Records listed (files and documents about the release):** 9 (5 verified_ocr, 2 verified, 1 known_unlocated, 1 sought)
-- **Events with files in this release (6):** `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-eaton-indiana-police-1973-10-09`, `evt-kazakhstan-1960-08-16`, `evt-south-russia-crescent-1967-07-17`, `evt-spitsbergen-1952`
+- **Events with files in this release (7):** `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-eaton-indiana-police-1973-10-09`, `evt-kazakhstan-1960-08-16`, `evt-kislovodsk-1967-08-08`, `evt-south-russia-crescent-1967-07-17`, `evt-spitsbergen-1952`
 - **Where sources disagree:** `cf-mufon-journal-skylook-founder`, `cf-mufon-journal-network-founders`
 
 ### P2-HAUCK: Under Dennis William Hauck (June 1976 to August 1977), 1976-06 (15 files in the publisher's count)
