@@ -1,0 +1,62 @@
+id: ctx-wx-2003-06-08-puyallup
+record_type: context
+layer: weather
+about:
+  - evt-puyallup-washington-2003-06-08
+  - rpt-2003-06-08-puyallup-couple
+site:
+  name: McChord AFB (KTCM) and Seattle-Tacoma (KSEA) surface stations; Quillayute (KUIL) sounding
+  note: None of the three is at Puyallup.
+time_window:
+  start: 2003-06-08T15:55-07:00
+  end: 2003-06-08T17:56-07:00
+  timezone: PDT (UTC-7)
+fact: 'Around 5 p.m. PDT on 8 June 2003: McChord AFB at 16:55 reported wind from 120 degrees at 3 kt, visibility 7 statute
+  miles, few clouds at 3,000 ft and scattered at 20,000 ft, 23 C, dew point 12 C. Seattle-Tacoma at 16:56 reported wind
+  from 250 degrees at 6 kt, visibility 10 miles, few clouds at 3,000 ft, 21 C, dew point 11 C. The 5 p.m. Quillayute
+  sounding (00 UTC 9 June) gives wind 245 degrees at 14 kt at the surface, 245 degrees at 3 kt near 3,000 ft, 330 degrees
+  at 9 kt near 6,000 ft and 330 degrees at 30 kt at 9,420 m, where the temperature was -41.9 C and the dew point -54.9
+  C.'
+values:
+  ktcm_2255z: calm, visibility 7 SM
+  ktcm_2355z: 120/3 kt, 7 SM, FEW 3000 ft, SCT 20000 ft, 23/12 C, altimeter 29.83
+  ktcm_0055z: 270/8 kt, 7 SM
+  ksea_2356z: 250/6 kt, 10 SM, FEW 3000 ft, 21/11 C, altimeter 29.84
+  ksea_0056z: 200/7 kt, 10 SM, FEW 3000 ft, SCT 20000 ft, 22/12 C
+  kuil_00z_wind_deg_kt_by_height_m:
+    surface: 245/14
+    '754': 235/3
+    '914': 245/3
+    '1219': 270/4
+    '1466': 295/4
+    '1828': 330/9
+    '2438': 330/18
+    '3074': 325/17
+    '5740': 320/18
+    '9420': 330/30
+    '10630': 320/49
+    '12080': 305/40
+method: Observations read from the Iowa Environmental Mesonet ASOS archive and RAOB service; times converted from UTC
+  to PDT.
+inputs:
+  - KTCM and KSEA observations, 8 June 22:00 to 9 June 01:00 UTC
+  - KUIL sounding 00 UTC 9 June 2003
+data_source:
+  - name: Iowa Environmental Mesonet ASOS archive
+    identifier: TCM, SEA
+    url: https://mesonet.agron.iastate.edu/request/download.phtml
+    retrieved: '2026-12-30'
+    license: public domain (NOAA/FAA observations)
+  - name: Iowa Environmental Mesonet RAOB archive
+    identifier: KUIL
+    url: https://mesonet.agron.iastate.edu/archive/raob/
+    retrieved: '2026-12-30'
+    license: public domain (NOAA)
+generated_by:
+  script: null
+  script_status: manual
+  run_on: '2026-12-30'
+limitations: No observations were obtained for Thun Field at Puyallup. Quillayute is about 120 miles from Puyallup.
+record_meta:
+  created: '2026-12-30'
+  created_by: xenograph (claude, Sonnet 5.6)
