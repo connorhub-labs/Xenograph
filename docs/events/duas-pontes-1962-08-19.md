@@ -12,12 +12,12 @@ On the morning of 20 or 21 August 1962 a man vanished from an isolated house at 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 2 | 0 Project Blue Book, 2 from other documents |
-| Documents | 6 | 3 verified_ocr, 3 located |
+| Documents | 7 | 4 verified_ocr, 3 located |
 | People | 11 | 7 named (public role or publicly tied to the case), 1 groups, 3 pseudonymous individuals |
 | Analyses | 7 | 7 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 6 | 6 open |
+| Conflicts | 7 | 7 open |
 | Open questions | 5 |  |
 | Timeline entries | 12 |  |
 

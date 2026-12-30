@@ -64,6 +64,7 @@ members:
     - doc-noufors-cherry-creek-football-shaped-ufo
     - doc-wivb-2015-08-cherry-creek-ufo-still-intrigues-50
     - doc-usaf-bb-case-listing-1959-1965
+    - doc-apro-1965-11-unsigned-the-cherry-creek-incident
     - doc-nara-t1206-roll-57
     - doc-nara-1976-t1206-roll-1-index
     - doc-patrickgross-2015-bluebook-unknowns-list
@@ -181,10 +182,16 @@ timeline:
         strength: located
   - when: Late 1965
     start: 1965-11
-    what: The APRO Bulletin (Nov-Dec 1965) carries The Cherry Creek Incident (a lead; not read).
+    what: 'The APRO Bulletin (Nov-Dec 1965, p. 7) prints The Cherry Creek Incident, from its investigator''s visit to the farm.
+      It gives the first sighting at about 8:20 p.m., the object coming down about a quarter of a mile from the barn, a second
+      appearance about half an hour later, and a visit by state police and an Air Force captain with four technicians who found
+      a purplish liquid, two-inch indentations and singed grass. It reports the farm''s 16 cows yielding about 1 and a half cans
+      a day for almost a week, against 3 to 4 normally.'
     records:
       - bluebook-1965-08-19-cherry-creek-new-york
     sources:
+      - ref: doc-apro-1965-11-unsigned-the-cherry-creek-incident
+        strength: verified_ocr_or_transcription
       - ref: doc-usaf-bb-case-listing-1959-1965
         strength: secondary_only
   - when: 1990s
@@ -222,10 +229,11 @@ conflicts:
         refs:
           - doc-bb-1965-08-19-cherry-creek-case-file
           - doc-dunkirk-evening-observer-1965-08-27-cherry-creek
-      - value: 16 (the NICAP clipping in the file; NICAP trace page)
+      - value: 16 (the NICAP clipping in the file; NICAP trace page; APRO Bulletin, Nov-Dec 1965, p. 7)
         refs:
           - doc-bb-1965-08-19-cherry-creek-case-file
           - doc-nicap-cherry-creek-trace-case-page
+          - doc-apro-1965-11-unsigned-the-cherry-creek-incident
   - id: cf-cherry-creek-shape
     record: bluebook-1965-08-19-cherry-creek-new-york
     field: features.shape
@@ -255,6 +263,9 @@ conflicts:
       - value: about 450 ft (NOUFORS)
         refs:
           - doc-noufors-cherry-creek-football-shaped-ufo
+      - value: about a quarter of a mile (APRO Bulletin, Nov-Dec 1965, p. 7)
+        refs:
+          - doc-apro-1965-11-unsigned-the-cherry-creek-incident
   - id: cf-cherry-creek-bull-damage
     record: bluebook-1965-08-19-cherry-creek-new-york
     field: details
@@ -325,6 +336,22 @@ conflicts:
         refs:
           - doc-nicap-cherry-creek-trace-case-page
           - doc-wivb-2015-08-cherry-creek-ufo-still-intrigues-50
+      - value: two, the second about half an hour after the first (APRO Bulletin, Nov-Dec 1965, p. 7)
+        refs:
+          - doc-apro-1965-11-unsigned-the-cherry-creek-incident
+  - id: cf-cherry-creek-milk-yield
+    record: bluebook-1965-08-19-cherry-creek-new-york
+    field: details
+    description: The milk yield after the sighting.
+    status: open
+    candidates:
+      - value: one can instead of two and a half (file)
+        refs:
+          - doc-bb-1965-08-19-cherry-creek-case-file
+      - value: about 1 and a half cans a day for almost a week, against 3 to 4 normally, from 16 cows (APRO Bulletin, Nov-Dec 1965,
+          p. 7)
+        refs:
+          - doc-apro-1965-11-unsigned-the-cherry-creek-incident
 narrative_drift:
   - topic: Bull damage
     earliest: a steel bar bent (NICAP clipping in the Blue Book file, Aug 1965)
@@ -388,8 +415,7 @@ open_questions:
       - doc-noufors-cherry-creek-football-shaped-ufo
       - doc-wivb-2015-08-cherry-creek-ufo-still-intrigues-50
   - id: oq-cherry-creek-unread
-    question: 'What do the unread sources say: Hynek (1977), Keyhoe and Lore (1969), Hall (2001), Schopick (1966), the APRO
-      Bulletin (Nov-Dec 1965), Galganski (1996) and the CUFOS scan of NICAP''s case documents?'
+    question: 'What do the unread sources say: Hynek (1977), Keyhoe and Lore (1969), Hall (2001), Schopick (1966), Galganski (1996) and the CUFOS scan of NICAP''s case documents?'
     next_sources:
       - doc-bb-1965-08-19-cherry-creek-case-file
   - id: oq-cherry-creek-press

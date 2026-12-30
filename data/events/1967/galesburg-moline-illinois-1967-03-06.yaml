@@ -60,6 +60,7 @@ members:
     - bluebook-1967-03-06-galesburg-moline-school-nuns
   documents:
     - doc-bb-1967-03-06-galesburg-moline-illinois
+    - doc-apro-1967-03-utke-the-moline-sighting-and-film
     - doc-usaf-bb-case-listing-1966-1969
     - doc-nara-1976-t1206-roll-1-index
     - doc-nara-t1206-roll-69
@@ -116,6 +117,19 @@ timeline:
       - ref: doc-register-mail-1967-03-crouch-amateur-researchers
         strength: located
       - ref: doc-bb-1967-03-06-galesburg-moline-illinois
+        strength: verified_ocr_or_transcription
+  - when: Mar-Apr 1967 issue of the APRO Bulletin
+    start: 1967-03
+    what: 'The APRO Bulletin (Mar-Apr 1967, p. 7) prints The Moline Sighting and Film, the report of its consultant in chemistry
+      after interviewing the Moline patrolman. It gives 1:30 p.m. on 9 March, a very bright football-shaped object about as big
+      as his thumb at arm''s length, put at 3,000-4,000 ft and 30-40 ft long, moving north-north-west into a 40-45 mph west-north-west
+      wind, and says the patrolman started his 8 mm camera late, the first 10 ft failed and 20-30 ft (30-45 seconds) show a small
+      whitish object tipping once with no change in height or speed. It adds that the consultant found him cooperative and
+      that APRO planned to obtain a copy of the film.'
+    records:
+      - bluebook-1967-03-06-galesburg-moline-moline-patrolman-film
+    sources:
+      - ref: doc-apro-1967-03-utke-the-moline-sighting-and-film
         strength: verified_ocr_or_transcription
   - when: 6 March 1967, 0425 CST
     start: '1967-03-06T04:25:00-06:00'
@@ -285,6 +299,21 @@ conflicts:
         refs:
           - doc-bb-1967-03-06-galesburg-moline-illinois
           - doc-times-democrat-1967-03-11-air-force-officers-see-film
+      - value: very bright, with no definite outline other than that of a football, thinning and dimming as it moved away (patrolman, APRO Bulletin Mar-Apr 1967, p. 7)
+        refs:
+          - doc-apro-1967-03-utke-the-moline-sighting-and-film
+  - id: cf-gm67-moline-film-length
+    record: bluebook-1967-03-06-galesburg-moline-moline-patrolman-film
+    field: details
+    description: How much film the patrolman shot.
+    status: open
+    candidates:
+      - value: about two minutes of 8 mm film (Blue Book file, as summarised in the timeline)
+        refs:
+          - doc-bb-1967-03-06-galesburg-moline-illinois
+      - value: 20-30 ft of film, 30-45 seconds, after the first 10 ft failed (APRO Bulletin, Mar-Apr 1967, p. 7)
+        refs:
+          - doc-apro-1967-03-utke-the-moline-sighting-and-film
   - id: cf-gm67-object-count
     record: bluebook-1967-03-06-galesburg-moline-moline-patrolman-film
     field: features.object_count

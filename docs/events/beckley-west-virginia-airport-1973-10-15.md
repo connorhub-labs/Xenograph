@@ -12,14 +12,14 @@ On the evening of Monday 15 October 1973, people at Raleigh County Airport near 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 4 | 1 verified_ocr, 1 secondary_only, 1 verified, 1 sought |
+| Documents | 5 | 2 verified_ocr, 1 secondary_only, 1 verified, 1 sought |
 | People | 4 | 2 named (public role or publicly tied to the case), 1 groups, 1 pseudonymous individuals |
 | Analyses | 1 | 1 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 4 | 4 open |
+| Conflicts | 5 | 5 open |
 | Open questions | 6 |  |
-| Timeline entries | 6 |  |
+| Timeline entries | 7 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

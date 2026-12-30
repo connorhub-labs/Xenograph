@@ -38,6 +38,7 @@ members:
     - doc-usaf-bb-case-listing-1959-1965
     - doc-nara-t1206-roll-44
     - doc-jensen-undated-tremonton-silvery-saucers
+    - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
     - doc-lorenzen-1962-great-flying-saucer-book
     - doc-lorenzen-1966-10-flying-saucers-startling-evidence
     - doc-nicap-1964-the-ufo-evidence
@@ -146,6 +147,21 @@ timeline:
     sources:
       - ref: doc-nicap-1961-10-10-harris-report-form
         strength: located
+  - when: Jan 1962 (issue)
+    start: 1962-01
+    what: 'The APRO Bulletin (vol. 10 no. 1, pp. 1 and 3) leads with the case, after APRO''s director telephoned the pilot
+      following press clippings from members. It dates the sighting 3 October 1961 at 1 p.m. and says eight people at the airport
+      watched. As the pilot told it, the object hovered with a rocking motion, moved south over the Utah Lake Omni station, then
+      rose and went west within seconds. The article says officers of the 12th Naval Intelligence District interviewed him,
+      that the Weather Bureau gave winds from the south-east at 2 miles per hour, and that Air Force spokesmen in the Pentagon
+      described the object several days later as a balloon or Venus. APRO adds that the pilot saw it against hills, which it
+      says rules out Venus.'
+    records:
+      - rpt-1961-10-02-salt-lake-harris-airborne
+      - rpt-1961-10-02-salt-lake-airport-ground-group
+    sources:
+      - ref: doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
+        strength: verified_ocr_or_transcription
   - when: '1963'
     start: '1963'
     what: Menzel and Boyd, The World of Flying Saucers, pp. 245-247, present it as a sundog.
@@ -175,9 +191,10 @@ conflicts:
           - doc-menzel-boyd-1963-world-of-flying-saucers
           - doc-usaf-bb-case-listing-1959-1965
           - doc-nicap-1961-10-10-harris-report-form
-      - value: 3 October 1961 (McDonald's case heading; the record ID)
+      - value: 3 October 1961 (McDonald's case heading; the record ID; APRO Bulletin, Jan 1962, p. 1)
         refs:
           - doc-hssa-1968-07-29-symposium
+          - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
     next_step: 'Check the House printed page.'
   - id: cf-salt-lake-time
     field: observed.start
@@ -197,6 +214,9 @@ conflicts:
       - value: shortly before noon
         refs:
           - doc-granger-2017-10-13-ufo-blog
+      - value: 1 p.m. (the pilot taking off, APRO Bulletin, Jan 1962, p. 1)
+        refs:
+          - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
     next_step: 'open the Blue Book card.'
   - id: cf-salt-lake-altitude
     field: features.altitude
@@ -211,6 +231,7 @@ conflicts:
         refs:
           - doc-menzel-boyd-1963-world-of-flying-saucers
           - doc-granger-2017-10-13-ufo-blog
+          - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
       - value: 2,500-20,000 ft (card)
         refs:
           - doc-bluebook-1961-10-02-salt-lake-city-case-file
@@ -229,6 +250,9 @@ conflicts:
       - value: about 50 ft by 4 ft
         refs:
           - doc-granger-2017-10-13-ufo-blog
+      - value: about 10 by 50 feet "in diameter" (APRO Bulletin, Jan 1962, p. 3)
+        refs:
+          - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
   - id: cf-salt-lake-ground-count
     field: witnesses.count
     record: rpt-1961-10-02-salt-lake-airport-ground-group
@@ -247,6 +271,9 @@ conflicts:
       - value: about 12 incl. a PTA group
         refs:
           - doc-granger-2017-10-13-ufo-blog
+      - value: eight individuals at the airport; watched about 15 minutes (APRO Bulletin, Jan 1962, pp. 1 and 3)
+        refs:
+          - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
   - id: cf-salt-lake-distance
     field: features.distance
     record: rpt-1961-10-02-salt-lake-harris-airborne
@@ -260,6 +287,7 @@ conflicts:
       - value: 3 to 5 miles
         refs:
           - doc-menzel-boyd-1963-world-of-flying-saucers
+          - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
       - value: 5 miles first, 3 at the upward move
         refs:
           - doc-granger-2017-10-13-ufo-blog
@@ -275,6 +303,22 @@ conflicts:
       - value: sky clear but very thin cirrus (Weather Bureau, per Menzel and Boyd)
         refs:
           - doc-menzel-boyd-1963-world-of-flying-saucers
+      - value: clear and warm, no clouds or haze (APRO Bulletin, Jan 1962, p. 3); winds from the south-east at 2 miles per hour (Weather Bureau, as APRO gives it)
+        refs:
+          - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
+  - id: cf-salt-lake-takeoff-airport
+    field: location
+    record: rpt-1961-10-02-salt-lake-harris-airborne
+    description: Which airport the pilot took off from.
+    status: open
+    candidates:
+      - value: Utah Central Airport, Salt Lake City (McDonald; Menzel and Boyd)
+        refs:
+          - doc-hssa-1968-07-29-symposium
+          - doc-menzel-boyd-1963-world-of-flying-saucers
+      - value: Utah Valley Airport (APRO Bulletin, Jan 1962, p. 1; the same article has him radioing the Central Airport)
+        refs:
+          - doc-apro-1962-01-unsigned-pilot-ground-crew-observe-disc
   - id: cf-salt-lake-direction
     field: features.motion
     record: rpt-1961-10-02-salt-lake-harris-airborne

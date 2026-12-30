@@ -144,10 +144,21 @@ timeline:
         strength: secondary_only
   - when: Jun 1981
     start: 1981-06
-    what: Bloecher, MUFON UFO Journal no. 160, pp. 8-10, per a secondary page quotes the captain's newspaper item; not read.
+    what: 'Ted Bloecher''s "UFO and Occupant at Santa Maria Airport, Azores", from the Humanoid Study Group archives, is printed
+      in the MUFON UFO Journal (no. 160, printed pp. 8-10). He says he and Richard Hall examined the file in the autumn
+      of 1974 and that the official version is published there for the first time. His heading gives 21 September 1954,
+      local time 10:45 p.m. (2245), two to three minutes, and a HumCat Type B classification. He prints the text of the
+      Air Intelligence Information Report (date of report 18 October 1954, date of investigation 13 October 1954,
+      evaluation B-6, Unidentified) with the Wing Intelligence Officer''s comments, and the translated item from the
+      Diario Insular of 3 October 1954 on lights seen from a Pan American DC-6B at about 3:20 a.m. on 28 September, which
+      the item gives at 6400 meters and the report''s text at 15,000 feet. These are the Air Force report and the
+      newspaper item as Bloecher prints them; the guard is not named in the file, and he names him from Vallee.'
+    records:
+      - bluebook-1954-09-21-santa-maria-airport-azores
     sources:
       - ref: doc-bloecher-1981-mufon-ufo-journal-160
-        strength: secondary_only
+        text: 'MUFON UFO Journal no. 160, printed pp. 8-10'
+        strength: verified_ocr_or_transcription
   - when: Jun 1982
     start: 1982-06
     what: 'Gordon Creighton (Flying Saucer Review vol. 27 no. 6, pp. 11-12 and 20) translates from Portuguese the guard''s own
@@ -212,6 +223,9 @@ conflicts:
       - value: 22:45 local
         refs:
           - doc-closecontact-1954-09-21-santa-maria
+      - value: local time 10:45 p.m. (2245 military time) in Bloecher's heading (MUFON UFO Journal June 1981, printed p. 8)
+        refs:
+          - doc-bloecher-1981-mufon-ufo-journal-160
     next_step: 'the report''s own date-time line on a clearer scan.'
   - id: cf-santamaria54-distance
     field: features.motion (landing distance)
@@ -219,9 +233,11 @@ conflicts:
     description: How far from the guard the object landed.
     status: open
     candidates:
-      - value: about 30 ft from the guard post
+      - value: about 30 ft from the guard post (also in the report's text as printed in the MUFON UFO Journal of June 1981,
+          p. 9)
         refs:
           - doc-bb-1954-09-21-santa-maria-airport-azores
+          - doc-bloecher-1981-mufon-ufo-journal-160
       - value: about 50 ft from the guard
         refs:
           - doc-nicap-540921-santa-maria-directory
@@ -251,9 +267,10 @@ conflicts:
     description: Type of the Pan American airliner that carried the crew who saw the lights.
     status: open
     candidates:
-      - value: DC-6B (translation in the file, p. 5)
+      - value: DC-6B (translation in the file, p. 5; also as printed in the MUFON UFO Journal of June 1981, pp. 9-10)
         refs:
           - doc-bb-1954-09-21-santa-maria-airport-azores
+          - doc-bloecher-1981-mufon-ufo-journal-160
       - value: DC-4 (machine-written summary)
         refs:
           - doc-ufoscans-1954-09-8726899-santa-maria
@@ -267,9 +284,11 @@ conflicts:
       - value: '"local newspaper" (file, p. 5)'
         refs:
           - doc-bb-1954-09-21-santa-maria-airport-azores
-      - value: Diario Insular, Terceira
+      - value: Diario Insular, Terceira (the translated item is signed "Diario Insular, 3 Oct. 1954" in the MUFON UFO Journal
+          of June 1981, printed p. 10)
         refs:
           - doc-closecontact-1954-09-21-santa-maria
+          - doc-bloecher-1981-mufon-ufo-journal-160
       - value: Diario Popular, Lisbon (as the root of Vallee's entry)
         refs:
           - doc-closecontact-1954-09-21-santa-maria
@@ -299,11 +318,9 @@ open_questions:
       - doc-diario-insular-1954-10-03
       - doc-diario-popular-1954-10-03
   - id: oq-santamaria54-later-sources
-    question: What do Vallee no. 150, Bloecher (1981), Sparks case 1080 and Gross (1954 September, pp. 38-41) say? None was
-      read.
+    question: What do Vallee no. 150, Sparks case 1080 and Gross (1954 September, pp. 38-41) say? None was read.
     records:
       - doc-vallee-1969-magonia-150
-      - doc-bloecher-1981-mufon-ufo-journal-160
       - doc-sparks-bb-unknowns-catalogue-1080
       - doc-gross-ufos-history-1954-sep
 claims_ledger:

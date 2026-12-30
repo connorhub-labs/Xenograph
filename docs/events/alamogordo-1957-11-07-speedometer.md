@@ -12,14 +12,14 @@ On the morning of Thursday 7 November 1957 three adults in one car (a father, a 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 1 | 0 Project Blue Book, 1 from other documents |
-| Documents | 8 | 3 secondary_only, 3 verified, 1 verified_ocr, 1 known_unlocated |
+| Documents | 9 | 3 secondary_only, 3 verified, 2 verified_ocr, 1 known_unlocated |
 | People | 6 | 3 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 4 | 4 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 2 | 2 open |
 | Open questions | 5 |  |
-| Timeline entries | 6 |  |
+| Timeline entries | 7 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

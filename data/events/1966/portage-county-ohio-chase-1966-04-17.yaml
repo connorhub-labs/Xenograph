@@ -29,6 +29,7 @@ members:
     - doc-record-courier-1966-04-19-saucer-skeptics
     - doc-record-courier-1966-04-19-investigator-genuine
     - doc-aanews-1966-04-18-portage-county-chase
+    - doc-apro-1966-05-unsigned-the-ohio-police-chase
   people:
     - person:dale-spaur
     - person:portage-posse-member-neff
@@ -115,7 +116,30 @@ timeline:
         strength: verified_primary
       - ref: doc-record-courier-1966-04-19-saucer-skeptics
         strength: verified_primary
+  - when: May-Jun 1966 issue
+    start: 1966-05
+    what: 'The APRO Bulletin (May-Jun 1966, p. 3) prints The Ohio Police Chase, from an attorney member''s wrap-up and press quotes.
+      It gives the chase as along an 85-mile strip of highway from Ravenna, Ohio, to Pittsburgh, with the deputies picking up
+      the light near Rochester on State Route 224 and the East Palestine officer joining about 5:35 a.m. It quotes the deputies
+      on a size of 35-40 feet and a height averaging about 800 feet, reports the Air Force statement of 23 April that the officers
+      chased a "double image" of Venus, and says an apparently abandoned car holding radio and recording gear was found near
+      where the light was first seen, about which APRO had no further information.'
+    sources:
+      - ref: doc-apro-1966-05-unsigned-the-ohio-police-chase
+        strength: verified_ocr_or_transcription
 conflicts:
+  - id: cf-chase-distance-and-start
+    record: rpt-1966-04-17-portage-county-deputies-chase
+    field: distance of the chase and where it began
+    status: open
+    description: The press stories give 86 miles from a road accident near Randolph; the APRO Bulletin gives an 85-mile strip and the light picked up near Rochester.
+    candidates:
+      - value: 86 miles, from near Randolph
+        refs:
+          - doc-record-courier-1966-04-18-saucer-86-miles
+      - value: an 85-mile strip of highway between Ravenna and Pittsburgh, light picked up near Rochester on Route 224 (APRO Bulletin, May-Jun 1966, p. 3)
+        refs:
+          - doc-apro-1966-05-unsigned-the-ohio-police-chase
   - id: cf-chase-duration
     record: rpt-1966-04-17-portage-county-deputies-chase
     field: duration of the chase
@@ -192,7 +216,7 @@ open_questions:
     records:
       - doc-record-courier-1966-04-18-p6-portage-county-chase-continued
   - id: oq-portage-ufo-research
-    question: What did NICAP and other UFO-research groups conclude? No NICAP, APRO, later UFO-research or skeptic account was found.
+    question: What did NICAP and other UFO-research groups conclude? No NICAP conclusion, later UFO-research or skeptic account was found beyond the APRO Bulletin's wrap-up (May-Jun 1966).
     records:
       - doc-record-courier-1966-04-19-investigator-genuine
   - id: oq-portage-photo

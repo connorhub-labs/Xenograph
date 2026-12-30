@@ -12,7 +12,7 @@ referenced_by:
   - doc-columbuscitizenjournal-1973-10-17-beckley
 members:
   reports: [rpt-1973-10-15-beckley-raleigh-county-airport]
-  documents: [doc-columbuscitizenjournal-1973-10-17-beckley, doc-raleighregister-1973-10-17-strange-lights, doc-nicap-1973-chronology-raleigh-county-airport-entry, doc-beckleypostherald-1973-10-raleigh-county-airport-lead]
+  documents: [doc-columbuscitizenjournal-1973-10-17-beckley, doc-raleighregister-1973-10-17-strange-lights, doc-nicap-1973-chronology-raleigh-county-airport-entry, doc-beckleypostherald-1973-10-raleigh-county-airport-lead, doc-apro-1973-09-spickler-west-virginia-saucer-scene]
   analyses: [ana-1973-beckley-moore-military-helicopter]
   people: [person:howard-moneypenny, person:darris-moore, witness:beckley-1973-pilot, group:beckley-1973-10-15-airport-observers]
 record_meta:
@@ -72,7 +72,23 @@ timeline:
     what: The UPI item runs in the Columbus Citizen-Journal under a Beckley dateline.
     records: [doc-columbuscitizenjournal-1973-10-17-beckley]
     sources: [{ref: doc-columbuscitizenjournal-1973-10-17-beckley, strength: verified_ocr_or_transcription}]
+  - when: Sep-Oct 1973 (APRO Bulletin)
+    start: '1973-11-01'
+    what: In the APRO Bulletin (Sep-Oct 1973, p. 9) Ted Spickler writes up the nightly watch at the airport, giving the first sighting as 8:45 p.m. on "Monday night, October 16", with the object changing from red to green to white at a bearing of 300 degrees. He says a charter pilot followed it in a Cessna for four miles and turned back after the manager warned that it seemed to follow him, and that four pilots, the manager and the weather specialist call it unidentified. The article also prints a second pilot's report from Friday 19 Oct near Huntington and a list of further calls, all marked under investigation.
+    records: [rpt-1973-10-15-beckley-raleigh-county-airport]
+    sources: [{ref: doc-apro-1973-09-spickler-west-virginia-saucer-scene, strength: verified_ocr_or_transcription}]
 conflicts:
+  - id: cf-beckley1973-date
+    record: rpt-1973-10-15-beckley-raleigh-county-airport
+    field: observed.start
+    description: The date of the first airport sighting. The UPI item says Monday night; the event's 15 Oct is that Monday counted back from the 17 Oct issue. APRO prints Monday and 16 October together.
+    status: open
+    candidates:
+      - value: Monday night (UPI, printed 17 Oct 1973); 15 Oct is computed
+        refs: [doc-columbuscitizenjournal-1973-10-17-beckley]
+      - value: Monday night, October 16 (APRO Bulletin, Sep-Oct 1973, p. 9)
+        refs: [doc-apro-1973-09-spickler-west-virginia-saucer-scene]
+    next_step: the Raleigh Register and Beckley Post-Herald pages of 16-17 Oct 1973.
   - id: cf-beckley1973-duration
     record: rpt-1973-10-15-beckley-raleigh-county-airport
     field: how long the object was seen
@@ -115,6 +131,8 @@ conflicts:
         refs: [doc-columbuscitizenjournal-1973-10-17-beckley]
       - value: red, green and white lights changing colour together
         refs: [doc-raleighregister-1973-10-17-strange-lights]
+      - value: a glowing object changing colour from red to green to white, the whole object changing (APRO Bulletin, Sep-Oct 1973, p. 9)
+        refs: [doc-apro-1973-09-spickler-west-virginia-saucer-scene]
 open_questions:
   - id: oq-beckley1973-papers
     question: What did the Raleigh Register (16-17 October 1973) and the Beckley Post-Herald print? Page images have not been read.

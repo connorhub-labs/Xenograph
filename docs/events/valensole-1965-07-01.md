@@ -8,14 +8,14 @@ Reports say what was reported. The magistrate's reading of the differences betwe
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 2 Project Blue Book, 1 from other documents |
-| Documents | 28 | 14 known_unlocated, 9 verified_ocr, 3 located, 2 secondary_only |
+| Documents | 30 | 14 known_unlocated, 11 verified_ocr, 3 located, 2 secondary_only |
 | People | 14 | 11 named (public role or publicly tied to the case), 0 groups, 3 pseudonymous individuals |
 | Analyses | 11 | 11 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
 | Conflicts | 10 | 10 open |
 | Open questions | 8 |  |
-| Timeline entries | 16 |  |
+| Timeline entries | 18 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->

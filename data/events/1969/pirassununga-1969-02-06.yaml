@@ -32,6 +32,7 @@ members:
     - doc-schramm-2016-fab-objetos-aereos
     - doc-suenaga-patreon-pirassununga-1969
     - doc-blade-1969-02-15-pirassununga-vendor-reviews-spacemens-hue
+    - doc-apro-1969-03-unsigned-brazil-in-throes-of-big-flap
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude)
@@ -89,6 +90,18 @@ timeline:
     sources:
       - ref: doc-blade-1969-02-15-pirassununga-vendor-reviews-spacemens-hue
         strength: verified_primary
+  - when: Mar-Apr 1969 issue of the APRO Bulletin
+    start: 1969-03
+    what: 'The APRO Bulletin (Mar-Apr 1969, pp. 1, 5) prints Brazil in Throes of Big Flap, which includes an English translation
+      from a Portuguese account of a 19-year-old fruit peddler at Pirassununga on 7 February 1969 at 7 a.m. It says a
+      parachute- or basin-shaped object with a blue light was seen by many residents, that two small figures of 1 m 10 cm
+      (as printed) in silvery clothing came out while two stayed inside, and that the last to enter aimed a pipe-shaped device that sent
+      a bluish-red ray at his legs and he fell. The article does not name the source of the account.'
+    records:
+      - rpt-1969-02-06-pirassununga-sioani-ci-023
+    sources:
+      - ref: doc-apro-1969-03-unsigned-brazil-in-throes-of-big-flap
+        strength: verified_ocr_or_transcription
   - when: '2016'
     start: '2016'
     what: 'Schramm summarizes the bulletin case as its 28th: two occupants about 1.40 m, an attempt to speak in a deep voice.'
@@ -98,6 +111,32 @@ timeline:
       - ref: doc-schramm-2016-fab-objetos-aereos
         strength: secondary_only
 conflicts:
+  - id: cf-pirassununga-date-time
+    record: rpt-1969-02-06-pirassununga-sioani-ci-023
+    field: observed.start
+    description: The date and hour of the fruit seller's sighting, as the sheet and the APRO Bulletin give them. Whether the
+      two accounts are of the same fruit seller is not stated in either.
+    status: open
+    candidates:
+      - value: 6 February 1969, "8,15p", read as 08:15 (sheet)
+        refs:
+          - doc-sioani-1969-02-06-pirassununga-ci-023
+      - value: 7 February 1969 at 7 a.m. (APRO Bulletin, Mar-Apr 1969, p. 5)
+        refs:
+          - doc-apro-1969-03-unsigned-brazil-in-throes-of-big-flap
+  - id: cf-pirassununga-figure-height
+    record: rpt-1969-02-06-pirassununga-sioani-ci-023
+    field: summary
+    description: The height of the figures.
+    status: open
+    candidates:
+      - value: about 1.40 m (sheet; Schramm)
+        refs:
+          - doc-sioani-1969-02-06-pirassununga-ci-023
+          - doc-schramm-2016-fab-objetos-aereos
+      - value: 1 m 10 cm (3 ft 8 in, as printed), two outside and two in the cabin (APRO Bulletin, Mar-Apr 1969, p. 5)
+        refs:
+          - doc-apro-1969-03-unsigned-brazil-in-throes-of-big-flap
   - id: cf-pirassununga-case-number
     record: rpt-1969-02-06-pirassununga-sioani-ci-023
     field: source_ref

@@ -10,14 +10,14 @@ The main account is James McDonald's interviews with the pilot and two airport w
 | Kind | Count | Breakdown |
 |---|---|---|
 | Reports | 3 | 1 Project Blue Book, 2 from other documents |
-| Documents | 17 | 8 located, 4 verified, 2 secondary_only, 2 known_unlocated, 1 verified_ocr |
+| Documents | 18 | 8 located, 4 verified, 2 secondary_only, 2 known_unlocated, 2 verified_ocr |
 | People | 5 | 4 named (public role or publicly tied to the case), 0 groups, 1 pseudonymous individuals |
 | Analyses | 4 | 3 different authors |
 | Links | 0 |  |
 | Context facts | 0 |  |
-| Conflicts | 8 | 8 open |
+| Conflicts | 9 | 9 open |
 | Open questions | 5 |  |
-| Timeline entries | 8 |  |
+| Timeline entries | 9 |  |
 
 _Generated from the records by `python build/tidy.py`; do not edit by hand._
 <!-- /xenograph:counts -->
