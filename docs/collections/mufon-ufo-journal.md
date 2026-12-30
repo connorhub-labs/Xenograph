@@ -13,20 +13,20 @@ attributed analyses, side by side.
 
 - **All files read.** IAPSOP holds 485 scanned files, September 1967 to December 2008, and every one has been read. Only
   no. 96 (between October and December 1975) is missing from IAPSOP's run, and it stays listed as missing.
-- **What is in the collection.** 1,495 records of the magazine: 1,463 article records tied to a numbered issue, 15 notes on
+- **What is in the collection.** 1,509 records of the magazine: 1,477 article records tied to a numbered issue, 15 notes on
   mastheads and covers, and 17 other items (11 single items cited from other copies and tied to an issue, and 6 leads or
   items that name no issue). The collection also lists the events
-  those records cite (109) and the analyses and people that describe the magazine and its publisher.
-- **Articles by decade** (the issue's printed date): 1960s 54 (September 1967 on), 1970s 528, 1980s 299, 1990s 247, 2000s
-  335. Issues with at least one article record: 458 issue titles, 20 / 115 / 105 / 113 / 105 by decade.
+  those records cite (122) and the analyses and people that describe the magazine and its publisher.
+- **Articles by decade** (the issue's printed date): 1960s 54 (September 1967 on), 1970s 535, 1980s 303, 1990s 248, 2000s
+  337. Issues with at least one article record: 459 issue titles, 20 / 115 / 105 / 113 / 106 by decade.
 - **What kinds.** The articles are case reports by MUFON's investigators and state directors, short news items (the unsigned
   items of Skylook's early years), translations and reprints of reports from other countries, conference papers, regular
   columns ("Current Cases", "UFOs Behind the Iron Curtain", "Filer's Files", "Current Case Log", "Report from Sweden",
-  "Physical Traces") and editors' notes. 374 of the 1,463 are unsigned; 1,089 carry a writer's name.
+  "Physical Traces") and editors' notes. 381 of the 1,477 are unsigned; 1,096 carry a writer's name.
 - **Whose accounts.** The magazine belongs to a private group. Each record gives what its writer reported or concluded, in
   the writer's own attribution; nothing in the magazine is an official finding.
-- **Issues without an article record:** 24 files (nos. 1, 9, 19, 44, 177, 201, 202, 207, 208, 227, 228, 233, 236, 247, 248,
-  251, 295, 329, 330, 337, 339, 393, 396 and 488). Nos. 1, 201 and 488 have a masthead note.
+- **Issues without an article record:** 23 files (nos. 1, 9, 19, 44, 177, 201, 202, 207, 208, 227, 228, 233, 236, 247, 248,
+  251, 295, 329, 330, 337, 339, 393 and 488). Nos. 1, 201 and 488 have a masthead note.
 - **Issue names.** Every article record names its issue the same way: "MUFON UFO Journal no. 193 (March 1984)" or "Skylook
   no. 28 (March 1970)", with a slash for the double-month issues ("MUFON UFO Journal no. 195 (May/June 1984)"). The number is
   the one printed on the cover; section 2 lists the four places where it differs from the IAPSOP file label.
@@ -35,8 +35,8 @@ attributed analyses, side by side.
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 7 | 485 files in the publisher's counts |
-| Documents | 1507 | 1420 verified_ocr, 64 verified, 9 known_unlocated, 8 secondary_only, 4 located, 2 sought |
-| Events | 109 |  |
+| Documents | 1521 | 1424 verified_ocr, 74 verified, 9 known_unlocated, 8 secondary_only, 4 located, 2 sought |
+| Events | 122 |  |
 | Analyses | 5 | 5 different authors |
 | People | 6 |  |
 | Conflicts | 5 | 5 open |
@@ -584,7 +584,7 @@ editor writes in no. 14 of a three-month suspension (`doc-skylook-1969-01-no14-m
 The doubt about "192 or 193" for March 1984 is closed: the number is 193. In a sample of 20 article records from 20 issues
 (1968 to 2006) the printed number and month agreed with the record every time.
 
-**Issue titles.** The 1,463 article records carry 458 distinct issue titles, one form for all (see "At a glance"). Fifteen
+**Issue titles.** The 1,477 article records carry 459 distinct issue titles, one form for all (see "At a glance"). Fifteen
 masthead notes and one earlier record of November 1976 (no. 108) were brought into the same form. Six records, of items that span
 more than one issue or that are leads, name no issue and have no issue title.
 
@@ -600,8 +600,8 @@ on the 12th MUFON symposium, pp. 3-10, no. 163).
 
 Grouped by this archive; the magazine had no releases in the archival sense. Count is the IAPSOP files of nos. 1-102, with nos. 6-7 and 12-13 as double issues and no. 96 missing. Mrs. Norma E. Short was editor from no. 1, with John F. Kuhns as publisher, and both editor and publisher from January 1969 to January 1974; Dwight Connelly was editor and publisher from February 1974 to May 1976. Skylook became the official publication of the Midwest UFO Network in mid-1969 (no. 20, July 1969).
 
-- **Records listed (files and documents about the release):** 425 (380 verified_ocr, 43 verified, 1 known_unlocated, 1 sought)
-- **Events with files in this release (23):** `evt-cape-kamenny-1967-12-03`, `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-eaton-indiana-police-1973-10-09`, `evt-kazakhstan-1960-08-16`, `evt-kislovodsk-1967-08-08`, `evt-south-russia-crescent-1967-07-17`, `evt-spitsbergen-1952`, `evt-ussr-crescents-1967-09-04`, `evt-ussr-crescents-1967-09-19`, `evt-duncan-bc-1970-01-01`, `evt-airship-wave-1896-1897`, `evt-cincinnati-bell-jar-humanoid-1973-10-12`, `evt-columbia-missouri-1973-06-28`, `evt-galesburg-moline-1967`, `evt-kherson-1966-10-20`, `evt-new-berlin-new-york-1964-11-25`, `evt-ogra-latvia-1965-07-26`, `evt-socorro-new-mexico-1964-04-24`, `evt-st-louis-fireball-1969-06-05`, `evt-umvuma-beit-bridge-1974`, `evt-valensole-1965-07-01`, `evt-walton-arizona-1975-11-05`
+- **Records listed (files and documents about the release):** 432 (381 verified_ocr, 49 verified, 1 known_unlocated, 1 sought)
+- **Events with files in this release (28):** `evt-cape-kamenny-1967-12-03`, `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-eaton-indiana-police-1973-10-09`, `evt-kazakhstan-1960-08-16`, `evt-kislovodsk-1967-08-08`, `evt-south-russia-crescent-1967-07-17`, `evt-spitsbergen-1952`, `evt-ussr-crescents-1967-09-04`, `evt-ussr-crescents-1967-09-19`, `evt-duncan-bc-1970-01-01`, `evt-airship-wave-1896-1897`, `evt-cincinnati-bell-jar-humanoid-1973-10-12`, `evt-columbia-missouri-1973-06-28`, `evt-galesburg-moline-1967`, `evt-kherson-1966-10-20`, `evt-new-berlin-new-york-1964-11-25`, `evt-ogra-latvia-1965-07-26`, `evt-socorro-new-mexico-1964-04-24`, `evt-st-louis-fireball-1969-06-05`, `evt-umvuma-beit-bridge-1974`, `evt-valensole-1965-07-01`, `evt-walton-arizona-1975-11-05`, `evt-canterbury-new-hampshire-1972-05-13`, `evt-piedmont-missouri-1973` and 3 more
 - **Where sources disagree:** `cf-mufon-journal-skylook-founder`, `cf-mufon-journal-network-founders`
 
 ### P2-HAUCK: Under Dennis William Hauck (June 1976 to August 1977), 1976-06 (15 files in the publisher's count)
@@ -609,14 +609,14 @@ Grouped by this archive; the magazine had no releases in the archival sense. Cou
 IAPSOP files of nos. 103-117. No. 103 (June 1976) is the first under the name MUFON UFO Journal and names Hauck as editor; he announces his resignation in no. 117 (August 1977).
 
 - **Records listed (files and documents about the release):** 73 (73 verified_ocr)
-- **Events with files in this release (6):** `evt-nemingha-1976-03-22`, `evt-fencehouses-1976-09-03`, `evt-pascagoula-mississippi-1973-10-11`, `evt-petite-ile-reunion-1975-02-14`, `evt-santa-ana-california-1965-08-03`, `evt-walton-arizona-1975-11-05`
+- **Events with files in this release (7):** `evt-nemingha-1976-03-22`, `evt-fencehouses-1976-09-03`, `evt-pascagoula-mississippi-1973-10-11`, `evt-petite-ile-reunion-1975-02-14`, `evt-santa-ana-california-1965-08-03`, `evt-walton-arizona-1975-11-05`, `evt-santa-ana-california-1973-01-02`
 
 ### P3-HALL: Under Richard Hall (September 1977 to July 1983), 1977-09 (68 files in the publisher's count)
 
 IAPSOP files of nos. 118-185; nos. 132, 133 and 134 are double-month issues. The mastheads of September 1977, November 1977 and July 1983 name Hall as editor. No. 117 says Hall completed the September 1977 issue, that Walter Andrus was assembling the October issue and that a new editor was still to be selected. Hall's resignation is printed in no. 185 (July 1983).
 
-- **Records listed (files and documents about the release):** 213 (207 verified_ocr, 2 secondary_only, 2 verified, 2 known_unlocated)
-- **Events with files in this release (31):** `evt-cape-kamenny-1967-12-03`, `evt-cash-landrum-texas-1980-12-29`, `evt-del-rio-texas-1950`, `evt-hill-new-hampshire-1961-09-19`, `evt-kingman-arizona-1953`, `evt-kislovodsk-1967-08-08`, `evt-laredo-mexico-1948`, `evt-linke-gleimershausen-1952`, `evt-roswell-1947`, `evt-santa-maria-azores-1954-09-21`, `evt-south-russia-crescent-1967-07-17`, `evt-spitsbergen-1947`, `evt-spitsbergen-1952`, `evt-ussr-crescents-1967-09-04`, `evt-ussr-crescents-1967-09-19`, `evt-ussr-crescents-1967-10-18`, `evt-valentich-bass-strait-1978-10-21`, `evt-animal-mutilations-1970s`, `evt-arnold-mount-rainier-1947-06`, `evt-chicago-lakefront-1954-04-08`, `evt-emilcin-poland-1978-05-10`, `evt-kaikoura-new-zealand-1978-12`, `evt-mansfield-ohio-helicopter-1973-10-18`, `evt-marzano-torriglia-1978-12-06`, `evt-mosjoen-norway-1954-08-20` and 6 more
+- **Records listed (files and documents about the release):** 216 (207 verified_ocr, 5 verified, 2 secondary_only, 2 known_unlocated)
+- **Events with files in this release (32):** `evt-cape-kamenny-1967-12-03`, `evt-cash-landrum-texas-1980-12-29`, `evt-del-rio-texas-1950`, `evt-hill-new-hampshire-1961-09-19`, `evt-kingman-arizona-1953`, `evt-kislovodsk-1967-08-08`, `evt-laredo-mexico-1948`, `evt-linke-gleimershausen-1952`, `evt-roswell-1947`, `evt-santa-maria-azores-1954-09-21`, `evt-south-russia-crescent-1967-07-17`, `evt-spitsbergen-1947`, `evt-spitsbergen-1952`, `evt-ussr-crescents-1967-09-04`, `evt-ussr-crescents-1967-09-19`, `evt-ussr-crescents-1967-10-18`, `evt-valentich-bass-strait-1978-10-21`, `evt-animal-mutilations-1970s`, `evt-arnold-mount-rainier-1947-06`, `evt-chicago-lakefront-1954-04-08`, `evt-emilcin-poland-1978-05-10`, `evt-kaikoura-new-zealand-1978-12`, `evt-mansfield-ohio-helicopter-1973-10-18`, `evt-marzano-torriglia-1978-12-06`, `evt-mosjoen-norway-1954-08-20` and 7 more
 - **Where sources disagree:** `cf-mufon-journal-hall-term`
 
 ### P4-PRATT: Under Bob Pratt (August 1983 to September 1984), 1983-08 (12 files in the publisher's count)
@@ -630,23 +630,23 @@ IAPSOP files of nos. 186-197, with nos. 195 and 196 as double-month issues. By n
 
 IAPSOP files of nos. 198-355. The start (October 1984) and the end (November 1997) are given in nos. 354 and 355; the masthead of no. 201 (January 1985) names Stacy as editor.
 
-- **Records listed (files and documents about the release):** 319 (305 verified_ocr, 6 verified, 3 located, 2 secondary_only, 2 known_unlocated, 1 sought)
-- **Events with files in this release (43):** `evt-ariel-school-1994`, `evt-aviano-nato-base-1977-07-01`, `evt-boylan-groom-range-1992`, `evt-boylan-tejon-ranch-1992-04`, `evt-cash-landrum-texas-1980-12-29`, `evt-council-bluffs-car-stall-1980-02-11`, `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-groom-lake-road-viewings-1989`, `evt-gulf-breeze-florida-1987-11-11`, `evt-harrisburg-pennsylvania-1989`, `evt-kingman-arizona-1953`, `evt-kirtland-afb-new-mexico-1980-08-08`, `evt-mj12-cutler-twining-find-1985-07`, `evt-mj12-public-release-1987`, `evt-montana-film-1950`, `evt-pereslavl-zalessky-1990-03-21`, `evt-phoenix-lights-1997`, `evt-roswell-1947`, `evt-spitsbergen-1947`, `evt-spitsbergen-1952`, `evt-ukraine-icbm-base`, `evt-vandenberg-big-sur-1964`, `evt-bariloche-argentina-1995-07-31`, `evt-belgian-wave-1989-1990` and 18 more
+- **Records listed (files and documents about the release):** 321 (306 verified_ocr, 7 verified, 3 located, 2 secondary_only, 2 known_unlocated, 1 sought)
+- **Events with files in this release (47):** `evt-ariel-school-1994`, `evt-aviano-nato-base-1977-07-01`, `evt-boylan-groom-range-1992`, `evt-boylan-tejon-ranch-1992-04`, `evt-cash-landrum-texas-1980-12-29`, `evt-council-bluffs-car-stall-1980-02-11`, `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-groom-lake-road-viewings-1989`, `evt-gulf-breeze-florida-1987-11-11`, `evt-harrisburg-pennsylvania-1989`, `evt-kingman-arizona-1953`, `evt-kirtland-afb-new-mexico-1980-08-08`, `evt-mj12-cutler-twining-find-1985-07`, `evt-mj12-public-release-1987`, `evt-montana-film-1950`, `evt-pereslavl-zalessky-1990-03-21`, `evt-phoenix-lights-1997`, `evt-roswell-1947`, `evt-spitsbergen-1947`, `evt-spitsbergen-1952`, `evt-ukraine-icbm-base`, `evt-vandenberg-big-sur-1964`, `evt-bariloche-argentina-1995-07-31`, `evt-belgian-wave-1989-1990` and 22 more
 - **Where sources disagree:** `cf-mufon-journal-stacy-start`, `cf-mufon-journal-stacy-resignation`
 
 ### P6-CONNELLY: Under Dwight Connelly (December 1997 to January 2007), 1997-12 (110 files in the publisher's count)
 
 IAPSOP files of nos. 356-465. Connelly's second term: no. 354 announces the start with December 1997, and the masthead of no. 465 (January 2007) still names him.
 
-- **Records listed (files and documents about the release):** 372 (364 verified_ocr, 3 secondary_only, 3 verified, 1 located, 1 known_unlocated)
-- **Events with files in this release (32):** `evt-air-defense-alert-1950-12-06`, `evt-air-france-3532-1994-01-28`, `evt-aviano-nato-base-1977-07-01`, `evt-cash-landrum-texas-1980-12-29`, `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-fox-lake-carmacks-pelly-crossing-yukon-1996-12-11`, `evt-hill-new-hampshire-1961-09-19`, `evt-kingman-arizona-1953`, `evt-pereslavl-zalessky-1990-03-21`, `evt-phoenix-lights-1997`, `evt-phoenix-lights-january-1998`, `evt-phoenix-paradise-valley-1995-02-06`, `evt-roswell-1947`, `evt-airship-wave-1896-1897`, `evt-aztec-new-mexico-1948`, `evt-cape-girardeau-missouri-1941`, `evt-colares-1977`, `evt-flatwoods-west-virginia-1952-09-12`, `evt-lakenheath-bentwaters-1956-08-13`, `evt-levelland-texas-1957-11-02`, `evt-malmstrom-1967`, `evt-mexico-air-force-ir-video-2004-03-05`, `evt-operacao-prato-1977`, `evt-pascagoula-mississippi-1973-10-11` and 7 more
+- **Records listed (files and documents about the release):** 374 (366 verified_ocr, 3 secondary_only, 3 verified, 1 located, 1 known_unlocated)
+- **Events with files in this release (36):** `evt-air-defense-alert-1950-12-06`, `evt-air-france-3532-1994-01-28`, `evt-aviano-nato-base-1977-07-01`, `evt-cash-landrum-texas-1980-12-29`, `evt-del-rio-texas-1950`, `evt-delphos-kansas-1971`, `evt-fox-lake-carmacks-pelly-crossing-yukon-1996-12-11`, `evt-hill-new-hampshire-1961-09-19`, `evt-kingman-arizona-1953`, `evt-pereslavl-zalessky-1990-03-21`, `evt-phoenix-lights-1997`, `evt-phoenix-lights-january-1998`, `evt-phoenix-paradise-valley-1995-02-06`, `evt-roswell-1947`, `evt-airship-wave-1896-1897`, `evt-aztec-new-mexico-1948`, `evt-cape-girardeau-missouri-1941`, `evt-colares-1977`, `evt-flatwoods-west-virginia-1952-09-12`, `evt-lakenheath-bentwaters-1956-08-13`, `evt-levelland-texas-1957-11-02`, `evt-malmstrom-1967`, `evt-mexico-air-force-ir-video-2004-03-05`, `evt-operacao-prato-1977`, `evt-pascagoula-mississippi-1973-10-11` and 11 more
 
 ### P7-CARRION-PETERSEN: Under James Carrion and Sally Petersen (February 2007 to December 2008), 2007-02 (23 files in the publisher's count)
 
 IAPSOP files of nos. 466-488. Mastheads: James Carrion interim editor (February 2007); Carrion executive editor and Sally Petersen managing editor (March 2007); Sally Petersen editor (December 2008).
 
 - **Records listed (files and documents about the release):** 45 (43 verified_ocr, 1 verified, 1 known_unlocated)
-- **Events with files in this release (10):** `evt-ohare-chicago-2006-11-07`, `evt-ohare-tower-sighting-1951`, `evt-ohare-united-employees-2001`, `evt-roswell-1947`, `evt-stephenville-texas-2008-01-08`, `evt-chulucanas-peru-2001-10`, `evt-kelly-hopkinsville-kentucky-1955-08-21`, `evt-npc-pilots-press-conference-2007-11-12`, `evt-portage-county-ohio-chase-1966-04-17`, `evt-socorro-new-mexico-1964-04-24`
+- **Events with files in this release (11):** `evt-ohare-chicago-2006-11-07`, `evt-ohare-tower-sighting-1951`, `evt-ohare-united-employees-2001`, `evt-roswell-1947`, `evt-stephenville-texas-2008-01-08`, `evt-chulucanas-peru-2001-10`, `evt-kelly-hopkinsville-kentucky-1955-08-21`, `evt-npc-pilots-press-conference-2007-11-12`, `evt-portage-county-ohio-chase-1966-04-17`, `evt-socorro-new-mexico-1964-04-24`, `evt-minot-afb-b52-1968`
 
 ### Further releases
 
@@ -683,7 +683,7 @@ _Generated from the records by `python build/tidy.py`; do not edit by hand._
 
 ## 5. Member records
 
-The collection's members are every document record of the magazine (1,495) and every event that cites one of them (109).
+The collection's members are every document record of the magazine (1,509) and every event that cites one of them (122).
 Each record is also listed in the release (section 3) its issue belongs to. 53 of the records were made before the run was
 read, for the events they belong to, from copies found elsewhere (the Internet Archive, The Black Vault, web
 transcriptions) or from citations; some are leads not yet located. The others were made from the IAPSOP files, a few
