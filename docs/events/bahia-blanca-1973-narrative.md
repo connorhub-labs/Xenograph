@@ -32,7 +32,7 @@ The police found the truck on the shoulder at Villa Bordeu with the jack in plac
 
 ## 4. Memory returns
 
-Gente and APRO say he remembered everything on Tuesday 30 October, waking in the Municipal Hospital. Banchs has Monday the 29th. A Bahia Blanca journalist, Eduardo Cenci, in an account quoted by Agencia DIB, describes visiting him at about midday on the 29th, when he could say little more than that he had seen a large light and three people, and finding him at half past four that afternoon at a relative's house, able to tell the whole story (`doc-dib-2024-06-metayer-bahia-blanca`; `cf-bahia-blanca-memory`). Cenci says he put the hospital interview on local television that evening.
+Gente and APRO say he remembered everything on Tuesday 30 October, waking in the Municipal Hospital. Banchs has Monday the 29th. A Bahia Blanca journalist, Eduardo Cenci, in an account quoted by Agencia DIB, describes visiting him in hospital at about midday on the 29th, when he could say little more than that he had seen a large light and three people, and finding him at half past four the next afternoon, the 30th, at a relative's house, able to tell the whole story (`doc-dib-2024-06-metayer-bahia-blanca`; `cf-bahia-blanca-memory`). Cenci says he put the hospital interview on local television on the evening of the 29th.
 
 Gente spent about two days with him. Its questions and answers say he did not appear to be lying: what he said of his Saturday was checked, doctors had recorded the amnesia, he had looked for the police rather than the press and had asked no money. It also set out two weak points, that only he saw so strong a light and that he should have walked so far in confusion, and offered a reply to each (`ana-gente-1973-serra-bahia-blanca`). The psychiatrist Eduardo Mata gave the magazine a preliminary view before a full examination: he tentatively proposed Korsakov's syndrome, a disorder of memory, which a shock that night might have produced, and also held that the man's plainness and concern with everyday things counted against his inventing the story (`ana-mata-1973-bahia-blanca`).
 
@@ -86,7 +86,7 @@ In 2021 members of a Rosario ufology group found him, and Fernando Soto Roland d
 |---|---|---|
 | After the finger was touched | He fainted and remembered nothing until the rail wagons (`doc-gente-1973-11-08-serra-bahia-blanca`) | Taken up on a ray of light into a room with screens, a radio voice and warnings (sessions; press from January 1974) |
 | Hoses or cables | Not in his account (Gente mentions only hearsay that visitors take power) | A hose to high-tension wires and another to a lagoon (January 1974) |
-| Suits and gloves | Lead-grey suits, yellow boots and gloves | Silvery suits, yellow-orange gloves (tape excerpt, July 1974); orange boots and gloves (Cenci, quoted 2024) |
+| Suits and gloves | Lead-grey suits, yellow boots and gloves | Silvery suits, yellow-orange gloves (tape excerpt, July 1974); orange boots and gloves (Cenci's interview of 30 October 1973, quoted 2024) |
 | Time aboard | None told | 40-45 minutes; 1.5 hours; about half an hour; about an hour; 25 minutes unaccounted for |
 | Time of the stop | About 1:15 | 1:00 (2024), 1:30 (2013) |
 | Height of the object | About 7 m | About 4 m up and 10 m away (September 1974) |
