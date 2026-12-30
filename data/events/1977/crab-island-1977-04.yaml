@@ -22,6 +22,7 @@ members:
   reports:
     - rpt-1977-04-25-crab-island-boat
   documents:
+    - doc-mufon-1987-08-pratt-letter-from-brazil
     - doc-wikipedia-pt-operacao-prato
     - doc-oliberal-1977-07-14-maranhao
     - doc-marinha-1977-11-23-informe-045
@@ -161,6 +162,12 @@ timeline:
     sources:
       - ref: doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
         strength: secondary_only
+  - when: 'Aug 1987 (MUFON UFO Journal)'
+    start: '1987-08'
+    what: 'MUFON UFO Journal no. 232 (pp. 14-18): Bob Pratt''s "Letter from Brazil" on his September 1986 visit retells the Crab Island case he investigated in 1978. He says that on the night of 25-26 April 1977 the four men did not wake until about 6 the next morning, when one man was dead in his hammock, a brother was badly burned and a cousin less so, that he spent a month in São Luís on the case, that police told him there was no evidence of a fire on the boat or on the river bank, and that hypnosis by a physician did not bring the night back. He also describes a second case, in which four men sailed on 28 April 1986, three lost consciousness on 30 April and a fourth was found dead the next day.'
+    sources:
+      - ref: doc-mufon-1987-08-pratt-letter-from-brazil
+        strength: verified_ocr_or_transcription
 conflicts:
   - id: cf-crab-island-date
     record: rpt-1977-04-25-crab-island-boat
@@ -231,7 +238,25 @@ conflicts:
       - value: A light from an object entering the hold (O Liberal, as summarised by Wikipedia PT)
         refs:
           - doc-wikipedia-pt-operacao-prato
+      - value: 'Pratt writes that police told him there was no evidence of a fire on the boat or on the banks of the river, and that a doctor listed emotional shock as the cause of death (MUFON UFO Journal, Aug 1987)'
+        refs:
+          - doc-mufon-1987-08-pratt-letter-from-brazil
     next_step: Find the death certificate and any police inquiry.
+  - id: cf-crab-island-wake-time
+    record: rpt-1977-04-25-crab-island-boat
+    field: observed.end
+    description: 'When the survivors woke on the morning after the night of 25-26 April 1977.'
+    status: open
+    candidates:
+      - value: 'about 5 a.m. on 26 April'
+        refs:
+          - doc-wikipedia-pt-operacao-prato
+          - doc-revistaufo-2015-07-11-estranhas-mortes-ilha-caranguejos
+      - value: 'about 6 the next morning (Pratt, MUFON UFO Journal, Aug 1987; the Flying Saucer Review printing of 1989 gives the same)'
+        refs:
+          - doc-mufon-1987-08-pratt-letter-from-brazil
+          - doc-fsr-1989-03-pratt-field-investigation-trip-brazil-1986
+    next_step: 'The police file or the 1977 press accounts.'
 open_questions:
   - id: oq-crab-island-date
     question: What was the true date, late April or mid-May?
