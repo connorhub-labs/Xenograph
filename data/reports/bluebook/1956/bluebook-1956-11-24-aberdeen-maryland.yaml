@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 145, November 1956 list, entry 17
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28968438, PDF p. 1
+    item: record card, NAID 28968438
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 159
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -24,6 +31,14 @@ observed:
     pages: PDF p. 159
     verification: verified_ocr
     note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+  duration:
+    as_written: five minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28968438, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Aberdeen, Maryland
   status: known
@@ -35,9 +50,12 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 November 1956 at Aberdeen, Maryland. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 24 November 1956 at Aberdeen, Maryland summarizes the sighting:
+  "One object like a rocket. Object appeared directly across flight path of observer''s a/c 30 to 40 miles in front. Est.
+  trajectory of obj would make contact w/ground to the east of Aberdeen, Md. Observer also stated he noted a fire in the approx
+  area of the objs contact w/ground about 10 minutes after time of contact."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -45,10 +63,28 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 145, November 1956 list, entry 17
   verification: verified_ocr
+- text: 'The record card gives: place "Aberdeen, Maryland"; date 1956-11-24; time "GMT 25/0023Z"; course "east"; source "Civilian
+    (Airline Pilot)"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28968438, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28968438, PDF p. 1
+    verification: verified_ocr
+    value: 1

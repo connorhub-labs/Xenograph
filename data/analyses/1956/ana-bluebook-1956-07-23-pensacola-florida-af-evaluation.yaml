@@ -9,11 +9,12 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The case listing is undated; no evaluation date was copied from the record card.
+method: Blue Book's case evaluation as entered in its typed case listing, with the conclusion and comments on the case's record
+  card. The rest of the case file was not read.
 evidence_docs:
 - doc-nara-1976-t1206-roll-1-index
+- doc-nara-597821-bluebook-record-cards-1956
 evaluation_as_written: Aircraft
 points:
 - claim: Blue Book's case listing evaluates this entry as a plane.
@@ -24,10 +25,31 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: Blue Book's record card gives the conclusion "Was Aircraft".
+  as_written: Was Aircraft
+  evidence:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28966399, PDF p. 1
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+- claim: 'The record card''s comment or analysis reads: "Initial rpt of sighting received fm Hq Air Proving Ground Command,
+    Eglin AFB, Fla. via AF Form 112. Concur w/rpting officer that this sighting caused by a night air refuel operation. Air
+    refuel operations were conducted continuously fm Eglin to Panama City between 24/0140Z Jul. to 24/0450Z Jul 56. Operations
+    were conducted at 15,000 ft involving two F-100''s & one KB-50. Landing & search lights kept on continuously w/F100-s
+    coming in & refueling,departing,& returning repeatedly. Fighter planes at times in very close to KB for as long as ten
+    mins. Evaluation A/C"'
+  evidence:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28966399, PDF p. 1
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+limitations: Read by a model from page images of the listing and the record card; the rest of the case file was not opened.
 verification: verified_ocr
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; record card added on 2026-12-31
+  updated: '2026-12-31'

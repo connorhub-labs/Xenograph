@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 150, April 1957 list, entry 33
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1957
+    pages: NARA NAID 28969693, PDF p. 1
+    item: record card, NAID 28969693
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 164
     item: file 4707
@@ -15,7 +21,8 @@ source_ref:
     item: file 4707
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -41,8 +48,8 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 April 1957 at English Channel, Blue Book file 4707.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 29 April 1957 at English Channel summarizes the sighting: "Object
+  flying in excess of 900 mph picked up on Radar screen. Jets scrambled and contact made. Possible test a/c."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -50,10 +57,28 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 150, April 1957 list, entry 33
   verification: verified_ocr
+- text: 'The record card gives: place "English Channel (France England)"; date 1957-04-29; time "9 pm [struck out] / 29/2100Z";
+    source "News Clipping"; type of observation: ground radar and air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1957
+  pages: NARA NAID 28969693, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1957
+    pages: NARA NAID 28969693, PDF p. 1
+    verification: verified_ocr
+    value: 1

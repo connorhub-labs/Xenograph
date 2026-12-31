@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 19, April 1960 list, entry 2
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1960
+    pages: NARA NAID 28986634, PDF p. 1
+    item: record card, NAID 28986634
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 226
     item: file 6718
@@ -15,7 +21,8 @@ source_ref:
     item: file 6718
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read again
       in NARA's margin at higher resolution; it follows the run of numbers on the page.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 19, April 1960 list, entry 2
+    verification: verified_ocr
+  duration:
+    as_written: '''Slow compared to meteor'''
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1960
+    pages: NARA NAID 28986634, PDF p. 1
     verification: verified_ocr
 location:
   as_written: New Mexico - Texas Area
@@ -47,9 +62,12 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 16 April 1960 at New Mexico - Texas Area, Blue Book
-  file 6718. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 16 April 1960 at New Mexico - Texas Area summarizes the sighting:
+  "1. Round, changing to elongated shape, size of half dollar, green changing to orange, sparks and fire trail developed after
+  initial sighting. Object burned out almost abruptly. Air sighting. 2. Round object with tear drop tail gave off bluish-white
+  light. One report saw object break into pieces and fall away. Burned out in four seconds. Multiple sighting."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -57,10 +75,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer/Multi.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 19, April 1960 list, entry 2
   verification: verified_ocr
+- text: 'The record card gives: place "New Mexico-Texas Area"; date 1960-04-16; time "170202Z Apr 60"; course "ENE-SW"; source
+    "Civilian and Military"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1960
+  pages: NARA NAID 28986634, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1960
+    pages: NARA NAID 28986634, PDF p. 1
+    verification: verified_ocr
+    value: 1

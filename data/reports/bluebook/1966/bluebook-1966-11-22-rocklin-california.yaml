@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 39, November 1966 list, entry 28
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302558662, PDF p. 1
+    item: record card, NAID 302558662
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1966-11-23,
+      the listing 1966-11-22.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 399
     item: file 11182
@@ -15,7 +22,8 @@ source_ref:
     item: file 11182
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -28,6 +36,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 39, November 1966 list, entry 28
     verification: verified_ocr
+  duration:
+    as_written: 30 minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302558662, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Rocklin, California
   status: known
@@ -39,9 +55,13 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 22 November 1966 at Rocklin, California, Blue Book file
-  11182. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 22 November 1966 at Rocklin, California summarizes the sighting:
+  "Observer watched an object that compared to a orange street light about two blocks away. As the object came closer a half-dozen
+  smaller lights in a row-like configuration were observed. The object moved and stopped at random- sometimes flashing much
+  brighter than it had been before. Object was not in view during the entire thirty minutes. It dimmed until hardly visible
+  then appeared again as it moved. The observer could not furnish any information on directions. The description is consistent
+  with that of an aircraft observation in many ways; however, there is not information to reach such a conclusion."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -49,10 +69,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 39, November 1966 list, entry 28
   verification: verified_ocr
+- text: 'The record card gives: place "Rocklin, Calif."; date 1966-11-23; time "23/0750Z"; course "N/A"; source "Civilian";
+    type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1966
+  pages: NARA NAID 302558662, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302558662, PDF p. 1
+    verification: verified_ocr
+    value: 1

@@ -5,13 +5,19 @@ source_ref:
   document: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 149, August 1956 list, entry 30
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28966725, PDF p. 1
+    item: record card, NAID 28966725
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1956-08-08,
+      the listing 1956-08.
+    verification: verified_ocr
   - ref: doc-nara-t1206-roll-25
     item: file 4267
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages
-    for 20 July to 12 September 1956). The case file itself was not opened. File number as read in NARA's margin by a model;
-    not cross-checked, may be off by one entry.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -23,6 +29,14 @@ observed:
     extractor: claude-sonnet-5-5@2026-12-08
     ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 149, August 1956 list, entry 30
+    verification: verified_ocr
+  duration:
+    as_written: five hours
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28966725, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Kingsville, Canada
@@ -36,15 +50,19 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - law_enforcement
-summary: Index-only record. Blue Book's case listing has a case dated August 1956 (day not legible) at Kingsville, Canada,
-  Blue Book file 4267. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under August 1956 at Kingsville, Canada summarizes the sighting: "Two
+  round, yellow-white objects approximately 15 feet in diameter as viewed through binoculars. Moved slowly in circles and
+  in sight for 5 hours. Observed to the south at 30 dgrs elevation then moved slowly to the west. One object at 90dgr azimuth
+  other at 180 dgr."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Canadian Police.'
   origin: extracted
@@ -52,3 +70,19 @@ details:
   pages: PDF p. 149, August 1956 list, entry 30
   verification: verified_ocr
   as_written: Canadian Police
+- text: 'The record card gives: place "Kingsville, Canada (Ontario)"; date 1956-08-08; time "09/0415Z"; course "slowly west";
+    source "Canadian Police"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28966725, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: two
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28966725, PDF p. 1
+    verification: verified_ocr
+    value: 2

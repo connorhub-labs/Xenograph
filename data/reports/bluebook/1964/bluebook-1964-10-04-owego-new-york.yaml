@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 117, October 1964 list, entry 5
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302535973, PDF p. 1
+    item: record card, NAID 302535973
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 323
     item: file 9126
@@ -17,7 +23,8 @@ source_ref:
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number only partly
       legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible
       digits agree with.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -30,6 +37,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 117, October 1964 list, entry 5
     verification: verified_ocr
+  duration:
+    as_written: 5 Minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302535973, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Owego, New York
   status: known
@@ -41,9 +56,13 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 4 October 1964 at Owego, New York, Blue Book file 9126.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 4 October 1964 at Owego, New York summarizes the sighting: "No
+  sound. Objects disappeared behind woods. Dark night. Object bright like lightbulb. Light flashed, other motion steady. Object
+  had one RED flashing light and three white lights that were steady. Red light on top. White lights underneath. Flight East
+  to West turning North. Observation at 15 deg elevation (just above horizon). Initial sighting in North. Flight to South
+  then East to West and finally turning North at disappearance behind trees. Total duration, 5 minutes. Speed slow about 60
+  mph estimate. Object believed to be only 200 yds away. Size of about 15 ft long."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -51,10 +70,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 117, October 1964 list, entry 5
   verification: verified_ocr
+- text: 'The record card gives: place "Owego, New York"; date 1964-10-04; time "05/0045Z"; course "Maneuvered"; source "Civilian";
+    type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1964
+  pages: NARA NAID 302535973, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302535973, PDF p. 1
+    verification: verified_ocr
+    value: 1

@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 81, January 1953 list, entry 14
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1953
+    pages: NARA NAID 28952567, PDF p. 1
+    item: record card, NAID 28952567
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 90
     item: file 2324
@@ -15,7 +21,8 @@ source_ref:
     item: file 2324
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
       NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -29,6 +36,14 @@ observed:
     pages: PDF p. 90
     verification: verified_ocr
     note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+  duration:
+    as_written: 2 Min.
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1953
+    pages: NARA NAID 28952567, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Misawa AB, Japan
   status: known
@@ -40,16 +55,20 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 9 January 1953 at Misawa AB, Japan, Blue Book file 2324.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: 'Blue Book''s record card for the case listed under 9 January 1953 at Misawa AB, Japan summarizes the sighting: "Visual:
+  Stationary light which continuously changed color from red to white to green. No aerodynamic features were observed. Observed
+  by AF pilot of F-94 a/c at altitude of 35,000'' for a period of one minute. Radar: Object appeared on radar scope of F-94
+  a/c as a weak fuzzy stationary speck for a period of 2 minutes."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Air Vis & RADAR.'
   origin: extracted
@@ -57,6 +76,12 @@ details:
   pages: PDF p. 81, January 1953 list, entry 14
   verification: verified_ocr
   as_written: Air Vis & RADAR
+- text: 'The record card gives: place "Misawa AFB, Japan"; date 1953-01-09; time "9/0950Z"; course "Reported Stationary";
+    source "AF Pilot & Radar Obs."; type of observation: air visual and air intercept radar.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1953
+  pages: NARA NAID 28952567, PDF p. 1
+  verification: verified_ocr
 sensors:
 - kind: radar
   status: known
@@ -65,3 +90,13 @@ sensors:
   - ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 81, January 1953 list, entry 14
     verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1953
+    pages: NARA NAID 28952567, PDF p. 1
+    verification: verified_ocr
+    value: 1

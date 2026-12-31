@@ -9,11 +9,12 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The case listing is undated; no evaluation date was copied from the record card.
+method: Blue Book's case evaluation as entered in its typed case listing, with the conclusion and comments on the case's record
+  card. The rest of the case file was not read.
 evidence_docs:
 - doc-usaf-bb-case-listing-1959-1965
+- doc-nara-597821-bluebook-record-cards-1964
 evaluation_as_written: 1. Sighting (INSUFFICIENT DATA) | 2. Photo (INSUFFICIENT CLARITY)
 points:
 - claim: Blue Book's case listing evaluates this entry as two or more evaluations, numbered in the listing.
@@ -24,10 +25,29 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: 'Blue Book''s record card gives the conclusion "SIGHTING: (INSUFFICIENT DATA FOR EVALUATION) PHOTO: (INSUFFICIENT
+    CLARITY)".'
+  as_written: 'SIGHTING: (INSUFFICIENT DATA FOR EVALUATION) PHOTO: (INSUFFICIENT CLARITY)'
+  evidence:
+  - ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302533750, PDF p. 1
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+- claim: 'The record card''s comment or analysis reads: "COMMENTS: The case was not received untill 9 Feb 65, at which time
+    it was too late to investigate it. There was no definite object on the negative, only what appears to be the distorted
+    image of some light source. There is not sufficient clarity to identify the light source itself."'
+  evidence:
+  - ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302533750, PDF p. 1
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+limitations: Read by a model from page images of the listing and the record card; the rest of the case file was not opened.
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; record card added on 2026-12-31
+  updated: '2026-12-31'

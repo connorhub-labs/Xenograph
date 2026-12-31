@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 142, August 1965 list, entry 26
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302542566, PDF p. 1
+    item: record card, NAID 302542566
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 348
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -23,6 +30,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 142, August 1965 list, entry 26
     verification: verified_ocr
+  duration:
+    as_written: 45 - 90 Seconds
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302542566, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Newport News, Virginia
   status: known
@@ -34,9 +49,15 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 14 August 1965 at Newport News, Virginia. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+summary: 'Blue Book''s record card for the case listed under 14 August 1965 at Newport News, Virginia summarizes the sighting:
+  "Round object like a star. Reflected sunlight, yellow to orange color. Observer looking at Northern Cross. During the sighting
+  the object changed intensity and appeared to gain in magnitude with each change in course. Ground Visual. No optical aids.
+  Stars up to 5th magnitude were visible. 45-90 seconds under observation. Sighting at 2125 Local. Sighting within Cygnus.
+  Object very dim. between 2.5 and 4.5 stellar magnitude. Course changes very abrupt. Sunset at 1852, end of Astro Twilight
+  2027. Conversion for DST and Longitude Sunset 1956, End of twilight 2116. Sun had set for 31 minutes. Object would be at
+  over 100 miles altitude in order to reflect sunlight. Assumed source of light therefore NOT reflected sunlight. Object passed
+  through approximately 30 degrees of arc."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -44,10 +65,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 142, August 1965 list, entry 26
   verification: verified_ocr
+- text: 'The record card gives: place "Newport News, Virginia"; date 1965-08-14; time "15/0125Z"; course "Erratic to NE";
+    source "Military"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1965
+  pages: NARA NAID 302542566, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302542566, PDF p. 1
+    verification: verified_ocr
+    value: 1

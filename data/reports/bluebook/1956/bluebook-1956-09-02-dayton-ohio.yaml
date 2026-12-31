@@ -5,13 +5,18 @@ source_ref:
   document: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 154, September 1956 list, entry 5
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967338, PDF p. 1
+    item: record card, NAID 28967338
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-t1206-roll-26
     item: file 4365
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages
-    for 20 July to 12 September 1956). The case file itself was not opened. File number as read in NARA's margin by a model;
-    not cross-checked, may be off by one entry.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -24,6 +29,14 @@ observed:
     ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 154, September 1956 list, entry 5
     verification: verified_ocr
+  duration:
+    as_written: 39-40 minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967338, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Dayton, Ohio
   status: known
@@ -35,9 +48,11 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 2 September 1956 at Dayton, Ohio, Blue Book file 4365.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 2 September 1956 at Dayton, Ohio summarizes the sighting: "One
+  object oval. About size of basketball & yellow-green in color. Object 15-20 ft around & 8-10 ft thick. Obj moved slowly
+  & seemed to hover 5 to6 ft above ground. Moved toward observr until 150ft away, at which time observr shined flashlight
+  on obj. Obj disappeared instantly. Brightness of obj lit area for diameter of 5 to 6 feet."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -45,10 +60,28 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a private observer (name blacked out on this copy).'
   origin: extracted
   ref: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 154, September 1956 list, entry 5
   verification: verified_ocr
+- text: 'The record card gives: place "Dayton, Ohio"; date 1956-09-02; time "0430AM (N), GMT 02/0930Z"; source "one civilian";
+    type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28967338, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967338, PDF p. 1
+    verification: verified_ocr
+    value: 1

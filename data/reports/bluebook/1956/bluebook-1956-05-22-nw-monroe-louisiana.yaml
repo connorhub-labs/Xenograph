@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 136, May 1956 list, entry 33
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28965700, PDF p. 1
+    item: record card, NAID 28965700
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 145
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -24,6 +31,14 @@ observed:
     pages: PDF p. 145
     verification: verified_ocr
     note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+  duration:
+    as_written: 15 MIN
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28965700, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: NW Monroe, Louisiana
   status: known
@@ -35,9 +50,12 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 22 May 1956 at NW Monroe, Louisiana. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - pilot
+summary: 'Blue Book''s record card for the case listed under 22 May 1956 at NW Monroe, Louisiana summarizes the sighting:
+  "(Following fm phone call to observr rather than fm TT msg which was in error.) One cross-shaped obj larger than C-47 a/c,
+  brilliantly lighted. Pilot after seeing obj tried to intercept it w/negative results but did pass within 200 yds of it.
+  After this, the obj out maneuvered the T-33. Pilot also stated that light was blinding, and that the object was the size
+  of his palm at arms length."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -45,10 +63,28 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer, a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 136, May 1956 list, entry 33
   verification: verified_ocr
+- text: 'The record card gives: place "50 miles NW of Monroe, La."; date 1956-05-22; time "23/0515Z"; course "NE"; source
+    "AF pilot & observer"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28965700, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28965700, PDF p. 1
+    verification: verified_ocr
+    value: 1

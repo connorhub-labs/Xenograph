@@ -5,12 +5,20 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 136, August 1965 list, entry 9
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302541554, PDF p. 1
+    item: record card, NAID 302541554
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1965-08-11,
+      the listing 1965-08.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 342
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -23,6 +31,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 136, August 1965 list, entry 9
     verification: verified_ocr
+  duration:
+    as_written: Varied
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302541554, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Houston, Texas Area (Ellington AFB) (one PHOTO) (Negative requested, Not Rec'd)
   status: known
@@ -34,14 +50,36 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated August 1965 (no day printed) at Houston, Texas Area
-  (Ellington AFB) (one PHOTO) (Negative requested, Not Rec'd). The listing gives no description of what was seen; the Air
-  Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: 'Blue Book''s record card for the case listed under August 1965 at Houston, Texas Area (Ellington AFB) (one PHOTO)
+  (Negative requested, Not Rec''d) summarizes the sighting: "10 Reports are probably A/C. 7 Reports are probably either Satellites
+  or A/C. 14 Reports attributed to a Satellite. 5 Reports were Insufficient Data for Evaluation. 4 Reports were of Meteors.
+  14 Reports were probably Stars/Planets. 1 Report contained conflicting data. 1 Report regarded as an unreliable report.
+  1 Report considered as due to psychological Causes. 1 Report either a Balloon or Astro object. 1 Report followed up with
+  Form 164. 59. 1 Report stated that photos were taken. Negatives requested."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
+features:
+  object_count:
+    as_written: Usually One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302541554, PDF p. 1
+    verification: verified_ocr
+details:
+- text: 'The record card gives: place "Houston, Texas Area"; date 1965-08-11; course "Varied"; source "Military and Civilians";
+    type of observation: ground visual; photos: yes.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1965
+  pages: NARA NAID 302541554, PDF p. 1
+  verification: verified_ocr

@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 100, May 1964 list, entry 12
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302532692, PDF p. 1
+    item: record card, NAID 302532692
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 306
     item: file 8779
@@ -17,7 +23,8 @@ source_ref:
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number only partly
       legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible
       digits agree with.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -30,6 +37,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 100, May 1964 list, entry 12
     verification: verified_ocr
+  duration:
+    as_written: 1. 5 mins 2. 2 mins
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302532692, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Savannah, Georgia
   status: known
@@ -41,9 +56,12 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 5 May 1964 at Savannah, Georgia, Blue Book file 8779.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 5 May 1964 at Savannah, Georgia summarizes the sighting: "1.
+  Obj like blimp size of silver dollar with 4-5 windows with what looked like landing lights (one witness indicated object
+  had swept back wings). No sound. Speed 80-85 mph. Observed overhead and disappeared at 45 deg elevation in North. Straight
+  flihgt. 2. Diamond shaped object size of dime. Large bright center light with 4-5 smaller lights in diamond formation. Speed
+  130 mph. No noise, 60-80 deg elevation in SW. Flew SW wtih additional light observed in area veering to SE."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -51,10 +69,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 100, May 1964 list, entry 12
   verification: verified_ocr
+- text: 'The record card gives: place "Savannah, Georgia"; date 1964-05-05; time "GMT 06/0120Z"; course "1. N 2. S"; source
+    "civilian"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1964
+  pages: NARA NAID 302532692, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: two
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302532692, PDF p. 1
+    verification: verified_ocr
+    value: 2

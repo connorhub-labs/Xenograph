@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 9, December 1948 list, entry 27
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1948
+    pages: NARA NAID 28931929, PDF p. 1
+    item: record card, NAID 28931929
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1948-12-03,
+      the listing 1948-12-08.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 19
     item: file 260
@@ -15,7 +22,8 @@ source_ref:
     item: file 260
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +35,14 @@ observed:
     extractor: claude-sonnet-5-5@2026-12-08
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 9, December 1948 list, entry 27
+    verification: verified_ocr
+  duration:
+    as_written: 3 Sec.
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1948
+    pages: NARA NAID 28931929, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Chanute AFB, Illinois
@@ -48,15 +64,17 @@ witnesses:
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 8 December 1948 at Chanute AFB, Illinois, Blue Book
-  file 260. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 8 December 1948 at Chanute AFB, Illinois summarizes the sighting:
+  "Shape: Round. Size: 4x Star. Color: White. Speed: 250 MPH plus. Altitude: 15,000'' plus. Maneuvers: Made 15° - 20° climb"'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multi Military.'
   origin: extracted
@@ -64,3 +82,19 @@ details:
   pages: PDF p. 9, December 1948 list, entry 27
   verification: verified_ocr
   as_written: Multi Military
+- text: 'The record card gives: place "Chanute AFB, Ill."; date 1948-12-03; time "1846 CST"; course "SW"; source "Weather
+    Observers"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1948
+  pages: NARA NAID 28931929, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: '1'
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1948
+    pages: NARA NAID 28931929, PDF p. 1
+    verification: verified_ocr
+    value: 1

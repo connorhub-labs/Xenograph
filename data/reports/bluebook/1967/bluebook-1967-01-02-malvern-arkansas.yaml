@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 44, January 1967 list, entry 10
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1967
+    pages: NARA NAID 302559623, PDF p. 1
+    item: record card, NAID 302559623
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 403
     item: file 11255
@@ -15,7 +21,8 @@ source_ref:
     item: file 11255
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 44, January 1967 list, entry 10
+    verification: verified_ocr
+  duration:
+    as_written: 45 minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1967
+    pages: NARA NAID 302559623, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Malvern, Arkansas
@@ -47,16 +62,23 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 2 January 1967 at Malvern, Arkansas, Blue Book file
-  11255. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 2 January 1967 at Malvern, Arkansas summarizes the sighting:
+  "Observers watched a bright white light in the eastern sky. It appeared that the object had a blue streak down the middle.
+  The object would fade and increase very bright. The object was compared to a brilliant egg with a blue streak down the middle.
+  All witnesses reported an oval or round bright white light being observed. The cloud cover at the time of the sighting was
+  estimated 3/8-5/8 scattered. Two different times are reported for the sighting. One witness said that the object was seen
+  at 2030 hours and another witness said it was 1800. One witness said that the object was in the NW while two said it was
+  in the NE. No radar contact was made with an unknown object."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multiple.'
   origin: extracted
@@ -64,3 +86,18 @@ details:
   pages: PDF p. 44, January 1967 list, entry 10
   verification: verified_ocr
   as_written: Multiple
+- text: 'The record card gives: place "Malvern, Arkansas"; date 1967-01-02; time "3/0300Z"; course "Stationary"; source "Civilian".'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1967
+  pages: NARA NAID 302559623, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1967
+    pages: NARA NAID 302559623, PDF p. 1
+    verification: verified_ocr
+    value: 1

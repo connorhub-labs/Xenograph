@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 115, September 1964 list, entry 31
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302535822, PDF p. 1
+    item: record card, NAID 302535822
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 321
     item: file 9114
@@ -15,7 +21,8 @@ source_ref:
     item: file 9114
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 115, September 1964 list, entry 31
+    verification: verified_ocr
+  duration:
+    as_written: 1 Minute
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302535822, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Red Bluff, California
@@ -48,15 +63,19 @@ witnesses:
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 22 September 1964 at Red Bluff, California, Blue Book
-  file 9114. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 22 September 1964 at Red Bluff, California summarizes the sighting:
+  "Cigar shaped object 3 ft X 1 ft silver colored, no features, no sound, no trail. Observed rising from ground to 30 deg
+  elevation. Flight path was straight until object hit tree and fell to ground. In sight for 1 minute. Observation made by
+  two school teachers and 25 children. Location of tree 200 yrds. Civil authorities investigated but found no object."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Civilian, Multiple.'
   origin: extracted
@@ -64,3 +83,19 @@ details:
   pages: PDF p. 115, September 1964 list, entry 31
   verification: verified_ocr
   as_written: Civilian, Multiple
+- text: 'The record card gives: place "Red Bluff, California"; date 1964-09-22; time "22/2340Z"; course "Rising"; source "Civilian";
+    type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1964
+  pages: NARA NAID 302535822, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302535822, PDF p. 1
+    verification: verified_ocr
+    value: 1

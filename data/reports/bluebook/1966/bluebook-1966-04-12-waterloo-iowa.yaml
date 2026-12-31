@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 12, April 1966 list, entry 23
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302549565, PDF p. 1
+    item: record card, NAID 302549565
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 371
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -22,6 +29,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 12, April 1966 list, entry 23
+    verification: verified_ocr
+  duration:
+    as_written: 15 Minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302549565, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Waterloo, Iowa
@@ -42,16 +57,19 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 12 April 1966 at Waterloo, Iowa. The listing gives no
-  description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 12 April 1966 at Waterloo, Iowa summarizes the sighting: "Observers
+  sighted three red lights about the size of a baseball. No tail, trail, exhaust or sound was observed. Lights were moving
+  slowly in a level movement and no manuevers. Object faded slowly."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multiple.'
   origin: extracted
@@ -59,3 +77,19 @@ details:
   pages: PDF p. 12, April 1966 list, entry 23
   verification: verified_ocr
   as_written: Multiple
+- text: 'The record card gives: place "Waterloo, Iowa"; date 1966-04-12; time "13/0230Z"; source "Civilian"; type of observation:
+    ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1966
+  pages: NARA NAID 302549565, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: Three
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302549565, PDF p. 1
+    verification: verified_ocr
+    value: 3

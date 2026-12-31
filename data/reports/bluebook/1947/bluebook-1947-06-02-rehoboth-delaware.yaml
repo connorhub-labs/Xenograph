@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 2, June 1947 list, entry 4
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1947
+    pages: NARA NAID 28929106, PDF p. 1
+    item: record card, NAID 28929106
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 12
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -35,15 +42,19 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 2 June 1947 at Rehoboth, Delaware. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 2 June 1947 at Rehoboth, Delaware summarizes the sighting: "A
+  ''mayonnaise jar''-shaped object heading north was sighted by observer. The observer was a civilian pilot with 30 yrs exp.
+  Estimated speed of object was 1000-[?]00 mph. This is the second such object this observer has seen. Previous one in Sep
+  46."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Civilian.'
   origin: extracted
@@ -57,3 +68,20 @@ details:
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 2, June 1947 list, entry 4
   verification: verified_ocr
+- text: 'The record card gives: place "Rehoboth Beach, Delaware"; date 1947-06-02; course "North"; source "Civilian"; type
+    of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1947
+  pages: NARA NAID 28929106, PDF p. 1
+  verification: verified_ocr
+  note: '[?] marks a word that could not be read on the scan.'
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1947
+    pages: NARA NAID 28929106, PDF p. 1
+    verification: verified_ocr
+    value: 1

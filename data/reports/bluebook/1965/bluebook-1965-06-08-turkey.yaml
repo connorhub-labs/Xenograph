@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 129, June 1965 list, entry 11
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302539150, PDF p. 1
+    item: record card, NAID 302539150
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 334
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -36,15 +43,19 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 8 June 1965 at Turkey. The listing gives no description
-  of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 8 June 1965 at Turkey summarizes the sighting: "See Case: Eight
+  returns at about one hour intervals of blips coming directly toward the radar station and disappearing as they reached the
+  site. Visual observations reported but data not clear as to the time of the sightings. May or may not have occured in the
+  same direction at the same time."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military (RADAR) (VISUAL).'
   origin: extracted
@@ -52,6 +63,12 @@ details:
   pages: PDF p. 129, June 1965 list, entry 11
   verification: verified_ocr
   as_written: Military (RADAR) (VISUAL)
+- text: 'The record card gives: place "Turkey"; date 1965-06-08; time "08/2145Z"; course "SW"; source "Military"; type of
+    observation: ground visual and ground radar; photos: yes.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1965
+  pages: NARA NAID 302539150, PDF p. 1
+  verification: verified_ocr
 sensors:
 - kind: radar
   status: known
@@ -59,4 +76,13 @@ sensors:
   refs:
   - ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 129, June 1965 list, entry 11
+    verification: verified_ocr
+features:
+  object_count:
+    as_written: One Each Time
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302539150, PDF p. 1
     verification: verified_ocr

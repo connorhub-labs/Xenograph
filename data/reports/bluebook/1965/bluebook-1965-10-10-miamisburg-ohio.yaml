@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 151, October 1965 list, entry 29
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302545419, PDF p. 1
+    item: record card, NAID 302545419
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 356
     item: file 10011
@@ -15,7 +21,8 @@ source_ref:
     item: file 10011
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -28,6 +35,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 151, October 1965 list, entry 29
     verification: verified_ocr
+  duration:
+    as_written: 4 minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302545419, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Miamisburg, Ohio
   status: known
@@ -39,9 +54,14 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 10 October 1965 at Miamisburg, Ohio, Blue Book file
-  10011. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 10 October 1965 at Miamisburg, Ohio summarizes the sighting:
+  "Observer lives on top of hill and spotted object at 75 deg above the North, and after 2 1/2 minutes noticed object change
+  course to 30 deg, altitude of 50,000 ft with estimated very high speed. Object was white, bright as Venus. After change
+  of 30 deg course, heading SE to E, he noticed 2 close objects of orange lights traveling parallel to flight path and gaining
+  altitude as on attempt to intercept object. All three objects passed directly overhead and traveled SE. The large object
+  xxx appeared 2/3 the original size after 4 minutes of observation, the two smaller orange lights did not intercept the larger
+  object. No sound."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -49,10 +69,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 151, October 1965 list, entry 29
   verification: verified_ocr
+- text: 'The record card gives: place "Miamisburg, Ohio"; date 1965-10-10; time "11/0020Z"; course "SE"; source "Civilian";
+    type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1965
+  pages: NARA NAID 302545419, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: Three
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302545419, PDF p. 1
+    verification: verified_ocr
+    value: 3

@@ -5,13 +5,18 @@ source_ref:
   document: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 153, August 1956 list, entry 6
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967074, PDF p. 1
+    item: record card, NAID 28967074
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-t1206-roll-26
     item: file 4326
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages
-    for 20 July to 12 September 1956). The case file itself was not opened. File number as read in NARA's margin by a model;
-    not cross-checked, may be off by one entry.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -23,6 +28,14 @@ observed:
     extractor: claude-sonnet-5-5@2026-12-08
     ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 153, August 1956 list, entry 6
+    verification: verified_ocr
+  duration:
+    as_written: ten minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967074, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Hamilton, California
@@ -36,15 +49,21 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 21 August 1956 at Hamilton, California, Blue Book file
-  4326. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 21 August 1956 at Hamilton, California summarizes the sighting:
+  "One round clear silver object, size of dime at arm''s length. Obj initially sighted air-visually at approx 20,000 ft altitude
+  at 38.10N 123W. Obj was near contrail of a B-47. Obj''s flight path was straight & climbing. Observrs attempted intercept
+  action & obj appeared to be between interceptor & contrail & under contrail. This led pilot to believe obj was close & he
+  initiated maximum performance of a/c. A/C was climbing at 250kts but obj appeared to pull away & up. Obj viewed a/v for
+  approx 10 min & still visible when intercepting a/c returned to base for fuel. Last sighting at 38.18N 123.20W."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military Air.'
   origin: extracted
@@ -52,3 +71,19 @@ details:
   pages: PDF p. 153, August 1956 list, entry 6
   verification: verified_ocr
   as_written: Military Air
+- text: 'The record card gives: place "(near) Hamilton, California"; date 1956-08-21; time "GMT 21/1935Z"; course "westerly";
+    source "Military"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28967074, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967074, PDF p. 1
+    verification: verified_ocr
+    value: 1

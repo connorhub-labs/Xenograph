@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 175, December 1957 list, entry 7
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1957
+    pages: NARA NAID 28975551, PDF p. 1
+    item: record card, NAID 28975551
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 187
     item: file 5458
@@ -15,7 +21,8 @@ source_ref:
     item: file 5458
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -39,9 +46,11 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 December 1957 at Montebello, California, Blue Book
-  file 5458. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 1 December 1957 at Montebello, California summarizes the sighting:
+  "Source''s children called his attention to six ''UFO''s'' moving slowly westward. Took motion pictures of the objects.
+  Although he claimed six objects in the sky, strip of film only shows 2 paired objects moving back and forth slowly, in unison.
+  In his report, Source launches a bitter tirade against the Air Force re its approach to UFO''s."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -49,12 +58,20 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer (PHOTOS).'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 175, December 1957 list, entry 7
+  verification: verified_ocr
+- text: 'The record card gives: place "Montebello, California"; date 1957-12-01; time "3:00 PM; GMT 01/2300Z"; course "East";
+    source "Civilian"; type of observation: ground visual; photos: yes.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1957
+  pages: NARA NAID 28975551, PDF p. 1
   verification: verified_ocr
 sensors:
 - kind: photo
@@ -63,4 +80,13 @@ sensors:
   refs:
   - ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 175, December 1957 list, entry 7
+    verification: verified_ocr
+features:
+  object_count:
+    as_written: 2-4
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1957
+    pages: NARA NAID 28975551, PDF p. 1
     verification: verified_ocr

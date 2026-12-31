@@ -5,12 +5,20 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 11, October 1959 list, entry 20
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1959
+    pages: NARA NAID 28984978, PDF p. 1
+    item: record card, NAID 28984978
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card gives the place as "Washington,
+      Georgia (Sharon & Crawfordsville Ga.)".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 218
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -22,6 +30,14 @@ observed:
     extractor: claude-sonnet-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 11, October 1959 list, entry 20
+    verification: verified_ocr
+  duration:
+    as_written: N/A
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1959
+    pages: NARA NAID 28984978, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Sharom, Georgia
@@ -42,9 +58,11 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 12 October 1959 at Sharom, Georgia. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 12 October 1959 at Sharom, Georgia summarizes the sighting: "Gossamer
+  type substance, like spider webs, continued to fall fm the sky for approximately 2 hrs. Some witnesses described it as web-like
+  strings w/red pea sized objs, like spiders, at the ends."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -52,10 +70,27 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer, Multi (PHYS S).'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 11, October 1959 list, entry 20
   verification: verified_ocr
+- text: 'The record card gives: place "Washington, Georgia (Sharon & Crawfordsville Ga.)"; date 1959-10-12; time "Local 1300";
+    course "Falling"; source "Military & Civilian"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1959
+  pages: NARA NAID 28984978, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: N/A
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1959
+    pages: NARA NAID 28984978, PDF p. 1
+    verification: verified_ocr

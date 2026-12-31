@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 44, June 1961 list, entry 14
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992985, PDF p. 1
+    item: record card, NAID 28992985
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 251
     item: file 7445
@@ -15,7 +21,8 @@ source_ref:
     item: file 7445
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
       NARA's margin on an enlarged page image by a model, in sequence with its neighbours.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -29,6 +36,14 @@ observed:
     pages: PDF p. 251
     verification: verified_ocr
     note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+  duration:
+    as_written: 15 minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992985, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Naha AB, Okinawa
   status: known
@@ -41,15 +56,18 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 6 June 1961 at Naha AB, Okinawa, Blue Book file 7445.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 6 June 1961 at Naha AB, Okinawa summarizes the sighting: "Round
+  blue and white object appearing to be lighted but without tail or smoke moved at a continuous speed from N to S disappearing
+  over the horizon."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -57,3 +75,19 @@ details:
   pages: PDF p. 44, June 1961 list, entry 14
   verification: verified_ocr
   as_written: Military
+- text: 'The record card gives: place "Naha AB, Okinawa"; date 1961-06-06; time "2045 / 06/1145Z Jun 61"; course "N-S"; source
+    "Civilian and Military"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1961
+  pages: NARA NAID 28992985, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992985, PDF p. 1
+    verification: verified_ocr
+    value: 1

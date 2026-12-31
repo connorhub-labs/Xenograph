@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 118, May 1955 list, entry 12
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1955
+    pages: NARA NAID 28961945, PDF p. 1
+    item: record card, NAID 28961945
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 126
     item: file 3531
@@ -15,7 +21,8 @@ source_ref:
     item: file 3531
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -40,15 +47,19 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - pilot
-summary: Index-only record. Blue Book's case listing has a case dated 11 May 1955 at Thurmon, Colorado, Blue Book file 3531.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 11 May 1955 at Thurmon, Colorado summarizes the sighting: "Aircraft
+  of unidentified type observed by American Air Lines pilot flying 20,000 feet over the Sange de Cristo range. There were
+  no vapor trails or other distinguishing characteristics observed which might assist in the positive identification of this
+  particular a/c type."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Civil Airlines.'
   origin: extracted
@@ -56,3 +67,19 @@ details:
   pages: PDF p. 118, May 1955 list, entry 12
   verification: verified_ocr
   as_written: Civil Airlines
+- text: 'The record card gives: place "Thurmon, Colorado"; date 1955-05-11; time "GMT 12/0106Z"; course "Southeast"; source
+    "Civilian (Commercial Pilot)"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1955
+  pages: NARA NAID 28961945, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1955
+    pages: NARA NAID 28961945, PDF p. 1
+    verification: verified_ocr
+    value: 1

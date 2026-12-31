@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 120, December 1964 list, entry 11
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302536875, PDF p. 1
+    item: record card, NAID 302536875
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1964-12-29,
+      the listing 1964-12-19.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 326
     item: file 9210
@@ -17,7 +24,8 @@ source_ref:
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number only partly
       legible in NARA's margin (or beside no legible line); taken from the sequence of numbered entries, which the legible
       digits agree with.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -31,6 +39,14 @@ observed:
     pages: PDF p. 120, December 1964 list, entry 11
     verification: verified_ocr
     note: The listing gives more than one day; value is the first.
+  duration:
+    as_written: 48 Seconds, 36 Seconds
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302536875, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Patuxent River, Maryland
   status: known
@@ -43,15 +59,18 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 19 December 1964 at Patuxent River, Maryland, Blue Book
-  file 9210. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 19 December 1964 at Patuxent River, Maryland summarizes the sighting:
+  "Radar report of returns indicating reported speed of 4,800 - 6,000 knots. Information given wide coverage in Newspapers
+  over wire services. SEE CASE FILE."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -59,3 +78,18 @@ details:
   pages: PDF p. 120, December 1964 list, entry 11
   verification: verified_ocr
   as_written: Military
+- text: 'The record card gives: place "Patuxent River, Maryland"; date 1964-12-29; time "29/2005Z"; course "From 120 Deg";
+    source "Military"; type of observation: ground radar.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1964
+  pages: NARA NAID 302536875, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: Two, One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1964
+    pages: NARA NAID 302536875, PDF p. 1
+    verification: verified_ocr

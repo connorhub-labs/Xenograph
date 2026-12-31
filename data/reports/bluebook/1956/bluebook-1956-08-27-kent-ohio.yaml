@@ -5,13 +5,18 @@ source_ref:
   document: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 153, August 1956 list, entry 26
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967194, PDF p. 1
+    item: record card, NAID 28967194
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-t1206-roll-26
     item: file 4346
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted has no pages
-    for 20 July to 12 September 1956). The case file itself was not opened. File number as read in NARA's margin by a model;
-    not cross-checked, may be off by one entry.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -23,6 +28,14 @@ observed:
     extractor: claude-sonnet-5-5@2026-12-08
     ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 153, August 1956 list, entry 26
+    verification: verified_ocr
+  duration:
+    as_written: two minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967194, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Kent, Ohio
@@ -44,15 +57,19 @@ witnesses:
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 27 August 1956 at Kent, Ohio, Blue Book file 4346. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 27 August 1956 at Kent, Ohio summarizes the sighting: "One silver
+  cigar-shaped object, one half inch long visually and three inches long through binoculars. Object was sharp on one end and
+  blunt on the other, object moved at about 120 MPH at a very low altitude in a southwesterly direction. Object was in view
+  for two minutes."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multi GOC.'
   origin: extracted
@@ -60,3 +77,19 @@ details:
   pages: PDF p. 153, August 1956 list, entry 26
   verification: verified_ocr
   as_written: Multi GOC
+- text: 'The record card gives: place "Kent, Ohio"; date 1956-08-27; time "GMT 27/1750Z"; course "southwest"; source "Military
+    (GOC)"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28967194, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28967194, PDF p. 1
+    verification: verified_ocr
+    value: 1

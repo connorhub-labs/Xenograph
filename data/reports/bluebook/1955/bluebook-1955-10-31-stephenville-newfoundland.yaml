@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 128, October 1955 list, entry 47
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1955
+    pages: NARA NAID 28964091, PDF p. 1
+    item: record card, NAID 28964091
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 134
     item: file 3835
@@ -17,7 +23,8 @@ source_ref:
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
       NARA's margin except the second digit, hidden by a mark on the film and supplied from the range of numbers on that page;
       not otherwise cross-checked.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -30,6 +37,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 128, October 1955 list, entry 47
     verification: verified_ocr
+  duration:
+    as_written: 10 - 15 min
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1955
+    pages: NARA NAID 28964091, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Stephenville, Newfoundland
   status: known
@@ -41,16 +56,19 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 31 October 1955 at Stephenville, Newfoundland, Blue
-  Book file 3835. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+summary: 'Blue Book''s record card for the case listed under 31 October 1955 at Stephenville, Newfoundland summarizes the
+  sighting: "Oval bright light, white. Three times the size of a star. Obj first moving as fast as jet, then stopped, orbited
+  and climbed very fast and disappeared. WX clear. No radar contact. No jets in area at time."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: 2 Controllers.'
   origin: extracted
@@ -58,3 +76,19 @@ details:
   pages: PDF p. 128, October 1955 list, entry 47
   verification: verified_ocr
   as_written: 2 Controllers
+- text: 'The record card gives: place "Stephenville, NFLD"; date 1955-10-31; time "GMT 01/0250Z Nov 55"; source "military";
+    type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1955
+  pages: NARA NAID 28964091, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: '1'
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1955
+    pages: NARA NAID 28964091, PDF p. 1
+    verification: verified_ocr
+    value: 1

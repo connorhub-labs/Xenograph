@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 12, March 1949 list, entry 21
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1949
+    pages: NARA NAID 28933649, PDF p. 1
+    item: record card, NAID 28933649
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 022
     item: file 321
@@ -15,7 +21,8 @@ source_ref:
     item: file 321
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
       NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -28,6 +35,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 12, March 1949 list, entry 21
     verification: verified_ocr
+  duration:
+    as_written: 30 Minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1949
+    pages: NARA NAID 28933649, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Bond, Oregon
   status: known
@@ -39,9 +54,10 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 24 March 1949 at Bond, Oregon, Blue Book file 321. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 24 March 1949 at Bond, Oregon summarizes the sighting: "Object
+  had no definite shape. Object appeared turning or flopping constantly and drifted lazily. Observers believed objs to be
+  sheets of roofing paper blown about by the wind. Object reflected light. Cream color."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -49,10 +65,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer, a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 12, March 1949 list, entry 21
   verification: verified_ocr
+- text: 'The record card gives: place "Bend, Oregon"; date 1949-03-24; time "24/1115(L)"; course "SW"; source "Civilians";
+    type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1949
+  pages: NARA NAID 28933649, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1949
+    pages: NARA NAID 28933649, PDF p. 1
+    verification: verified_ocr
+    value: 1

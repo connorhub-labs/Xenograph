@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 57, January 1962 list, entry 23
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1962
+    pages: NARA NAID 28996123, PDF p. 1
+    item: record card, NAID 28996123
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 264
     item: file 7792
@@ -15,7 +21,8 @@ source_ref:
     item: file 7792
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -47,16 +54,26 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 January 1962 at South Carolina - Puerto Rico, Blue
-  Book file 7792. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 29 January 1962 at South Carolina - Puerto Rico summarizes the
+  sighting: "1. CIRVIS report. A/c in flight reported intense light SE at 2335Z. 2. A/c over Puerto Rico observed intense
+  light NW of his position at 2338Z. At 2350 Ramey AFB Puerto Rico tower personnel spotted light to NW moving SSE. 3. Report
+  from vessel at 32.6N 67.5W spotted globular object resembling cluster of flashing lights with trail of luminous haze in
+  view for 3 min. 4. Report from San Juan of light moving E very rapidly at 2340Z (received from a/c in flight). 5. At 2335Z
+  object observed by 12 men at sub base in Puerto Rico. Object described as a group of ''L'' shaped lights. Object had 2 lights
+  flashing and a halo type cloud encircled the object at all times. Faded at 2342Z. 6. 200-2 report from a/c pilot over South
+  Carolina enroute to Tyndall of object that resembled a comet or flounder shaped cloud. Halo present. Normal contrail. At
+  twilight from 2330Z for 5 min."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multiple.'
   origin: extracted
@@ -64,3 +81,19 @@ details:
   pages: PDF p. 57, January 1962 list, entry 23
   verification: verified_ocr
   as_written: Multiple
+- text: 'The record card gives: place "South Carolina - Puerto Rico"; date 1962-01-29; time "/ 29/2338Z"; source "Military
+    and Civilian"; type of observation: ground visual and air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1962
+  pages: NARA NAID 28996123, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1962
+    pages: NARA NAID 28996123, PDF p. 1
+    verification: verified_ocr
+    value: 1

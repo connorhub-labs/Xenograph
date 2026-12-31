@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 145, November 1956 list, entry 22
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28968462, PDF p. 1
+    item: record card, NAID 28968462
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 159
     item: file 4540
@@ -15,7 +21,8 @@ source_ref:
     item: file 4540
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -29,6 +36,14 @@ observed:
     pages: PDF p. 145, November 1956 list, entry 22
     verification: verified_ocr
     note: The listing gives more than one day; value is the first.
+  duration:
+    as_written: one and one half hours
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28968462, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Kadoka & Clear Lake, South Dakota
   status: known
@@ -48,16 +63,22 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 26 November 1956 at Kadoka & Clear Lake, South Dakota,
-  Blue Book file 4540. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 26 November 1956 at Kadoka & Clear Lake, South Dakota summarizes
+  the sighting: "1. One round object, red, blue, green, and white in color and the size of a baseball at arm''s length. Object
+  was first seen at 35 dgr elevation and disappeared at 60 dgr elevation after rising in elevation and moving away from 100
+  dgr azimuth. Object faded from sight after having been observed visually & through binoculars (8x40 power) for 1 1/2 hours./2.
+  One red to green egg-shaped obj, size of grapefruit at arm''s length. Obj 1st seen at 30 elev, 270 azi. Changed directions
+  fast, no set pattern. Visually & thru binoculars."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multi.'
   origin: extracted
@@ -65,3 +86,19 @@ details:
   pages: PDF p. 145, November 1956 list, entry 22
   verification: verified_ocr
   as_written: Multi
+- text: 'The record card gives: place "Kadoka, South Dakota & Clear Lake, South Dakota"; date 1956-11-26; time "GMT 27/0512Z";
+    course "rising"; source "Civilian"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28968462, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28968462, PDF p. 1
+    verification: verified_ocr
+    value: 1

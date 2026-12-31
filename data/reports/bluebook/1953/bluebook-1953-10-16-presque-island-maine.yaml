@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 95, October 1953 list, entry 23
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1953
+    pages: NARA NAID 28956620, PDF p. 1
+    item: record card, NAID 28956620
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 104
     item: file 2749
@@ -15,7 +21,8 @@ source_ref:
     item: file 2749
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -28,6 +35,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 95, October 1953 list, entry 23
     verification: verified_ocr
+  duration:
+    as_written: 2 1/4 Hours
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1953
+    pages: NARA NAID 28956620, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Presque Island, Maine
   status: known
@@ -39,16 +54,21 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 16 October 1953 at Presque Island, Maine, Blue Book
-  file 2749. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+summary: 'Blue Book''s record card for the case listed under 16 October 1953 at Presque Island, Maine summarizes the sighting:
+  "At 17/0200Z, Oct 53, Limestone AFB, GCA Station alerted P-I AFB GCA Station in an effort to confirm observations of UFOB
+  seen on LAFB, PPI scope. P-I AFB GCA personnel picked up approx 25 targets on PPI scope traveling in a S direction at an
+  estimated speed of 30-100 mph. Sources stated that the 25 objects were observed on scope at irregular intervals in groups
+  of 3-8."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Ground(RADAR).'
   origin: extracted
@@ -56,6 +76,12 @@ details:
   pages: PDF p. 95, October 1953 list, entry 23
   verification: verified_ocr
   as_written: Ground(RADAR)
+- text: 'The record card gives: place "Presque Isle, Maine"; date 1953-10-16; time "17/0230Z"; course "South"; source "Military";
+    type of observation: ground radar.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1953
+  pages: NARA NAID 28956620, PDF p. 1
+  verification: verified_ocr
 sensors:
 - kind: radar
   status: known
@@ -63,4 +89,13 @@ sensors:
   refs:
   - ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 95, October 1953 list, entry 23
+    verification: verified_ocr
+features:
+  object_count:
+    as_written: Twenty-Five
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1953
+    pages: NARA NAID 28956620, PDF p. 1
     verification: verified_ocr
