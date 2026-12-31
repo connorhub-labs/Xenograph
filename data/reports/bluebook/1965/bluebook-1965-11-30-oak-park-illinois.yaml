@@ -5,13 +5,18 @@ source_ref:
   document: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 359, November 1965 list, handwritten line after the last typed case
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302546277, PDF p. 1
+    item: record card, NAID 302546277
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-t1206-roll-59
     item: file 10113
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from NARA's copy of Blue Book's case listing (index only; the Black Vault scan consulted does not show
-    this entry). The case file itself was not opened. File number as read in NARA's margin by a model; not cross-checked,
-    may be off by one entry.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -24,20 +29,31 @@ observed:
     ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 359, November 1965 list, handwritten line after the last typed case
     verification: verified_ocr
+  duration:
+    as_written: 5-10 seconds
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302546277, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Oak Park, Illinois
   status: known
   origin: extracted
   ref: doc-nara-1976-t1206-roll-1-index
-  note: Read from the page image by claude-sonnet-5-5@2026-12-10 (PDF p. 359, November 1965 list, handwritten line after the last typed case).
+  note: Read from the page image by claude-sonnet-5-5@2026-12-10 (PDF p. 359, November 1965 list, handwritten line after the
+    last typed case).
 witnesses:
   count:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 30 November 1965 at Oak Park, Illinois, Blue Book file
-  10113. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 30 November 1965 at Oak Park, Illinois summarizes the sighting:
+  "Observer sighted a long, oblong, bright orange object. There appeared to be a series of windows or panels tapering toward
+  the end of the object. The light went out and then came back on. It travelled in a NNW direction. It appeared about 20 deg
+  above the horizon and disappeared about 30 deg above the horizon."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -45,10 +61,28 @@ record_meta:
   created: '2026-12-10'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-10
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a private observer (name blacked out on this copy).'
   origin: extracted
   ref: doc-nara-1976-t1206-roll-1-index
   pages: PDF p. 359, November 1965 list, handwritten line after the last typed case
   verification: verified_ocr
+- text: 'The record card gives: place "Oak Park, illinois"; date 1965-11-30; time "01/0155Z"; course "NNW"; source "Civilian";
+    type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1965
+  pages: NARA NAID 302546277, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302546277, PDF p. 1
+    verification: verified_ocr
+    value: 1

@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 116, March 1955 list, entry 35
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1955
+    pages: NARA NAID 28961626, PDF p. 1
+    item: record card, NAID 28961626
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 123
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -23,6 +30,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 116, March 1955 list, entry 35
     verification: verified_ocr
+  duration:
+    as_written: 1. still in sight 2. 30 seconds
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1955
+    pages: NARA NAID 28961626, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Soledad, California; Sonoma, California; 666th ACW
   status: known
@@ -34,9 +49,11 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 March 1955 at Soledad, California; Sonoma, California;
-  666th ACW. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 29 March 1955 at Soledad, California; Sonoma, California; 666th
+  ACW summarizes the sighting: "1) Round. Red & green flashes. Lights flashed on and off. Vertical movement. Area searched
+  by 2 F-51 a/c. Negative results. Local a/c & w had slow moving blip under obs, which faded. 2) Round, silvery white, drifting
+  straight west."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -44,12 +61,20 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer; (RADAR).'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 116, March 1955 list, entry 35
+  verification: verified_ocr
+- text: 'The record card gives: place "1. Soledad, California 2. Sonoma, California"; date 1955-03-29; time "Local 30/0338Z
+    1.; GMT 30/0335Z 2."; course "1. rising 2. west"; source "Civilian"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1955
+  pages: NARA NAID 28961626, PDF p. 1
   verification: verified_ocr
 sensors:
 - kind: radar
@@ -59,3 +84,13 @@ sensors:
   - ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 116, March 1955 list, entry 35
     verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1955
+    pages: NARA NAID 28961626, PDF p. 1
+    verification: verified_ocr
+    value: 1

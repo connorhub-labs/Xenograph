@@ -17,7 +17,7 @@ that deserve more get a full event, which then lists the light record among its 
 | Kind | Count | Breakdown |
 |---|---|---|
 | Releases | 0 |  |
-| Documents | 93 | 84 located, 5 verified_ocr, 3 verified, 1 secondary_only |
+| Documents | 116 | 84 located, 28 verified_ocr, 3 verified, 1 secondary_only |
 | Events | 85 |  |
 | Analyses | 12124 | 3 different authors |
 | Reports | 14917 |  |

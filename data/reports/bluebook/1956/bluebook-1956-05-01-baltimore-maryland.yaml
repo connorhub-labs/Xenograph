@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 136, May 1956 list, entry 2
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28965490, PDF p. 1
+    item: record card, NAID 28965490
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 145
     item: file 4080
@@ -15,7 +21,8 @@ source_ref:
     item: file 4080
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -28,6 +35,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 136, May 1956 list, entry 2
     verification: verified_ocr
+  duration:
+    as_written: 1 hr 30 mins
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28965490, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Baltimore, Maryland
   status: known
@@ -39,9 +54,11 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 1 May 1956 at Baltimore, Maryland, Blue Book file 4080.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 1 May 1956 at Baltimore, Maryland summarizes the sighting: "One
+  object like a star with circle around it. Size of grapefruit. Color orange, object descended below horizon. Winds fm 270
+  dgr-290 dgr up to 80 knots. Initial observation 65 dgr elevation in ENE. Disappeared below horizon in ENE. Observation through
+  small telescope."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -49,10 +66,28 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 136, May 1956 list, entry 2
   verification: verified_ocr
+- text: 'The record card gives: place "Baltimore, Maryland"; date 1956-05-01; time "02/0100Z"; source "Civilian"; type of
+    observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28965490, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28965490, PDF p. 1
+    verification: verified_ocr
+    value: 1

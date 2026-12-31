@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 37, February 1961 list, entry 22
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28991418, PDF p. 1
+    item: record card, NAID 28991418
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1961-02-12,
+      the listing 1961-02.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 244
     item: file 7258
@@ -15,7 +22,8 @@ source_ref:
     item: file 7258
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -28,6 +36,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 37, February 1961 list, entry 22
     verification: verified_ocr
+  duration:
+    as_written: 1. 1 min; 2. Seconds; 3. 3 min; 4. 2-3 min
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28991418, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Ft Worth, Texas
   status: known
@@ -39,9 +55,12 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated February 1961 (no day printed) at Ft Worth, Texas, Blue
-  Book file 7258. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under February 1961 at Ft Worth, Texas summarizes the sighting: "Report
+  of 4 UFO sightings ''this Year'' fm youth who is flying saucer fan. Objt 1. White light with no body flashing & green. in
+  sight 1 min. Circling and disappearing behind trees. 2. Star moving W into house for TX. Returned it didn''t move anymore.
+  3. Daylight dull silver objt not shiny low in sky, slow speed, no sound goint N. disappeared fm sight. 4. Night. Red light.
+  Turning to white. Speed slower than satellite. In sight 2-3 min."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -49,10 +68,27 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 37, February 1961 list, entry 22
   verification: verified_ocr
+- text: 'The record card gives: place "Fort Worth, Texas"; date 1961-02-12; time "1. 730 PM; 2. 9 PM; 3. 4 PM; 4. 841 PM";
+    course "1. Varied; 2. S.; 3. N; 4. N"; source "Civilian"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1961
+  pages: NARA NAID 28991418, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: 1 ea
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28991418, PDF p. 1
+    verification: verified_ocr

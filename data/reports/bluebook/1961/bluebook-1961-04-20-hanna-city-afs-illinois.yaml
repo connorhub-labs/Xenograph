@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 41, April 1961 list, entry 18
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992152, PDF p. 1
+    item: record card, NAID 28992152
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 248
     item: file 7357
@@ -15,7 +21,8 @@ source_ref:
     item: file 7357
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 41, April 1961 list, entry 18
+    verification: verified_ocr
+  duration:
+    as_written: 1 hr 4 min
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992152, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Hanna City AFS, Illinois
@@ -40,15 +55,18 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 20 April 1961 at Hanna City AFS, Illinois, Blue Book
-  file 7357. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 20 April 1961 at Hanna City AFS, Illinois summarizes the sighting:
+  "Object at very high altitude picked up on radar. Height estimated at 97,000 ft on bearing 096 degres. Disappeared at 10,000
+  ft after slow descent on heading of 095 deg. Descent at 10 nm variation."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military RADAR.'
   origin: extracted
@@ -56,6 +74,12 @@ details:
   pages: PDF p. 41, April 1961 list, entry 18
   verification: verified_ocr
   as_written: Military RADAR
+- text: 'The record card gives: place "Hanna City AFS, Illinois"; date 1961-04-20; time "1820 / 21/0020Z Apr 61"; source "Military";
+    type of observation: ground radar.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1961
+  pages: NARA NAID 28992152, PDF p. 1
+  verification: verified_ocr
 sensors:
 - kind: radar
   status: known
@@ -64,3 +88,13 @@ sensors:
   - ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 41, April 1961 list, entry 18
     verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992152, PDF p. 1
+    verification: verified_ocr
+    value: 1

@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 71, September 1962 list, entry 4
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1962
+    pages: NARA NAID 28999160, PDF p. 1
+    item: record card, NAID 28999160
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 278
     item: file 8126
@@ -15,7 +21,8 @@ source_ref:
     item: file 8126
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 71, September 1962 list, entry 4
+    verification: verified_ocr
+  duration:
+    as_written: 1) few seconds 2) 10 mins
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1962
+    pages: NARA NAID 28999160, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Southern Ohio, Illinois, Mich, Tenn
@@ -47,17 +62,23 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 18 September 1962 at Southern Ohio, Illinois, Mich,
-  Tenn, Blue Book file 8126. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate
-  analysis.
+  - military
+  - law_enforcement
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 18 September 1962 at Southern Ohio, Illinois, Mich, Tenn summarizes
+  the sighting: "Two bright round large objs ahead of a luminous cloud higher than a/c at 37,000ft. Objects moving NNE. 2)
+  Five airlines observed strange bright light, very high & shining through haze. No movement observed. Rptd to Chicago Center
+  by five airlines. 3) Ground observations of funnel shaped cloud fm St Clairesville & Minerva, Ohio. Light flashed for 30
+  seconds & went out. Cloud then quickly dissipated. Looking south."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multi.'
   origin: extracted
@@ -65,3 +86,20 @@ details:
   pages: PDF p. 71, September 1962 list, entry 4
   verification: verified_ocr
   as_written: Multi
+- text: 'The record card gives: place "Southern Ohio; Peoria, Ill; Pullman, Mich; Nashville, Tenn"; date 1962-09-18; time
+    "18/0905Z 18/0900Z"; course "NNE"; source "Civilian police, Military Civilian NW a/lines, Multi[?]"; type of observation:
+    ground visual and air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1962
+  pages: NARA NAID 28999160, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: two
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1962
+    pages: NARA NAID 28999160, PDF p. 1
+    verification: verified_ocr
+    value: 2

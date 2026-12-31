@@ -5,12 +5,20 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 111, November 1954 list, entry 19
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1954
+    pages: NARA NAID 28960213, PDF p. 1
+    item: record card, NAID 28960213
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1954-11, the
+      listing 1954-11-08.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 119
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -24,6 +32,14 @@ observed:
     pages: PDF p. 119
     verification: verified_ocr
     note: No day is legible beside this entry in the clean scan; the day is read from NARA's copy of the same listing.
+  duration:
+    as_written: 5 (Five) Minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1954
+    pages: NARA NAID 28960213, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Knoxville, Tennessee
   status: known
@@ -35,9 +51,10 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 8 November 1954 at Knoxville, Tennessee. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 8 November 1954 at Knoxville, Tennessee summarizes the sighting:
+  "Two (2) round, silver objects, appearing to stop and change direction. The objects appeared to be the size of a nickel
+  at arm''s length. MANUEVERED. CHANGED POSITION IN RELATION TO EACH OTHER"'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -45,10 +62,27 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 111, November 1954 list, entry 19
   verification: verified_ocr
+- text: 'The record card gives: place "Knoxville, Tennessee"; date 1954-11; time "GMT 08/2400Z Nov 54"; course "SSE"; source
+    "Civilian"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1954
+  pages: NARA NAID 28960213, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: Two (2)
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1954
+    pages: NARA NAID 28960213, PDF p. 1
+    verification: verified_ocr

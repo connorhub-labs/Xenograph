@@ -9,11 +9,12 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The case listing is undated; no evaluation date was copied from the record card.
+method: Blue Book's case evaluation as entered in its typed case listing, with the conclusion and comments on the case's record
+  card. The rest of the case file was not read.
 evidence_docs:
 - doc-usaf-bb-case-listing-1959-1965
+- doc-nara-597821-bluebook-record-cards-1961
 evaluation_as_written: Other (SEARCHLIGHT)
 points:
 - claim: Blue Book's case listing evaluates this entry as another stated cause (named in the listing).
@@ -24,10 +25,30 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: 'Blue Book''s record card gives the conclusion "Other: Searchlight".'
+  as_written: 'Other: Searchlight'
+  evidence:
+  - ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28993257, PDF p. 1
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+- claim: 'The record card''s comment or analysis reads: "Subsequent to these reports it was discovered that a gasoline station
+    just opening up in Springfield had employed a search light for advertisement at time of sightings. 3 people in TD-E said
+    that they had witnessed this phenomena, 1 of 3 persons saying that a searchlight was used by a gasoline station. Beam
+    could be seen at Springfield, but further away it could not be seen, only reflection on clouds. Witnesses in other areas
+    saw 3 objts, which was due to clouds being broken, therefore appearing as more than 1 objt."'
+  evidence:
+  - ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28993257, PDF p. 1
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+limitations: Read by a model from page images of the listing and the record card; the rest of the case file was not opened.
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; record card added on 2026-12-31
+  updated: '2026-12-31'

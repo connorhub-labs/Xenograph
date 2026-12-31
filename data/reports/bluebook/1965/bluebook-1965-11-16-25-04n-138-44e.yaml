@@ -4,7 +4,15 @@ source: bluebook
 source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 153, November 1965 list, entry 40
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
+  also:
+  - ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302546126, PDF p. 1
+    item: record card, NAID 302546126
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
 category: not_stated
 observed:
   start:
@@ -16,6 +24,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 153, November 1965 list, entry 40
+    verification: verified_ocr
+  duration:
+    as_written: 8 minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302546126, PDF p. 1
     verification: verified_ocr
 location:
   as_written: 25.04N 138.44E (Pacific)
@@ -34,15 +50,18 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 16 November 1965 at 25.04N 138.44E (Pacific). The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 16 November 1965 at 25.04N 138.44E (Pacific) summarizes the sighting:
+  "Six objects on the same track elevated 10 deg off the horizon Continuous burning at an altitude of 50 to 60000 ft. Sighting
+  occured at regular intervals for 8 minutes."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -50,3 +69,19 @@ details:
   pages: PDF p. 153, November 1965 list, entry 40
   verification: verified_ocr
   as_written: Military
+- text: 'The record card gives: place "25.04N 138.44E (Pacific)"; date 1965-11-16; time "16/1422Z"; source "Military"; type
+    of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1965
+  pages: NARA NAID 302546126, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: Six
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302546126, PDF p. 1
+    verification: verified_ocr
+    value: 6

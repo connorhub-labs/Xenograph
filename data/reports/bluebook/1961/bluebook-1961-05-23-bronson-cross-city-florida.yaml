@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 43, May 1961 list, entry 18
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992720, PDF p. 1
+    item: record card, NAID 28992720
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 250
     item: file 7420
@@ -15,7 +21,8 @@ source_ref:
     item: file 7420
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 43, May 1961 list, entry 18
+    verification: verified_ocr
+  duration:
+    as_written: 1 hr 56 min
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992720, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Bronson & Cross City, Florida
@@ -41,15 +56,23 @@ witnesses:
   kind:
   - military
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 23 May 1961 at Bronson & Cross City, Florida, Blue Book
-  file 7420. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 23 May 1961 at Bronson & Cross City, Florida summarizes the sighting:
+  "Starlike objt, round or oval w/green halo, globe of light, observed ahead of car at 45° elev heading S. Objt moving ESE.
+  Speed conformed to light a/c. Manuevered and changed course. Fading after dawn and 2 hr observation. Objt picked up at cross
+  city on AN/FPS 6A height finder at 23/1000Z. Fm then until dawn. Wx scattered to broken 5-10 thousand, moving W to E at
+  20 kts. Thunder showers NW of station moving across station at time of report. Normal lapse rate. Radar picked objt at 160°
+  45 mi 8800'' alt. Objt moved to 186° at 95 mi and 8400'' altitude varied 6-10,000 while being tracked. When target locked
+  on antenna would hunt violently. When moved a few degrees in either direction the hunting would stop. While hunting occurred,
+  scope would be cluttered. Target Tracked for 2 hrs."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military (RADAR) Civilian & Mil (VISUAL).'
   origin: extracted
@@ -57,6 +80,12 @@ details:
   pages: PDF p. 43, May 1961 list, entry 18
   verification: verified_ocr
   as_written: Military (RADAR) Civilian & Mil (VISUAL)
+- text: 'The record card gives: place "Bronson, Fla. Cross City AFS, Florida"; date 1961-05-23; time "GMT 23/0905Z"; source
+    "Military and Civilian"; type of observation: ground visual and ground radar.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1961
+  pages: NARA NAID 28992720, PDF p. 1
+  verification: verified_ocr
 sensors:
 - kind: radar
   status: known
@@ -65,3 +94,13 @@ sensors:
   - ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 43, May 1961 list, entry 18
     verification: verified_ocr
+features:
+  object_count:
+    as_written: '1'
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992720, PDF p. 1
+    verification: verified_ocr
+    value: 1

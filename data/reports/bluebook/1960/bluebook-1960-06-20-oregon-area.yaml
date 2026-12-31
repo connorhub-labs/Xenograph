@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 21, June 1960 list, entry 22
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1960
+    pages: NARA NAID 28987303, PDF p. 1
+    item: record card, NAID 28987303
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card gives the place as "Tillanook,
+      Oregon; Portland, Oregon".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 228
     item: file 6794
@@ -15,7 +22,8 @@ source_ref:
     item: file 6794
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +35,14 @@ observed:
     extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 21, June 1960 list, entry 22
+    verification: verified_ocr
+  duration:
+    as_written: 6-10 sec
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1960
+    pages: NARA NAID 28987303, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Oregon Area
@@ -47,16 +63,22 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 20 June 1960 at Oregon Area, Blue Book file 6794. The
-  listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 20 June 1960 at Oregon Area summarizes the sighting: "Two objects
+  connected, side by side. Rectangular, two lights, larger than pencil lead, bluish white. Level flight path. Gradually dimmed
+  until no longer visible. Appeared 30° elev, azimuth 270° magnetic. Disappeared elevation 30°, azimuth 200° magnetic. Also
+  reported as two bright lights about 3 ft apart, size unknown. Lights reflecting in millpond. Had straight line of flight.
+  Disappeared instantly to SW. First observed at 35° elev fm 240-330° heading."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5+claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multi.'
   origin: extracted
@@ -64,3 +86,19 @@ details:
   pages: PDF p. 21, June 1960 list, entry 22
   verification: verified_ocr
   as_written: Multi
+- text: 'The record card gives: place "Tillanook, Oregon; Portland, Oregon"; date 1960-06-20; time "2235-2245 / 21/0635Z";
+    course "NNW-SSE"; source "Military and Civilian"; type of observation: ground visual and air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1960
+  pages: NARA NAID 28987303, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: two
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1960
+    pages: NARA NAID 28987303, PDF p. 1
+    verification: verified_ocr
+    value: 2

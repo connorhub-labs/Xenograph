@@ -5,12 +5,20 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 142, August 1965 list, entry 5
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302542446, PDF p. 1
+    item: record card, NAID 302542446
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card gives the place as "Wright-Patterson
+      AFB, Ohio".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 348
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -23,6 +31,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 142, August 1965 list, entry 5
     verification: verified_ocr
+  duration:
+    as_written: Less than 1 Minute
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302542446, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: W-PAFB, Ohio
   status: known
@@ -34,9 +50,14 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 12 August 1965 at W-PAFB, Ohio. The listing gives no
-  description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+summary: 'Blue Book''s record card for the case listed under 12 August 1965 at W-PAFB, Ohio summarizes the sighting: "Assumed
+  A/C of observer heading 300 deg azimuth in descent from 3,000 ft to 2,000 ft. Object observed through cockpit at 3 O''Clock
+  positon slightly higher than the a/c (Appeared to be 5 miles distant. WX was very dense haze. Object appeared to move to
+  the EAST (090 deg). Moved in a sincurve pattern and appeared as bright as sunlight, in the ascent and as a dim gray object
+  partially hidden by haze in the descending portion. Speed increased with each ascent and on the third descent it appeared
+  to level off and accelerate away at 600 knots or more. Disappeared into the haze at an estimated 7 miles. Object at 030
+  deg, sun at 235 deg. Reflections from sun on observer a/c into the haze. Motion of a/c giving apparent motion to the obj."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -44,10 +65,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer (AirVis).'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 142, August 1965 list, entry 5
   verification: verified_ocr
+- text: 'The record card gives: place "Wright-Patterson AFB, Ohio"; date 1965-08-12; time "12/1615Z"; course "Ascending, Descending";
+    source "Military-Air"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1965
+  pages: NARA NAID 302542446, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302542446, PDF p. 1
+    verification: verified_ocr
+    value: 1

@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 6, June 1948 list, entry 26
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1948
+    pages: NARA NAID 28930875, PDF p. 1
+    item: record card, NAID 28930875
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card gives the place as "Scott
+      AFB, Ill.".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 16
     item: file 162
@@ -15,7 +22,8 @@ source_ref:
     item: file 162
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -39,16 +47,20 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 20 June 1948 at Belleville, Illinois, Blue Book file
-  162. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - pilot
+summary: 'Blue Book''s record card for the case listed under 20 June 1948 at Belleville, Illinois summarizes the sighting:
+  "Shape: Approximately Round. Size: 6''-8'' Diameter. Color: White Light. Speed: [?]500 MPH. Altitude: Below 6,000. Maneuvers:
+  Zig-Zag course"'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: The listing marks this entry 'CASE MISSING'.
   as_written: CASE MISSING
@@ -56,3 +68,20 @@ details:
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 6, June 1948 list, entry 26
   verification: verified_ocr
+- text: 'The record card gives: place "Scott AFB, Ill."; date 1948-06-20; time "2230"; course "295° South of Base then 3[?]0°
+    upon reaching end of Scott AFB"; source "USAF Pilot"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1948
+  pages: NARA NAID 28930875, PDF p. 1
+  verification: verified_ocr
+  note: '[?] marks a word that could not be read on the scan.'
+features:
+  object_count:
+    as_written: '1'
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1948
+    pages: NARA NAID 28930875, PDF p. 1
+    verification: verified_ocr
+    value: 1

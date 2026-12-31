@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 90, March 1968 list, entry 17
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1968
+    pages: NARA NAID 302574657, PDF p. 1
+    item: record card, NAID 302574657
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 448
     item: file 12265
@@ -15,7 +21,8 @@ source_ref:
     item: file 12265
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -28,6 +35,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 90, March 1968 list, entry 17
     verification: verified_ocr
+  duration:
+    as_written: See Case
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1968
+    pages: NARA NAID 302574657, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Amarillo, Texas
   status: known
@@ -39,9 +54,16 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 6 March 1968 at Amarillo, Texas, Blue Book file 12265.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 6 March 1968 at Amarillo, Texas summarizes the sighting: "At
+  about 0530 first observer sighted an object that was described as being like the edge of a plate but quite thick in the
+  center. It remained stationary briefly then tilted, taking the form of the top view of a plate and sped away eastward. At
+  0610 another observer was enroute to Amarillo AFB when she heard a noise similar to a wind tunnel or a tornado. She also
+  observed a light traveling eastward. She drove to a truck stop where she stopped and asked for the manager to observe the
+  object. At about 0625 the truck stop manager steped outside and observed a bright light to the east. He tried to follow
+  it in his car but the light quickly disappeared. Meanwhile the other observer continued to Amarillo AFB. At the south Gate
+  she told the A. P. on duty what she had seen. About 15 minutes later approx 0700 (OVER)"'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -49,10 +71,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 90, March 1968 list, entry 17
   verification: verified_ocr
+- text: 'The record card gives: place "Amarillo, Texas"; date 1968-03-06; time "06/1130Z"; source "Civilian & Military"; type
+    of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1968
+  pages: NARA NAID 302574657, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1968
+    pages: NARA NAID 302574657, PDF p. 1
+    verification: verified_ocr
+    value: 1

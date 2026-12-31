@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 80, October 1967 list, entry 14
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1967
+    pages: NARA NAID 302570451, PDF p. 1
+    item: record card, NAID 302570451
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 438
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -35,8 +42,9 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 17 October 1967 at Gulf Breeze, Florida. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 17 October 1967 at Gulf Breeze, Florida summarizes the sighting:
+  "A lighted object with no discernible features traveled very fast from ''low'' in the south and disappeared to the north
+  in the clouds."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -44,10 +52,17 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 80, October 1967 list, entry 14
+  verification: verified_ocr
+- text: 'The record card gives: place "Gulf Breeze, Florida"; date 1967-10-17.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1967
+  pages: NARA NAID 302570451, PDF p. 1
   verification: verified_ocr

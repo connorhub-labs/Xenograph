@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 64, June 1962 list, entry 21
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1962
+    pages: NARA NAID 28997762, PDF p. 1
+    item: record card, NAID 28997762
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 271
     item: file 7958
@@ -15,7 +21,8 @@ source_ref:
     item: file 7958
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
       NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 64, June 1962 list, entry 21
+    verification: verified_ocr
+  duration:
+    as_written: 2 secs
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1962
+    pages: NARA NAID 28997762, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Hallet Station, Antarctic
@@ -40,15 +55,24 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 22 June 1962 at Hallet Station, Antarctic, Blue Book
-  file 7958. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 22 June 1962 at Hallet Station, Antarctic summarizes the sighting:
+  "An obj leaving a smoke or vapor trail was observed fm Detachment Alpha, Antarcticia, The obj was rptd to be brighter than
+  a first mag star, white in color & to have moved fm a bearing of 340dgr to 345dgr at an elev of 7dgr. The duration of this
+  sighting was approx 2 secs. This obj was probably a very bright meteor known as a fireball. Fireballs are a rare class of
+  meteor, brighter than -3.0 mag, usually multicolored, often leaving a very evident trail & are of relatively long duration.
+  The trails left by these meteors appear as smoke during daylight hrs & during darkness display many colors. Trails left
+  by fireballs have been used to study winds in the upper atmosphere, fifty mile zone, by such eminent astronomers as Dr.
+  Fred Whipple, Harvard & Dr. [name] P. Oliver, University of Penn. Since these trails may persist for an hour or more, it
+  is not unusual for them to be distored by these winds."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -56,3 +80,19 @@ details:
   pages: PDF p. 64, June 1962 list, entry 21
   verification: verified_ocr
   as_written: Military
+- text: 'The record card gives: place "Hallet Station, Antarcticia"; date 1962-06-22; time "GMT 22/0203Z to 0325Z"; course
+    "NNW-SSE"; source "Military"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1962
+  pages: NARA NAID 28997762, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1962
+    pages: NARA NAID 28997762, PDF p. 1
+    verification: verified_ocr
+    value: 1

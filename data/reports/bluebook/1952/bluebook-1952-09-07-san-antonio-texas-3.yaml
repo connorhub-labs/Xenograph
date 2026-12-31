@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 72, September 1952 list, entry 33
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1952
+    pages: NARA NAID 28949668, PDF p. 1
+    item: record card, NAID 28949668
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1952-09, the
+      listing 1952-09-07.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 81
     item: file 2052
@@ -26,8 +33,8 @@ source_ref:
       with the same observer surname, and the file pages carry no file number and no legible observer name, so the file is
       not tied to this entry.
     verification: verified
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened. A San Antonio file
-    for the same date is described under the case-file document; which listing entry it belongs to is not established.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -39,6 +46,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-08
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 72, September 1952 list, entry 33
+    verification: verified_ocr
+  duration:
+    as_written: 15-20 seconds
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1952
+    pages: NARA NAID 28949668, PDF p. 1
     verification: verified_ocr
 location:
   as_written: San Antonio, Texas
@@ -52,8 +67,8 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 7 September 1952 at San Antonio, Texas, Blue Book file
-  2052. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 7 September 1952 at San Antonio, Texas summarizes the sighting:
+  "Orange color. Bean shaped. Motionless"'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -61,8 +76,9 @@ record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
-  updated: '2026-12-22'
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
@@ -76,3 +92,19 @@ details:
   ref: doc-bb-1952-09-07-san-antonio-texas-file-2049
   pages: scans n0, n2-n6
   verification: verified
+- text: 'The record card gives: place "San Antonio, Texas"; date 1952-09; time "2230"; source "Chemist, et al."; type of observation:
+    ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1952
+  pages: NARA NAID 28949668, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: '1'
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1952
+    pages: NARA NAID 28949668, PDF p. 1
+    verification: verified_ocr
+    value: 1

@@ -5,12 +5,20 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 98, January 1954 list, entry 3
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1954
+    pages: NARA NAID 28957230, PDF p. 1
+    item: record card, NAID 28957230
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card is dated 1954-01, the
+      listing 1954-01-01.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 107
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -22,6 +30,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-08
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 98, January 1954 list, entry 3
+    verification: verified_ocr
+  duration:
+    as_written: 20-30 minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1954
+    pages: NARA NAID 28957230, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Toms River, New Jersey
@@ -36,15 +52,21 @@ witnesses:
   kind:
   - military
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 1 January 1954 at Toms River, New Jersey. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 1 January 1954 at Toms River, New Jersey summarizes the sighting:
+  "Three groups with four unites in each group. Hover together and then ''take off'' rapidly. Had comet-like tail. Objects
+  in formation. Like a platter, light compared to dark sky background. Distance unknown, but appeared to be higher than 2
+  a/c that flew over. Telephone operator at Lakehurst received numerous calls regarding objects. WX indicated that large stars
+  visible, small stars not due to haze. Motion included flight from horizon to horizon in a few seconds. No sound. Random
+  movement."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military & Civilian.'
   origin: extracted
@@ -52,3 +74,18 @@ details:
   pages: PDF p. 98, January 1954 list, entry 3
   verification: verified_ocr
   as_written: Military & Civilian
+- text: 'The record card gives: place "Toms River, New Jersey"; date 1954-01; time "GMT 0?/2252"; course "erratic"; source
+    "Military and Civilian"; type of observation: ground visual and air intercept radar.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1954
+  pages: NARA NAID 28957230, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: 3 groups, 4 as group
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1954
+    pages: NARA NAID 28957230, PDF p. 1
+    verification: verified_ocr

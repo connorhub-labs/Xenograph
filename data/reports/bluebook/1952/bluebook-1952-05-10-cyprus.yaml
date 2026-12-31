@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 41, May 1952 list, entry 23
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1952
+    pages: NARA NAID 28942014, PDF p. 1
+    item: record card, NAID 28942014
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 51
     item: file 1196
@@ -15,7 +21,8 @@ source_ref:
     item: file 1196
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
       NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -40,15 +47,17 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 10 May 1952 at Cyprus, Blue Book file 1196. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 10 May 1952 at Cyprus summarizes the sighting: "''Luminous''
+  color. Circular shaped."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: British Scientist.'
   origin: extracted
@@ -56,3 +65,19 @@ details:
   pages: PDF p. 41, May 1952 list, entry 23
   verification: verified_ocr
   as_written: British Scientist
+- text: 'The record card gives: place "Cyprus"; date 1952-05-10; time "2030, 10/183[?] Z"; source "Group of people including
+    British scientist"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1952
+  pages: NARA NAID 28942014, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: '1'
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1952
+    pages: NARA NAID 28942014, PDF p. 1
+    verification: verified_ocr
+    value: 1

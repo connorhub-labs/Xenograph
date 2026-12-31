@@ -9,11 +9,12 @@ author:
   name: U.S. Air Force, Project Blue Book
 date:
   status: not_stated
-  note: The case listing is undated; the evaluation date is on the record card, not read.
-method: Blue Book's case evaluation as entered in its typed case listing. The reasoning is in the case file, which was not
-  read.
+  note: The case listing is undated; no evaluation date was copied from the record card.
+method: Blue Book's case evaluation as entered in its typed case listing, with the conclusion and comments on the case's record
+  card. The rest of the case file was not read.
 evidence_docs:
 - doc-usaf-bb-case-listing-1959-1965
+- doc-nara-597821-bluebook-record-cards-1961
 evaluation_as_written: Other (UNRELIABLE WITNESS
 points:
 - claim: Blue Book's case listing evaluates this entry as another stated cause (named in the listing).
@@ -24,10 +25,30 @@ points:
     verification: verified_ocr
   bearing: supports
   verification: verified_ocr
-limitations: 'Index entry only: the listing gives the evaluation without reasons, and it was read by a model from page images.'
+- claim: 'Blue Book''s record card gives the conclusion "Other: Contradictory Info".'
+  as_written: 'Other: Contradictory Info'
+  evidence:
+  - ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992383, PDF p. 1
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+- claim: 'The record card''s comment or analysis reads: "This young witness claims to see these UFO''s every clear night.
+    This is second rept made by him in about 2 weeks, both sightings made under same circumstances. Objts are reported to
+    have moved N-S, then turned W, then N again. It is possible that witness meant objt was moving S-N instead of N-S. Objts
+    were reported to be 2 miles apart, one following other. How he was able to determine distance between them is unknown,
+    probably by speculation. A valid conclusion cannot be made as to the nature of the objt fm the info reported."'
+  evidence:
+  - ref: doc-nara-597821-bluebook-record-cards-1961
+    pages: NARA NAID 28992383, PDF p. 1
+    verification: verified_ocr
+  bearing: supports
+  verification: verified_ocr
+limitations: Read by a model from page images of the listing and the record card; the rest of the case file was not opened.
 verification: verified_ocr
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing; record card added on 2026-12-31
+  updated: '2026-12-31'

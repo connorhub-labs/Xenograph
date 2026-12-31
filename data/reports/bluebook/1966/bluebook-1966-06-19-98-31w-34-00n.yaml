@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 22, June 1966 list, entry 23
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302552196, PDF p. 1
+    item: record card, NAID 302552196
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 381
     item: file 10671
@@ -15,7 +21,8 @@ source_ref:
     item: file 10671
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
       NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 22, June 1966 list, entry 23
+    verification: verified_ocr
+  duration:
+    as_written: 8 Minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302552196, PDF p. 1
     verification: verified_ocr
 location:
   as_written: 98.31W - 34.00N (Oklahoma area)
@@ -41,15 +56,19 @@ witnesses:
   kind:
   - military
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 19 June 1966 at 98.31W - 34.00N (Oklahoma area), Blue
-  Book file 10671. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 19 June 1966 at 98.31W - 34.00N (Oklahoma area) summarizes the
+  sighting: "Object appeared as a white light, about 3-5 feet in diameter. Object did not leave a contrail. No sound heard.
+  Observers reported the object looked something like the ECHO I Satellite, however, it moved at a faster rate of speed to
+  them."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Civilian/Military.'
   origin: extracted
@@ -57,3 +76,19 @@ details:
   pages: PDF p. 22, June 1966 list, entry 23
   verification: verified_ocr
   as_written: Civilian/Military
+- text: 'The record card gives: place "98.31W 34.00N (Oklahoma Area)"; date 1966-06-19; time "20/0312Z"; course "South"; source
+    "Military & Civilian"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1966
+  pages: NARA NAID 302552196, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302552196, PDF p. 1
+    verification: verified_ocr
+    value: 1

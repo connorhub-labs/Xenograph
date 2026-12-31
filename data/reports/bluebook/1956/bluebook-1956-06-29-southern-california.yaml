@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 139, June 1956 list, entry 40
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28966034, PDF p. 1
+    item: record card, NAID 28966034
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card gives the place as "Scattered
+      points in S.Cal fm Los Angeles to San Diego".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 146
     item: file 4160
@@ -15,7 +22,8 @@ source_ref:
     item: file 4160
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +35,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-08
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 139, June 1956 list, entry 40
+    verification: verified_ocr
+  duration:
+    as_written: approx 2 hours
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28966034, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Southern California (San Diego, L.A.)
@@ -47,16 +63,22 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 29 June 1956 at Southern California (San Diego, L.A.),
-  Blue Book file 4160. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 29 June 1956 at Southern California (San Diego, L.A.) summarizes
+  the sighting: "One round (sometimes irregular) obj the size of a pinhead held at arms length, appeared silvery, white and
+  rosy. At times the object appeared to oscillate and as the sun set the object appeared to become a rose color. The object
+  remained in the same general position throughout the entire 2 hour sighting. F3D''s tried interception with succes due to
+  extreme altitude of object."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multi & RADAR.'
   origin: extracted
@@ -64,6 +86,12 @@ details:
   pages: PDF p. 139, June 1956 list, entry 40
   verification: verified_ocr
   as_written: Multi & RADAR
+- text: 'The record card gives: place "Scattered points in S.Cal fm Los Angeles to San Diego"; date 1956-06-29; time "30/0110Z-0330";
+    course "stationary"; source "AF, Navy, Civilian"; type of observation: ground visual and air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1956
+  pages: NARA NAID 28966034, PDF p. 1
+  verification: verified_ocr
 sensors:
 - kind: radar
   status: known
@@ -72,3 +100,13 @@ sensors:
   - ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 139, June 1956 list, entry 40
     verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1956
+    pages: NARA NAID 28966034, PDF p. 1
+    verification: verified_ocr
+    value: 1

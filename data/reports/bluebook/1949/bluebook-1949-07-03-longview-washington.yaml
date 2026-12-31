@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 18, July 1949 list, entry 2
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1949
+    pages: NARA NAID 28935743, PDF p. 1
+    item: record card, NAID 28935743
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 028
     item: file 454
@@ -20,8 +26,8 @@ source_ref:
       are recorded as separate reports.
     verification: verified_ocr
     pages: card, letters and checklist (OCR text)
-  note: Blue Book's own case listing entry (index). The case file is a separate document, read from a scan; the observations
-    are in rpt-1949-07-03-longview-object-1, -2 and -3.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -34,6 +40,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 18, July 1949 list, entry 2
     verification: verified_ocr
+  duration:
+    as_written: 3 minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1949
+    pages: NARA NAID 28935743, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: Longview, Washington
   status: known
@@ -45,11 +59,11 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 3 July 1949 at Longview, Washington, Blue Book file
-  454. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis. The file
-  turned out to be Project 10073 incident 389 on the scan; NARA's margin number 454 and the scan's 389 differ (see the event's
-  conflict cf-longview-file-number).
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 3 July 1949 at Longview, Washington summarizes the sighting:
+  "Objects were yellow in color and moved in a skulling or falling leaf motion rather than a movement through the axis of
+  the disc. The three objects all had the same characteristics. However they were sighted separately. The observer stated
+  that the first one could have been a balloon. Also the other two were identical to the first."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -57,10 +71,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 18, July 1949 list, entry 2
   verification: verified_ocr
+- text: 'The record card gives: place "Longview, Wa[sh]ington"; date 1949-07-03; time "03/1840Z"; source "Civilian"; type
+    of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1949
+  pages: NARA NAID 28935743, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: Three
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1949
+    pages: NARA NAID 28935743, PDF p. 1
+    verification: verified_ocr
+    value: 3

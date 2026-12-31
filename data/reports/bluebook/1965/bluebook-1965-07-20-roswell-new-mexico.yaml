@@ -4,7 +4,15 @@ source: bluebook
 source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 133, July 1965 list, entry 21
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
+  also:
+  - ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302540439, PDF p. 1
+    item: record card, NAID 302540439
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
 category: not_stated
 observed:
   start:
@@ -16,6 +24,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 133, July 1965 list, entry 21
+    verification: verified_ocr
+  duration:
+    as_written: '30 Minutes (typed over: 30-40 Minutes &)'
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302540439, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Roswell, New Mexico
@@ -36,16 +52,21 @@ witnesses:
     verification: verified_ocr
     note: The listing says more than one observer; 2 is a lower bound, not a count.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 20 July 1965 at Roswell, New Mexico. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - military
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 20 July 1965 at Roswell, New Mexico summarizes the sighting:
+  "Four lights, white very bright. Described as bright star in shape. Erratic motion including 90 degree movements straight
+  up. Observed by two groups of observers. One object in NW one object in NE. Speed estimated at high. Both groups of observers
+  viewed object for over 30 minutes."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Multiple.'
   origin: extracted
@@ -53,3 +74,18 @@ details:
   pages: PDF p. 133, July 1965 list, entry 21
   verification: verified_ocr
   as_written: Multiple
+- text: 'The record card gives: place "Roswell, New Mexico"; date 1965-07-20; time "20/0710Z"; course "Erratic"; source "Civilian
+    & Military"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1965
+  pages: NARA NAID 302540439, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One (Each)
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1965
+    pages: NARA NAID 302540439, PDF p. 1
+    verification: verified_ocr

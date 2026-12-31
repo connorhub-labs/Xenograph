@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 4, March 1966 list, entry 38
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302547608, PDF p. 1
+    item: record card, NAID 302547608
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 363
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -22,6 +29,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 4, March 1966 list, entry 38
+    verification: verified_ocr
+  duration:
+    as_written: Varied
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302547608, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Surfside, Texas
@@ -35,15 +50,22 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 20 March 1966 at Surfside, Texas. The listing gives
-  no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 20 March 1966 at Surfside, Texas summarizes the sighting: "Observers
+  noted the lights in two houses about 100 yds apart from each other and approximately one mile from the [...], blink on and
+  off very rapidly and at an intensity extremely brighter than normal. Immediately following this, all power was cut in the
+  area, which the observers noticed after a tremendous blue flash of light had occurred approximately in the center of the
+  two houses. Also observed was a whitish glow to the right of where the blue flash was seen. This object appeared to be about
+  from 300-500 feet above the ground. Another observer said the object had a orange glow and had windows. The UFO moved away
+  at a fast rate of speed. Local power reported a blown transformer which was defective."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -56,3 +78,30 @@ details:
   ref: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 4, March 1966 list, entry 38
   verification: verified_ocr
+- text: 'The record card gives: place "Surfside, Texas (Freeport)"; date 1966-03-20; time "20/0735Z"; course "N/A"; source
+    "Military"; type of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1966
+  pages: NARA NAID 302547608, PDF p. 1
+  verification: verified_ocr
+- text: The summary on the record card, in full.
+  as_written: Observers noted the lights in two houses about 100 yds apart from each other and approximately one mile from
+    the ship, blink on and off very rapidly and at an intensity extremely brighter than normal. Immediately following this,
+    all power was cut in the area, which the observers noticed after a tremendous blue flash of light had occurred approximately
+    in the center of the two houses. Also observed was a whitish glow to the right of where the blue flash was seen. This
+    object appeared to be about from 300-500 feet above the ground. Another observer said the object had a orange glow and
+    had windows. The UFO moved away at a fast rate of speed. Local power reported a blown transformer which was defective.
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1966
+  pages: NARA NAID 302547608, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: one
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302547608, PDF p. 1
+    verification: verified_ocr
+    value: 1

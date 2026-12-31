@@ -5,12 +5,19 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 82, November 1967 list, entry 26
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1967
+    pages: NARA NAID 302572494, PDF p. 1
+    item: record card, NAID 302572494
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 440
     item: file number not read
     note: 'NARA''s copy of the same listing, with the Blue Book file number written in the margin. '
     verification: verified_ocr
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -23,6 +30,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 82, November 1967 list, entry 26
     verification: verified_ocr
+  duration:
+    as_written: 1 Hour, 30 Minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1967
+    pages: NARA NAID 302572494, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: North Olmsted, Ohio
   status: known
@@ -34,9 +49,11 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 11 November 1967 at North Olmsted, Ohio. The listing
-  gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 11 November 1967 at North Olmsted, Ohio summarizes the sighting:
+  "FAA radar at North Olmstead painted a target that could not be identified at that time. Initially the target was at an
+  azimuth of 070 deg traveling at about 50 MPH and approx 20 to 25 miles north of Erie. The radar controller felt that the
+  target would have had to have been quite high. Lost target about 10 miles NW of Buffalo."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -44,12 +61,20 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer (RADAR).'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 82, November 1967 list, entry 26
+  verification: verified_ocr
+- text: 'The record card gives: place "NORTH OLMSTED, OHIO"; date 1967-11-11; time "12/0205Z"; course "NW"; source "Civilian";
+    type of observation: ground radar.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1967
+  pages: NARA NAID 302572494, PDF p. 1
   verification: verified_ocr
 sensors:
 - kind: radar
@@ -59,3 +84,13 @@ sensors:
   - ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 82, November 1967 list, entry 26
     verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1967
+    pages: NARA NAID 302572494, PDF p. 1
+    verification: verified_ocr
+    value: 1

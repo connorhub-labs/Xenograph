@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 64, August 1952 list, entry 21
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1952
+    pages: NARA NAID 28947702, PDF p. 1
+    item: record card, NAID 28947702
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card gives the place as "PORT
+      AUSTIN, MICH.".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 73
     item: file 1843
@@ -19,7 +26,8 @@ source_ref:
     item: 1843 Belleville, Michigan
     note: Listed among the cases Blue Book left unexplained (cross-check).
     verification: secondary_only
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -44,15 +52,18 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - military
-summary: Index-only record. Blue Book's case listing has a case dated 6 August 1952 at Belleville, Michigan, Blue Book file
-  1843. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 6 August 1952 at Belleville, Michigan summarizes the sighting:
+  "Radar unit at Port Austin, Michigan observed several objects which were very large and flew at speeds in excess of 1200
+  knots - Objects were in vicinity of Gore Bay, Canada."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-08'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-08
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Military.'
   origin: extracted
@@ -69,10 +80,16 @@ details:
 - text: 'Cross-reference, not a finding: in the microfilm (T1206 roll 14, frames 0012-0015) the only page that names Belleville,
     Michigan on 6 August 1952 is an 0614 message from the 754th Aircraft Control and Warning Squadron at Port Austin, Michigan
     reporting a radar plot near Gore Bay, Canada, which lists the 33rd Air Division (Defense) at Willow Run Airport, Belleville,
-    as an information addressee. That radar case has its own record (Port Austin, file 1845). No page was found that
-    names a Belleville observer or place of sighting, so this entry was not matched to any page and was left as an index entry.
+    as an information addressee. That radar case has its own record (Port Austin, file 1845). No page was found that names
+    a Belleville observer or place of sighting, so this entry was not matched to any page and was left as an index entry.
     Frames 0001-0015 of roll 14 were read; the entry''s file number (1843) is not printed on them.'
   origin: source_text
   ref: doc-nara-t1206-roll-14
   pages: roll 14 frames 0012-0015
   verification: verified
+- text: 'The record card gives: place "PORT AUSTIN, MICH."; date 1952-08-06; time "06/1119 CST; 06/1719 Z"; course "200°";
+    source "Radar Operator"; type of observation: ground radar.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1952
+  pages: NARA NAID 28947702, PDF p. 1
+  verification: verified_ocr

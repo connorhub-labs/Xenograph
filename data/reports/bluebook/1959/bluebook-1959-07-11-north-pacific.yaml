@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1959-1965
   pages: PDF p. 8, July 1959 list, entry 19
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1959
+    pages: NARA NAID 28983816, PDF p. 1
+    item: record card, NAID 28983816
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 215
     item: file 6430
@@ -15,7 +21,8 @@ source_ref:
     item: file 6430
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +34,14 @@ observed:
     extractor: claude-sonnet-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1959-1965
     pages: PDF p. 8, July 1959 list, entry 19
+    verification: verified_ocr
+  duration:
+    as_written: varied 3 - 15 secs
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1959
+    pages: NARA NAID 28983816, PDF p. 1
     verification: verified_ocr
 location:
   as_written: North Pacific (Hawaii)
@@ -41,15 +56,18 @@ witnesses:
   kind:
   - military
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 11 July 1959 at North Pacific (Hawaii), Blue Book file
-  6430. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 11 July 1959 at North Pacific (Hawaii) summarizes the sighting:
+  "Nine sightings of exceptionally bright light described variously as flaming meteors, dimly glowing obj, rnd & of an intense
+  bluish-white color, bright star, auto headlight, moving very fast."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-sonnet-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Mil, Civ, Shipboard,Air.'
   origin: extracted
@@ -57,3 +75,18 @@ details:
   pages: PDF p. 8, July 1959 list, entry 19
   verification: verified_ocr
   as_written: Mil, Civ, Shipboard,Air
+- text: 'The record card gives: place "North Pacific (Hawaii)"; date 1959-07-11; time "Local 9 sightings, GMT see summary";
+    course "SE"; source "Military & Civilian"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1959
+  pages: NARA NAID 28983816, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: varied/see summary
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1959
+    pages: NARA NAID 28983816, PDF p. 1
+    verification: verified_ocr

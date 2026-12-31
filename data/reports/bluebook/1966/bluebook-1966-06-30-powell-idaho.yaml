@@ -5,6 +5,13 @@ source_ref:
   document: doc-usaf-bb-case-listing-1966-1969
   pages: PDF p. 23, June 1966 list, entry 7
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302552366, PDF p. 1
+    item: record card, NAID 302552366
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, although the card gives the place as "[?],
+      Idaho".
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 382
     item: file 10699
@@ -15,7 +22,8 @@ source_ref:
     item: file 10699
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number as read
       in NARA's margin by a model; not cross-checked, may be off by one entry.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -27,6 +35,14 @@ observed:
     extractor: claude-haiku-5-5@2026-12-09
     ref: doc-usaf-bb-case-listing-1966-1969
     pages: PDF p. 23, June 1966 list, entry 7
+    verification: verified_ocr
+  duration:
+    as_written: 5 Seconds
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302552366, PDF p. 1
     verification: verified_ocr
 location:
   as_written: Powell, Idaho
@@ -40,15 +56,19 @@ witnesses:
     note: The listing gives an observer category, not a number.
   kind:
   - civilian
-summary: Index-only record. Blue Book's case listing has a case dated 30 June 1966 at Powell, Idaho, Blue Book file 10699.
-  The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+summary: 'Blue Book''s record card for the case listed under 30 June 1966 at Powell, Idaho summarizes the sighting: "Observer
+  noted bright [?] green colored object about as bright as a 2d magnitude star. Object was visible for about 5 seconds before
+  disappearing behind a tree. Green light appeared to pulsate as it traveled. Object compared in brightness, speed and movement
+  as the satellite."'
 privacy:
   names_removed: false
 record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: Civilian.'
   origin: extracted
@@ -56,3 +76,20 @@ details:
   pages: PDF p. 23, June 1966 list, entry 7
   verification: verified_ocr
   as_written: Civilian
+- text: 'The record card gives: place "[?], Idaho"; date 1966-06-30; time "01/0535Z"; course "E"; source "Civilian"; type
+    of observation: ground visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1966
+  pages: NARA NAID 302552366, PDF p. 1
+  verification: verified_ocr
+  note: '[?] marks a word that could not be read on the scan.'
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1966
+    pages: NARA NAID 302552366, PDF p. 1
+    verification: verified_ocr
+    value: 1

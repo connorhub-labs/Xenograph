@@ -5,6 +5,12 @@ source_ref:
   document: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 33, October 1951 list, entry 9
   also:
+  - ref: doc-nara-597821-bluebook-record-cards-1951
+    pages: NARA NAID 28940102, PDF p. 1
+    item: record card, NAID 28940102
+    note: Record card, the first page of the case file in the National Archives catalog, read by a model from the page image.
+      The rest of the file was not opened. Matched to this listing entry by script, on date and place.
+    verification: verified_ocr
   - ref: doc-nara-1976-t1206-roll-1-index
     pages: PDF p. 43
     item: file 987
@@ -15,7 +21,8 @@ source_ref:
     item: file 987
     note: Case file on this microfilm roll, by file number (roll table in the 1976 index). Not opened. File number read in
       NARA's margin and confirmed by counting case entries between two numbered cases in the Gross list.
-  note: Light record from Blue Book's own case listing (index only). The case file itself was not opened.
+  note: Built from Blue Book's own case listing and filled in from the record card of the case file; the rest of the case
+    file was not opened.
 category: not_stated
 observed:
   start:
@@ -28,6 +35,14 @@ observed:
     ref: doc-usaf-bb-case-listing-1947-1958
     pages: PDF p. 33, October 1951 list, entry 9
     verification: verified_ocr
+  duration:
+    as_written: 2 Minutes
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1951
+    pages: NARA NAID 28940102, PDF p. 1
+    verification: verified_ocr
 location:
   as_written: St Croix Falls, Wisconsin
   status: known
@@ -39,9 +54,11 @@ witnesses:
     status: not_stated
     note: The listing gives an observer category, not a number.
   kind:
-  - not_stated
-summary: Index-only record. Blue Book's case listing has a case dated 10 October 1951 at St Croix Falls, Wisconsin, Blue Book
-  file 987. The listing gives no description of what was seen; the Air Force evaluation is kept as a separate analysis.
+  - civilian
+summary: 'Blue Book''s record card for the case listed under 10 October 1951 at St Croix Falls, Wisconsin summarizes the sighting:
+  "Object in flight from east to west, at altitude much greater than balloon at 20,000. 1/4 size of balloon. Peculiar glow
+  to object rapid in slight dive, levelled off and turned sharply to left and climbed at 50 to 60 degrees to SE with terrific
+  acceleration. 40-50 degrees arc in 12 min."'
 privacy:
   names_removed: true
   note: The listing names a private observer; the name is left out.
@@ -49,10 +66,28 @@ record_meta:
   created: '2026-12-09'
   created_by: xenograph (claude), bb-pilot
   extractor: claude-haiku-5-5@2026-12-09
-  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only)
+  derived_from: tools/bluebook/generate.py from a transcription of the case listing (index only); filled from the record card
+    on 2026-12-31
+  updated: '2026-12-31'
 details:
 - text: 'Observer column: a named private observer.'
   origin: extracted
   ref: doc-usaf-bb-case-listing-1947-1958
   pages: PDF p. 33, October 1951 list, entry 9
   verification: verified_ocr
+- text: 'The record card gives: place "St. Croix Falls, Wisconsin"; date 1951-10-10; time "1010, GMT 10/1610Z"; course "West";
+    source "Civilian"; type of observation: air visual.'
+  origin: extracted
+  ref: doc-nara-597821-bluebook-record-cards-1951
+  pages: NARA NAID 28940102, PDF p. 1
+  verification: verified_ocr
+features:
+  object_count:
+    as_written: One
+    status: known
+    origin: extracted
+    extractor: claude-sonnet-5-5@2026-12-30
+    ref: doc-nara-597821-bluebook-record-cards-1951
+    pages: NARA NAID 28940102, PDF p. 1
+    verification: verified_ocr
+    value: 1
